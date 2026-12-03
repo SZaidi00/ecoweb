@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "id": "jiron-dog-carrion",
+    "name": "San José Dog Carrion",
+    "location": "Secondary forest, University of Costa Rica campus, San José, Costa Rica",
+    "biome": "terrestrial-forest",
+    "lat": 9.933982,
+    "lng": -84.076507,
+    "provenance": "empirical",
+    "tagline": "One dead dog on a Costa Rican forest floor sustains a three-level web of maggots and their predators",
+    "citations": [
+      "Jirón, L.F. & Cartín, V.M. 1981. Insect succession in the decomposition of a mammal in Costa Rica. Journal of the New York Entomological Society 89(3): 158-165. Open scan via Biodiversity Heritage Library / Internet Archive: https://archive.org/details/journalof888919801981newy (pp. 158-165); JSTOR 25009256.",
+      "Machine-readable mirror used to cross-check node and link counts: Mangal network 1471 (dataset jiron_cartin_1981), https://mangal.io/api/v2/network/1471."
+    ],
+    "sourceUrl": "https://archive.org/details/journalof888919801981newy",
+    "licenseNote": "Empirical web transcribed from Figure 2 ('Trophic relationships observed among arthropods associated with the carcass of a mammal in a premontane humid forest') and the 'Feeding relationships' text of Jirón & Cartín (1981). Every edge is qualitative: the source documents presence/absence of scavenging and predation only (its Figure 1 tracks population densities over time, not per-link strengths). The source's own trophic resolution is kept: its Figure 2 'muscoid larvae' box pools the blowfly species its text names (Phaenicia eximia, Hemilucilia segmentaria, Cochliomyia macellaria) and its 'histerids' box pools the three predator species its text names (Euspilotus aenicollis, Hister punctiger, Geomysaprinus belioculus). The Mangal mirror of this web (network 1471: 27 nodes, 47 links) was used as a cross-check only; its expansion of the source's predators-to-larvae links into a full 10x3 bipartite, its separate adult-calliphorid scavenging nodes, and its taxon remapping (Cochliomyia macellaria to Musca macellaria) all depart from the paper and were rejected during reconciliation. The 1981 journal scan is public domain via the Biodiversity Heritage Library / Internet Archive. Reuse requires citing Jirón & Cartín (1981).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "carcass",
+      "displayName": "Mammal carcass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The degrading dog carcass and its microbial decomposers - the source's level A, 'animal under process of degradation by bacteria and fungi'. Functional group pooling the carcass resource as the source measured it: one euthanized female dog placed on the floor of a secondary premontane humid forest (1,200 m) and followed for 90 days through discoloration, bloated, liquefactive and mummification phases.",
+      "layout": {
+        "x": 50,
+        "y": 8
+      }
+    },
+    {
+      "id": "muscoid-larvae",
+      "displayName": "Muscoid fly larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The maggot guild - the source's Figure 2 box 'muscoid larvae'. Life-stage group pooling the blowfly larvae the paper names as its principal consumers, Phaenicia eximia (which completed two or three generations on the carcass), Hemilucilia segmentaria and Cochliomyia macellaria, plus other muscoid larvae (muscids, sarcophagids), because the source's trophic figure draws all muscoid larvae as one box and does not resolve predator links per species. The single intermediate link of this web: everything at the top eats them, and they eat nothing but the carcass.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Calliphoridae"
+      },
+      "layout": {
+        "x": 28,
+        "y": 34
+      }
+    },
+    {
+      "id": "drosophilid-flies",
+      "displayName": "Drosophilid flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Pomace flies (Drosophilidae). Functional group pooling the drosophilid flies the source observed on the fresh carcass from the first days, feeding on fermenting fluids; unresolved beyond family in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Drosophilidae"
+      },
+      "layout": {
+        "x": 6,
+        "y": 31
+      }
+    },
+    {
+      "id": "piophilid-flies",
+      "displayName": "Piophilid flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Skipper flies (Piophilidae) - the source's 'piophilids'. Functional group pooling the piophilid flies observed; the paper identifies Prochyliza azteca as the abundant species, present for many days independent of the decomposition stage because it feeds on the carcass's secretions and exudates.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Piophilidae"
+      },
+      "layout": {
+        "x": 16,
+        "y": 29
+      }
+    },
+    {
+      "id": "lepidopteran-scavengers",
+      "displayName": "Moth scavengers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Pyralid and noctuid moths (Pyralidae, Noctuidae). Functional group pooling the lepidopterans the source saw occasionally feeding on or extracting material from the carcass; never identified to species.",
+      "layout": {
+        "x": 39,
+        "y": 29
+      }
+    },
+    {
+      "id": "forest-roaches",
+      "displayName": "Forest roaches",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Cockroaches of the forest floor (Blattodea). Functional group pooling the 'forest roaches' the source observed occasionally feeding on the carcass; unresolved beyond the group in the source.",
+      "layout": {
+        "x": 48,
+        "y": 33
+      }
+    },
+    {
+      "id": "vespid-wasps",
+      "displayName": "Vespid wasps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Paper wasps (Vespidae), probably of the genus Stelopolybia. Functional group pooling the vespids the source's Figure 2 places as occasional carcass feeders ('certain Hymenoptera ... that occasionally fed or extracted material from the substrate'); the paper's prose also lists vespids among the larval predators, but we follow its trophic figure, which draws them at the carcass level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Vespidae"
+      },
+      "layout": {
+        "x": 57,
+        "y": 30
+      }
+    },
+    {
+      "id": "stingless-bees",
+      "displayName": "Stingless bees",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Stingless bees of the genus Trigona (the source's 'apids'). Functional group pooling the Trigona species whose visits became most frequent late in decomposition, collecting carrion material for nest construction - a documented exploitation of the carcass, not predation.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Trigona"
+      },
+      "layout": {
+        "x": 66,
+        "y": 33
+      }
+    },
+    {
+      "id": "silphid-beetles",
+      "displayName": "Carrion beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Silphid carrion beetles (Silphidae). Functional group pooling the silphid adults the source observed on the carcass during the liquefactive phase but did not identify to species.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Silphidae"
+      },
+      "layout": {
+        "x": 75,
+        "y": 30
+      }
+    },
+    {
+      "id": "scarab-beetles",
+      "displayName": "Geotrupine scarabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Geotrupine scarab beetles (Scarabaeidae). Functional group pooling the 'geotrupine scarabs' that were among the most active nocturnal insects during the bloated phase, hiding in soil burrows by day; unresolved beyond the group in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Scarabaeidae"
+      },
+      "layout": {
+        "x": 84,
+        "y": 33
+      }
+    },
+    {
+      "id": "dermestid-beetles",
+      "displayName": "Dermestid beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Skin and larder beetles (Dermestidae), above all Dermestes carnivorus. Functional group pooling the dermestids whose larvae appeared around day 40, once the carcass dried and mummified, and then dominated the web through the skeletal phase to day 90 - the dry-condition specialist that finishes what the flies leave behind.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Dermestidae"
+      },
+      "layout": {
+        "x": 93,
+        "y": 31
+      }
+    },
+    {
+      "id": "ants",
+      "displayName": "Ants",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ants (Formicidae), above all Camponotus sp. Functional group pooling the ants the source's Figure 2 draws at two levels with dashed lines: occasional feeders on the carcass itself, and predators of the muscoid larvae. Present from the first day of decomposition.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Camponotus"
+      },
+      "layout": {
+        "x": 50,
+        "y": 48
+      }
+    },
+    {
+      "id": "predatory-mites",
+      "displayName": "Predatory mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Mesostigmatic mites (the source's 'mites'). Functional group pooling the predatory mites the source's Figure 2 draws attacking muscoid larvae; the paper's rainy-season study names the abundant species Macrocheles muscadomesticae.",
+      "layout": {
+        "x": 8,
+        "y": 70
+      }
+    },
+    {
+      "id": "phalangids",
+      "displayName": "Harvestmen",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Harvestmen (Phalangiidae, Opiliones). Functional group pooling the phalangids the source observed preying on muscoid larvae; unresolved beyond family in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phalangiidae"
+      },
+      "layout": {
+        "x": 20,
+        "y": 72
+      }
+    },
+    {
+      "id": "arachnids",
+      "displayName": "Spiders & other arachnids",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Spiders and other arachnids - the source's Figure 2 label 'arachnids' (its text specifies spiders), listed apart from the mites and harvestmen it names separately. Functional group pooling these predators of muscoid larvae because the source did not resolve them further.",
+      "layout": {
+        "x": 32,
+        "y": 69
+      }
+    },
+    {
+      "id": "reduviid-bugs",
+      "displayName": "Assassin bugs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Assassin bugs (Reduviidae). Functional group pooling the reduviids the source observed preying on muscoid larvae; unresolved beyond family in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Reduviidae"
+      },
+      "layout": {
+        "x": 44,
+        "y": 72
+      }
+    },
+    {
+      "id": "staphylinid-beetles",
+      "displayName": "Rove beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Rove beetles (Staphylinidae). Functional group pooling the staphylinids that hunted muscoid larvae mostly at night, among the most abundant predators during the liquefactive phase; unresolved beyond family in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Staphylinidae"
+      },
+      "layout": {
+        "x": 58,
+        "y": 70
+      }
+    },
+    {
+      "id": "carabid-beetles",
+      "displayName": "Ground beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Ground beetles (Carabidae). Functional group pooling the carabids the source's rainy-season study observed preying on muscoid larvae (Figure 2 draws them among the larval predators); unresolved beyond family in the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carabidae"
+      },
+      "layout": {
+        "x": 70,
+        "y": 72
+      }
+    },
+    {
+      "id": "histerid-beetles",
+      "displayName": "Hister beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Hister beetles (Histeridae). Functional group pooling the three species the paper names as 'the most important predators' of the carcass web - Euspilotus aenicollis, Hister punctiger and Geomysaprinus belioculus - because its Figure 2 draws them as one 'histerids' box. Nocturnal hunters that hide in the soil by day; as the liquefactive phase ended, they were the only predators still active, their presence tracking the abundance of fly larvae rather than the state of the carcass.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Histeridae"
+      },
+      "layout": {
+        "x": 84,
+        "y": 74
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "carcass",
+      "predator": "muscoid-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "drosophilid-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "piophilid-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "lepidopteran-scavengers",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "forest-roaches",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "vespid-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "stingless-bees",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "silphid-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "scarab-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "dermestid-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "carcass",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "phalangids",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "arachnids",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "reduviid-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "staphylinid-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "carabid-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "muscoid-larvae",
+      "predator": "histerid-beetles",
+      "qualitative": true
+    }
+  ]
+}

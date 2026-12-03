@@ -120,6 +120,11 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.jmarsys.2018.04.004',
     note: 'Tuda & Wolff 2018, Journal of Marine Systems 184:1-14; diet matrix from Tuda 2018 PhD thesis, University of Bremen, Table 10.',
   },
+  {
+    name: 'San José Dog Carrion',
+    href: 'https://archive.org/details/journalof888919801981newy',
+    note: 'Jirón & Cartín 1981, Journal of the New York Entomological Society 89(3):158-165; public-domain scan via BHL / Internet Archive.',
+  },
 ]
 
 function ArrowUpRightIcon() {
