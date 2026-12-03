@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "id": "gazi-bay",
+    "name": "Gazi Bay",
+    "location": "Gazi Bay, Kwale County, Kenya",
+    "biome": "estuary",
+    "lat": -4.42,
+    "lng": 39.5,
+    "provenance": "empirical",
+    "tagline": "A mangrove-fringed bay on Kenya's south coast where seagrass meadows and rabbitfish anchor a recovering fishery",
+    "citations": [
+      "Tuda, P.M. & Wolff, M. (2018). Comparing an ecosystem approach to single-species stock assessment: The case of Gazi Bay, Kenya. Journal of Marine Systems 184:1-14. https://doi.org/10.1016/j.jmarsys.2018.04.004 (canonical system statistics: 23 functional groups, nine trophic levels, mean transfer efficiency 12.6%, system omnivory index 0.189).",
+      "Tuda, P.M. (2018). Assessing the State and Impacts of the Artisanal Reef Fisheries and their Management Implications in Kenyan South Coast. PhD dissertation, University of Bremen, 198 pp. Chapter 5 is the journal manuscript; the diet-composition matrix used here is its Table 10 (p. 103), functional-group membership its Table 7 (pp. 97-98), trophic levels and balanced biomasses its Table 9 (p. 102). The Bremen repository URL is dead; the working copy is the Wayback Machine capture of http://elib.suub.uni-bremen.de/edocs/00106467-1.pdf (web.archive.org/web/20190819111759)."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.jmarsys.2018.04.004",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of Gazi Bay built in Tuda (2018, PhD dissertation, University of Bremen, Chapter 5) and published as Tuda & Wolff (2018, Journal of Marine Systems 184:1-14). All 23 published functional groups are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names. Edge weights are the diet fractions printed in the thesis's Table 10 (p. 103; each predator column sums to 1 as printed, except the sharks, skates and rays column at 0.998 from the source's own rounding); trophic levels and node biomass metrics are the balanced-model values of thesis Table 9 (p. 102, biomass in t/km2). Within-group cannibalism printed in the source matrix (other piscivores 0.001, other omnivores 0.001, other benthivores 0.050, benthic invertebrates 0.050, cephalopods 0.100, crabs/lobsters 0.001, zooplankton 0.020) is omitted as self-loops, so those predators' weights sum to 0.90-0.999. The source's Import row is an external subsidy, not a node: the sharks, skates and rays import 18.8% and the corals 1.0% of their diets from outside the modelled system, so those nodes' in-system weights sum to 0.810 and 0.990. The matrix as printed also gives the sharks a 0.188 seagrass fraction; it is transcribed here as published. The four single-species fish compartments (Siganus sutor, Leptoscarus vaigiensis, Lethrinus harak, Lutjanus fulviflamma) are the source's tracked fishery targets; its 'Oth.Herbivores' compartment pools the herbivorous species not split out. Where thesis and journal differ, the journal article is canonical (mean transfer efficiency 12.6%, system omnivory index 0.189). The map pin (-4.42, 39.50) is the gazetteer location of Gazi Bay; the thesis's printed coordinates '4°25'S 39°50'E' are an apparent typo (39°50'E would fall ~35 km offshore). Reuse requires citing Tuda & Wolff (2018) and Tuda (2018).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-02"
+  },
+  "nodes": [
+    {
+      "id": "other-piscivores",
+      "displayName": "Other piscivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "top-consumer",
+      "description": "Other piscivores - the sleek hunters of the reef flat: the great barracuda (Sphyraena barracuda), the bluespotted cornetfish (Fistularia commersonii), the crocodile needlefish (Tylosurus crocodilus), the cigar wrasse (Cheilio inermis) and a flounder (Bothus myriaster). They eat whatever swims - herbivorous and omnivorous fish, crabs, sea cucumbers and even small sharks and rays. Functional group pooling the source's 'Oth.Piscivores' compartment, measured together. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 24,
+        "y": 82
+      }
+    },
+    {
+      "id": "sharks-skates-rays",
+      "displayName": "Sharks, skates & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "top-consumer",
+      "description": "Sharks, skates and rays - the bay's apex predators: a skate (Raja miraletus), the bluespotted ribbontail ray (Taeniura lymna), the common eagle ray (Myliobatis aquila) and three stingrays (Dasyatis thetidis, D. uarnak, D. sephen). They take other piscivores, benthic invertebrates, sea cucumbers and every fish guild; 18.8% of their food is imported from outside the modelled bay, so this node's weights sum to 0.810. Functional group pooling the source's 'Sharks, Skates and Rays' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.065
+      },
+      "layout": {
+        "x": 54,
+        "y": 79
+      }
+    },
+    {
+      "id": "lethrinus-harak",
+      "displayName": "Thumbprint emperor",
+      "kind": "species",
+      "trophicLevel": 3.23,
+      "functionalRole": "top-consumer",
+      "description": "The thumbprint emperor (Lethrinus harak), a robust reef and seagrass-edge predator and one of the artisanal fishery's tracked targets (0.24 t/km2 catch in the model). It crunches benthic invertebrates - 85% of its diet - with herbivorous fish and crabs. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.16
+      },
+      "layout": {
+        "x": 8,
+        "y": 75
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lethrinus_harak"
+      }
+    },
+    {
+      "id": "lutjanus-fulviflamma",
+      "displayName": "Blackspot snapper",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "The blackspot snapper (Lutjanus fulviflamma), a schooling reef predator and key artisanal target (0.35 t/km2 catch). Three-quarters of its diet is crabs and lobsters, the rest benthic invertebrates and zooplankton. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.21
+      },
+      "layout": {
+        "x": 40,
+        "y": 73
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lutjanus_fulviflamma"
+      }
+    },
+    {
+      "id": "other-zooplanktivores",
+      "displayName": "Other zooplanktivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other zooplanktivores - small schooling plankton-pickers: the yellowback fusilier (Caesio xanthonota), the dark-banded fusilier (Pterocaesio tile), the striped eel catfish (Plotosus lineatus) and the white-lipped sea catfish (Paraplotosus albilabrus). Seven-tenths of their diet is zooplankton, with crabs and benthic invertebrates. Functional group pooling the source's 'Oth.Zooplanktivores' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 70,
+        "y": 71
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds & waterbirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Seabirds and waterbirds of the bay and mangrove edge - the great cormorant (Phalacrocorax africanus), palm-nut vulture (Gypohierax angolensis), woolly-necked stork (Ciconia episcopus), African sacred ibis (Threskiornis aethiopica), yellow-billed stork (Mycteria ibis), whimbrel (Numenius phaeopus), great egret (Ardea alba), grey plover (Pluvialis squatarola) and lesser sand plover (Charadrius mongolus). Three-quarters of their food is crabs and lobsters picked from the flats, the rest mostly benthic invertebrates. Functional group pooling the source's 'Sea Birds' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.005
+      },
+      "layout": {
+        "x": 88,
+        "y": 68
+      }
+    },
+    {
+      "id": "other-omnivores",
+      "displayName": "Other omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other omnivores - small fish that eat across the web: the banded goby (Amblygobius phalaena), the black-barred halfbeak (Hemiramphus far), the blacktip sardinella (Sardinella melanura) and the silver moony (Monodactylus argenteus). Their diet mixes benthic invertebrates, macroalgae, phytoplankton and zooplankton. Functional group pooling the source's 'Oth.Omnivores' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 2.158
+      },
+      "layout": {
+        "x": 28,
+        "y": 63
+      }
+    },
+    {
+      "id": "other-benthivores",
+      "displayName": "Other benthivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other benthivores - bottom-feeding fish of the shallows: the mangrove jack (Lutjanus argentimaculatus), the painted sweetlips (Diagramma pictum), the yellowstripe goatfish (Mulloides flavolineatus), a ponyfish (Leiognathus fasciatus), two cardinalfishes (Fowleria aurita, Apogon thermalis) and a filefish (Paramonacanthus barnardi). Crabs, detritus and benthic invertebrates dominate their diet. Functional group pooling the source's 'Oth.Benthivores' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 2.137
+      },
+      "layout": {
+        "x": 56,
+        "y": 62
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Corals",
+      "kind": "functional-group",
+      "trophicLevel": 2.59,
+      "functionalRole": "intermediate-consumer",
+      "description": "Corals - the reef-builders Acropora and Porites. As predators they catch zooplankton (55% of their diet) and trap detritus and phytoplankton; 1% of their food is imported from outside the bay, so this node's weights sum to 0.990. They are also eaten - by benthic invertebrates, herbivorous fish and urchins. Functional group pooling the source's 'Corals' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 28.584
+      },
+      "layout": {
+        "x": 84,
+        "y": 57
+      }
+    },
+    {
+      "id": "benthic-invertebrates",
+      "displayName": "Benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Benthic invertebrates - polychaete worms and other small bottom-dwelling animals of the mud and seagrass beds. Half their diet is detritus, with coral tissue, macroalgae and phytoplankton; they are also the web's most-eaten prey, taken by twelve predators from the thumbprint emperor (85% of its diet) to sea turtles. Functional group pooling the source's 'Benthic invertebrates' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 17.45
+      },
+      "layout": {
+        "x": 12,
+        "y": 55
+      }
+    },
+    {
+      "id": "turtles",
+      "displayName": "Sea turtles",
+      "kind": "functional-group",
+      "trophicLevel": 2.34,
+      "functionalRole": "primary-consumer",
+      "description": "Sea turtles - green (Chelonia mydas), hawksbill (Eretmochelys imbricata), loggerhead (Caretta caretta), olive ridley (Lepidochelys olivacea) and leatherback (Dermochelys coriacea). Three-quarters of their diet is macroalgae and seagrass, the rest benthic invertebrates, zooplankton and crabs; they are prey only for the sharks and rays. Functional group pooling the source's 'Sea Turtles' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.026
+      },
+      "layout": {
+        "x": 90,
+        "y": 49
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+      }
+    },
+    {
+      "id": "other-herbivores",
+      "displayName": "Other herbivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Other herbivores - the plant-eating reef fish not tracked separately: the blue-barred parrotfish (Scarus ghobban), the star-eye parrotfish (Calotomus carolinus), the ringtail and powderblue surgeonfishes (Acanthurus blochii, A. leucosternon) and the immaculate puffer (Arothron immaculatus). Macroalgae and phytoplankton make up three-quarters of their diet. Functional group pooling the source's 'Oth.Herbivores' compartment - the herbivorous species left after the source split four fishery-targeted herbivores into single-species compartments. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.35
+      },
+      "layout": {
+        "x": 66,
+        "y": 46
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cephalopods - the common octopus (Octopus vulgaris), ambush predator of the reef flat. Two-fifths of its diet is benthic invertebrates, with zooplankton, crabs and small fish; the source's matrix also gives 10% cannibalism, omitted here as a self-loop, so this node's weights sum to 0.900. Functional group pooling the source's 'Cephalopods' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.024
+      },
+      "layout": {
+        "x": 22,
+        "y": 45
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_octopus"
+      }
+    },
+    {
+      "id": "crabs-lobsters",
+      "displayName": "Crabs & lobsters",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Crabs and lobsters - the fiddler crabs Uca lactea annulipes, U. inversa and U. chlorophthalmus, the mangrove crab Perisesarma guttatum and two spiny lobsters (Panulirus ornatus, P. ongipes as printed in the source). They are the bay's detritus processors - 57% of their diet - and the pivotal mid-web prey: blackspot snappers take 74% of their food from them and seabirds 75%. Functional group pooling the source's 'Crabs/Lobster' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 14.24
+      },
+      "layout": {
+        "x": 44,
+        "y": 44
+      }
+    },
+    {
+      "id": "siganus-sutor",
+      "displayName": "Spinefoot rabbitfish",
+      "kind": "species",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "The spinefoot rabbitfish (Siganus sutor), the workhorse herbivore of the bay and the artisanal fishery's biggest single-species catch (1.95 t/km2 in the model). It grazes macroalgae (80% of its diet) and seagrass, and is in turn hunted by the piscivores and sharks. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.7
+      },
+      "layout": {
+        "x": 78,
+        "y": 42
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Siganus_sutor"
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - the drifting grazers of the bay: copepods (about 80%: Acrocalanus, Pseudodiaptomus, Oithona), decapod larvae (10%), fish larvae (3%) and others (7%). They filter phytoplankton and detritus and are the web's key middle link - fusiliers, corals, octopuses, turtles and many small fish all feed on them. Functional group pooling the source's 'Zooplankton' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 7.6
+      },
+      "layout": {
+        "x": 52,
+        "y": 41
+      }
+    },
+    {
+      "id": "leptoscarus-vaigiensis",
+      "displayName": "Seagrass parrotfish",
+      "kind": "species",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "The seagrass parrotfish (Leptoscarus vaigiensis), a specialist grazer that takes four-fifths of its food directly from seagrass leaves - the fish most tightly coupled to the meadows - and an artisanal target (0.54 t/km2 catch). Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 92,
+        "y": 39
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Leptoscarus_vaigiensis"
+      }
+    },
+    {
+      "id": "sea-urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Sea urchins - Echinometra mathaei, the two Diadema urchins (D. savignyi, D. setosum) and the collector urchin (Tripneustes gratilla). At 65 t/km2 they carry the heaviest consumer biomass in the bay, grazing macroalgae, seagrass and detritus - a standing crop the model flags as barely tapped by predators. Functional group pooling the source's 'Sea urchin' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 65.0
+      },
+      "layout": {
+        "x": 62,
+        "y": 38
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Diadema_setosum"
+      }
+    },
+    {
+      "id": "sea-cucumber",
+      "displayName": "Sea cucumbers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sea cucumbers - the sandfish Holothuria scabra, H. nobilis and Stichopus hermani, the mudflat's vacuum cleaners: 80% of their diet is detritus, the rest phytoplankton. Functional group pooling the source's 'Sea cucumber' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.35
+      },
+      "layout": {
+        "x": 8,
+        "y": 37
+      }
+    },
+    {
+      "id": "seagrass",
+      "displayName": "Seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seagrass meadows - dominated by Thalassodendron ciliatum (75%) with Cymodocea rotundata, Thalassia hemprichii, Enhalus acoroides and Halodule uninervis. The bay's biggest living biomass (236 t/km2), grazed directly by the seagrass parrotfish, rabbitfish, turtles, urchins and herbivorous fish. Functional group pooling the source's 'Seagrass' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 235.987
+      },
+      "layout": {
+        "x": 20,
+        "y": 10
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Macroalgae - Gracilaria salicornia, Sargassum, Caulerpa racemosa and Halimeda opuntia on the reef flat. The most-eaten producer: rabbitfish take 80% of their diet from it, turtles, surgeonfish and parrotfish half. Functional group pooling the source's 'Macroalgae' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 76.58
+      },
+      "layout": {
+        "x": 44,
+        "y": 8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - microscopic drifting algae of the bay's waters, base of the pelagic chain: zooplankton take 80% of their food from it, and it also feeds corals, benthic invertebrates, crabs, sea cucumbers and the small fish guilds. Functional group matching the source's 'Phytoplankton' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 14.1
+      },
+      "layout": {
+        "x": 66,
+        "y": 10
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - dead organic matter, above all litter from the 6.6 km2 mangrove swamp behind the bay, settling on the flats. It feeds sea cucumbers, crabs, benthic invertebrates, corals, urchins and zooplankton, channelling mangrove production into the web. Functional group matching the source's 'Detritus' compartment ('Mangrove litter'). Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 160.0
+      },
+      "layout": {
+        "x": 86,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "cephalopods",
+      "weight": 0.4
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "crabs-lobsters",
+      "weight": 0.025
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "lethrinus-harak",
+      "weight": 0.85
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "lutjanus-fulviflamma",
+      "weight": 0.25
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "other-benthivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "other-herbivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "other-omnivores",
+      "weight": 0.4
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "other-piscivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "other-zooplanktivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.23
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "sharks-skates-rays",
+      "weight": 0.141
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "turtles",
+      "weight": 0.2
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-omnivores",
+      "weight": 0.06
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks-skates-rays",
+      "weight": 0.019
+    },
+    {
+      "prey": "corals",
+      "predator": "benthic-invertebrates",
+      "weight": 0.2
+    },
+    {
+      "prey": "corals",
+      "predator": "other-herbivores",
+      "weight": 0.047
+    },
+    {
+      "prey": "corals",
+      "predator": "zooplankton",
+      "weight": 0.01
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "lethrinus-harak",
+      "weight": 0.05
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "lutjanus-fulviflamma",
+      "weight": 0.74
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "other-benthivores",
+      "weight": 0.35
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "other-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "other-zooplanktivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "seabirds",
+      "weight": 0.75
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "turtles",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrates",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals",
+      "weight": 0.33
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-lobsters",
+      "weight": 0.57
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-benthivores",
+      "weight": 0.245
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-herbivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-omnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-cucumber",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "siganus-sutor",
+      "weight": 0.18
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.24
+    },
+    {
+      "prey": "leptoscarus-vaigiensis",
+      "predator": "other-piscivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "leptoscarus-vaigiensis",
+      "predator": "sharks-skates-rays",
+      "weight": 0.019
+    },
+    {
+      "prey": "lethrinus-harak",
+      "predator": "other-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "lethrinus-harak",
+      "predator": "sharks-skates-rays",
+      "weight": 0.009
+    },
+    {
+      "prey": "lutjanus-fulviflamma",
+      "predator": "other-omnivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "lutjanus-fulviflamma",
+      "predator": "other-piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "lutjanus-fulviflamma",
+      "predator": "sharks-skates-rays",
+      "weight": 0.066
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "benthic-invertebrates",
+      "weight": 0.1
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "crabs-lobsters",
+      "weight": 0.2
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "leptoscarus-vaigiensis",
+      "weight": 0.8
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "other-herbivores",
+      "weight": 0.5
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "other-omnivores",
+      "weight": 0.26
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "sea-urchins",
+      "weight": 0.2
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "turtles",
+      "weight": 0.5
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "other-benthivores",
+      "predator": "cephalopods",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-benthivores",
+      "predator": "other-piscivores",
+      "weight": 0.14
+    },
+    {
+      "prey": "other-benthivores",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-benthivores",
+      "predator": "sharks-skates-rays",
+      "weight": 0.019
+    },
+    {
+      "prey": "other-herbivores",
+      "predator": "lethrinus-harak",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-herbivores",
+      "predator": "other-benthivores",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-herbivores",
+      "predator": "other-omnivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "other-herbivores",
+      "predator": "other-piscivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-herbivores",
+      "predator": "sharks-skates-rays",
+      "weight": 0.019
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "crabs-lobsters",
+      "weight": 0.004
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "other-piscivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "sharks-skates-rays",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-piscivores",
+      "predator": "sharks-skates-rays",
+      "weight": 0.188
+    },
+    {
+      "prey": "other-zooplanktivores",
+      "predator": "cephalopods",
+      "weight": 0.07
+    },
+    {
+      "prey": "other-zooplanktivores",
+      "predator": "other-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-zooplanktivores",
+      "predator": "sharks-skates-rays",
+      "weight": 0.009
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corals",
+      "weight": 0.11
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crabs-lobsters",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-benthivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-herbivores",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-omnivores",
+      "weight": 0.17
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sea-cucumber",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "siganus-sutor",
+      "weight": 0.8
+    },
+    {
+      "prey": "sea-cucumber",
+      "predator": "other-omnivores",
+      "weight": 0.007
+    },
+    {
+      "prey": "sea-cucumber",
+      "predator": "other-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "sea-cucumber",
+      "predator": "sharks-skates-rays",
+      "weight": 0.094
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "other-piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "sharks-skates-rays",
+      "weight": 0.009
+    },
+    {
+      "prey": "seabirds",
+      "predator": "sharks-skates-rays",
+      "weight": 0.002
+    },
+    {
+      "prey": "seagrass",
+      "predator": "leptoscarus-vaigiensis",
+      "weight": 0.2
+    },
+    {
+      "prey": "seagrass",
+      "predator": "other-herbivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "seagrass",
+      "predator": "other-omnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "seagrass",
+      "predator": "sea-urchins",
+      "weight": 0.8
+    },
+    {
+      "prey": "seagrass",
+      "predator": "sharks-skates-rays",
+      "weight": 0.188
+    },
+    {
+      "prey": "seagrass",
+      "predator": "turtles",
+      "weight": 0.239
+    },
+    {
+      "prey": "seagrass",
+      "predator": "zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "sharks-skates-rays",
+      "predator": "other-piscivores",
+      "weight": 0.003
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "benthic-invertebrates",
+      "weight": 0.001
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "cephalopods",
+      "weight": 0.2
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "corals",
+      "weight": 0.55
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "crabs-lobsters",
+      "weight": 0.05
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "lutjanus-fulviflamma",
+      "weight": 0.01
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "other-benthivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "other-herbivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "other-omnivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "other-piscivores",
+      "weight": 0.033
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "other-zooplanktivores",
+      "weight": 0.7
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "sharks-skates-rays",
+      "weight": 0.009
+    },
+    {
+      "prey": "siganus-sutor",
+      "predator": "turtles",
+      "weight": 0.05
+    },
+    {
+      "prey": "turtles",
+      "predator": "sharks-skates-rays",
+      "weight": 0.009
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.049
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-benthivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "turtles",
+      "weight": 0.001
+    }
+  ]
+}

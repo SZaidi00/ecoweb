@@ -115,6 +115,11 @@ const webSources = [
     href: 'https://doi.org/10.1038/s41598-024-61796-8',
     note: 'Gan et al. 2024, Scientific Reports 14:13334, CC BY; diets are published isotope-mixing-model estimates.',
   },
+  {
+    name: 'Gazi Bay',
+    href: 'https://doi.org/10.1016/j.jmarsys.2018.04.004',
+    note: 'Tuda & Wolff 2018, Journal of Marine Systems 184:1-14; diet matrix from Tuda 2018 PhD thesis, University of Bremen, Table 10.',
+  },
 ]
 
 function ArrowUpRightIcon() {
