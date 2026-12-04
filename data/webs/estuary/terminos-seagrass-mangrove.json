@@ -1,0 +1,613 @@
+{
+  "meta": {
+    "id": "terminos-seagrass-mangrove",
+    "name": "Términos Lagoon Seagrass & Mangrove",
+    "location": "Términos Lagoon (inner El Carmen Island littoral), Campeche, Mexico",
+    "biome": "estuary",
+    "lat": 18.66,
+    "lng": -91.82,
+    "provenance": "empirical",
+    "tagline": "Mangrove leaf litter drives 82% of flows in these seagrass and mangrove-root nurseries",
+    "citations": [
+      "Rivera-Arriaga, E., Lara-Domínguez, A.L., Villalobos-Zapata, G. & Yáñez-Arancibia, A. (2003). Trophodynamic ecology of two critical habitats (seagrasses and mangroves) in Terminos Lagoon, Mexico. In Zeller, D., Booth, S. & Pauly, D. (eds), From Mexico to Brazil: Central Atlantic Fisheries Catch Trends and Ecosystem Models. Fisheries Centre Research Reports 11(6):245-254. https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf (group definitions and input parameters in Table 1, p. 248; the 16-group proportional diet matrix in Table 2, p. 249)."
+    ],
+    "sourceUrl": "https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the seagrass-bed and mangrove-root critical habitats of Términos Lagoon (Rivera-Arriaga et al. 2003, Tables 1-2), built from field data in the inner littoral of El Carmen Island (Los Cocoyoles mangrove roots and El Cayo seagrass) plus the lagoon literature. SCOPE: the model covers the two critical habitats (seagrass beds and mangrove roots), not the whole Términos Lagoon - the exhibit says so wherever the web is presented. All 16 published functional groups are used raw, within this atlas's 25-node ceiling. Edge weights are the diet fractions printed in Table 2; every predator column sums to 1 as printed (to within the source's 3-decimal rounding). Within-group cannibalism printed in the source matrix (Lutjanidae 0.010, Sparidae 0.009, zooplankton 0.109, benthos 0.149) is omitted as self-loops. Adult fishes were treated as piscivorous top predators by the source, with larvae and juveniles entering other diets (cannibalism never exceeding 10% in the source's construction). Trophic levels and node biomass metrics are the balanced-model values of Table 1 (values in parentheses there were estimated by Ecopath); biomass is in t/km2. Headline flows as published: mangrove-leaf detritus 5,797.7 t/km2/yr = 82% of total flows, supporting nearly 90% of the components; total system throughput 9.47 t/km2/yr. This habitat model is kept distinct from the whole-lagoon 20-group Términos model (Manickchand-Heileman et al. 1998); the two are never blended. Reuse requires citing Rivera-Arriaga et al. (2003).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "lutjanidae",
+      "displayName": "Grey snapper",
+      "kind": "species",
+      "trophicLevel": 3.386,
+      "functionalRole": "top-consumer",
+      "description": "The grey snapper (Lutjanus griseus), top predator of the seagrass-mangrove mosaic - eats every fish group in the habitat, especially shrimp (42%), with clupeoids, sparids, gerreids and other fishes making up most of the rest. Tracked as its own single-species compartment (the source's 'Lutjanidae') by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 58,
+        "y": 72.0
+      }
+    },
+    {
+      "id": "tetraodontidae",
+      "displayName": "Pufferfish",
+      "kind": "species",
+      "trophicLevel": 3.122,
+      "functionalRole": "intermediate-consumer",
+      "description": "The pufferfish Sphoeroides testudineus, crushing benthos (70% of diet) - small bottom invertebrates - with shrimp, other crustaceans and detritus. Tracked as its own single-species compartment (the source's 'Tetraodontidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 30,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "gerreidae",
+      "displayName": "Mojarras",
+      "kind": "functional-group",
+      "trophicLevel": 3.082,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mojarras (silverbellies). Functional group pooling Diapterus plumieri, Eucinostomus gula and E. argenteus, which the source measured together as its Gerreidae compartment. They graze benthos (61%) and detritus (20%), taking shrimp and zooplankton. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 78,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "other-fish",
+      "displayName": "Other fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.014,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling Menidia beryllina, Anchoa hepsetus, Haemulon plumieri and Opsanus beta - the source's residual 'Other fish' compartment, grouped because they were measured as one unit. They eat zooplankton (63%), benthos and detritus. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 92,
+        "y": 61.4
+      }
+    },
+    {
+      "id": "ariidae",
+      "displayName": "Sea catfish",
+      "kind": "species",
+      "trophicLevel": 2.901,
+      "functionalRole": "intermediate-consumer",
+      "description": "The sea catfish Ariopsis felis, an omnivorous bottom-feeder eating detritus (35%), other crustaceans (21%), sparids, shrimp and cichlids. Tracked as its own single-species compartment (the source's 'Ariidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 62,
+        "y": 58.2
+      }
+    },
+    {
+      "id": "cichlidae",
+      "displayName": "Mayaheros cichlid",
+      "kind": "species",
+      "trophicLevel": 2.57,
+      "functionalRole": "intermediate-consumer",
+      "description": "The cichlid Mayaheros (formerly Cichlasoma) urophthalmus, grazing seagrass (34%) and other crustaceans (25%) with detritus (23%). Tracked as its own single-species compartment (the source's 'Cichlidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 44,
+        "y": 48.7
+      }
+    },
+    {
+      "id": "other-crustaceans",
+      "displayName": "Other crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.421,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the remaining crustaceans (small crabs, amphipods and their kin) - the source's 'Other crustaceans' compartment, measured together. They process detritus (37%) and graze phytoplankton, seagrass, zooplankton and benthos. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 26,
+        "y": 44.5
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Penaeid shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.294,
+      "functionalRole": "primary-consumer",
+      "description": "Penaeid shrimps - the lagoon's fishery backbone - processing detritus (69%) and grazing zooplankton and phytoplankton. Functional group: the source's 'Shrimp' compartment pooling the penaeid shrimps measured together. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 64,
+        "y": 40.9
+      }
+    },
+    {
+      "id": "sparidae",
+      "displayName": "Pinfish",
+      "kind": "species",
+      "trophicLevel": 2.368,
+      "functionalRole": "primary-consumer",
+      "description": "The pinfish Archosargus rhomboidalis, an omnivore grazing seagrass (39%) and detritus (34%) with benthos and other crustaceans. Tracked as its own single-species compartment (the source's 'Sparidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.005
+      },
+      "layout": {
+        "x": 8,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "benthos",
+      "displayName": "Benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.361,
+      "functionalRole": "primary-consumer",
+      "description": "The bottom invertebrate community - small molluscs, worms and crustaceans of the seagrass beds and mangrove mud - processing detritus (41%) and grazing phytoplankton, seagrass and zooplankton. Functional group: the source's 'Benthos' compartment pooling the benthic invertebrates measured together. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.009
+      },
+      "layout": {
+        "x": 80,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.123,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animal plankton filtering phytoplankton (79%) with detritus; within-group grazing (11%) is omitted as a self-loop. Functional group: the source's 'Zooplankton' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.009
+      },
+      "layout": {
+        "x": 12,
+        "y": 36.0
+      }
+    },
+    {
+      "id": "poecilidae",
+      "displayName": "Mexican molly",
+      "kind": "species",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "The Mexican molly Poecilia mexicana, a small livebearer processing detritus (90%) with zooplankton. Tracked as its own single-species compartment (the source's 'Poecilidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 30,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "clupeoidae",
+      "displayName": "Scaled sardine",
+      "kind": "species",
+      "trophicLevel": 2.127,
+      "functionalRole": "primary-consumer",
+      "description": "The scaled sardine Harengula jaguana, the habitat's most abundant fish (0.026 t/km2), processing detritus (58%) and filtering phytoplankton (29%) and zooplankton. Tracked as its own single-species compartment (the source's 'Clupeoidae'). Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.026
+      },
+      "layout": {
+        "x": 48,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "seagrass",
+      "displayName": "Seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seagrass meadows (Thalassia testudinum and companions) of the inner El Carmen littoral - the largest standing stock in the model (3.08 t/km2) and a direct food for pinfish, cichlids and benthos. Functional group: the source's 'Seagrass' compartment aggregating the seagrass community. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 3.081
+      },
+      "layout": {
+        "x": 55,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae, the open-water primary producers grazed by zooplankton, sardines and benthos. Functional group: the source's 'Phytoplankton' compartment aggregating the algal community. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.606
+      },
+      "layout": {
+        "x": 22,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter, overwhelmingly mangrove-leaf litter - the engine of the system: mangrove detritus accounts for 82% of total flows and supports nearly 90% of the components of these critical habitats. Functional group: the source's 'Detritus' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.049
+      },
+      "layout": {
+        "x": 85,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimp",
+      "weight": 0.044
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimp",
+      "weight": 0.262
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.694
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-fish",
+      "weight": 0.631
+    },
+    {
+      "prey": "benthos",
+      "predator": "other-fish",
+      "weight": 0.224
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-fish",
+      "weight": 0.145
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "clupeoidae",
+      "weight": 0.29
+    },
+    {
+      "prey": "seagrass",
+      "predator": "clupeoidae",
+      "weight": 0.021
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "clupeoidae",
+      "weight": 0.113
+    },
+    {
+      "prey": "detritus",
+      "predator": "clupeoidae",
+      "weight": 0.576
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "poecilidae",
+      "weight": 0.098
+    },
+    {
+      "prey": "detritus",
+      "predator": "poecilidae",
+      "weight": 0.902
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "tetraodontidae",
+      "weight": 0.06
+    },
+    {
+      "prey": "benthos",
+      "predator": "tetraodontidae",
+      "weight": 0.7
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "tetraodontidae",
+      "weight": 0.071
+    },
+    {
+      "prey": "detritus",
+      "predator": "tetraodontidae",
+      "weight": 0.17
+    },
+    {
+      "prey": "shrimp",
+      "predator": "gerreidae",
+      "weight": 0.15
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gerreidae",
+      "weight": 0.031
+    },
+    {
+      "prey": "benthos",
+      "predator": "gerreidae",
+      "weight": 0.608
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "gerreidae",
+      "weight": 0.017
+    },
+    {
+      "prey": "detritus",
+      "predator": "gerreidae",
+      "weight": 0.195
+    },
+    {
+      "prey": "shrimp",
+      "predator": "lutjanidae",
+      "weight": 0.423
+    },
+    {
+      "prey": "other-fish",
+      "predator": "lutjanidae",
+      "weight": 0.01
+    },
+    {
+      "prey": "clupeoidae",
+      "predator": "lutjanidae",
+      "weight": 0.102
+    },
+    {
+      "prey": "poecilidae",
+      "predator": "lutjanidae",
+      "weight": 0.051
+    },
+    {
+      "prey": "tetraodontidae",
+      "predator": "lutjanidae",
+      "weight": 0.049
+    },
+    {
+      "prey": "gerreidae",
+      "predator": "lutjanidae",
+      "weight": 0.056
+    },
+    {
+      "prey": "sparidae",
+      "predator": "lutjanidae",
+      "weight": 0.055
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lutjanidae",
+      "weight": 0.086
+    },
+    {
+      "prey": "benthos",
+      "predator": "lutjanidae",
+      "weight": 0.082
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "lutjanidae",
+      "weight": 0.021
+    },
+    {
+      "prey": "ariidae",
+      "predator": "lutjanidae",
+      "weight": 0.009
+    },
+    {
+      "prey": "cichlidae",
+      "predator": "lutjanidae",
+      "weight": 0.045
+    },
+    {
+      "prey": "seagrass",
+      "predator": "sparidae",
+      "weight": 0.39
+    },
+    {
+      "prey": "clupeoidae",
+      "predator": "sparidae",
+      "weight": 0.037
+    },
+    {
+      "prey": "tetraodontidae",
+      "predator": "sparidae",
+      "weight": 0.01
+    },
+    {
+      "prey": "gerreidae",
+      "predator": "sparidae",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sparidae",
+      "weight": 0.044
+    },
+    {
+      "prey": "benthos",
+      "predator": "sparidae",
+      "weight": 0.094
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "sparidae",
+      "weight": 0.066
+    },
+    {
+      "prey": "detritus",
+      "predator": "sparidae",
+      "weight": 0.341
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.792
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthos",
+      "weight": 0.158
+    },
+    {
+      "prey": "seagrass",
+      "predator": "benthos",
+      "weight": 0.143
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthos",
+      "weight": 0.141
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthos",
+      "weight": 0.409
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-crustaceans",
+      "weight": 0.146
+    },
+    {
+      "prey": "seagrass",
+      "predator": "other-crustaceans",
+      "weight": 0.146
+    },
+    {
+      "prey": "shrimp",
+      "predator": "other-crustaceans",
+      "weight": 0.049
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-crustaceans",
+      "weight": 0.144
+    },
+    {
+      "prey": "benthos",
+      "predator": "other-crustaceans",
+      "weight": 0.144
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-crustaceans",
+      "weight": 0.371
+    },
+    {
+      "prey": "shrimp",
+      "predator": "ariidae",
+      "weight": 0.084
+    },
+    {
+      "prey": "clupeoidae",
+      "predator": "ariidae",
+      "weight": 0.025
+    },
+    {
+      "prey": "poecilidae",
+      "predator": "ariidae",
+      "weight": 0.042
+    },
+    {
+      "prey": "sparidae",
+      "predator": "ariidae",
+      "weight": 0.101
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ariidae",
+      "weight": 0.009
+    },
+    {
+      "prey": "benthos",
+      "predator": "ariidae",
+      "weight": 0.074
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "ariidae",
+      "weight": 0.213
+    },
+    {
+      "prey": "cichlidae",
+      "predator": "ariidae",
+      "weight": 0.105
+    },
+    {
+      "prey": "detritus",
+      "predator": "ariidae",
+      "weight": 0.348
+    },
+    {
+      "prey": "seagrass",
+      "predator": "cichlidae",
+      "weight": 0.342
+    },
+    {
+      "prey": "other-fish",
+      "predator": "cichlidae",
+      "weight": 0.005
+    },
+    {
+      "prey": "clupeoidae",
+      "predator": "cichlidae",
+      "weight": 0.027
+    },
+    {
+      "prey": "poecilidae",
+      "predator": "cichlidae",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cichlidae",
+      "weight": 0.044
+    },
+    {
+      "prey": "benthos",
+      "predator": "cichlidae",
+      "weight": 0.048
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "cichlidae",
+      "weight": 0.253
+    },
+    {
+      "prey": "detritus",
+      "predator": "cichlidae",
+      "weight": 0.231
+    }
+  ]
+}

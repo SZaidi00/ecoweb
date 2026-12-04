@@ -1,0 +1,1085 @@
+{
+  "meta": {
+    "id": "barents-sea",
+    "name": "Barents Sea",
+    "location": "Barents Sea, Arctic Ocean (Norway/Russia, ICES Area I)",
+    "biome": "marine",
+    "lat": 73.5,
+    "lng": 33.0,
+    "provenance": "empirical",
+    "tagline": "The cod-capelin cycle: whales, seals and the Arctic's great cod fishery ride one little fish",
+    "citations": [
+      "Blanchard, J.L., Pinnegar, J.K. & Mackinson, S. (2002). Exploring marine mammal-fishery interactions using 'Ecopath with Ecosim': modelling the Barents Sea ecosystem. Science Series Technical Report 117, CEFAS Lowestoft, 52 pp. https://www.cefas.co.uk/publications/techrep/techrep117.pdf"
+    ],
+    "sourceUrl": "https://www.cefas.co.uk/publications/techrep/techrep117.pdf",
+    "licenseNote": "Structure and diet composition are from Blanchard, Pinnegar & Mackinson (2002, CEFAS Science Series Technical Report 117): the 41-group Ecopath model of the Barents Sea in the low-capelin year 1995, Table 4 (pp. 23-25, complete diet matrix) with Table 8 (p. 27, high-capelin 1990 diet contrasts for minke whale, seals and adult cod, cited in node descriptions) and Table 3 (p. 22, balanced parameters incl. trophic levels). Edge weights are the report's final balanced diet values where Table 4 prints them (bracketed), otherwise the printed input values; three bracketed cells printed as (0.15) - juvenile capelin in the minke-whale and other-baleen-whale columns, and dead carcasses in the benthic-micro-organism column - were read as 0.015, because the report's own printed column sums (Sum = 1) require it and 0.15 breaks them by exactly +0.135 in each case (flagged for human review). Curation and pooling: the 41 published groups were pooled to 25 nodes - adult and juvenile stanzas merged for herring, capelin, haddock, cod and saithe; other baleen whales with toothed whales into other-whales; redfishes with benthic-invertebrate feeders into demersal-fish; wolfishes with benthic piscivores into benthic-piscivores; lobsters & crabs, other crustaceans, both filter-feeder groups, other macrobenthos and meiofauna into benthic-invertebrates; planktonic with benthic micro-organisms; and the three detritus compartments (dead carcasses, water column detritus, benthic detritus) into detritus - each pooling is also stated in the node's description. Minke whale, polar cod and mackerel map one-to-one onto source compartments. Edge weights were derived from the published matrix after pooling: for prey pools the weight is the sum of the source diet fractions of all prey in the pool for that source predator; for predator nodes pooling several source compartments the component fractions are averaged (Ecopath-style aggregation, so a pooled predator's weights still sum to approximately 1); rounded to 3 decimals. Within-pool predation (cod cannibalism, shark cannibalism, macrobenthos eating meiofauna, etc.) is omitted as self-loops, so some pooled predators' weights sum to less than 1 - most notably benthic-invertebrates (0.605, because about 40% of the pooled diet was internal) and cod (0.99). Trophic levels are the report's published balanced values for the 1995 model (Table 3), averaged across pooled compartments. The model has no import row (no diet is imported from outside the system). Note the report's own caveat (its section 3.1) that some compartments' diets and rates were borrowed from published North Sea, Bering Sea, Newfoundland and Alaska models where local data were lacking (mackerel, salmon & seatrout, lobsters & crabs, other crustaceans, meiofauna, zooplankton, sharks); capelin, herring, cod, haddock, saithe, polar cod, minke whale and seal diets are from local stomach-content studies. The report is a Crown copyright CEFAS technical report made freely available by the publisher; reuse requires citing Blanchard et al. (2002).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae - diatoms and flagellates whose spring bloom powers the whole Barents Sea, richer in the warm Atlantic-water south than the icy north. Functional group aggregating the source's single phytoplankton compartment (biomass and production after Sakshaug 1997, as cited in the report).",
+      "layout": {
+        "x": 44,
+        "y": 4
+      }
+    },
+    {
+      "id": "seaweeds",
+      "displayName": "Seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Coastal kelp and wrack (Laminaria, Ascophyllum, Fucus) fringing the Norwegian and Kola shores. Functional group aggregating the source's single seaweeds compartment; a minor food source in this web, nibbled by haddock.",
+      "layout": {
+        "x": 14,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter - fisheries discards and carcasses, sinking water-column detritus and bottom detritus - the recycled fuel of the seafloor food web. Functional group pooling the source's three detritus compartments (dead carcasses, water column detritus and benthic detritus), which were modelled separately but play the same detrital role; pooled to fit the 25-node ceiling.",
+      "layout": {
+        "x": 82,
+        "y": 6
+      }
+    },
+    {
+      "id": "micro-organisms",
+      "displayName": "Micro-organisms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria and protozoa of the water column and seafloor that decompose detritus and channel it back into the web. Functional group pooling the source's planktonic and benthic micro-organism compartments; eaten by meiofauna and other small bottom animals inside the benthic-invertebrate pool.",
+      "layout": {
+        "x": 64,
+        "y": 26
+      }
+    },
+    {
+      "id": "herbivorous-zooplankton",
+      "displayName": "Herbivorous zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "The grazing zooplankton of the open water (180-2000 micrometres): copepods such as Calanus, plus cladocerans and ostracods, turning the spring bloom into animal protein. Functional group aggregating the source's single herbivorous-zooplankton compartment; the source measured all small grazers pooled, so no copepod split is possible. Main food of capelin and herring.",
+      "layout": {
+        "x": 50,
+        "y": 31
+      }
+    },
+    {
+      "id": "prawns-shrimps",
+      "displayName": "Prawns & shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Deep-water shrimp (Pandalus borealis) and other prawns - the target of a major Barents Sea trawl fishery and a favourite food of cod. Functional group aggregating the source's single prawns-and-shrimps compartment.",
+      "layout": {
+        "x": 18,
+        "y": 40
+      }
+    },
+    {
+      "id": "benthic-invertebrates",
+      "displayName": "Benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "primary-consumer",
+      "description": "The seafloor community: lobsters and crabs (including the introduced red king crab), hermit crabs, amphipods and isopods, sea urchins and sea lilies, bivalves and polychaetes, snails and other macrobenthos, plus meiofauna. Functional group pooling the source's six bottom compartments (lobsters & crabs, other crustaceans, epifaunal filter feeders, infaunal filter feeders, other macrobenthos and meiofauna), pooled to fit the 25-node ceiling; about 40% of the pool's combined diet was internal (one pooled compartment eating another) and is omitted as self-loops, so this node's diet weights sum to 0.605.",
+      "layout": {
+        "x": 8,
+        "y": 46
+      }
+    },
+    {
+      "id": "carnivorous-zooplankton",
+      "displayName": "Carnivorous zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large carnivorous zooplankton (over 2000 micrometres): krill (euphausiids), amphipods such as Themisto, jellyfish, arrow worms, mysids and fish larvae. Functional group aggregating the source's single carnivorous-zooplankton compartment - the source measured krill and amphipods pooled with the rest, so they cannot be split out (the ice-algal and krill-resolved version of this system is a different, later model). A forage layer eaten by everything from capelin to minke whales.",
+      "layout": {
+        "x": 58,
+        "y": 48
+      }
+    },
+    {
+      "id": "herring",
+      "displayName": "Herring",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Norwegian spring-spawning herring (Clupea harengus). Life-stage group of the source's juvenile (ages 1-3) and adult (4+) herring stanzas, pooled because they feed on the same zooplankton and share predators; adults overwinter in northern Norwegian fjords, where killer whales and minke whales gather to eat them.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_herring"
+      },
+      "layout": {
+        "x": 34,
+        "y": 56
+      }
+    },
+    {
+      "id": "pelagic-planktivorous-fish",
+      "displayName": "Pelagic planktivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small plankton-eating fishes of the open water: sandeels, Norway pout, blue whiting, argentines, sprat, smelts and spiny lumpsucker. Functional group aggregating the source's single pelagic-planktivorous-fish compartment (assembled from Dolgov's trophic guilds); the single biggest food of seabirds (47% of their diet) and important to whales.",
+      "layout": {
+        "x": 24,
+        "y": 59
+      }
+    },
+    {
+      "id": "capelin",
+      "displayName": "Capelin",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Capelin (Mallotus villosus), the little forage fish the whole Barents Sea revolves around. Life-stage group of the source's adult (2+) and juvenile (age 1) capelin stanzas, pooled to tell the stock-level story; the stock crashed in the 1980s-90s, and the source's two model years - high-capelin 1990 and low-capelin 1995 - bracket that collapse. Eaten by cod, whales, seals, seabirds and even herring.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Capelin"
+      },
+      "layout": {
+        "x": 46,
+        "y": 61
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid, above all Gonatus fabricii, the most abundant cephalopod of Arctic waters. Functional group aggregating the source's single squid compartment; eaten by seals, whales, cod and saithe - during balancing the report re-allocated part of cod's reduced cannibalism to squid.",
+      "layout": {
+        "x": 68,
+        "y": 66
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-dwelling fishes: redfishes (Sebastes mentella and S. marinus) together with the benthic-invertebrate feeders - flatfish (plaice, dab), sculpins, eelpouts, lumpfish and Wachna cod. Functional group pooling the source's redfishes and benthic-invertebrate-feeder compartments, two demersal guilds the source measured separately but which share prey and predators; pooled to fit the 25-node ceiling.",
+      "layout": {
+        "x": 12,
+        "y": 66
+      }
+    },
+    {
+      "id": "polar-cod",
+      "displayName": "Polar cod",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Polar cod (Boreogadus saida), the true Arctic gadid, tracked as its own compartment by the source. A cold-water forage fish of the ice edge that eats zooplankton and in turn feeds cod, seals and seabirds - a sentinel species as the ice retreats.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_cod"
+      },
+      "layout": {
+        "x": 58,
+        "y": 69
+      }
+    },
+    {
+      "id": "haddock",
+      "displayName": "Haddock",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Haddock (Melanogrammus aeglefinus), one of the main commercial stocks of the Barents Sea. Life-stage group of the source's adult (4+) and juvenile (1-3) haddock stanzas, pooled; eats bottom invertebrates and small fishes, and is eaten by cod, seals, sharks and seabirds.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Haddock"
+      },
+      "layout": {
+        "x": 22,
+        "y": 70
+      }
+    },
+    {
+      "id": "salmon-seatrout",
+      "displayName": "Salmon & sea trout",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Atlantic salmon (Salmo salar) and sea trout (Salmo trutta) in their marine feeding phase, caught in coastal waters. Functional group aggregating the source's single salmon-and-seatrout compartment; the report borrowed its diet and rates from a North Sea model for lack of local data, as stated in its section 3.1.",
+      "layout": {
+        "x": 88,
+        "y": 75
+      }
+    },
+    {
+      "id": "benthic-piscivores",
+      "displayName": "Benthic piscivores",
+      "kind": "functional-group",
+      "trophicLevel": 4.15,
+      "functionalRole": "top-consumer",
+      "description": "Large bottom-living predators: wolfishes (Anarhichas lupus, A. minor, A. denticulatus) plus thorny skate, Greenland halibut, Atlantic halibut, long rough dab and monkfish. Functional group pooling the source's wolfish and benthic-piscivore compartments (the latter assembled from Dolgov's trophic guilds); fish-eaters of the deep shelf, and themselves a favoured prey of toothed whales.",
+      "layout": {
+        "x": 10,
+        "y": 76
+      }
+    },
+    {
+      "id": "mackerel",
+      "displayName": "Mackerel",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Atlantic mackerel (Scomber scombrus), tracked as its own compartment by the source - then a rare visitor from the Norwegian Sea (under 0.001% of landings), since expanded far into the Arctic with warming. Eats juvenile herring, shrimp and zooplankton; its diet in the source was borrowed from the North Sea model.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_mackerel"
+      },
+      "layout": {
+        "x": 78,
+        "y": 77
+      }
+    },
+    {
+      "id": "cod",
+      "displayName": "Atlantic cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.15,
+      "functionalRole": "top-consumer",
+      "description": "Atlantic cod (Gadus morhua), the ecosystem's defining predator and fishery. Life-stage group of the source's adult (4+) and juvenile (1-3) cod stanzas, pooled; in the balanced 1995 (low-capelin) model its diet is led by benthic invertebrates, squid and capelin (about 14%), but in the high-capelin 1990 input diet capelin alone made up 41% (report Table 8) - the cod-capelin cycle in one number. Adult cannibalism on juveniles was cut to 1% during balancing and the remaining within-pool flow is omitted as a self-loop.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 42,
+        "y": 78
+      }
+    },
+    {
+      "id": "minke-whale",
+      "displayName": "Minke whale",
+      "kind": "species",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Minke whale (Balaenoptera acutorostrata), tracked as its own compartment - the small rorqual hunted by Norwegian whalers and a focus of the source study. In the low-capelin 1995 model it ate herring (36%) and carnivorous zooplankton (36%) plus 10% juvenile cod; in the high-capelin 1990 input diet capelin made up 21% against 4% in 1995 (report Table 8).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_minke_whale"
+      },
+      "layout": {
+        "x": 30,
+        "y": 81
+      }
+    },
+    {
+      "id": "saithe",
+      "displayName": "Saithe",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.35,
+      "functionalRole": "top-consumer",
+      "description": "Saithe (Pollachius virens), the fast-swimming coastal gadid. Life-stage group of the source's adult (4+) and juvenile (1-3) saithe stanzas, pooled; a predator of capelin and herring (nearly 60% of the balanced adult diet) that is itself eaten by seals and sharks.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_pollock"
+      },
+      "layout": {
+        "x": 54,
+        "y": 82
+      }
+    },
+    {
+      "id": "other-whales",
+      "displayName": "Other whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.55,
+      "functionalRole": "top-consumer",
+      "description": "The rest of the whale community: fin and humpback whales (the source's other-baleen-whale compartment) plus white-beaked dolphins, harbour porpoises and killer whales (its toothed-whale compartment). Functional group pooling these two compartments - both small, poorly quantified stocks the source measured separately - to fit the 25-node ceiling; herring dominates their pooled diet (40%).",
+      "layout": {
+        "x": 46,
+        "y": 87
+      }
+    },
+    {
+      "id": "seals",
+      "displayName": "Seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.7,
+      "functionalRole": "top-consumer",
+      "description": "Seals - overwhelmingly the harp seal (99% of the group's biomass), with ringed, bearded, harbour and grey seals and walrus in the background. Functional group aggregating the source's single seal compartment, whose diet switch is the model's title story: capelin fell from 33% of the 1990 (high-capelin) input diet to 1% in 1995, replaced by herring, polar cod and demersal fishes (report Table 8).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harp_seal"
+      },
+      "layout": {
+        "x": 20,
+        "y": 86
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.7,
+      "functionalRole": "top-consumer",
+      "description": "Seabirds - Brunnich's guillemot (half of total bird consumption), fulmars, kittiwakes and little auks. Functional group aggregating the source's single birds compartment; they eat mostly pelagic planktivorous fish (47%), with flatfish, juvenile cod and herring making up the rest.",
+      "layout": {
+        "x": 62,
+        "y": 88
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.7,
+      "functionalRole": "top-consumer",
+      "description": "Sharks: Greenland shark, porbeagle and spiny dogfish. Functional group aggregating the source's single shark compartment (biomass estimated inside Ecopath; rates borrowed from the North Sea, as the report states); a top predator of fishes and seals, with a small cannibalism flow omitted as a self-loop.",
+      "layout": {
+        "x": 82,
+        "y": 90
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "benthic-piscivores",
+      "weight": 0.643
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "cod",
+      "weight": 0.33
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "demersal-fish",
+      "weight": 0.587
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "haddock",
+      "weight": 0.6
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "prawns-shrimps",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "sharks",
+      "weight": 0.197
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "cod",
+      "weight": 0.037
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "other-whales",
+      "weight": 0.129
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "saithe",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "seabirds",
+      "weight": 0.096
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "seals",
+      "weight": 0.025
+    },
+    {
+      "prey": "benthic-piscivores",
+      "predator": "sharks",
+      "weight": 0.107
+    },
+    {
+      "prey": "capelin",
+      "predator": "benthic-piscivores",
+      "weight": 0.015
+    },
+    {
+      "prey": "capelin",
+      "predator": "cod",
+      "weight": 0.137
+    },
+    {
+      "prey": "capelin",
+      "predator": "demersal-fish",
+      "weight": 0.025
+    },
+    {
+      "prey": "capelin",
+      "predator": "haddock",
+      "weight": 0.043
+    },
+    {
+      "prey": "capelin",
+      "predator": "herring",
+      "weight": 0.007
+    },
+    {
+      "prey": "capelin",
+      "predator": "mackerel",
+      "weight": 0.15
+    },
+    {
+      "prey": "capelin",
+      "predator": "minke-whale",
+      "weight": 0.04
+    },
+    {
+      "prey": "capelin",
+      "predator": "other-whales",
+      "weight": 0.049
+    },
+    {
+      "prey": "capelin",
+      "predator": "saithe",
+      "weight": 0.37
+    },
+    {
+      "prey": "capelin",
+      "predator": "salmon-seatrout",
+      "weight": 0.175
+    },
+    {
+      "prey": "capelin",
+      "predator": "seals",
+      "weight": 0.01
+    },
+    {
+      "prey": "capelin",
+      "predator": "sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "capelin",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "benthic-piscivores",
+      "weight": 0.106
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "capelin",
+      "weight": 0.405
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "cod",
+      "weight": 0.178
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "demersal-fish",
+      "weight": 0.312
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "haddock",
+      "weight": 0.24
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "herring",
+      "weight": 0.24
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.4
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "minke-whale",
+      "weight": 0.357
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "other-whales",
+      "weight": 0.193
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.388
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "polar-cod",
+      "weight": 0.889
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "prawns-shrimps",
+      "weight": 0.12
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "saithe",
+      "weight": 0.237
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "salmon-seatrout",
+      "weight": 0.55
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "seals",
+      "weight": 0.251
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "squid",
+      "weight": 0.53
+    },
+    {
+      "prey": "cod",
+      "predator": "benthic-piscivores",
+      "weight": 0.078
+    },
+    {
+      "prey": "cod",
+      "predator": "mackerel",
+      "weight": 0.05
+    },
+    {
+      "prey": "cod",
+      "predator": "minke-whale",
+      "weight": 0.1
+    },
+    {
+      "prey": "cod",
+      "predator": "other-whales",
+      "weight": 0.071
+    },
+    {
+      "prey": "cod",
+      "predator": "saithe",
+      "weight": 0.009
+    },
+    {
+      "prey": "cod",
+      "predator": "seabirds",
+      "weight": 0.083
+    },
+    {
+      "prey": "cod",
+      "predator": "seals",
+      "weight": 0.149
+    },
+    {
+      "prey": "cod",
+      "predator": "sharks",
+      "weight": 0.051
+    },
+    {
+      "prey": "cod",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "benthic-piscivores",
+      "weight": 0.055
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "cod",
+      "weight": 0.042
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "haddock",
+      "weight": 0.052
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "seabirds",
+      "weight": 0.165
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "seals",
+      "weight": 0.05
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrates",
+      "weight": 0.408
+    },
+    {
+      "prey": "detritus",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "micro-organisms",
+      "weight": 0.972
+    },
+    {
+      "prey": "detritus",
+      "predator": "prawns-shrimps",
+      "weight": 0.525
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.002
+    },
+    {
+      "prey": "haddock",
+      "predator": "cod",
+      "weight": 0.013
+    },
+    {
+      "prey": "haddock",
+      "predator": "mackerel",
+      "weight": 0.05
+    },
+    {
+      "prey": "haddock",
+      "predator": "minke-whale",
+      "weight": 0.05
+    },
+    {
+      "prey": "haddock",
+      "predator": "other-whales",
+      "weight": 0.035
+    },
+    {
+      "prey": "haddock",
+      "predator": "saithe",
+      "weight": 0.005
+    },
+    {
+      "prey": "haddock",
+      "predator": "seabirds",
+      "weight": 0.053
+    },
+    {
+      "prey": "haddock",
+      "predator": "seals",
+      "weight": 0.087
+    },
+    {
+      "prey": "haddock",
+      "predator": "sharks",
+      "weight": 0.065
+    },
+    {
+      "prey": "haddock",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.008
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "capelin",
+      "weight": 0.595
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.55
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "cod",
+      "weight": 0.009
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "herring",
+      "weight": 0.603
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.1
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.512
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "polar-cod",
+      "weight": 0.103
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "prawns-shrimps",
+      "weight": 0.24
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "squid",
+      "weight": 0.4
+    },
+    {
+      "prey": "herring",
+      "predator": "benthic-piscivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.022
+    },
+    {
+      "prey": "herring",
+      "predator": "haddock",
+      "weight": 0.002
+    },
+    {
+      "prey": "herring",
+      "predator": "mackerel",
+      "weight": 0.15
+    },
+    {
+      "prey": "herring",
+      "predator": "minke-whale",
+      "weight": 0.361
+    },
+    {
+      "prey": "herring",
+      "predator": "other-whales",
+      "weight": 0.4
+    },
+    {
+      "prey": "herring",
+      "predator": "saithe",
+      "weight": 0.148
+    },
+    {
+      "prey": "herring",
+      "predator": "salmon-seatrout",
+      "weight": 0.175
+    },
+    {
+      "prey": "herring",
+      "predator": "seabirds",
+      "weight": 0.07
+    },
+    {
+      "prey": "herring",
+      "predator": "seals",
+      "weight": 0.17
+    },
+    {
+      "prey": "herring",
+      "predator": "sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "herring",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "mackerel",
+      "predator": "saithe",
+      "weight": 0.05
+    },
+    {
+      "prey": "mackerel",
+      "predator": "seals",
+      "weight": 0.025
+    },
+    {
+      "prey": "mackerel",
+      "predator": "sharks",
+      "weight": 0.041
+    },
+    {
+      "prey": "micro-organisms",
+      "predator": "benthic-invertebrates",
+      "weight": 0.18
+    },
+    {
+      "prey": "micro-organisms",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "micro-organisms",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "micro-organisms",
+      "predator": "herring",
+      "weight": 0.075
+    },
+    {
+      "prey": "micro-organisms",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "cod",
+      "weight": 0.037
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "mackerel",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "minke-whale",
+      "weight": 0.072
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "other-whales",
+      "weight": 0.049
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "saithe",
+      "weight": 0.065
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "salmon-seatrout",
+      "weight": 0.1
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "seabirds",
+      "weight": 0.465
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "sharks",
+      "weight": 0.106
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.008
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.75
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "herring",
+      "weight": 0.075
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "micro-organisms",
+      "weight": 0.025
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "prawns-shrimps",
+      "weight": 0.085
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "benthic-piscivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "cod",
+      "weight": 0.054
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "saithe",
+      "weight": 0.05
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "seals",
+      "weight": 0.075
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "polar-cod",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "benthic-piscivores",
+      "weight": 0.031
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "cod",
+      "weight": 0.075
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "demersal-fish",
+      "weight": 0.075
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "haddock",
+      "weight": 0.056
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "polar-cod",
+      "weight": 0.008
+    },
+    {
+      "prey": "prawns-shrimps",
+      "predator": "saithe",
+      "weight": 0.002
+    },
+    {
+      "prey": "saithe",
+      "predator": "mackerel",
+      "weight": 0.04
+    },
+    {
+      "prey": "saithe",
+      "predator": "minke-whale",
+      "weight": 0.02
+    },
+    {
+      "prey": "saithe",
+      "predator": "other-whales",
+      "weight": 0.044
+    },
+    {
+      "prey": "saithe",
+      "predator": "seabirds",
+      "weight": 0.065
+    },
+    {
+      "prey": "saithe",
+      "predator": "seals",
+      "weight": 0.132
+    },
+    {
+      "prey": "saithe",
+      "predator": "sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "saithe",
+      "predator": "squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "salmon-seatrout",
+      "predator": "other-whales",
+      "weight": 0.03
+    },
+    {
+      "prey": "salmon-seatrout",
+      "predator": "seals",
+      "weight": 0.025
+    },
+    {
+      "prey": "seals",
+      "predator": "sharks",
+      "weight": 0.01
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "haddock",
+      "weight": 0.006
+    },
+    {
+      "prey": "sharks",
+      "predator": "benthic-piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "squid",
+      "predator": "benthic-piscivores",
+      "weight": 0.031
+    },
+    {
+      "prey": "squid",
+      "predator": "cod",
+      "weight": 0.058
+    },
+    {
+      "prey": "squid",
+      "predator": "other-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "squid",
+      "predator": "saithe",
+      "weight": 0.05
+    },
+    {
+      "prey": "squid",
+      "predator": "sharks",
+      "weight": 0.126
+    }
+  ]
+}

@@ -1,0 +1,678 @@
+{
+  "meta": {
+    "id": "mandinga-lagoon",
+    "name": "Mandinga Lagoon",
+    "location": "Mandinga Lagoon, Veracruz, Mexico",
+    "biome": "estuary",
+    "lat": 19.03,
+    "lng": -96.05,
+    "provenance": "empirical",
+    "tagline": "A pioneering 1982 lagoon model where detritus imports and gobies feed a mangrove nursery",
+    "citations": [
+      "De la Cruz-Agüero, G. (1993). A preliminary model of Mandinga Lagoon, Veracruz, Mexico. In Christensen, V. & Pauly, D. (eds), Trophic Models of Aquatic Ecosystems. ICLARM Conference Proceedings 26:193-196. https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf (group definitions and parameters in Table 1, p. 194; the 20-group predator-prey matrix in Table 2, p. 196)."
+    ],
+    "sourceUrl": "https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the preliminary Ecopath model of Mandinga Lagoon (De la Cruz-Agüero 1993, Tables 1-2), built from monthly sampling at 14 stations, September 1982 - August 1983. All 20 published functional groups are used raw, within this atlas's 25-node ceiling. Edge weights are the diet fractions printed in Table 2 ('Predator-prey matrix from Mandinga Lagoon'); every predator column sums to 1 as printed. Within-group fractions printed in the source matrix (microbenthos 0.10, jacks 0.01) are omitted as self-loops. SOURCE CAVEATS, carried verbatim into this exhibit's provenance: the model is 'very preliminary, and no catch data are included'; phytoplankton production was not measured directly but estimated to balance consumption by copepods (revised from 100 to ~590 g/m2/yr assuming half the zooplankton diet is phytoplankton); detritus is subsidised by an assumed 106 g/m2/yr imported from neighboring mangroves and rivers. Trophic levels and node biomass metrics are the model values of Table 1 (values in parentheses there were estimated by Ecopath); biomass is in g/m2. Reuse requires citing De la Cruz-Agüero (1993).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "snappers",
+      "displayName": "Snappers",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Snappers - the lagoon's top predators, eating herrings and gobies (30% each) with shrimps, crabs and microbenthos. Functional group: the source's 'Snappers' guild pooling the snapper species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 76,
+        "y": 83.8
+      }
+    },
+    {
+      "id": "jacks",
+      "displayName": "Jacks",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Jacks - fast predatory fishes eating ichthyoplankton (52%), shrimps (33%) and zooplankton. Functional group: the source's 'Jacks' guild pooling the jack species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.03
+      },
+      "layout": {
+        "x": 50,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "snooks",
+      "displayName": "Snooks",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Snooks - ambush predators of the mangrove edge, eating shrimps (27%), gobies (25%), crabs (18%) and herrings. Functional group: the source's 'Snooks' guild pooling the snook species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 22,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "needlefishes",
+      "displayName": "Needlefishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Needlefishes - slender surface hunters eating gobies (40%), mullets (30%), herrings and small crustaceans. Functional group: the source's 'Needlefishes' guild pooling the needlefish species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.03
+      },
+      "layout": {
+        "x": 82,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "drums-croakers",
+      "displayName": "Drums & croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Drums and croakers - bottom-feeding percoids eating shrimps (55%) and crabs (35%). Functional group: the source's 'Drums and croakers' guild pooling these families measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.03
+      },
+      "layout": {
+        "x": 64,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "herrings",
+      "displayName": "Herrings",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Herrings - the lagoon's most abundant fish (0.77 g/m2), filtering ichthyoplankton (60%) and zooplankton (40%). Functional group: the source's 'Herrings' guild pooling the herring species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.77
+      },
+      "layout": {
+        "x": 46,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "other-fishes",
+      "displayName": "Other fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "The residual fish guild - remaining species eating gobies (40%), detritus (30%), herrings and microbenthos. Functional group: the source's 'Other fishes' compartment pooling the remaining fish species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.47
+      },
+      "layout": {
+        "x": 28,
+        "y": 67.2
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Rays - bottom-dwelling cartilaginous fishes eating crabs and shrimps (30% each) with microbenthos and detritus. Functional group: the source's 'Rays' guild pooling the ray species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 10,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "flatfishes",
+      "displayName": "Flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfishes - camouflaged bottom predators eating microbenthos (30%), detritus (25%), crabs, shrimps and ichthyoplankton. Functional group: the source's 'Flatfishes' guild pooling the flatfish species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 88,
+        "y": 59.0
+      }
+    },
+    {
+      "id": "ichthyoplankton",
+      "displayName": "Ichthyoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish eggs and larvae drifting in the plankton - themselves eating zooplankton (85%) and phytoplankton, and a key food for jacks, herrings and gobies. Functional group: the source's 'Ichthyoplankton' compartment pooling the fish-egg and larval community. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 1.47
+      },
+      "layout": {
+        "x": 84,
+        "y": 56.2
+      }
+    },
+    {
+      "id": "sea-catfishes",
+      "displayName": "Sea catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea catfishes - whiskered bottom omnivores eating detritus (31%), microbenthos (25%), shrimps and zooplankton. Functional group: the source's 'Sea catfishes' guild pooling the sea-catfish species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 40,
+        "y": 56.2
+      }
+    },
+    {
+      "id": "mojarras",
+      "displayName": "Mojarras",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mojarras (silverbellies) - small schooling fishes eating microbenthos (43%), detritus (30%) and shrimps. Functional group: the source's 'Mojarras' guild pooling the mojarra species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.16
+      },
+      "layout": {
+        "x": 24,
+        "y": 56.2
+      }
+    },
+    {
+      "id": "gobies",
+      "displayName": "Gobies",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gobies - the most abundant fish group by far (4.14 g/m2), eating detritus (50%), ichthyoplankton (30%) and zooplankton; the web's central forage fish. Functional group: the source's 'Gobies' guild pooling the goby species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 4.14
+      },
+      "layout": {
+        "x": 8,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabs - scavenging decapods eating microbenthos and detritus (50% each). Functional group: the source's 'Crabs' guild pooling the crab species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 56,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps - small decapods eating microbenthos and detritus (50% each); a key link to the fish predators. Functional group: the source's 'Shrimps' guild pooling the shrimp species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.29
+      },
+      "layout": {
+        "x": 72,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "microbenthos",
+      "displayName": "Microbenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "The small bottom-dwelling invertebrate community processing detritus (90%); the main forage base for crabs, shrimps, mojarras and flatfishes. Functional group: the source's 'Microbenthos' compartment pooling the small benthic invertebrates. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 2.57
+      },
+      "layout": {
+        "x": 50,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "mullets",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Mullets (Mugil sp.) - detritus-grazing fishes (90% detritus) with microbenthos. Functional group: the source's 'Mullets' compartment pooling the Mugil species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.11
+      },
+      "layout": {
+        "x": 32,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animal plankton feeding half on phytoplankton and half on detritus - the assumption that balanced the model's primary production. Functional group: the source's 'Zooplankton' compartment. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 9.07
+      },
+      "layout": {
+        "x": 14,
+        "y": 31.5
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae; their production was estimated by the source (~590 g/m2/yr, assuming half the zooplankton diet) to balance the web. Functional group: the source's 'Phytoplankton' compartment aggregating the algal community. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 3.76
+      },
+      "layout": {
+        "x": 30,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter - by far the largest stock (315 g/m2), subsidised by ~106 g/m2/yr imported from neighboring mangroves and rivers. Functional group: the source's 'Detritus' compartment. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 315.0
+      },
+      "layout": {
+        "x": 68,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "microbenthos",
+      "predator": "snappers",
+      "weight": 0.1
+    },
+    {
+      "prey": "crabs",
+      "predator": "snappers",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "snappers",
+      "weight": 0.2
+    },
+    {
+      "prey": "herrings",
+      "predator": "snappers",
+      "weight": 0.3
+    },
+    {
+      "prey": "gobies",
+      "predator": "snappers",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jacks",
+      "weight": 0.07
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "jacks",
+      "weight": 0.52
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "jacks",
+      "weight": 0.03
+    },
+    {
+      "prey": "crabs",
+      "predator": "jacks",
+      "weight": 0.02
+    },
+    {
+      "prey": "shrimps",
+      "predator": "jacks",
+      "weight": 0.33
+    },
+    {
+      "prey": "sea-catfishes",
+      "predator": "jacks",
+      "weight": 0.02
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "snooks",
+      "weight": 0.05
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "snooks",
+      "weight": 0.1
+    },
+    {
+      "prey": "crabs",
+      "predator": "snooks",
+      "weight": 0.18
+    },
+    {
+      "prey": "shrimps",
+      "predator": "snooks",
+      "weight": 0.27
+    },
+    {
+      "prey": "herrings",
+      "predator": "snooks",
+      "weight": 0.15
+    },
+    {
+      "prey": "gobies",
+      "predator": "snooks",
+      "weight": 0.25
+    },
+    {
+      "prey": "crabs",
+      "predator": "needlefishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "needlefishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "mullets",
+      "predator": "needlefishes",
+      "weight": 0.3
+    },
+    {
+      "prey": "mojarras",
+      "predator": "needlefishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "herrings",
+      "predator": "needlefishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "gobies",
+      "predator": "needlefishes",
+      "weight": 0.4
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "needlefishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "drums-croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "crabs",
+      "predator": "drums-croakers",
+      "weight": 0.35
+    },
+    {
+      "prey": "shrimps",
+      "predator": "drums-croakers",
+      "weight": 0.55
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "herrings",
+      "weight": 0.4
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "herrings",
+      "weight": 0.6
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "other-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "herrings",
+      "predator": "other-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "gobies",
+      "predator": "other-fishes",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-fishes",
+      "weight": 0.3
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "rays",
+      "weight": 0.2
+    },
+    {
+      "prey": "crabs",
+      "predator": "rays",
+      "weight": 0.3
+    },
+    {
+      "prey": "shrimps",
+      "predator": "rays",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "rays",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flatfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "flatfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "flatfishes",
+      "weight": 0.3
+    },
+    {
+      "prey": "crabs",
+      "predator": "flatfishes",
+      "weight": 0.15
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfishes",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "flatfishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ichthyoplankton",
+      "weight": 0.85
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ichthyoplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "ichthyoplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-catfishes",
+      "weight": 0.13
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "sea-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "sea-catfishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "crabs",
+      "predator": "sea-catfishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sea-catfishes",
+      "weight": 0.19
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-catfishes",
+      "weight": 0.31
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mojarras",
+      "weight": 0.04
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "mojarras",
+      "weight": 0.03
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "mojarras",
+      "weight": 0.43
+    },
+    {
+      "prey": "crabs",
+      "predator": "mojarras",
+      "weight": 0.08
+    },
+    {
+      "prey": "shrimps",
+      "predator": "mojarras",
+      "weight": 0.12
+    },
+    {
+      "prey": "detritus",
+      "predator": "mojarras",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gobies",
+      "weight": 0.1
+    },
+    {
+      "prey": "ichthyoplankton",
+      "predator": "gobies",
+      "weight": 0.3
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "gobies",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "gobies",
+      "weight": 0.5
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "crabs",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.5
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "shrimps",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "microbenthos",
+      "weight": 0.9
+    },
+    {
+      "prey": "microbenthos",
+      "predator": "mullets",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullets",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.5
+    }
+  ]
+}

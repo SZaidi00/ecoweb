@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "id": "osa-wet-toad-carrion",
+    "name": "Osa Toad Carrion",
+    "location": "Wet lowland forest, 5 km W of Rincón de Osa, Puntarenas, Costa Rica",
+    "biome": "terrestrial-forest",
+    "lat": 8.534018,
+    "lng": -83.508334,
+    "provenance": "empirical",
+    "tagline": "Ants and maggots strip a cane toad to skin and bone in five days in Costa Rica's wet forest",
+    "citations": [
+      "Cornaby, B.W. 1974. Carrion Reduction by Animals in Contrasting Tropical Habitats. Biotropica 6(1): 51-63. https://doi.org/10.2307/2989697. Open-access scan (CC BY, uploaded by Plazi for TaxoDros): https://doi.org/10.5281/zenodo.10740541",
+      "Machine-readable mirror used to cross-check node and link counts: Mangal network 1461 (dataset cornaby_1974), https://mangal.io/api/v2/network/1461."
+    ],
+    "sourceUrl": "https://doi.org/10.5281/zenodo.10740541",
+    "licenseNote": "Empirical web transcribed from Figure 1 (lower panel, 'Toad carrion: tropical wet forest') of Cornaby (1974), with species resolution taken from the paper's appendix (voucher records for the Osa toad carcasses) and named interactions from its text. Every edge is qualitative: the figure's heavy lines and '100's'/'1000's' labels count feeding observations, not diet shares or energy flows, so no weights are assigned. Dashed links in the source figure (histerids, orthopterans, non-ant hymenopterans, acarines) mark feeding transferred from another carcass in the same study - the species was present on the Osa toad but not seen to feed there - and are kept here as qualitative edges with that caveat in each description. The Mangal mirror of this web (network 1461: 46 nodes, 127 links) was used as a cross-check only; it omits taxa the source's figure and appendix document (histerids, araneids, diplopods, Monacis bispinosus, Camponotus sericeiventris), expands the figure's group-level predator links into per-species pairs the paper never measured, and carries taxon-mapping errors ('G. sp.' mapped to the fish genus Gymnogeophagus, Eurysternus plebejus to Euscelis, 'saurians' to the plant Eritrichium akkolium) - all rejected during reconciliation. The scan is CC BY 4.0 (Plazi/TaxoDros via Zenodo). Reuse requires citing Cornaby (1974).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "toad-carrion",
+      "displayName": "Cane toad carrion",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The carcasses of two cane toads (Bufo marinus, 71 g and 222 g) pithed and placed on the wet-forest floor in March 1968, inside wire cages that excluded vertebrate scavengers. Functional group pooling the carcass resource as the source measured it: at this wet site the toads were completely stripped of flesh within five days - bloating and partial burial by ants and scarabids in the first two days, then breakdown by the remaining arthropod reducers - far faster than the same bait at the dry-forest site, where it simply shrivelled.",
+      "layout": {
+        "x": 50,
+        "y": 8
+      }
+    },
+    {
+      "id": "dipteran-eggs",
+      "displayName": "Fly eggs",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Eggs of the carrion flies, laid on the carcass - the source figure's 'eggs' stage. Life-stage group of the eggs of the Osa-toad flies (the appendix confirms the parent adults: Hemilucilia flavifacies, Cyrtoneurina conspersa and C. gemina, Graphomyia sp., two Fannia species and ten other flies), pooled because the source treats the egg stage collectively. A food resource in its own right: rove beetles were observed eating the eggs.",
+      "layout": {
+        "x": 6,
+        "y": 33
+      }
+    },
+    {
+      "id": "dipteran-larvae",
+      "displayName": "Maggots",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Dipteran larvae - the maggot mass that, with the ants, did most of the reduction work: the source's figure marks this pathway with its heaviest line ('1000's' of feeding observations), and the text describes maggots eating holes through the body wall and undulating en masse under the skin. Life-stage group of the Osa-toad carrion-fly larvae, pooled because the source's figure draws all dipteran larvae as one box and does not resolve their feeding per species. Preyed on by rove beetles.",
+      "layout": {
+        "x": 16,
+        "y": 30
+      }
+    },
+    {
+      "id": "adult-dipterans",
+      "displayName": "Adult carrion flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Adult flies of nine families confirmed on the Osa toad carcasses - the calliphorid Hemilucilia flavifacies; the muscids Cyrtoneurina conspersa, C. gemina, Graphomyia sp. and Fannia spp. 1-2; the dolichopodid Chrysotus sp.; the micropezid Plocoscelus arthriticus; the neriid Glyphidops flavifrons; the otitid Euxesta near annonae; the phorids Megaselia spp. 1 and 7; the richardiid Epiplatea hondurana; and the sphaerocerids Leptocera spp. 2-3 and Sphaerocera spp. 1-2. Functional group pooling the source figure's 'DIPTERANS (adults)' box (hundreds of feeding observations on the carcass), because the source documents their feeding collectively. Hunted by saurians and spiders.",
+      "layout": {
+        "x": 27,
+        "y": 34
+      }
+    },
+    {
+      "id": "monacis-bispinosus",
+      "displayName": "Monacis bispinosus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The formicid ant Monacis bispinosus (Olivier) - named by the source, with the scarab Deltochilum lobipes, as being of major importance in the destruction of the Bufo marinus carrion at Osa. Vouchered from the Osa toad carcasses in the appendix.",
+      "layout": {
+        "x": 37,
+        "y": 29
+      }
+    },
+    {
+      "id": "tropical-fire-ant",
+      "displayName": "Tropical fire ant",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Solenopsis geminata (F.), the tropical fire ant. The source watched this ant mound the toad carcass with soil particles, shielding much of the surface and apparently curtailing oviposition by the carrion flies - an ant-versus-fly contest played out on the carcass. Vouchered from the Osa toad.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Solenopsis_geminata"
+      },
+      "layout": {
+        "x": 45,
+        "y": 33
+      }
+    },
+    {
+      "id": "other-ants",
+      "displayName": "Other carrion ants",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The remaining ants vouchered from the Osa toad carcasses: Camponotus abdominalis, C. sericeiventris, Monomorium carbonarium ebeninum and Pachycondyla sp. Functional group pooling these four species because the source's figure draws all formicids as one box (its heaviest pathway, '1000's' of feeding observations on the carcass) and does not resolve their feeding per species.",
+      "layout": {
+        "x": 53,
+        "y": 29
+      }
+    },
+    {
+      "id": "deltochilum-lobipes",
+      "displayName": "Deltochilum lobipes",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The scarab beetle Deltochilum lobipes Bates - named by the source, with the ant Monacis bispinosus, as being of major importance in the destruction of the Bufo marinus carrion at Osa. Scarabids also partially buried the carcass in the first two days. Vouchered from the Osa toad.",
+      "layout": {
+        "x": 61,
+        "y": 34
+      }
+    },
+    {
+      "id": "other-scarabs",
+      "displayName": "Other scarab beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The remaining scarabaeids vouchered from the Osa toad carcasses: Anaides near plana, Coilodes castanea, Eurysternus caribaeus, E. claudicans, E. plebejus and Onthophagus praecellens. Functional group pooling these six species because the source's figure draws all scarabaeids as one box and does not resolve their feeding per species.",
+      "layout": {
+        "x": 69,
+        "y": 30
+      }
+    },
+    {
+      "id": "histerid-beetles",
+      "displayName": "Hister beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Hister beetles - two Euspilotus (Neosaprinus) species vouchered from the Osa toad carcasses. Functional group pooling them because the source's figure draws histerids as one box; its feeding link is dashed in the source, meaning the beetles were present on the toad but their feeding was transferred from observation at another carcass in the study.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Histeridae"
+      },
+      "layout": {
+        "x": 77,
+        "y": 33
+      }
+    },
+    {
+      "id": "orthopterans",
+      "displayName": "Orthopterans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Orthopterans - a Nemobius cricket nymph was vouchered from the Osa toad carcasses. Functional group pooling the source figure's 'ORTHOPTERANS' box; its feeding link is dashed in the source, i.e. transferred from observation at another carcass in the study.",
+      "layout": {
+        "x": 84,
+        "y": 29
+      }
+    },
+    {
+      "id": "non-ant-hymenopterans",
+      "displayName": "Non-ant hymenopterans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Hymenopterans other than ants (the source's 'HYMENOPTERANS (excluding formicids)') - the braconid Heterospilus sp. was vouchered from the Osa toad carcasses. Functional group pooling the source's box; its feeding link is dashed in the source, i.e. transferred from observation at another carcass in the study.",
+      "layout": {
+        "x": 90,
+        "y": 34
+      }
+    },
+    {
+      "id": "millipedes",
+      "displayName": "Millipedes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Millipedes (diplopods). Functional group pooling the source figure's 'DIPLOPODS' box, which draws a solid feeding link on the Osa toad (at least one observed feeding event); the vouchered specimen in the appendix (Orthoporus sp.) came from the Osa lizard carrion.",
+      "layout": {
+        "x": 95,
+        "y": 30
+      }
+    },
+    {
+      "id": "acarines",
+      "displayName": "Acarines (mites)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mites (Acari, families indet.) vouchered from the Osa toad carcasses. Functional group pooling the source figure's 'ACARINES' box; its feeding link is dashed in the source, i.e. transferred from observation at another carcass in the study.",
+      "layout": {
+        "x": 99,
+        "y": 35
+      }
+    },
+    {
+      "id": "rove-beetles",
+      "displayName": "Rove beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Staphylinid rove beetles - four morphospecies (spp. 1, 6, 7 and 10) vouchered from the Osa toad carcasses, exactly the set the source's appendix lists for that carcass. Functional group pooling them because the source's figure draws staphylinids as one box; they were observed preying on fly eggs and larvae, and the text singles them out as important predators at this wet site.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Staphylinidae"
+      },
+      "layout": {
+        "x": 22,
+        "y": 70
+      }
+    },
+    {
+      "id": "saurians",
+      "displayName": "Saurians (lizards)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Unspecified lizards (saurians) that hunted the adult carrion flies at the carcass - one of the few predators able to pass the wire cages that excluded larger vertebrate scavengers. Functional group pooling the source figure's 'SAURIANS' box, which the study never resolved to species.",
+      "layout": {
+        "x": 58,
+        "y": 72
+      }
+    },
+    {
+      "id": "araneids",
+      "displayName": "Spiders (araneids)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Spiders (araneids) that preyed on the adult carrion flies at the carcass. Functional group pooling the source figure's 'ARANEIDS' box, which the study never resolved to species; the text lists araneids among the most important carrion-web predators.",
+      "layout": {
+        "x": 80,
+        "y": 69
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "toad-carrion",
+      "predator": "dipteran-eggs",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "dipteran-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "adult-dipterans",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "monacis-bispinosus",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "tropical-fire-ant",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "other-ants",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "deltochilum-lobipes",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "other-scarabs",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "histerid-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "orthopterans",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "non-ant-hymenopterans",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "millipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "toad-carrion",
+      "predator": "acarines",
+      "qualitative": true
+    },
+    {
+      "prey": "dipteran-larvae",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "dipteran-eggs",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "adult-dipterans",
+      "predator": "saurians",
+      "qualitative": true
+    },
+    {
+      "prey": "adult-dipterans",
+      "predator": "araneids",
+      "qualitative": true
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "meta": {
+    "id": "celestun-lagoon",
+    "name": "Celestún Lagoon",
+    "location": "Celestún Lagoon, Yucatán Peninsula, Mexico",
+    "biome": "estuary",
+    "lat": 20.85,
+    "lng": -90.35,
+    "provenance": "empirical",
+    "tagline": "Mangrove detritus powers a Yucatán nursery lagoon where 32 fish species form ten feeding guilds",
+    "citations": [
+      "Vega-Cendejas, M.E. (2003). Trophic dynamics of a mangrove ecosystem in Celestun Lagoon, Yucatan Peninsula, Mexico. In Zeller, D., Booth, S. & Pauly, D. (eds), From Mexico to Brazil: Central Atlantic Fisheries Catch Trends and Ecosystem Models. Fisheries Centre Research Reports 11(6):237-244. https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf (group definitions and parameters in Table 1, p. 240; the 19 x 16 proportional diet matrix in Table 2, p. 241).",
+      "Vega-Cendejas, M.E. & Arreguín-Sánchez, F. (2001). Energy fluxes in a mangrove ecosystem from a coastal lagoon in Yucatan Peninsula, Mexico. Ecological Modelling 137(2-3):119-133. https://doi.org/10.1016/S0304-3800(00)00421-X (peer-reviewed companion of the same 1992-94 model)."
+    ],
+    "sourceUrl": "https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Celestún Lagoon mangrove ecosystem (Vega-Cendejas 2003, Tables 1-2), built from bimonthly 1992-94 sampling and stomach-content analysis of 32 fish species. All 19 published functional groups are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names; the source's ten fish guilds (its Table 1 groups 1-8, 10 and 11, including the residual 'Other fish') keep their published diet-descriptive names. Edge weights are the diet fractions printed in Table 2; every predator column sums to 1 as printed except phytoplankton-feeding fishes (0.98), zooplankton (0.99), insects (0.99) and microcrustaceans (0.96) from the source's own rounding, and other fishes (1.015, which includes a 0.005 fraction on microcrustacean-zooplankton fishes). Within-guild cannibalism printed in the source matrix (piscivorous fishes 0.07, other fishes 0.17) is omitted as self-loops. Fisheries catches were not included in the source model (a fish biomass export of 0.26 t/km2/yr was assigned instead). Trophic levels and node biomass metrics are the balanced-model values of Table 1 (values in parentheses there were estimated by Ecopath); biomass is in t/km2. This 19-group 1992-94 model is kept distinct from the older 16-group Celestún model (Chávez et al. 1993, ICLARM Conf. Proc. 26:186-192); the two are never blended. Reuse requires citing Vega-Cendejas (2003).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "piscivorous-fishes",
+      "displayName": "Piscivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.553,
+      "functionalRole": "top-consumer",
+      "description": "The lagoon's top carnivores - predatory fishes that hunt the other fish guilds, especially microcrustacean-feeding fishes (16% of diet), other fishes (12%) and the micro-zoo-phyto guild (11%). Functional group: one of the source's ten fish guilds, built by clustering 32 fish species from stomach-content similarity (the community is dominated by anchovies and mojarras); species were not resolved further in the source. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.004
+      },
+      "layout": {
+        "x": 50,
+        "y": 71.7
+      }
+    },
+    {
+      "id": "zooplankton-feeding-fishes",
+      "displayName": "Zooplankton-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.085,
+      "functionalRole": "intermediate-consumer",
+      "description": "Planktivorous fishes that strain zooplankton (82% of diet) with a side of microcrustaceans and other fishes. Functional group: one of the source's ten fish guilds from stomach-content clustering of the 32 recorded fish species. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 84,
+        "y": 59.3
+      }
+    },
+    {
+      "id": "microcrust-feeding-fishes",
+      "displayName": "Microcrustacean-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.049,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that pick microcrustaceans (65% of diet) from the water column and bottom, with polychaetes, macrocrustaceans and other fishes making up most of the rest. Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.009
+      },
+      "layout": {
+        "x": 64,
+        "y": 58.3
+      }
+    },
+    {
+      "id": "other-fishes",
+      "displayName": "Other fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.033,
+      "functionalRole": "intermediate-consumer",
+      "description": "The catch-all fish guild - remaining species that do not fit the named feeding guilds, eating microcrustaceans (24%), zooplankton, phytoplankton and other fishes (17% cannibalism within the guild, omitted here as a self-loop). Functional group: the source's residual 'Other fish' compartment pooling the remaining fish species. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.012
+      },
+      "layout": {
+        "x": 46,
+        "y": 57.9
+      }
+    },
+    {
+      "id": "microcrust-mollusc-fishes",
+      "displayName": "Microcrustacean-mollusc fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.008,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-oriented fishes that crush molluscs (36% of diet) and take microcrustaceans (33%), with detritus and macrocrustaceans. Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.006
+      },
+      "layout": {
+        "x": 28,
+        "y": 57.2
+      }
+    },
+    {
+      "id": "microcrust-zoo-fishes",
+      "displayName": "Microcrustacean-zooplankton fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.998,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling fishes grazing microcrustaceans (63% of diet) and zooplankton (31%). Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 10,
+        "y": 56.9
+      }
+    },
+    {
+      "id": "micro-zoo-phyto-fishes",
+      "displayName": "Micro-zoo-phyto fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.883,
+      "functionalRole": "intermediate-consumer",
+      "description": "The source's 'Micro-zoo-phyto' guild - small omnivorous fishes eating microcrustaceans (54%), zooplankton (24%) and phytoplankton (16%). Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.007
+      },
+      "layout": {
+        "x": 90,
+        "y": 53.9
+      }
+    },
+    {
+      "id": "microcrust-phyto-fishes",
+      "displayName": "Microcrustacean-phytoplankton fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.818,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes eating microcrustaceans (68%) and phytoplankton (19%). Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.22
+      },
+      "layout": {
+        "x": 74,
+        "y": 52.2
+      }
+    },
+    {
+      "id": "macrocrustaceans",
+      "displayName": "Macrocrustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.601,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larger crustaceans - crabs, lobsters and big shrimps - scavenging and preying on molluscs (29%), microcrustaceans, detritus (42%), fish and phytoplankton. Functional group: the source's 'Macrocrustaceans' compartment pooling the larger crustaceans measured together. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.004
+      },
+      "layout": {
+        "x": 56,
+        "y": 46.4
+      }
+    },
+    {
+      "id": "omnivorous-fishes",
+      "displayName": "Omnivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.486,
+      "functionalRole": "primary-consumer",
+      "description": "The most abundant fish guild by biomass (0.47 t/km2) - omnivores browsing benthic producers (45%), microcrustaceans (37%) and zooplankton. Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.47
+      },
+      "layout": {
+        "x": 34,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "phytoplankton-feeding-fishes",
+      "displayName": "Phytoplankton-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.421,
+      "functionalRole": "primary-consumer",
+      "description": "Fishes grazing phytoplankton (56% of diet) with microcrustaceans and polychaetes. Functional group: one of the source's ten fish guilds from stomach-content clustering. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 12,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.222,
+      "functionalRole": "primary-consumer",
+      "description": "Snails, clams and other molluscs - filter-feeding and grazing on phytoplankton (32%), zooplankton, benthic producers and detritus. Functional group: the source's 'Molluscs' compartment pooling the mollusc fauna measured together. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.026
+      },
+      "layout": {
+        "x": 80,
+        "y": 36.4
+      }
+    },
+    {
+      "id": "microcrustaceans",
+      "displayName": "Microcrustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans - copepods, amphipods and their kin - grazing phytoplankton (28%) and processing detritus (68%); the pivotal middle of the web, eaten by nearly every fish guild. Functional group: the source's 'Microcrustaceans' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.009
+      },
+      "layout": {
+        "x": 62,
+        "y": 31.6
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animal plankton filtering phytoplankton (28%) and detritus (71%); the main link between the microbial base and the fish nursery. Functional group: the source's 'Zooplankton' compartment pooling the zooplankton community. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 44,
+        "y": 30.8
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Aquatic and mangrove-edge insects - larvae and adults - processing detritus (50%) and grazing benthic producers (34%) and phytoplankton. Functional group: the source's 'Insects' compartment pooling the insect fauna. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 26,
+        "y": 30.8
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bristle worms of the lagoon mud, working detritus (76%) and benthic producers into the food web. Functional group: the source's 'Polychaeta' compartment pooling the polychaete fauna. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 8,
+        "y": 30.5
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae - the lagoon's primary producers, measured by oxygen light/dark bottle incubations. Functional group: the source's 'Phytoplankton' compartment aggregating the algal community. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.007
+      },
+      "layout": {
+        "x": 20,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "benthic-producers",
+      "displayName": "Benthic producers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Mangrove-derived and benthic plant production - the vascular-plant and attached-algal base of the detrital pathway (the source's 'macrophytes'). Functional group: the source's 'Benthic producers' compartment aggregating benthic primary producers. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.153
+      },
+      "layout": {
+        "x": 55,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter - mangrove leaf litter, faeces and decaying biomass - by far the largest standing stock (2.4 t/km2); nearly every bottom guild routes through it. Functional group: the source's 'Detritus' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's Table 1 (value estimated by Ecopath).",
+      "metrics": {
+        "biomass": 2.4
+      },
+      "layout": {
+        "x": 85,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "other-fishes",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "insects",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.54
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "molluscs",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.16
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "micro-zoo-phyto-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.56
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "insects",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.68
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.19
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "microcrust-phyto-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.33
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.09
+    },
+    {
+      "prey": "molluscs",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.36
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "microcrust-mollusc-fishes",
+      "weight": 0.13
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.65
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "microcrust-feeding-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivorous-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "omnivorous-fishes",
+      "weight": 0.37
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "omnivorous-fishes",
+      "weight": 0.45
+    },
+    {
+      "prey": "micro-zoo-phyto-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "phytoplankton-feeding-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "microcrust-phyto-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "microcrust-mollusc-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "microcrust-feeding-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.16
+    },
+    {
+      "prey": "omnivorous-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.12
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "piscivorous-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "insects",
+      "predator": "piscivorous-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "piscivorous-fishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "piscivorous-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "piscivorous-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "microcrust-feeding-fishes",
+      "predator": "other-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "other-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-fishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "microcrust-zoo-fishes",
+      "predator": "other-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "insects",
+      "predator": "other-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "other-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "other-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "molluscs",
+      "predator": "other-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "other-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-fishes",
+      "weight": 0.13
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "other-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-fishes",
+      "weight": 0.06
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.28
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.71
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "zooplankton-feeding-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "zooplankton-feeding-fishes",
+      "weight": 0.82
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "zooplankton-feeding-fishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "microcrust-zoo-fishes",
+      "weight": 0.31
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "microcrust-zoo-fishes",
+      "weight": 0.63
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "microcrust-zoo-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "microcrust-zoo-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "insects",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "insects",
+      "weight": 0.34
+    },
+    {
+      "prey": "detritus",
+      "predator": "insects",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microcrustaceans",
+      "weight": 0.28
+    },
+    {
+      "prey": "detritus",
+      "predator": "microcrustaceans",
+      "weight": 0.68
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "macrocrustaceans",
+      "weight": 0.06
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "macrocrustaceans",
+      "weight": 0.12
+    },
+    {
+      "prey": "molluscs",
+      "predator": "macrocrustaceans",
+      "weight": 0.29
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrocrustaceans",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrocrustaceans",
+      "weight": 0.42
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "molluscs",
+      "weight": 0.22
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "molluscs",
+      "weight": 0.32
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "molluscs",
+      "weight": 0.23
+    },
+    {
+      "prey": "detritus",
+      "predator": "molluscs",
+      "weight": 0.23
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "polychaetes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "polychaetes",
+      "weight": 0.19
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes",
+      "weight": 0.76
+    }
+  ]
+}

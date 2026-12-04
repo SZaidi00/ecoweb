@@ -1,0 +1,1133 @@
+{
+  "meta": {
+    "id": "chantuto-panzacola",
+    "name": "Chantuto-Panzacola Lagoons",
+    "location": "Chantuto-Panzacola lagoon system, La Encrucijada Biosphere Reserve, Chiapas, Mexico",
+    "biome": "estuary",
+    "lat": 15.15,
+    "lng": -92.92,
+    "provenance": "empirical",
+    "tagline": "Crocodiles and tropical gars crown a mangrove-lagoon web run on detritus and shrimp",
+    "citations": [
+      "López-Vila, J.M., Schmitter-Soto, J.J., Velázquez-Velázquez, E., Barba-Macías, D. & Salgado-Ugarte, I.H. (2019). Trophic model of the coastal lagoon system Chantuto-Panzacola, Southern Mexican Pacific. Hydrobiologia 827:225-246. https://doi.org/10.1007/s10750-018-3770-1 (group key in Table 1, input data in Table 3, the 34-group predator-prey matrix in Table 4, biological parameters in Table 5; read openly inside UNAM thesis 0796292, https://tesiunamdocumentos.dgb.unam.mx/ptd2019/octubre/0796292/0796292.pdf)."
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s10750-018-3770-1",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Chantuto-Panzacola coastal lagoon system (López-Vila et al. 2019), built from local stomach-content analysis of the 39 most abundant fish species, field biomass and literature. Curation and pooling: the 34 published functional groups were pooled to 25 nodes, keeping crocodilians, the tropical gar Atractosteus tropicus, snooks, Litopenaeus, Macrobrachium, plankton and detritus separate as prescribed; pools draw only on the source's own fish/zoobenthos guilds - the two ariid compartments (S. guatemalensis + Ariid catfishes), the eleotrid compartments (D. latifrons + Eleotrids, all Eleotridae), jacks + 'carnivore fishes' (both piscivorous), anchovies + 'planktivore fishes' (both zooplanktivorous), sciaenids + flatfishes (both benthic feeders), gobiids + gerreids (both small benthic feeders), poeciliids + cichlids (both small detritus/insect feeders), Callinectes + grapsids (both crabs), and polychaetes + infauna (both small sediment detritivores). Each pooling is also stated in the node's description. Edge weights derive from the published Table 4 matrix after pooling: for prey pools the weight is the sum of the source fractions of all prey in the pool; for predator pools the component groups' fractions are averaged (Ecopath-style aggregation, so a pooled predator's weights still sum to approximately 1); rounded to 3 decimals. Source predator columns sum to 1 as printed except crocodilians (0.955), gerreids (1.030), pleuronectiforms (0.952) and snappers (1.032), from the source's own rounding. Within-pool and within-group predation printed in the source matrix (crocodilians 0.001; Macrobrachium 0.030; Callinectes 0.203; insects 0.009; polychaetes 0.010 + 0.044 on infauna; infauna 0.097 + 0.100 on polychaetes; zooplankton 0.160; gerreids 0.060 on gobiids; cichlids 0.120 on poeciliids) is omitted as self-loops. Trophic levels are the source's Table 5 values for one-to-one nodes and the biomass-weighted mean of the source values for pooled nodes; node biomass metrics are the source's Table 3 values in g/m2 (summed for pools). The source model has a pedigree index of 0.63. Reuse requires citing López-Vila et al. (2019).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "water-birds",
+      "displayName": "Water birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.989,
+      "functionalRole": "top-consumer",
+      "description": "The lagoon's waterbirds - grebes, pelicans, herons, storks, ducks, raptors, rails and shorebirds - taking planktivore fishes (30%), the fat sleeper D. latifrons (15%), snappers, jacks and bivalves. Functional group: the source's single 'Water birds' compartment pooling the Podicipediformes, Pelecaniformes, Ciconiiformes, Anseriformes, Falconiformes, Gruiformes and Charadriiformes measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.042
+      },
+      "layout": {
+        "x": 76,
+        "y": 78.7
+      }
+    },
+    {
+      "id": "crocodilians",
+      "displayName": "Crocodilians",
+      "kind": "functional-group",
+      "trophicLevel": 4.08,
+      "functionalRole": "top-consumer",
+      "description": "The American crocodile (Crocodylus acutus) and spectacled caiman (Caiman crocodilus) - the web's apex predators (TL 4.08), eating omnivore fishes (20%), mojarras (16%), planktivore fishes and poeciliids. Functional group: the source's 'Crocodilians' compartment pooling the two crocodilian species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.266
+      },
+      "layout": {
+        "x": 50,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "snooks",
+      "displayName": "Snooks",
+      "kind": "functional-group",
+      "trophicLevel": 3.816,
+      "functionalRole": "top-consumer",
+      "description": "Snooks (Centropomus medius, C. nigrescens, C. robalito, C. viridis) - prized ambush predators eating Litopenaeus shrimp (47%), anchovies (28%) and mojarras. Functional group: the source's 'Snooks' compartment pooling the four snook species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.572
+      },
+      "layout": {
+        "x": 55,
+        "y": 74.4
+      }
+    },
+    {
+      "id": "piscivorous-fishes",
+      "displayName": "Piscivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.447,
+      "functionalRole": "top-consumer",
+      "description": "Piscivorous fishes - jacks (Caranx, Oligoplites, Selene) pooled with the source's 'carnivore fishes' (Elops affinis, Roeboides bouchellei, Synodus scituliceps). Functional group: pooled because both source guilds prey on fish - anchovies (10%/46%), mojarras (34%) and shrimp - in the source matrix. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 0.584
+      },
+      "layout": {
+        "x": 30,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "snappers",
+      "displayName": "Snappers",
+      "kind": "functional-group",
+      "trophicLevel": 3.839,
+      "functionalRole": "top-consumer",
+      "description": "Snappers (Lutjanus argentiventris, L. colorado) - eating mojarras (26%), other shrimps (24%), Litopenaeus and the ariid catfishes. Functional group: the source's 'Snappers' compartment pooling the two snapper species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.418
+      },
+      "layout": {
+        "x": 92,
+        "y": 75.0
+      }
+    },
+    {
+      "id": "a-tropicus",
+      "displayName": "Tropical gar",
+      "kind": "functional-group",
+      "trophicLevel": 3.796,
+      "functionalRole": "top-consumer",
+      "description": "The tropical gar Atractosteus tropicus - a living-fossil predator whose diet is 63% fat sleeper (Dormitator latifrons), the tightest predator-prey link in the web. Functional group: the source's single-species 'A. tropicus' compartment. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.025
+      },
+      "layout": {
+        "x": 80,
+        "y": 73.9
+      }
+    },
+    {
+      "id": "s-annulatus",
+      "displayName": "Bullseye puffer",
+      "kind": "functional-group",
+      "trophicLevel": 3.716,
+      "functionalRole": "top-consumer",
+      "description": "The bullseye puffer Sphoeroides annulatus - crushing crabs (41%), infauna and bivalves. Functional group: the source's single-species 'S. annulatus' compartment. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.034
+      },
+      "layout": {
+        "x": 64,
+        "y": 71.9
+      }
+    },
+    {
+      "id": "ariid-catfishes",
+      "displayName": "Ariid catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.773,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ariid catfishes - the source's 'S. guatemalensis' (Sciades guatemalensis) pooled with its 'Ariid catfishes' (Cathorops liropus, C. steindachneri, Notarius kessleri). Functional group: pooled because all are ariid sea catfishes with nearly identical diets in the source matrix (anchovies, cichlids, shrimp, insects). Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 1.556
+      },
+      "layout": {
+        "x": 48,
+        "y": 73.3
+      }
+    },
+    {
+      "id": "benthic-feeding-fishes",
+      "displayName": "Benthic-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Benthic-feeding fishes - sciaenids (drums) pooled with flatfishes (Pleuronectiforms). Functional group: pooled because both source guilds feed on the bottom - infauna, polychaetes and shrimp - in the source matrix. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 0.824
+      },
+      "layout": {
+        "x": 30,
+        "y": 63.5
+      }
+    },
+    {
+      "id": "gobies-mojarras",
+      "displayName": "Gobies & mojarras",
+      "kind": "functional-group",
+      "trophicLevel": 2.835,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gobies and mojarras - small bottom-feeding fishes (gobiids pooled with gerreids). Functional group: pooled because both source guilds eat polychaetes, bivalves, infauna and detritus in the source matrix; gerreids' predation on gobiids (6%) is omitted as within-pool self-predation. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 1.3
+      },
+      "layout": {
+        "x": 12,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "omnivore-fishes",
+      "displayName": "Omnivore fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.86,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivore fishes (Anableps dowei, Astyanax aeneus, Kyphosus elegans, Polydactylus approximans, Rhamdia guatemalensis) - eating insects (35%), detritus (42%) and mojarras. Functional group: the source's 'Omnivore fishes' compartment pooling these five species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.198
+      },
+      "layout": {
+        "x": 76,
+        "y": 50.5
+      }
+    },
+    {
+      "id": "eleotrid-sleepers",
+      "displayName": "Eleotrid sleepers",
+      "kind": "functional-group",
+      "trophicLevel": 2.969,
+      "functionalRole": "intermediate-consumer",
+      "description": "Eleotrid sleepers - the fat sleeper Dormitator latifrons pooled with the eleotrids Eleotris picta and Gobiomorus maculatus. Functional group: pooled because all are eleotrid bottom-fishes eating zooplankton, insects and shrimp in the source matrix; the fat sleeper is the tropical gar's main prey. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 1.495
+      },
+      "layout": {
+        "x": 62,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "anchovies-planktivores",
+      "displayName": "Anchovies & planktivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.176,
+      "functionalRole": "intermediate-consumer",
+      "description": "Anchovies and planktivore fishes - the source's 'Anchovies' (Anchoa and Anchovia species) pooled with its 'Planktivore fishes' (Atherinella, Lile, Membras, Hippocampus, Hyporhamphus). Functional group: pooled because both source guilds filter zooplankton (77-82% of diet) in the source matrix; the web's key forage base. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 3.127
+      },
+      "layout": {
+        "x": 90,
+        "y": 58.4
+      }
+    },
+    {
+      "id": "small-omnivorous-fishes",
+      "displayName": "Small omnivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.408,
+      "functionalRole": "primary-consumer",
+      "description": "Small omnivorous fishes - poeciliids (mollies and mosquitofishes) pooled with cichlids. Functional group: pooled because both source guilds are small detritus-and-insect-feeding fishes in the source matrix (poeciliids 99% detritus; cichlids detritus, insects, polychaetes); cichlid predation on poeciliids (12%) is omitted as within-pool self-predation. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 0.881
+      },
+      "layout": {
+        "x": 90,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "mugilids",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.004,
+      "functionalRole": "primary-consumer",
+      "description": "Mullets (Mugil curema, M. cephalus, M. hospes) - the detritus specialists: 99.6% of their diet is detritus, the flow the source highlights as the web's most important. Functional group: the source's 'Mugilids' compartment pooling the three mullet species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 2.71
+      },
+      "layout": {
+        "x": 76,
+        "y": 29.1
+      }
+    },
+    {
+      "id": "litopenaeus",
+      "displayName": "White & blue shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.559,
+      "functionalRole": "primary-consumer",
+      "description": "Litopenaeus shrimps (L. stylirostris, L. vannamei, L. occidentalis) - the fishery's backbone (14.4 g/m2, the largest fish-eaten invertebrate stock), processing detritus (52%) and eating polychaetes and zooplankton. Functional group: the source's 'Litopenaeus' compartment pooling the three species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 14.36
+      },
+      "layout": {
+        "x": 6,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "macrobrachium",
+      "displayName": "River prawns",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "River prawns (Macrobrachium americanum, M. tenellum, Palaemonetes ritteri) - eating detritus (62%), insects and polychaetes. Functional group: the source's 'Macrobrachium' compartment pooling the three palaemonid species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 1.115
+      },
+      "layout": {
+        "x": 20,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "other-shrimps",
+      "displayName": "Other shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.798,
+      "functionalRole": "primary-consumer",
+      "description": "Other shrimps (Alpheus, Farfantepenaeus brevirostris, Hyppolyte, Sergestes, Sicyonia) - processing infauna (50%), phytoplankton (30%) and detritus. Functional group: the source's 'Other shrimps' compartment pooling these species measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 2.121
+      },
+      "layout": {
+        "x": 34,
+        "y": 49.0
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.241,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabs - the swimming crabs Callinectes arcuatus and C. toxotes pooled with the mangrove grapsids (Clibanarius, Sesarma, Uca). Functional group: pooled because both source guilds are crabs eating bivalves, detritus and infauna in the source matrix; within-guild cannibalism (Callinectes 20%) is omitted as a self-loop. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 2.479
+      },
+      "layout": {
+        "x": 48,
+        "y": 60.0
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.345,
+      "functionalRole": "primary-consumer",
+      "description": "Insects - ants, odonates and unidentified larvae falling or living at the lagoon edge, processing detritus (60%) and zooplankton; a terrestrial subsidy into the web. Functional group: the source's 'Insects' compartment pooling Formicidae, Odonata and larvae measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 0.583
+      },
+      "layout": {
+        "x": 60,
+        "y": 37.6
+      }
+    },
+    {
+      "id": "benthic-worms",
+      "displayName": "Benthic worms & infauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.179,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic worms and infauna - polychaetes and sipunculids pooled with the small meiobenthos (tanaids, isopods, ostracods, cumaceans, amphipods). Functional group: pooled because both source guilds are small sediment-dwelling detritivores (63-95% detritus) in the source matrix; within-pool cross-feeding is omitted as self-predation. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3 (sum of pooled groups).",
+      "metrics": {
+        "biomass": 15.318
+      },
+      "layout": {
+        "x": 44,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.253,
+      "functionalRole": "primary-consumer",
+      "description": "Bivalves - filter-feeding clams and mussels straining phytoplankton (59%) and zooplankton. Functional group: the source's 'Bivalves' compartment pooling the bivalve fauna measured together. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 16.83
+      },
+      "layout": {
+        "x": 26,
+        "y": 35.3
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - copepods, cladocerans and larvae grazing phytoplankton (62%) and detritus; within-group grazing (16%) is omitted as a self-loop. Functional group: the source's 'Zooplankton' compartment pooling the planktonic animal community. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 13.5
+      },
+      "layout": {
+        "x": 8,
+        "y": 33.8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - diatoms, dinoflagellates and other algae (45 g/m2), the standing crop at the base of the grazing chain. Functional group: the source's 'Phytoplankton' compartment aggregating the algal community. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 44.97
+      },
+      "layout": {
+        "x": 20,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - organic matter from mangroves, seagrass and decay (2,211 g/m2, 94.6% of system biomass) - the engine of the web: the source highlights the detritus-to-mullet, poeciliid and polychaete flows as its most important. Functional group: the source's 'Detritus' compartment. Reported biomass (metrics.biomass) is in g/m2 from the source's Table 3.",
+      "metrics": {
+        "biomass": 2211.0
+      },
+      "layout": {
+        "x": 72,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "a-tropicus",
+      "predator": "water-birds",
+      "weight": 0.008
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "water-birds",
+      "weight": 0.296
+    },
+    {
+      "prey": "benthic-feeding-fishes",
+      "predator": "water-birds",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "water-birds",
+      "weight": 0.082
+    },
+    {
+      "prey": "bivalves",
+      "predator": "water-birds",
+      "weight": 0.06
+    },
+    {
+      "prey": "crocodilians",
+      "predator": "water-birds",
+      "weight": 0.006
+    },
+    {
+      "prey": "eleotrid-sleepers",
+      "predator": "water-birds",
+      "weight": 0.154
+    },
+    {
+      "prey": "mugilids",
+      "predator": "water-birds",
+      "weight": 0.024
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "water-birds",
+      "weight": 0.14
+    },
+    {
+      "prey": "snappers",
+      "predator": "water-birds",
+      "weight": 0.099
+    },
+    {
+      "prey": "snooks",
+      "predator": "water-birds",
+      "weight": 0.117
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "crocodilians",
+      "weight": 0.128
+    },
+    {
+      "prey": "ariid-catfishes",
+      "predator": "crocodilians",
+      "weight": 0.121
+    },
+    {
+      "prey": "bivalves",
+      "predator": "crocodilians",
+      "weight": 0.004
+    },
+    {
+      "prey": "crabs",
+      "predator": "crocodilians",
+      "weight": 0.007
+    },
+    {
+      "prey": "eleotrid-sleepers",
+      "predator": "crocodilians",
+      "weight": 0.042
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "crocodilians",
+      "weight": 0.164
+    },
+    {
+      "prey": "insects",
+      "predator": "crocodilians",
+      "weight": 0.036
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "crocodilians",
+      "weight": 0.003
+    },
+    {
+      "prey": "omnivore-fishes",
+      "predator": "crocodilians",
+      "weight": 0.197
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "crocodilians",
+      "weight": 0.05
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "crocodilians",
+      "weight": 0.074
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "crocodilians",
+      "weight": 0.128
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "snooks",
+      "weight": 0.287
+    },
+    {
+      "prey": "ariid-catfishes",
+      "predator": "snooks",
+      "weight": 0.025
+    },
+    {
+      "prey": "crabs",
+      "predator": "snooks",
+      "weight": 0.028
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "snooks",
+      "weight": 0.048
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "snooks",
+      "weight": 0.47
+    },
+    {
+      "prey": "mugilids",
+      "predator": "snooks",
+      "weight": 0.081
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "snooks",
+      "weight": 0.061
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "piscivorous-fishes",
+      "weight": 0.286
+    },
+    {
+      "prey": "benthic-feeding-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "piscivorous-fishes",
+      "weight": 0.029
+    },
+    {
+      "prey": "bivalves",
+      "predator": "piscivorous-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "crabs",
+      "predator": "piscivorous-fishes",
+      "weight": 0.017
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "piscivorous-fishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "insects",
+      "predator": "piscivorous-fishes",
+      "weight": 0.032
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "piscivorous-fishes",
+      "weight": 0.112
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "piscivorous-fishes",
+      "weight": 0.064
+    },
+    {
+      "prey": "mugilids",
+      "predator": "piscivorous-fishes",
+      "weight": 0.172
+    },
+    {
+      "prey": "omnivore-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.088
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "piscivorous-fishes",
+      "weight": 0.133
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "piscivorous-fishes",
+      "weight": 0.037
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "piscivorous-fishes",
+      "weight": 0.116
+    },
+    {
+      "prey": "ariid-catfishes",
+      "predator": "snappers",
+      "weight": 0.239
+    },
+    {
+      "prey": "crabs",
+      "predator": "snappers",
+      "weight": 0.141
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "snappers",
+      "weight": 0.113
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "snappers",
+      "weight": 0.033
+    },
+    {
+      "prey": "mugilids",
+      "predator": "snappers",
+      "weight": 0.264
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "snappers",
+      "weight": 0.238
+    },
+    {
+      "prey": "s-annulatus",
+      "predator": "snappers",
+      "weight": 0.004
+    },
+    {
+      "prey": "eleotrid-sleepers",
+      "predator": "a-tropicus",
+      "weight": 0.671
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "a-tropicus",
+      "weight": 0.061
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "a-tropicus",
+      "weight": 0.033
+    },
+    {
+      "prey": "omnivore-fishes",
+      "predator": "a-tropicus",
+      "weight": 0.03
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "a-tropicus",
+      "weight": 0.098
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "a-tropicus",
+      "weight": 0.105
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "s-annulatus",
+      "weight": 0.282
+    },
+    {
+      "prey": "bivalves",
+      "predator": "s-annulatus",
+      "weight": 0.201
+    },
+    {
+      "prey": "crabs",
+      "predator": "s-annulatus",
+      "weight": 0.517
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "ariid-catfishes",
+      "weight": 0.197
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "ariid-catfishes",
+      "weight": 0.025
+    },
+    {
+      "prey": "crabs",
+      "predator": "ariid-catfishes",
+      "weight": 0.072
+    },
+    {
+      "prey": "eleotrid-sleepers",
+      "predator": "ariid-catfishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "ariid-catfishes",
+      "weight": 0.064
+    },
+    {
+      "prey": "insects",
+      "predator": "ariid-catfishes",
+      "weight": 0.14
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "ariid-catfishes",
+      "weight": 0.163
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "ariid-catfishes",
+      "weight": 0.015
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "ariid-catfishes",
+      "weight": 0.087
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "ariid-catfishes",
+      "weight": 0.19
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ariid-catfishes",
+      "weight": 0.014
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.122
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.348
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.041
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.06
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.089
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.006
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.304
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-feeding-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-feeding-fishes",
+      "predator": "gobies-mojarras",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "gobies-mojarras",
+      "weight": 0.366
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gobies-mojarras",
+      "weight": 0.142
+    },
+    {
+      "prey": "detritus",
+      "predator": "gobies-mojarras",
+      "weight": 0.34
+    },
+    {
+      "prey": "eleotrid-sleepers",
+      "predator": "gobies-mojarras",
+      "weight": 0.015
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "gobies-mojarras",
+      "weight": 0.015
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gobies-mojarras",
+      "weight": 0.067
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "omnivore-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-feeding-fishes",
+      "predator": "omnivore-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "omnivore-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "crabs",
+      "predator": "omnivore-fishes",
+      "weight": 0.007
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivore-fishes",
+      "weight": 0.422
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "omnivore-fishes",
+      "weight": 0.063
+    },
+    {
+      "prey": "insects",
+      "predator": "omnivore-fishes",
+      "weight": 0.349
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "omnivore-fishes",
+      "weight": 0.043
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "omnivore-fishes",
+      "weight": 0.059
+    },
+    {
+      "prey": "anchovies-planktivores",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.038
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.008
+    },
+    {
+      "prey": "bivalves",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.048
+    },
+    {
+      "prey": "crabs",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.013
+    },
+    {
+      "prey": "detritus",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.193
+    },
+    {
+      "prey": "gobies-mojarras",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.113
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.117
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.002
+    },
+    {
+      "prey": "piscivorous-fishes",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.004
+    },
+    {
+      "prey": "small-omnivorous-fishes",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.024
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "eleotrid-sleepers",
+      "weight": 0.391
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "anchovies-planktivores",
+      "weight": 0.048
+    },
+    {
+      "prey": "crabs",
+      "predator": "anchovies-planktivores",
+      "weight": 0.005
+    },
+    {
+      "prey": "insects",
+      "predator": "anchovies-planktivores",
+      "weight": 0.026
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "anchovies-planktivores",
+      "weight": 0.062
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "anchovies-planktivores",
+      "weight": 0.062
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anchovies-planktivores",
+      "weight": 0.795
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "small-omnivorous-fishes",
+      "weight": 0.121
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-omnivorous-fishes",
+      "weight": 0.682
+    },
+    {
+      "prey": "insects",
+      "predator": "small-omnivorous-fishes",
+      "weight": 0.137
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "mugilids",
+      "weight": 0.004
+    },
+    {
+      "prey": "detritus",
+      "predator": "mugilids",
+      "weight": 0.996
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "litopenaeus",
+      "weight": 0.391
+    },
+    {
+      "prey": "detritus",
+      "predator": "litopenaeus",
+      "weight": 0.518
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "litopenaeus",
+      "weight": 0.091
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "macrobrachium",
+      "weight": 0.156
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrobrachium",
+      "weight": 0.622
+    },
+    {
+      "prey": "insects",
+      "predator": "macrobrachium",
+      "weight": 0.144
+    },
+    {
+      "prey": "other-shrimps",
+      "predator": "macrobrachium",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "macrobrachium",
+      "weight": 0.013
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "other-shrimps",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "crabs",
+      "weight": 0.091
+    },
+    {
+      "prey": "bivalves",
+      "predator": "crabs",
+      "weight": 0.319
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.396
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "crabs",
+      "weight": 0.047
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "crabs",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crabs",
+      "weight": 0.025
+    },
+    {
+      "prey": "detritus",
+      "predator": "insects",
+      "weight": 0.596
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "insects",
+      "weight": 0.115
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "insects",
+      "weight": 0.28
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-worms",
+      "weight": 0.787
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-worms",
+      "weight": 0.037
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-worms",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.197
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.591
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves",
+      "weight": 0.212
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.22
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.62
+    }
+  ]
+}

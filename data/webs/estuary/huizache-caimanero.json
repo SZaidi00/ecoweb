@@ -1,0 +1,1178 @@
+{
+  "meta": {
+    "id": "huizache-caimanero",
+    "name": "Huizache-Caimanero Lagoons",
+    "location": "Huizache-Caimanero lagoon complex, Sinaloa, Mexico",
+    "biome": "estuary",
+    "lat": 22.985,
+    "lng": -106.11,
+    "provenance": "empirical",
+    "tagline": "Detritus and shrimp drive Mexico's Pacific lagoon where the white-shrimp fishery rose and fell",
+    "citations": [
+      "Zetina-Rejón, M.J., Arreguín-Sánchez, F. & Chávez, E.A. (2003). Trophic structure and flows of energy in the Huizache-Caimanero lagoon complex on the Pacific coast of Mexico. Estuarine, Coastal and Shelf Science 57(5-6):803-815. https://doi.org/10.1016/S0272-7714(02)00410-9 (predator-prey dietary matrix: paper Table 3; obtained via the two agreeing machine-readable mirrors - Mangal network 86, https://mangal.io/api/v2/network/86, and Netzschleuder zetina_2003_20030101_86, https://networks.skewed.de/net/mangal - 26 nodes / 189 weighted links each, cross-checked identical)."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/S0272-7714(02)00410-9",
+    "licenseNote": "Structure and diet composition are from the Ecopath dietary matrix of the Huizache-Caimanero lagoon complex (Zetina-Rejón et al. 2003, model period 1984-86, pedigree 0.75 as reported), obtained as the machine-readable mirror of the paper's Table 3 via Mangal network 86 (dataset 22) and independently via the Netzschleuder Mangal mirror CSV - both 26 nodes / 189 weighted links, parsed and found identical. The paper itself is paywalled; the two agreeing mirrors are the reconciliation available without library access. Mangal flags the network all_interactions:false, i.e. it records only the positive dietary links of the source matrix, not confirmed absences - the matrix as published is complete for this exhibit's purpose. Every predator column in the mirror sums to exactly 1.000 as published. Curation: 26 nodes pooled to 25 - gobioids and mugilids merged into gobies-mullets because the two source guilds feed in the same way in the source matrix (detritus 32-41%, polychaetes, microcrustaceans, zooplankton; the highest pairwise diet overlap, 0.758, of any fish pair); no basal group or flagship was dropped. For the merged prey pool, weights are the sum of the source fractions; for the merged predator, the two guilds' fractions are averaged (Ecopath-style aggregation). Within-group fractions printed in the source matrix (ariids 0.025, pleuronectoids 0.041, Callinectes 0.026, microcrustaceans 0.097, zooplankton 0.162, polychaetes 0.010) are omitted as self-loops. Trophic levels are not given by the mirror and the paper is paywalled, so they were recomputed from the published diet matrix by solving the Ecopath trophic-level equations (TL_i = 1 + sum_j w_ji x TL_j, basal groups at TL 1), following the atlas's Tapajos precedent; the merged node's level is the mean of its two source levels. The mirrors carry no biomass values, so no biomass metrics are shown. Context from the source paper: about 90% of the shrimp catch was Litopenaeus vannamei, yields had declined, and roughly half of the flow from trophic level I came from detritus. Reuse requires citing Zetina-Rejón et al. (2003).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-03"
+  },
+  "nodes": [
+    {
+      "id": "elopids",
+      "displayName": "Tarpons",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "top-consumer",
+      "description": "Tarpons (Elops species) - the lagoon's apex fish, eating mullets (26%), microcrustaceans (24%), Litopenaeus shrimp (13%) and haemulids; nothing in the web eats them. Functional group: the source's 'Elopids' compartment pooling the tarpon species measured together.",
+      "layout": {
+        "x": 70,
+        "y": 65.0
+      }
+    },
+    {
+      "id": "lutjanids",
+      "displayName": "Snappers",
+      "kind": "functional-group",
+      "trophicLevel": 3.494,
+      "functionalRole": "top-consumer",
+      "description": "Snappers (Lutjanidae) - predators eating mullets, gerreids, clupeoids and shrimp. Functional group: the source's 'Lutjanids' compartment pooling the snapper species measured together.",
+      "layout": {
+        "x": 55,
+        "y": 63.9
+      }
+    },
+    {
+      "id": "centropomids",
+      "displayName": "Snooks",
+      "kind": "functional-group",
+      "trophicLevel": 3.376,
+      "functionalRole": "top-consumer",
+      "description": "Snooks (Centropomidae) - ambush predators of the mangrove edge, eating fish and crustaceans across 16 prey groups. Functional group: the source's 'Centropomids' compartment pooling the snook species measured together.",
+      "layout": {
+        "x": 30,
+        "y": 61.0
+      }
+    },
+    {
+      "id": "carangids",
+      "displayName": "Jacks",
+      "kind": "functional-group",
+      "trophicLevel": 3.486,
+      "functionalRole": "top-consumer",
+      "description": "Jacks (Carangidae) - fast schooling predators eating fish and shrimp. Functional group: the source's 'Carangids' compartment pooling the jack species measured together.",
+      "layout": {
+        "x": 74,
+        "y": 63.7
+      }
+    },
+    {
+      "id": "belonoids",
+      "displayName": "Needlefishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.912,
+      "functionalRole": "top-consumer",
+      "description": "Needlefishes (Belonidae) - slender surface hunters eating small fishes. Functional group: the source's 'Belonoids' compartment pooling the needlefish species measured together.",
+      "layout": {
+        "x": 58,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "sciaenids",
+      "displayName": "Drums & croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.559,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drums and croakers (Sciaenidae) - bottom-feeding percoids eating microcrustaceans (46%), clupeoids and mullets. Functional group: the source's 'Scianids' compartment pooling the sciaenid species measured together.",
+      "layout": {
+        "x": 10,
+        "y": 65.4
+      }
+    },
+    {
+      "id": "ariids",
+      "displayName": "Sea catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.358,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea catfishes (Ariidae) - whiskered bottom omnivores with the broadest diet in the web (19 prey groups), from microcrustaceans to fish. Functional group: the source's 'Ariids' compartment pooling the sea-catfish species measured together.",
+      "layout": {
+        "x": 26,
+        "y": 60.6
+      }
+    },
+    {
+      "id": "haemulids",
+      "displayName": "Grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Grunts (Haemulidae) - eating microcrustaceans (45%), zooplankton and palaemonid shrimp. Functional group: the source's 'Haemulids' compartment pooling the grunt species measured together.",
+      "layout": {
+        "x": 78,
+        "y": 57.3
+      }
+    },
+    {
+      "id": "pleuronectoids",
+      "displayName": "Flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.079,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfishes (Pleuronectiformes) - camouflaged bottom predators eating fish and crustaceans. Functional group: the source's 'Pleuronectoids' compartment pooling the flatfish species measured together.",
+      "layout": {
+        "x": 42,
+        "y": 53.9
+      }
+    },
+    {
+      "id": "callinectes",
+      "displayName": "Swimming crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.023,
+      "functionalRole": "intermediate-consumer",
+      "description": "Swimming crabs (Callinectes species) - eating fish, molluscs and crustaceans. Functional group: the source's 'Callinectes' compartment pooling the swimming-crab species measured together.",
+      "layout": {
+        "x": 91,
+        "y": 52.6
+      }
+    },
+    {
+      "id": "clupeoids",
+      "displayName": "Herrings & anchovies",
+      "kind": "functional-group",
+      "trophicLevel": 2.882,
+      "functionalRole": "intermediate-consumer",
+      "description": "Herrings and anchovies (Clupeidae) - filter-feeding zooplankton (49%) and microcrustaceans; a key forage fish. Functional group: the source's 'Clupeoids' compartment pooling the clupeoid species measured together.",
+      "layout": {
+        "x": 64,
+        "y": 49.2
+      }
+    },
+    {
+      "id": "gerreids",
+      "displayName": "Mojarras",
+      "kind": "functional-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mojarras (Gerreidae) - small schooling fishes eating macrophytes (23%), detritus (18%), zooplankton and bivalves. Functional group: the source's 'Gerreids' compartment pooling the mojarra species measured together.",
+      "layout": {
+        "x": 50,
+        "y": 45.3
+      }
+    },
+    {
+      "id": "poeciliids",
+      "displayName": "Mollies & mosquitofishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.688,
+      "functionalRole": "primary-consumer",
+      "description": "Mollies and mosquitofishes (Poeciliidae) - small livebearers eating macrophytes (43%), microcrustaceans and polychaetes. Functional group: the source's 'Poeciliids' compartment pooling the poeciliid species measured together.",
+      "layout": {
+        "x": 82,
+        "y": 44.5
+      }
+    },
+    {
+      "id": "chanids",
+      "displayName": "Milkfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.132,
+      "functionalRole": "primary-consumer",
+      "description": "Milkfish (Chanidae) - grazing phytoplankton (60%) and macrophytes. Functional group: the source's 'Chanids' compartment pooling the milkfish species measured together.",
+      "layout": {
+        "x": 93,
+        "y": 31.2
+      }
+    },
+    {
+      "id": "gobies-mullets",
+      "displayName": "Gobies & mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.634,
+      "functionalRole": "primary-consumer",
+      "description": "Gobies and mullets - small detritus-feeding lagoon fishes (Gobiidae pooled with Mugilidae). Functional group: pooled because the two source guilds feed in the same way in the source matrix - detritus (32-41%), polychaetes, microcrustaceans and zooplankton - the highest diet overlap of any fish pair in the matrix; the merge satisfies the atlas's 25-node ceiling without dropping a basal group.",
+      "layout": {
+        "x": 36,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "palaemonids",
+      "displayName": "Palaemonid shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.443,
+      "functionalRole": "primary-consumer",
+      "description": "Palaemonid shrimps - small prawns eating detritus, microcrustaceans and phytoplankton. Functional group: the source's 'Palaemonids' compartment pooling the palaemonid species measured together.",
+      "layout": {
+        "x": 8,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "litopenaeus",
+      "displayName": "White & blue shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.431,
+      "functionalRole": "primary-consumer",
+      "description": "Litopenaeus shrimps (L. vannamei and allies) - the fishery's backbone: about 90% of the shrimp catch was L. vannamei; they process detritus and graze microcrustaceans. Functional group: the source's 'Litopenaeus' compartment pooling the species measured together.",
+      "layout": {
+        "x": 22,
+        "y": 38.3
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.36,
+      "functionalRole": "primary-consumer",
+      "description": "Bivalves - filter-feeding clams and mussels straining phytoplankton and detritus. Functional group: the source's 'Bivalves' compartment pooling the bivalve fauna measured together.",
+      "layout": {
+        "x": 68,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "microcrustaceans",
+      "displayName": "Microcrustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.329,
+      "functionalRole": "primary-consumer",
+      "description": "Microcrustaceans - copepods, amphipods and their kin grazing phytoplankton and processing detritus; the pivotal forage base eaten by nearly every fish group. Functional group: the source's 'Microcrustaceans' compartment.",
+      "layout": {
+        "x": 22,
+        "y": 35.9
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.233,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - drifting animal plankton grazing phytoplankton and detritus. Functional group: the source's 'Zooplankton' compartment pooling the planktonic animal community.",
+      "layout": {
+        "x": 6,
+        "y": 33.6
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.069,
+      "functionalRole": "primary-consumer",
+      "description": "Polychaetes - bristle worms of the lagoon mud processing detritus. Functional group: the source's 'Polychaetes' compartment pooling the polychaete fauna measured together.",
+      "layout": {
+        "x": 38,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Gastropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Gastropods - snails grazing detritus and microalgae. Functional group: the source's 'Gastropods' compartment pooling the gastropod fauna measured together.",
+      "layout": {
+        "x": 54,
+        "y": 28.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - microscopic drifting algae, the open-water primary producers. Functional group: the source's 'Phytoplankton' compartment aggregating the algal community.",
+      "layout": {
+        "x": 15,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "macrophytes",
+      "displayName": "Macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Macrophytes - mangrove and other vascular-plant production feeding the detrital pathway. Functional group: the source's 'Macrophytes' compartment aggregating the larger plant producers.",
+      "layout": {
+        "x": 48,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - non-living organic matter; roughly half of the flow from trophic level I comes from detritus in this system. Functional group: the source's 'Detritus' compartment.",
+      "layout": {
+        "x": 80,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "belonoids",
+      "predator": "sciaenids",
+      "weight": 0.07
+    },
+    {
+      "prey": "callinectes",
+      "predator": "sciaenids",
+      "weight": 0.019
+    },
+    {
+      "prey": "carangids",
+      "predator": "sciaenids",
+      "weight": 0.005
+    },
+    {
+      "prey": "centropomids",
+      "predator": "sciaenids",
+      "weight": 0.06
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "sciaenids",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "sciaenids",
+      "weight": 0.012
+    },
+    {
+      "prey": "gastropods",
+      "predator": "sciaenids",
+      "weight": 0.005
+    },
+    {
+      "prey": "gerreids",
+      "predator": "sciaenids",
+      "weight": 0.051
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "sciaenids",
+      "weight": 0.063
+    },
+    {
+      "prey": "haemulids",
+      "predator": "sciaenids",
+      "weight": 0.025
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "sciaenids",
+      "weight": 0.035
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "sciaenids",
+      "weight": 0.461
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "sciaenids",
+      "weight": 0.033
+    },
+    {
+      "prey": "pleuronectoids",
+      "predator": "sciaenids",
+      "weight": 0.01
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "sciaenids",
+      "weight": 0.041
+    },
+    {
+      "prey": "belonoids",
+      "predator": "elopids",
+      "weight": 0.019
+    },
+    {
+      "prey": "detritus",
+      "predator": "elopids",
+      "weight": 0.014
+    },
+    {
+      "prey": "gastropods",
+      "predator": "elopids",
+      "weight": 0.043
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "elopids",
+      "weight": 0.325
+    },
+    {
+      "prey": "haemulids",
+      "predator": "elopids",
+      "weight": 0.108
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "elopids",
+      "weight": 0.134
+    },
+    {
+      "prey": "lutjanids",
+      "predator": "elopids",
+      "weight": 0.038
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "elopids",
+      "weight": 0.244
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "elopids",
+      "weight": 0.007
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "elopids",
+      "weight": 0.068
+    },
+    {
+      "prey": "bivalves",
+      "predator": "lutjanids",
+      "weight": 0.047
+    },
+    {
+      "prey": "callinectes",
+      "predator": "lutjanids",
+      "weight": 0.028
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "lutjanids",
+      "weight": 0.162
+    },
+    {
+      "prey": "detritus",
+      "predator": "lutjanids",
+      "weight": 0.079
+    },
+    {
+      "prey": "gastropods",
+      "predator": "lutjanids",
+      "weight": 0.023
+    },
+    {
+      "prey": "gerreids",
+      "predator": "lutjanids",
+      "weight": 0.085
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "lutjanids",
+      "weight": 0.298
+    },
+    {
+      "prey": "haemulids",
+      "predator": "lutjanids",
+      "weight": 0.041
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "lutjanids",
+      "weight": 0.094
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "lutjanids",
+      "weight": 0.094
+    },
+    {
+      "prey": "poeciliids",
+      "predator": "lutjanids",
+      "weight": 0.018
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "lutjanids",
+      "weight": 0.031
+    },
+    {
+      "prey": "belonoids",
+      "predator": "carangids",
+      "weight": 0.026
+    },
+    {
+      "prey": "bivalves",
+      "predator": "carangids",
+      "weight": 0.082
+    },
+    {
+      "prey": "callinectes",
+      "predator": "carangids",
+      "weight": 0.018
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "carangids",
+      "weight": 0.101
+    },
+    {
+      "prey": "detritus",
+      "predator": "carangids",
+      "weight": 0.039
+    },
+    {
+      "prey": "gerreids",
+      "predator": "carangids",
+      "weight": 0.231
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "carangids",
+      "weight": 0.126
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "carangids",
+      "weight": 0.103
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "carangids",
+      "weight": 0.011
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "carangids",
+      "weight": 0.263
+    },
+    {
+      "prey": "callinectes",
+      "predator": "centropomids",
+      "weight": 0.019
+    },
+    {
+      "prey": "carangids",
+      "predator": "centropomids",
+      "weight": 0.005
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "centropomids",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "centropomids",
+      "weight": 0.055
+    },
+    {
+      "prey": "gastropods",
+      "predator": "centropomids",
+      "weight": 0.025
+    },
+    {
+      "prey": "gerreids",
+      "predator": "centropomids",
+      "weight": 0.055
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "centropomids",
+      "weight": 0.104
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "centropomids",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "centropomids",
+      "weight": 0.01
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "centropomids",
+      "weight": 0.225
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "centropomids",
+      "weight": 0.022
+    },
+    {
+      "prey": "poeciliids",
+      "predator": "centropomids",
+      "weight": 0.002
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "centropomids",
+      "weight": 0.11
+    },
+    {
+      "prey": "sciaenids",
+      "predator": "centropomids",
+      "weight": 0.016
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "centropomids",
+      "weight": 0.042
+    },
+    {
+      "prey": "belonoids",
+      "predator": "ariids",
+      "weight": 0.044
+    },
+    {
+      "prey": "bivalves",
+      "predator": "ariids",
+      "weight": 0.047
+    },
+    {
+      "prey": "callinectes",
+      "predator": "ariids",
+      "weight": 0.074
+    },
+    {
+      "prey": "centropomids",
+      "predator": "ariids",
+      "weight": 0.012
+    },
+    {
+      "prey": "chanids",
+      "predator": "ariids",
+      "weight": 0.003
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "ariids",
+      "weight": 0.089
+    },
+    {
+      "prey": "detritus",
+      "predator": "ariids",
+      "weight": 0.042
+    },
+    {
+      "prey": "gastropods",
+      "predator": "ariids",
+      "weight": 0.041
+    },
+    {
+      "prey": "gerreids",
+      "predator": "ariids",
+      "weight": 0.029
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "ariids",
+      "weight": 0.008
+    },
+    {
+      "prey": "haemulids",
+      "predator": "ariids",
+      "weight": 0.002
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "ariids",
+      "weight": 0.075
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "ariids",
+      "weight": 0.064
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "ariids",
+      "weight": 0.386
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "ariids",
+      "weight": 0.011
+    },
+    {
+      "prey": "pleuronectoids",
+      "predator": "ariids",
+      "weight": 0.006
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "ariids",
+      "weight": 0.042
+    },
+    {
+      "prey": "bivalves",
+      "predator": "haemulids",
+      "weight": 0.044
+    },
+    {
+      "prey": "detritus",
+      "predator": "haemulids",
+      "weight": 0.02
+    },
+    {
+      "prey": "gastropods",
+      "predator": "haemulids",
+      "weight": 0.052
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "haemulids",
+      "weight": 0.095
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "haemulids",
+      "weight": 0.045
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "haemulids",
+      "weight": 0.454
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "haemulids",
+      "weight": 0.103
+    },
+    {
+      "prey": "poeciliids",
+      "predator": "haemulids",
+      "weight": 0.005
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "haemulids",
+      "weight": 0.074
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "haemulids",
+      "weight": 0.108
+    },
+    {
+      "prey": "bivalves",
+      "predator": "pleuronectoids",
+      "weight": 0.024
+    },
+    {
+      "prey": "detritus",
+      "predator": "pleuronectoids",
+      "weight": 0.169
+    },
+    {
+      "prey": "gastropods",
+      "predator": "pleuronectoids",
+      "weight": 0.047
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "pleuronectoids",
+      "weight": 0.02
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "pleuronectoids",
+      "weight": 0.514
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "pleuronectoids",
+      "weight": 0.185
+    },
+    {
+      "prey": "bivalves",
+      "predator": "callinectes",
+      "weight": 0.284
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "callinectes",
+      "weight": 0.025
+    },
+    {
+      "prey": "detritus",
+      "predator": "callinectes",
+      "weight": 0.197
+    },
+    {
+      "prey": "gastropods",
+      "predator": "callinectes",
+      "weight": 0.09
+    },
+    {
+      "prey": "gerreids",
+      "predator": "callinectes",
+      "weight": 0.003
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "callinectes",
+      "weight": 0.009
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "callinectes",
+      "weight": 0.016
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "callinectes",
+      "weight": 0.031
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "callinectes",
+      "weight": 0.231
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "callinectes",
+      "weight": 0.009
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "callinectes",
+      "weight": 0.079
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "belonoids",
+      "weight": 0.1
+    },
+    {
+      "prey": "gastropods",
+      "predator": "belonoids",
+      "weight": 0.154
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "belonoids",
+      "weight": 0.004
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "belonoids",
+      "weight": 0.007
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "belonoids",
+      "weight": 0.293
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "belonoids",
+      "weight": 0.12
+    },
+    {
+      "prey": "palaemonids",
+      "predator": "belonoids",
+      "weight": 0.006
+    },
+    {
+      "prey": "poeciliids",
+      "predator": "belonoids",
+      "weight": 0.002
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "belonoids",
+      "weight": 0.035
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "belonoids",
+      "weight": 0.279
+    },
+    {
+      "prey": "detritus",
+      "predator": "clupeoids",
+      "weight": 0.103
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "clupeoids",
+      "weight": 0.098
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "clupeoids",
+      "weight": 0.214
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "clupeoids",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "clupeoids",
+      "weight": 0.485
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gerreids",
+      "weight": 0.112
+    },
+    {
+      "prey": "detritus",
+      "predator": "gerreids",
+      "weight": 0.175
+    },
+    {
+      "prey": "gastropods",
+      "predator": "gerreids",
+      "weight": 0.107
+    },
+    {
+      "prey": "gobies-mullets",
+      "predator": "gerreids",
+      "weight": 0.006
+    },
+    {
+      "prey": "litopenaeus",
+      "predator": "gerreids",
+      "weight": 0.007
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "gerreids",
+      "weight": 0.227
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "gerreids",
+      "weight": 0.073
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "gerreids",
+      "weight": 0.105
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gerreids",
+      "weight": 0.188
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "poeciliids",
+      "weight": 0.427
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "poeciliids",
+      "weight": 0.291
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "poeciliids",
+      "weight": 0.282
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gobies-mullets",
+      "weight": 0.003
+    },
+    {
+      "prey": "detritus",
+      "predator": "gobies-mullets",
+      "weight": 0.366
+    },
+    {
+      "prey": "gastropods",
+      "predator": "gobies-mullets",
+      "weight": 0.082
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "gobies-mullets",
+      "weight": 0.097
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "gobies-mullets",
+      "weight": 0.199
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "gobies-mullets",
+      "weight": 0.174
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gobies-mullets",
+      "weight": 0.08
+    },
+    {
+      "prey": "detritus",
+      "predator": "palaemonids",
+      "weight": 0.499
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "palaemonids",
+      "weight": 0.105
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "palaemonids",
+      "weight": 0.008
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "palaemonids",
+      "weight": 0.283
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "palaemonids",
+      "weight": 0.105
+    },
+    {
+      "prey": "detritus",
+      "predator": "litopenaeus",
+      "weight": 0.478
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "litopenaeus",
+      "weight": 0.145
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "litopenaeus",
+      "weight": 0.108
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "litopenaeus",
+      "weight": 0.269
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.177
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.531
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves",
+      "weight": 0.292
+    },
+    {
+      "prey": "detritus",
+      "predator": "microcrustaceans",
+      "weight": 0.438
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "microcrustaceans",
+      "weight": 0.206
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microcrustaceans",
+      "weight": 0.074
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "microcrustaceans",
+      "weight": 0.173
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "microcrustaceans",
+      "weight": 0.012
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.193
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "zooplankton",
+      "weight": 0.025
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.62
+    },
+    {
+      "prey": "detritus",
+      "predator": "chanids",
+      "weight": 0.091
+    },
+    {
+      "prey": "gastropods",
+      "predator": "chanids",
+      "weight": 0.054
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "chanids",
+      "weight": 0.183
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chanids",
+      "weight": 0.603
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "chanids",
+      "weight": 0.042
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "chanids",
+      "weight": 0.027
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes",
+      "weight": 0.753
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "polychaetes",
+      "weight": 0.193
+    },
+    {
+      "prey": "microcrustaceans",
+      "predator": "polychaetes",
+      "weight": 0.044
+    },
+    {
+      "prey": "detritus",
+      "predator": "gastropods",
+      "weight": 0.438
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "gastropods",
+      "weight": 0.562
+    }
+  ]
+}

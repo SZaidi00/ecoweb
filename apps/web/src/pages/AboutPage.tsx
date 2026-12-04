@@ -125,6 +125,46 @@ const webSources = [
     href: 'https://archive.org/details/journalof888919801981newy',
     note: 'Jirón & Cartín 1981, Journal of the New York Entomological Society 89(3):158-165; public-domain scan via BHL / Internet Archive.',
   },
+  {
+    name: 'Celestún Lagoon',
+    href: 'https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf',
+    note: 'Vega-Cendejas 2003, Fisheries Centre Research Reports 11(6):237-244 (open report); diet matrix Table 2.',
+  },
+  {
+    name: 'Términos Lagoon Seagrass & Mangrove',
+    href: 'https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf',
+    note: 'Rivera-Arriaga et al. 2003, Fisheries Centre Research Reports 11(6):245-254 (open report); two critical habitats, not the whole lagoon.',
+  },
+  {
+    name: 'Chantuto-Panzacola Lagoons',
+    href: 'https://doi.org/10.1007/s10750-018-3770-1',
+    note: 'López-Vila et al. 2019, Hydrobiologia 827:225-246; matrix Table 4 read via the open UNAM thesis 0796292.',
+  },
+  {
+    name: 'Carretas-Pereyra Lagoons',
+    href: 'https://doi.org/10.1007/s13157-021-01450-5',
+    note: 'López-Vila et al. 2021, Wetlands 41:55; matrix Supplementary Table 2 via the open UNAM thesis 0796292; pooled 2004-2015 periods.',
+  },
+  {
+    name: 'Huizache-Caimanero Lagoons',
+    href: 'https://doi.org/10.1016/S0272-7714(02)00410-9',
+    note: 'Zetina-Rejón et al. 2003, Estuarine, Coastal and Shelf Science 57:803-815; matrix via Mangal network 86 / Netzschleuder mirror.',
+  },
+  {
+    name: 'Mandinga Lagoon',
+    href: 'https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf',
+    note: 'De la Cruz-Agüero 1993, ICLARM Conference Proceedings 26:193-196 (open volume); preliminary model, no catch data.',
+  },
+  {
+    name: 'Osa Toad Carrion',
+    href: 'https://doi.org/10.5281/zenodo.10740541',
+    note: 'Cornaby 1974, Biotropica 6(1):51-63; open-access scan (CC BY) via Zenodo/Plazi.',
+  },
+  {
+    name: 'Barents Sea',
+    href: 'https://www.cefas.co.uk/publications/techrep/techrep117.pdf',
+    note: 'Blanchard, Pinnegar & Mackinson 2002, CEFAS Science Series Technical Report 117 (open report); 1995 low-capelin diet matrix Table 4, 1990 contrasts Table 8.',
+  },
 ]
 
 function ArrowUpRightIcon() {
