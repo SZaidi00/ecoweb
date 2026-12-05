@@ -1,0 +1,634 @@
+{
+  "meta": {
+    "id": "mont-saint-michel-bay",
+    "name": "Mont Saint Michel Bay",
+    "location": "Mont Saint Michel Bay, Normandy, France",
+    "biome": "estuary",
+    "lat": 48.6,
+    "lng": -1.55,
+    "provenance": "empirical",
+    "tagline": "An invasive slipper limpet hoards 40% of the bay's primary production — and the food web barely touches it",
+    "citations": [
+      "Arbach Leloup, F., Desroy, N., Le Mao, P., Pauly, D. & Le Pape, O. (2008). Interactions between a natural food web, shellfish farming and exotic species: The case of the Bay of Mont Saint Michel (France). Estuarine, Coastal and Shelf Science 76:111-120. https://doi.org/10.1016/j.ecss.2007.06.011",
+      "Matrix and parameters: predator-prey diet matrix = Table 3 of the open published PDF (https://www.vliz.be/imisdocs/publications/139832.pdf), 19 rows = 18 groups + detritus; trophic levels, biomasses, catches and balanced parameters = Table 2; model summary statistics = Table 4. The paper states that diet compositions were 'compiled from available literature but mainly from expert knowledge' (Section 2.3)."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecss.2007.06.011",
+    "licenseNote": "Structure, trophic levels, biomasses, catches and diet composition are from the Ecopath model of Mont Saint Michel Bay (reference year 2003) published as Arbach Leloup et al. (2008, Estuarine, Coastal and Shelf Science 76:111-120). All 18 published compartments plus detritus are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names. Edge weights are the diet fractions printed in Table 3 of the open published PDF; every predator column sums to 1.00 as printed, and the source matrix contains no self-loops and no import row, so nothing was omitted. Trophic levels and node biomass metrics are the balanced-model values of Table 2 (biomass in t/km2 fresh weight; detritus has no Table 2 row and carries no metrics). Two source caveats travel with the data: diet compositions were compiled 'mainly from expert knowledge' after discussion with the survey specialists, and the biomasses of several predator groups were estimated by the model to achieve mass-balance (an ecotrophic efficiency of 0.9 was imposed on them). The detritus compartment includes organic matter imported from the bay's salt marshes, which the source treats as imported production rather than a modelled compartment. The slipper limpet's 3.05 t/km2 'catch' is dredged and discarded to limit its spread, not landed. The map pin (48.60, -1.55) is the study area's gazetteer location (the paper prints 48°30'N, 1°40'W). Reuse requires citing Arbach Leloup et al. (2008).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-04"
+  },
+  "nodes": [
+    {
+      "id": "marine-mammals",
+      "displayName": "Marine mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Marine mammals - the bay's top predators, at trophic level 4.12 the highest in the web. Four-fifths of their diet is adult fishes, the rest cephalopods and mullets; nothing eats them. Functional group pooling the source's 'Marine mammals' compartment, whose species the paper does not enumerate. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.027
+      },
+      "layout": {
+        "x": 52,
+        "y": 90
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Cephalopods - squid and cuttlefish of the bay, a fishery target (0.48 t/km2 catch) and its second-highest predator. They take adult fishes (60% of diet), carnivorous macrobenthos (30%) and large crustaceans (10%), and are in turn eaten by marine mammals. Functional group pooling the source's 'Cephalopods' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.23
+      },
+      "layout": {
+        "x": 30,
+        "y": 82
+      }
+    },
+    {
+      "id": "adult-fishes",
+      "displayName": "Adult fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.16,
+      "functionalRole": "top-consumer",
+      "description": "Adult fishes - the bay's commercial finfish guild; the paper's site description names the bay as one of the English Channel's main nurseries, for sea bass, whiting, common sole, plaice, clupeids and rays. They eat small and juvenile fishes (30% of diet), zooplankton and carnivorous macrobenthos (20% each), both filter-feeder guilds and detritus (10% each) - and in turn feed cephalopods (60% of their diet), marine mammals (80%) and the scavenging macrobenthos. Functional group pooling the source's 'Adult fishes' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 3.501
+      },
+      "layout": {
+        "x": 56,
+        "y": 76
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "top-consumer",
+      "description": "Birds - thousands of over-wintering birds and migrants resting on the bay's 210 km2 of mudflats. They eat intertidal filter feeders (60% of diet), farmed common mussels (25%) and carnivorous macrobenthos (15%); nothing in the web eats them. Functional group pooling the source's 'Birds' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.263
+      },
+      "layout": {
+        "x": 78,
+        "y": 73
+      }
+    },
+    {
+      "id": "small-juvenile-fishes",
+      "displayName": "Small & juvenile fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small and juvenile fishes - small species and the juveniles of fished species using the bay as a nursery. They eat zooplankton (30% of diet), carnivorous macrobenthos and intertidal filter feeders (20% each), subtidal filter feeders, meiofauna and detritus (10% each); adult fishes take 30% of their food from this guild. Functional group pooling the source's 'Small and juvenile fishes' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.088
+      },
+      "layout": {
+        "x": 34,
+        "y": 66
+      }
+    },
+    {
+      "id": "large-crustaceans",
+      "displayName": "Large crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large crustaceans - crabs, lobsters and large shrimps, a fishery target (0.45 t/km2 catch). Their diet mixes detritus and carnivorous macrobenthos (30% each) with adult fishes, subtidal filter feeders, common mussels and - uniquely in this web - slipper limpets (10% each): they are the only wild predator that touches the invader. Functional group pooling the source's 'Large crustaceans' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.767
+      },
+      "layout": {
+        "x": 62,
+        "y": 62
+      }
+    },
+    {
+      "id": "mullets",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Mullets - grey mullets grazing the mudflats and scavenging the bottom. Half their diet is microphytobenthos, 40% detritus and 10% meiofauna; marine mammals take 10% of their food from them. Functional group pooling the source's 'Mullets' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.088
+      },
+      "layout": {
+        "x": 12,
+        "y": 54
+      }
+    },
+    {
+      "id": "carnivorous-macrobenthos",
+      "displayName": "Carnivorous & necrophagous macrobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Carnivorous and necrophagous macrobenthic fauna - the mudflat's predatory and scavenging bottom invertebrates, the largest wild consumer biomass in the bay (13.6 t/km2). They eat detritus (40% of diet), adult fishes (20%), microphytobenthos (15%), large crustaceans and small fishes (10% each) and intertidal filter feeders (5%); cephalopods take 30% of their food from this guild. Functional group pooling the source's 'Carnivorous and necrophagous macrobenthic fauna' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 13.615
+      },
+      "layout": {
+        "x": 48,
+        "y": 52
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - the drifting grazers of the bay's turbid, fast-flushed waters. They take phytoplankton and microphytobenthos (40% of diet each) and detritus (20%), and are the main pellet-sized link from producers to fishes: small fishes take 30% of their food from zooplankton, adult fishes 20%. Functional group pooling the source's 'Zooplankton' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 2.46
+      },
+      "layout": {
+        "x": 8,
+        "y": 44
+      }
+    },
+    {
+      "id": "intertidal-filter-feeders",
+      "displayName": "Intertidal filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Intertidal filter feeders - the natural suspension feeders of the 210 km2 of mudflats, whose site description highlights the honeycomb reefs built by the polychaete Sabellaria alveolata. They filter phytoplankton (80% of diet), microphytobenthos and detritus (10% each), and are the favorite prey of the bay's birds (60% of bird diet) and forage for both fish guilds; the model attributes 89% of natural filter-feeder mortality to predators. Functional group pooling the source's 'Intertidal filter feeders' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 12.35
+      },
+      "layout": {
+        "x": 33,
+        "y": 45
+      }
+    },
+    {
+      "id": "subtidal-filter-feeders",
+      "displayName": "Subtidal filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Subtidal filter feeders - the natural suspension-feeder guild of the bay's 380 km2 subtidal domain, tracked separately from the intertidal guild. Same diet as their intertidal counterparts (80% phytoplankton, 10% each microphytobenthos and detritus), but a different fate: together the natural filter feeders lose 89% of their mortality to predators, and this guild also supports a 1.5 t/km2 fishery. Functional group pooling the source's 'Subtidal filter feeders' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 6.45
+      },
+      "layout": {
+        "x": 46,
+        "y": 42
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Meiofauna - the tiny animals living between the sediment grains of the mudflats. They graze microphytobenthos (80% of diet) and detritus (20%), and are eaten by small and juvenile fishes and by mullets (10% of diet each). Functional group pooling the source's 'Meiofauna' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.7
+      },
+      "layout": {
+        "x": 20,
+        "y": 42
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
+      }
+    },
+    {
+      "id": "slipper-limpet",
+      "displayName": "Slipper limpet",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The American slipper limpet (Crepidula fornicata), introduced to the bay about 60 years before the study and now its dominant consumer: 91.1 t/km2, half of all animal biomass in the web and 50% of the biomass at trophic level 2. It filters phytoplankton (80% of diet), detritus (15%) and microphytobenthos (5%), consuming more primary production than all the cultivated shellfish combined - yet only large crustaceans eat it (10% of their diet) and its dredged catch is discarded to limit its spread, so just 14% of its production ever leaves the compartment. The paper calls it a 'trophic impasse' that diverts 40% of the bay's primary-production consumption away from the food web.",
+      "metrics": {
+        "biomass": 91.1
+      },
+      "layout": {
+        "x": 60,
+        "y": 46
+      },
+      "alsoKnownAs": [
+        "Crepidula fornicata",
+        "American slipper limpet"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crepidula_fornicata"
+      }
+    },
+    {
+      "id": "european-flat-oyster",
+      "displayName": "European flat oyster",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The European flat oyster (Ostrea edulis), farmed on 880 ha of the subtidal domain. It filters phytoplankton (80% of diet), microphytobenthos (15%) and detritus (5%); the model attributes about 70% of oyster and mussel mortality to shellfish-farming harvest (0.15 t/km2 catch here), and no wild predator takes it in the source matrix. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.41
+      },
+      "layout": {
+        "x": 72,
+        "y": 42
+      },
+      "alsoKnownAs": [
+        "Ostrea edulis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ostrea_edulis"
+      }
+    },
+    {
+      "id": "japanese-oyster",
+      "displayName": "Japanese oyster",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The Japanese oyster (Crassostrea gigas), farmed on about 345 ha of intertidal mudflat around Cancale. Its diet matches the flat oyster's - 80% phytoplankton, 15% microphytobenthos, 5% detritus - with a 0.76 t/km2 harvest and no wild predators in the source matrix. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.35
+      },
+      "layout": {
+        "x": 83,
+        "y": 44
+      },
+      "alsoKnownAs": [
+        "Crassostrea gigas",
+        "Pacific oyster"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crassostrea_gigas"
+      }
+    },
+    {
+      "id": "common-mussel",
+      "displayName": "Common mussel",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The common mussel (Mytilus edulis), grown on pole rows totalling 272 km across the intertidal mudflat - the model's biggest single harvest (6.15 t/km2). It filters phytoplankton (80% of diet), microphytobenthos and detritus (10% each); uniquely among the farmed shellfish it is also wild prey, eaten by birds (25% of their diet) and large crustaceans (10%). Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 4.6
+      },
+      "layout": {
+        "x": 93,
+        "y": 41
+      },
+      "alsoKnownAs": [
+        "Mytilus edulis",
+        "Blue mussel"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mytilus_edulis"
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - the drifting microalgae that power the bay, at P/B = 166 per year its fastest producer, stirred and flushed by some of Europe's strongest tides (10-11 m, up to 15.5 m). They feed zooplankton (40% of its diet) and, at 80% of the diet, all six filter-feeding compartments of the web, from the slipper limpet to the farmed mussel. Functional group matching the source's 'Phytoplankton' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 24.055
+      },
+      "layout": {
+        "x": 22,
+        "y": 10
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microphytobenthos - the film of microscopic algae coating the 210 km2 of intertidal mudflats, the bay's second producer. It feeds meiofauna (80% of their diet), mullets (50%), zooplankton (40%) and, in smaller shares, the filter feeders, oysters and carnivorous macrobenthos. Functional group matching the source's 'Microphytobenthos' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 16.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Microphytobenthos"
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - dead organic matter settling on the flats, including litter the tides import from the bay's 40 km2 of salt marshes (the source counts this import as production). It is the web's quiet backbone: 13 of the 16 consumer groups eat it, from the scavenging macrobenthos and mullets (40% of their diets) to the farmed oysters and mussel. Functional group matching the source's 'Detritus' compartment. The source reports no detritus biomass in its parameter table, so this node carries no metrics.",
+      "layout": {
+        "x": 80,
+        "y": 10
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "adult-fishes",
+      "predator": "cephalopods",
+      "weight": 0.6
+    },
+    {
+      "prey": "adult-fishes",
+      "predator": "large-crustaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "adult-fishes",
+      "predator": "marine-mammals",
+      "weight": 0.8
+    },
+    {
+      "prey": "adult-fishes",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "marine-mammals",
+      "weight": 0.1
+    },
+    {
+      "prey": "carnivorous-macrobenthos",
+      "predator": "birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "carnivorous-macrobenthos",
+      "predator": "cephalopods",
+      "weight": 0.3
+    },
+    {
+      "prey": "carnivorous-macrobenthos",
+      "predator": "large-crustaceans",
+      "weight": 0.3
+    },
+    {
+      "prey": "carnivorous-macrobenthos",
+      "predator": "adult-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "carnivorous-macrobenthos",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "common-mussel",
+      "predator": "birds",
+      "weight": 0.25
+    },
+    {
+      "prey": "common-mussel",
+      "predator": "large-crustaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-crustaceans",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "adult-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullets",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "intertidal-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "subtidal-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiofauna",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "slipper-limpet",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "european-flat-oyster",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "japanese-oyster",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "common-mussel",
+      "weight": 0.1
+    },
+    {
+      "prey": "intertidal-filter-feeders",
+      "predator": "birds",
+      "weight": 0.6
+    },
+    {
+      "prey": "intertidal-filter-feeders",
+      "predator": "adult-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "intertidal-filter-feeders",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "intertidal-filter-feeders",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "mullets",
+      "weight": 0.1
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "mullets",
+      "weight": 0.5
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.15
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "intertidal-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "subtidal-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "meiofauna",
+      "weight": 0.8
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "slipper-limpet",
+      "weight": 0.05
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "european-flat-oyster",
+      "weight": 0.15
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "japanese-oyster",
+      "weight": 0.15
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "common-mussel",
+      "weight": 0.1
+    },
+    {
+      "prey": "mullets",
+      "predator": "marine-mammals",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "intertidal-filter-feeders",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "subtidal-filter-feeders",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "slipper-limpet",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "european-flat-oyster",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "japanese-oyster",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "common-mussel",
+      "weight": 0.8
+    },
+    {
+      "prey": "slipper-limpet",
+      "predator": "large-crustaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-juvenile-fishes",
+      "predator": "adult-fishes",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-juvenile-fishes",
+      "predator": "carnivorous-macrobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "subtidal-filter-feeders",
+      "predator": "large-crustaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "subtidal-filter-feeders",
+      "predator": "adult-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "subtidal-filter-feeders",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "adult-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-juvenile-fishes",
+      "weight": 0.3
+    }
+  ]
+}

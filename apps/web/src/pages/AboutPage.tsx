@@ -170,6 +170,11 @@ const webSources = [
     href: 'https://doi.org/10.1051/alr:2004024',
     note: 'Bozec, Gascuel & Kulbicki 2004, Aquatic Living Resources 17:151-162 (open PDF); Appendix B diet matrix, 25 groups.',
   },
+  {
+    name: 'Mont Saint Michel Bay',
+    href: 'https://doi.org/10.1016/j.ecss.2007.06.011',
+    note: 'Arbach Leloup et al. 2008, Estuarine, Coastal and Shelf Science 76:111-120; diet matrix Table 3 of the open published PDF, 18 groups + detritus.',
+  },
 ]
 
 function ArrowUpRightIcon() {
