@@ -165,6 +165,11 @@ const webSources = [
     href: 'https://www.cefas.co.uk/publications/techrep/techrep117.pdf',
     note: 'Blanchard, Pinnegar & Mackinson 2002, CEFAS Science Series Technical Report 117 (open report); 1995 low-capelin diet matrix Table 4, 1990 contrasts Table 8.',
   },
+  {
+    name: 'Uvea Atoll',
+    href: 'https://doi.org/10.1051/alr:2004024',
+    note: 'Bozec, Gascuel & Kulbicki 2004, Aquatic Living Resources 17:151-162 (open PDF); Appendix B diet matrix, 25 groups.',
+  },
 ]
 
 function ArrowUpRightIcon() {

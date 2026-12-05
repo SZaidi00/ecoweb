@@ -1,0 +1,788 @@
+{
+  "meta": {
+    "id": "uvea-atoll",
+    "name": "Uvea Atoll",
+    "location": "Uvea (Ouvéa) Atoll, Loyalty Islands, New Caledonia",
+    "biome": "marine",
+    "lat": -20.5,
+    "lng": 166.5,
+    "provenance": "empirical",
+    "tagline": "A crystal-clear atoll lagoon where predatory fish run on imported food and the seafloor does the work",
+    "citations": [
+      "Bozec, Y.-M., Gascuel, D. & Kulbicki, M. (2004). Trophic model of lagoonal communities in a large open atoll (Uvea, Loyalty islands, New Caledonia). Aquatic Living Resources 17(2): 151-162. https://doi.org/10.1051/alr:2004024"
+    ],
+    "sourceUrl": "https://halieutique.institut-agro.fr/files/fichiers/pdf/3455.pdf",
+    "licenseNote": "Structure and diet composition are from Bozec, Gascuel & Kulbicki (2004), Aquatic Living Resources 17:151-162 (open PDF via the publisher's archive): the 25-group Ecopath mass-balance model of the shallow lagoon of Uvea atoll, parametrized from 1991-92 field data. Every edge weight is a printed cell of the Appendix B diet composition matrix (p. 162; fractions each prey contributes to a predator's diet), transcribed from the rendered PDF page and verified against the matrix's own printed checksums: every predator column, including the Import row, sums to exactly 1.00. No aggregation was needed: the source's 25 trophic groups map one-to-one onto the 25 nodes (20 consumer groups + phytoplankton, benthic macrophytes, benthic microphytes and two detritus compartments), so node granularity is exactly what the source measured. Three kinds of printed source values are not in-system edges and are omitted, as noted in the affected node descriptions: (a) five within-group flows on the matrix diagonal (cannibalism or intra-group predation: large pelagic piscivores 0.05, demersal piscivores 0.05, cephalopods 0.10, meiofauna 0.10, zooplankton 0.01), omitted as self-loops; (b) the Import row - diet fractions obtained from outside the modelled shallow lagoon (large pelagic piscivores 0.26, small pelagics 0.20, sharks 0.30, large demersal carnivores 0.20, small demersal carnivores 0.20, cephalopods 0.30) - so those predators' in-web diet shares sum to less than 1 (the paper's point: mobile predatory fish are subsidised by surrounding reefs); (c) trophic levels are the source's published Ecopath estimates (Table 3). All 93 edges are weighted; the source matrix has no qualitative cells. The article is freely available from the publisher (DOI 10.1051/alr:2004024); reuse requires citing Bozec et al. (2004).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-04"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae in the clear lagoon water - sparse (0.248 g C m-2) because the atoll is highly oligotrophic, yet roughly equal to the benthic primary production. Functional group aggregating the source's single phytoplankton compartment (biomass from in situ chlorophyll a, Le Borgne et al. 1993); grazed by zooplankton and filter-feeders and taken up by corals.",
+      "layout": {
+        "x": 20,
+        "y": 5
+      }
+    },
+    {
+      "id": "benthic-macrophytes",
+      "displayName": "Benthic macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Macroalgae of the lagoon floor's scattered hard patches: filamentous turf algae, fleshy macroalgae and coralline algae, pooled by the source from the 1991 benthic survey (Clavier et al. 1992). Functional group aggregating the source's single benthic-macrophytes compartment; in the model it is the sole food of large herbivorous fishes and benthic herbivores and 85% of the small herbivores' diet.",
+      "layout": {
+        "x": 38,
+        "y": 5
+      }
+    },
+    {
+      "id": "benthic-microphytes",
+      "displayName": "Benthic microphytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microphytobenthos - diatoms and other microalgae living in the top of the sediment, the largest primary producer by biomass (4.24 g C m-2). Functional group aggregating the source's single benthic-microphytes compartment (chlorophyll a from Clavier, unpubl. data, adjusted for 23.4% hard-substrate cover); the base of the deposit food chain, eaten by meiofauna, deposit-feeders and filter-feeders.",
+      "layout": {
+        "x": 56,
+        "y": 5
+      }
+    },
+    {
+      "id": "water-column-detritus",
+      "displayName": "Water-column detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic particles suspended and sinking in the lagoon water, assessed from the plankton size fractions sampled by Le Borgne et al. (1997). Functional group aggregating the source's single water-column-detritus compartment; a real food source here - half of the corals' heterotrophic diet, and significant for zooplankton, filter-feeders and planktivorous fishes.",
+      "layout": {
+        "x": 74,
+        "y": 5
+      }
+    },
+    {
+      "id": "sediment-detritus",
+      "displayName": "Sediment detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The stock of organic matter in the fine sediment layer covering the lagoon floor - by far the largest detrital pool (431 g C m-2), estimated from sediment organic matter (Boucher, unpubl. data). Functional group aggregating the source's single sediment-detritus compartment; the base of the bottom food chain, eaten by benthic carnivores, deposit-feeders, meiofauna and even cephalopods and demersal fishes.",
+      "layout": {
+        "x": 90,
+        "y": 5
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Corals & zooxanthellae",
+      "kind": "functional-group",
+      "trophicLevel": 1.4,
+      "functionalRole": "primary-consumer",
+      "description": "Scleractinian corals with their symbiotic zooxanthellae, treated by the source as one mixotrophic compartment: about 70% of their energy comes from the symbionts' photosynthesis and 30% from captured food (Sorokin 1981), which is why the published trophic level sits between producer and consumer at 1.4. Functional group aggregating the source's single corals/zooxanthellae compartment (1.5% live cover on the shallow-lagoon floor); in the diet matrix its heterotrophic intake is water-column detritus 0.50, zooplankton 0.40 and phytoplankton 0.10. Eaten by omnivorous fishes and carnivorous benthic invertebrates.",
+      "layout": {
+        "x": 70,
+        "y": 16
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods and other small drifting animals, sparse in these oligotrophic waters (0.084 g C m-2). Functional group aggregating the source's single zooplankton compartment (Le Borgne et al. 1993, 1997); it grazes phytoplankton (70% of its diet) and water-column detritus, and it is the lagoon's key forage link - the dominant food of large pelagic planktivores (85%), small pelagics (70%), small demersal planktivores (70%) and corals (40%). A 1% within-group flow printed in the matrix is omitted as a self-loop.",
+      "layout": {
+        "x": 25,
+        "y": 27
+      }
+    },
+    {
+      "id": "large-herbivores",
+      "displayName": "Large herbivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Large herbivorous fishes over 20 cm, mainly parrotfishes (Scaridae) and large surgeonfishes (Acanthuridae), cropping the algal beds. Functional group aggregating the source's single large-herbivore fish compartment; its modelled diet is 100% benthic macrophytes, so this group stands or falls with the macroalgae - and it is itself eaten by sharks and the large piscivores.",
+      "layout": {
+        "x": 45,
+        "y": 27
+      }
+    },
+    {
+      "id": "benthic-herbivores",
+      "displayName": "Benthic herbivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous benthic macroinvertebrates - algal-grazing snails, sea urchins and crustaceans from the source's 1991 grab-and-transect survey (Clavier and Garrigue 1993), which pooled 319 taxa into five trophic groups. Functional group aggregating the source's Inv 2 herbivores compartment; like the large herbivorous fishes it feeds exclusively on benthic macrophytes in the model (100%).",
+      "layout": {
+        "x": 62,
+        "y": 27
+      }
+    },
+    {
+      "id": "small-herbivores",
+      "displayName": "Small herbivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Small herbivorous fishes - 16 species pooled by the source. Functional group aggregating the source's single small-herbivore fish compartment; 85% of its diet is benthic macrophytes, the rest zooplankton and water-column detritus, and it is preyed on by demersal piscivores and large demersal carnivores.",
+      "layout": {
+        "x": 12,
+        "y": 32
+      }
+    },
+    {
+      "id": "filter-feeders",
+      "displayName": "Filter-feeding invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Suspension-feeding benthic invertebrates - sponges, bivalves and other filter-feeders from the source's macrobenthos survey. Functional group aggregating the source's Inv 3 filter-feeders compartment; they strain phytoplankton (50% of diet), water-column detritus (20%) and benthic microphytes (15%) from the water, and are eaten by large demersal carnivores, benthic carnivores and cephalopods.",
+      "layout": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    {
+      "id": "deposit-swallowers",
+      "displayName": "Deposit-swallowing invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Deposit-swallowing benthic invertebrates - sea cucumbers and other sediment-ingesters from the source's macrobenthos survey. Functional group aggregating the source's Inv 4 deposit-swallowers compartment; they live on sediment detritus (55% of diet) and benthic microphytes (40%), a minor but widely eaten link to the demersal fishes.",
+      "layout": {
+        "x": 52,
+        "y": 32
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Meiofauna - the microscopic nematodes, copepods and ciliates of the sediment (about 208 individuals per cm2, Boucher, unpubl. data). Functional group aggregating the source's single meiofauna compartment; the engine of the benthic loop, eating benthic microphytes (50%) and sediment detritus (40%), with a 10% within-group flow omitted as a self-loop. Its very low imposed assimilation efficiency (0.2) is what drives the model's unusually high net-primary-production/respiration ratio of 3.1.",
+      "layout": {
+        "x": 82,
+        "y": 32
+      }
+    },
+    {
+      "id": "surface-deposit-feeders",
+      "displayName": "Surface deposit-feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Surface deposit-feeding benthic invertebrates - amphipods, polychaetes and other grazers of the sediment surface from the source's macrobenthos survey. Functional group aggregating the source's Inv 5 surface deposit-feeders compartment; they eat benthic microphytes (65% of diet), sediment detritus (20%) and meiofauna (15%), and are a favoured prey of large demersal carnivores (15% of their diet).",
+      "layout": {
+        "x": 68,
+        "y": 36
+      }
+    },
+    {
+      "id": "omnivores",
+      "displayName": "Omnivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous fishes - 17 species pooled by the source - that eat almost everything the lagoon offers: corals (45% of diet), benthic macrophytes (35%), zooplankton, detritus-feeding invertebrates and meiofauna. Functional group aggregating the source's single omnivore fish compartment; one of the few groups feeding directly on living coral.",
+      "layout": {
+        "x": 30,
+        "y": 42
+      }
+    },
+    {
+      "id": "benthic-carnivores",
+      "displayName": "Benthic carnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Carnivorous benthic macroinvertebrates - predatory polychaetes, crustaceans and molluscs from the source's macrobenthos survey. Functional group aggregating the source's Inv 1 carnivores compartment; the seafloor's middle predator, eating sediment detritus (50% of diet), meiofauna (20%), corals (18%) and other invertebrates, and in turn a major prey of the demersal fish (21% of large demersal carnivores' diet).",
+      "layout": {
+        "x": 55,
+        "y": 42
+      }
+    },
+    {
+      "id": "large-pelagic-planktivores",
+      "displayName": "Large pelagic planktivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Plankton-feeding fishes over 20 cm in the open water, mainly the moon fusilier (Pterocaesio tile) and the bluespine unicornfish (Naso annulatus). Functional group aggregating the source's single large-pelagic-planktivore compartment; 85% of its diet is zooplankton and 15% water-column detritus, and it is heavily preyed on by sharks, large pelagic piscivores and demersal piscivores.",
+      "layout": {
+        "x": 15,
+        "y": 52
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Small pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small surface pelagic fishes that the underwater visual census could not survey, so the model estimated their biomass under a 0.95 ecotrophic-efficiency assumption. Functional group aggregating the source's single small-pelagics compartment, assumed to be mainly zooplankton feeders (70% of diet); 20% of their food is imported from outside the shallow lagoon, and they are the cephalopods' single biggest prey (35%).",
+      "layout": {
+        "x": 40,
+        "y": 52
+      }
+    },
+    {
+      "id": "small-demersal-planktivores",
+      "displayName": "Small planktivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small plankton-eating demersal fishes - 30 species pooled by the source, hovering over the sediment in the lee of the reef. Functional group aggregating the source's single small-planktivore compartment; 70% zooplankton, 15% water-column detritus and 15% meiofauna, and a key forage fish for demersal piscivores, large and small demersal carnivores, large pelagic piscivores and cephalopods.",
+      "layout": {
+        "x": 65,
+        "y": 52
+      }
+    },
+    {
+      "id": "small-demersal-carnivores",
+      "displayName": "Small demersal carnivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small demersal carnivorous fishes - 63 species pooled by the source, the richest fish guild in the lagoon. Functional group aggregating the source's single small-demersal-carnivore compartment; they eat benthic invertebrates, meiofauna, zooplankton and detritus, with 20% of their diet imported from adjacent areas, and they feed the larger piscivores.",
+      "layout": {
+        "x": 52,
+        "y": 58
+      }
+    },
+    {
+      "id": "large-demersal-carnivores",
+      "displayName": "Large demersal carnivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large demersal carnivorous fishes over 20 cm - 32 species pooled by the source. Functional group aggregating the source's single large-demersal-carnivore compartment; they eat small planktivorous fishes, benthic invertebrates, meiofauna and sediment detritus, with 20% of their diet imported, and are preyed on by sharks, large pelagic piscivores and demersal piscivores.",
+      "layout": {
+        "x": 30,
+        "y": 63
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cephalopods, assumed to be mainly squids, whose biomass the model estimated rather than measured (rates from Opitz 1993). Functional group aggregating the source's single cephalopod compartment; they eat small pelagics (35% of diet), zooplankton and bottom prey, with 30% of their diet imported from outside the lagoon and a 10% cannibalism flow omitted as a self-loop. Eaten by large pelagic piscivores, sharks and the bigger demersal fishes.",
+      "layout": {
+        "x": 72,
+        "y": 68
+      }
+    },
+    {
+      "id": "demersal-piscivores",
+      "displayName": "Demersal piscivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-associated fish-eaters - 26 species pooled by the source, including large groupers (Serranidae such as Epinephelus cyanopodus), snappers (Lutjanidae) and lizardfishes (Synodontidae). Functional group aggregating the source's single demersal-piscivore compartment, the most heavily fished group in the model (0.026 g C m-2 y-1); their diet spans other fishes, cephalopods and bottom invertebrates, with a 5% within-group flow omitted as a self-loop.",
+      "layout": {
+        "x": 45,
+        "y": 73
+      }
+    },
+    {
+      "id": "large-pelagic-piscivores",
+      "displayName": "Large pelagic piscivores",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Large predatory fishes of the open lagoon water, above all the green jobfish (Aprion virescens), cruising the passes and the reef edge. Functional group aggregating the source's single large-pelagic-piscivore compartment; 26% of their diet is imported from outside the shallow lagoon (the paper's evidence that these mobile fish feed over the surrounding reefs), and a 5% cannibalism flow is omitted as a self-loop. Lightly fished (0.006 g C m-2 y-1) and preyed on only by sharks.",
+      "layout": {
+        "x": 30,
+        "y": 83
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Sharks of the lagoon and passes - too rare to census visually, so the source set their biomass at 0.071 g C m-2 after Gribble (2000) and noted it is probably underestimated. Functional group aggregating the source's single shark compartment; the lagoon's apex predator, eating large pelagic fishes (40% of diet combined), demersal fishes and cephalopods, with 30% of its diet imported from outside the shallow lagoon. Nothing in the model eats them.",
+      "layout": {
+        "x": 58,
+        "y": 91
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-carnivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.07
+    },
+    {
+      "prey": "benthic-carnivores",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.21
+    },
+    {
+      "prey": "benthic-carnivores",
+      "predator": "omnivores",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-carnivores",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "benthic-herbivores",
+      "predator": "omnivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-herbivores",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-macrophytes",
+      "predator": "benthic-herbivores",
+      "weight": 1.0
+    },
+    {
+      "prey": "benthic-macrophytes",
+      "predator": "large-herbivores",
+      "weight": 1.0
+    },
+    {
+      "prey": "benthic-macrophytes",
+      "predator": "omnivores",
+      "weight": 0.35
+    },
+    {
+      "prey": "benthic-macrophytes",
+      "predator": "small-herbivores",
+      "weight": 0.85
+    },
+    {
+      "prey": "benthic-microphytes",
+      "predator": "deposit-swallowers",
+      "weight": 0.4
+    },
+    {
+      "prey": "benthic-microphytes",
+      "predator": "filter-feeders",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-microphytes",
+      "predator": "meiofauna",
+      "weight": 0.5
+    },
+    {
+      "prey": "benthic-microphytes",
+      "predator": "surface-deposit-feeders",
+      "weight": 0.65
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "demersal-piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.06
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks",
+      "weight": 0.06
+    },
+    {
+      "prey": "corals",
+      "predator": "benthic-carnivores",
+      "weight": 0.18
+    },
+    {
+      "prey": "corals",
+      "predator": "omnivores",
+      "weight": 0.45
+    },
+    {
+      "prey": "demersal-piscivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "demersal-piscivores",
+      "predator": "sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "deposit-swallowers",
+      "predator": "demersal-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "deposit-swallowers",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "deposit-swallowers",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "benthic-carnivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "demersal-piscivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-demersal-carnivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-demersal-carnivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.09
+    },
+    {
+      "prey": "large-demersal-carnivores",
+      "predator": "sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-herbivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "large-herbivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.03
+    },
+    {
+      "prey": "large-herbivores",
+      "predator": "sharks",
+      "weight": 0.09
+    },
+    {
+      "prey": "large-pelagic-piscivores",
+      "predator": "sharks",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-pelagic-planktivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "large-pelagic-planktivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.13
+    },
+    {
+      "prey": "large-pelagic-planktivores",
+      "predator": "sharks",
+      "weight": 0.2
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "benthic-carnivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "deposit-swallowers",
+      "weight": 0.05
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "filter-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "omnivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.14
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "small-demersal-planktivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "surface-deposit-feeders",
+      "weight": 0.15
+    },
+    {
+      "prey": "omnivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corals",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "filter-feeders",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.7
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "benthic-carnivores",
+      "weight": 0.5
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "demersal-piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "deposit-swallowers",
+      "weight": 0.55
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "filter-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "meiofauna",
+      "weight": 0.4
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "surface-deposit-feeders",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-demersal-carnivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.11
+    },
+    {
+      "prey": "small-demersal-carnivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-demersal-planktivores",
+      "predator": "cephalopods",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-demersal-planktivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.17
+    },
+    {
+      "prey": "small-demersal-planktivores",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.17
+    },
+    {
+      "prey": "small-demersal-planktivores",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.16
+    },
+    {
+      "prey": "small-demersal-planktivores",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.11
+    },
+    {
+      "prey": "small-herbivores",
+      "predator": "demersal-piscivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-herbivores",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "cephalopods",
+      "weight": 0.35
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "large-pelagic-piscivores",
+      "weight": 0.18
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "benthic-carnivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "demersal-piscivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "large-demersal-carnivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "omnivores",
+      "weight": 0.06
+    },
+    {
+      "prey": "surface-deposit-feeders",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "corals",
+      "weight": 0.5
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "filter-feeders",
+      "weight": 0.2
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "large-pelagic-planktivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "small-demersal-planktivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "small-herbivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "small-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "zooplankton",
+      "weight": 0.29
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-pelagic-planktivores",
+      "weight": 0.85
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-demersal-carnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-demersal-planktivores",
+      "weight": 0.7
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-herbivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.7
+    }
+  ]
+}
