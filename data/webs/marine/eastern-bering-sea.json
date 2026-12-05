@@ -1,0 +1,1230 @@
+{
+  "meta": {
+    "id": "eastern-bering-sea",
+    "name": "Eastern Bering Sea",
+    "location": "Eastern Bering Sea shelf & slope, Alaska, USA",
+    "biome": "marine",
+    "lat": 58.0,
+    "lng": -165.0,
+    "provenance": "empirical",
+    "tagline": "Pollock rules the Bering Sea: one fish feeds the seals, the seabirds, the flatfish - and the world's largest fishery",
+    "citations": [
+      "Aydin, K.Y., Lapko, V.V., Radchenko, V.I. & Livingston, P.A. (2002). A Comparison of the Eastern Bering and Western Bering Sea Shelf and Slope Ecosystems Through the Use of Mass-Balance Food Web Models. NOAA Technical Memorandum NMFS-AFSC-130, 78 pp. https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-130.pdf"
+    ],
+    "sourceUrl": "https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-130.pdf",
+    "licenseNote": "Structure and diet composition are from Aydin, Lapko, Radchenko & Livingston (2002, NOAA Technical Memorandum NMFS-AFSC-130): the 38-functional-group Ecopath model of the eastern Bering Sea shelf and slope (1979-1985 base period, 485,000 km2). Edge weights are the diet fractions printed in Appendix Table B4 (pp. 63-64, full proportional diet matrix), transcribed cell-by-cell from the open NOAA PDF and verified against the printed matrix (every predator column sums to 1.00 within rounding); trophic levels are the source's published values for the EBS model from its Table 4 (p. 13), averaged across pooled compartments. Curation and pooling: the 38 published groups were pooled to 25 nodes - toothed whales with sperm whales into toothed-whales; Pacific halibut, Greenland turbot, arrowtooth flounder and small flatfish into flatfishes; skates with sculpins into skates-sculpins; sablefish, rockfish, macrourids and zoarcids into deepwater-fishes; tanner, snow and king crabs into crabs; epifauna with infauna into benthic-invertebrates; and pelagic detritus, benthic detritus and the detrital pool into detritus - each pooling is also stated in the node's description. Adult and juvenile pollock are kept as separate nodes because the source measured them separately (its age-0-1 and age-2+ compartments); 'walrus-bearded-seals' is the source's own pooled compartment (walrus and bearded seals measured together), kept unsplit per the salmon rule; the source's 'forage fish' compartment (its Table 4 'Other Pelagic Fish') is likewise kept as measured. Edge weights were derived from the published matrix after pooling: for prey pools the weight is the sum of the source diet fractions of all prey in the pool for that source predator; for predator nodes pooling several source compartments the component fractions are averaged (Ecopath-style aggregation, so a pooled predator's weights still sum to approximately 1); rounded to 3 decimals. Within-pool flows are omitted as self-loops (cephalopods 20%, benthic-invertebrates 15.6%, large-zooplankton 1%, shrimp 1%, skates-sculpins 1.3%, flatfishes 2.6%, deepwater-fishes 0.6%, pacific-cod 0.3%, jellyfish 0.1%, toothed-whales 0.05%), so those nodes' diet weights sum to less than 1. The Import row (75% of the Pacific-salmon diet - food taken outside the model area) is omitted as a non-edge, so pacific-salmon's weights sum to 0.25. Diet data are the report's own synthesis of regional stomach-content studies (its Appendix A); the report notes bacterial and micro-zooplankton processes were removed from the model. The report is a US government technical memorandum made freely available by NOAA; reuse requires citing Aydin et al. (2002).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The spring and summer bloom of the Bering shelf - among the richest phytoplankton production in the world's oceans. Functional group aggregating the source's single phytoplankton compartment; 80% of the copepod diet and half the large zooplankton's.",
+      "layout": {
+        "x": 24,
+        "y": 4
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter: pelagic detritus, benthic detritus and the detrital pool. Functional group pooling the source's three detritus compartments, pooled to fit the 25-node ceiling; the base of the bottom web - 82% of the benthic-invertebrate diet, 80% of benthic amphipods and half the shrimp.",
+      "layout": {
+        "x": 76,
+        "y": 4
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods - the herbivorous zooplankton of the shelf (Calanus and their kin). Functional group aggregating the source's single copepod compartment; 80% phytoplankton and 20% pelagic detritus in the diet, and the main food of juvenile pollock (67%) and adult pollock (35%).",
+      "layout": {
+        "x": 40,
+        "y": 25
+      }
+    },
+    {
+      "id": "benthic-amphipods",
+      "displayName": "Benthic amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic amphipods of the shelf sediments. Functional group aggregating the source's single benthic-amphipod compartment; detritus feeders (80% of diet, the rest phytoplankton) eaten by fishes, seals and seabirds.",
+      "layout": {
+        "x": 58,
+        "y": 27
+      }
+    },
+    {
+      "id": "benthic-invertebrates",
+      "displayName": "Benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "The seafloor community: clams, polychaetes and other worms (the source's infauna) plus hermit crabs and other decapods, snails, brittlestars and starfish (its epifauna). Functional group pooling the source's infauna and epifauna compartments, pooled to fit the 25-node ceiling; detritus is 82% of the pooled diet, with a 16% within-pool flow (epifauna eating infauna) omitted as a self-loop.",
+      "layout": {
+        "x": 84,
+        "y": 30
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Large zooplankton: euphausiids (krill), pelagic amphipods, mysids, chaetognaths and gelatinous plankton (breakdown in the source's Table 5a). Functional group aggregating the source's single large-zooplankton compartment; eats phytoplankton (50%), copepods (25%) and detritus - and is the main food of adult pollock (43%), herring, forage fish and jellyfish.",
+      "layout": {
+        "x": 30,
+        "y": 33
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimp of the shelf. Functional group aggregating the source's single shrimp compartment; half the diet is detritus, the rest bottom invertebrates, amphipods and zooplankton; a major prey of crabs, fishes and pinnipeds.",
+      "layout": {
+        "x": 66,
+        "y": 38
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tanner, snow and king crabs. Functional group pooling the source's three crab compartments - the snow crab is the biomass leader and the region's signature fishery crustacean; the pooled diet is 91% benthic invertebrates.",
+      "layout": {
+        "x": 88,
+        "y": 42
+      }
+    },
+    {
+      "id": "juvenile-pollock",
+      "displayName": "Juvenile pollock",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Juvenile walleye pollock (Theragra chalcogramma), ages 0-1. Life-stage group of the source's juvenile-pollock compartment; pure zooplankton feeders (67% copepods, 33% large zooplankton) and the most important fish prey in the web: 60% of the seabird diet, 32% of the flatfishes' and 19% of the Steller sea lion's.",
+      "layout": {
+        "x": 44,
+        "y": 46
+      }
+    },
+    {
+      "id": "forage-fish",
+      "displayName": "Forage fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "The other small pelagic forage fishes (the source's forage-fish compartment, labelled 'Other Pelagic Fish' in its Table 4). Functional group aggregating the source's single forage-fish compartment; large-zooplankton specialists (90%) and 60% of the Steller sea lion's diet - the wasp-waist of this web.",
+      "layout": {
+        "x": 26,
+        "y": 48
+      }
+    },
+    {
+      "id": "pacific-herring",
+      "displayName": "Pacific herring",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pacific herring (Clupea pallasii), tracked as its own compartment - the classic forage fish of the North Pacific. A zooplankton feeder (90% large zooplankton), eaten by sea lions, seals and salmon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pacific_herring"
+      },
+      "layout": {
+        "x": 14,
+        "y": 50
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Jellyfish - the gelatinous zooplankton. Functional group aggregating the source's single jellyfish compartment; eats large zooplankton (65%) and copepods, plus small amounts of crabs and many fishes.",
+      "layout": {
+        "x": 34,
+        "y": 54
+      }
+    },
+    {
+      "id": "adult-pollock",
+      "displayName": "Adult pollock",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Adult walleye pollock (Theragra chalcogramma), age 2 and older. Life-stage group of the source's adult-pollock compartment - the biomass king of the Bering Sea (27 t/km2, the largest of any group) and the centre of the world's largest single-species fishery. Eats large zooplankton (43%), copepods (35%) and juvenile pollock (13% - the cannibalism link that structures the stock).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Alaska_pollock"
+      },
+      "layout": {
+        "x": 52,
+        "y": 56
+      }
+    },
+    {
+      "id": "walrus-bearded-seals",
+      "displayName": "Walrus & bearded seals",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Walrus and bearded seals - the source pooled these bottom-foraging pinnipeds into a single compartment, so they appear here as one node. Functional group aggregating the source's walrus-and-bearded-seal compartment; benthic specialists: 59% benthic invertebrates, plus shrimp and crabs.",
+      "layout": {
+        "x": 82,
+        "y": 56
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "The baleen whales of the shelf (the source's baleen-whale compartment). Functional group aggregating the source's single baleen-whale compartment; eats copepods (27%), large zooplankton (25%) and cephalopods (16%).",
+      "layout": {
+        "x": 20,
+        "y": 58
+      }
+    },
+    {
+      "id": "deepwater-fishes",
+      "displayName": "Deepwater fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "The deepwater fishes: sablefish, rockfishes, grenadiers (macrourids) and eelpouts (zoarcids). Functional group pooling the source's four deepwater-fish compartments, pooled to fit the 25-node ceiling; eat shrimp, adult pollock, bottom invertebrates and forage fishes, with a small within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 68,
+        "y": 62
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid and octopuses. Functional group aggregating the source's single cephalopods compartment; a fifth of the diet is other cephalopods (omitted as a self-loop); 55% of the toothed-whale pool's diet (86% for the sperm-whale component) and a major prey of seals and fishes.",
+      "layout": {
+        "x": 38,
+        "y": 64
+      }
+    },
+    {
+      "id": "flatfishes",
+      "displayName": "Flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "The flatfishes: Pacific halibut, Greenland turbot, arrowtooth flounder and the small flatfishes (yellowfin, flathead and rock soles, Alaska plaice - source Table 5b). Functional group pooling the source's four flatfish compartments, pooled to fit the 25-node ceiling; eat juvenile pollock (32% of the pooled diet), adult pollock and bottom invertebrates.",
+      "layout": {
+        "x": 60,
+        "y": 68
+      }
+    },
+    {
+      "id": "seals",
+      "displayName": "Seals",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "The other seals - the source's seal compartment separate from the walrus-and-bearded-seal pool (ringed, spotted and harbour seals). Functional group aggregating the source's single seal compartment; generalists on large zooplankton, forage fishes, shrimp, crabs and juvenile pollock.",
+      "layout": {
+        "x": 74,
+        "y": 72
+      }
+    },
+    {
+      "id": "pacific-cod",
+      "displayName": "Pacific cod",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Pacific cod (Gadus macrocephalus), tracked as its own compartment - the second gadid of the shelf. Eats adult pollock (30%), crabs (21%), bottom invertebrates and flatfishes, with a small cannibalism flow omitted as a self-loop.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pacific_cod"
+      },
+      "layout": {
+        "x": 46,
+        "y": 74
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "The seabird community: murres, kittiwakes, fulmars, auklets and their kin. Functional group aggregating the source's single seabirds compartment; 60% of the diet is juvenile pollock - the strongest single-species dependency in the web - with sculpins and large zooplankton making up most of the rest.",
+      "layout": {
+        "x": 34,
+        "y": 76
+      }
+    },
+    {
+      "id": "skates-sculpins",
+      "displayName": "Skates & sculpins",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Skates and sculpins. Functional group pooling the source's skate and sculpin compartments; bottom predators of adult pollock, flatfishes, shrimp and crabs.",
+      "layout": {
+        "x": 86,
+        "y": 76
+      }
+    },
+    {
+      "id": "steller-sea-lions",
+      "displayName": "Steller sea lion",
+      "kind": "species",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Steller sea lion (Eumetopias jubatus), tracked as its own compartment - the endangered icon of the Bering Sea's regime shift, whose decline has been tied to the changing forage base. Eats forage fishes (60%), juvenile pollock (19%) and cephalopods (8%).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Steller_sea_lion"
+      },
+      "layout": {
+        "x": 50,
+        "y": 84
+      }
+    },
+    {
+      "id": "pacific-salmon",
+      "displayName": "Pacific salmon",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pacific salmon (Oncorhynchus spp.) in their marine phase. Functional group aggregating the source's single salmon compartment; 75% of the diet is food imported from outside the model area (the source's Import row - salmon forage across the open Pacific), which is not drawn as an edge; in-model prey are large zooplankton, copepods, amphipods and forage fishes.",
+      "layout": {
+        "x": 24,
+        "y": 82
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.5,
+      "functionalRole": "top-consumer",
+      "description": "Toothed whales: killer whales, porpoises and dolphins (the source's toothed-whale compartment) plus sperm whales. Functional group pooling the source's toothed-whale and sperm-whale compartments; the top predators - cephalopods are 55% of the pooled diet (86% for the sperm-whale component), with forage fishes, deepwater fishes and pollock making up the rest.",
+      "layout": {
+        "x": 40,
+        "y": 90
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "adult-pollock",
+      "predator": "baleen-whales",
+      "weight": 0.041
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "deepwater-fishes",
+      "weight": 0.177
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "flatfishes",
+      "weight": 0.225
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "pacific-cod",
+      "weight": 0.295
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "seals",
+      "weight": 0.037
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "skates-sculpins",
+      "weight": 0.323
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "steller-sea-lions",
+      "weight": 0.063
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "toothed-whales",
+      "weight": 0.046
+    },
+    {
+      "prey": "adult-pollock",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.02
+    },
+    {
+      "prey": "baleen-whales",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "adult-pollock",
+      "weight": 0.02
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "baleen-whales",
+      "weight": 0.039
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "benthic-invertebrates",
+      "weight": 0.025
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "deepwater-fishes",
+      "weight": 0.06
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "flatfishes",
+      "weight": 0.026
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "forage-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "jellyfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "pacific-cod",
+      "weight": 0.011
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "pacific-herring",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "pacific-salmon",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "seabirds",
+      "weight": 0.07
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "seals",
+      "weight": 0.032
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "shrimp",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "skates-sculpins",
+      "weight": 0.014
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "toothed-whales",
+      "weight": 0.003
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "adult-pollock",
+      "weight": 0.017
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "baleen-whales",
+      "weight": 0.06
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "crabs",
+      "weight": 0.91
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "deepwater-fishes",
+      "weight": 0.172
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "flatfishes",
+      "weight": 0.211
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "forage-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "pacific-cod",
+      "weight": 0.131
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "pacific-herring",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "shrimp",
+      "weight": 0.24
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "skates-sculpins",
+      "weight": 0.042
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.592
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "baleen-whales",
+      "weight": 0.161
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "deepwater-fishes",
+      "weight": 0.064
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "flatfishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pacific-cod",
+      "weight": 0.022
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pacific-salmon",
+      "weight": 0.03
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seabirds",
+      "weight": 0.053
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seals",
+      "weight": 0.007
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "steller-sea-lions",
+      "weight": 0.08
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "toothed-whales",
+      "weight": 0.55
+    },
+    {
+      "prey": "copepods",
+      "predator": "adult-pollock",
+      "weight": 0.35
+    },
+    {
+      "prey": "copepods",
+      "predator": "baleen-whales",
+      "weight": 0.273
+    },
+    {
+      "prey": "copepods",
+      "predator": "forage-fish",
+      "weight": 0.09
+    },
+    {
+      "prey": "copepods",
+      "predator": "jellyfish",
+      "weight": 0.15
+    },
+    {
+      "prey": "copepods",
+      "predator": "juvenile-pollock",
+      "weight": 0.67
+    },
+    {
+      "prey": "copepods",
+      "predator": "large-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "copepods",
+      "predator": "pacific-herring",
+      "weight": 0.09
+    },
+    {
+      "prey": "copepods",
+      "predator": "pacific-salmon",
+      "weight": 0.05
+    },
+    {
+      "prey": "crabs",
+      "predator": "baleen-whales",
+      "weight": 0.027
+    },
+    {
+      "prey": "crabs",
+      "predator": "benthic-invertebrates",
+      "weight": 0.001
+    },
+    {
+      "prey": "crabs",
+      "predator": "deepwater-fishes",
+      "weight": 0.017
+    },
+    {
+      "prey": "crabs",
+      "predator": "flatfishes",
+      "weight": 0.021
+    },
+    {
+      "prey": "crabs",
+      "predator": "jellyfish",
+      "weight": 0.12
+    },
+    {
+      "prey": "crabs",
+      "predator": "pacific-cod",
+      "weight": 0.211
+    },
+    {
+      "prey": "crabs",
+      "predator": "seals",
+      "weight": 0.13
+    },
+    {
+      "prey": "crabs",
+      "predator": "skates-sculpins",
+      "weight": 0.112
+    },
+    {
+      "prey": "crabs",
+      "predator": "toothed-whales",
+      "weight": 0.04
+    },
+    {
+      "prey": "crabs",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.121
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "flatfishes",
+      "weight": 0.007
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "jellyfish",
+      "weight": 0.004
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "pacific-cod",
+      "weight": 0.03
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "seals",
+      "weight": 0.051
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "skates-sculpins",
+      "weight": 0.024
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "steller-sea-lions",
+      "weight": 0.005
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.058
+    },
+    {
+      "prey": "deepwater-fishes",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.023
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-amphipods",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrates",
+      "weight": 0.817
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.09
+    },
+    {
+      "prey": "detritus",
+      "predator": "jellyfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-zooplankton",
+      "weight": 0.24
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "skates-sculpins",
+      "weight": 0.006
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "adult-pollock",
+      "weight": 0.001
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "deepwater-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "jellyfish",
+      "weight": 0.004
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "pacific-cod",
+      "weight": 0.109
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "seals",
+      "weight": 0.091
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "skates-sculpins",
+      "weight": 0.211
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "steller-sea-lions",
+      "weight": 0.006
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "toothed-whales",
+      "weight": 0.053
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.039
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "adult-pollock",
+      "weight": 0.013
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "baleen-whales",
+      "weight": 0.079
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "cephalopods",
+      "weight": 0.2
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "deepwater-fishes",
+      "weight": 0.106
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "flatfishes",
+      "weight": 0.044
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "pacific-cod",
+      "weight": 0.02
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "pacific-salmon",
+      "weight": 0.05
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "seals",
+      "weight": 0.148
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "skates-sculpins",
+      "weight": 0.014
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "steller-sea-lions",
+      "weight": 0.599
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "toothed-whales",
+      "weight": 0.088
+    },
+    {
+      "prey": "forage-fish",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.038
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "adult-pollock",
+      "weight": 0.13
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "baleen-whales",
+      "weight": 0.042
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "deepwater-fishes",
+      "weight": 0.084
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "flatfishes",
+      "weight": 0.315
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "pacific-cod",
+      "weight": 0.074
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "seabirds",
+      "weight": 0.604
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "seals",
+      "weight": 0.115
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "skates-sculpins",
+      "weight": 0.026
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "steller-sea-lions",
+      "weight": 0.185
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "toothed-whales",
+      "weight": 0.047
+    },
+    {
+      "prey": "juvenile-pollock",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.02
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "adult-pollock",
+      "weight": 0.431
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.245
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.6
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "deepwater-fishes",
+      "weight": 0.114
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "flatfishes",
+      "weight": 0.075
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "forage-fish",
+      "weight": 0.9
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.65
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "juvenile-pollock",
+      "weight": 0.33
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "pacific-cod",
+      "weight": 0.024
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "pacific-herring",
+      "weight": 0.9
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "pacific-salmon",
+      "weight": 0.065
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.116
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seals",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "shrimp",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "skates-sculpins",
+      "weight": 0.002
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "adult-pollock",
+      "weight": 0.007
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "flatfishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "seals",
+      "weight": 0.029
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "skates-sculpins",
+      "weight": 0.003
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "steller-sea-lions",
+      "weight": 0.019
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "toothed-whales",
+      "weight": 0.032
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.012
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "baleen-whales",
+      "weight": 0.005
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "deepwater-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "flatfishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "pacific-cod",
+      "weight": 0.01
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "pacific-salmon",
+      "weight": 0.004
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "seals",
+      "weight": 0.009
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "skates-sculpins",
+      "weight": 0.001
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "steller-sea-lions",
+      "weight": 0.035
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "toothed-whales",
+      "weight": 0.005
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.002
+    },
+    {
+      "prey": "pacific-salmon",
+      "predator": "seals",
+      "weight": 0.001
+    },
+    {
+      "prey": "pacific-salmon",
+      "predator": "steller-sea-lions",
+      "weight": 0.002
+    },
+    {
+      "prey": "pacific-salmon",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-amphipods",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "seals",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "shrimp",
+      "predator": "adult-pollock",
+      "weight": 0.031
+    },
+    {
+      "prey": "shrimp",
+      "predator": "baleen-whales",
+      "weight": 0.028
+    },
+    {
+      "prey": "shrimp",
+      "predator": "benthic-invertebrates",
+      "weight": 0.001
+    },
+    {
+      "prey": "shrimp",
+      "predator": "deepwater-fishes",
+      "weight": 0.178
+    },
+    {
+      "prey": "shrimp",
+      "predator": "flatfishes",
+      "weight": 0.037
+    },
+    {
+      "prey": "shrimp",
+      "predator": "jellyfish",
+      "weight": 0.011
+    },
+    {
+      "prey": "shrimp",
+      "predator": "pacific-cod",
+      "weight": 0.055
+    },
+    {
+      "prey": "shrimp",
+      "predator": "pacific-salmon",
+      "weight": 0.001
+    },
+    {
+      "prey": "shrimp",
+      "predator": "seals",
+      "weight": 0.14
+    },
+    {
+      "prey": "shrimp",
+      "predator": "skates-sculpins",
+      "weight": 0.211
+    },
+    {
+      "prey": "shrimp",
+      "predator": "toothed-whales",
+      "weight": 0.043
+    },
+    {
+      "prey": "shrimp",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.129
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "flatfishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "jellyfish",
+      "weight": 0.002
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "pacific-cod",
+      "weight": 0.005
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "seabirds",
+      "weight": 0.106
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "seals",
+      "weight": 0.01
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "steller-sea-lions",
+      "weight": 0.006
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "toothed-whales",
+      "weight": 0.011
+    },
+    {
+      "prey": "skates-sculpins",
+      "predator": "walrus-bearded-seals",
+      "weight": 0.004
+    },
+    {
+      "prey": "walrus-bearded-seals",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    }
+  ]
+}

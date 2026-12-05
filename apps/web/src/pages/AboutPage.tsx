@@ -175,6 +175,36 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.ecss.2007.06.011',
     note: 'Arbach Leloup et al. 2008, Estuarine, Coastal and Shelf Science 76:111-120; diet matrix Table 3 of the open published PDF, 18 groups + detritus.',
   },
+  {
+    name: 'West Greenland Shelf',
+    href: 'https://www.vliz.be/imisdocs/publications/ocrd/380273.pdf',
+    note: 'Pedersen & Zeller 2001, Fisheries Centre Research Reports 9(4):111-127 (open volume); 1997 diet matrix Table 2, 21 groups + detritus mapped one-to-one.',
+  },
+  {
+    name: 'Hudson Bay',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2013.02.005',
+    note: 'Hoover, Pitcher & Christensen 2013, Ecological Modelling 264:130-142; diet percentages from the open supplement S.1, 40 groups pooled to 25.',
+  },
+  {
+    name: 'Eastern Chukchi Sea',
+    href: 'https://doi.org/10.7289/V5/TM-AFSC-318',
+    note: 'Whitehouse & Aydin 2016, NOAA Technical Memorandum NMFS-AFSC-318 (open report); Appendix Table A1 diet matrix, 57 groups pooled to 25.',
+  },
+  {
+    name: 'Eastern Bering Sea',
+    href: 'https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-130.pdf',
+    note: 'Aydin, Lapko, Radchenko & Livingston 2002, NOAA Technical Memorandum NMFS-AFSC-130 (open report); Appendix Table B4 diet matrix, 38 groups (1979-85) pooled to 25.',
+  },
+  {
+    name: 'Midtdalsbreen Glacier Foreland',
+    href: 'https://doi.org/10.1657/AAAR0014-046',
+    note: 'Hågvar & Pedersen 2015, Arctic, Antarctic, and Alpine Research 47(3):561-572 (open PDF); gut-content matrices Tables 1-3, all edges qualitative.',
+  },
+  {
+    name: 'Freeling Springs',
+    href: 'https://doi.org/10.1002/ece3.5648',
+    note: 'Moran, Wong & Thompson 2019, Ecology and Evolution 9:11464-11475 (CC BY); community, isotope and feeding-group data via the CC0 Dryad deposit 10.5061/dryad.j18jt4n; all edges qualitative.',
+  },
 ]
 
 function ArrowUpRightIcon() {

@@ -1,0 +1,439 @@
+{
+  "meta": {
+    "id": "west-greenland-shelf",
+    "name": "West Greenland Shelf",
+    "location": "West Greenland shelf & Davis Strait, Greenland (NAFO Subarea 1)",
+    "biome": "marine",
+    "lat": 66.0,
+    "lng": -53.0,
+    "provenance": "empirical",
+    "tagline": "After the cod vanished in 1992, northern shrimp inherited this sub-Arctic shelf - and its whales, seals and fisheries",
+    "citations": [
+      "Pedersen, S.A. & Zeller, D. (2001). A mass balance model for the West Greenland marine ecosystem. In: Zeller, D., Christensen, V. & Pauly, D. (eds.) Fisheries Impacts on North Atlantic Ecosystems: Models and Analyses. Fisheries Centre Research Reports 9(4): 111-127. Fisheries Centre, University of British Columbia, Vancouver. https://www.vliz.be/imisdocs/publications/ocrd/380273.pdf"
+    ],
+    "sourceUrl": "https://www.vliz.be/imisdocs/publications/ocrd/380273.pdf",
+    "licenseNote": "Structure and diet composition are from Pedersen & Zeller (2001, Fisheries Centre Research Reports 9(4): 111-127): the 21-functional-group plus detritus Ecopath model of the West Greenland shelf (0-1,500 m, 240,000 km2) balanced for 1997 conditions. Nodes map one-to-one onto the source's 22 compartments (21 groups + detritus) - no aggregation was needed to fit the 25-node ceiling. Edge weights are the diet fractions printed in the source's Table 2 (p. 117), transcribed cell-by-cell from the open volume PDF and verified against the printed matrix (every predator column sums to 1.00 within rounding). Trophic levels are the source's published values from Table 1 (p. 116). Two printed features are omitted as non-edges: the nine diagonal cells (within-group predation, e.g. juvenile Greenland halibut eating smaller juveniles, or large zooplankton eating smaller members of the same pool), which would be self-loops here, and the Import row (0.229 / 0.230 / 0.300 of the baleen-whale, toothed-mammal and seal diets), which is food taken outside the model area by migrant animals in winter, not a compartment - so those three predators' weights sum to 0.771 / 0.770 / 0.700. Diet data are the source's own: stomach-content analyses of key fish sampled 1990-1992 on the shelf between 61 deg 52' N and 69 deg 30' N (Pedersen & Riget 1991, 1993; Grunwald 1992, 1998; Pedersen 1994, 1995), with marine-mammal diets after Mosbech et al. (1998), Born (1999), Kapel (2000) and Vikingsson & Kapel (2000). The source's capelin and sandeel are inside 'Other pelagic fish' and Calanus is not a standalone group, so no such nodes exist here (the source measured them pooled). The authors state the model 'should be considered a preliminary version' (Model balancing section). The report is an open Fisheries Centre Research Report made freely available by the publisher; reuse requires citing Pedersen & Zeller (2001).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae - the spring and summer bloom that powers the West Greenland shelf (about 90 g C per m2 per year measured in Disko Bay). Functional group aggregating the source's single phytoplankton compartment; biomass values were assumed from northern Norwegian waters for lack of local data, as the source states.",
+      "layout": {
+        "x": 30,
+        "y": 4
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter - sinking bloom debris, carcasses and fishery discards - the recycled fuel of the seafloor web. Functional group aggregating the source's single detritus compartment; eaten directly by benthos, shrimp, flatfishes and even large zooplankton.",
+      "layout": {
+        "x": 74,
+        "y": 5
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest grazers - zooplankton under 1 mm, mostly small copepods and their larvae. Functional group aggregating the source's small-zooplankton compartment, split from large zooplankton at the 1 mm size boundary the source used; the source did not resolve species, so none are named here.",
+      "layout": {
+        "x": 52,
+        "y": 25
+      }
+    },
+    {
+      "id": "benthos",
+      "displayName": "Benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "The seafloor community: echinoderms, polychaetes, molluscs, miscellaneous crustaceans, nematodes and other meiofauna - the targeted catch here is mainly snow crab and Iceland scallop. Functional group aggregating the source's single benthos compartment; feeds mostly on detritus and plankton, with a small within-group flow omitted as a self-loop.",
+      "layout": {
+        "x": 84,
+        "y": 27
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "The big grazers - zooplankton of 1 mm and larger. Functional group aggregating the source's large-zooplankton compartment (biomass assumed similar to northern Norway for lack of local estimates); the single most important food of seabirds (53% of diet), squid (75%) and redfish, and half of the small-zooplankton compartment's diet is eaten by this pool's larger members - that within-pool flow is omitted as a self-loop.",
+      "layout": {
+        "x": 30,
+        "y": 33
+      }
+    },
+    {
+      "id": "northern-shrimp",
+      "displayName": "Northern shrimp",
+      "kind": "species",
+      "trophicLevel": 2.7,
+      "functionalRole": "primary-consumer",
+      "description": "Northern shrimp (Pandalus borealis), tracked as its own compartment - the target of West Greenland's largest fishery (64,000 tonnes in 1997) and the species that prospered as the cod disappeared. Eats detritus, zooplankton and benthos; eaten by cod, halibut, redfish, seals and rays.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pandalus_borealis"
+      },
+      "layout": {
+        "x": 66,
+        "y": 41
+      }
+    },
+    {
+      "id": "thorny-ray",
+      "displayName": "Thorny ray",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Thorny ray (Raja radiata), tracked as its own compartment - a small skate taken only as shrimp-trawl bycatch (about 620 tonnes). A bottom feeder: half its diet is benthos, the rest shrimp, small fishes and detritus.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Thorny_skate"
+      },
+      "layout": {
+        "x": 90,
+        "y": 50
+      }
+    },
+    {
+      "id": "long-rough-dab",
+      "displayName": "Long rough dab",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Long rough dab (Hippoglossoides platessoides), tracked as its own compartment - a small flatfish of the shelf taken only as bycatch. Its diet is mainly benthos, northern shrimp and detritus.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Long_rough_dab"
+      },
+      "layout": {
+        "x": 78,
+        "y": 52
+      }
+    },
+    {
+      "id": "other-bottom-fish",
+      "displayName": "Other bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "The demersal remainder: wolffishes, sculpins, eelpouts, snailfishes, lumpfish, grenadiers, hagfish, the Greenland shark and stragglers such as haddock and ogac - dozens of species the source pooled. Functional group aggregating the source's other-bottom-fish compartment; a benthos specialist (65% of diet) that in turn feeds cod, halibut and marine mammals.",
+      "layout": {
+        "x": 58,
+        "y": 54
+      }
+    },
+    {
+      "id": "polar-cod",
+      "displayName": "Polar cod",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Polar cod (Boreogadus saida), tracked as its own compartment - the Arctic gadid, taken only as shrimp-fishery bycatch. A zooplankton specialist (60% large, 40% small zooplankton) and a key forage fish: a quarter of the seals' diet and 16% of adult Greenland halibut's.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_cod"
+      },
+      "layout": {
+        "x": 40,
+        "y": 56
+      }
+    },
+    {
+      "id": "other-pelagic-fish",
+      "displayName": "Other pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "The open-water forage pool: capelin, sandeels, deep-sea smelt, glacier lanternfish and other myctophids, scaleless black dragonfish and their relatives. Functional group aggregating the source's other-pelagic-fish compartment - the source measured capelin and sandeel pooled here, so they cannot be shown as separate nodes; the single biggest food of toothed whales, seabirds and adult cod, with a small within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 20,
+        "y": 57
+      }
+    },
+    {
+      "id": "redfish-juvenile",
+      "displayName": "Juvenile redfish",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young redfish (Sebastes mentella and S. marinus, which the source pooled). Life-stage group of the source's juvenile-redfish compartment (under 14 cm), mostly discarded bycatch of the shrimp trawl (about 5,700 tonnes); eats zooplankton and small fishes, and is eaten by cod, halibut, rays and larger redfish.",
+      "layout": {
+        "x": 48,
+        "y": 63
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid, above all the boreoatlantic gonate squid (Gonatus fabricii). Functional group aggregating the source's single squid compartment (assumed 90% zooplankton feeders after Kristensen 1984); an important forage item for toothed whales and Greenland halibut.",
+      "layout": {
+        "x": 10,
+        "y": 64
+      }
+    },
+    {
+      "id": "redfish-adult",
+      "displayName": "Redfish",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Adult redfish (Sebastes marinus and S. mentella over 14 cm, which the source pooled). Life-stage group of the source's adult-redfish compartment; a slow-growing zooplankton-and-small-fish feeder whose biomass fell alongside cod in the 1990s, as the source notes.",
+      "layout": {
+        "x": 56,
+        "y": 69
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "The great whales: blue, bowhead, fin, humpback, minke and sei whales. Functional group aggregating the source's single baleen-whale compartment (species list in its Table 4); filter-feeders on large zooplankton (46% of diet) and small pelagic fish. About 23% of the diet is food imported from outside the model area by winter migrants (the source's Import row), which is not drawn as an edge.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Humpback_whale"
+      },
+      "layout": {
+        "x": 24,
+        "y": 71
+      }
+    },
+    {
+      "id": "cod-juvenile",
+      "displayName": "Juvenile cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young Atlantic cod (Gadus morhua), ages 0-3 and under 35 cm. Life-stage group of the source's juvenile-cod compartment; a benthos-and-small-fish feeder that survives on a shrimp-trawl bycatch of zero reported catch, and a minor cannibalism flow from adults is kept while its own within-group flow is omitted as a self-loop.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 68,
+        "y": 73
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "The breeding seabird community: thick-billed murres, black guillemots, kittiwakes, fulmars, eiders, gulls, puffins, razorbills, Arctic terns and their kin. Functional group aggregating the source's single seabirds compartment (species list in its Table 5); half their diet is large zooplankton, the rest mostly small pelagic fish.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Thick-billed_murre"
+      },
+      "layout": {
+        "x": 36,
+        "y": 75
+      }
+    },
+    {
+      "id": "greenland-halibut-juvenile",
+      "displayName": "Juvenile Greenland halibut",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young Greenland halibut (Reinhardtius hippoglossoides), ages 0-4. Life-stage group of the source's juvenile-halibut compartment - almost entirely discarded bycatch of the shrimp fishery (5,726 tonnes in 1997); eats zooplankton, shrimp and small fishes, with a within-group flow omitted as a self-loop.",
+      "layout": {
+        "x": 74,
+        "y": 77
+      }
+    },
+    {
+      "id": "cod-adult",
+      "displayName": "Atlantic cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Adult Atlantic cod (Gadus morhua), 4 years and older. Life-stage group of the source's adult-cod compartment - the fish that defined this ecosystem until the offshore stock virtually disappeared in 1992 (1997 catch: 891 tonnes, incidental only). Its 1997 diet still reads like the old regime: small pelagic fish (24%), shrimp (20%), bottom fish and benthos.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 52,
+        "y": 79
+      }
+    },
+    {
+      "id": "greenland-halibut-adult",
+      "displayName": "Greenland halibut",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Adult Greenland halibut (Reinhardtius hippoglossoides), 5 years and older - the deep-water flatfish that became the shelf's signature fishery after cod (about 20,000 tonnes taken inshore in 1997). Life-stage group of the source's adult-halibut compartment; eats other bottom fish, small pelagic fish, polar cod, shrimp and squid.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Greenland_halibut"
+      },
+      "layout": {
+        "x": 62,
+        "y": 83
+      }
+    },
+    {
+      "id": "seals",
+      "displayName": "Seals & walrus",
+      "kind": "functional-group",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "The pinnipeds: harp, ringed, bearded, harbour and hooded seals plus walrus. Functional group aggregating the source's single seal compartment (species list in its Table 4); a polar-cod specialist (25% of diet) that also takes small pelagic fish and juvenile halibut. About 30% of the diet is food imported from outside the model area (the source's Import row), not drawn as an edge.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harp_seal"
+      },
+      "layout": {
+        "x": 46,
+        "y": 88
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.4,
+      "functionalRole": "top-consumer",
+      "description": "The odontocetes: white-beaked and white-sided dolphins, harbour porpoise, killer whale, narwhal, beluga, pilot whale, sperm and bottlenose whales. Functional group aggregating the source's single toothed-mammal compartment (species list in its Table 4); the top predator of the shelf, eating small pelagic fish (30%), squid, polar cod and even seals. About 23% of the diet is food imported from outside the model area by winter migrants (the source's Import row), not drawn as an edge.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Narwhal"
+      },
+      "layout": {
+        "x": 30,
+        "y": 92
+      }
+    }
+  ],
+  "edges": [
+    { "prey": "seals", "predator": "toothed-whales", "weight": 0.01 },
+    { "prey": "cod-juvenile", "predator": "cod-adult", "weight": 0.01 },
+    { "prey": "greenland-halibut-juvenile", "predator": "toothed-whales", "weight": 0.05 },
+    { "prey": "greenland-halibut-juvenile", "predator": "seals", "weight": 0.05 },
+    { "prey": "greenland-halibut-juvenile", "predator": "greenland-halibut-adult", "weight": 0.005 },
+    { "prey": "greenland-halibut-juvenile", "predator": "redfish-adult", "weight": 0.01 },
+    { "prey": "greenland-halibut-juvenile", "predator": "redfish-juvenile", "weight": 0.03 },
+    { "prey": "redfish-adult", "predator": "toothed-whales", "weight": 0.02 },
+    { "prey": "redfish-adult", "predator": "seals", "weight": 0.002 },
+    { "prey": "redfish-adult", "predator": "cod-adult", "weight": 0.01 },
+    { "prey": "redfish-adult", "predator": "greenland-halibut-adult", "weight": 0.005 },
+    { "prey": "redfish-juvenile", "predator": "toothed-whales", "weight": 0.01 },
+    { "prey": "redfish-juvenile", "predator": "seals", "weight": 0.005 },
+    { "prey": "redfish-juvenile", "predator": "cod-adult", "weight": 0.05 },
+    { "prey": "redfish-juvenile", "predator": "cod-juvenile", "weight": 0.05 },
+    { "prey": "redfish-juvenile", "predator": "greenland-halibut-adult", "weight": 0.02 },
+    { "prey": "redfish-juvenile", "predator": "greenland-halibut-juvenile", "weight": 0.05 },
+    { "prey": "redfish-juvenile", "predator": "redfish-adult", "weight": 0.03 },
+    { "prey": "redfish-juvenile", "predator": "thorny-ray", "weight": 0.05 },
+    { "prey": "redfish-juvenile", "predator": "other-bottom-fish", "weight": 0.01 },
+    { "prey": "polar-cod", "predator": "toothed-whales", "weight": 0.05 },
+    { "prey": "polar-cod", "predator": "seals", "weight": 0.246 },
+    { "prey": "polar-cod", "predator": "seabirds", "weight": 0.053 },
+    { "prey": "polar-cod", "predator": "cod-adult", "weight": 0.01 },
+    { "prey": "polar-cod", "predator": "greenland-halibut-adult", "weight": 0.155 },
+    { "prey": "polar-cod", "predator": "greenland-halibut-juvenile", "weight": 0.05 },
+    { "prey": "polar-cod", "predator": "other-bottom-fish", "weight": 0.01 },
+    { "prey": "long-rough-dab", "predator": "cod-adult", "weight": 0.01 },
+    { "prey": "long-rough-dab", "predator": "greenland-halibut-adult", "weight": 0.005 },
+    { "prey": "long-rough-dab", "predator": "other-bottom-fish", "weight": 0.01 },
+    { "prey": "other-pelagic-fish", "predator": "baleen-whales", "weight": 0.2 },
+    { "prey": "other-pelagic-fish", "predator": "toothed-whales", "weight": 0.295 },
+    { "prey": "other-pelagic-fish", "predator": "seals", "weight": 0.2 },
+    { "prey": "other-pelagic-fish", "predator": "seabirds", "weight": 0.316 },
+    { "prey": "other-pelagic-fish", "predator": "cod-adult", "weight": 0.24 },
+    { "prey": "other-pelagic-fish", "predator": "cod-juvenile", "weight": 0.2 },
+    { "prey": "other-pelagic-fish", "predator": "greenland-halibut-adult", "weight": 0.2 },
+    { "prey": "other-pelagic-fish", "predator": "greenland-halibut-juvenile", "weight": 0.2 },
+    { "prey": "other-pelagic-fish", "predator": "redfish-adult", "weight": 0.08 },
+    { "prey": "other-pelagic-fish", "predator": "other-bottom-fish", "weight": 0.01 },
+    { "prey": "other-pelagic-fish", "predator": "squid", "weight": 0.09 },
+    { "prey": "other-bottom-fish", "predator": "baleen-whales", "weight": 0.038 },
+    { "prey": "other-bottom-fish", "predator": "toothed-whales", "weight": 0.06 },
+    { "prey": "other-bottom-fish", "predator": "seals", "weight": 0.047 },
+    { "prey": "other-bottom-fish", "predator": "cod-adult", "weight": 0.15 },
+    { "prey": "other-bottom-fish", "predator": "cod-juvenile", "weight": 0.185 },
+    { "prey": "other-bottom-fish", "predator": "greenland-halibut-adult", "weight": 0.21 },
+    { "prey": "other-bottom-fish", "predator": "greenland-halibut-juvenile", "weight": 0.05 },
+    { "prey": "northern-shrimp", "predator": "toothed-whales", "weight": 0.02 },
+    { "prey": "northern-shrimp", "predator": "seals", "weight": 0.02 },
+    { "prey": "northern-shrimp", "predator": "cod-adult", "weight": 0.2 },
+    { "prey": "northern-shrimp", "predator": "cod-juvenile", "weight": 0.1 },
+    { "prey": "northern-shrimp", "predator": "greenland-halibut-adult", "weight": 0.15 },
+    { "prey": "northern-shrimp", "predator": "greenland-halibut-juvenile", "weight": 0.2 },
+    { "prey": "northern-shrimp", "predator": "redfish-adult", "weight": 0.2 },
+    { "prey": "northern-shrimp", "predator": "redfish-juvenile", "weight": 0.03 },
+    { "prey": "northern-shrimp", "predator": "thorny-ray", "weight": 0.1 },
+    { "prey": "northern-shrimp", "predator": "long-rough-dab", "weight": 0.1 },
+    { "prey": "northern-shrimp", "predator": "other-bottom-fish", "weight": 0.05 },
+    { "prey": "benthos", "predator": "toothed-whales", "weight": 0.05 },
+    { "prey": "benthos", "predator": "seabirds", "weight": 0.053 },
+    { "prey": "benthos", "predator": "cod-adult", "weight": 0.119 },
+    { "prey": "benthos", "predator": "cod-juvenile", "weight": 0.205 },
+    { "prey": "benthos", "predator": "greenland-halibut-adult", "weight": 0.15 },
+    { "prey": "benthos", "predator": "greenland-halibut-juvenile", "weight": 0.1 },
+    { "prey": "benthos", "predator": "redfish-adult", "weight": 0.05 },
+    { "prey": "benthos", "predator": "thorny-ray", "weight": 0.5 },
+    { "prey": "benthos", "predator": "long-rough-dab", "weight": 0.65 },
+    { "prey": "benthos", "predator": "other-pelagic-fish", "weight": 0.06 },
+    { "prey": "benthos", "predator": "other-bottom-fish", "weight": 0.65 },
+    { "prey": "benthos", "predator": "northern-shrimp", "weight": 0.2 },
+    { "prey": "squid", "predator": "toothed-whales", "weight": 0.12 },
+    { "prey": "squid", "predator": "seals", "weight": 0.03 },
+    { "prey": "squid", "predator": "seabirds", "weight": 0.053 },
+    { "prey": "squid", "predator": "cod-adult", "weight": 0.04 },
+    { "prey": "squid", "predator": "greenland-halibut-adult", "weight": 0.1 },
+    { "prey": "squid", "predator": "greenland-halibut-juvenile", "weight": 0.05 },
+    { "prey": "squid", "predator": "redfish-adult", "weight": 0.01 },
+    { "prey": "squid", "predator": "redfish-juvenile", "weight": 0.08 },
+    { "prey": "squid", "predator": "other-pelagic-fish", "weight": 0.02 },
+    { "prey": "squid", "predator": "other-bottom-fish", "weight": 0.01 },
+    { "prey": "large-zooplankton", "predator": "baleen-whales", "weight": 0.464 },
+    { "prey": "large-zooplankton", "predator": "toothed-whales", "weight": 0.045 },
+    { "prey": "large-zooplankton", "predator": "seals", "weight": 0.1 },
+    { "prey": "large-zooplankton", "predator": "seabirds", "weight": 0.526 },
+    { "prey": "large-zooplankton", "predator": "cod-adult", "weight": 0.14 },
+    { "prey": "large-zooplankton", "predator": "cod-juvenile", "weight": 0.2 },
+    { "prey": "large-zooplankton", "predator": "greenland-halibut-juvenile", "weight": 0.25 },
+    { "prey": "large-zooplankton", "predator": "redfish-adult", "weight": 0.52 },
+    { "prey": "large-zooplankton", "predator": "redfish-juvenile", "weight": 0.61 },
+    { "prey": "large-zooplankton", "predator": "polar-cod", "weight": 0.6 },
+    { "prey": "large-zooplankton", "predator": "thorny-ray", "weight": 0.05 },
+    { "prey": "large-zooplankton", "predator": "other-pelagic-fish", "weight": 0.6 },
+    { "prey": "large-zooplankton", "predator": "other-bottom-fish", "weight": 0.1 },
+    { "prey": "large-zooplankton", "predator": "northern-shrimp", "weight": 0.1 },
+    { "prey": "large-zooplankton", "predator": "benthos", "weight": 0.04 },
+    { "prey": "large-zooplankton", "predator": "squid", "weight": 0.75 },
+    { "prey": "small-zooplankton", "predator": "baleen-whales", "weight": 0.069 },
+    { "prey": "small-zooplankton", "predator": "cod-adult", "weight": 0.02 },
+    { "prey": "small-zooplankton", "predator": "cod-juvenile", "weight": 0.05 },
+    { "prey": "small-zooplankton", "predator": "redfish-adult", "weight": 0.1 },
+    { "prey": "small-zooplankton", "predator": "redfish-juvenile", "weight": 0.22 },
+    { "prey": "small-zooplankton", "predator": "polar-cod", "weight": 0.4 },
+    { "prey": "small-zooplankton", "predator": "other-pelagic-fish", "weight": 0.27 },
+    { "prey": "small-zooplankton", "predator": "northern-shrimp", "weight": 0.25 },
+    { "prey": "small-zooplankton", "predator": "benthos", "weight": 0.07 },
+    { "prey": "small-zooplankton", "predator": "squid", "weight": 0.15 },
+    { "prey": "small-zooplankton", "predator": "large-zooplankton", "weight": 0.5 },
+    { "prey": "phytoplankton", "predator": "northern-shrimp", "weight": 0.05 },
+    { "prey": "phytoplankton", "predator": "benthos", "weight": 0.02 },
+    { "prey": "phytoplankton", "predator": "large-zooplankton", "weight": 0.4 },
+    { "prey": "phytoplankton", "predator": "small-zooplankton", "weight": 0.83 },
+    { "prey": "detritus", "predator": "thorny-ray", "weight": 0.3 },
+    { "prey": "detritus", "predator": "long-rough-dab", "weight": 0.25 },
+    { "prey": "detritus", "predator": "other-bottom-fish", "weight": 0.1 },
+    { "prey": "detritus", "predator": "northern-shrimp", "weight": 0.4 },
+    { "prey": "detritus", "predator": "benthos", "weight": 0.8 },
+    { "prey": "detritus", "predator": "large-zooplankton", "weight": 0.05 },
+    { "prey": "detritus", "predator": "small-zooplankton", "weight": 0.15 }
+  ]
+}

@@ -1,0 +1,1122 @@
+{
+  "meta": {
+    "id": "eastern-chukchi-sea",
+    "name": "Eastern Chukchi Sea",
+    "location": "Eastern Chukchi Sea, Arctic Ocean (Alaska, USA)",
+    "biome": "marine",
+    "lat": 70.0,
+    "lng": -168.0,
+    "provenance": "empirical",
+    "tagline": "The most bottom-heavy web in the atlas: clams and amphipods feed walruses, gray whales and the Chukchi's seals",
+    "citations": [
+      "Whitehouse, G.A. & Aydin, K. (2016). Trophic Structure of the Eastern Chukchi Sea: An Updated Mass Balance Food Web Model. NOAA Technical Memorandum NMFS-AFSC-318, 175 pp. https://doi.org/10.7289/V5/TM-AFSC-318"
+    ],
+    "sourceUrl": "https://doi.org/10.7289/V5/TM-AFSC-318",
+    "licenseNote": "Structure and diet composition are from Whitehouse & Aydin (2016, NOAA Technical Memorandum NMFS-AFSC-318): the 57-functional-group (incl. two detritus groups) Ecopath model of the eastern Chukchi Sea. Edge weights are the diet fractions printed in Appendix Table A1 (pp. 165-172, full diet matrix), transcribed cell-by-cell from the open NOAA PDF and verified against the printed matrix (every predator column sums to 1.00 within rounding); trophic levels are the source's published values from Table 2 (pp. 10-11), averaged across pooled compartments. Curation and pooling: the 57 published groups were pooled to 25 nodes - the two polar-bear populations (Chukchi, Southern Beaufort Sea) into polar-bears; the ringed-seal and spotted-seal compartments into ringed-seal; the six bird compartments (procellarids, cormorants, scolopacids, larids, piscivorous alcids, planktivorous alcids) into seabirds; large-mouth and small-mouth flatfish with the Alaska skate into flatfishes-skate; large-mouth sculpin, other sculpin, eelpout and the two snailfish compartments into bottom-fishes; pelagic forage fish, miscellaneous shallow fish and outgoing/returning salmon into pelagic-fishes; walleye pollock, Pacific cod and saffron cod into cods; snails, other crabs, miscellaneous crustaceans, sea stars, brittle stars, basket stars, urchins/dollars/cucumbers, sponge, benthic urochordates, anemones and corals into other-bottom-invertebrates; polychaetes with 'worms etc.' into marine-worms; jellyfish with other zooplankton into other-zooplankton; pelagic with benthic microbes into microbes; and pelagic with benthic detritus into detritus - each pooling is also stated in the node's description. Edge weights were derived from the published matrix after pooling: for prey pools the weight is the sum of the source diet fractions of all prey in the pool for that source predator; for predator nodes pooling several source compartments the component fractions are averaged (Ecopath-style aggregation, so a pooled predator's weights still sum to approximately 1); rounded to 3 decimals. Within-pool flows are omitted as self-loops (bottom-fishes 15.8%, other-zooplankton 11.3%, other-bottom-invertebrates 8.9%, pelagic-fishes 4.7%, flatfishes-skate 3.0%, arctic-cod cannibalism 0.8%, seabirds 0.1%, cods 0.02%), so those nodes' diet weights sum to less than 1. The 18 cells the source prints as 0.0000 ('prey items present in trace amounts', Appendix Table A1 note) plus four pooled links that fall below 0.0005 after averaging are drawn as qualitative edges (documented, unquantified). Beluga, gray whale, bowhead, Pacific walrus, bearded seal, Arctic cod and snow crab map one-to-one onto source compartments. Diet data are the report's own synthesis of regional stomach-content and literature sources documented group-by-group in its functional-group accounts. The report is a US government technical memorandum made freely available by NOAA; reuse requires citing Whitehouse & Aydin (2016).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The phytoplankton bloom of the Chukchi shelf - fuelled by the nutrient-rich Pacific water flowing north through Bering Strait. Functional group aggregating the source's single phytoplankton compartment; half the copepod diet and 60% of the other-zooplankton diet.",
+      "layout": {
+        "x": 26,
+        "y": 4
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter - pelagic detritus sinking from the bloom and benthic detritus accumulated in the shelf sediments. Functional group pooling the source's pelagic-detritus and benthic-detritus compartments, pooled to fit the 25-node ceiling; the base of the bottom web: 75% of the bivalve diet, 50% of benthic amphipods and 27% of snow crabs.",
+      "layout": {
+        "x": 76,
+        "y": 4
+      }
+    },
+    {
+      "id": "microbes",
+      "displayName": "Microbes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Pelagic and benthic bacteria and other micro-organisms that decompose detritus and re-package it for the web. Functional group pooling the source's pelagic-microbe and benthic-microbe compartments; benthic microbes are half the benthic-amphipod diet and a quarter of the bivalve diet.",
+      "layout": {
+        "x": 52,
+        "y": 24
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Clams and other bivalves of the shelf sediments. Functional group aggregating the source's single bivalve compartment; filter-feeders on benthic detritus (75%) and microbes, and the foundation of the bottom pathway: 70% of the walrus diet and 33% of the bearded seal's.",
+      "layout": {
+        "x": 80,
+        "y": 27
+      }
+    },
+    {
+      "id": "benthic-amphipods",
+      "displayName": "Benthic amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic amphipods - the dense amphipod beds of the Chukchi shelf. Functional group aggregating the source's single benthic-amphipod compartment; they eat benthic microbes (50%) and detritus (50%), and are 90% of the gray whale's diet - the single strongest link in the web.",
+      "layout": {
+        "x": 62,
+        "y": 30
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods - the herbivorous zooplankton of the shelf waters. Functional group aggregating the source's single copepod compartment; half phytoplankton and half pelagic microbes in the diet, and 71% of the bowhead's.",
+      "layout": {
+        "x": 30,
+        "y": 32
+      }
+    },
+    {
+      "id": "marine-worms",
+      "displayName": "Marine worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Marine worms: polychaetes and other worm groups of the seafloor. Functional group pooling the source's polychaete and 'worms etc.' compartments; a main food of snow crabs (30%) and bottom fishes.",
+      "layout": {
+        "x": 66,
+        "y": 35
+      }
+    },
+    {
+      "id": "other-bottom-invertebrates",
+      "displayName": "Other bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "The rest of the bottom community: snails, other crabs, miscellaneous crustaceans, sea stars, brittle and basket stars, urchins, sand dollars and sea cucumbers, sponges, anemones, corals and tunicates. Functional group pooling the source's eleven remaining benthic compartments, pooled to fit the 25-node ceiling; mostly detritus- and microbe-feeders, with a within-pool flow (9%) omitted as a self-loop.",
+      "layout": {
+        "x": 88,
+        "y": 38
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps of the shelf waters and seafloor. Functional group aggregating the source's single shrimp compartment; a favourite prey of seals, belugas, Arctic cod and cods.",
+      "layout": {
+        "x": 44,
+        "y": 40
+      }
+    },
+    {
+      "id": "other-zooplankton",
+      "displayName": "Other zooplankton & jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "The mixed zooplankton pool plus the gelatinous predators: chaetognaths, medusae and other zooplankton, with the jellyfish compartment pooled in. Functional group pooling the source's other-zooplankton and jellyfish compartments; they eat copepods (46%) and phytoplankton (33%), with an 11% within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 18,
+        "y": 42
+      }
+    },
+    {
+      "id": "snow-crab",
+      "displayName": "Snow crab",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Snow crab (Chionoecetes opilio), tracked as its own compartment - the signature crab of the northern Bering and Chukchi seas and a commercial fishery species. Eats marine worms (30%), benthic detritus (27%) and bivalves (21%).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Snow_crab"
+      },
+      "layout": {
+        "x": 56,
+        "y": 46
+      }
+    },
+    {
+      "id": "pacific-walrus",
+      "displayName": "Pacific walrus",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pacific walrus (Odobenus rosmarus divergens), tracked as its own compartment - the tusked bottom-feeder hauling out on the Chukchi coast. Its diet is 70% bivalves, with urchins, snails, amphipods and worms making up most of the rest.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Walrus"
+      },
+      "layout": {
+        "x": 74,
+        "y": 50
+      }
+    },
+    {
+      "id": "gray-whale",
+      "displayName": "Gray whale",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gray whale (Eschrichtius robustus), tracked as its own compartment - the bottom-plowing giant that summers on the Chukchi shelf. The most bottom-heavy diet in the web: 90% benthic amphipods, the rest clams and other bottom invertebrates.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gray_whale"
+      },
+      "layout": {
+        "x": 90,
+        "y": 52
+      }
+    },
+    {
+      "id": "bowhead",
+      "displayName": "Bowhead whale",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bowhead whale (Balaena mysticetus), tracked as its own compartment - the ice-adapted baleen whale that migrates past Point Barrow. A zooplankton skimmer: 71% copepods and 24% other zooplankton.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bowhead_whale"
+      },
+      "layout": {
+        "x": 12,
+        "y": 54
+      }
+    },
+    {
+      "id": "pelagic-fishes",
+      "displayName": "Pelagic & shallow-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.55,
+      "functionalRole": "intermediate-consumer",
+      "description": "The small pelagic and shallow-water fishes, plus salmon: the source's pelagic-forage-fish and miscellaneous-shallow-fish compartments with outgoing juvenile and returning adult salmon pooled in. Functional group pooling these four compartments; zooplankton feeders (72% of the pooled diet), 55% of the beluga's diet and a quarter of the ringed & spotted seals'.",
+      "layout": {
+        "x": 34,
+        "y": 56
+      }
+    },
+    {
+      "id": "arctic-cod",
+      "displayName": "Arctic cod",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Arctic cod (Boreogadus saida), tracked as its own compartment - the ice-associated forage cod of the high Arctic. Eats copepods (37%) and other zooplankton (28%); the key prey of ringed & spotted seals (33%), belugas (28%) and seabirds (18%), with a small cannibalism flow omitted as a self-loop.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_cod"
+      },
+      "layout": {
+        "x": 50,
+        "y": 58
+      }
+    },
+    {
+      "id": "cods",
+      "displayName": "Cods",
+      "kind": "functional-group",
+      "trophicLevel": 4.07,
+      "functionalRole": "top-consumer",
+      "description": "The larger cods: walleye pollock, Pacific cod and saffron cod. Functional group pooling the source's three cod compartments - the saffron cod is the abundant small cod of the region, while pollock and Pacific cod are at the northern edge of their range; they eat shrimps (30%), Arctic cod (23%) and other fishes.",
+      "layout": {
+        "x": 64,
+        "y": 60
+      }
+    },
+    {
+      "id": "bottom-fishes",
+      "displayName": "Bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.94,
+      "functionalRole": "intermediate-consumer",
+      "description": "The bottom fishes: large-mouth and other sculpins, eelpouts and snailfishes. Functional group pooling the source's five bottom-fish compartments (large-mouth sculpin, other sculpin, eelpout, other snailfish, variegated snailfish), pooled to fit the 25-node ceiling; they eat benthic amphipods (28%), marine worms (21%) and shrimps, with a 16% within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 78,
+        "y": 62
+      }
+    },
+    {
+      "id": "flatfishes-skate",
+      "displayName": "Flatfishes & skate",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "The flatfishes and the Alaska skate: large-mouth and small-mouth flatfishes (flounders and soles) plus the Alaska skate. Functional group pooling the source's two flatfish compartments and its Alaska-skate compartment; bottom feeders on fishes, worms, clams and crustaceans.",
+      "layout": {
+        "x": 88,
+        "y": 66
+      }
+    },
+    {
+      "id": "bearded-seal",
+      "displayName": "Bearded seal",
+      "kind": "species",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bearded seal (Erignathus barbatus), tracked as its own compartment - the large bottom-foraging seal. Eats bivalves (33%), shrimps (25%), snow crabs (19%) and other bottom prey; a quarter of the polar-bear diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bearded_seal"
+      },
+      "layout": {
+        "x": 46,
+        "y": 70
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid and octopuses of the shelf. Functional group aggregating the source's single cephalopods compartment; a minor but widely shared prey of seals, fishes and birds.",
+      "layout": {
+        "x": 24,
+        "y": 68
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.07,
+      "functionalRole": "top-consumer",
+      "description": "The seabird community: fulmars and other procellarids, cormorants, sandpipers and their kin (scolopacids), gulls and terns (larids), and the piscivorous and planktivorous alcids - murres, guillemots, auklets and puffins. Functional group pooling the source's six bird compartments, pooled to fit the 25-node ceiling; the pooled diet spans other zooplankton (33%), small pelagic fishes (20%) and Arctic cod (18%).",
+      "layout": {
+        "x": 36,
+        "y": 74
+      }
+    },
+    {
+      "id": "beluga",
+      "displayName": "Beluga",
+      "kind": "species",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "Beluga (Delphinapterus leucas), tracked as its own compartment - the small white whale that summers in the Chukchi. A forage-fish specialist: 55% small pelagic fishes and 28% Arctic cod.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Beluga_whale"
+      },
+      "layout": {
+        "x": 58,
+        "y": 78
+      }
+    },
+    {
+      "id": "ringed-seal",
+      "displayName": "Ringed & spotted seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.75,
+      "functionalRole": "top-consumer",
+      "description": "Ringed seal (Pusa hispida) with the spotted seal (Phoca largha) pooled in. Functional group pooling the source's ringed-seal and spotted-seal compartments - two small phocid seals the source measured separately, pooled to fit the 25-node ceiling; the pooled diet is led by Arctic cod (33%), small pelagic fishes (25%) and saffron cod (21%).",
+      "layout": {
+        "x": 44,
+        "y": 82
+      }
+    },
+    {
+      "id": "polar-bears",
+      "displayName": "Polar bears",
+      "kind": "functional-group",
+      "trophicLevel": 5.5,
+      "functionalRole": "top-consumer",
+      "description": "Polar bears (Ursus maritimus). Functional group pooling the source's two population compartments - Chukchi and Southern Beaufort Sea - which share one diet; 65% ringed & spotted seals, 25% bearded seals and 10% beluga. The top of the web and the icon of the ice.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_bear"
+      },
+      "layout": {
+        "x": 56,
+        "y": 91
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "arctic-cod",
+      "predator": "bearded-seal",
+      "weight": 0.009
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "beluga",
+      "weight": 0.28
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "bottom-fishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "cods",
+      "weight": 0.231
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "flatfishes-skate",
+      "weight": 0.171
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "ringed-seal",
+      "weight": 0.333
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "seabirds",
+      "weight": 0.18
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "polar-bears",
+      "weight": 0.25
+    },
+    {
+      "prey": "beluga",
+      "predator": "polar-bears",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "arctic-cod",
+      "weight": 0.096
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "bearded-seal",
+      "weight": 0.011
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "bottom-fishes",
+      "weight": 0.28
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "bowhead",
+      "weight": 0.006
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "cods",
+      "weight": 0.073
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "flatfishes-skate",
+      "weight": 0.059
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "gray-whale",
+      "weight": 0.9
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.057
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "pacific-walrus",
+      "weight": 0.045
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "pelagic-fishes",
+      "weight": 0.133
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "ringed-seal",
+      "weight": 0.025
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "seabirds",
+      "weight": 0.027
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-amphipods",
+      "predator": "snow-crab",
+      "weight": 0.055
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bearded-seal",
+      "weight": 0.329
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bottom-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bowhead",
+      "weight": 0.019
+    },
+    {
+      "prey": "bivalves",
+      "predator": "cephalopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "bivalves",
+      "predator": "cods",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves",
+      "predator": "flatfishes-skate",
+      "weight": 0.126
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gray-whale",
+      "weight": 0.043
+    },
+    {
+      "prey": "bivalves",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.145
+    },
+    {
+      "prey": "bivalves",
+      "predator": "pacific-walrus",
+      "weight": 0.699
+    },
+    {
+      "prey": "bivalves",
+      "predator": "pelagic-fishes",
+      "weight": 0.013
+    },
+    {
+      "prey": "bivalves",
+      "predator": "shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "bivalves",
+      "predator": "snow-crab",
+      "weight": 0.207
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "arctic-cod",
+      "weight": 0.013
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "bearded-seal",
+      "weight": 0.059
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "beluga",
+      "weight": 0.03
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "cods",
+      "weight": 0.006
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "flatfishes-skate",
+      "weight": 0.024
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "pelagic-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "ringed-seal",
+      "weight": 0.103
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "seabirds",
+      "weight": 0.027
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pacific-walrus",
+      "weight": 0.01
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "ringed-seal",
+      "weight": 0.01
+    },
+    {
+      "prey": "cods",
+      "predator": "bearded-seal",
+      "weight": 0.018
+    },
+    {
+      "prey": "cods",
+      "predator": "beluga",
+      "weight": 0.036
+    },
+    {
+      "prey": "cods",
+      "predator": "flatfishes-skate",
+      "weight": 0.001
+    },
+    {
+      "prey": "cods",
+      "predator": "ringed-seal",
+      "weight": 0.211
+    },
+    {
+      "prey": "cods",
+      "predator": "seabirds",
+      "weight": 0.043
+    },
+    {
+      "prey": "copepods",
+      "predator": "arctic-cod",
+      "weight": 0.372
+    },
+    {
+      "prey": "copepods",
+      "predator": "bowhead",
+      "weight": 0.713
+    },
+    {
+      "prey": "copepods",
+      "predator": "cods",
+      "weight": 0.049
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.023
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-zooplankton",
+      "weight": 0.463
+    },
+    {
+      "prey": "copepods",
+      "predator": "pelagic-fishes",
+      "weight": 0.333
+    },
+    {
+      "prey": "copepods",
+      "predator": "seabirds",
+      "weight": 0.134
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-amphipods",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.75
+    },
+    {
+      "prey": "detritus",
+      "predator": "marine-worms",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "microbes",
+      "weight": 0.65
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.409
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.003
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "snow-crab",
+      "weight": 0.266
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "arctic-cod",
+      "weight": 0.006
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "bearded-seal",
+      "weight": 0.043
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "bottom-fishes",
+      "weight": 0.008
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "cods",
+      "weight": 0.004
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "ringed-seal",
+      "weight": 0.009
+    },
+    {
+      "prey": "flatfishes-skate",
+      "predator": "seabirds",
+      "weight": 0.003
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "arctic-cod",
+      "weight": 0.004
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "bearded-seal",
+      "weight": 0.011
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "bottom-fishes",
+      "weight": 0.205
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "bowhead",
+      "weight": 0.006
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "cods",
+      "weight": 0.054
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "flatfishes-skate",
+      "weight": 0.139
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "gray-whale",
+      "weight": 0.013
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.1
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "pacific-walrus",
+      "weight": 0.046
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "pelagic-fishes",
+      "weight": 0.037
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "marine-worms",
+      "predator": "snow-crab",
+      "weight": 0.303
+    },
+    {
+      "prey": "microbes",
+      "predator": "benthic-amphipods",
+      "weight": 0.5
+    },
+    {
+      "prey": "microbes",
+      "predator": "bivalves",
+      "weight": 0.25
+    },
+    {
+      "prey": "microbes",
+      "predator": "copepods",
+      "weight": 0.5
+    },
+    {
+      "prey": "microbes",
+      "predator": "marine-worms",
+      "weight": 0.5
+    },
+    {
+      "prey": "microbes",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.132
+    },
+    {
+      "prey": "microbes",
+      "predator": "other-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "arctic-cod",
+      "weight": 0.013
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "bearded-seal",
+      "weight": 0.077
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "bottom-fishes",
+      "weight": 0.069
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "bowhead",
+      "weight": 0.019
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "cephalopods",
+      "weight": 0.5
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "cods",
+      "weight": 0.031
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "flatfishes-skate",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "gray-whale",
+      "weight": 0.043
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "pacific-walrus",
+      "weight": 0.156
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "pelagic-fishes",
+      "weight": 0.023
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.003
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "snow-crab",
+      "weight": 0.161
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "arctic-cod",
+      "weight": 0.276
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bottom-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bowhead",
+      "weight": 0.237
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "cods",
+      "weight": 0.062
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "flatfishes-skate",
+      "weight": 0.052
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.023
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "pelagic-fishes",
+      "weight": 0.39
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "ringed-seal",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.334
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "snow-crab",
+      "weight": 0.004
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "arctic-cod",
+      "weight": 0.052
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "bearded-seal",
+      "weight": 0.002
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "beluga",
+      "weight": 0.554
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "bottom-fishes",
+      "weight": 0.129
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "cods",
+      "weight": 0.138
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "flatfishes-skate",
+      "weight": 0.141
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "ringed-seal",
+      "weight": 0.249
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "seabirds",
+      "weight": 0.195
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microbes",
+      "weight": 0.35
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.023
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-zooplankton",
+      "weight": 0.325
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "snow-crab",
+      "weight": 0.004
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "pacific-walrus",
+      "weight": 0.001
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "polar-bears",
+      "weight": 0.65
+    },
+    {
+      "prey": "shrimps",
+      "predator": "arctic-cod",
+      "weight": 0.16
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bearded-seal",
+      "weight": 0.246
+    },
+    {
+      "prey": "shrimps",
+      "predator": "beluga",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bottom-fishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "shrimps",
+      "predator": "cods",
+      "weight": 0.302
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfishes-skate",
+      "weight": 0.104
+    },
+    {
+      "prey": "shrimps",
+      "predator": "pacific-walrus",
+      "weight": 0.02
+    },
+    {
+      "prey": "shrimps",
+      "predator": "pelagic-fishes",
+      "weight": 0.022
+    },
+    {
+      "prey": "shrimps",
+      "predator": "ringed-seal",
+      "weight": 0.055
+    },
+    {
+      "prey": "shrimps",
+      "predator": "seabirds",
+      "weight": 0.045
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "bearded-seal",
+      "weight": 0.195
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "bottom-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "cephalopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "cods",
+      "weight": 0.048
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "flatfishes-skate",
+      "weight": 0.094
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "pacific-walrus",
+      "weight": 0.023
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "pacific-walrus",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "arctic-cod",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "beluga",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "flatfishes-skate",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "bottom-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "flatfishes-skate",
+      "qualitative": true
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bowhead",
+      "qualitative": true
+    },
+    {
+      "prey": "shrimps",
+      "predator": "gray-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "bowhead",
+      "qualitative": true
+    },
+    {
+      "prey": "snow-crab",
+      "predator": "gray-whale",
+      "qualitative": true
+    }
+  ]
+}

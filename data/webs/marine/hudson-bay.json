@@ -1,0 +1,1272 @@
+{
+  "meta": {
+    "id": "hudson-bay",
+    "name": "Hudson Bay",
+    "location": "Hudson Bay, Canada (including James Bay & Foxe Basin)",
+    "biome": "marine",
+    "lat": 57.0,
+    "lng": -85.0,
+    "provenance": "empirical",
+    "tagline": "Polar bears, narwhals and belugas ride an under-ice algal web in the Arctic's great inland sea",
+    "citations": [
+      "Hoover, C., Pitcher, T. & Christensen, V. (2013). Effects of hunting, fishing and climate change on the Hudson Bay marine ecosystem: I. Re-creating past changes 1970-2009. Ecological Modelling 264: 130-142. https://doi.org/10.1016/j.ecolmodel.2013.02.005 (diet data: paper's electronic supplementary material, section S.1)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2013.02.005",
+    "licenseNote": "Structure and diet composition are from Hoover, Pitcher & Christensen (2013, Ecological Modelling 264: 130-142, Part I): the 40-functional-group Ecopath model of Hudson Bay (1970s baseline, simulated 1970-2009). Diets are the explicit group-by-group percentages printed in the paper's open electronic supplement (section S.1, file 1-s2.0-S0304380013000859-mmc1.pdf); every transcribed source diet sums to 100% as printed. Curation and pooling: the 40 published groups were pooled to 25 nodes - the three polar-bear populations (Western/Southern Hudson Bay, Foxe Basin) into polar-bears, the two walrus populations into walrus, the three beluga stocks (Eastern/Western Hudson Bay, James Bay) into beluga, Arctic char with Atlantic salmon into salmonids, sculpins/zoarcids with sharks/rays, other marine fish and brackish fish into bottom-shore-fishes, capelin with sandlance into capelin-sandlance, macro-, other-meso- and micro-zooplankton into other-zooplankton, marine worms with echinoderms and other benthos into other-benthos, and ice detritus with pelagic detritus into detritus - each pooling is also stated in the node's description. Edge weights were derived from the published diets after pooling: for prey pools the weight is the sum of the source diet fractions of all prey in the pool for that predator; for predator nodes pooling several source compartments the component fractions are averaged (Ecopath-style aggregation, so a pooled predator's weights still sum to approximately 1); rounded to 3 decimals. Within-pool flows are omitted as self-loops (polar-bear cannibalism 0.8%, seabirds 2%, salmonids 1.5%, gadiformes 1%, bottom-shore-fishes 8.5% - mostly sculpin and shark within-pool predation, cephalopods 4%, other-zooplankton 15.3%, euphausiids 0.1%, crustaceans 0.5%, other-benthos 13.7%), so those nodes' diet weights sum to less than 1. The source prints no trophic levels; the trophicLevel of each node was computed from the pooled diet matrix by the standard Ecopath recursion (consumer level = 1 + diet-weighted mean prey level, producers and detritus fixed at 1), solved to convergence. Diet data sources are the paper's own: regional stomach-content and literature syntheses cited group-by-group in supplement S.1. The publisher makes the supplement freely available; reuse requires citing Hoover et al. (2013).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The open-water spring and summer bloom (the source's 'primary production' compartment, also labelled 'pelagic production' in its diet lists). Functional group aggregating the source's single primary-production compartment; grazed mainly by copepods (70% of their diet) and the microzooplankton inside the other-zooplankton pool.",
+      "layout": {
+        "x": 22,
+        "y": 4
+      }
+    },
+    {
+      "id": "ice-algae",
+      "displayName": "Ice algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae growing in and under the sea ice - the production source that sets this Arctic web apart from temperate seas. Functional group aggregating the source's single ice-algae compartment; eaten directly by copepods (20% of their diet), other zooplankton, crustaceans, gadid fishes and bivalves, and funnelled to the seafloor as ice detritus.",
+      "layout": {
+        "x": 52,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter - ice detritus sinking from the under-ice bloom plus pelagic detritus from the open-water bloom. Functional group pooling the source's ice-detritus and pelagic-detritus compartments, pooled to fit the 25-node ceiling; the seafloor's main fuel: 70% of the bivalve diet and 56% of other bottom invertebrates.",
+      "layout": {
+        "x": 82,
+        "y": 4
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods - Calanus hyperboreus, C. glacialis, C. finmarchicus and their smaller kin. Functional group aggregating the source's single copepod compartment; the pivotal herbivores of the bay: 70% phytoplankton and 20% ice algae in the diet, and in turn 45% of the bowhead's, 40% of the gadids' and 35% of the sandlance component's diet.",
+      "layout": {
+        "x": 44,
+        "y": 25
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Clams, mussels and other bivalves of the seafloor. Functional group aggregating the source's single bivalve compartment; 70% of the diet is ice detritus sinking from the under-ice bloom - the clearest ice-to-seafloor conduit in the web - and they are 40% of the walrus diet.",
+      "layout": {
+        "x": 80,
+        "y": 27
+      }
+    },
+    {
+      "id": "other-benthos",
+      "displayName": "Other bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.35,
+      "functionalRole": "primary-consumer",
+      "description": "Marine worms, echinoderms (sea stars, sea urchins, sea cucumbers) and the remaining bottom invertebrates. Functional group pooling the source's marine-worm, echinoderm and other-benthos compartments, pooled to fit the 25-node ceiling; ice-detritus specialists (56% of the pooled diet) with a within-pool flow (14%) omitted as a self-loop, eaten by walruses, seals and bottom fishes.",
+      "layout": {
+        "x": 66,
+        "y": 30
+      }
+    },
+    {
+      "id": "other-zooplankton",
+      "displayName": "Other zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.41,
+      "functionalRole": "primary-consumer",
+      "description": "The rest of the zooplankton: chaetognaths and hydromedusae over 2 mm, cnidarians, annelids, mollusc larvae and urochordates, plus microzooplankton under 0.2 mm. Functional group pooling the source's macro-zooplankton, other-meso-zooplankton and micro-zooplankton compartments; nearly half the pooled diet is phytoplankton, and a within-pool flow (15%) is omitted as a self-loop.",
+      "layout": {
+        "x": 30,
+        "y": 32
+      }
+    },
+    {
+      "id": "crustaceans",
+      "displayName": "Crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "primary-consumer",
+      "description": "Amphipods, isopods, decapods, ostracods and barnacles of the water column and seafloor, including the under-ice amphipod community. Functional group aggregating the source's single crustacean compartment (the source pooled pelagic and benthic crustaceans); a quarter of the bearded seal's diet.",
+      "layout": {
+        "x": 56,
+        "y": 34
+      }
+    },
+    {
+      "id": "euphausiids",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 2.84,
+      "functionalRole": "intermediate-consumer",
+      "description": "Krill - Thysanoessa rachii and other euphausiids. Functional group aggregating the source's single euphausiid compartment; copepod specialists (56% of diet) and the main food of bowhead whales (30%).",
+      "layout": {
+        "x": 40,
+        "y": 40
+      }
+    },
+    {
+      "id": "gadiformes",
+      "displayName": "Arctic & polar cod",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "The gadid fishes: Arctic cod (Arctogadus glacialis), polar cod (Boreogadus saida) and Greenland cod (Gadus ogac). Functional group aggregating the source's single gadiformes compartment - the source measured all three species pooled, so they cannot be split here; copepod specialists (40%) that also graze ice algae directly (13%), and 25% of the narwhal's diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_cod"
+      },
+      "layout": {
+        "x": 52,
+        "y": 48
+      }
+    },
+    {
+      "id": "capelin-sandlance",
+      "displayName": "Capelin & sandlance",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "The small forage fishes: capelin (Mallotus villosus) and sandlance (Ammodytes dubius and A. hexapterus). Functional group pooling the source's capelin and sandlance compartments - both zooplankton-eating forage fishes the source measured separately, pooled here to fit the 25-node ceiling; 86% of the harp seal's diet and half the ringed seal's.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Capelin"
+      },
+      "layout": {
+        "x": 28,
+        "y": 50
+      }
+    },
+    {
+      "id": "bowhead",
+      "displayName": "Bowhead whale",
+      "kind": "species",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bowhead whale (Balaena mysticetus), tracked as its own compartment - the ice-adapted baleen whale that winters in the bay. A skimmer of the zooplankton: copepods (45%) and krill (30%) dominate its diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bowhead_whale"
+      },
+      "layout": {
+        "x": 12,
+        "y": 55
+      }
+    },
+    {
+      "id": "bottom-shore-fishes",
+      "displayName": "Bottom & shore fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "The bottom and shore fishes: sculpins and eelpouts, Greenland sharks and skates, lumpsuckers and snailfishes, the Atlantic herring, and flatfishes of the brackish shallows. Functional group pooling the source's sculpins/zoarcids, sharks/rays, other-marine-fish and brackish-fish compartments, pooled to fit the 25-node ceiling; the pooled diet is mostly bottom invertebrates and zooplankton, with about 1% marine mammals contributed by the Greenland-shark component, and an 8.5% within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 68,
+        "y": 56
+      }
+    },
+    {
+      "id": "walrus",
+      "displayName": "Walrus",
+      "kind": "functional-group",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Walrus (Odobenus rosmarus). Functional group pooling the source's northern and southern Hudson Bay walrus compartments; a bottom specialist - 40% bivalves and 42% other bottom invertebrates - with the southern population also taking ringed seals (about 2% of the pooled diet).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Walrus"
+      },
+      "layout": {
+        "x": 86,
+        "y": 57
+      }
+    },
+    {
+      "id": "salmonids",
+      "displayName": "Arctic char & Atlantic salmon",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Arctic char (Salvelinus alpinus) and Atlantic salmon (Salmo salar) in their marine feeding phase. Functional group pooling the source's two salmonid compartments, both zooplankton feeders (copepods 20%, other zooplankton 32% of the pooled diet); a small within-pool flow is omitted as a self-loop.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arctic_char"
+      },
+      "layout": {
+        "x": 46,
+        "y": 58
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid - Gonatus fabricii, Rossia moelleri and unidentified species. Functional group aggregating the source's single cephalopods compartment; forage-fish and zooplankton eaters, themselves eaten by narwhals, belugas, seabirds and other fishes, with a 4% within-pool flow omitted as a self-loop.",
+      "layout": {
+        "x": 24,
+        "y": 63
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "The breeding seabird community of the bay (the source's all-species seabird compartment; full species list in Hoover et al. 2012, cited by the supplement). Functional group aggregating the source's single seabirds compartment; eats capelin & sandlance (19%), other zooplankton (13%), squid and bivalves, with 2% seabirds in the diet omitted as a self-loop.",
+      "layout": {
+        "x": 54,
+        "y": 68
+      }
+    },
+    {
+      "id": "beluga",
+      "displayName": "Beluga",
+      "kind": "functional-group",
+      "trophicLevel": 3.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "Beluga (Delphinapterus leucas). Functional group pooling the source's three stock compartments - Eastern Hudson Bay, Western Hudson Bay and James Bay; a varied diet led by capelin & sandlance (27%), crustaceans and bottom invertebrates, and 8% of the pooled polar-bear diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Beluga_whale"
+      },
+      "layout": {
+        "x": 36,
+        "y": 69
+      }
+    },
+    {
+      "id": "bearded-seal",
+      "displayName": "Bearded seal",
+      "kind": "species",
+      "trophicLevel": 3.88,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bearded seal (Erignathus barbatus), tracked as its own compartment - the large benthic-foraging seal and the second-favourite prey of polar bears (15%). Eats crustaceans (25%), gadid fishes (20%) and capelin & sandlance (21%).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bearded_seal"
+      },
+      "layout": {
+        "x": 74,
+        "y": 70
+      }
+    },
+    {
+      "id": "harbour-seal",
+      "displayName": "Harbour seal",
+      "kind": "species",
+      "trophicLevel": 4.05,
+      "functionalRole": "top-consumer",
+      "description": "Harbour seal (Phoca vitulina), tracked as its own compartment - the smallest seal biomass in the model. A fish generalist: capelin & sandlance (40%), gadid and bottom fishes.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harbour_seal"
+      },
+      "layout": {
+        "x": 86,
+        "y": 75
+      }
+    },
+    {
+      "id": "narwhal",
+      "displayName": "Narwhal",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Narwhal (Monodon monoceros), tracked as its own compartment - the tusked whale of the deep Arctic fjords, wintering in the bay's pack ice. Feeds on gadid fishes (25%), bottom & shore fishes (27%) and squid (10%).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Narwhal"
+      },
+      "layout": {
+        "x": 20,
+        "y": 76
+      }
+    },
+    {
+      "id": "ringed-seal",
+      "displayName": "Ringed seal",
+      "kind": "species",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Ringed seal (Pusa hispida), tracked as its own compartment - the ice-associated seal at the centre of the web: 61% of the polar-bear diet and a third of the killer whale's. Itself a forage-fish specialist: capelin & sandlance make up half its diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ringed_seal"
+      },
+      "layout": {
+        "x": 62,
+        "y": 78
+      }
+    },
+    {
+      "id": "harp-seal",
+      "displayName": "Harp seal",
+      "kind": "species",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "Harp seal (Phoca groenlandica), tracked as its own compartment - a seasonal visitor from the northwest Atlantic and the most extreme forage-fish specialist in the web: 86% of its diet is capelin & sandlance.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harp_seal"
+      },
+      "layout": {
+        "x": 44,
+        "y": 79
+      }
+    },
+    {
+      "id": "killer-whale",
+      "displayName": "Killer whale",
+      "kind": "species",
+      "trophicLevel": 4.9,
+      "functionalRole": "top-consumer",
+      "description": "Killer whale (Orcinus orca), tracked as its own compartment - the bay's top marine predator, increasingly frequent as the ice retreats. Eats ringed seals (33%), belugas (22%), narwhals (8%) and walruses (6%).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Killer_whale"
+      },
+      "layout": {
+        "x": 30,
+        "y": 88
+      }
+    },
+    {
+      "id": "polar-bears",
+      "displayName": "Polar bears",
+      "kind": "functional-group",
+      "trophicLevel": 4.94,
+      "functionalRole": "top-consumer",
+      "description": "Polar bears (Ursus maritimus). Functional group pooling the source's three population compartments - Western Hudson Bay, Southern Hudson Bay and Foxe Basin - which share one diet and differ in harvest rate; the pooled diet is 61% ringed seals and 15% bearded seals, with a small cannibalism flow omitted as a self-loop. The ice-dependent icon of the web: bears hunt seals from the sea ice.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_bear"
+      },
+      "layout": {
+        "x": 58,
+        "y": 90
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "bearded-seal",
+      "weight": 0.12
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "bearded-seal",
+      "weight": 0.21
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "bearded-seal",
+      "weight": 0.01
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "bearded-seal",
+      "weight": 0.25
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "bearded-seal",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "bearded-seal",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bearded-seal",
+      "weight": 0.01
+    },
+    {
+      "prey": "salmonids",
+      "predator": "bearded-seal",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "beluga",
+      "weight": 0.077
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "beluga",
+      "weight": 0.27
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "beluga",
+      "weight": 0.05
+    },
+    {
+      "prey": "copepods",
+      "predator": "beluga",
+      "weight": 0.06
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "beluga",
+      "weight": 0.123
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "beluga",
+      "weight": 0.117
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "beluga",
+      "weight": 0.093
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "beluga",
+      "weight": 0.173
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "beluga",
+      "weight": 0.003
+    },
+    {
+      "prey": "salmonids",
+      "predator": "beluga",
+      "weight": 0.033
+    },
+    {
+      "prey": "copepods",
+      "predator": "bivalves",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.7
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "bivalves",
+      "weight": 0.12
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bivalves",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.05
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.053
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.072
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "copepods",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.062
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.117
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.055
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.037
+    },
+    {
+      "prey": "harp-seal",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.043
+    },
+    {
+      "prey": "narwhal",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.212
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.148
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.048
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "salmonids",
+      "predator": "bottom-shore-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bowhead",
+      "weight": 0.01
+    },
+    {
+      "prey": "copepods",
+      "predator": "bowhead",
+      "weight": 0.45
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "bowhead",
+      "weight": 0.05
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "bowhead",
+      "weight": 0.3
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "bowhead",
+      "weight": 0.08
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bowhead",
+      "weight": 0.11
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "capelin-sandlance",
+      "weight": 0.01
+    },
+    {
+      "prey": "copepods",
+      "predator": "capelin-sandlance",
+      "weight": 0.275
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "capelin-sandlance",
+      "weight": 0.075
+    },
+    {
+      "prey": "detritus",
+      "predator": "capelin-sandlance",
+      "weight": 0.04
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "capelin-sandlance",
+      "weight": 0.175
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "capelin-sandlance",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "capelin-sandlance",
+      "weight": 0.125
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "cephalopods",
+      "weight": 0.06
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "cephalopods",
+      "weight": 0.16
+    },
+    {
+      "prey": "copepods",
+      "predator": "cephalopods",
+      "weight": 0.13
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.1
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "cephalopods",
+      "weight": 0.04
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.4
+    },
+    {
+      "prey": "salmonids",
+      "predator": "cephalopods",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.05
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "copepods",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "copepods",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.7
+    },
+    {
+      "prey": "bivalves",
+      "predator": "crustaceans",
+      "weight": 0.05
+    },
+    {
+      "prey": "copepods",
+      "predator": "crustaceans",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "crustaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "crustaceans",
+      "weight": 0.165
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "crustaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "crustaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crustaceans",
+      "weight": 0.3
+    },
+    {
+      "prey": "copepods",
+      "predator": "euphausiids",
+      "weight": 0.559
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "euphausiids",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "euphausiids",
+      "weight": 0.04
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "euphausiids",
+      "weight": 0.08
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "euphausiids",
+      "weight": 0.16
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "euphausiids",
+      "weight": 0.15
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gadiformes",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "gadiformes",
+      "weight": 0.02
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "gadiformes",
+      "weight": 0.04
+    },
+    {
+      "prey": "copepods",
+      "predator": "gadiformes",
+      "weight": 0.4
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "gadiformes",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "gadiformes",
+      "weight": 0.04
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "gadiformes",
+      "weight": 0.01
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "gadiformes",
+      "weight": 0.13
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "gadiformes",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "gadiformes",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "harbour-seal",
+      "weight": 0.24
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "harbour-seal",
+      "weight": 0.4
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "harbour-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "harbour-seal",
+      "weight": 0.1
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "harbour-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "harbour-seal",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "harbour-seal",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "harbour-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "harp-seal",
+      "weight": 0.06
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "harp-seal",
+      "weight": 0.86
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "harp-seal",
+      "weight": 0.04
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "harp-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "salmonids",
+      "predator": "harp-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "killer-whale",
+      "weight": 0.13
+    },
+    {
+      "prey": "beluga",
+      "predator": "killer-whale",
+      "weight": 0.22
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "killer-whale",
+      "weight": 0.035
+    },
+    {
+      "prey": "bowhead",
+      "predator": "killer-whale",
+      "weight": 0.025
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "killer-whale",
+      "weight": 0.01
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "killer-whale",
+      "weight": 0.03
+    },
+    {
+      "prey": "harbour-seal",
+      "predator": "killer-whale",
+      "weight": 0.015
+    },
+    {
+      "prey": "harp-seal",
+      "predator": "killer-whale",
+      "weight": 0.03
+    },
+    {
+      "prey": "narwhal",
+      "predator": "killer-whale",
+      "weight": 0.08
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "killer-whale",
+      "weight": 0.33
+    },
+    {
+      "prey": "salmonids",
+      "predator": "killer-whale",
+      "weight": 0.005
+    },
+    {
+      "prey": "seabirds",
+      "predator": "killer-whale",
+      "weight": 0.03
+    },
+    {
+      "prey": "walrus",
+      "predator": "killer-whale",
+      "weight": 0.06
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "narwhal",
+      "weight": 0.27
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "narwhal",
+      "weight": 0.12
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "narwhal",
+      "weight": 0.1
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "narwhal",
+      "weight": 0.15
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "narwhal",
+      "weight": 0.04
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "narwhal",
+      "weight": 0.25
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "narwhal",
+      "weight": 0.05
+    },
+    {
+      "prey": "salmonids",
+      "predator": "narwhal",
+      "weight": 0.02
+    },
+    {
+      "prey": "bivalves",
+      "predator": "other-benthos",
+      "weight": 0.037
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-benthos",
+      "weight": 0.017
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "other-benthos",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-benthos",
+      "weight": 0.56
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "other-benthos",
+      "weight": 0.007
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "other-benthos",
+      "weight": 0.14
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-benthos",
+      "weight": 0.043
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-benthos",
+      "weight": 0.04
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-zooplankton",
+      "weight": 0.097
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "other-zooplankton",
+      "weight": 0.013
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-zooplankton",
+      "weight": 0.06
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "other-zooplankton",
+      "weight": 0.038
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "other-zooplankton",
+      "weight": 0.165
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-zooplankton",
+      "weight": 0.473
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "polar-bears",
+      "weight": 0.15
+    },
+    {
+      "prey": "beluga",
+      "predator": "polar-bears",
+      "weight": 0.083
+    },
+    {
+      "prey": "bivalves",
+      "predator": "polar-bears",
+      "weight": 0.015
+    },
+    {
+      "prey": "harbour-seal",
+      "predator": "polar-bears",
+      "weight": 0.004
+    },
+    {
+      "prey": "harp-seal",
+      "predator": "polar-bears",
+      "weight": 0.033
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "polar-bears",
+      "weight": 0.053
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "polar-bears",
+      "weight": 0.613
+    },
+    {
+      "prey": "seabirds",
+      "predator": "polar-bears",
+      "weight": 0.037
+    },
+    {
+      "prey": "walrus",
+      "predator": "polar-bears",
+      "weight": 0.003
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "ringed-seal",
+      "weight": 0.18
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "ringed-seal",
+      "weight": 0.5
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "ringed-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "ringed-seal",
+      "weight": 0.08
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "ringed-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "ringed-seal",
+      "weight": 0.18
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "ringed-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "salmonids",
+      "weight": 0.06
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "salmonids",
+      "weight": 0.055
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "salmonids",
+      "weight": 0.025
+    },
+    {
+      "prey": "copepods",
+      "predator": "salmonids",
+      "weight": 0.195
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "salmonids",
+      "weight": 0.14
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "salmonids",
+      "weight": 0.065
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "salmonids",
+      "weight": 0.015
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "salmonids",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "salmonids",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "salmonids",
+      "weight": 0.315
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "salmonids",
+      "weight": 0.055
+    },
+    {
+      "prey": "bivalves",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "seabirds",
+      "weight": 0.17
+    },
+    {
+      "prey": "capelin-sandlance",
+      "predator": "seabirds",
+      "weight": 0.19
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "copepods",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "euphausiids",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "seabirds",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.13
+    },
+    {
+      "prey": "salmonids",
+      "predator": "seabirds",
+      "weight": 0.06
+    },
+    {
+      "prey": "bearded-seal",
+      "predator": "walrus",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves",
+      "predator": "walrus",
+      "weight": 0.4
+    },
+    {
+      "prey": "bottom-shore-fishes",
+      "predator": "walrus",
+      "weight": 0.05
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "walrus",
+      "weight": 0.065
+    },
+    {
+      "prey": "gadiformes",
+      "predator": "walrus",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "walrus",
+      "weight": 0.415
+    },
+    {
+      "prey": "ringed-seal",
+      "predator": "walrus",
+      "weight": 0.019
+    }
+  ]
+}

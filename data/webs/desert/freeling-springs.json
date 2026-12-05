@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "id": "freeling-springs",
+    "name": "Freeling Springs",
+    "location": "Freeling Springs, Neales River catchment, Lake Eyre Basin, South Australia",
+    "biome": "desert",
+    "lat": -28.0719,
+    "lng": 135.9036,
+    "provenance": "empirical",
+    "tagline": "A desert spring that never dries, where endemic snails and dragonflies answer to one little fish",
+    "citations": [
+      "Moran, N.P., Wong, B.B.M. & Thompson, R.M. (2019). Communities at the extreme: Aquatic food webs in desert landscapes. Ecology and Evolution 9(19):11464-11475. https://doi.org/10.1002/ece3.5648 (open access, CC BY; Tables 1-3, Figure 3 and discussion; functional feeding groups per its Table 2 and Dryad data sheet).",
+      "Moran, N.P., Wong, B.B.M. & Thompson, R.M. (2019). Data from: Communities at the extreme: Aquatic food webs in desert landscapes. Dryad Digital Repository. https://doi.org/10.5061/dryad.j18jt4n (CC0; per-taxon stable-isotope values, functional feeding groups and presence/absence for Freeling Springs, site PP).",
+      "Hawking, J.H., Smith, L., LeBusque, K. & Davey, C. (Eds.) (2013). Identification and ecology of Australian freshwater invertebrates. MDFRC Bug Guide. http://www.mdfrc.org.au/bugguide (the functional-feeding-group codification the source study applies, as cited in Moran et al. 2019).",
+      "Gotch, T.B., Adams, M., Murphy, N.P. & Austin, A.D. (2008). A molecular systematic overview of wolf spiders associated with Great Artesian Basin springs in South Australia: Evolutionary affinities and an assessment of metapopulation structure in two species. Invertebrate Systematics 22:151-165. https://doi.org/10.1071/IS07045 (wolf spiders as dominant invertebrate predators of GAB springs, as cited in Moran et al. 2019)."
+    ],
+    "sourceUrl": "https://doi.org/10.1002/ece3.5648",
+    "licenseNote": "Empirical web of a single mound spring, built entirely from Moran et al. (2019, Ecology and Evolution 9:11464-11475, CC BY) and its CC0 Dryad deposit (10.5061/dryad.j18jt4n). Scope: the source sampled five Great Artesian Basin springs and six river waterholes; this web is its richest spring, Freeling Springs (site PP: 15 invertebrate taxa plus the desert goby), because the study's isotope baselines differ among springs (the goby's mean delta15N ranges 4.0-18.5 across sites), so pooling sites would mix incomparable trophic positions. Nodes follow the source's measured taxa at Freeling (Dryad 'StableIsotopeData_All' and 'InvertSampling_Presense-Absence' sheets), pooled only where stated (the four odonate taxa into one Odonata node; multi-species genus records kept as the source recorded them). Every edge is qualitative: the source publishes no link matrix and no diet quantification, so edges implement its own trophic framework. (1) Basal edges follow each taxon's functional feeding group as printed in the source's Table 2 and Dryad sheet (itself applying the MDFRC Bug Guide codification): scrapers to the two algal pools, shredders to terrestrial litter and macrophytes, gathering/filtering collectors to the phytoplankton/FPOM pool. (2) Predation edges follow the source's two-guild structure ('non-predatory invertebrates' vs 'predatory invertebrates and fish' in its isotope-niche analysis): each taxon assigned to the Predator feeding group with no non-predatory feeding group (wolf spiders, odonates, diving beetles, the predatory caddisfly) is linked to every non-predatory invertebrate taxon measured at the spring, as guild-level links, not individually observed pairs; taxa with mixed feeding-group strings (chironomid and biting midges) are treated as omnivorous primary consumers and placed in the prey pool. (3) The desert goby is the exception: its edges are the web's only directly observed diet links (its gut contents showed gastropods as a significant portion, per the source's discussion), so it is linked to the two snail taxa only. The spring's isotope values corroborate the tiering (predators delta15N 11.4-14.7 vs primary consumers 7.8-11.5) with one anomaly: Limbodessus diving beetles sit at delta15N 7.8, below the snails, which the source does not explain; they are placed by their documented predatory feeding group. Trophic levels are computed from this web's edges with the atlas's diet-share accounting (all-qualitative edges split the diet evenly), yielding two consumer tiers at 2.0 and 3.0; the source's per-taxon delta15N values are quoted in the node descriptions. Veliidae larvae (water crickets), present in the Freeling samples, are omitted because the source assigns them no feeding group and no isotope value. Reuse requires citing Moran et al. (2019); article CC BY, data CC0.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-05"
+  },
+  "nodes": [
+    {
+      "id": "terrestrial-vegetation",
+      "displayName": "Riparian vegetation (litter)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Riparian vegetation around the spring - the source's 'Terrestrial vegetation' basal category (seven plant samples at Freeling, delta13C -14.8 to -28.3, spanning C4 and C3 plants). In this aquatic web that carbon enters as wind-blown and dropped litter, shredded and gathered by the detritus feeders. Functional group pooling the source's terrestrial-plant basal samples, which it measured as one vegetation category.",
+      "layout": {
+        "x": 8,
+        "y": 6
+      }
+    },
+    {
+      "id": "aquatic-macrophyte",
+      "displayName": "Aquatic macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Submerged and emergent aquatic plants growing in the spring outflow - the source's 'Aquatic macrophyte' basal category (sampled at Freeling). Functional group pooling the source's macrophyte samples as one basal pool.",
+      "layout": {
+        "x": 26,
+        "y": 6
+      }
+    },
+    {
+      "id": "benthic-algae",
+      "displayName": "Benthic algae & biofilm",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic algae and biofilm coating the spring's rocks and sediment - the source's 'Algae (Benthic)' basal pool at Freeling. The study's central basal finding is that autochthonous carbon - biofilm and algae - underpins these spring food webs. Functional group pooling the source's benthic-algal samples as one basal pool.",
+      "layout": {
+        "x": 45,
+        "y": 6
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Filamentous algal mats in the spring - the source's 'Algae (Filamentous)' basal pool at Freeling, isotopically distinct from the benthic algae (delta13C -35.5 vs -22.8). Functional group pooling the source's filamentous-algal samples as one basal pool.",
+      "layout": {
+        "x": 63,
+        "y": 6
+      }
+    },
+    {
+      "id": "phytoplankton-fpom",
+      "displayName": "Phytoplankton & fine detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton and fine particulate organic matter (FPOM) suspended in the spring water - the source's single 'Phytoplankton/FPOM' basal category, collected by plankton tow. Functional group pooling living phytoplankton with fine detritus exactly as the source measured them together.",
+      "layout": {
+        "x": 84,
+        "y": 6
+      }
+    },
+    {
+      "id": "fonscochlea-snails",
+      "displayName": "Fonscochlea spring snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Spring snails of the genus Fonscochlea (Hydrobiidae) - endemic hydrobiids of Great Artesian Basin springs, scraping biofilm and algae from surfaces. Spring gastropods were hugely abundant in the study (usually more than 1,000 per sample) and the desert goby's gut contents show gastropods to be a significant portion of its diet. Functional group pooling the source's 'Fonscochlea spp.' taxon, several species measured together as one scraper group.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Fonscochlea"
+      },
+      "layout": {
+        "x": 8,
+        "y": 30
+      }
+    },
+    {
+      "id": "trochidrobia-snails",
+      "displayName": "Trochidrobia spring snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Spring snails of the genus Trochidrobia (Hydrobiidae) - the second endemic hydrobiid scraper of the spring, measured separately from Fonscochlea by the source but with the same scraper feeding group and a near-identical isotope position. Functional group pooling the source's 'Trochidrobia spp.' taxon, several species measured together as one scraper group.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Trochidrobia"
+      },
+      "layout": {
+        "x": 22,
+        "y": 28
+      }
+    },
+    {
+      "id": "spring-isopod",
+      "displayName": "Spring isopod (Phreatomerus latipes)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The amphisopid isopod Phreatomerus latipes - an ancient endemic crustacean of Great Artesian Basin springs (the source's key spring crustacean; related work cited by the study shows deep spring-specific phylogeographic structure in this species). A shredder and gathering collector of litter and fine detritus. Species node matching the source's Amphisopidae samples, which its Table 2 identifies as P. latipes.",
+      "layout": {
+        "x": 36,
+        "y": 31
+      }
+    },
+    {
+      "id": "chironomid-midges",
+      "displayName": "Non-biting midges (Chironominae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midges (Chironomidae: Chironominae) - ubiquitous omnivores of the spring; the source's feeding-group string for them spans gathering and filtering collectors, shredders, scrapers and predators, the broadest diet of any taxon it measured. Functional group pooling the source's Chironominae taxon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Chironominae"
+      },
+      "layout": {
+        "x": 50,
+        "y": 29
+      }
+    },
+    {
+      "id": "soldier-flies",
+      "displayName": "Soldier flies (Odontomyia)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Soldier flies (Stratiomyidae: Odontomyia) - gathering collectors of fine particulate organic matter in the spring. Functional group pooling the source's 'Odontomyia' taxon, recorded at genus level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Stratiomyidae"
+      },
+      "layout": {
+        "x": 63,
+        "y": 31
+      }
+    },
+    {
+      "id": "water-scavenger-beetles",
+      "displayName": "Water scavenger beetles (Hydrophilidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Water scavenger beetles (Hydrophilidae, unidentified to genus) - shredders of coarse organic matter; the source's unknown hydrophilids are one of the few beetle groups it places on the spring side of the community split. Functional group pooling the source's 'Hydrophilidae unknown spp.' taxon, which it could not resolve beyond family.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hydrophilidae"
+      },
+      "layout": {
+        "x": 77,
+        "y": 28
+      }
+    },
+    {
+      "id": "biting-midges",
+      "displayName": "Biting midges (Ceratopogonidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Biting midges (Ceratopogonidae) - tiny flies present in the Freeling samples whose feeding-group string in the source's Table 2 spans predators, gathering collectors and scrapers; treated here as omnivorous primary consumers because the source resolves no prey for them. Functional group pooling the source's Ceratopogonidae taxon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ceratopogonidae"
+      },
+      "layout": {
+        "x": 90,
+        "y": 30
+      }
+    },
+    {
+      "id": "wolf-spiders",
+      "displayName": "Wolf spiders (Lycosidae)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Wolf spiders (Lycosidae) - terrestrial spiders hunting at the water's edge, the dominant invertebrate predators of Great Artesian Basin springs (the source, citing Gotch et al. 2008), routinely caught in its aquatic sweep samples. Functional group pooling the source's 'Arachnida (Lycosidae spp.)' taxon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Wolf_spider"
+      },
+      "layout": {
+        "x": 12,
+        "y": 54
+      }
+    },
+    {
+      "id": "dragonflies",
+      "displayName": "Dragonflies & damselflies (Odonata)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Dragonflies and damselflies (Odonata) - the spring's aerial predators, every one assigned to the source's 'Predator' feeding group, with the highest isotope values among the invertebrates. Functional group pooling the four odonate taxa the source measured at Freeling: Anax gibbosulus, Adveraeschna brevistyla, Hemicordulia tau and Nososticta spp. (spelled 'Nosostica' in the source data).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Odonata"
+      },
+      "layout": {
+        "x": 34,
+        "y": 55
+      }
+    },
+    {
+      "id": "diving-beetles",
+      "displayName": "Diving beetles (Limbodessus spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predaceous diving beetles (Dytiscidae: Limbodessus spp.) - assigned to the source's 'Predator' feeding group; their Freeling isotope value sits oddly low (delta15N 7.8, below the snails), which the source does not explain, so they are placed here by their documented feeding group. Functional group pooling the source's 'Limbodessus spp.' adult beetles.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Dytiscidae"
+      },
+      "layout": {
+        "x": 56,
+        "y": 52
+      }
+    },
+    {
+      "id": "caddisfly",
+      "displayName": "Caddisfly (Triplectides australis)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A predatory caddisfly (Leptoceridae: Triplectides australis) - the source assigns this leptocerid to its 'Predator' feeding group, one of the few caddisflies that hunts rather than grazes. Species node matching the source's Triplectides australis taxon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Leptoceridae"
+      },
+      "layout": {
+        "x": 74,
+        "y": 53
+      }
+    },
+    {
+      "id": "desert-goby",
+      "displayName": "Desert goby (Chlamydogobius eremius)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The desert goby (Chlamydogobius eremius) - the only fish, and the only vertebrate, in any of the study's spring sites: a poor swimmer that persists in these permanent refuges and is genetically structured between the Lake Eyre catchments. Its gut contents (the web's only directly observed diet) show gastropods as a significant portion, and it carries the spring's highest nitrogen isotope values (delta15N 14.7). Species node matching the source's Chlamydogobius eremius samples.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Desert_goby"
+      },
+      "layout": {
+        "x": 48,
+        "y": 72
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-algae",
+      "predator": "fonscochlea-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "fonscochlea-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "trochidrobia-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "trochidrobia-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-vegetation",
+      "predator": "spring-isopod",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-macrophyte",
+      "predator": "spring-isopod",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton-fpom",
+      "predator": "spring-isopod",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton-fpom",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-vegetation",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-macrophyte",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton-fpom",
+      "predator": "soldier-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-vegetation",
+      "predator": "water-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-macrophyte",
+      "predator": "water-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton-fpom",
+      "predator": "biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "fonscochlea-snails",
+      "predator": "desert-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "trochidrobia-snails",
+      "predator": "desert-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "fonscochlea-snails",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "trochidrobia-snails",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "spring-isopod",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "soldier-flies",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "water-scavenger-beetles",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "biting-midges",
+      "predator": "wolf-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "fonscochlea-snails",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "trochidrobia-snails",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "spring-isopod",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "soldier-flies",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "water-scavenger-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "biting-midges",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fonscochlea-snails",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "trochidrobia-snails",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "spring-isopod",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "soldier-flies",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-scavenger-beetles",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "biting-midges",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fonscochlea-snails",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "trochidrobia-snails",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "spring-isopod",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "soldier-flies",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-scavenger-beetles",
+      "predator": "caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "biting-midges",
+      "predator": "caddisfly",
+      "qualitative": true
+    }
+  ]
+}
