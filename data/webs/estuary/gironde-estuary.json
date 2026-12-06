@@ -1,0 +1,645 @@
+{
+  "meta": {
+    "id": "gironde-estuary",
+    "name": "Gironde Estuary",
+    "location": "Gironde Estuary, Nouvelle-Aquitaine, France",
+    "biome": "estuary",
+    "lat": 45.33,
+    "lng": -0.75,
+    "provenance": "empirical",
+    "tagline": "Europe's biggest estuary runs 88% of its food web on detritus, squeezed by fisheries and a nuclear plant",
+    "citations": [
+      "Lobry, J., David, V., Pasquaud, S., Lepage, M., Sautour, B. & Rochard, E. (2008). Diversity and stability of an estuarine trophic network. Marine Ecology Progress Series 358:13-25. https://doi.org/10.3354/meps07294",
+      "Matrix and parameters: predator/prey diet matrix = Table 3 of the open published PDF (https://www.int-res.com/articles/meps2008/358/m358p013.pdf), 16 consumer columns each summing to 1.00 as printed; compartment list = Table 1; trophic levels, biomasses and balanced parameters = Table 2; system indices and human-impact totals = Table 4 and the Results text."
+    ],
+    "sourceUrl": "https://doi.org/10.3354/meps07294",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Gironde estuary (reference period late 1990s-early 2000s) published as Lobry et al. (2008, Marine Ecology Progress Series 358:13-25). All 18 published biological compartments are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names. Edge weights are the diet fractions printed in Table 3 of the open published PDF, transcribed cell-by-cell from the PDF text layer by x-coordinate and verified against the printed column totals (every consumer column sums to 1.00; the Macrobenthos, Shrimps and Sturgeon columns print cell values that sum to 1.01-1.02 through the source's own rounding). The source matrix prints five diagonal self-loops (meiobenthos 0.11, macrobenthos 0.02, shrimps 0.01, small pelagics 0.01, freshwater fish 0.01), omitted here as printed non-edges per atlas convention, so those nodes' diet weights sum to slightly less than 1; three cells the source prints as 0.00 (mysids, gobies and detritus in the flatfish column) are treated as printed zeros and not drawn, since the paper attaches no trace meaning to them and the flatfish column sums to 1.00 without them. The model's two anthropogenic compartments - fisheries and cooling-water impingement by the Blayais nuclear power plant (Braud-et-Saint-Louis) - are not trophic nodes here; their total mixed-trophic impacts (fishery 1.23, impingement 0.84, the first and third highest in the system) are reported in the relevant node descriptions. Biomass metrics are the source's Table 2 standing stocks in carbon weight (kg C/km2; the methods state biomass was expressed in carbon weight). Trophic levels are the source's published Table 2 values. The 2022 ESCROpath reanalysis (Lobry et al., Methods in Ecology and Evolution 13:894-907) reshapes this model to 16 groups with Bayesian diet estimates; it is a different model version and none of its edges or weights are mixed into this web. The map pin (45.33, -0.75) is the study area's gazetteer location (the modelled reach is the marine part of the estuary between Meschers and Ambes, 450 km2 at high tide). Reuse requires citing Lobry et al. (2008).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-06"
+  },
+  "nodes": [
+    {
+      "id": "marine-predators",
+      "displayName": "Marine predators",
+      "kind": "functional-group",
+      "trophicLevel": 3.68,
+      "functionalRole": "top-consumer",
+      "description": "Marine predators - the euryhaline hunters of the lower estuary: European bass (Dicentrarchus labrax) and meagre (Argyrosomus regius), at trophic level 3.68 the highest in the web (the source's Table 2 calls this compartment 'Large marine fishes'). Shrimps dominate their diet (55%), with suprabenthos (13%), small pelagics, mullets, flatfish and gobies (7-8% each) and mysids (2%); nothing in the web eats them, and their mixed trophic impact (0.87) is the highest of any living compartment. Functional group pooling the source's 'Marine pred.' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 20.9
+      },
+      "layout": {
+        "x": 55,
+        "y": 90
+      }
+    },
+    {
+      "id": "eel",
+      "displayName": "European eel",
+      "kind": "species",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "The European eel (Anguilla anguilla), a fishery target and the web's most catholic predator: shrimps are 59% of its diet, with macrobenthos (27%), flatfish and gobies (5% each) and traces of mysids, small pelagics, freshwater fish and detritus (1% each). Nothing eats it, and its total impact on the ecosystem (0.81) is among the highest of the living compartments - the fishery presses on it from above. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 2.2
+      },
+      "layout": {
+        "x": 30,
+        "y": 84
+      },
+      "alsoKnownAs": [
+        "Anguilla anguilla",
+        "Eel"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_eel"
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfish - flounder (Platichtys flesus), soles (Solea spp.) and rays (Raja spp.) of the estuarine floor. Bottom feeders: macrobenthos is 42% of their diet, with shrimps (39%) and suprabenthos (19%); the source's diet matrix prints three further items for them at 0.00 (mysids, gobies, detritus), which are not drawn here. The eel takes 5% of its diet from them and marine predators 7%. Functional group pooling the source's 'Flatfish' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 5.7
+      },
+      "layout": {
+        "x": 85,
+        "y": 76
+      }
+    },
+    {
+      "id": "gobies",
+      "displayName": "Gobies",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gobies - resident Pomatoschistus spp., a year-round fixture of the estuarine fish assemblage and one of the web's main forage links. They eat copepods (32%), suprabenthos (32%), shrimps (30%) and mysids (6%), and in turn feed almost everything bigger: marine predators (8% of their diet), large pelagics (7%), sturgeon (5%), eel (5%) and freshwater fish (3%). Functional group pooling the source's 'Gobies' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 33.1
+      },
+      "layout": {
+        "x": 42,
+        "y": 74
+      }
+    },
+    {
+      "id": "large-pelagics",
+      "displayName": "Large pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "functionalRole": "top-consumer",
+      "description": "Large pelagics - white seabream (Diplodus sargus) and black seabream (Spondyliosoma cantharus), noted by the source as very rare in the Gironde (their balanced biomass rounds to 0.0). Despite the name they feed almost entirely on the bottom: macrobenthos is 81% of their diet, with shrimps (10%), gobies (7%) and small pelagics (2%); nothing eats them. Functional group pooling the source's 'Large pelagics' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.0
+      },
+      "layout": {
+        "x": 78,
+        "y": 72
+      }
+    },
+    {
+      "id": "freshwater-fish",
+      "displayName": "Freshwater fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "functionalRole": "intermediate-consumer",
+      "description": "Freshwater fish - rare freshwater visitors in the marine reach of the estuary: barbel (Barbus barbus) and three-spined stickleback (Gasterosteus aculeatus). They feed on the bottom: macrobenthos is 77% of their diet, with shrimps (17%), gobies (3%) and mysids and small pelagics (1% each); the eel takes 1% of its diet from them. Functional group pooling the source's 'Freshwater fish' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 60,
+        "y": 70
+      }
+    },
+    {
+      "id": "sturgeon",
+      "displayName": "European sturgeon",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "The European sturgeon (Acipenser sturio), the estuary's charismatic flagship: the paper cites its steep decline, alongside the smelt's, as evidence of deep anthropogenic impact on the community. A benthic feeder - macrobenthos is 77% of its diet, with mysids (13%), shrimps (6%) and gobies (5%) - and nothing in the web eats it. Tracked as its own single-species compartment by the source. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.0
+      },
+      "layout": {
+        "x": 14,
+        "y": 70
+      },
+      "alsoKnownAs": [
+        "Acipenser sturio"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_sea_sturgeon"
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Small pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small pelagics - diadromous and marine pelagic fish (anchovy Engraulis encrasicolus, smelt Osmerus eperlanus, sprat Sprattus sprattus) that enter the estuary from the coastal zone in the warm months. Copepods are half their diet (47%), with suprabenthos (31%), mysids (8%), shrimps (6%) and smaller shares of macrobenthos, meiobenthos and detritus; the eel, marine predators, large pelagics and freshwater fish all eat them. Functional group pooling the source's 'Small pelagics' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 6.8
+      },
+      "layout": {
+        "x": 48,
+        "y": 64
+      }
+    },
+    {
+      "id": "pipefish",
+      "displayName": "Nilson's pipefish",
+      "kind": "species",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nilson's pipefish - a small marine fish the source tracks as its own 'Pipefish' compartment, naming it as the compartment's only representative species (the paper gives no Latin binomial). It is the web's copepod specialist - 72% of its diet, with meiobenthos making up the rest (28%) - and nothing in the web eats it; its main removal is the Blayais nuclear plant's cooling-water impingement, which the paper identifies as hitting pipefish hardest. Tracked as a single-species compartment by the source. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 1.9
+      },
+      "layout": {
+        "x": 28,
+        "y": 62
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps - the white shrimp Palaemon longirostris and brown shrimp Crangon crangon, the model's only macrocrustacean compartment (crabs were not explicitly modelled) and a commercial catch. They eat detritus (27%), copepods (23%), mysids (17%), macrobenthos (17%) and primary producers (17%), and are eaten by the eel (59% of its diet), marine predators (55%), flatfish (39%), gobies (30%), freshwater fish (17%), large pelagics (10%) and sturgeon (6%). Functional group pooling the source's 'Shrimps' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 41.5
+      },
+      "layout": {
+        "x": 62,
+        "y": 56
+      }
+    },
+    {
+      "id": "mysids",
+      "displayName": "Mysids",
+      "kind": "functional-group",
+      "trophicLevel": 2.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mysids - suprabenthic crustaceans (Neomysis integer, Mesopodopsis slabberi) swarming the turbidity maximum. Over half their diet is copepods (56%), with primary producers (31%) and detritus (13%); the paper notes they transfer less than 7% of that carbon to higher trophic levels, making them a leaky link in the pelagic channel. Nine predators draw on them, from shrimps (17% of diet) and sturgeon (13%) to small pelagics (8%) and gobies (6%). Functional group pooling the source's 'Mysids' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 289.3
+      },
+      "layout": {
+        "x": 40,
+        "y": 52
+      }
+    },
+    {
+      "id": "mullets",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Mullets - thin-lipped (Liza ramada) and golden-grey (Liza auratus) mullets grazing the detrital film of the flats: 57% of their diet is detritus, with primary producers (14%), copepods (17%) and small shares of macrobenthos and meiobenthos. Marine predators take 7% of their food from them. Functional group pooling the source's 'Mullets' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 23.8
+      },
+      "layout": {
+        "x": 84,
+        "y": 48
+      }
+    },
+    {
+      "id": "meiobenthos",
+      "displayName": "Meiobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Meiobenthos - the tiny animals living between the sediment grains (nematodes, copepods, nauplii, polychaetes, oligochaetes under 1 mm). Two-thirds of their diet is detritus (67%) with primary producers (22%); the source's matrix also prints an 11% cannibalism term, omitted here as a self-loop. Nilson's pipefish takes 28% of its diet from them. Functional group pooling the source's 'Meiobenthos' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 176.7
+      },
+      "layout": {
+        "x": 22,
+        "y": 42
+      }
+    },
+    {
+      "id": "macrobenthos",
+      "displayName": "Macrobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Macrobenthos - the larger bottom fauna over 1 mm: annelids, molluscs, crustaceans and insects (Nereis diversicolor, Heteromastus filiformis, Macoma baltica, Corophium volutator). The web's biggest wild biomass and its central benthic link: detritus (51% of diet) and primary producers (46%) go in, and eight predators draw on it - large pelagics (81% of their diet), sturgeon (77%), freshwater fish (77%), flatfish (42%), eel (27%), shrimps (17%), mullets (9%) and small pelagics (3%). Functional group pooling the source's 'Macrobenthos' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 730.5
+      },
+      "layout": {
+        "x": 46,
+        "y": 38
+      }
+    },
+    {
+      "id": "suprabenthos",
+      "displayName": "Suprabenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Suprabenthos - vagile bottom crustaceans (gammarids and suprabenthic isopods and amphipods, e.g. Gammarus sp.) that swim just above the sediment. They eat primary producers (40%), detritus (58%) and a little mysid (2%), and are in turn eaten by gobies (32% of their diet), small pelagics (31%), flatfish (19%) and marine predators (13%). Functional group pooling the source's 'Suprabenthos' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 94.8
+      },
+      "layout": {
+        "x": 64,
+        "y": 36
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods - the estuary's dominant zooplankton and its transfer bottleneck: the paper calls them 'the most important vector for carbon transfer from detritus to top predators', and six consumers compete for them - mysids (56% of their diet), pipefish (72%), small pelagics (47%), gobies (32%), shrimps (23%) and mullets (17%). They eat detritus (64% of diet) and primary producers (36%). Functional group pooling Eurytemora affinis, Acartia bifilosa and A. tonsa, the source's 'Copepods' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 460.9
+      },
+      "layout": {
+        "x": 12,
+        "y": 34
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Copepod"
+      }
+    },
+    {
+      "id": "primary-producers",
+      "displayName": "Primary producers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Primary producers - the phytoplankton and microphytobenthos of one of Europe's most turbid estuaries, where yearly mean suspended matter above 500 mg/l holds primary production to about 10 g C/m2/yr. They feed the macrobenthos (46% of its diet), suprabenthos (40%), copepods (36%), mysids (31%), meiobenthos (22%), shrimps (17%) and mullets (14%). Functional group pooling all primary producers into one compartment, because the source could not separate phytoplankton production from resuspended microphytobenthos in this turbid, fast-mixing system (citing Castel 1993). Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 226.6
+      },
+      "layout": {
+        "x": 28,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - the estuary's engine: marine and terrestrial particulate organic matter, dead organisms, faeces and pseudo-faeces, plus fishery and power-plant discards, with riverine and oceanic imports of 272,222 kg C/km2/yr printed in the source's parameter table. 88% of the flows at the first trophic level come from this compartment, yet only 15% of it is consumed in the web (EE = 0.15): it feeds meiobenthos (67% of their diet), copepods (64%), suprabenthos (58%), mullets (57%), macrobenthos (51%), shrimps (27%), mysids (13%), small pelagics (3%) and the eel (1%). Functional group matching the source's 'Detritus/discards' compartment. Reported biomass (metrics.biomass) is in kg C/km2 from the source's balanced model.",
+      "metrics": {
+        "biomass": 188667.0
+      },
+      "layout": {
+        "x": 72,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "copepods",
+      "predator": "gobies",
+      "weight": 0.32
+    },
+    {
+      "prey": "copepods",
+      "predator": "mullets",
+      "weight": 0.17
+    },
+    {
+      "prey": "copepods",
+      "predator": "mysids",
+      "weight": 0.56
+    },
+    {
+      "prey": "copepods",
+      "predator": "pipefish",
+      "weight": 0.72
+    },
+    {
+      "prey": "copepods",
+      "predator": "shrimps",
+      "weight": 0.23
+    },
+    {
+      "prey": "copepods",
+      "predator": "small-pelagics",
+      "weight": 0.47
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.64
+    },
+    {
+      "prey": "detritus",
+      "predator": "eel",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrobenthos",
+      "weight": 0.51
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiobenthos",
+      "weight": 0.67
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullets",
+      "weight": 0.57
+    },
+    {
+      "prey": "detritus",
+      "predator": "mysids",
+      "weight": 0.13
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.27
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-pelagics",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "suprabenthos",
+      "weight": 0.58
+    },
+    {
+      "prey": "flatfish",
+      "predator": "eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "flatfish",
+      "predator": "marine-predators",
+      "weight": 0.07
+    },
+    {
+      "prey": "freshwater-fish",
+      "predator": "eel",
+      "weight": 0.01
+    },
+    {
+      "prey": "gobies",
+      "predator": "eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "gobies",
+      "predator": "freshwater-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "gobies",
+      "predator": "large-pelagics",
+      "weight": 0.07
+    },
+    {
+      "prey": "gobies",
+      "predator": "marine-predators",
+      "weight": 0.08
+    },
+    {
+      "prey": "gobies",
+      "predator": "sturgeon",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "eel",
+      "weight": 0.27
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "flatfish",
+      "weight": 0.42
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "freshwater-fish",
+      "weight": 0.77
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "large-pelagics",
+      "weight": 0.81
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "mullets",
+      "weight": 0.09
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "shrimps",
+      "weight": 0.17
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "small-pelagics",
+      "weight": 0.03
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sturgeon",
+      "weight": 0.77
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "macrobenthos",
+      "weight": 0.02
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "mullets",
+      "weight": 0.03
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "pipefish",
+      "weight": 0.28
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "small-pelagics",
+      "weight": 0.01
+    },
+    {
+      "prey": "mullets",
+      "predator": "marine-predators",
+      "weight": 0.07
+    },
+    {
+      "prey": "mysids",
+      "predator": "eel",
+      "weight": 0.01
+    },
+    {
+      "prey": "mysids",
+      "predator": "freshwater-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "mysids",
+      "predator": "gobies",
+      "weight": 0.06
+    },
+    {
+      "prey": "mysids",
+      "predator": "marine-predators",
+      "weight": 0.02
+    },
+    {
+      "prey": "mysids",
+      "predator": "shrimps",
+      "weight": 0.17
+    },
+    {
+      "prey": "mysids",
+      "predator": "small-pelagics",
+      "weight": 0.08
+    },
+    {
+      "prey": "mysids",
+      "predator": "sturgeon",
+      "weight": 0.13
+    },
+    {
+      "prey": "mysids",
+      "predator": "suprabenthos",
+      "weight": 0.02
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "copepods",
+      "weight": 0.36
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "macrobenthos",
+      "weight": 0.46
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "meiobenthos",
+      "weight": 0.22
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "mullets",
+      "weight": 0.14
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "mysids",
+      "weight": 0.31
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "shrimps",
+      "weight": 0.17
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "suprabenthos",
+      "weight": 0.4
+    },
+    {
+      "prey": "shrimps",
+      "predator": "eel",
+      "weight": 0.59
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfish",
+      "weight": 0.39
+    },
+    {
+      "prey": "shrimps",
+      "predator": "freshwater-fish",
+      "weight": 0.17
+    },
+    {
+      "prey": "shrimps",
+      "predator": "gobies",
+      "weight": 0.3
+    },
+    {
+      "prey": "shrimps",
+      "predator": "large-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "marine-predators",
+      "weight": 0.55
+    },
+    {
+      "prey": "shrimps",
+      "predator": "small-pelagics",
+      "weight": 0.06
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sturgeon",
+      "weight": 0.06
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "eel",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "freshwater-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "large-pelagics",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "marine-predators",
+      "weight": 0.08
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "flatfish",
+      "weight": 0.19
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "gobies",
+      "weight": 0.32
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "marine-predators",
+      "weight": 0.13
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "small-pelagics",
+      "weight": 0.31
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "id": "veta-la-palma-wetland",
+    "name": "Veta la Palma Wetland",
+    "location": "Veta la Palma, Doñana Natural Park, Andalusia, Spain",
+    "biome": "wetland",
+    "lat": 36.94,
+    "lng": -6.2,
+    "provenance": "composite",
+    "tagline": "In Doñana's rebuilt wetlands, water flow rewrites the food web — and non-natives now feed the bass and the birds",
+    "citations": [
+      "Walton, M.E.M., Vilas, C., Coccia, C., Green, A.J., Cañavate, J.P., Prieto, A., van Bergeijk, S.A., Medialdea, J.M., Kennedy, H., King, J. & Le Vay, L. 2015. The effect of water management on extensive aquaculture food webs in the reconstructed wetlands of the Doñana Natural Park, Southern Spain. Aquaculture 448: 451-463. DOI 10.1016/j.aquaculture.2015.06.011.",
+      "Walton, M.E.M., Vilas, C., Cañavate, J.P., Gonzalez-Ortegon, E., Prieto, A., van Bergeijk, S.A., Green, A.J., Librero, M., Mazuelos, N. & Le Vay, L. 2015. A model for the future: Ecosystem services provided by the aquaculture activities of Veta la Palma, Southern Spain. Aquaculture 448: 382-390. DOI 10.1016/j.aquaculture.2015.06.017."
+    ],
+    "sourceUrl": "https://digital.csic.es/bitstream/10261/122436/1/The%20effect%20of%20water%20management%20on%20extensive%20aquaculture%20food%20webs%20in%20the%20reconstructed%20wetlands%20of%20the%20Do%C3%B1ana%20Natural%20Park%20Southern%20Spain.pdf",
+    "licenseNote": "All edge weights are the median diet proportions (%) printed in Tables 1 and 2 of Walton et al. 2015 (Aquaculture 448:451-463) for the HIGH-FLOW lagoons (5% d-1 water exchange), divided by 100; the same tables' low-flow (1% d-1) values differ, and the main contrasts are recorded in the node descriptions. The source's Bayesian (mixSIAR) medians do not sum to exactly 100%, so a consumer's weights need not sum to 1. The source's small invertebrate prey categories are kept as printed except copepods and cladocerans, which are pooled into the single 'Zooplankton' node (their diet shares summed per predator) because the source sampled both in the same zooplankton tows. Bird edges are qualitative and come only from statements in the companion paper (Walton et al. 2015, Aquaculture 448:382-390): flamingos/coots and ducks grazing macrophytes (wigeongrass is the macrophyte named for this site), and cormorants/gulls/herons/egrets taking about half of the 249 t yr-1 fish losses, mostly small non-commercial fish; that paper's Table 2c consumption totals (6,667 t macrophytes, 2,579 t invertebrates, 249 t fish per year) are aggregate bird-guild flows, not per-guild diet matrices, so no other bird edges are drawn. Table 3 of the foodwebs paper (isotope-derived primary-producer support to consumer food webs) is NOT encoded as edges, because those contributions are indirect trophic support, not direct feeding; the printed values are quoted in the producer node descriptions instead, which is why the reed and cordgrass nodes carry no edges. Trophic levels are the high-flow values printed in Table 3 of the foodwebs paper where available; mysids use the 1.7 printed in Table 2a of the companion paper; the remaining levels (the six invertebrate pools = 2.0, the water boatman = 2.0, the Harris mud crab ≈ 3.1, the three bird groups = 2.0/2.0/3.8) are curator derivations from the encoded diets, as stated in each node description. Open accepted manuscripts: foodwebs paper at digital.csic.es handle 10261/122436, companion paper at handle 10261/122390.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-06"
+  },
+  "nodes": [
+    {
+      "id": "pom",
+      "displayName": "Phytoplankton & suspended POM",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae and the suspended particulate organic matter (POM) they form, filtered from the lagoon water column. Functional group matching the source's single SPOM/POM compartment, which the authors equate with the phytoplankton signal. In high-flow lagoons this pelagic production becomes the web's main engine: the source's isotope model (its Table 3) estimates suspended POM supports on average ~33% of consumer food webs in high-flow lagoons versus ~20% in low-flow ones (medians of 26.6-37% per consumer).",
+      "layout": {
+        "x": 8,
+        "y": 5
+      }
+    },
+    {
+      "id": "biofilm",
+      "displayName": "Benthic biofilm",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The living film of algae and microbes scraped from the top millimetre of the sediment. Functional group matching the source's biofilm compartment, sampled separately from plant-surface periphyton. A steady benthic engine: the source's Table 3 estimates it supports ~22% of consumer food webs on average regardless of the water exchange rate (high-flow medians of 17.8-28.5% per consumer).",
+      "layout": {
+        "x": 24,
+        "y": 5
+      }
+    },
+    {
+      "id": "periphyton",
+      "displayName": "Periphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae and microbes brushed from submerged plant surfaces. Functional group matching the source's periphyton compartment, kept distinct from sediment biofilm because the study sampled the two separately. The single biggest direct diet item of the non-native water boatman (~30% of its diet in both flow regimes, Table 1).",
+      "layout": {
+        "x": 40,
+        "y": 5
+      }
+    },
+    {
+      "id": "ruppia",
+      "displayName": "Wigeongrass (Ruppia maritima)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Native submerged pondweed of the lagoon shallows. The only macrophyte recorded as a direct diet item in the source's tables (3.6% of the common carp's high-flow diet), and the macrophyte waterfowl graze here — feeding by flamingos, coots and ducks significantly reduces its biomass at this site (Rodriguez-Perez & Green 2006, cited in the source). Table 3 support estimates run 4.6-18.2% per consumer.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ruppia_maritima"
+      },
+      "layout": {
+        "x": 56,
+        "y": 5
+      }
+    },
+    {
+      "id": "phragmites",
+      "displayName": "Common reed (Phragmites australis)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Native reed of the lagoon banks, being displaced by invading cordgrass (bank occupancy ratio ~1:9). The source's isotope model (Table 3) estimates the reed indirectly supports consumer food webs (high-flow medians of 9.4-26% per consumer; more dominant in high-flow lagoons), but it is recorded as a direct diet item for no consumer in Tables 1-2, so it has no feeding edges here — its contribution reaches the web through pathways the study did not resolve.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phragmites_australis"
+      },
+      "layout": {
+        "x": 72,
+        "y": 5
+      }
+    },
+    {
+      "id": "spartina",
+      "displayName": "Dense-flowered cordgrass (Spartina densiflora)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Non-native South American cordgrass that now dominates ~90% of the lagoon banks. Despite the 9:1 edge-occupancy advantage over the native reed, the source finds it contributes only slightly more to food webs (Table 3 high-flow medians of 5.8-25.2% per consumer, and up to 44.7% in low-flow lagoons); like the reed it is no consumer's recorded direct diet item, so no feeding edges are drawn. Its dense stands may impede waterbirds and crowd out the bulrush whose seeds ducks need.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Spartina_densiflora"
+      },
+      "layout": {
+        "x": 88,
+        "y": 5
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton (copepods & cladocerans)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small planktonic crustaceans from the source's zooplankton tows. Functional group pooling the source's copepod and cladoceran prey categories, aggregated because both were sampled together in the same tows and are treated here as one small-plankton pool (their diet shares are summed per predator). Copepods alone are about a quarter of the mosquitofish diet in both flow regimes. Trophic level 2.0 assigned by the curators: the source did not resolve this pool's own diet.",
+      "layout": {
+        "x": 8,
+        "y": 32
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small benthic crustaceans (scuds). Functional group matching the source's amphipod prey category, measured as one group. Eaten by nearly every consumer in the web, from the water boatman and shrimps up to the seabass (7% of its high-flow diet). Trophic level 2.0 assigned by the curators: the source did not resolve this group's own diet.",
+      "layout": {
+        "x": 22,
+        "y": 36
+      }
+    },
+    {
+      "id": "isopods",
+      "displayName": "Isopods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small segmented crustaceans of the lagoon bed. Functional group matching the source's isopod prey category. Most important to the mummichog (~11% of its high-flow diet) and also taken by the seabass, crab, carp and mosquitofish. Trophic level 2.0 assigned by the curators: the source did not resolve this group's own diet.",
+      "layout": {
+        "x": 36,
+        "y": 36
+      }
+    },
+    {
+      "id": "ostracods",
+      "displayName": "Ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny seed-shrimp crustaceans. Functional group matching the source's ostracod prey category. Their biggest predator is the non-native water boatman, for which they are ~21% of the high-flow diet (Table 1). Trophic level 2.0 assigned by the curators: the source did not resolve this group's own diet.",
+      "layout": {
+        "x": 50,
+        "y": 36
+      }
+    },
+    {
+      "id": "chironomids",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midge larvae living in the sediment. Functional group matching the source's chironomid prey category. Important to the crab, the oriental shrimp and the mosquitofish, and the water boatman's main animal prey in low-flow lagoons (13.2%). Trophic level 2.0 assigned by the curators: the source did not resolve this group's own diet.",
+      "layout": {
+        "x": 64,
+        "y": 36
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bristle worms of the sediment. Functional group matching the source's polychaete prey category. A staple for the native ditch shrimp (12.8% of its high-flow diet) and for the mullets. Trophic level 2.0 assigned by the curators: the source did not resolve this group's own diet.",
+      "layout": {
+        "x": 78,
+        "y": 36
+      }
+    },
+    {
+      "id": "mysids",
+      "displayName": "Mysids",
+      "kind": "functional-group",
+      "trophicLevel": 1.7,
+      "functionalRole": "primary-consumer",
+      "description": "Opossum shrimps swarming in the water column; the companion paper identifies the local species as Mesopodopsis slabberi. Functional group matching the source's 'Mysis' prey category. The top prey of the oriental shrimp (27.2% of its high-flow diet) and the biggest natural food of the semi-extensively cultured bass in the companion study (an estimated 1,251 t yr-1). Trophic level 1.7 is the value printed for the mysid in Table 2a of the companion paper.",
+      "layout": {
+        "x": 92,
+        "y": 28
+      }
+    },
+    {
+      "id": "t-verticalis",
+      "displayName": "Water boatman (Trichocorixa verticalis)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A non-native corixid bug from North America, now in all six study lagoons. An omnivore: periphyton is ~30% of its diet in both flow regimes, with ostracods and biofilm next in high-flow lagoons and chironomid larvae in low-flow ones (Table 1). Also a hub prey — eaten by both shrimps, the crab, both small fish, the mullets and the carp. Trophic level 2.0 assigned by the curators (the foodwebs paper prints none for this species): its high-flow diet is roughly half primary producers, half small animals.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Trichocorixa_verticalis"
+      },
+      "layout": {
+        "x": 14,
+        "y": 44
+      }
+    },
+    {
+      "id": "ducks",
+      "displayName": "Ducks (Anas spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mallard, northern shoveller and northern pintail — the three omnivorous ducks that dominate the wintering bird biomass (>50 t in November). Functional group pooling the Anas species the companion paper names as dominant, aggregated because its consumption model treats ducks as one plant-led guild. Plant biomass is the ducks' largest diet component and the source names wigeongrass as an Anatidae food; from October to February most ducks leave to feed in the surrounding rice fields and are excluded from the paper's consumption estimates. Trophic level 2.0 assigned by the curators.",
+      "layout": {
+        "x": 30,
+        "y": 46
+      }
+    },
+    {
+      "id": "flamingos-coots",
+      "displayName": "Flamingos & coots",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Greater flamingos (Phoenicopterus roseus) and Eurasian coots (Fulica atra), dominating the summer biomass of the non-duck, non-wader waterbirds at 66-81%. Functional group pooling the two species, aggregated because the companion paper reports them as one dominant summer biomass bloc. Flamingos take the largest shares of the birds' macrophyte (22%) and invertebrate (44%) consumption, and grazing by flamingos, coots and ducks measurably reduces macrophytes (wigeongrass named) and benthic invertebrates at this site; the paper gives no per-guild diet matrix, so only the wigeongrass edge is drawn. Trophic level 2.0 assigned by the curators (plant-and-invertebrate omnivores).",
+      "layout": {
+        "x": 46,
+        "y": 48
+      }
+    },
+    {
+      "id": "p-varians",
+      "displayName": "Ditch shrimp (Palaemon varians)",
+      "kind": "species",
+      "trophicLevel": 2.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Native European ditch shrimp, the farm's main extensive shrimp harvest together with its non-native rival. Eats a broad benthic menu — mysids, polychaetes, amphipods, ostracods and the water boatman each supply ~10-14% of its high-flow diet (Table 2). Trophic level 2.34 (1.66 in low flow) printed in Table 3 of the source.",
+      "layout": {
+        "x": 60,
+        "y": 54
+      }
+    },
+    {
+      "id": "mugilidae",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Grey mullets harvested as bycatch. Functional group pooling the mullet species the source measured together — M. cephalus and L. ramada in the isotope work (the harvest records add L. aurata) — aggregated because their isotopic signatures were not significantly different. In high-flow lagoons the two shrimps make up ~25% of the diet; in low-flow ones the water boatman is the largest single item (Table 2). Eaten by the seabass (5.7%). Trophic level 2.70 (1.78 in low flow) printed in Table 3 of the source.",
+      "layout": {
+        "x": 74,
+        "y": 58
+      }
+    },
+    {
+      "id": "c-carpio",
+      "displayName": "Common carp (Cyprinus carpio)",
+      "kind": "species",
+      "trophicLevel": 2.64,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native carp, the web's most omnivorous fish — small invertebrates, biofilm and wigeongrass all feature in its diet (Table 1), and it is the only consumer recorded eating a macrophyte directly. The source flags it as an ecosystem engineer that could cloud the water and cost waterfowl their wigeongrass. Trophic level 2.64 in high flow (a printed 1.04 in low flow, where it feeds almost at producer level) from Table 3 of the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_carp"
+      },
+      "layout": {
+        "x": 88,
+        "y": 60
+      }
+    },
+    {
+      "id": "g-affinis",
+      "displayName": "Mosquitofish (Gambusia affinis)",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native mosquitofish (the source notes it may be G. heteroclitus pending genetic tests), present in all six lagoons. A plankton feeder: copepods are ~a quarter of its diet in both flow regimes, with cladocerans ~15% in high-flow lagoons (Table 1). The single biggest item in the seabass diet in high-flow lagoons (30.2%) and, per the companion paper, one of the small fish the birds take most. Trophic level 2.67 (2.52 in low flow) printed in Table 3 of the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eastern_mosquitofish"
+      },
+      "layout": {
+        "x": 22,
+        "y": 62
+      }
+    },
+    {
+      "id": "p-macrodactylus",
+      "displayName": "Oriental shrimp (Palaemon macrodactylus)",
+      "kind": "species",
+      "trophicLevel": 2.72,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native shrimp from East Asia, recruited from the Guadalquivir estuary; almost absent from low-flow lagoons but booming in high-flow ones, where it makes up ~70% of the summer shrimp biomass. A pelagic carnivore: mysids ~27% and copepods ~15% of its high-flow diet (Table 1). It feeds the crab, both small fish, the carp, the mullets and the seabass. Trophic level 2.72 (high flow) printed in Table 3 of the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Palaemon_macrodactylus"
+      },
+      "layout": {
+        "x": 40,
+        "y": 64
+      }
+    },
+    {
+      "id": "f-heteroclitus",
+      "displayName": "Mummichog (Fundulus heteroclitus)",
+      "kind": "species",
+      "trophicLevel": 2.99,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native killifish from North America, present in all six study lagoons. In high-flow lagoons the two shrimps make up ~23% of its diet and zooplankton ~20%; in low-flow ones the mosquitofish alone is almost 20% (Table 1). Eaten by the seabass (18.5% of its high-flow diet) and, per the companion paper, one of the small fish the birds take most. Trophic level 2.99 (2.83 in low flow) printed in Table 3 of the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mummichog"
+      },
+      "layout": {
+        "x": 56,
+        "y": 70
+      }
+    },
+    {
+      "id": "r-harrisii",
+      "displayName": "Harris mud crab (Rhithropanopeus harrisii)",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native crab from the Americas, caught too rarely (10 specimens, two lagoons) for firm diet estimates. A predator of both shrimps, mysids and the water boatman (Table 1). Trophic level ≈3.1 computed by the curators from its high-flow diet in Table 1 (1 + diet-weighted mean prey level, medians renormalized); the source prints no trophic level for this species.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rhithropanopeus_harrisii"
+      },
+      "layout": {
+        "x": 72,
+        "y": 74
+      }
+    },
+    {
+      "id": "dicentrarchus",
+      "displayName": "Seabass (Dicentrarchus spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "European seabass, the farm's flagship semi-extensive product. Functional group pooling D. labrax and D. punctatus, aggregated because the source found their isotopic signatures indistinguishable and measured them together. The web's top fish predator: in high-flow lagoons non-native species supply over 60% of its diet (mosquitofish 30.2%, mummichog 18.5%, carp 7%, oriental shrimp 6.7%), versus ~37% in low-flow ones (Table 2). Trophic level 3.55 (3.36 in low flow) printed in Table 3 of the source.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_bass"
+      },
+      "layout": {
+        "x": 42,
+        "y": 86
+      }
+    },
+    {
+      "id": "piscivorous-birds",
+      "displayName": "Fish-eating waterbirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Great cormorants, gulls, grey herons and egrets — the piscivorous guild. Functional group pooling the fish-eating waterbirds the companion paper groups together, aggregated because it credits them jointly with ~half of the 249 t yr-1 of fish that birds remove from the lagoons, mostly small non-commercial species such as mosquitofish and mummichog. The paper gives no per-guild diet matrix, so only edges to those two named fish are drawn. Trophic level ≈3.8 assigned by the curators (1 + the ~2.7-3.0 level of their fish prey); great cormorants are among the flagship feeders these lagoons were built to support.",
+      "layout": {
+        "x": 78,
+        "y": 92
+      }
+    }
+  ],
+  "edges": [
+    { "prey": "periphyton", "predator": "t-verticalis", "weight": 0.299 },
+    { "prey": "ostracods", "predator": "t-verticalis", "weight": 0.209 },
+    { "prey": "biofilm", "predator": "t-verticalis", "weight": 0.168 },
+    { "prey": "amphipods", "predator": "t-verticalis", "weight": 0.072 },
+    { "prey": "pom", "predator": "t-verticalis", "weight": 0.065 },
+    { "prey": "mysids", "predator": "t-verticalis", "weight": 0.05 },
+    { "prey": "chironomids", "predator": "t-verticalis", "weight": 0.046 },
+    { "prey": "zooplankton", "predator": "t-verticalis", "weight": 0.029 },
+    { "prey": "mysids", "predator": "p-macrodactylus", "weight": 0.272 },
+    { "prey": "zooplankton", "predator": "p-macrodactylus", "weight": 0.152 },
+    { "prey": "amphipods", "predator": "p-macrodactylus", "weight": 0.119 },
+    { "prey": "chironomids", "predator": "p-macrodactylus", "weight": 0.099 },
+    { "prey": "polychaetes", "predator": "p-macrodactylus", "weight": 0.063 },
+    { "prey": "t-verticalis", "predator": "p-macrodactylus", "weight": 0.061 },
+    { "prey": "ostracods", "predator": "p-macrodactylus", "weight": 0.058 },
+    { "prey": "biofilm", "predator": "p-macrodactylus", "weight": 0.049 },
+    { "prey": "zooplankton", "predator": "r-harrisii", "weight": 0.159 },
+    { "prey": "p-macrodactylus", "predator": "r-harrisii", "weight": 0.111 },
+    { "prey": "p-varians", "predator": "r-harrisii", "weight": 0.097 },
+    { "prey": "mysids", "predator": "r-harrisii", "weight": 0.091 },
+    { "prey": "chironomids", "predator": "r-harrisii", "weight": 0.081 },
+    { "prey": "amphipods", "predator": "r-harrisii", "weight": 0.069 },
+    { "prey": "t-verticalis", "predator": "r-harrisii", "weight": 0.059 },
+    { "prey": "isopods", "predator": "r-harrisii", "weight": 0.058 },
+    { "prey": "ostracods", "predator": "r-harrisii", "weight": 0.055 },
+    { "prey": "zooplankton", "predator": "f-heteroclitus", "weight": 0.197 },
+    { "prey": "p-macrodactylus", "predator": "f-heteroclitus", "weight": 0.115 },
+    { "prey": "p-varians", "predator": "f-heteroclitus", "weight": 0.115 },
+    { "prey": "isopods", "predator": "f-heteroclitus", "weight": 0.109 },
+    { "prey": "chironomids", "predator": "f-heteroclitus", "weight": 0.092 },
+    { "prey": "t-verticalis", "predator": "f-heteroclitus", "weight": 0.087 },
+    { "prey": "ostracods", "predator": "f-heteroclitus", "weight": 0.084 },
+    { "prey": "amphipods", "predator": "f-heteroclitus", "weight": 0.077 },
+    { "prey": "g-affinis", "predator": "f-heteroclitus", "weight": 0.068 },
+    { "prey": "mysids", "predator": "f-heteroclitus", "weight": 0.062 },
+    { "prey": "zooplankton", "predator": "g-affinis", "weight": 0.417 },
+    { "prey": "mysids", "predator": "g-affinis", "weight": 0.145 },
+    { "prey": "chironomids", "predator": "g-affinis", "weight": 0.111 },
+    { "prey": "p-macrodactylus", "predator": "g-affinis", "weight": 0.069 },
+    { "prey": "p-varians", "predator": "g-affinis", "weight": 0.056 },
+    { "prey": "amphipods", "predator": "g-affinis", "weight": 0.049 },
+    { "prey": "t-verticalis", "predator": "g-affinis", "weight": 0.044 },
+    { "prey": "isopods", "predator": "g-affinis", "weight": 0.027 },
+    { "prey": "ostracods", "predator": "g-affinis", "weight": 0.017 },
+    { "prey": "zooplankton", "predator": "c-carpio", "weight": 0.252 },
+    { "prey": "mysids", "predator": "c-carpio", "weight": 0.123 },
+    { "prey": "chironomids", "predator": "c-carpio", "weight": 0.071 },
+    { "prey": "p-macrodactylus", "predator": "c-carpio", "weight": 0.07 },
+    { "prey": "amphipods", "predator": "c-carpio", "weight": 0.063 },
+    { "prey": "p-varians", "predator": "c-carpio", "weight": 0.061 },
+    { "prey": "biofilm", "predator": "c-carpio", "weight": 0.054 },
+    { "prey": "t-verticalis", "predator": "c-carpio", "weight": 0.047 },
+    { "prey": "ruppia", "predator": "c-carpio", "weight": 0.036 },
+    { "prey": "ostracods", "predator": "c-carpio", "weight": 0.029 },
+    { "prey": "g-affinis", "predator": "dicentrarchus", "weight": 0.302 },
+    { "prey": "f-heteroclitus", "predator": "dicentrarchus", "weight": 0.185 },
+    { "prey": "p-varians", "predator": "dicentrarchus", "weight": 0.117 },
+    { "prey": "amphipods", "predator": "dicentrarchus", "weight": 0.07 },
+    { "prey": "c-carpio", "predator": "dicentrarchus", "weight": 0.07 },
+    { "prey": "p-macrodactylus", "predator": "dicentrarchus", "weight": 0.067 },
+    { "prey": "mugilidae", "predator": "dicentrarchus", "weight": 0.057 },
+    { "prey": "isopods", "predator": "dicentrarchus", "weight": 0.034 },
+    { "prey": "p-varians", "predator": "mugilidae", "weight": 0.142 },
+    { "prey": "p-macrodactylus", "predator": "mugilidae", "weight": 0.112 },
+    { "prey": "zooplankton", "predator": "mugilidae", "weight": 0.092 },
+    { "prey": "polychaetes", "predator": "mugilidae", "weight": 0.088 },
+    { "prey": "amphipods", "predator": "mugilidae", "weight": 0.079 },
+    { "prey": "t-verticalis", "predator": "mugilidae", "weight": 0.078 },
+    { "prey": "ostracods", "predator": "mugilidae", "weight": 0.072 },
+    { "prey": "mysids", "predator": "mugilidae", "weight": 0.07 },
+    { "prey": "biofilm", "predator": "mugilidae", "weight": 0.054 },
+    { "prey": "chironomids", "predator": "mugilidae", "weight": 0.052 },
+    { "prey": "mysids", "predator": "p-varians", "weight": 0.136 },
+    { "prey": "zooplankton", "predator": "p-varians", "weight": 0.13 },
+    { "prey": "polychaetes", "predator": "p-varians", "weight": 0.128 },
+    { "prey": "amphipods", "predator": "p-varians", "weight": 0.125 },
+    { "prey": "ostracods", "predator": "p-varians", "weight": 0.121 },
+    { "prey": "t-verticalis", "predator": "p-varians", "weight": 0.106 },
+    { "prey": "biofilm", "predator": "p-varians", "weight": 0.093 },
+    { "prey": "chironomids", "predator": "p-varians", "weight": 0.082 },
+    { "prey": "ruppia", "predator": "flamingos-coots", "qualitative": true },
+    { "prey": "ruppia", "predator": "ducks", "qualitative": true },
+    { "prey": "g-affinis", "predator": "piscivorous-birds", "qualitative": true },
+    { "prey": "f-heteroclitus", "predator": "piscivorous-birds", "qualitative": true }
+  ]
+}

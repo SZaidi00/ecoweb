@@ -205,6 +205,16 @@ const webSources = [
     href: 'https://doi.org/10.1002/ece3.5648',
     note: 'Moran, Wong & Thompson 2019, Ecology and Evolution 9:11464-11475 (CC BY); community, isotope and feeding-group data via the CC0 Dryad deposit 10.5061/dryad.j18jt4n; all edges qualitative.',
   },
+  {
+    name: 'Gironde Estuary',
+    href: 'https://doi.org/10.3354/meps07294',
+    note: 'Lobry et al. 2008, Marine Ecology Progress Series 358:13-25 (open PDF); diet matrix Table 3, 18 compartments + detritus mapped one-to-one.',
+  },
+  {
+    name: 'Veta la Palma Wetland',
+    href: 'https://doi.org/10.1016/j.aquaculture.2015.06.011',
+    note: 'Walton et al. 2015, Aquaculture 448:451-463 (open CSIC manuscript); high-flow mixSIAR diet medians Tables 1-2, bird links from the companion paper (Aquaculture 448:382-390).',
+  },
 ]
 
 function ArrowUpRightIcon() {
