@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "id": "bahia-malaga",
+    "name": "Bahía Málaga",
+    "location": "Bahía Málaga, Valle del Cauca, Colombia",
+    "biome": "estuary",
+    "lat": 4.02,
+    "lng": -77.33,
+    "provenance": "empirical",
+    "tagline": "In the world's wettest mangroves, 96% of the biomass is mangrove — yet most of its energy washes out to sea",
+    "citations": [
+      "Castellanos-Galindo, G.A., Cantera, J., Valencia, N., Giraldo, S., Peña, E., Kluger, L.C. & Wolff, M. (2017). Modeling trophic flows in the wettest mangroves of the world: the case of Bahía Málaga in the Colombian Pacific coast. Hydrobiologia 803(1):13-27. https://doi.org/10.1007/s10750-017-3300-6",
+      "Matrix and parameters: functional groups and principal species = main-text Table 1 (https://link.springer.com/article/10.1007/s10750-017-3300-6/tables/1); biomass, P/B and Q/B inputs = main-text Table 2 (https://link.springer.com/article/10.1007/s10750-017-3300-6/tables/2); complete diet composition matrix (18 prey rows x 13 consumer columns, 51 non-zero cells) = main-text Table 3 (https://link.springer.com/article/10.1007/s10750-017-3300-6/tables/3), based on stomach-content examination (authors' own data and published diet studies). Trophic levels = Electronic Supplementary Material Appendix Table 2 and main-text Fig. 3; per-group data provenance = ESM Appendix Table 1 (https://static-content.springer.com/esm/art%3A10.1007%2Fs10750-017-3300-6/MediaObjects/10750_2017_3300_MOESM1_ESM.docx)."
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s10750-017-3300-6",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath with Ecosim model of Bahía Málaga (Castellanos-Galindo et al. 2017, Hydrobiologia 803:13-27), built from 2015-2016 field campaigns at Quebrada Valencia plus local and published diet studies. All 18 published functional groups of the main-text model are used one-to-one, within this atlas's 25-node ceiling — nothing pooled further, split or merged with the nearby San Pedro-Pichidó model. Compartments whose Table 1 entry is a single species (Opisthonema medirastre, Anadara tuberculosa, Ucides occidentalis) are encoded as species nodes; the other 15 are functional groups with explicit aggregation statements. Per the Stage-2 spec, main-text Tables 1-3 are authoritative: the ESM's Appendix Table 2 prints a 17-row variant with mangrove litterfall folded into Detritus, which is not used here. Edge weights are the diet fractions printed in main-text Table 3; all 13 consumer columns sum to 1.000 as printed. Three diagonal self-loops (within-group cannibalism: Zoobenthivore fish 0.030, Mollusks 0.100, Zooplankton 0.100) are omitted as self-edges per atlas convention, so those three predators' weights sum to 0.97, 0.90 and 0.90 respectively; the other ten columns sum to 1.000. All 48 retained edges are weighted (0% qualitative); there is no Import row. Trophic levels are the published ESM Appendix Table 2 / main-text Fig. 3 values (producers and detritus = 1.000), independently reproduced to three decimals by solving the Ecopath recursion TL_i = 1 + sum_j w_ji x TL_j on the 18-group Table 3 matrix. Biomass metrics are main-text Table 2 values in t/km2 wet weight (model area 165 km2 = 50 km2 mangroves + 115 km2 estuarine waters; Ucides occidentalis assumed to inhabit 25% of the mangroves); Detritus has no printed biomass in Table 2 and carries no metrics. One printed trophic-level inversion (Piscivore fish TL 3.767 -> Seabirds TL 3.256, weight 0.025) is retained as published and reflects seabirds taking juvenile piscivorous fishes. Source findings: rainfall exceeds 7,000 mm/year; mangroves hold 96% of system biomass, yet most mangrove litterfall is flushed out by tidal currents, giving very low mean transfer efficiencies and low energy reserve (overhead) — making the system vulnerable to overexploitation of its low-trophic-level fishery (zoobenthivore fish, detritivore fish and mangrove cockles). The map pin (4.02, -77.33) marks the central bay/mouth within Uramba Bahía Málaga National Natural Park (Fig. 2 spans 3°46'-4°18'N, 76°55'-77°37'W; ESM field plots at Quebrada Valencia, 4°06'34\"N, 77°15'08\"W). Article and tables are © Springer Nature; reuse requires citing Castellanos-Galindo et al. (2017).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-10"
+  },
+  "nodes": [
+    {
+      "id": "piscivore-fish",
+      "displayName": "Piscivore fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.767,
+      "functionalRole": "top-consumer",
+      "description": "Piscivore fish - the bay's apex predator compartment (trophic level 3.767). They eat zoobenthivore fish (50% of diet), detritivore fish (30%) and zooplanktivore fish (20%); seabirds take a small share (2.5%), reflecting juvenile predatory fishes taken by birds. Functional group pooling three predatory fishes measured together in Table 1 - Pacific crevalle jack (Caranx caninus), bigeye trevally (Caranx sexfasciatus) and Pacific needlefish (Strongylura scapularis) - because the source model did not resolve their diets separately. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Caranx_caninus"
+      },
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 45,
+        "y": 88
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.256,
+      "functionalRole": "intermediate-consumer",
+      "description": "Seabirds and shorebirds - the web's most connected consumer, eating 10 prey groups: fiddler crabs (30% of diet), shrimps and benthic crustaceans (20%), zooplanktivore fish (15%), mollusks (11.5%), Pacific thread herring (7%), mangrove crabs (5%), Ucides occidentalis (5%), piscivore fish (2.5%), zoobenthivore fish (2%) and detritivore fish (2%). Nothing in the model eats them. Functional group pooling the nine bird species listed in Table 1 - little blue heron (Egretta caerulea), whimbrel (Numenius phaeopus), striated heron (Butorides striatus), yellow-crowned night heron (Nyctanassa violacea), spotted sandpiper (Actitis macularius), willet (Tringa semipalmata), western sandpiper (Calidris mauri), great egret (Ardea alba) and semipalmated plover (Charadrius semipalmatus) - measured together as the model's 'Seabirds' compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Egretta_caerulea"
+      },
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 80,
+        "y": 70
+      }
+    },
+    {
+      "id": "zoobenthivore-fish",
+      "displayName": "Zoobenthivore fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.136,
+      "functionalRole": "intermediate-consumer",
+      "description": "Zoobenthivore fish - bottom-feeding fishes (snappers, sea catfishes, puffers, snooks and kin) that, together with detritivore fish and mangrove cockles, form the main target of the local artisanal fishery. They eat mollusks (25% of diet), mangrove crabs (25%), mangrove cockles, fiddler crabs, shrimps/benthic crustaceans and Ucides occidentalis (10% each), zooplanktivore fish (3%), detritivore fish (3%) and Pacific thread herring (1%), plus 3% within-group cannibalism (omitted as a self-loop). Functional group pooling 28 species measured together - Table 1 names Lutjanus argentiventris, Sciades seemanni, Sphoeroides rosenblatti and Centropomus armatus 'and 24 more species' - because survey and stomach-content data were aggregated into one guild. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Yellow_snapper"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 52,
+        "y": 68
+      }
+    },
+    {
+      "id": "zooplanktivore-fish",
+      "displayName": "Zooplanktivore fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.994,
+      "functionalRole": "intermediate-consumer",
+      "description": "Zooplanktivore fish - small schooling plankton-feeding fishes. They eat zooplankton (85% of diet), phytoplankton (10%) and shrimps/benthic crustaceans (5%), and are eaten by piscivore fish (20% of the predator's diet), seabirds (15%) and zoobenthivore fish (3%). Functional group pooling three species measured together in Table 1 - Lile stolifera (Pacific anchoveta), Atherinella serrivomer and Chloroscombrus orqueta (Pacific bumper). Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lile_stolifera"
+      },
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 25,
+        "y": 64
+      }
+    },
+    {
+      "id": "mollusks",
+      "displayName": "Mollusks",
+      "kind": "functional-group",
+      "trophicLevel": 2.284,
+      "functionalRole": "primary-consumer",
+      "description": "Mollusks - mangrove snails and whelks grazing roots and mudflats. They eat macroalgae (30% of diet), microphytobenthos (30%), detritus (15%), shrimps/benthic crustaceans (10%) and zooplankton (5%), plus 10% within-group cannibalism (omitted as a self-loop), and are eaten by zoobenthivore fish (25% of diet) and seabirds (11.5%). Functional group pooling the four taxa listed in Table 1 - Littoraria spp., Thaisella kiosquiformis, Cerithidea mazatlanica and Theodoxus luteofasciatus - measured together as one benthic mollusk compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 6.68
+      },
+      "layout": {
+        "x": 44,
+        "y": 42
+      }
+    },
+    {
+      "id": "pacific-thread-herring",
+      "displayName": "Pacific thread herring",
+      "kind": "species",
+      "trophicLevel": 2.111,
+      "functionalRole": "primary-consumer",
+      "description": "Pacific thread herring (Opisthonema medirastre), tracked as its own single-species compartment ('Herbivore-phytoplankton fish') in Table 1. It eats phytoplankton (90% of diet) and zooplankton (10%), and is eaten by seabirds (7% of diet) and zoobenthivore fish (1%). Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pacific_thread_herring"
+      },
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 86,
+        "y": 42
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.111,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - planktonic invertebrates drifting in the estuarine channels. They eat phytoplankton (80% of diet) and detritus (10%), plus 10% within-group cannibalism (omitted as a self-loop), and are the dominant food of zooplanktivore fish (85% of diet) as well as food for Pacific thread herring (10%) and mollusks (5%). Functional group pooling the taxa listed in Table 1 - copepods (orders Calanoida and Poecilostomatoida), chaetognaths (order Aphragmophora) and eumalacostracans (orders Isopoda and Decapoda) - measured together as one zooplankton compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 4
+      },
+      "layout": {
+        "x": 68,
+        "y": 42
+      }
+    },
+    {
+      "id": "detritivore-fish",
+      "displayName": "Detritivore fish",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Detritivore fish - mullets, mojarras and livebearers feeding on detritus and mudflat biofilm, and one of the main targets of the artisanal fishery. They eat detritus (70% of diet) and microphytobenthos (30%), and are eaten by piscivore fish (30% of diet), seabirds (2%) and zoobenthivore fish (3%). Functional group pooling three species measured together in Table 1 - Diapterus peruvianus (Peruvian mojarra), Mugil cephalus (flathead grey mullet) and Poeciliopsis turrobarensis. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mugil_cephalus"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 88,
+        "y": 32
+      }
+    },
+    {
+      "id": "mangrove-cockle",
+      "displayName": "Mangrove cockle",
+      "kind": "species",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Mangrove cockle or piangua (Anadara tuberculosa), tracked as its own single-species compartment ('Mangrove cockles') in Table 1 and harvested by cockle collectors in the local artisanal fishery. It eats microphytobenthos (50% of diet) and phytoplankton (50%), and is eaten by zoobenthivore fish (10% of diet). Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Anadara_tuberculosa"
+      },
+      "metrics": {
+        "biomass": 1.32
+      },
+      "layout": {
+        "x": 40,
+        "y": 32
+      }
+    },
+    {
+      "id": "mangrove-crabs",
+      "displayName": "Mangrove crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Mangrove crabs - arboreal and semi-terrestrial crabs of the mangrove roots and forest floor, kept separate from the single-species Ucides occidentalis compartment. They eat mangrove leaves (60% of diet), macroalgae (20%) and detritus (20%), and are major prey for zoobenthivore fish (25% of diet) and seabirds (5%). Functional group pooling four taxa measured together in Table 1 - Aratus pacificus, Goniopsis pulchra, Sesarma spp. and Armases occidentale. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 1.12
+      },
+      "layout": {
+        "x": 24,
+        "y": 34
+      }
+    },
+    {
+      "id": "fiddler-crabs",
+      "displayName": "Fiddler crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Fiddler crabs - small mudflat crabs that are the single largest prey item of seabirds (30% of the birds' diet) and also eaten by zoobenthivore fish (10%). They eat microphytobenthos (70% of diet) and detritus (30%). Functional group pooling four species measured together in Table 1 - Leptuca oerstedi, Petruca panamensis, Leptuca tenuipedis and Leptuca umbratila. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 0.17
+      },
+      "layout": {
+        "x": 56,
+        "y": 32
+      }
+    },
+    {
+      "id": "shrimps-benthic-crustaceans",
+      "displayName": "Shrimps & benthic crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimps and other benthic crustaceans - small bottom-dwelling crustaceans eaten by seabirds (20% of diet), zoobenthivore fish (10%), mollusks (10%) and zooplanktivore fish (5%). They eat microphytobenthos (30% of diet), phytoplankton (30%), macroalgae (20%) and detritus (20%). Functional group pooling six taxa measured together in Table 1 - Alpheus spp., Panopeus spp., Petrolisthes zacae, Salmoneus malagensis, Eurypanopeus transversus and Axianassa darrylfelderi. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 0.6
+      },
+      "layout": {
+        "x": 72,
+        "y": 32
+      }
+    },
+    {
+      "id": "ucides-occidentalis",
+      "displayName": "Ucides occidentalis",
+      "kind": "species",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Ucides occidentalis, the large semi-terrestrial mangrove crab tracked as its own single-species compartment in Tables 1-2. It eats nothing but mangrove leaves (100% of diet) and holds the bay's second-largest consumer biomass (11.83 t/km2, assuming it inhabits 25% of the mangrove area). It is eaten by zoobenthivore fish (10% of diet) and seabirds (5%). Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ucides_occidentalis"
+      },
+      "metrics": {
+        "biomass": 11.83
+      },
+      "layout": {
+        "x": 8,
+        "y": 34
+      }
+    },
+    {
+      "id": "mangroves",
+      "displayName": "Mangroves",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Mangroves - the towering trees of one of the world's wettest and most structurally developed mangrove forests (>7,000 mm rainfall/year). They hold 96% of total system biomass, yet most of their leaf litter is flushed away by macrotidal currents rather than eaten in place: within the model they feed directly only Ucides occidentalis (100% of diet) and mangrove crabs (60%). Functional group pooling three tree taxa measured together in Table 1 - Rhizophora spp., Pelliciera rhizophorae and Mora oleifera. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rhizophora"
+      },
+      "metrics": {
+        "biomass": 3392
+      },
+      "layout": {
+        "x": 10,
+        "y": 8
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Macroalgae - seaweeds growing on mangrove roots and mudflats, eaten by mollusks (30% of diet), mangrove crabs (20%) and shrimps/benthic crustaceans (20%). Functional group pooling four species measured together in Table 1 - Bostrychia calliptera, Catenella impudica, Boodleopsis verticillata and Caloglossa leprieurii. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 117.5
+      },
+      "layout": {
+        "x": 30,
+        "y": 8
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Microphytobenthos - the microscopic diatom and algal biofilm on the mangrove mudflats. Despite holding the smallest producer biomass in the model, it is eaten by fiddler crabs (70% of diet), mangrove cockles (50%), detritivore fish (30%), mollusks (30%) and shrimps/benthic crustaceans (30%). Functional group representing this pooled benthic biofilm, measured as one producer compartment (Table 1 leaves the species cell blank; ESM Appendix Table 1 cites Wolff et al. 1998). Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 50,
+        "y": 8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - suspended planktonic algae eaten by zooplankton (80% of diet), Pacific thread herring (90%), mangrove cockles (50%), shrimps/benthic crustaceans (30%) and zooplanktivore fish (10%). Functional group pooling the taxa listed in Table 1 - diatoms (Coscinodiscus spp., Thalassiosira spp.) and dinoflagellates (Gonyaulax sp., Ceratium sp.) - measured together as one producer compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
+      "metrics": {
+        "biomass": 6.48
+      },
+      "layout": {
+        "x": 70,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "detritus",
+      "description": "Detritus - dead organic matter and particulate detritus in the estuarine waters, eaten by detritivore fish (70% of diet), fiddler crabs (30%), mangrove crabs (20%), shrimps/benthic crustaceans (20%), mollusks (15%) and zooplankton (10%). Functional group representing this pooled non-living basal compartment (Table 1; the main-text 18-group model keeps mangrove litterfall distinct from Detritus, unlike the ESM's 17-row summary). Main-text Table 2 prints no biomass value for this compartment.",
+      "layout": {
+        "x": 90,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    { "prey": "piscivore-fish", "predator": "seabirds", "weight": 0.025 },
+    { "prey": "zoobenthivore-fish", "predator": "seabirds", "weight": 0.02 },
+    { "prey": "zooplanktivore-fish", "predator": "seabirds", "weight": 0.15 },
+    { "prey": "pacific-thread-herring", "predator": "seabirds", "weight": 0.07 },
+    { "prey": "detritivore-fish", "predator": "seabirds", "weight": 0.02 },
+    { "prey": "mollusks", "predator": "seabirds", "weight": 0.115 },
+    { "prey": "mangrove-crabs", "predator": "seabirds", "weight": 0.05 },
+    { "prey": "fiddler-crabs", "predator": "seabirds", "weight": 0.3 },
+    { "prey": "shrimps-benthic-crustaceans", "predator": "seabirds", "weight": 0.2 },
+    { "prey": "ucides-occidentalis", "predator": "seabirds", "weight": 0.05 },
+
+    { "prey": "zoobenthivore-fish", "predator": "piscivore-fish", "weight": 0.5 },
+    { "prey": "zooplanktivore-fish", "predator": "piscivore-fish", "weight": 0.2 },
+    { "prey": "detritivore-fish", "predator": "piscivore-fish", "weight": 0.3 },
+
+    { "prey": "zooplanktivore-fish", "predator": "zoobenthivore-fish", "weight": 0.03 },
+    { "prey": "pacific-thread-herring", "predator": "zoobenthivore-fish", "weight": 0.01 },
+    { "prey": "detritivore-fish", "predator": "zoobenthivore-fish", "weight": 0.03 },
+    { "prey": "mollusks", "predator": "zoobenthivore-fish", "weight": 0.25 },
+    { "prey": "mangrove-cockle", "predator": "zoobenthivore-fish", "weight": 0.1 },
+    { "prey": "mangrove-crabs", "predator": "zoobenthivore-fish", "weight": 0.25 },
+    { "prey": "fiddler-crabs", "predator": "zoobenthivore-fish", "weight": 0.1 },
+    { "prey": "shrimps-benthic-crustaceans", "predator": "zoobenthivore-fish", "weight": 0.1 },
+    { "prey": "ucides-occidentalis", "predator": "zoobenthivore-fish", "weight": 0.1 },
+
+    { "prey": "shrimps-benthic-crustaceans", "predator": "zooplanktivore-fish", "weight": 0.05 },
+    { "prey": "zooplankton", "predator": "zooplanktivore-fish", "weight": 0.85 },
+    { "prey": "phytoplankton", "predator": "zooplanktivore-fish", "weight": 0.1 },
+
+    { "prey": "zooplankton", "predator": "pacific-thread-herring", "weight": 0.1 },
+    { "prey": "phytoplankton", "predator": "pacific-thread-herring", "weight": 0.9 },
+
+    { "prey": "microphytobenthos", "predator": "detritivore-fish", "weight": 0.3 },
+    { "prey": "detritus", "predator": "detritivore-fish", "weight": 0.7 },
+
+    { "prey": "shrimps-benthic-crustaceans", "predator": "mollusks", "weight": 0.1 },
+    { "prey": "zooplankton", "predator": "mollusks", "weight": 0.05 },
+    { "prey": "macroalgae", "predator": "mollusks", "weight": 0.3 },
+    { "prey": "microphytobenthos", "predator": "mollusks", "weight": 0.3 },
+    { "prey": "detritus", "predator": "mollusks", "weight": 0.15 },
+
+    { "prey": "microphytobenthos", "predator": "mangrove-cockle", "weight": 0.5 },
+    { "prey": "phytoplankton", "predator": "mangrove-cockle", "weight": 0.5 },
+
+    { "prey": "macroalgae", "predator": "mangrove-crabs", "weight": 0.2 },
+    { "prey": "mangroves", "predator": "mangrove-crabs", "weight": 0.6 },
+    { "prey": "detritus", "predator": "mangrove-crabs", "weight": 0.2 },
+
+    { "prey": "microphytobenthos", "predator": "fiddler-crabs", "weight": 0.7 },
+    { "prey": "detritus", "predator": "fiddler-crabs", "weight": 0.3 },
+
+    { "prey": "macroalgae", "predator": "shrimps-benthic-crustaceans", "weight": 0.2 },
+    { "prey": "microphytobenthos", "predator": "shrimps-benthic-crustaceans", "weight": 0.3 },
+    { "prey": "phytoplankton", "predator": "shrimps-benthic-crustaceans", "weight": 0.3 },
+    { "prey": "detritus", "predator": "shrimps-benthic-crustaceans", "weight": 0.2 },
+
+    { "prey": "mangroves", "predator": "ucides-occidentalis", "weight": 1.0 },
+
+    { "prey": "phytoplankton", "predator": "zooplankton", "weight": 0.8 },
+    { "prey": "detritus", "predator": "zooplankton", "weight": 0.1 }
+  ]
+}

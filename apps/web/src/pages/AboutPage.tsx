@@ -215,6 +215,11 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.aquaculture.2015.06.011',
     note: 'Walton et al. 2015, Aquaculture 448:451-463 (open CSIC manuscript); high-flow mixSIAR diet medians Tables 1-2, bird links from the companion paper (Aquaculture 448:382-390).',
   },
+  {
+    name: 'Bahía Málaga',
+    href: 'https://doi.org/10.1007/s10750-017-3300-6',
+    note: 'Castellanos-Galindo et al. 2017, Hydrobiologia 803:13-27; diet matrix Table 3 (18 groups, 13 consumers) and inputs Tables 1-2 via the publisher\'s open table pages.',
+  },
 ]
 
 function ArrowUpRightIcon() {
