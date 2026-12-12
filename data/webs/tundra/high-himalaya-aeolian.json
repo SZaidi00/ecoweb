@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "id": "high-himalaya-aeolian",
+    "name": "High Himalaya (Everest–Makalu)",
+    "location": "Slopes of Mount Everest & the Makalu massif, eastern Nepal",
+    "biome": "tundra",
+    "lat": 27.8864,
+    "lng": 87.0907,
+    "provenance": "empirical",
+    "tagline": "Where the wind feeds the web: alpine meadows at 15,000 ft, and above them a food chain built on airborne debris",
+    "citations": [
+      "Swan, L.W. 1961. The Ecology of the High Himalayas. Scientific American 205(4): 68–78. https://doi.org/10.1038/scientificamerican1061-68",
+      "Swan, L.W. The Highest Life. The Himalayan Journal 46. https://www.himalayanclub.org/hj/46/20 (Swan's own prose account of the same Everest–Makalu fieldwork; used at curation to confirm the aeolian feeding links link-by-link)"
+    ],
+    "sourceUrl": "https://doi.org/10.1038/scientificamerican1061-68",
+    "licenseNote": "Empirical web transcribed from the Mangal mirror (mangal.io network 1593 'swan_1961', dataset 162, reference 159) of the food web published in Swan (1961); all 30 links are field-observation presence/absence records (value=1, method 'field observation'), which the source never quantifies, so every edge here is qualitative. Mangal's automatic taxonomy on several nodes is garbage and was rejected (Pollen → katydid, Mice → leaf beetle); the mirror's original_name values are used throughout. The single merge pools the mirror's 'Pollen' node into 'Flowering plants' (pollen is wind-borne plant material of the same flora). The printed web figure inside the paywalled Scientific American article was not obtainable (JSTOR bot-walled; the Joel Cohen laboratory deposit at digitalcommons.rockefeller.edu returns HTTP 403; no archive capture), so the links were reconciled link-by-link against Swan's own published prose account of the same fieldwork (Himalayan Journal 46, 'The Highest Life') and against the GloBI DOI mirror - the aeolian pathway (debris → fungi → springtails/anthomyiid flies → spider; glacier flea on detritus and pollen) is confirmed verbatim in Swan's HJ text. The mirror flags all_interactions:false: these are documented feeding observations, not a claimed-complete matrix. Reuse requires citing Swan (1961).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-10"
+  },
+  "nodes": [
+    {
+      "id": "flowering-plants",
+      "displayName": "Flowering plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The alpine meadow flora of the zone around 15,000 ft, where Swan's Scientific American standfirst says the slopes below Mount Everest 'support a typical alpine community'. Functional group pooling the source's 'Flowering plants' compartment with its separate 'Pollen' compartment - pollen is wind-borne material of this same flora, and keeping both would split one plant resource into two nodes. The web's widest resource: grazed by yak, bharal, pika, mice and snow partridge, mined for nectar and pollen by bumblebees and butterflies, and fed on by aphids and weevils; its wind-blown pollen also drifts into the aeolian zone, where fungi decompose it and the glacier flea eats it.",
+      "layout": { "x": 12, "y": 6 }
+    },
+    {
+      "id": "wind-blown-organic-debris",
+      "displayName": "Wind-blown organic debris",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The foundation of Swan's 'Aeolian Region', the life zone above the reach of plants that 'is supplied by air-borne nutrients'. Functional group pooling the minute accumulations Swan found in cavities at the base of rocks - 'pollen, tiny pieces of plants, seed plumes, fragments of insects and so forth' - which the source treated as one undifferentiated wind-borne resource rather than per-taxon fluxes. The aeolian food chain starts here: the debris is slowly attacked by fungi, and the glacier flea browses it directly on bare rubble.",
+      "layout": { "x": 76, "y": 6 }
+    },
+    {
+      "id": "dead-carcasses",
+      "displayName": "Dead carcasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Animal carrion on the high slopes - the carcasses of the zone's grazers and wanderers, exactly as the source drew it: a single carrion resource node. Functional group pooling all dead animal matter as one compartment, the food of the web's two avian scavengers. The lammergeier (the bearded vulture, a bone-specialist) and the chough clean it up.",
+      "layout": { "x": 44, "y": 8 }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Fungi",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The decomposer compartment that unlocks the aeolian zone. Functional group pooling the fungi as one node, which the source never resolved to species; Swan writes that the wind-blown debris 'was slowly attacked by fungi'. It decomposes both the wind-blown debris and the pollen fraction of the alpine flora, and in turn is the food that 'the springtails and the anthomyiid flies survive on' - the second link of the aeolian chain. Placed at trophic level 1 with the other detrital compartments (decomposer convention used throughout this atlas), so its grazers sit at level 2.",
+      "layout": { "x": 90, "y": 6 }
+    },
+    {
+      "id": "yak",
+      "displayName": "Yak (Bos grunniens)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The domestic yak grazing the high alpine turf, the largest herbivore of the web and the snow leopard's second documented prey after the bharal.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Domestic_yak" },
+      "layout": { "x": 4, "y": 36 }
+    },
+    {
+      "id": "bharal",
+      "displayName": "Bharal (Pseudois nayaur)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The blue sheep of the Himalaya, the alpine zone's core wild grazer - the source's original node name 'Pseudois nahura (bharal sheep)' carries a misspelling, corrected here to Pseudois nayaur at display level. Eats flowering plants; the single most-connected prey of the web, taken by wolf, fox and snow leopard.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Bharal" },
+      "layout": { "x": 13, "y": 39 }
+    },
+    {
+      "id": "pika",
+      "displayName": "Ochotona ladacensis (pika)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The Ladak pika, a small lagomorph of the alpine turf. Swan's own account notes this species (as Ochotona ladacensis) as the highest resident mammal of the region, recorded at 5,950 m. Eats flowering plants; preyed on by both wolf and fox.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Ladak_pika" },
+      "layout": { "x": 22, "y": 34 }
+    },
+    {
+      "id": "mice",
+      "displayName": "Mice",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small alpine rodents. Functional group pooling the murid rodents Swan's web labels only as 'Mice', which the source did not resolve to species; the database mirror's automatic species match (a leaf beetle) is a known garbage mapping and is rejected. Graze flowering plants and are eaten by wolf and fox.",
+      "layout": { "x": 31, "y": 39 }
+    },
+    {
+      "id": "snow-partridge",
+      "displayName": "Snow partridge (Lerwa lerwa)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The snow partridge of the high Himalayan slopes, feeding on the alpine flora; the mountain weasel's documented prey in this web.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Snow_partridge" },
+      "layout": { "x": 38, "y": 33 }
+    },
+    {
+      "id": "bumblebees",
+      "displayName": "Bumblebees",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "High-altitude bumblebees (Bombus). Functional group pooling the Bombus species the source drew as one node, foraging the alpine flowering plants for nectar and pollen.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Bumblebee" },
+      "layout": { "x": 48, "y": 39 }
+    },
+    {
+      "id": "butterflies",
+      "displayName": "Butterflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Butterflies of the alpine zone. Functional group pooling the Lepidoptera visitors the source drew as one node. Swan's prose notes that strong-flying butterflies (such as tortoiseshells) wander up the slopes beyond the limits of plant life - 'these wanderers are not residents', but their dead bodies add to the aeolian nutrient supply.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Butterfly" },
+      "layout": { "x": 57, "y": 34 }
+    },
+    {
+      "id": "aphids",
+      "displayName": "Aphids",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Plant-sucking bugs of the alpine flora. Functional group pooling the aphids the source recorded as one node, feeding on the flowering plants.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Aphid" },
+      "layout": { "x": 63, "y": 40 }
+    },
+    {
+      "id": "weevils",
+      "displayName": "Weevils",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snout beetles (Curculionidae) of the alpine turf. Functional group pooling the weevil species the source drew as one node, feeding on the flowering plants.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Weevil" },
+      "layout": { "x": 60, "y": 28 }
+    },
+    {
+      "id": "springtails",
+      "displayName": "Springtails (Collembola)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The springtails of the aeolian zone - wingless hexapods living under rocks far above the last plant. Functional group pooling the Collembola community the source drew as one node; per Swan's own account they 'survive on fungi' in the wind-blown accumulations. The aeolian chain's third link and its central prey: eaten by mites, centipedes and the salticid spider.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Springtail" },
+      "layout": { "x": 70, "y": 36 }
+    },
+    {
+      "id": "anthomyiid-flies",
+      "displayName": "Anthomyiid flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Root-maggot flies (Anthomyiidae) of the aeolian zone. Functional group pooling the family as one node, matching the source. Swan found their pupae under rocks at extreme altitudes and states that, like the springtails, they 'survive on fungi'; the salticid spider's 'only food could have been the springtails... and the occasional flies (Anthomyidae)'.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Anthomyiidae" },
+      "layout": { "x": 80, "y": 40 }
+    },
+    {
+      "id": "glacier-flea",
+      "displayName": "Glacier flea (Machilanus swani)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Swan's 'glacier flea' - a machilid jumping bristletail (Archaeognatha: Machilidae), not a true flea: the source node 'Machilanus (flea)' is his common name for Machilanus swani, which Swan found up to 5,800 m on the Barun glacier near Makalu, 'living on the bare rubble that covered the ice, surviving on windblown detritus' (and on wind-blown pollen, pooled here into the flowering plants node). It twists its abdomen beneath itself to spring several feet between rocks - a food chain entirely of airborne debris.",
+      "layout": { "x": 88, "y": 33 }
+    },
+    {
+      "id": "lammergeier",
+      "displayName": "Lammergeier (Gypaetus barbatus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The bearded vulture, the Himalaya's bone-specialist scavenger, feeding here on dead carcasses. An obligate carrion eater in this web - it sits one step above the carrion resource it cleans up.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Bearded_vulture" },
+      "layout": { "x": 47, "y": 44 }
+    },
+    {
+      "id": "yellow-billed-chough",
+      "displayName": "Yellow-billed chough",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The web's high-altitude scavenger, feeding on dead carcasses. The mirror pairs the common name 'Yellow-billed chough' with the scientific name Pyrrhocorax graculus (usually called the red-billed chough); Swan's own Himalayan Journal prose also writes 'red-billed chough' against the same Latin name. One of the two common names must be off - the scientific pairing is kept exactly as the mirror prints it. Swan recounts a presumed chough nest near 6,400 m, where the birds scavenged climbers' supplies.",
+      "layout": { "x": 40, "y": 46 }
+    },
+    {
+      "id": "wolf",
+      "displayName": "Wolf (Canis lupus)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The wolf of the high valleys, an apex predator of the alpine zone - Swan even argues that the 'abominable snowman' tracks recorded at 6,565 m on the 1921 Everest reconnaissance were a wandering wolf's pug marks, fluted by snow sublimation. Preys on pika, mice and bharal.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Gray_wolf" },
+      "layout": { "x": 14, "y": 88 }
+    },
+    {
+      "id": "fox",
+      "displayName": "Red fox (Vulpes vulpes)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The red fox of the alpine zone, preying on pika, mice and bharal.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Red_fox" },
+      "layout": { "x": 25, "y": 84 }
+    },
+    {
+      "id": "snow-leopard",
+      "displayName": "Snow leopard (Uncia uncia)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The snow leopard, the alpine zone's apex predator, preying on bharal and yak. Cited in the source under its older name Uncia uncia (today usually Panthera uncia).",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Snow_leopard" },
+      "layout": { "x": 5, "y": 91 }
+    },
+    {
+      "id": "mountain-weasel",
+      "displayName": "Mountain weasel (Mustela altaica)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The mountain weasel, a small mustelid predator of the alpine zone, taking the snow partridge in this web.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Mountain_weasel" },
+      "layout": { "x": 37, "y": 87 }
+    },
+    {
+      "id": "mites",
+      "displayName": "Mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory mites of the aeolian zone. Functional group pooling the mite species the source drew as one node (mites are Acari; the mirror's broader automatic class match 'Arachnida' is over-broad and was not used). Documented predators of the aeolian springtails.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Mite" },
+      "layout": { "x": 72, "y": 88 }
+    },
+    {
+      "id": "centipedes",
+      "displayName": "Centipedes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Centipedes (Chilopoda) sheltering under the high rocks. Functional group pooling the centipede species the source drew as one node; predators of the aeolian springtails.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Centipede" },
+      "layout": { "x": 82, "y": 84 }
+    },
+    {
+      "id": "salticid-spider",
+      "displayName": "Salticid spider",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The jumping spider at the top of the aeolian chain - the highest known permanent resident animal on Earth at the time. Functional group pooling the source's 'Salticid spider' node; Swan's own account names the species he rediscovered on the 1954 Makalu expedition (after Kingston's 1924 Everest find at 6,706 m) as Euophrys omnisuperstes, found 'in areas where there was no evidence of plant life'. Since spiders are universally predaceous and no plants were present, Swan concluded its 'only food could have been the springtails... and the occasional flies (Anthomyidae)' - exactly the two prey links drawn here.",
+      "externalLinks": { "wikipedia": "https://en.wikipedia.org/wiki/Euophrys_omnisuperstes" },
+      "layout": { "x": 92, "y": 90 }
+    }
+  ],
+  "edges": [
+    { "prey": "wind-blown-organic-debris", "predator": "glacier-flea", "qualitative": true },
+    { "prey": "wind-blown-organic-debris", "predator": "fungi", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "fungi", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "glacier-flea", "qualitative": true },
+    { "prey": "fungi", "predator": "springtails", "qualitative": true },
+    { "prey": "fungi", "predator": "anthomyiid-flies", "qualitative": true },
+    { "prey": "springtails", "predator": "mites", "qualitative": true },
+    { "prey": "springtails", "predator": "centipedes", "qualitative": true },
+    { "prey": "springtails", "predator": "salticid-spider", "qualitative": true },
+    { "prey": "anthomyiid-flies", "predator": "salticid-spider", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "snow-partridge", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "pika", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "mice", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "bharal", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "yak", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "bumblebees", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "butterflies", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "aphids", "qualitative": true },
+    { "prey": "flowering-plants", "predator": "weevils", "qualitative": true },
+    { "prey": "dead-carcasses", "predator": "lammergeier", "qualitative": true },
+    { "prey": "dead-carcasses", "predator": "yellow-billed-chough", "qualitative": true },
+    { "prey": "yak", "predator": "snow-leopard", "qualitative": true },
+    { "prey": "bharal", "predator": "snow-leopard", "qualitative": true },
+    { "prey": "bharal", "predator": "wolf", "qualitative": true },
+    { "prey": "bharal", "predator": "fox", "qualitative": true },
+    { "prey": "pika", "predator": "wolf", "qualitative": true },
+    { "prey": "pika", "predator": "fox", "qualitative": true },
+    { "prey": "mice", "predator": "wolf", "qualitative": true },
+    { "prey": "mice", "predator": "fox", "qualitative": true },
+    { "prey": "snow-partridge", "predator": "mountain-weasel", "qualitative": true }
+  ]
+}

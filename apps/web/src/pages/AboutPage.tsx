@@ -220,6 +220,11 @@ const webSources = [
     href: 'https://doi.org/10.1007/s10750-017-3300-6',
     note: 'Castellanos-Galindo et al. 2017, Hydrobiologia 803:13-27; diet matrix Table 3 (18 groups, 13 consumers) and inputs Tables 1-2 via the publisher\'s open table pages.',
   },
+  {
+    name: 'High Himalaya (Everest–Makalu)',
+    href: 'https://doi.org/10.1038/scientificamerican1061-68',
+    note: 'Swan 1961, Scientific American 205(4):68-78; field-observation web via Mangal network 1593, all 30 links qualitative; aeolian links reconciled against Swan\'s Himalayan Journal 46 account, "The Highest Life".',
+  },
 ]
 
 function ArrowUpRightIcon() {
