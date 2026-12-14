@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "id": "rasca-forest-soil",
+    "name": "Râşca Beech Forest Soil",
+    "location": "Râşca (plot ROM13), Suceava County, Romania",
+    "biome": "terrestrial-forest",
+    "lat": 47.290084,
+    "lng": 26.04496,
+    "provenance": "composite",
+    "tagline": "In a Romanian beech forest, 77% of soil energy flows from root exudates to mycorrhizal fungi",
+    "citations": [
+      "Henneron, L., Wardle, D.A., Berg, M.P., Hättenschwiler, S., Bauhus, J., Buscot, F., Coq, S., Decaëns, T., Fromin, N., Ganault, P., Gillespie, L.M., Goldmann, K., Matula, R., Milcu, A., Muys, B., Nahmani, J., Prada-Salcedo, L.D., Scherer-Lorenzen, M., Verheyen, K., Wambsganss, J. & Kardol, P. (2026). Tree community resource economics control soil food web multifunctionality. Nature 655(8121): 133-140. https://doi.org/10.1038/s41586-026-10455-1 (CC BY 4.0; Methods 'Study sites and sampling design', 'Food web reconstruction' and 'Food web energy fluxes and functions'; Fig. 1).",
+      "Henneron, L. et al. (2026). Dataset & R codes - Tree community resource economics control soil food web multifunctionality. figshare. https://doi.org/10.6084/m9.figshare.31700881.v1 (CC BY 4.0; file 62751478: 'Dataset - Soil food-web fluxes calculation.xlsx' sheets food.web.biomass, trophic.nodes and plot; 'Dataset - Statistical analyses.xlsx' sheet Data.foodweb for plot coordinates; 'R code - Soil food-web fluxes calculation.R' and 'R function - fluxing.R' after Potapov 2022, https://doi.org/10.1111/brv.12857, and Gauzens et al. 2019, https://doi.org/10.1111/2041-210X.13109).",
+      "Potapov, A.M. et al. (2022). Feeding habits and multifunctional classification of soil-associated consumers from protists to vertebrates. Biological Reviews 97(3): 1051-1077. https://doi.org/10.1111/brv.12832 (the feeding-preference and trait classification behind the workbook's trophic.nodes sheet)."
+    ],
+    "sourceUrl": "https://doi.org/10.1038/s41586-026-10455-1",
+    "licenseNote": "Model-reconstructed web for one Romanian plot (ROM13), executed directly from the authors' R code on their CC BY 4.0 figshare deposit (10.6084/m9.figshare.31700881.v1). Plot selection rationale: Henneron et al. (Methods, 'Study sites and sampling design') define the Râşca location as Romania's 'mountainous beech' forest type; ROM13 is a 95-year-old European beech (Fagus sylvatica, tree.compo 'Fs') monoculture on a cambisol at 812 m (47.290084 N, 26.044960 E; growing-season soil temperature 10.78 C), directly representing that zonal forest type, and carries the highest total energy flux of any Romanian broadleaf plot (392.65 kJ m-2 d-1). No plots were averaged. Provenance is 'composite' because feeding links are NOT stomach-content observations: the authors' code multiplies five matrices - phylogenetic feeding preferences (Potapov et al. 2022; 1 = main, 0.5 = auxiliary scaled to 0.2, omnivores fixed at 50% animal diet), plot-specific dry biomass density dependence, allometric predator-prey body-mass overlap (Brose et al. 2019 optimum PPMR corrected by predator traits), prey protection traits and vertical Bray-Curtis niche overlap (epigeic/hemiedaphic/euedaphic) - to obtain the 47x47 diet-share matrix (columns sum to 1 per consumer), then solves the steady-state fluxing equations (Gauzens et al. 2019) with N-content and temperature-corrected assimilation efficiencies to get energy fluxes (kJ m-2 d-1). Aggregation follows the paper's own Methods ('summing the rows and columns of trophic nodes belonging to the same trophic group'): 47 guilds -> the workbook's 16 TrophicGroup categories. Edge weights are each prey group's share of the predator group's total modelled energy intake (Simple.foodweb.fluxes[i,j] divided by its column sum, kJ m-2 d-1), rounded to 3 decimals with 0.001 as the floor for trace positive model shares (<0.05%). Five diagonal within-group flows in the 16x16 matrix (fungivores 0.04%, omnivores 7.94%, carnivores 18.94%, microbidetritivores 2.54%, detritivores 0.49%) are omitted as self-loops per atlas convention; consequently a consumer's printed weights sum to slightly less than 1 where within-group predation occurred. The source R header's '46 consumer nodes' comment is stale; the workbook authority is 41 consumers + 6 basal resources = 47 guilds. Trophic levels are NOT printed in the source; they are computed here by the Ecopath recursion TL_j = 1 + sum_i d_ij TL_i on the self-loop-free diet matrix renormalized to sum to 1 per consumer (matching the app's cascade diet accounting), with the four basal resource pools fixed at 1.0. The 17 resulting trophic-level inversions (e.g. carnivores -> omnivores at 7.4%, omnivores -> microbidetritivores at 0.9%) are intentional: they are the source model's documented intraguild predation and omnivory loops among soil invertebrates. metrics.biomass is standing dry biomass in g dry weight m-2 (summed over each group's guilds from sheet food.web.biomass; joined on Trophic.numb because the sheet mislabels BaGp as 'BagGp'). Reuse requires citing Henneron et al. (2026) under CC BY 4.0.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-13"
+  },
+  "nodes": [
+    {
+      "id": "litter",
+      "displayName": "Plant litter (leaf, root & wood)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead leaves, dead fine roots and woody debris on the forest floor and in the topsoil - the source's 'Litter' trophic group. Functional group aggregating three of the source's 47 guilds (leaf litter, root litter and wood litter) because the study summed their biomasses and energy fluxes into one litter pool. Standing stock here is 2,500.4 g dry weight m-2, the second-largest pool in the web after soil organic matter, but it releases only 48.0 kJ m-2 d-1 to consumers: saprotrophic fungi (33.8 kJ m-2 d-1) and bacteria (12.6) do most of the initial breakdown, with oribatid mites and hemiedaphic springtails ('Microbidetritivores') taking 26% of their own diet directly from it. Pooled source guilds: Leaf litter (LLit); Root litter (RLit); Wood litter (WLit). Standing biomass (metrics.biomass) is 2500.35 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 2500.35
+      },
+      "layout": {
+        "x": 12,
+        "y": 6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Plant_litter"
+      }
+    },
+    {
+      "id": "soil-organic-matter",
+      "displayName": "Soil organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Particulate organic residues, microbial necromass and transformed organic matter bound to mineral soil fractions - the source's single 'Soil organic matter' resource guild. Functional group matching that guild as the source defined it: a heterogeneous pool of partially decomposed plant and microbial material rather than one chemical compound, kept unresolved because the study measured it as one compartment. It is the largest standing stock in the plot at 5,563.9 g dry weight m-2, releasing 27.5 kJ m-2 d-1: 47% of bacteria's diet and 21% of decomposer fungi's, plus 73% of the diet of anecic and endogeic earthworms ('Humidetritivores'). Pooled source guilds: Soil organic matter (SOM). Standing biomass (metrics.biomass) is 5563.90 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 5563.9
+      },
+      "layout": {
+        "x": 37,
+        "y": 6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Soil_organic_matter"
+      }
+    },
+    {
+      "id": "living-plant-roots",
+      "displayName": "Living fine roots",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Living absorptive fine roots of the European beech stand - the source's 'Living plant absorptive fine-roots' resource guild. Functional group matching that guild: the study pooled fine roots of all plants in the plot into one living-root compartment. Standing biomass is 222.3 g dry weight m-2, channelling 8.6 kJ m-2 d-1 directly to consumers: plant-feeding nematodes, root weevils and moth larvae ('Herbivores', 71% of their diet) and plant-pathogenic fungi (100% of theirs), with minor grazing by fungivores, detritivores, earthworms and omnivores. Pooled source guilds: Living plant absorptive fine-roots (LivR). Standing biomass (metrics.biomass) is 222.33 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 222.33
+      },
+      "layout": {
+        "x": 62,
+        "y": 8
+      },
+      "alsoKnownAs": [
+        "Plant roots"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Root"
+      }
+    },
+    {
+      "id": "rhizodeposits",
+      "displayName": "Root exudates & rhizodeposits",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Sugars, amino acids and other carbon compounds leaked or secreted by living beech roots into the rhizosphere - the source's 'Photosynthates and rhizodeposits' resource guild. Functional group matching that guild as one plant-derived carbon pool, modelled from fine-root biomass via published C-partitioning meta-analysis rather than eaten from living roots via a feeding link (it has no incoming feeding edge). Just 88.9 g dry weight m-2 of standing stock drives 303.9 kJ m-2 d-1 - 77% of all energy flowing through this web - almost entirely to mycorrhizal fungi (295.6 kJ m-2 d-1), with smaller flows to bacteria (18.9% of their diet) and saprotrophic fungi (2.7%). Pooled source guilds: Photosynthates and rhizodeposits (PR). Standing biomass (metrics.biomass) is 88.93 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 88.93
+      },
+      "layout": {
+        "x": 88,
+        "y": 8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rhizodeposition"
+      }
+    },
+    {
+      "id": "mycorrhizal-fungi",
+      "displayName": "Mycorrhizal fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi forming symbiotic sheaths and networks on beech fine roots, trading soil nutrients for plant sugars - the source's 'Mycorrhizal fungi' trophic group. Functional group matching that single source guild, which pools all ectomycorrhizal and other mycorrhizal fungal taxa in the plot because the study modelled them together. They are the largest microbial biomass in the web (471.2 g dry weight m-2) and draw 100% of their modelled diet from root exudates and rhizodeposits (295.6 kJ m-2 d-1). Their consumers are fungivorous nematodes and springtails (36% of their diet), oribatid mites and hemiedaphic springtails (26%), detritivores (19%) and omnivores (2%). Pooled source guilds: Mycorrhizal fungi (FuM). Standing biomass (metrics.biomass) is 471.15 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 471.15
+      },
+      "layout": {
+        "x": 6,
+        "y": 32
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mycorrhiza"
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Soil bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Free-living decomposer bacteria in the litter and mineral soil - the source's 'Bacteria' trophic group. Functional group aggregating two source guilds, Gram-negative and Gram-positive bacteria (the biomass sheet's 'BagGp' abbreviation is a source typo for BaGp), which the study pooled into one bacterial compartment. Standing biomass is 26.2 g dry weight m-2 on a 37.3 kJ m-2 d-1 intake of dead organic matter: soil organic matter (47%), litter (34%) and root exudates (19%). They are eaten by bacterivorous nematodes (100% of their diet) and by omnivores (39%), humi-detritivorous earthworms (5.7%), detritivores (7.1%), predators (4.8%) and microbivorous mites/springtails (1.1%). Pooled source guilds: Bacteria: Gram- (BaGn); Bacteria: Gram+ (BaGp). Standing biomass (metrics.biomass) is 26.25 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 26.25
+      },
+      "layout": {
+        "x": 18,
+        "y": 34
+      },
+      "alsoKnownAs": [
+        "Bacteria"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
+      }
+    },
+    {
+      "id": "decomposer-fungi",
+      "displayName": "Decomposer (saprotrophic) fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Saprotrophic fungi decomposing litter, wood and soil organic matter - the source's 'Decomposer fungi' trophic group. Functional group aggregating two source guilds, general saprotroph fungi and wood saprotroph fungi, which the study pooled because both share a litter-and-detritus diet. Standing biomass is 67.2 g dry weight m-2 on a 44.3 kJ m-2 d-1 intake, mostly litter (76%), soil organic matter (21%) and root exudates (2.7%). They are the workhorse prey of the fungal channel: 39% of fungivores' diet, 26% of herbivores' (plant-feeding nematodes and root-feeding weevils/moth larvae also graze fungi), 14% of microbivorous mites/springtails', 14% of earthworms', 20% of detritivores' and 8.9% of carnivores'. Pooled source guilds: General saprotroph fungi (FuS); Wood saprotroph fungi (FuW). Standing biomass (metrics.biomass) is 67.24 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 67.24
+      },
+      "layout": {
+        "x": 31,
+        "y": 33
+      },
+      "alsoKnownAs": [
+        "Saprophytic fungi"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Saprotrophic_nutrition"
+      }
+    },
+    {
+      "id": "plant-pathogen-fungi",
+      "displayName": "Plant-pathogenic fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi feeding on living beech roots and tissues - the source's 'Plant pathogen fungi' trophic group. Functional group matching that single source guild, which pools all plant-pathogenic fungal taxa because the study modelled them as one functional group. Standing biomass is 6.9 g dry weight m-2, drawing 4.5 kJ m-2 d-1 entirely from living fine roots (100% of diet). They are a small but distinct energy pathway to plant-feeding nematodes, root weevils and moth larvae (2.7% of herbivore intake), and have no other consumers in this plot. Pooled source guilds: Plant pathogen fungi (FuP). Standing biomass (metrics.biomass) is 6.94 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 6.94
+      },
+      "layout": {
+        "x": 44,
+        "y": 31
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Plant_pathology"
+      }
+    },
+    {
+      "id": "herbivores",
+      "displayName": "Root & shoot herbivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.29,
+      "functionalRole": "primary-consumer",
+      "description": "Soil invertebrates feeding on living beech roots - the source's 'Herbivores' trophic group. Functional group aggregating three source guilds: plant-feeding nematodes, root-feeding beetles (Curculionidae / weevils) and soil-dwelling Lepidoptera larvae. Standing biomass is 0.61 g dry weight m-2 on a 5.7 kJ m-2 d-1 intake: 71% living fine roots, supplemented in the source trait table by saprotrophic fungi (26% of diet) and plant-pathogenic fungi (2.7%). They form the main green-channel link to carnivores (25% of predator intake) and omnivores (19%), and are also taken by anecic/endogeic earthworms (5.0%), microbivores (0.7%) and detritivores (1.1%). Pooled source guilds: Nematoda: Plant feeders (NePl); Coleoptera: Root feeders (CptH); Lepidoptera (Lepi). Standing biomass (metrics.biomass) is 0.62 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 0.62
+      },
+      "layout": {
+        "x": 57,
+        "y": 39
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Herbivore"
+      }
+    },
+    {
+      "id": "humidetritivores",
+      "displayName": "Soil-feeding earthworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Earthworms that swallow large volumes of mineral soil and organic-rich humus - the source's 'Humidetritivores' trophic group (the source's spelling for humi-detritivores). Functional group aggregating two source guilds from DriloBASE: anecic earthworms (deep permanent burrows, surface litter feeders) and endogeic earthworms (soil-living burrowers), pooled because both ingest soil organic matter. They are the most biomassive faunal group here at 2.78 g dry weight m-2, taking 73% of their diet from soil organic matter, 14% from decomposer fungi and 5.7% from bacteria, with 5.0% from herbivores. Almost nothing eats them in this web (only trace predation by omnivores, carnivores and detritivores). Pooled source guilds: Lumbricina: Anecic (EwAn); Lumbricina: Endogeic (EwEn). Standing biomass (metrics.biomass) is 2.78 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 2.78
+      },
+      "layout": {
+        "x": 69,
+        "y": 38
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Earthworm"
+      }
+    },
+    {
+      "id": "microbidetritivores",
+      "displayName": "Oribatid mites & litter springtails",
+      "kind": "functional-group",
+      "trophicLevel": 2.49,
+      "functionalRole": "primary-consumer",
+      "description": "Small litter-and-fungus grazers - the source's 'Microbidetritivores' trophic group. Functional group aggregating two source guilds: oribatid mites (Acari: Oribatida) and hemiedaphic springtails (Collembola living inside decomposing litter), pooled because both feed jointly on litter and fungi. Standing biomass is 0.51 g dry weight m-2 on a 2.5 kJ m-2 d-1 intake: 53% litter, 26% mycorrhizal fungi, 14% decomposer fungi, with trace omnivory on other soil animals. They are a keystone prey bottleneck: they supply 24% of all carnivore food intake (the single largest animal prey group for spiders, centipedes, ground/rove beetles and predatory mites) and 11% of omnivores' intake. Pooled source guilds: Acari: Oribatida (AcOri); Collembola: Hemiedaphic (ColHe). Standing biomass (metrics.biomass) is 0.51 g dry weight m-2 (not t/km2 wet weight). A within-group predation/cannibalism share of 2.5% in the modelled diet is omitted as a self-loop per atlas convention.",
+      "metrics": {
+        "biomass": 0.51
+      },
+      "layout": {
+        "x": 81,
+        "y": 40
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oribatida"
+      }
+    },
+    {
+      "id": "detritivores",
+      "displayName": "Litter detritivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Larger invertebrates shredding and consuming leaf, root and wood litter - the source's 'Detritivores' trophic group. Functional group aggregating seven source guilds: millipedes (Diplopoda), woodlice (Isopoda), cockroaches (Blattodea), herbivorous/detritivorous scarab and geotrupid beetles (Coleoptera: Herbidetritivores), epigeic (surface-litter) earthworms, snails and slugs (Gastropoda). Standing biomass is 0.80 g dry weight m-2 on a 0.27 kJ m-2 d-1 intake: 51% litter, 20% decomposer fungi, 19% mycorrhizal fungi and 7% bacteria. Their 'engineering' of litter is a major trophic function in the paper, but in this plot they are minor prey (2.3% of carnivore diet, 1.1% of omnivore diet). Pooled source guilds: Diplopoda (Dpod); Isopoda (Iso); Blattodea (Bla); Coleoptera: Herbidetritivores (CptHD); Lumbricina: Epigeic (EwEp); Gastropoda: Snails (GaSn); Gastropoda: Slugs (GaSl). Standing biomass (metrics.biomass) is 0.80 g dry weight m-2 (not t/km2 wet weight). A within-group predation/cannibalism share of 0.5% in the modelled diet is omitted as a self-loop per atlas convention.",
+      "metrics": {
+        "biomass": 0.8
+      },
+      "layout": {
+        "x": 94,
+        "y": 37
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritivore"
+      }
+    },
+    {
+      "id": "fungivores",
+      "displayName": "Fungus-feeding nematodes & springtails",
+      "kind": "functional-group",
+      "trophicLevel": 2.78,
+      "functionalRole": "intermediate-consumer",
+      "description": "Micro-arthropods and nematodes specializing on fungal hyphae and spores - the source's 'Fungivores' trophic group. Functional group aggregating three source guilds: fungivorous nematodes, epedaphic springtails (surface-active Symphypleona and Entomobryomorpha) and euedaphic springtails (soil-dwelling Onychiuridae and Tullbergiidae), pooled by their shared fungal diet. Standing biomass is 0.10 g dry weight m-2 on a 0.42 kJ m-2 d-1 intake: 39% decomposer fungi, 36% mycorrhizal fungi and 20% litter. They sit in a mutual-predation loop with omnivores (eating 0.9% of them, eaten by them at 0.4% after self-loops are omitted) and supply 2.7% of carnivore intake. Pooled source guilds: Nematoda: Fungivores (NeFu); Collembola: Epedaphic (ColEp); Collembola: Euedaphic (ColEu). Standing biomass (metrics.biomass) is 0.10 g dry weight m-2 (not t/km2 wet weight). A within-group predation/cannibalism share of 0.0% in the modelled diet is omitted as a self-loop per atlas convention.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 22,
+        "y": 66
+      }
+    },
+    {
+      "id": "bacterivores",
+      "displayName": "Bacteria-eating nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nematodes grazing on soil bacteria - the source's 'Bacterivores' trophic group. Functional group matching that single source guild, which pools all bacterivorous nematode taxa in the plot because the study modelled them as one feeding guild. Standing biomass is just 0.020 g dry weight m-2, taking 100% of their 0.18 kJ m-2 d-1 intake from bacteria. Despite their tiny biomass they are a concentrated protein link upward: 2.4% of omnivore diets, 1.9% of carnivore diets, and trace prey for microbivores (0.17%) and earthworms (0.37%). Pooled source guilds: Nematoda: Bacterivores (NeBa). Standing biomass (metrics.biomass) is 0.02 g dry weight m-2 (not t/km2 wet weight).",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 48,
+        "y": 64
+      },
+      "alsoKnownAs": [
+        "Bacteria-feeding nematodes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematode"
+      }
+    },
+    {
+      "id": "omnivores",
+      "displayName": "Soil omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Soil animals that mix plant/detrital/microbial food with animal prey - the source's 'Omnivores' trophic group. Functional group aggregating six source guilds: omnivorous nematodes, prostigmatid and astigmatid mites, earwigs (Dermaptera), ants (Formicidae), omnivorous click beetles (Coleoptera: Elateridae) and flies (Diptera), pooled because all combine basal resources with faunal predation (modelled as 50% animal diet). Standing biomass is 0.25 g dry weight m-2 on a 0.48 kJ m-2 d-1 intake: 39% bacteria, 19% herbivores, 11% microbivores, 7% litter and 7% carnivores. They are major prey for carnivores (11% of predator diets), forming a two-way omnivory/intraguild loop. Pooled source guilds: Nematoda: Omnivores (NeOmn); Acari: Prostigmata & Astigmata (AcOther); Dermaptera (Der); Formicidae (Ant); Coleoptera: Omnivores (CptOmn); Diptera (Dipt). Standing biomass (metrics.biomass) is 0.25 g dry weight m-2 (not t/km2 wet weight). A within-group predation/cannibalism share of 7.9% in the modelled diet is omitted as a self-loop per atlas convention.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 76,
+        "y": 70
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Omnivore"
+      }
+    },
+    {
+      "id": "carnivores",
+      "displayName": "Soil carnivores (spiders, centipedes, predatory beetles & mites)",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "The top predators of the forest floor and soil - the source's 'Carnivores' trophic group. Functional group aggregating eleven source guilds: predatory nematodes, mesostigmatid mites, predatory springtails (Neanuridae), small and large ground spiders (Araneae), harvestmen (Opiliones), soil, giant and stone centipedes (Geophilomorpha, Scolopendromorpha, Lithobiomorpha), ground beetles (Carabidae) and rove beetles (Staphylinidae), all purely faunal feeders (Fa = 1). Standing biomass is 0.67 g dry weight m-2 on a 0.55 kJ m-2 d-1 intake: 25% herbivores, 24% oribatid mites and litter springtails, 11% omnivores, 8.9% decomposer fungi (via fungus-feeding staphylinids and mesostigmatids), 7.4% carnivores (intraguild predation), 4.8% bacteria and 2.7% fungivores. Nothing eats them: they sit at the top of this belowground web. Pooled source guilds: Nematoda: Predators (NePr); Acari: Mesostigmata (AcMeso); Collembola: Predators (ColPr); Araneae: Small (ArSm); Araneae: Large (ArLa); Opiliones (Opi); Chilopoda: Geophilomorpha (ChiGe); Chilopoda: Scolopendromorpha (ChiSco); Chilopoda: Lithobiomorpha (ChiLi); Coleoptera: Carabidae (CptCar); Coleoptera: Staphylinidae (CptSta). Standing biomass (metrics.biomass) is 0.67 g dry weight m-2 (not t/km2 wet weight). A within-group predation/cannibalism share of 18.9% in the modelled diet is omitted as a self-loop per atlas convention.",
+      "metrics": {
+        "biomass": 0.67
+      },
+      "layout": {
+        "x": 55,
+        "y": 90
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carnivore"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "rhizodeposits",
+      "predator": "bacteria",
+      "weight": 0.189
+    },
+    {
+      "prey": "litter",
+      "predator": "bacteria",
+      "weight": 0.337
+    },
+    {
+      "prey": "soil-organic-matter",
+      "predator": "bacteria",
+      "weight": 0.474
+    },
+    {
+      "prey": "rhizodeposits",
+      "predator": "mycorrhizal-fungi",
+      "weight": 1.0
+    },
+    {
+      "prey": "rhizodeposits",
+      "predator": "decomposer-fungi",
+      "weight": 0.027
+    },
+    {
+      "prey": "litter",
+      "predator": "decomposer-fungi",
+      "weight": 0.763
+    },
+    {
+      "prey": "soil-organic-matter",
+      "predator": "decomposer-fungi",
+      "weight": 0.21
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "plant-pathogen-fungi",
+      "weight": 1.0
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "herbivores",
+      "weight": 0.714
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "herbivores",
+      "weight": 0.259
+    },
+    {
+      "prey": "plant-pathogen-fungi",
+      "predator": "herbivores",
+      "weight": 0.027
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bacterivores",
+      "weight": 1.0
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "fungivores",
+      "weight": 0.031
+    },
+    {
+      "prey": "litter",
+      "predator": "fungivores",
+      "weight": 0.202
+    },
+    {
+      "prey": "bacteria",
+      "predator": "fungivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "fungivores",
+      "weight": 0.356
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "fungivores",
+      "weight": 0.388
+    },
+    {
+      "prey": "herbivores",
+      "predator": "fungivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "bacterivores",
+      "predator": "fungivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "omnivores",
+      "predator": "fungivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "carnivores",
+      "predator": "fungivores",
+      "weight": 0.003
+    },
+    {
+      "prey": "microbidetritivores",
+      "predator": "fungivores",
+      "weight": 0.007
+    },
+    {
+      "prey": "detritivores",
+      "predator": "fungivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "omnivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "litter",
+      "predator": "omnivores",
+      "weight": 0.068
+    },
+    {
+      "prey": "bacteria",
+      "predator": "omnivores",
+      "weight": 0.389
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "omnivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "omnivores",
+      "weight": 0.021
+    },
+    {
+      "prey": "herbivores",
+      "predator": "omnivores",
+      "weight": 0.19
+    },
+    {
+      "prey": "bacterivores",
+      "predator": "omnivores",
+      "weight": 0.024
+    },
+    {
+      "prey": "fungivores",
+      "predator": "omnivores",
+      "weight": 0.009
+    },
+    {
+      "prey": "carnivores",
+      "predator": "omnivores",
+      "weight": 0.074
+    },
+    {
+      "prey": "microbidetritivores",
+      "predator": "omnivores",
+      "weight": 0.112
+    },
+    {
+      "prey": "detritivores",
+      "predator": "omnivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "humidetritivores",
+      "predator": "omnivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "bacteria",
+      "predator": "carnivores",
+      "weight": 0.048
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "carnivores",
+      "weight": 0.089
+    },
+    {
+      "prey": "herbivores",
+      "predator": "carnivores",
+      "weight": 0.25
+    },
+    {
+      "prey": "bacterivores",
+      "predator": "carnivores",
+      "weight": 0.019
+    },
+    {
+      "prey": "fungivores",
+      "predator": "carnivores",
+      "weight": 0.027
+    },
+    {
+      "prey": "omnivores",
+      "predator": "carnivores",
+      "weight": 0.106
+    },
+    {
+      "prey": "microbidetritivores",
+      "predator": "carnivores",
+      "weight": 0.238
+    },
+    {
+      "prey": "detritivores",
+      "predator": "carnivores",
+      "weight": 0.023
+    },
+    {
+      "prey": "humidetritivores",
+      "predator": "carnivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "litter",
+      "predator": "microbidetritivores",
+      "weight": 0.526
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microbidetritivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "microbidetritivores",
+      "weight": 0.265
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "microbidetritivores",
+      "weight": 0.145
+    },
+    {
+      "prey": "herbivores",
+      "predator": "microbidetritivores",
+      "weight": 0.007
+    },
+    {
+      "prey": "bacterivores",
+      "predator": "microbidetritivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "fungivores",
+      "predator": "microbidetritivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "omnivores",
+      "predator": "microbidetritivores",
+      "weight": 0.009
+    },
+    {
+      "prey": "carnivores",
+      "predator": "microbidetritivores",
+      "weight": 0.009
+    },
+    {
+      "prey": "detritivores",
+      "predator": "microbidetritivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "detritivores",
+      "weight": 0.007
+    },
+    {
+      "prey": "litter",
+      "predator": "detritivores",
+      "weight": 0.506
+    },
+    {
+      "prey": "bacteria",
+      "predator": "detritivores",
+      "weight": 0.071
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "detritivores",
+      "weight": 0.19
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "detritivores",
+      "weight": 0.198
+    },
+    {
+      "prey": "herbivores",
+      "predator": "detritivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "fungivores",
+      "predator": "detritivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "omnivores",
+      "predator": "detritivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "carnivores",
+      "predator": "detritivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "microbidetritivores",
+      "predator": "detritivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "humidetritivores",
+      "predator": "detritivores",
+      "weight": 0.005
+    },
+    {
+      "prey": "living-plant-roots",
+      "predator": "humidetritivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "litter",
+      "predator": "humidetritivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "soil-organic-matter",
+      "predator": "humidetritivores",
+      "weight": 0.726
+    },
+    {
+      "prey": "bacteria",
+      "predator": "humidetritivores",
+      "weight": 0.057
+    },
+    {
+      "prey": "decomposer-fungi",
+      "predator": "humidetritivores",
+      "weight": 0.143
+    },
+    {
+      "prey": "herbivores",
+      "predator": "humidetritivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "bacterivores",
+      "predator": "humidetritivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "fungivores",
+      "predator": "humidetritivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "omnivores",
+      "predator": "humidetritivores",
+      "weight": 0.008
+    },
+    {
+      "prey": "carnivores",
+      "predator": "humidetritivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "microbidetritivores",
+      "predator": "humidetritivores",
+      "weight": 0.001
+    }
+  ]
+}

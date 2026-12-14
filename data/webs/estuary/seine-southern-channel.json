@@ -1,0 +1,569 @@
+{
+  "meta": {
+    "id": "seine-southern-channel",
+    "name": "Seine Estuary (Southern Channel)",
+    "location": "Seine estuary (Fosse Sud, southern channel), Normandy, France",
+    "biome": "estuary",
+    "lat": 49.44,
+    "lng": 0.14,
+    "provenance": "empirical",
+    "tagline": "The least-stressed arm of a heavily engineered estuary, running the busiest food web in the Seine",
+    "citations": [
+      "Tecchio, S., Rius, A., Dauvin, J.-C., Lobry, J., Lassalle, G., Morin, J., Bacq, N., Cachera, M., Chaalali, A., Villanueva, C.-M. & Niquil, N. (2015). The mosaic of habitats of the Seine estuary: Insights from food-web modelling and network analysis. Ecological Modelling 312:91-101. https://doi.org/10.1016/j.ecolmodel.2015.05.026",
+      "Matrix, parameters and trophic levels: common diet matrix = Table 2 of the open Archimer manuscript (https://archimer.ifremer.fr/doc/00270/38154/42026.pdf), 12 consumer columns each summing to 1.00 as printed; balanced biomasses = Table 1 (Fosse Sud column, gC m-2); Fosse Sud trophic levels and omnivory indices = Supplementary Table 3 of the publisher's open supplement (https://ars.els-cdn.com/content/image/1-s2.0-S030438001500232X-mmc1.pdf); group compositions and diet provenance = Supplementary Table 1; Fosse Sud ecosystem indices = Table 3; habitat impact scores = Table 4."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2015.05.026",
+    "licenseNote": "Structure, diet composition, trophic levels and biomasses are from the Ecopath-with-Ecosim habitat models of the Seine estuary (reference period 1996-2002) published as Tecchio et al. (2015, Ecological Modelling 312:91-101). This web is the Southern Channel habitat (Fosse Sud, FS), one of six habitat models in the source; the other five (CH, FN, E4, E14, E2) are separate models and none of their balanced parameters are mixed in here. All 15 published functional groups are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names. Edge weights are the diet fractions printed in Table 2 of the open Archimer manuscript. Table 2 is the single common diet matrix shared as input by all six habitats (caption, verbatim: 'slightly modified to balance the equations in each model'; the per-habitat balanced variants exist only inside the authors' EwE files and are unpublished), so the edges represent the source's shared input diets while trophic levels, biomasses and ecosystem indices are the balanced Fosse Sud values. The source matrix prints two diagonal self-loops (benthos-feeding fish 0.04, suprabenthos 0.10), omitted here as printed non-edges per atlas convention, so those nodes' diet weights sum to 0.96 and 0.90; it also prints an Import row (seabirds 0.60, bacteria 0.38) for food imported from outside the modelled habitat, omitted as a printed non-edge per atlas convention, so seabirds' and bacteria's internal diet weights sum to 0.40 and 0.62. Trophic levels are the Fosse Sud column of Supplementary Table 3 exactly as printed (balanced-model values, which differ from the levels implied by the common printed matrix because of the per-habitat balancing modifications); producers and detritus are TL 1. Biomass metrics are the balanced Fosse Sud standing stocks of Table 1 in gC m-2. The source's Pedigree index for all six models is 0.635 (high for this literature); diets come primarily from stomach-content studies in the English Channel, and multi-species group diets were weighted by the relative biomass contribution of each species (Supplementary Table 1). In the Fosse Sud model the source reports the highest total system throughput of the six habitats (4584.92 gC m-2 y-1), the lowest Finn's cycling index (3.65%), the lowest average path length (2.634), the lowest relative redundancy (0.380) and the lowest (tied) system omnivory (0.160) - the basis for its characterisation of the southern channel as the least-stressed, most active habitat; impact scores for this habitat are in the source's Table 4. The map pin (49.44, 0.14) is the gazetteer location of the Fosse Sud channel at the Seine estuary mouth. Reuse requires citing Tecchio et al. (2015).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-13"
+  },
+  "nodes": [
+    {
+      "id": "fish-piscivores",
+      "displayName": "Piscivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "The top predator of the southern channel at trophic level 4.00 - the highest in this web - and, with the seabirds, one of its two keystonest groups (top keystoneness rank in all six modelled habitats). Functional group pooling the source's 'Fish, piscivores' compartment: small-spotted catshark, mackerel, brill, turbot, whiting, cod and John Dory. They take planktivorous fish (30% of their diet), benthic predators (28%), endobenthic-feeding fish (14%), benthos-feeding fish (10%) and suprabenthos (8%), with the two suspension/deposit-feeding benthic groups at 4-6%; nothing in the web eats them. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.057
+      },
+      "layout": {
+        "x": 58,
+        "y": 93
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Gulls, kittiwakes, gannets and auks - the web's other top predator by trophic level (3.91), with the highest or near-highest keystoneness in every habitat the source modelled. Functional group pooling the source's 'Seabirds' compartment, whose biomass derives from the Rybarczyk & Elkaïm (2003) model using Sueur & Triplet (1999) bird data. Seabirds are heavily subsidised from outside: 60% of their diet is food imported from beyond the modelled habitat (an external source, omitted as a non-edge per atlas convention), and within the web they take piscivorous fish, planktivorous fish, benthic predators, benthic filter feeders and benthic deposit feeders (5-10% each). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.633
+      },
+      "layout": {
+        "x": 28,
+        "y": 88
+      }
+    },
+    {
+      "id": "fish-benthos-feeders",
+      "displayName": "Benthos-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.27,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-hunting fish prowling the channel's edges. Functional group pooling the source's 'Fish, benthos feeders' compartment: rays, blennies, gobies and gurnards. Their diet is benthic deposit feeders (31%), benthic predators (28%), detritus (15%), suprabenthos (10%), zooplankton (7%) and benthic filter feeders (5%); the source matrix also prints a 4% diagonal self-loop (within-compartment predation), omitted here as a printed non-edge per atlas convention, so this node's diet weights sum to 0.96. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.23
+      },
+      "layout": {
+        "x": 62,
+        "y": 74
+      }
+    },
+    {
+      "id": "fish-endobenthic-feeders",
+      "displayName": "Endobenthic-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that probe and root through the sediment surface. Functional group pooling the source's 'Fish, endobenthic feeders' compartment: flatfishes, ballan wrasse and Lepadogaster clingfishes. Their diet is benthic filter feeders (29%), benthic deposit feeders (26%), suprabenthos (15%), detritus (15%), benthic predators (7%), meiofauna (6%) and zooplankton (2%). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.045
+      },
+      "layout": {
+        "x": 32,
+        "y": 70
+      }
+    },
+    {
+      "id": "benthic-predators",
+      "displayName": "Benthic predators",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The invertebrate hunters of the mud - starfish, brittle stars, cephalopods and predatory sea snails. Functional group pooling the source's 'Benthic predators' compartment: mainly echinoderms (Asteridae and Ophiuridae) with cephalopods and gastropod molluscs. Their diet is benthic filter feeders (25%), meiofauna (25%), suprabenthos (18%), benthic deposit feeders (12%), zooplankton (5%), microphytobenthos (5%) and detritus (10%). At 8.53 gC m-2 one of the web's largest invertebrate stocks; the source notes this group's omnivory varies more between habitats than any other (0.11-0.52). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 8.53
+      },
+      "layout": {
+        "x": 52,
+        "y": 62
+      }
+    },
+    {
+      "id": "fish-planktivores",
+      "displayName": "Planktivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling open-water forage fish. Functional group pooling the source's 'Fish, planktivores' compartment: Clupeidae (herrings and sprats), Engraulidae (anchovies) and Atherina presbyter (sand smelt). Their diet is zooplankton (35.5%), phytoplankton (30%), suprabenthos (16.5%), benthic deposit feeders (9%), meiofauna (4%) and small shares of benthos-feeding fish (2%), endobenthic-feeding fish (2%) and benthic predators (1%). One of the web's most omnivorous groups (omnivory index 0.38). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.027
+      },
+      "layout": {
+        "x": 14,
+        "y": 55
+      }
+    },
+    {
+      "id": "suprabenthos",
+      "displayName": "Suprabenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "The small crustacean guild living just above the seabed - the channel's macroscopic plankton. Functional group pooling the source's 'Suprabenthos' compartment: crustacean decapods (dominated by the brown shrimp Crangon crangon) with amphipods, mysids and cumaceans. Their diet is zooplankton (40%), detritus (30%) and microphytobenthos (20%); the source matrix also prints a 10% diagonal self-loop (within-guild predation), omitted here as a printed non-edge per atlas convention, so this node's diet weights sum to 0.90. The source's diets for this group are qualitative estimates from Lobry et al. (2008), weighted by species biomass. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 3.7
+      },
+      "layout": {
+        "x": 46,
+        "y": 46
+      }
+    },
+    {
+      "id": "benthic-filter-feeders",
+      "displayName": "Benthic filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "Suspension feeders sieving the turbid water. Functional group pooling the source's 'Benthic filter feeders' compartment: mainly Acanthocardia spp., Actinia spp., the common cockle Cerastoderma edule, Mya spp., the blue mussel Mytilus edulis and Pectinidae scallops. Their diet is phytoplankton (60%), zooplankton (10%), microphytobenthos (10%), detritus (10%) and bacteria (5%). At 15.09 gC m-2 this is the largest living stock in the web - the biomass wall the channel's fish and invertebrate predators graze on. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 15.087
+      },
+      "layout": {
+        "x": 34,
+        "y": 36
+      }
+    },
+    {
+      "id": "benthic-deposit-feeders",
+      "displayName": "Benthic deposit feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Sediment swallowers mining the mud for organic matter. Functional group pooling the source's 'Benthic deposit feeders' compartment: mainly the clam Abra alba, the common whelk Buccinum undatum, annelid worms and echinoderms (the heart urchin Echinocardium cordatum and the sea cucumber Thyone fusus). Their diet is detritus (50%), microphytobenthos (20%), phytoplankton (10%), bacteria (10%), and zooplankton and meiofauna (5% each). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 3.85
+      },
+      "layout": {
+        "x": 62,
+        "y": 32
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "The interstitial grazers of the mud, almost entirely nematode worms. Functional group pooling the source's 'Meiofauna' compartment, composed mostly of nematodes. Their diet is 70% detritus - the most detritus-dependent consumer in the web - with microphytobenthos (10%), phytoplankton (10%), zooplankton (5%) and bacteria (5%); the source attributes their low omnivory (0.09) to feeding mainly on detrital sources. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 8,
+        "y": 34
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The drifting small crustaceans of the water column. Functional group pooling the source's 'Zooplankton' compartment. Their diet is phytoplankton (65%) and detritus (35%) - the most specialised consumer in the web, with an omnivory index of 0.00. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 1.85
+      },
+      "layout": {
+        "x": 27,
+        "y": 25
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The microbial decomposer guild that remineralises the channel's huge detrital pool. Functional group pooling the source's 'Bacteria' compartment. Their diet is detritus (52%) and phytoplankton (10%); the source matrix also prints a 38% Import contribution (organic matter imported from outside the modelled habitat), omitted here as a printed non-edge per atlas convention, so this node's diet weights sum to 0.62. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 2.8
+      },
+      "layout": {
+        "x": 78,
+        "y": 21
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The microscopic algae living in the top millimetres of the mud - benthic diatoms and their kin, one of the two primary producers. Functional group pooling the source's 'Microphytobenthos' compartment. It is grazed by benthic deposit feeders (20% of their diet), suprabenthos (20%), meiofauna (10%), benthic filter feeders (10%) and benthic predators (5%). The source estimated this compartment's biomass by mass balance (a fixed ecotrophic efficiency of 0.99) because no field stock data were available. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 1.72
+      },
+      "layout": {
+        "x": 55,
+        "y": 13
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The drifting microalgae of the turbid water column, the web's other primary producer. Functional group pooling the source's 'Phytoplankton' compartment, with biomass from the French SURVAL monitoring database. It is eaten by zooplankton (65% of their diet), benthic filter feeders (60%), planktivorous fish (30%), meiofauna (10%), benthic deposit feeders (10%) and bacteria (10%). Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 1.47
+      },
+      "layout": {
+        "x": 22,
+        "y": 10
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter raining onto the seabed - by far the largest compartment in the web at 19 gC m-2. Functional group pooling the source's 'Detritus' compartment. Nine of the twelve consumer groups eat it, led by meiofauna (70% of their diet), bacteria (52%), zooplankton (35%), suprabenthos (30%) and benthic deposit feeders (50%); in the Fosse Sud model the flows into detritus (1938 gC m-2 y-1) are the largest single flows in the system. Reported biomass (metrics.biomass) is in gC m-2, the balanced Fosse Sud value from the source's Table 1.",
+      "metrics": {
+        "biomass": 19.0
+      },
+      "layout": {
+        "x": 84,
+        "y": 7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "fish-piscivores",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "fish-planktivores",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "fish-planktivores",
+      "predator": "fish-piscivores",
+      "weight": 0.3
+    },
+    {
+      "prey": "fish-benthos-feeders",
+      "predator": "fish-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "fish-benthos-feeders",
+      "predator": "fish-planktivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "fish-endobenthic-feeders",
+      "predator": "fish-piscivores",
+      "weight": 0.14
+    },
+    {
+      "prey": "fish-endobenthic-feeders",
+      "predator": "fish-planktivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "fish-piscivores",
+      "weight": 0.28
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "fish-planktivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.28
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.07
+    },
+    {
+      "prey": "benthic-filter-feeders",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-filter-feeders",
+      "predator": "fish-piscivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-filter-feeders",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-filter-feeders",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.29
+    },
+    {
+      "prey": "benthic-filter-feeders",
+      "predator": "benthic-predators",
+      "weight": 0.25
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "fish-piscivores",
+      "weight": 0.06
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "fish-planktivores",
+      "weight": 0.09
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.31
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.26
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "benthic-predators",
+      "weight": 0.12
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "fish-piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "fish-planktivores",
+      "weight": 0.165
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.15
+    },
+    {
+      "prey": "suprabenthos",
+      "predator": "benthic-predators",
+      "weight": 0.18
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "fish-planktivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.06
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "benthic-predators",
+      "weight": 0.25
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "fish-planktivores",
+      "weight": 0.355
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.07
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-predators",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "suprabenthos",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "meiofauna",
+      "weight": 0.05
+    },
+    {
+      "prey": "bacteria",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.05
+    },
+    {
+      "prey": "bacteria",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "bacteria",
+      "predator": "meiofauna",
+      "weight": 0.05
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "benthic-predators",
+      "weight": 0.05
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.2
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "suprabenthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "meiofauna",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "fish-planktivores",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "meiofauna",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.65
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bacteria",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "fish-benthos-feeders",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "fish-endobenthic-feeders",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-predators",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-filter-feeders",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-deposit-feeders",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "suprabenthos",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiofauna",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.35
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 0.52
+    }
+  ]
+}

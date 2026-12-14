@@ -1,0 +1,1000 @@
+{
+ "meta": {
+  "id": "hwange-plankton-metaweb",
+  "name": "Hwange Savanna Waterholes",
+  "location": "Hwange National Park, adjacent Sikumi Forest and communal areas, Zimbabwe",
+  "biome": "wetland",
+  "lat": -19.0,
+  "lng": 27.0,
+  "provenance": "composite",
+  "tagline": "The whole plankton food web of a drying African waterhole, predatory copepods on top",
+  "citations": [
+   "Hulot, F.D., Msiteli-Shumba, S., Iung, M., Noûs, C. & Thébault, E. (2021). Spatiotemporal beta diversity of plankton species and their interactions in permanent and temporal waterholes in a semiarid savannah. Inland Waters 11(4):508-521. DOI 10.1080/20442041.2021.1935612.",
+   "Hulot, F.D., Msiteli-Shumba, S., Iung, M., Noûs, C. & Thébault, E. (2021). Supplementary material for 'Spatiotemporal beta diversity of plankton species and their interactions in permanent and temporal waterholes in a semiarid savannah'. figshare. DOI 10.6084/m9.figshare.16661213.v1 (CC BY 4.0); binary meta-food web file tinw_a_1935612_sm3842.txt.",
+   "Hulot, F.D., Msiteli-Shumba, S., Bonhomme, M. & Legendre, S. (2020). Temporal changes in food web structure in semiarid waterholes. Inland Waters 10(4):542-550. DOI 10.1080/20442041.2020.1754112 (companion paper; correct taxonomic spellings used here)."
+  ],
+  "sourceUrl": "https://doi.org/10.6084/m9.figshare.16661213.v1",
+  "licenseNote": "Binary meta-food web (108 x 108, 2,537 links) from the figshare deposit (CC BY 4.0) of Hulot et al. 2021, Inland Waters 11(4):508-521. This is a regional POTENTIAL-INTERACTION metaweb, not a directly observed local web: the study sampled 30 waterholes over 7 months in 2013 and inferred feeding links from literature, expert knowledge, taxonomy and allometry (16 of 44 zooplankton diets approximated in the 2020 companion), so the composite badge is used and every edge is qualitative. Only the 2021 deposit was used. Stage-3 reconciliation, applied before aggregation to 20 nodes: (1) the deposit's duplicate entries were merged by union - Eudiaptomus gracilis appears twice as prey (15 predators + 1 all-zero row) and Trichotria tetractis appears twice as prey (59 and 20 predators, the second set a subset of the first) and twice as predator (0 and 21 prey); (2) four diagonal self-loops (Dinobryon setularia, Megacyclops viridis, Trichotria tetractis, Tropocyclops tenellis) were omitted as printed non-edges; (3) five links that became within-pool after aggregation were dropped; (4) the deposit's misspellings were corrected to the spellings printed in the 2020 paper (Spyrogira -> Spirogyra, Maetacyclops -> Mesocyclops, Staurastarum/Staurastaram/Staurastram -> Staurastrum, Chyrodidae -> Chydoridae, Tetraedron assymetricum/limnetica -> asymmetricum/limneticum); (5) Cymbella sp., present only as an all-zero column (never preyed upon), contributes no links; (6) the single Bacteria -> PomDom cell is retained as decomposition. The four basal compartments added by the source (Bacteria, MicroPhyto, Protists, PomDom) and the Nauplii tropho-species were kept as nodes verbatim. Trophic levels were computed from the aggregated web (prey-averaged; producers and detritus fixed at 1.0; bacteria at 2.0 decomposing detritus) and rounded to 1 decimal; they are derivations, not values published in the paper. Aggregation pools taxa by the source's own taxonomy and trophic ecology; every pool lists its members in the node description. Reuse requires citing Hulot et al. 2021; the redistributed data are CC BY 4.0.",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-13"
+ },
+ "nodes": [
+  {
+   "id": "pomdom",
+   "displayName": "POM & DOM (detritus)",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Particulate and dissolved organic matter - the dead organic material raining into the water and leaching from dung and sediments around the pans. One of the four basal resource compartments the source added to the metaweb, measured as a single pooled 'PomDom' node; it is eaten by rotifers, cladocerans, copepods and mixotrophs, and decomposed by bacteria.",
+   "layout": {
+    "x": 6,
+    "y": 4
+   }
+  },
+  {
+   "id": "microphyto",
+   "displayName": "Small phytoplankton (<30 µm)",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "The smallest suspended algae, under 30 micrometres - the waterhole's pasture of single-celled green algae and flagellates too small to name individually. One of the four basal compartments the source pooled and added to the metaweb as 'MicroPhyto'; the most widely grazed producer in the web.",
+   "layout": {
+    "x": 22,
+    "y": 4
+   }
+  },
+  {
+   "id": "cyanobacteria",
+   "displayName": "Cyanobacteria (blue-green algae)",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Photosynthetic bacteria of the open water, from single cells to colonies. Functional group pooling the eight cyanobacterial genera in the source metaweb - Anabaena, Chroococcus, Dactylococcopsis, Gleocystis, Gomphosphaeria, Merismopedia, Microcystis aeruginosa and Oscillatoria - aggregated by their shared cyanobacterial ecology; grazed by rotifers, cladocerans and copepods.",
+   "layout": {
+    "x": 38,
+    "y": 4
+   }
+  },
+  {
+   "id": "diatoms",
+   "displayName": "Diatoms",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Silica-shelled algae, the glass-walled primary producers of the water column. Functional group pooling the seven diatom genera resolved in the source metaweb - Camphylodiscus, Cracticula, Cyclotella, Diatoma, Melosira, Pinnularia and Synedra - aggregated because all are benthic and planktonic diatoms eaten as suspended food. (The deposit's eighth diatom label, Cymbella sp., appears only as an all-zero column - present in the species pool but never preyed upon - so it adds no links.)",
+   "layout": {
+    "x": 54,
+    "y": 4
+   }
+  },
+  {
+   "id": "green-algae",
+   "displayName": "Green algae & desmids",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "The diverse green-algae community: single-celled forms, colonies, filamentous Spirogyra and the ornate desmids. Functional group pooling 24 source taxa - Actinastrum hantzchii, two Ankistrodesmus, Arthrodesmus, Chlorella, Closterium, Coelastrum, Cosmarium, Desmidium, Eudorina elegans, Hyalotheka, Micractinium, Micrasterias, Pediastrum simplex, Scenedesmus quadricauda, Spirogyra, four Staurastrum, three Tetraedron and Volvox - aggregated as one chlorophyte compartment; the largest producer pool in the web. Some members (large desmids, Spirogyra) are nearly grazer-proof in the metaweb.",
+   "layout": {
+    "x": 70,
+    "y": 4
+   }
+  },
+  {
+   "id": "euglenoids",
+   "displayName": "Euglenoids",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Euglena and Phacus - flagellated algae common in the nutrient-rich, dung-influenced shallows. Functional group pooling the two euglenoid genera in the source metaweb (Euglena sp., Phacus curvicauda); grazed by rotifers, cladocerans and copepods.",
+   "layout": {
+    "x": 86,
+    "y": 4
+   }
+  },
+  {
+   "id": "bacteria",
+   "displayName": "Bacteria",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Free-living decomposer bacteria of the water column and sediment - the base of the microbial loop, breaking down POM and DOM into food for protists and filter feeders. One of the four basal compartments the source pooled and added to the metaweb as 'Bacteria'. The metaweb's single Bacteria-to-PomDom cell is kept as decomposition, not predation.",
+   "layout": {
+    "x": 10,
+    "y": 40
+   }
+  },
+  {
+   "id": "protists",
+   "displayName": "Protists",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "primary-consumer",
+   "description": "Heterotrophic and mixotrophic protozoa - ciliates and flagellates - that graze bacteria and the smallest algae and are themselves eaten by everything from rotifers to copepods. One of the four basal compartments the source pooled and added to the metaweb as 'Protists'.",
+   "layout": {
+    "x": 68,
+    "y": 60
+   }
+  },
+  {
+   "id": "mixotrophic-flagellates",
+   "displayName": "Mixotrophic flagellates (Ceratium & Dinobryon)",
+   "kind": "functional-group",
+   "trophicLevel": 2.4,
+   "functionalRole": "primary-consumer",
+   "description": "Two phytoplankton genera that both photosynthesise and eat - the dinoflagellate Ceratium and the chrysophyte Dinobryon. Functional group pooling these two mixotrophs, which in the metaweb consume bacteria, protists, detritus and even rotifers while still being grazed themselves; they link the microbial loop to the grazing chain.",
+   "layout": {
+    "x": 54,
+    "y": 56
+   }
+  },
+  {
+   "id": "nauplii",
+   "displayName": "Copepod nauplii",
+   "kind": "life-stage-group",
+   "trophicLevel": 2.7,
+   "functionalRole": "intermediate-consumer",
+   "description": "The earliest larval stages of copepods - too small to identify to species, so the source measured all nauplii together as one tropho-species. Life-stage group of nauplii pooled across all copepod species present, because the study's samples could not assign them to species. They graze bacteria, protists, small algae and even small rotifers, and grow into the copepods that dominate this web.",
+   "layout": {
+    "x": 20,
+    "y": 70
+   }
+  },
+  {
+   "id": "keratella-rotifers",
+   "displayName": "Keratella rotifers",
+   "kind": "functional-group",
+   "trophicLevel": 2.4,
+   "functionalRole": "primary-consumer",
+   "description": "Keratella - small planktonic rotifers with a lorica of spines and plates. Functional group pooling the five Keratella species in the source metaweb (lenzi, quadrata, tecta, tropica, vulga), aggregated by genus; they filter the smallest algae and microbes and are eaten by cladocerans and copepods.",
+   "layout": {
+    "x": 18,
+    "y": 56
+   }
+  },
+  {
+   "id": "brachionus-rotifers",
+   "displayName": "Brachionus rotifers",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Brachionus - the workhorse rotifer genus of warm, productive waters. Functional group pooling the eleven Brachionus species resolved in the source metaweb (ungularis, calyciflorus, caudatus, dimidiatus, dolabratus, falcatus, havanaensis, patulus, plicatilis, quadridentatus, urceus), aggregated by genus; they filter bacteria, protists and small algae and are eaten by cladocerans and copepods.",
+   "layout": {
+    "x": 14,
+    "y": 62
+   }
+  },
+  {
+   "id": "small-rotifers",
+   "displayName": "Small rotifers",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "The rest of the waterhole's rotifer fauna: small filter feeders and grazers. Functional group pooling eight source taxa - Cephalodella gibba, Epactophanes richardii, two Filinia (longiseta, pejleri), three Lecane (bulla, leontina, luna) and Polyarthra vulgaris - aggregated because all are small-bodied rotifers feeding on microbes and small algae.",
+   "layout": {
+    "x": 32,
+    "y": 62
+   }
+  },
+  {
+   "id": "predatory-rotifers",
+   "displayName": "Trichotria & Trichocerca rotifers",
+   "kind": "functional-group",
+   "trophicLevel": 2.4,
+   "functionalRole": "primary-consumer",
+   "description": "The larger, omnivorous rotifers - Trichotria and Trichocerca - which raptorially handle bigger particles and sometimes other rotifers. Functional group pooling four source taxa - Trichotria elongata, T. tetractis (the deposit's duplicate rows and columns merged), Trichocerca pusilla and T. similis - aggregated by their shared large, omnivorous rotifer ecology.",
+   "layout": {
+    "x": 36,
+    "y": 56
+   }
+  },
+  {
+   "id": "sidid-waterfleas",
+   "displayName": "Sidid waterfleas",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Diaphanosoma and other sidid cladocerans - medium-sized filter-feeding waterfleas. Functional group pooling four source taxa - Diaphanosoma dentatum, D. sarsi, D. tropicum and the family-level 'Sididae non-limnetica' (littoral sidids not identified further) - aggregated because all are sidid filter feeders grazing algae and microbes.",
+   "layout": {
+    "x": 50,
+    "y": 62
+   }
+  },
+  {
+   "id": "small-cladocerans",
+   "displayName": "Small cladocerans",
+   "kind": "functional-group",
+   "trophicLevel": 2.9,
+   "functionalRole": "intermediate-consumer",
+   "description": "The small-bodied waterfleas: bosminids, chydorids and small daphniids. Functional group pooling seven source taxa - Bosmina brehmi, four Ceriodaphnia (cornuta, laticaudata, paradoxa, reticulata), the family-level 'Chydoridae non-limnetica' (littoral chydorids) and Scapholebris kingi - aggregated by their shared small-cladoceran filter-feeding ecology; important prey for the predatory copepods.",
+   "layout": {
+    "x": 42,
+    "y": 76
+   }
+  },
+  {
+   "id": "daphnia",
+   "displayName": "Daphnia waterfleas",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Daphnia - the large, efficient filter-feeding waterfleas. Functional group pooling the five Daphnia species in the source metaweb (gessneri, laevis, longispina, monacha, pulex), aggregated by genus; they crop phytoplankton and microbes, compete with copepods, and are among the biggest prey items of the predatory copepods.",
+   "layout": {
+    "x": 82,
+    "y": 80
+   }
+  },
+  {
+   "id": "small-cyclopoid-copepods",
+   "displayName": "Small cyclopoid copepods",
+   "kind": "functional-group",
+   "trophicLevel": 2.9,
+   "functionalRole": "intermediate-consumer",
+   "description": "The smaller cyclopoid copepods - Paracyclops, Tropocyclops and Thermocyclops - omnivores that graze algae and microbes but also take small zooplankton. Functional group pooling seven source taxa - four Paracyclops (affinis, chiltoni, fimbriatus, poppei), two Tropocyclops (prasinus, tenellis) and Thermocyclops oblongata - aggregated by their shared small cyclopoid ecology.",
+   "layout": {
+    "x": 62,
+    "y": 76
+   }
+  },
+  {
+   "id": "calanoid-copepods",
+   "displayName": "Eudiaptomus gracilis (calanoid copepod)",
+   "kind": "species",
+   "trophicLevel": 3.2,
+   "functionalRole": "top-consumer",
+   "description": "Eudiaptomus gracilis, the web's only calanoid copepod - a single species tracked separately by the source, and the dominant large herbivorous-omnivorous copepod of the pans. It filters algae and microbes, takes small zooplankton including other copepods' nauplii, and is itself preyed on by the large predatory cyclopoids. (The deposit lists this species twice as prey rows - once with 15 predators, once with none; the duplicate was merged by union.)",
+   "layout": {
+    "x": 80,
+    "y": 90
+   }
+  },
+  {
+   "id": "predatory-copepods",
+   "displayName": "Predatory cyclopoid copepods",
+   "kind": "functional-group",
+   "trophicLevel": 3.2,
+   "functionalRole": "top-consumer",
+   "description": "The large rapacious cyclopoids - the lions of the puddle. Functional group pooling six source species - Cyclops vicinus, Megacyclops viridis, Macrocyclops albidus, Mesocyclops minutus, Metaboeckella dilatata and Afrocyclops gibsoni - aggregated because all are large predatory cyclopoid copepods; they eat everything from algae and rotifers to Daphnia and other copepods, and sit essentially unchallenged at the top of this plankton web.",
+   "layout": {
+    "x": 56,
+    "y": 90
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "bacteria",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "protists",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "bacteria",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "brachionus-rotifers",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "brachionus-rotifers",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "brachionus-rotifers",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "brachionus-rotifers",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "brachionus-rotifers",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "calanoid-copepods",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "calanoid-copepods",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "calanoid-copepods",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "cyanobacteria",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "daphnia",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "daphnia",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "diatoms",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "euglenoids",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "green-algae",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "keratella-rotifers",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "keratella-rotifers",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "keratella-rotifers",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "keratella-rotifers",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "keratella-rotifers",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "protists",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "microphyto",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "mixotrophic-flagellates",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "nauplii",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "nauplii",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "bacteria",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "pomdom",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-copepods",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "keratella-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "predatory-rotifers",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "brachionus-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "mixotrophic-flagellates",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "nauplii",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "predatory-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "sidid-waterfleas",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "protists",
+   "predator": "small-rotifers",
+   "qualitative": true
+  },
+  {
+   "prey": "sidid-waterfleas",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "sidid-waterfleas",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cladocerans",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cladocerans",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cladocerans",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cladocerans",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cyclopoid-copepods",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cyclopoid-copepods",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cyclopoid-copepods",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-cyclopoid-copepods",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "small-rotifers",
+   "predator": "calanoid-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-rotifers",
+   "predator": "daphnia",
+   "qualitative": true
+  },
+  {
+   "prey": "small-rotifers",
+   "predator": "predatory-copepods",
+   "qualitative": true
+  },
+  {
+   "prey": "small-rotifers",
+   "predator": "small-cladocerans",
+   "qualitative": true
+  },
+  {
+   "prey": "small-rotifers",
+   "predator": "small-cyclopoid-copepods",
+   "qualitative": true
+  }
+ ]
+}
