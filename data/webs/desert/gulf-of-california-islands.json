@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "id": "gulf-of-california-islands",
+    "name": "Gulf of California Desert Islands",
+    "location": "Midriff Islands, Bahía de los Ángeles, Gulf of California, Baja California, Mexico",
+    "biome": "desert",
+    "lat": 28.92,
+    "lng": -113.5,
+    "provenance": "composite",
+    "tagline": "The ocean feeds a desert island web: wrack and seabirds power spider booms on cactus, held in check by scorpions",
+    "citations": [
+      "Polis, G.A. & Hurd, S.D. (1995). Extraordinarily high spider densities on islands: flow of energy from the marine to terrestrial food webs and the absence of predation. Proceedings of the National Academy of Sciences USA 92(10):4382-4386. https://doi.org/10.1073/pnas.92.10.4382 (open access via PMC41948; Figure 2 schematic food web of small islands, Tables 1-3, and spider/scorpion/lizard accounts).",
+      "Polis, G.A. & Hurd, S.D. (1996). Linking marine and terrestrial food webs: allochthonous input from the ocean supports high secondary productivity on small islands and coastal land communities. The American Naturalist 147(3):396-423. https://doi.org/10.1086/285858 (Tables 1-2, Appendix pp. 416-417 arthropod family lists, and subsidized-consumer account pp. 405-414; read via the open UC Berkeley course-archive scan, https://ib.berkeley.edu/labs/power/classes/2006fall/ib250/21.pdf).",
+      "Due, A.D. & Polis, G.A. (1985). The biology of Vaejovis littoralis Williams, an intertidal scorpion from Baja California, Mexico. Journal of Zoology (London) 207(4):563-580. https://doi.org/10.1111/j.1469-7998.1985.tb04952.x (intertidal scorpion biology and supralittoral prey availability, as cited in Polis & Hurd 1995 ref. 25 and Polis & Hurd 1996 p. 406, Table 2 & p. 411; the 1996 reference list misprints the journal as 'Journal of Animal Ecology')."
+    ],
+    "sourceUrl": "https://doi.org/10.1073/pnas.92.10.4382",
+    "licenseNote": "Curated composite of Polis & Hurd (1995, PNAS 92:4382-4386, free full text via PMC41948) and Polis & Hurd (1996, American Naturalist 147:396-423, read from the open UC Berkeley course-archive scan), with Due & Polis (1985) used only as cited inside those two papers. Scope: the Sonoran Desert midriff islands between Bahía de los Ángeles (28°55' N, 113°30' W, the pin coordinates printed in both papers) and Isla Ángel de la Guarda, Mexico (15 study islands plus three satellite islands and adjacent mainland sites, surveyed 1990-1995). Structure follows the authors' own Figure 2 in the 1995 paper ('Schematic food web of small islands in the Gulf of California'), resolved with the 1996 Appendix (pp. 416-417) and text. Figure 2's 'Marine Detritus and Carcasses' is split into beached algal wrack and beached carrion because the authors measured them separately in Table 1 (1996): algal drift averaged 27,607 g dry mass per m of shoreline per yr versus 327 g/m/yr for carrion (98.8% vs 1.2% of total drift; algae outweighed carrion 51:1 overall, range 3.15-77.40 kg/m/yr total drift). Those figures are resource-deposition rates, NOT consumer diet shares, so they are reported here rather than encoded as edge weights. Figure 2's 'Avian Parasites and Scavengers' compartment is split into seabird ectoparasites (p. 407: Paraleucopsis mexicana, Dasyhelea spp., Ornithodoros denmarki, mites) and carrion/colony scavengers (p. 407: Tenebrionidae, Dermestidae, Sarcophagidae, Calliphoridae; Appendix cirolanids, rove beetles, anthomyiids, ants); Figure 2's outgoing arrows from that compartment to spiders and top predators, and the 1995 statement (p. 4384) that 'primary consumers (detritivores, scavengers, and parasites) are eaten by spiders, scorpions, and lizards', ground those predation links. Every edge is qualitative: neither paper publishes a per-consumer diet matrix. The strongest quantitative diet statements are conditional on seabird-colony islands and the breeding season (98% of prey recovered from spider webs and 99% of trapped insects were the ectoparasite P. mexicana; >99% of supralittoral spider/scorpion/lizard diet was detritivorous/algivorous arthropods), so no single numeric weight applies across all study islands. Trophic levels are curator-assigned functional tiers matching Figure 2 and the atlas's five layout bands (producers/detritus 1.0; primary consumers/ectoparasites 2.0; marine animals 2.4; mid-level predators 2.8-3.2; seabirds, lizards, scorpions and shore birds 3.6-4.0; coyote 4.4). Three trophic-level inversions are intentional: marine-animals -> beached-carrion (carcass deposition into the detritus pool), nesting-seabirds -> carrion-scavengers (scavenging of chick carcasses, fish scraps and guano), and nesting-seabirds -> seabird-ectoparasites (ectoparasitism on high-trophic-level birds, which Figure 2 places at the base of the terrestrial consumer web). Omissions and source quirks: ring-tailed cat (Bassariscus astutus, p. 414) is mentioned without item-specific diet observations and is not given a separate node; the Appendix credits 'Brusca (1990)' and the authors' personal observations, but no Brusca 1990 entry appears in the paper's reference list; the 1996 reference list misprints Due & Polis (1985) as 'Journal of Animal Ecology 207:563-580' whereas the 1995 paper and Crossref give Journal of Zoology 207:563-580. Copyright for the 1996 article remains with the University of Chicago Press and for the 1995 PNAS article with the authors/National Academy of Sciences; this web encodes factual trophic relationships with attribution and requires citing both Polis & Hurd papers on reuse.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "marine-plankton",
+      "displayName": "Marine phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton of the Gulf of California's upwelling zone - the marine producer compartment ('Marine Planktonic Production') at the base of Figure 2 in Polis & Hurd (1995). Year-round tidal-mixing and wind upwelling make these waters exceptionally productive: the 1996 paper cites estimates of 536 g dry mass per m2 per yr east of Isla Ángel de la Guarda, 4.5 times the 115 g/m2/yr estimated for local terrestrial plants. Functional group pooling the gulf's mixed phytoplankton assemblage, which the source measured as one marine production compartment rather than by species.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "layout": {
+        "x": 10,
+        "y": 6
+      }
+    },
+    {
+      "id": "marine-algae",
+      "displayName": "Marine macroalgae (kelp & wrack algae)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Littoral and sublittoral seaweeds growing offshore of the desert islands ('Marine Algae' in Figure 2 of Polis & Hurd 1995). The 1996 paper (pp. 397-398) names Sargassum, Gracilaria, Ulva, Codium, Colpomenia and Eucheuma; these beds break up seasonally and during storms and wash ashore to form thick supralittoral wrack deposits. Functional group pooling the six named macroalgal genera plus associated seaweeds, because the source tracked their combined drift input rather than species-specific fates.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Seaweed"
+      },
+      "layout": {
+        "x": 28,
+        "y": 6
+      }
+    },
+    {
+      "id": "algal-wrack",
+      "displayName": "Beached algal wrack",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Wave-cast seaweed accumulating above the high-tide line - the 'Algae' drift compartment of Table 1 in Polis & Hurd (1996), split from animal carrion because the authors measured the two separately. Across three mainland transects, algal drift averaged 27,607 g dry mass per m of shoreline per yr (2,720 at Bahía, 2,810 at Don Juan Dike, 77,290 at La Unica), supplying 98.8% of total drift dry mass and outweighing carrion 51 to 1 overall. Functional group pooling all deposited macrophyte wrack measured on the shore transects.",
+      "layout": {
+        "x": 44,
+        "y": 6
+      }
+    },
+    {
+      "id": "beached-carrion",
+      "displayName": "Beached marine carrion",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead seabirds, fish, squid, crabs, pteropods, sea lions and dolphins washed ashore - the 'Carrion' drift compartment of Table 1 in Polis & Hurd (1996). Carrion averaged 327 g dry mass per m of shoreline per yr (530 at Bahía, 340 at Don Juan Dike, 110 at La Unica; 1.2% of drift dry mass). The authors note (p. 412) that although carrion is minor by mass next to wrack, terrestrial cold-blooded consumers convert flesh to body mass roughly twice as efficiently as herbivores and five times as efficiently as detritivores. Functional group pooling all stranded animal carcasses recorded on the 4,230 m of carcass transects.",
+      "layout": {
+        "x": 63,
+        "y": 6
+      }
+    },
+    {
+      "id": "land-plants",
+      "displayName": "Sonoran desert plants (cacti & shrubs)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Sparse Sonoran Desert vegetation of the islands ('Land Plants' in Figure 2 of Polis & Hurd 1995): cardón cactus (Pachycereus pringlei), chollas (Opuntia bigelovii and O. acanthocarpa), small Mammillaria cacti and saltbush (Atriplex barclayana). Annual rainfall at Bahía de los Ángeles averaged just 59 mm (1954-1989), and drought-resistant perennials covered 0-10% of the surveyed islands (Figure 1 of the 1996 paper; under 0.2% on Isla Gemelos West). Besides feeding a small herbivore guild, the cacti provide the physical architecture on which web spiders build. Functional group pooling the islands' perennial and annual desert flora, surveyed as total plant cover.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pachycereus_pringlei"
+      },
+      "layout": {
+        "x": 86,
+        "y": 6
+      }
+    },
+    {
+      "id": "marine-animals",
+      "displayName": "Marine fish, invertebrates & mammals",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "The marine animal compartment ('Marine Vertebrates and Invertebrates' in Figure 2 of Polis & Hurd 1995) linking ocean plankton production to island birds, shore carrion and coyotes. Strandings recorded in the 1996 paper (p. 403) included 84 fish (pufferfish, triggerfish, groupers, jacks, stingrays, guitarfish, thresher sharks), 19 Humboldt squid (Dosidicus gigas), numerous pelagic pteropods and crabs, eight California sea lions (Zalophus californianus), one common dolphin (Delphinus delphis) and one bottlenose dolphin (Tursiops truncatus); live intertidal ghost crabs were also dug up and eaten by coyotes (p. 414). Functional group pooling these marine animals exactly as Figure 2 groups them, spanning plankton-eating invertebrates through carnivorous fish, squid and marine mammals.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zalophus_californianus"
+      },
+      "layout": {
+        "x": 12,
+        "y": 30
+      }
+    },
+    {
+      "id": "wrack-detritivores",
+      "displayName": "Beach wrack detritivores & algivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crustaceans and insects converting beached seaweed into animal biomass ('Beach Algivores & Scavengers' in Figure 2 of Polis & Hurd 1995). Functional group pooling the wrack-feeding members of the 1996 Appendix's 'Scavengers, algivores, detritivores, and parasites' list (pp. 416-417): talitrid amphipods (Talitroidea), ligiid and tylid isopods (Ligiidae, Tylidae), podurid, entomobryiid and isotomid springtails, water boatmen (Corixidae), darkling beetles (Tenebrionidae), midge larvae (Chironomidae, Ceratopogonidae), seaweed flies (Coleopidae), sphaerocerid, tethinid, canaceid and shore flies (Sphaeroceridae, Tethinidae, Canaceidae, Ephydridae), and opportunistic scavenging ants (Formicidae). They are pooled because the source measured them as one supralittoral primary-consumer guild: potential prey reached 66.8 arthropods per 0.25 m2 in the supralittoral versus 0.12 inland (560 times greater, Table 2), and these consumers form >99% of the diet of supralittoral spiders, scorpions and lizards (1995, p. 4384).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Talitridae"
+      },
+      "layout": {
+        "x": 38,
+        "y": 28
+      }
+    },
+    {
+      "id": "seabird-ectoparasites",
+      "displayName": "Seabird ectoparasites (bobitos & ticks)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Blood- and tissue-feeding parasites swarming nesting seabird colonies: the chamaemyiid fly Paraleucopsis mexicana ('bobitos'), biting midges (Dasyhelea spp., Ceratopogonidae), soft ticks (especially Ornithodoros denmarki, Argasidae) and parasitic mites (three families in the Appendix). Functional group pooling the colony ectoparasites named on p. 407 and in the Appendix of Polis & Hurd (1996). During the seabird breeding season they made up 99% of trapped insects and more than 98% of prey identified in spider webs on seabird islands (1995, p. 4384; 1996, p. 407). Placed at trophic level 2.0 as the functional primary-consumer prey base of the colony web, following Figure 2; the upward link from nesting seabirds (level 3.6) is an intentional ectoparasitism inversion.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Chamaemyiidae"
+      },
+      "layout": {
+        "x": 60,
+        "y": 28
+      }
+    },
+    {
+      "id": "terrestrial-herbivores",
+      "displayName": "Terrestrial herbivorous insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects feeding on living island plants ('Herbivores' between Land Plants and Spiders in Figure 2 of Polis & Hurd 1995). They are a minor energy pathway compared with the marine subsidy: sticky traps on inland flowering plants captured just 0.63 +/- 2.0 insects per trap per hour (1.6 +/- 2.5 mm/trap/h), versus 53 +/- 686 insects/trap/h (175.8 mm/trap/h) on fresh algal wrack in the supralittoral (Table 2 of the 1996 paper). Functional group pooling the inland plant-feeding insects the source sampled as a single autochthonous consumer group.",
+      "layout": {
+        "x": 86,
+        "y": 28
+      }
+    },
+    {
+      "id": "carrion-scavengers",
+      "displayName": "Carrion & colony scavenging insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "primary-consumer",
+      "description": "Invertebrates scavenging beached carcasses and seabird-colony organic matter (fish scraps, chick carcasses, feathers, guano and bird tissue). Functional group pooling the carrion/colony scavengers named on pp. 407 and 412 and in the Appendix of Polis & Hurd (1996): skin beetles (Dermestidae), flesh flies (Sarcophagidae), bottle flies (Calliphoridae), anthomyiid fly larvae (Anthomyiidae), cirolanid isopods (Cirolanidae), rove beetles (Staphylinidae), darkling beetles (Tenebrionidae) and scavenging ants (Formicidae). Colony chick mortality can be intense: 68 Heermann's gull and elegant tern chick carcasses in 100 m2 on Isla Raza (1992) and 146 brown pelican chick carcasses across eight arroyos on Isla Piojo (1992). Trophic level 2.8 reflects a mixed diet of level-1 carrion and high-level seabird remains.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sarcophagidae"
+      },
+      "layout": {
+        "x": 42,
+        "y": 48
+      }
+    },
+    {
+      "id": "web-spiders",
+      "displayName": "Web-building spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cactus-dwelling orb and cobweb weavers ('Intermediate-Level Predator (Spiders)' in Figure 2 of Polis & Hurd 1995): Metepeira arizonica, Argiope argentata, Cyclosa turbinata, Latrodectus hesperus, Theridion sp., Dictyna sp. and Uloborus sp., censused on cholla and cardón cacti. Small islands (<0.5 km2) averaged 28.9 (1990) to 25.5 (1991) spiders per m3 of cactus, with many supporting 50-200 spiders/m3 (max 225), versus 5.0-6.7/m3 on large islands and 0.3-1.3/m3 on the mainland peninsula (Table 1). They intercept wind-blown wrack insects, inland herbivores and - on seabird islands, where >98% of web prey was Paraleucopsis mexicana - colony ectoparasites. Functional group pooling the seven web-spider taxa censused together on cacti.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Metepeira_arizonica"
+      },
+      "layout": {
+        "x": 66,
+        "y": 52
+      }
+    },
+    {
+      "id": "arthropod-hunters",
+      "displayName": "Predatory shore arthropods",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ground- and wrack-hunting invertebrate predators supported by the dense supralittoral prey base (p. 406 of Polis & Hurd 1996). Functional group pooling the non-scorpion taxa in the 1996 Appendix's 'Arthropod predators' list (pp. 416-417) plus the centipedes noted on p. 414: shore bugs (Saldidae), tiger beetles (Cicindelidae), ground beetles (Carabidae), rove beetles (Staphylinidae), hister beetles (Histeridae), soft-winged flower beetles (Melyridae), antlike flower beetles (Anthicidae), robber flies (Asilidae), long-headed flies (Dolichopodidae), pseudoscorpions (four families), jumping spiders (Salticidae), wolf spiders (Lycosidae), two-clawed hunting spiders (Clubionidae), desid spiders (Desidae), hackled-band weavers (Dictynidae), hunting spiders (Gnaphosidae), and centipedes (Scolopendra sp.). They are pooled because the Appendix inventories them together as one predator guild without resolving pairwise feeding links.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cicindelidae"
+      },
+      "layout": {
+        "x": 24,
+        "y": 52
+      }
+    },
+    {
+      "id": "nesting-seabirds",
+      "displayName": "Nesting seabirds (gulls, pelicans, boobies & cormorants)",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Colonial fish- and invertebrate-eating seabirds ('Marine Birds' in Figure 2 of Polis & Hurd 1995) that carry ocean productivity onto the islands as guano, fish scraps, feathers, eggs and dead chicks (1996, pp. 398, 405). Nine study islands held breeding colonies - seven of the 10 smallest islands versus two of the 10 largest, because small islands lack mammalian and reptilian nest predators. Named taxa (pp. 397-398, 403, 405) include brown pelicans (Pelecanus occidentalis), gulls (Larus spp., including Heermann's gull), brown and blue-footed boobies (Sula leucogaster, S. nebouxii), double-crested and Brandt's cormorants (Phalacrocorax auritus, P. penicillatus), elegant and royal terns (Sterna elegans, S. maxima), black and least storm-petrels (Oceanodroma melania, O. microsoma), western grebes (Aechmophorus occidentalis), reddish egrets and American oystercatchers. Functional group pooling the colony-nesting seabird assemblage.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pelecanus_occidentalis"
+      },
+      "layout": {
+        "x": 18,
+        "y": 70
+      }
+    },
+    {
+      "id": "lizards",
+      "displayName": "Desert lizards (Uta & Callisaurus)",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Arthropod-eating side-blotched lizards (Uta spp.) and zebra-tailed lizards (Callisaurus), grouped with scorpions as 'Top Predators' in Figure 2 of Polis & Hurd (1995). Uta spp. were 2 to >20 times more abundant than scorpions across the 1990-1991 surveys (1995, p. 4382), and lizard densities tracked the marine subsidy: three times higher on islands with seabird colonies, 15 times higher inside than away from colonies, and four times higher within 100 m of shore than inland (1995, p. 4384; 1996, p. 408). Functional group pooling the Uta species complex (three gulf island endemics described by Grismer 1994, cited in the source) and Callisaurus, which the authors surveyed and discussed together.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Uta"
+      },
+      "layout": {
+        "x": 56,
+        "y": 72
+      }
+    },
+    {
+      "id": "scorpions",
+      "displayName": "Scorpions (Centruroides & Vaejovis)",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "The web's intraguild top predators ('Top Predators (scorpions & lizards)' in Figure 2 of Polis & Hurd 1995). The bark scorpion Centruroides exilicauda climbs cholla cacti and was 2 to >25 times more abundant than spiders on some islands (1995, p. 4382); scorpion presence explained practically all of the variance in spider density in 1991, and together with the island perimeter-to-area ratio explained 70.5% of spider density (Table 3). The intertidal scorpion Vaejovis littoralis (Vaejovidae in the 1996 Appendix; Due & Polis 1985, as cited) hunts along the drift line. Functional group pooling the two scorpion taxa the authors identify as limiting spider and arthropod populations on small islands.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Centruroides_exilicauda"
+      },
+      "layout": {
+        "x": 76,
+        "y": 76
+      }
+    },
+    {
+      "id": "shore-birds",
+      "displayName": "Ravens, vultures, roadrunners & phoebes",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Land birds subsidized by shore drift and colony fallout: common ravens (Corvus corax), turkey vultures (Cathartes aura), greater roadrunners (Geococcyx californianus) and Say's phoebes (Sayornis saya). Functional group pooling the four bird species explicitly listed on p. 414 of Polis & Hurd (1996) as foraging or scavenging in the littoral and supralittoral in reliance on allochthonous marine input. The source names them together without partitioning diets among the four species, so their links represent the guild's combined scavenging on carrion and predation on shore arthropods.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Geococcyx_californianus"
+      },
+      "layout": {
+        "x": 38,
+        "y": 74
+      }
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote (Canis latrans)",
+      "kind": "species",
+      "trophicLevel": 4.4,
+      "functionalRole": "top-consumer",
+      "description": "The apex terrestrial consumer on islands large enough to support it, directly tying the marine and desert food webs together (p. 414 of Polis & Hurd 1996). Coyotes were observed every night eating animal carcasses washed ashore, and also hunted live marine invertebrates in the intertidal: during a single night, coyotes excavated and ate 115 ghost crabs along a 1-km beach. Species node matching the source's Canis latrans account (the only mammal for which the paper reports item-specific feeding observations).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Coyote"
+      },
+      "layout": {
+        "x": 50,
+        "y": 94
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "marine-plankton",
+      "predator": "marine-animals",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-algae",
+      "predator": "algal-wrack",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-animals",
+      "predator": "beached-carrion",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-animals",
+      "predator": "nesting-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-animals",
+      "predator": "coyote",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-wrack",
+      "predator": "wrack-detritivores",
+      "qualitative": true
+    },
+    {
+      "prey": "beached-carrion",
+      "predator": "carrion-scavengers",
+      "qualitative": true
+    },
+    {
+      "prey": "beached-carrion",
+      "predator": "shore-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "beached-carrion",
+      "predator": "coyote",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plants",
+      "predator": "terrestrial-herbivores",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-herbivores",
+      "predator": "web-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "wrack-detritivores",
+      "predator": "web-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "wrack-detritivores",
+      "predator": "arthropod-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "wrack-detritivores",
+      "predator": "scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "wrack-detritivores",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "nesting-seabirds",
+      "predator": "seabird-ectoparasites",
+      "qualitative": true
+    },
+    {
+      "prey": "nesting-seabirds",
+      "predator": "carrion-scavengers",
+      "qualitative": true
+    },
+    {
+      "prey": "seabird-ectoparasites",
+      "predator": "web-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "seabird-ectoparasites",
+      "predator": "scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "seabird-ectoparasites",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "carrion-scavengers",
+      "predator": "web-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "carrion-scavengers",
+      "predator": "arthropod-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "carrion-scavengers",
+      "predator": "scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "carrion-scavengers",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "web-spiders",
+      "predator": "scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "web-spiders",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropod-hunters",
+      "predator": "shore-birds",
+      "qualitative": true
+    }
+  ]
+}

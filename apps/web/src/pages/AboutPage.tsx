@@ -186,6 +186,11 @@ const webSources = [
     note: 'Hoover, Pitcher & Christensen 2013, Ecological Modelling 264:130-142; diet percentages from the open supplement S.1, 40 groups pooled to 25.',
   },
   {
+    name: 'Baffin Bay',
+    href: 'https://doi.org/10.1525/elementa.2022.00015',
+    note: 'Pedro et al. 2023, Elementa: Science of the Anthropocene 11(1):00015 (CC BY); balanced-model diet matrix Table 9 of the companion ULaval technical report, 30 groups pooled to 25.',
+  },
+  {
     name: 'Eastern Chukchi Sea',
     href: 'https://doi.org/10.7289/V5/TM-AFSC-318',
     note: 'Whitehouse & Aydin 2016, NOAA Technical Memorandum NMFS-AFSC-318 (open report); Appendix Table A1 diet matrix, 57 groups pooled to 25.',
@@ -204,6 +209,11 @@ const webSources = [
     name: 'Freeling Springs',
     href: 'https://doi.org/10.1002/ece3.5648',
     note: 'Moran, Wong & Thompson 2019, Ecology and Evolution 9:11464-11475 (CC BY); community, isotope and feeding-group data via the CC0 Dryad deposit 10.5061/dryad.j18jt4n; all edges qualitative.',
+  },
+  {
+    name: 'Gulf of California Desert Islands',
+    href: 'https://doi.org/10.1073/pnas.92.10.4382',
+    note: 'Polis & Hurd 1995, PNAS 92:4382-4386 (open access); curated composite with Polis & Hurd 1996, American Naturalist 147:396-423 (Figure 2 schematic web, Appendix pp. 416-417 family lists and Tables 1-2); all edges qualitative.',
   },
   {
     name: 'Gironde Estuary',
@@ -264,6 +274,11 @@ const webSources = [
     name: 'Pearl River Estuary',
     href: 'https://doi.org/10.1016/j.ocecoaman.2009.04.005',
     note: 'Duan, Li, Liu, Jiang & Failler 2008/2009, Ocean & Coastal Management 52(7):359-367 (open preprint via University of Portsmouth research portal); diet composition matrix Table 2, 26 groups merged to 25 nodes (producers pooled); within-group self-loops omitted.',
+  },
+  {
+    name: 'Culbin Sands Lagoon',
+    href: 'https://doi.org/10.3989/scimar.2007.71n4649',
+    note: 'Mendonça et al. 2009, Zoological Studies 48(2):196-214 (open PDF); stomach-content diet matrix Table 2 and energy flows (150/68/65 kJ m-2 yr-1 to brown shrimp, common goby and plaice), with overwintering-fish flows (Sci. Mar. 71(4):649-660), shorebird exclosure predation (Sci. Mar. 71(3):579-591) and the 53-species benthic pool (Sci. Mar. 72(2):265-278) from the same 1994-1996 field programme; unquantified minor-prey and bird links qualitative.',
   },
 ]
 
