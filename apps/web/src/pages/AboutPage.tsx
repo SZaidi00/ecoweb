@@ -201,6 +201,11 @@ const webSources = [
     note: 'Aydin, Lapko, Radchenko & Livingston 2002, NOAA Technical Memorandum NMFS-AFSC-130 (open report); Appendix Table B4 diet matrix, 38 groups (1979-85) pooled to 25.',
   },
   {
+    name: 'Western Bering Sea',
+    href: 'https://apps-afsc.fisheries.noaa.gov/Publications/AFSC-TM/NOAA-TM-AFSC-130.pdf',
+    note: 'Aydin, Lapko, Radchenko & Livingston 2002, NOAA Technical Memorandum NMFS-AFSC-130 (open report); Appendix Table B5 diet matrix and Table B2 parameters, 36 shelf+slope groups (1980s) pooled to 25.',
+  },
+  {
     name: 'Midtdalsbreen Glacier Foreland',
     href: 'https://doi.org/10.1657/AAAR0014-046',
     note: 'Hågvar & Pedersen 2015, Arctic, Antarctic, and Alpine Research 47(3):561-572 (open PDF); gut-content matrices Tables 1-3, all edges qualitative.',
@@ -294,6 +299,16 @@ const webSources = [
     name: 'Java Sea (North Coast of Central Java)',
     href: 'https://digitalarchive.worldfishcenter.org/bitstreams/5436c26d-004a-4233-8d5d-6a3d720687fc/download',
     note: 'Nurhakim 2003, WorldFish Center Conference Proceedings 67:299-312 (open PDF); 1979 Ecopath model, diet composition matrix Table 3 and parameters Table 2, 27 groups pooled to 25 nodes (juvenile and adult stages of the two large-predator guilds merged); <0.01 trace links qualitative.',
+  },
+  {
+    name: 'Celtic Sea Shelf',
+    href: 'https://doi.org/10.3389/fmars.2020.578717',
+    note: 'Hernvann et al. 2020, Frontiers in Marine Science 7:578717 (open access, CC BY 4.0); balanced 1985 Ecopath model (EcoBase #754; species list and parameters in Appendix 4.A of Hernvann 2021, HAL tel-05144643, corresponding to Suppl. App. SB), 54 compartments pooled to 25 nodes with consumption-weighted diet shares (EcoDiet estimates from EATME stomach contents, stable isotopes and literature); cod, hake and anglerfish stanzas merged, within-pool self-loops and external diet imports omitted.',
+  },
+  {
+    name: 'Northern Oman Sea',
+    href: 'https://jifro.ir/article-1-4312-en.pdf',
+    note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); five cannibalism self-loops and the Import row omitted.',
   },
 ]
 

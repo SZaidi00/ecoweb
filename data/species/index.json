@@ -1,6 +1,6 @@
 {
-  "webCount": 52,
-  "entryCount": 813,
+  "webCount": 55,
+  "entryCount": 814,
   "entries": [
     {
       "slug": "15-spined-stickleback",
@@ -133,11 +133,16 @@
       "name": "Adult pollock",
       "kind": "life-stage-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "adult-pollock"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "adult-pollock"
         }
       ]
@@ -433,6 +438,25 @@
       ]
     },
     {
+      "slug": "anglerfish",
+      "name": "Anglerfish",
+      "kind": "life-stage-group",
+      "webs": [
+        "celtic-sea-shelf",
+        "northern-benguela"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "anglerfish"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "monkfish"
+        }
+      ]
+    },
+    {
       "slug": "annelids-nemerteans",
       "name": "Annelids & nemerteans",
       "kind": "functional-group",
@@ -443,25 +467,6 @@
         {
           "web": "aiguillon-cove",
           "node": "annelids-and-nemerteans"
-        }
-      ]
-    },
-    {
-      "slug": "antarctic-krill",
-      "name": "Antarctic krill",
-      "kind": "species",
-      "webs": [
-        "hudson-bay",
-        "weddell-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "hudson-bay",
-          "node": "euphausiids"
-        },
-        {
-          "web": "weddell-sea",
-          "node": "antarctic-krill"
         }
       ]
     },
@@ -740,6 +745,7 @@
       "kind": "life-stage-group",
       "webs": [
         "barents-sea",
+        "celtic-sea-shelf",
         "west-greenland-shelf"
       ],
       "occurrences": [
@@ -748,8 +754,26 @@
           "node": "cod"
         },
         {
+          "web": "celtic-sea-shelf",
+          "node": "cod"
+        },
+        {
           "web": "west-greenland-shelf",
           "node": "cod-adult"
+        }
+      ]
+    },
+    {
+      "slug": "atlantic-horse-mackerel",
+      "name": "Atlantic horse mackerel",
+      "kind": "species",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "horse-mackerel"
         }
       ]
     },
@@ -839,16 +863,31 @@
       "name": "Baleen whales",
       "kind": "functional-group",
       "webs": [
+        "barents-sea",
+        "celtic-sea-shelf",
         "eastern-bering-sea",
-        "west-greenland-shelf"
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
+        {
+          "web": "barents-sea",
+          "node": "minke-whale"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "baleen-whales"
+        },
         {
           "web": "eastern-bering-sea",
           "node": "baleen-whales"
         },
         {
           "web": "west-greenland-shelf",
+          "node": "baleen-whales"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "baleen-whales"
         }
       ]
@@ -1065,7 +1104,8 @@
       "kind": "functional-group",
       "webs": [
         "eastern-bering-sea",
-        "eastern-chukchi-sea"
+        "eastern-chukchi-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -1074,6 +1114,10 @@
         },
         {
           "web": "eastern-chukchi-sea",
+          "node": "benthic-amphipods"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "benthic-amphipods"
         }
       ]
@@ -1280,40 +1324,6 @@
       ]
     },
     {
-      "slug": "benthic-invertebrates",
-      "name": "Benthic invertebrates",
-      "kind": "functional-group",
-      "webs": [
-        "barents-sea",
-        "eastern-bering-sea",
-        "gazi-bay",
-        "northern-benguela",
-        "southern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "barents-sea",
-          "node": "benthic-invertebrates"
-        },
-        {
-          "web": "eastern-bering-sea",
-          "node": "benthic-invertebrates"
-        },
-        {
-          "web": "gazi-bay",
-          "node": "benthic-invertebrates"
-        },
-        {
-          "web": "northern-benguela",
-          "node": "benthic-invertebrates"
-        },
-        {
-          "web": "southern-benguela",
-          "node": "benthic-invertebrates"
-        }
-      ]
-    },
-    {
       "slug": "benthic-macrophytes",
       "name": "Benthic macrophytes",
       "kind": "functional-group",
@@ -1465,14 +1475,33 @@
       ]
     },
     {
+      "slug": "bentho-pelagics",
+      "name": "Bentho-pelagics",
+      "kind": "functional-group",
+      "webs": [
+        "northern-oman-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "bentho-pelagics"
+        }
+      ]
+    },
+    {
       "slug": "benthos",
       "name": "Benthos",
       "kind": "functional-group",
       "webs": [
+        "northern-oman-sea",
         "terminos-seagrass-mangrove",
         "west-greenland-shelf"
       ],
       "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "benthos"
+        },
         {
           "web": "terminos-seagrass-mangrove",
           "node": "benthos"
@@ -1563,34 +1592,81 @@
       "name": "Bivalves",
       "kind": "functional-group",
       "webs": [
+        "aiguillon-cove",
         "baffin-bay",
+        "barents-sea",
+        "brouage-mudflat",
         "carretas-pereyra",
+        "celtic-sea-shelf",
         "chantuto-panzacola",
+        "chesapeake-bay",
         "culbin-sands-lagoon",
+        "eastern-bering-sea",
         "eastern-chukchi-sea",
+        "gazi-bay",
+        "gironde-estuary",
         "hudson-bay",
-        "huizache-caimanero"
+        "huizache-caimanero",
+        "mont-saint-michel-bay",
+        "northern-benguela",
+        "seine-southern-channel",
+        "southern-benguela",
+        "uvea-atoll",
+        "western-bering-sea",
+        "ythan-estuary"
       ],
       "occurrences": [
         {
+          "web": "aiguillon-cove",
+          "node": "meiofauna"
+        },
+        {
           "web": "baffin-bay",
           "node": "bivalves"
+        },
+        {
+          "web": "barents-sea",
+          "node": "benthic-invertebrates"
+        },
+        {
+          "web": "brouage-mudflat",
+          "node": "meiofauna"
         },
         {
           "web": "carretas-pereyra",
           "node": "bivalves"
         },
         {
+          "web": "celtic-sea-shelf",
+          "node": "benthic-filter-and-deposit-feeders"
+        },
+        {
           "web": "chantuto-panzacola",
           "node": "bivalves"
+        },
+        {
+          "web": "chesapeake-bay",
+          "node": "meiofauna"
         },
         {
           "web": "culbin-sands-lagoon",
           "node": "bivalves"
         },
         {
+          "web": "eastern-bering-sea",
+          "node": "benthic-invertebrates"
+        },
+        {
           "web": "eastern-chukchi-sea",
           "node": "bivalves"
+        },
+        {
+          "web": "gazi-bay",
+          "node": "benthic-invertebrates"
+        },
+        {
+          "web": "gironde-estuary",
+          "node": "suprabenthos"
         },
         {
           "web": "hudson-bay",
@@ -1599,6 +1675,38 @@
         {
           "web": "huizache-caimanero",
           "node": "bivalves"
+        },
+        {
+          "web": "mont-saint-michel-bay",
+          "node": "meiofauna"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "benthic-invertebrates"
+        },
+        {
+          "web": "seine-southern-channel",
+          "node": "meiofauna"
+        },
+        {
+          "web": "seine-southern-channel",
+          "node": "suprabenthos"
+        },
+        {
+          "web": "southern-benguela",
+          "node": "benthic-invertebrates"
+        },
+        {
+          "web": "uvea-atoll",
+          "node": "meiofauna"
+        },
+        {
+          "web": "western-bering-sea",
+          "node": "benthic-invertebrates"
+        },
+        {
+          "web": "ythan-estuary",
+          "node": "meiofauna"
         }
       ]
     },
@@ -1673,6 +1781,20 @@
       ]
     },
     {
+      "slug": "blue-whiting",
+      "name": "Blue whiting",
+      "kind": "species",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "blue-whiting"
+        }
+      ]
+    },
+    {
       "slug": "bonga-shad",
       "name": "Bonga shad",
       "kind": "species",
@@ -1734,6 +1856,44 @@
         {
           "web": "eastern-chukchi-sea",
           "node": "bottom-fishes"
+        }
+      ]
+    },
+    {
+      "slug": "bottom-predators-scavengers",
+      "name": "Bottom predators & scavengers",
+      "kind": "functional-group",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "benthic-predators-and-scavengers"
+        }
+      ]
+    },
+    {
+      "slug": "bottom-feeding-demersal-fish",
+      "name": "Bottom-feeding demersal fish",
+      "kind": "functional-group",
+      "webs": [
+        "barents-sea",
+        "celtic-sea-shelf",
+        "pearl-river-estuary"
+      ],
+      "occurrences": [
+        {
+          "web": "barents-sea",
+          "node": "haddock"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "benthivorous-demersal-fish"
+        },
+        {
+          "web": "pearl-river-estuary",
+          "node": "reds-mullet"
         }
       ]
     },
@@ -2142,17 +2302,26 @@
       "kind": "functional-group",
       "webs": [
         "baffin-bay",
+        "celtic-sea-shelf",
         "eastern-bering-sea",
         "eastern-chukchi-sea",
         "gazi-bay",
         "java-sea",
         "mont-saint-michel-bay",
+        "northern-benguela",
+        "northern-oman-sea",
         "sene-gambian-shelf",
-        "uvea-atoll"
+        "southern-benguela",
+        "uvea-atoll",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "baffin-bay",
+          "node": "cephalopods"
+        },
+        {
+          "web": "celtic-sea-shelf",
           "node": "cephalopods"
         },
         {
@@ -2176,11 +2345,27 @@
           "node": "cephalopods"
         },
         {
+          "web": "northern-benguela",
+          "node": "cephalopods"
+        },
+        {
+          "web": "northern-oman-sea",
+          "node": "cephalopods"
+        },
+        {
           "web": "sene-gambian-shelf",
           "node": "cephalopods"
         },
         {
+          "web": "southern-benguela",
+          "node": "squid"
+        },
+        {
           "web": "uvea-atoll",
+          "node": "cephalopods"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "cephalopods"
         }
       ]
@@ -2499,7 +2684,8 @@
         "eastern-chukchi-sea",
         "gironde-estuary",
         "hudson-bay",
-        "weddell-sea"
+        "weddell-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -2524,6 +2710,10 @@
         },
         {
           "web": "weddell-sea",
+          "node": "copepods"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "copepods"
         }
       ]
@@ -2620,7 +2810,8 @@
         "carretas-pereyra",
         "chantuto-panzacola",
         "eastern-bering-sea",
-        "mandinga-lagoon"
+        "mandinga-lagoon",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -2637,6 +2828,10 @@
         },
         {
           "web": "mandinga-lagoon",
+          "node": "crabs"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "crabs"
         }
       ]
@@ -2758,11 +2953,16 @@
       "name": "Crustaceans",
       "kind": "functional-group",
       "webs": [
-        "hudson-bay"
+        "hudson-bay",
+        "northern-oman-sea"
       ],
       "occurrences": [
         {
           "web": "hudson-bay",
+          "node": "crustaceans"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "crustaceans"
         }
       ]
@@ -3067,11 +3267,16 @@
       "name": "Deepwater fishes",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "deepwater-fishes"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "deepwater-fishes"
         }
       ]
@@ -3302,6 +3507,7 @@
         "barents-sea",
         "carretas-pereyra",
         "celestun-lagoon",
+        "celtic-sea-shelf",
         "chantuto-panzacola",
         "eastern-bering-sea",
         "eastern-chukchi-sea",
@@ -3314,6 +3520,7 @@
         "mandinga-lagoon",
         "mont-saint-michel-bay",
         "northern-benguela",
+        "northern-oman-sea",
         "pearl-river-estuary",
         "prince-william-sound",
         "seine-southern-channel",
@@ -3323,7 +3530,8 @@
         "tapajos-river",
         "terminos-seagrass-mangrove",
         "weddell-sea",
-        "west-greenland-shelf"
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -3348,6 +3556,10 @@
         },
         {
           "web": "celestun-lagoon",
+          "node": "detritus"
+        },
+        {
+          "web": "celtic-sea-shelf",
           "node": "detritus"
         },
         {
@@ -3399,6 +3611,10 @@
           "node": "detritus"
         },
         {
+          "web": "northern-oman-sea",
+          "node": "detritus"
+        },
+        {
           "web": "pearl-river-estuary",
           "node": "detritus"
         },
@@ -3436,6 +3652,10 @@
         },
         {
           "web": "west-greenland-shelf",
+          "node": "detritus"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "detritus"
         }
       ]
@@ -3947,6 +4167,20 @@
       ]
     },
     {
+      "slug": "european-hake",
+      "name": "European hake",
+      "kind": "life-stage-group",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "hake"
+        }
+      ]
+    },
+    {
       "slug": "european-otter",
       "name": "European otter",
       "kind": "species",
@@ -4211,7 +4445,8 @@
         "carretas-pereyra",
         "eastern-bering-sea",
         "huizache-caimanero",
-        "mandinga-lagoon"
+        "mandinga-lagoon",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -4228,6 +4463,10 @@
         },
         {
           "web": "mandinga-lagoon",
+          "node": "flatfishes"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "flatfishes"
         }
       ]
@@ -4391,11 +4630,16 @@
       "name": "Forage fish",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "forage-fish"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "forage-fish"
         }
       ]
@@ -4967,20 +5211,6 @@
       ]
     },
     {
-      "slug": "haddock",
-      "name": "Haddock",
-      "kind": "life-stage-group",
-      "webs": [
-        "barents-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "barents-sea",
-          "node": "haddock"
-        }
-      ]
-    },
-    {
       "slug": "hammock-soil-detritus",
       "name": "Hammock soil detritus",
       "kind": "functional-group",
@@ -5137,14 +5367,28 @@
     {
       "slug": "herring",
       "name": "Herring",
-      "kind": "life-stage-group",
+      "kind": "functional-group",
       "webs": [
-        "barents-sea"
+        "barents-sea",
+        "celtic-sea-shelf",
+        "ythan-estuary"
       ],
       "occurrences": [
         {
           "web": "barents-sea",
           "node": "herring"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "herring"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "small-pelagic-fish"
+        },
+        {
+          "web": "ythan-estuary",
+          "node": "sprat-herring"
         }
       ]
     },
@@ -5573,7 +5817,8 @@
       "webs": [
         "eastern-bering-sea",
         "northern-benguela",
-        "pearl-river-estuary"
+        "pearl-river-estuary",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -5586,6 +5831,10 @@
         },
         {
           "web": "pearl-river-estuary",
+          "node": "jellyfish"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "jellyfish"
         }
       ]
@@ -5693,11 +5942,16 @@
       "name": "Juvenile pollock",
       "kind": "life-stage-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "juvenile-pollock"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "juvenile-pollock"
         }
       ]
@@ -5927,12 +6181,22 @@
       "name": "Large pelagic fish",
       "kind": "functional-group",
       "webs": [
-        "banc-darguin"
+        "banc-darguin",
+        "celtic-sea-shelf",
+        "southern-benguela"
       ],
       "occurrences": [
         {
           "web": "banc-darguin",
           "node": "pelagic-l"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "large-pelagic-fish"
+        },
+        {
+          "web": "southern-benguela",
+          "node": "tuna-swordfish"
         }
       ]
     },
@@ -6025,16 +6289,41 @@
       "name": "Large zooplankton",
       "kind": "functional-group",
       "webs": [
+        "celtic-sea-shelf",
         "eastern-bering-sea",
-        "west-greenland-shelf"
+        "hudson-bay",
+        "northern-benguela",
+        "weddell-sea",
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "large-zooplankton"
+        },
         {
           "web": "eastern-bering-sea",
           "node": "large-zooplankton"
         },
         {
+          "web": "hudson-bay",
+          "node": "euphausiids"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "macrozooplankton"
+        },
+        {
+          "web": "weddell-sea",
+          "node": "antarctic-krill"
+        },
+        {
           "web": "west-greenland-shelf",
+          "node": "large-zooplankton"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "large-zooplankton"
         }
       ]
@@ -6320,11 +6609,16 @@
       "name": "Mackerel",
       "kind": "species",
       "webs": [
-        "barents-sea"
+        "barents-sea",
+        "celtic-sea-shelf"
       ],
       "occurrences": [
         {
           "web": "barents-sea",
+          "node": "mackerel"
+        },
+        {
+          "web": "celtic-sea-shelf",
           "node": "mackerel"
         }
       ]
@@ -6459,20 +6753,6 @@
         {
           "web": "pearl-river-estuary",
           "node": "macrozoobenthos"
-        }
-      ]
-    },
-    {
-      "slug": "macrozooplankton",
-      "name": "Macrozooplankton",
-      "kind": "functional-group",
-      "webs": [
-        "northern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-benguela",
-          "node": "macrozooplankton"
         }
       ]
     },
@@ -6740,6 +7020,34 @@
       ]
     },
     {
+      "slug": "medium-demersals",
+      "name": "Medium demersals",
+      "kind": "functional-group",
+      "webs": [
+        "northern-oman-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "medium-demersals"
+        }
+      ]
+    },
+    {
+      "slug": "medium-pelagics",
+      "name": "Medium pelagics",
+      "kind": "functional-group",
+      "webs": [
+        "northern-oman-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "medium-pelagics"
+        }
+      ]
+    },
+    {
       "slug": "medium-shelf-fish",
       "name": "Medium shelf fish",
       "kind": "functional-group",
@@ -6778,84 +7086,21 @@
       ]
     },
     {
-      "slug": "meiofauna",
-      "name": "Meiofauna",
-      "kind": "functional-group",
-      "webs": [
-        "aiguillon-cove",
-        "brouage-mudflat",
-        "chesapeake-bay",
-        "mont-saint-michel-bay",
-        "seine-southern-channel",
-        "uvea-atoll",
-        "ythan-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "aiguillon-cove",
-          "node": "meiofauna"
-        },
-        {
-          "web": "brouage-mudflat",
-          "node": "meiofauna"
-        },
-        {
-          "web": "chesapeake-bay",
-          "node": "meiofauna"
-        },
-        {
-          "web": "mont-saint-michel-bay",
-          "node": "meiofauna"
-        },
-        {
-          "web": "seine-southern-channel",
-          "node": "meiofauna"
-        },
-        {
-          "web": "uvea-atoll",
-          "node": "meiofauna"
-        },
-        {
-          "web": "ythan-estuary",
-          "node": "meiofauna"
-        }
-      ]
-    },
-    {
       "slug": "mesopelagics",
       "name": "Mesopelagics",
       "kind": "functional-group",
       "webs": [
-        "northern-benguela"
+        "northern-benguela",
+        "northern-oman-sea"
       ],
       "occurrences": [
         {
           "web": "northern-benguela",
           "node": "mesopelagics"
-        }
-      ]
-    },
-    {
-      "slug": "mesozooplankton",
-      "name": "Mesozooplankton",
-      "kind": "functional-group",
-      "webs": [
-        "aiguillon-cove",
-        "northern-benguela",
-        "prince-william-sound"
-      ],
-      "occurrences": [
-        {
-          "web": "aiguillon-cove",
-          "node": "mesozooplankton"
         },
         {
-          "web": "northern-benguela",
-          "node": "mesozooplankton"
-        },
-        {
-          "web": "prince-william-sound",
-          "node": "mesozooplankton"
+          "web": "northern-oman-sea",
+          "node": "mesopelagics"
         }
       ]
     },
@@ -7133,20 +7378,6 @@
       ]
     },
     {
-      "slug": "minke-whale",
-      "name": "Minke whale",
-      "kind": "species",
-      "webs": [
-        "barents-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "barents-sea",
-          "node": "minke-whale"
-        }
-      ]
-    },
-    {
       "slug": "miscellaneous-pelagics",
       "name": "Miscellaneous pelagics",
       "kind": "functional-group",
@@ -7303,20 +7534,6 @@
         {
           "web": "serengeti",
           "node": "small-carnivores"
-        }
-      ]
-    },
-    {
-      "slug": "monkfish",
-      "name": "Monkfish",
-      "kind": "functional-group",
-      "webs": [
-        "northern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-benguela",
-          "node": "monkfish"
         }
       ]
     },
@@ -8480,11 +8697,16 @@
       "name": "Pacific cod",
       "kind": "species",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "pacific-cod"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "pacific-cod"
         }
       ]
@@ -8495,7 +8717,8 @@
       "kind": "species",
       "webs": [
         "eastern-bering-sea",
-        "prince-william-sound"
+        "prince-william-sound",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -8505,6 +8728,10 @@
         {
           "web": "prince-william-sound",
           "node": "pacific-herring"
+        },
+        {
+          "web": "western-bering-sea",
+          "node": "pacific-herring"
         }
       ]
     },
@@ -8513,11 +8740,16 @@
       "name": "Pacific salmon",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "pacific-salmon"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "pacific-salmon"
         }
       ]
@@ -8761,6 +8993,20 @@
       ]
     },
     {
+      "slug": "penaeid-shrimps",
+      "name": "Penaeid shrimps",
+      "kind": "functional-group",
+      "webs": [
+        "northern-oman-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "penaeid-shrimps"
+        }
+      ]
+    },
+    {
       "slug": "periphyton",
       "name": "Periphyton",
       "kind": "functional-group",
@@ -8807,6 +9053,7 @@
         "brouage-mudflat",
         "carretas-pereyra",
         "celestun-lagoon",
+        "celtic-sea-shelf",
         "chantuto-panzacola",
         "chesapeake-bay",
         "cypress-wetland",
@@ -8820,6 +9067,7 @@
         "mandinga-lagoon",
         "mont-saint-michel-bay",
         "northern-benguela",
+        "northern-oman-sea",
         "prince-william-sound",
         "seine-southern-channel",
         "sene-gambian-shelf",
@@ -8827,7 +9075,8 @@
         "terminos-seagrass-mangrove",
         "uvea-atoll",
         "weddell-sea",
-        "west-greenland-shelf"
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -8864,6 +9113,10 @@
         },
         {
           "web": "celestun-lagoon",
+          "node": "phytoplankton"
+        },
+        {
+          "web": "celtic-sea-shelf",
           "node": "phytoplankton"
         },
         {
@@ -8919,6 +9172,10 @@
           "node": "phytoplankton"
         },
         {
+          "web": "northern-oman-sea",
+          "node": "phytoplankton"
+        },
+        {
           "web": "prince-william-sound",
           "node": "phytoplankton"
         },
@@ -8948,6 +9205,10 @@
         },
         {
           "web": "west-greenland-shelf",
+          "node": "phytoplankton"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "phytoplankton"
         }
       ]
@@ -9296,6 +9557,20 @@
       ]
     },
     {
+      "slug": "pouts-sandeels",
+      "name": "Pouts & sandeels",
+      "kind": "functional-group",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "pouts-and-sandeels"
+        }
+      ]
+    },
+    {
       "slug": "prawns-shrimps",
       "name": "Prawns & shrimps",
       "kind": "functional-group",
@@ -9543,11 +9818,16 @@
       "name": "Rays",
       "kind": "functional-group",
       "webs": [
-        "mandinga-lagoon"
+        "mandinga-lagoon",
+        "northern-oman-sea"
       ],
       "occurrences": [
         {
           "web": "mandinga-lagoon",
+          "node": "rays"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "rays"
         }
       ]
@@ -9591,20 +9871,6 @@
         {
           "web": "high-himalaya-aeolian",
           "node": "fox"
-        }
-      ]
-    },
-    {
-      "slug": "red-mullet",
-      "name": "Red mullet",
-      "kind": "species",
-      "webs": [
-        "pearl-river-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "pearl-river-estuary",
-          "node": "reds-mullet"
         }
       ]
     },
@@ -10096,6 +10362,20 @@
       ]
     },
     {
+      "slug": "sea-bass-whiting-large-demersal-predators",
+      "name": "Sea bass, whiting & large demersal predators",
+      "kind": "functional-group",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "piscivorous-demersal-fish"
+        }
+      ]
+    },
+    {
       "slug": "sea-catfish",
       "name": "Sea catfish",
       "kind": "functional-group",
@@ -10258,13 +10538,15 @@
         "baffin-bay",
         "bahia-malaga",
         "barents-sea",
+        "celtic-sea-shelf",
         "eastern-bering-sea",
         "eastern-chukchi-sea",
         "hudson-bay",
         "northern-benguela",
         "seine-southern-channel",
         "sene-gambian-shelf",
-        "west-greenland-shelf"
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -10277,6 +10559,10 @@
         },
         {
           "web": "barents-sea",
+          "node": "seabirds"
+        },
+        {
+          "web": "celtic-sea-shelf",
           "node": "seabirds"
         },
         {
@@ -10305,6 +10591,10 @@
         },
         {
           "web": "west-greenland-shelf",
+          "node": "seabirds"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "seabirds"
         }
       ]
@@ -10376,7 +10666,8 @@
       "kind": "functional-group",
       "webs": [
         "barents-sea",
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -10385,6 +10676,10 @@
         },
         {
           "web": "eastern-bering-sea",
+          "node": "seals"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "seals"
         }
       ]
@@ -10408,11 +10703,16 @@
       "name": "Seaweeds",
       "kind": "functional-group",
       "webs": [
-        "barents-sea"
+        "barents-sea",
+        "northern-oman-sea"
       ],
       "occurrences": [
         {
           "web": "barents-sea",
+          "node": "seaweeds"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "seaweeds"
         }
       ]
@@ -10453,6 +10753,7 @@
         "bamboung",
         "barents-sea",
         "northern-benguela",
+        "northern-oman-sea",
         "pearl-river-estuary",
         "sene-gambian-shelf",
         "uvea-atoll"
@@ -10468,6 +10769,10 @@
         },
         {
           "web": "northern-benguela",
+          "node": "sharks"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "sharks"
         },
         {
@@ -10508,9 +10813,14 @@
       "name": "Sharks, skates & rays",
       "kind": "functional-group",
       "webs": [
+        "celtic-sea-shelf",
         "gazi-bay"
       ],
       "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "sharks-and-rays"
+        },
         {
           "web": "gazi-bay",
           "node": "sharks-skates-rays"
@@ -10607,11 +10917,16 @@
       "name": "Shrimp",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "shrimp"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "shrimp"
         }
       ]
@@ -10636,6 +10951,7 @@
       "kind": "functional-group",
       "webs": [
         "bamboung",
+        "celtic-sea-shelf",
         "culbin-sands-lagoon",
         "eastern-chukchi-sea",
         "gironde-estuary",
@@ -10648,6 +10964,10 @@
         {
           "web": "bamboung",
           "node": "shrimps"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "commercial-crustaceans"
         },
         {
           "web": "culbin-sands-lagoon",
@@ -10768,11 +11088,16 @@
       "name": "Skates & sculpins",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "skates-sculpins"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "skates-sculpins"
         }
       ]
@@ -10951,6 +11276,20 @@
       ]
     },
     {
+      "slug": "small-demersals",
+      "name": "Small demersals",
+      "kind": "functional-group",
+      "webs": [
+        "northern-oman-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "northern-oman-sea",
+          "node": "small-demersals"
+        }
+      ]
+    },
+    {
       "slug": "small-forage-fishes",
       "name": "Small forage fishes",
       "kind": "functional-group",
@@ -11073,11 +11412,16 @@
       "name": "Small pelagics",
       "kind": "functional-group",
       "webs": [
-        "gironde-estuary"
+        "gironde-estuary",
+        "northern-oman-sea"
       ],
       "occurrences": [
         {
           "web": "gironde-estuary",
+          "node": "small-pelagics"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "small-pelagics"
         }
       ]
@@ -11143,14 +11487,34 @@
       "name": "Small zooplankton",
       "kind": "functional-group",
       "webs": [
+        "aiguillon-cove",
         "baffin-bay",
+        "celtic-sea-shelf",
+        "northern-benguela",
+        "prince-william-sound",
         "southern-benguela",
         "west-greenland-shelf"
       ],
       "occurrences": [
         {
+          "web": "aiguillon-cove",
+          "node": "mesozooplankton"
+        },
+        {
           "web": "baffin-bay",
           "node": "small-zooplankton"
+        },
+        {
+          "web": "celtic-sea-shelf",
+          "node": "small-zooplankton"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "mesozooplankton"
+        },
+        {
+          "web": "prince-william-sound",
+          "node": "mesozooplankton"
         },
         {
           "web": "southern-benguela",
@@ -11422,6 +11786,25 @@
       ]
     },
     {
+      "slug": "sole-plaice",
+      "name": "Sole & plaice",
+      "kind": "life-stage-group",
+      "webs": [
+        "celtic-sea-shelf",
+        "culbin-sands-lagoon"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "sole-and-plaice"
+        },
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "pleuronectes-platessa"
+        }
+      ]
+    },
+    {
       "slug": "soles-tonguefishes-moonies",
       "name": "Soles, tonguefishes & moonies",
       "kind": "functional-group",
@@ -11534,20 +11917,6 @@
       ]
     },
     {
-      "slug": "sprat-atlantic-herring",
-      "name": "Sprat & Atlantic herring",
-      "kind": "functional-group",
-      "webs": [
-        "ythan-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "ythan-estuary",
-          "node": "sprat-herring"
-        }
-      ]
-    },
-    {
       "slug": "spring-isopod-phreatomerus-latipes",
       "name": "Spring isopod (Phreatomerus latipes)",
       "kind": "species",
@@ -11624,25 +11993,6 @@
       ]
     },
     {
-      "slug": "squid-octopus",
-      "name": "Squid & octopus",
-      "kind": "functional-group",
-      "webs": [
-        "northern-benguela",
-        "southern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-benguela",
-          "node": "cephalopods"
-        },
-        {
-          "web": "southern-benguela",
-          "node": "squid"
-        }
-      ]
-    },
-    {
       "slug": "squids",
       "name": "Squids",
       "kind": "functional-group",
@@ -11666,11 +12016,16 @@
       "name": "Steller sea lion",
       "kind": "species",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "steller-sea-lions"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "steller-sea-lions"
         }
       ]
@@ -11742,25 +12097,6 @@
         {
           "web": "mont-saint-michel-bay",
           "node": "subtidal-filter-feeders"
-        }
-      ]
-    },
-    {
-      "slug": "suprabenthos",
-      "name": "Suprabenthos",
-      "kind": "functional-group",
-      "webs": [
-        "gironde-estuary",
-        "seine-southern-channel"
-      ],
-      "occurrences": [
-        {
-          "web": "gironde-estuary",
-          "node": "suprabenthos"
-        },
-        {
-          "web": "seine-southern-channel",
-          "node": "suprabenthos"
         }
       ]
     },
@@ -12008,7 +12344,8 @@
       "kind": "functional-group",
       "webs": [
         "eastern-bering-sea",
-        "west-greenland-shelf"
+        "west-greenland-shelf",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
@@ -12018,6 +12355,24 @@
         {
           "web": "west-greenland-shelf",
           "node": "toothed-whales"
+        },
+        {
+          "web": "western-bering-sea",
+          "node": "toothed-whales"
+        }
+      ]
+    },
+    {
+      "slug": "toothed-whales-seals",
+      "name": "Toothed whales & seals",
+      "kind": "functional-group",
+      "webs": [
+        "celtic-sea-shelf"
+      ],
+      "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "toothed-whales-and-seals"
         }
       ]
     },
@@ -12190,20 +12545,6 @@
       ]
     },
     {
-      "slug": "tuna-swordfish",
-      "name": "Tuna & swordfish",
-      "kind": "functional-group",
-      "webs": [
-        "southern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "southern-benguela",
-          "node": "tuna-swordfish"
-        }
-      ]
-    },
-    {
       "slug": "turtles",
       "name": "Turtles",
       "kind": "functional-group",
@@ -12283,11 +12624,16 @@
       "name": "Walrus & bearded seals",
       "kind": "functional-group",
       "webs": [
-        "eastern-bering-sea"
+        "eastern-bering-sea",
+        "western-bering-sea"
       ],
       "occurrences": [
         {
           "web": "eastern-bering-sea",
+          "node": "walrus-bearded-seals"
+        },
+        {
+          "web": "western-bering-sea",
           "node": "walrus-bearded-seals"
         }
       ]
@@ -12677,20 +13023,6 @@
       ]
     },
     {
-      "slug": "young-plaice",
-      "name": "Young plaice",
-      "kind": "life-stage-group",
-      "webs": [
-        "culbin-sands-lagoon"
-      ],
-      "occurrences": [
-        {
-          "web": "culbin-sands-lagoon",
-          "node": "pleuronectes-platessa"
-        }
-      ]
-    },
-    {
       "slug": "young-of-year-fishes",
       "name": "Young-of-year fishes",
       "kind": "life-stage-group",
@@ -12748,6 +13080,7 @@
         "huizache-caimanero",
         "mandinga-lagoon",
         "mont-saint-michel-bay",
+        "northern-oman-sea",
         "pearl-river-estuary",
         "seine-southern-channel",
         "sene-gambian-shelf",
@@ -12798,6 +13131,10 @@
         },
         {
           "web": "mont-saint-michel-bay",
+          "node": "zooplankton"
+        },
+        {
+          "web": "northern-oman-sea",
           "node": "zooplankton"
         },
         {

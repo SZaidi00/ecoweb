@@ -1,0 +1,728 @@
+{
+ "meta": {
+  "id": "northern-oman-sea",
+  "name": "Northern Oman Sea",
+  "location": "Northern Oman Sea (Chabahar coast), Iran",
+  "biome": "marine",
+  "lat": 25.3,
+  "lng": 60.6,
+  "provenance": "empirical",
+  "tagline": "Sharks over hairtails: an over-trawled upwelling sea off Iran, from sardinella shoals to penaeid shrimp",
+  "citations": [
+   "Tajzadeh-Namin, M., Valinassab, T., Ramezani Fard, E. & Ehteshami, F. (2020). Trophic dynamics analysis and ecosystem structure for some fish species of northern Oman Sea. Iranian Journal of Fisheries Sciences 19(6): 2804-2823. DOI: 10.22092/ijfs.2020.122699. Open PDF: https://jifro.ir/article-1-4312-en.pdf (16 functional groups, 2017-2018; parameters and trophic levels Table 1, diet sources Table 2, diet composition matrix Table 3)."
+  ],
+  "sourceUrl": "https://jifro.ir/article-1-4312-en.pdf",
+  "licenseNote": "Structure and diet composition are from the mass-balanced Ecopath model of the northern Oman Sea (3,998.2 km2, 2017-2018, 1,032 fish from ten landing sites Meydani to Pasabandar) published as Tajzadeh-Namin et al. 2020, Iranian Journal of Fisheries Sciences 19(6): 2804-2823 (open PDF at jifro.ir). Nodes map one-to-one onto the source's 16 compartments (13 consumers, 2 producers, detritus) - no aggregation was needed. Edge weights are the diet fractions printed in Table 3, transcribed cell-by-cell from the PDF word coordinates and independently validated: all 13 predator columns reconcile to the paper's own printed Sum row of 1.00 (columns 2-13 to 4 decimals; the Sharks column's 1.00 sum is not printed but the transcribed cells sum to exactly 1.000), and the four cannibalism self-feeds flagged in the paper's abstract land in exactly its four named groups (bentho-pelagics, medium demersals, crustaceans, benthos). Five diagonal self-loops (bentho-pelagics 0.02, medium demersals 0.043, crustaceans 0.322, benthos 0.477, zooplankton 0.10) and the all-zero Import row are omitted as printed non-edges per house convention, so those predators' listed weights sum to 0.98/0.957/0.678/0.523/0.90 respectively. KNOWN SOURCE DEFECT, FLAGGED: the trophic levels printed in the paper's Table 1 (and reused in its Figure 2) are mathematically inconsistent with its own Table 3 diet matrix - e.g. medium demersals is printed at 2.86 although its printed diet is ~70% fish (recomputed 5.59), and zooplankton's printed 2.33 contradicts its printed diet of 90% phytoplankton + 10% self (recomputed 2.11). Because the diet matrix is the measured data and passes every internal check, the trophicLevel values shown here are recomputed from Table 3 by the standard Ecopath recursion (TL = 1 + sum of diet fraction x prey TL, detritus and producers at 1) solved to convergence on the full model matrix including the diagonal self-feeds, matching how the source software derives them. Per-group printed-vs-recomputed values: Sharks printed 4.34 vs matrix-implied 5.48; Rays printed 4.10 vs matrix-implied 5.41; Bentho-pelagics printed 4.08 vs matrix-implied 5.04; Mesopelagics printed 3.33 vs matrix-implied 4.12; Medium pelagics printed 3.64 vs matrix-implied 3.45; Small pelagics printed 3.18 vs matrix-implied 3.11; Medium demersals printed 2.86 vs matrix-implied 5.59; Small demersals printed 2.90 vs matrix-implied 4.50; Cephalopods printed 3.35 vs matrix-implied 5.13; Penaeid shrimps printed 3.19 vs matrix-implied 4.94; Crustaceans printed 2.83 vs matrix-implied 4.89; Benthos printed 2.64 vs matrix-implied 3.91; Zooplankton printed 2.33 vs matrix-implied 2.11. Ten residual trophic-level inversions (e.g. sharks eating the higher-TL medium demersals, or medium pelagics eating penaeid shrimps) are properties of the source matrix itself, not transcription errors - they arise because this web's big cannibalism loops (benthos 48% self-fed, crustaceans 32%) inflate the recursive trophic levels of the demersal shelf above some of their predators; the app renders these with its standard inversion warning. Biomass values (metrics.biomass) are the Table 1 standing stocks in t/km2 (a few groups carry the source's near-zero survey estimates: sharks 0.08, penaeid shrimps 0.68; the paper's Figure 2 shows slightly different small-pelagic and small-demersal biomasses, 1.70 and 3.01 vs Table 1's 1.66 and 3.91, itself evidence the table was retyped). The study's trawl fishery (R/V Ferdows 1, Fig. 2) is modelled as mortality, not a web compartment, so no fleet node exists. The article is open access at jifro.ir; reuse requires citing Tajzadeh-Namin et al. (2020).",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-14"
+ },
+ "nodes": [
+  {
+   "id": "sharks",
+   "displayName": "Sharks",
+   "kind": "functional-group",
+   "trophicLevel": 5.48,
+   "functionalRole": "top-consumer",
+   "description": "Requiem sharks of the northern Oman Sea trawl grounds. Functional group pooling the source's shark compartment, parameterised from the family Carcharhinidae (diet data after Raeisi et al. 2015, Persian Gulf); the source did not resolve species. The web's named apex predator, with a diet here of small demersal fishes (77%), small pelagics (10%), crustaceans (5%) and cephalopods (4%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. The paper's printed trophic level for this group (4.34) is not derivable from its own diet matrix; the value shown is recomputed by the Ecopath recursion against Table 3 (see web notes).",
+   "layout": {
+    "x": 84,
+    "y": 87.9
+   },
+   "metrics": {
+    "biomass": 0.08
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carcharhinidae"
+   }
+  },
+  {
+   "id": "rays",
+   "displayName": "Rays",
+   "kind": "functional-group",
+   "trophicLevel": 5.41,
+   "functionalRole": "top-consumer",
+   "description": "Stingrays and whiprays skimming the soft bottoms off Chabahar. Functional group pooling the source's ray compartment, parameterised from the family Dasyatidae (diet data after Rastgoo 2015, Oman Sea). Feeds on crustaceans (40%), small demersal fishes (24%), benthos (14%), penaeid shrimps (12%) and detritus (7%); only lightly preyed on (a 0.003 trace in cephalopod diets). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 4.10 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 60,
+    "y": 86.8
+   },
+   "metrics": {
+    "biomass": 0.3
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
+   }
+  },
+  {
+   "id": "bentho-pelagics",
+   "displayName": "Bentho-pelagics",
+   "kind": "functional-group",
+   "trophicLevel": 5.04,
+   "functionalRole": "top-consumer",
+   "description": "Large piscivores of the bottom-boundary layer, dominated by the largehead hairtail (Trichiurus lepturus) - stomach-content data for this web's area measured in the source study itself. Functional group pooling the source's bentho-pelagic compartment around that species; hairtail schools by day over muddy ground and disperses at night. Diet: medium pelagics (46%), small pelagics (23%), small demersals (17%), mesopelagics, cephalopods and benthos (4% each); the paper flags its self-predation as a zero-order cycle. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 4.08 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 38,
+    "y": 79.9
+   },
+   "metrics": {
+    "biomass": 2.6
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Trichiurus_lepturus"
+   }
+  },
+  {
+   "id": "mesopelagics",
+   "displayName": "Mesopelagics",
+   "kind": "functional-group",
+   "trophicLevel": 4.12,
+   "functionalRole": "intermediate-consumer",
+   "description": "Small midwater schooling fishes of the dim shelf-slope layer. Functional group pooling the source's mesopelagic compartment - myctophid lanternfish (Benthosema pterotum), bigeye scad (Atule mate) and barracuda (Sphyraena jello) per the diet sources the model drew on (Tesfamichael 2012, Garces et al. 2003, Mohamed et al. 2005); treated as one group because local biomass came from a single trawl-survey pool. Feeds mostly on zooplankton (35%), medium and small pelagics (17.5% and 11%), small demersals (14%), benthos (9%) and seaweeds (9.5%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 3.33 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 18,
+    "y": 63.1
+   },
+   "metrics": {
+    "biomass": 0.36
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthosema_pterotum"
+   }
+  },
+  {
+   "id": "medium-pelagics",
+   "displayName": "Medium pelagics",
+   "kind": "functional-group",
+   "trophicLevel": 3.45,
+   "functionalRole": "intermediate-consumer",
+   "description": "Sardinellas, anchovies and lizardfish of the open shelf water column. Functional group pooling the source's medium-pelagic compartment: Sardinella spp. and Encrasicholina punctifer (diet data after Salarpour et al. 2008a,b, Persian Gulf) plus the largescale grinner Saurida tumbil measured in this study - pooled because trawl surveys lump them into one acoustic/trawl biomass pool. A planktivore-omnivore taking zooplankton (27.5%), phytoplankton (25%), crustaceans (24%) and detritus (18%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 3.64 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 10,
+    "y": 50.8
+   },
+   "metrics": {
+    "biomass": 2.67
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sardinella"
+   }
+  },
+  {
+   "id": "small-pelagics",
+   "displayName": "Small pelagics",
+   "kind": "functional-group",
+   "trophicLevel": 3.11,
+   "functionalRole": "intermediate-consumer",
+   "description": "Tiny schooling clupeoids and like-sized plankton feeders. Functional group matching the source's small-pelagic compartment (zooplankton 100% of diet in the model); Table 2 itemises no diet-study taxa for this group and the source does not name its species, so none are asserted here. Eaten by bentho-pelagics (23%), sharks (10%), cephalopods (21%) and mesopelagics (11%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 3.18 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 30,
+    "y": 44.6
+   },
+   "metrics": {
+    "biomass": 1.66
+   }
+  },
+  {
+   "id": "medium-demersals",
+   "displayName": "Medium demersals",
+   "kind": "functional-group",
+   "trophicLevel": 5.59,
+   "functionalRole": "top-consumer",
+   "description": "Grunters, threadfin breams and tonguesoles of the trawled bottom. Functional group pooling the source's medium-demersal compartment: javelin grunter (Pomadasys kaakan), striped piggy (P. stridens) and Japanese threadfin bream (Nemipterus japonicus) measured in this study, plus tonguesole Cynoglossus arel and ponyfish Photopectoralis bindus (diet data after Mohamed et al. 2005, Arabian Sea). The single most piscivorous group in the model: small demersal fishes (56%), bentho-pelagics (12%), crustaceans (10.6%) and cephalopods (5%); the paper flags its cannibalism as a zero-order cycle. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 2.86 is the paper's most extreme self-contradiction - a diet that is two-thirds fish cannot sit at 2.86 - so the value shown is recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 28,
+    "y": 90.0
+   },
+   "metrics": {
+    "biomass": 2.99
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Pomadasys_kaakan"
+   }
+  },
+  {
+   "id": "small-demersals",
+   "displayName": "Small demersals",
+   "kind": "functional-group",
+   "trophicLevel": 4.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Gobies, flatheads, goatfish and young stages of bottom fishes. Functional group pooling the source's small-demersal compartment: arid goby (Cryptocentroides arabicus), flathead Grammoplites suppositus, yellowstripe goatfish (Upeneus sulphureus) and pharaoh cuttlefish (Sepia pharaonis) as diet-source taxa (Red Sea, Arabian Sea and Indian studies per Table 2) - pooled at the source's survey resolution. The wasp-waist forage base of this web: 77% of shark diets, 56% of medium-demersal and 24% of ray diets, while itself eating detritus (25.5%), benthos (25.5%), penaeid shrimps (15%) and crustaceans (12%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 2.90 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 52,
+    "y": 70.0
+   },
+   "metrics": {
+    "biomass": 3.91
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Upeneus_sulphureus"
+   }
+  },
+  {
+   "id": "cephalopods",
+   "displayName": "Cephalopods",
+   "kind": "functional-group",
+   "trophicLevel": 5.13,
+   "functionalRole": "top-consumer",
+   "description": "Squid and octopus of the shelf edge. Functional group pooling the source's cephalopod compartment: Indian squid (Uroteuthis duvaucelii, Arabian Sea diet data after Mohamed et al. 2005) and Octopus sp. (after Opitz 1996, Caribbean) - pooled because local trawl surveys record cephalopods to family only. Feeds on small demersals (21.6%), small pelagics (21.3%), crustaceans (14%), medium demersals (6.3%), benthos (5.6%) and detritus (8.3%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 3.35 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 70,
+    "y": 81.6
+   },
+   "metrics": {
+    "biomass": 1.19
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Uroteuthis_duvaucelii"
+   }
+  },
+  {
+   "id": "penaeid-shrimps",
+   "displayName": "Penaeid shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 4.94,
+   "functionalRole": "intermediate-consumer",
+   "description": "Penaeid prawns - the trawl fishery's headline catch with the sea's highest ecotrophic efficiency story. Functional group pooling the source's penaeid-shrimp compartment (family Penaeidae, diet data after Hadayet Ullah et al. 2012, Bay of Bengal), measured pooled because sorting to species at survey scale was not done. Eats crustaceans (65%), detritus (20%) and benthos (10%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 3.19 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 70,
+    "y": 78.1
+   },
+   "metrics": {
+    "biomass": 0.68
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   }
+  },
+  {
+   "id": "crustaceans",
+   "displayName": "Crustaceans",
+   "kind": "functional-group",
+   "trophicLevel": 4.89,
+   "functionalRole": "intermediate-consumer",
+   "description": "Swimming crabs and other large benthic crustaceans of the shelf. Functional group pooling the source's crustacean compartment around portunid crabs (diet data after Mohamed et al. 2005, Arabian Sea); measured pooled in the trawl surveys. Feeds on benthos (55%), detritus (11.8%) and small demersal fishes (1%); the paper flags its cannibalism as a zero-order cycle. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 2.83 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 90,
+    "y": 77.2
+   },
+   "metrics": {
+    "biomass": 2.2
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Crab"
+   }
+  },
+  {
+   "id": "benthos",
+   "displayName": "Benthos",
+   "kind": "functional-group",
+   "trophicLevel": 3.91,
+   "functionalRole": "intermediate-consumer",
+   "description": "The seafloor's worms, molluscs and echinoderms. Functional group pooling the source's benthos compartment (polychaete worms after Guénette 2013, Bay of Bengal; other molluscs after Tesfamichael 2012, Red Sea; echinoderms after Attaran-Fariman & Panahloo 2015, Oman Sea) - pooled because the surveys sorted the benthos only to broad taxa. Detritus-dominated (26.6%) with zooplankton (6.7%), phytoplankton (4.7%) and a large within-pool flow (47.7%, omitted here as a self-loop) that the paper itself flags as cannibalism. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 2.64 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 80,
+    "y": 59.3
+   },
+   "metrics": {
+    "biomass": 2.27
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+   }
+  },
+  {
+   "id": "zooplankton",
+   "displayName": "Zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.11,
+   "functionalRole": "primary-consumer",
+   "description": "Copepods and other drifting grazers of the upwelled water column. Functional group pooling the source's single zooplankton compartment (biomass and production after Ebrahimi et al. 2014); the source did not resolve taxa, so none are named. Eats phytoplankton (90%); the printed 10% within-pool link is omitted here as a self-loop. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 2.33 is not derivable from the paper's own diet matrix (its printed diet of 90% phytoplankton + 10% self gives 2.11); value recomputed by the Ecopath recursion (web notes).",
+   "layout": {
+    "x": 56,
+    "y": 26.3
+   },
+   "metrics": {
+    "biomass": 34.4
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   }
+  },
+  {
+   "id": "seaweeds",
+   "displayName": "Seaweeds",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Macroalgae of the shallow hard substrate. Functional group matching the source's single seaweed compartment (biomass after Valinassab et al. 2016; production after Nurhakim 2003); grazed by mesopelagics (9.5%), medium and small demersals and benthos. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2.",
+   "layout": {
+    "x": 12,
+    "y": 6.0
+   },
+   "metrics": {
+    "biomass": 0.24
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Seaweed"
+   }
+  },
+  {
+   "id": "phytoplankton",
+   "displayName": "Phytoplankton",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Microscopic algae of the monsoon-upwelled northern Oman Sea - the 110 t/km2 bloom that fuels the whole shelf. Functional group matching the source's single phytoplankton compartment (biomass and production after Ebrahimi et al. 2014). Eaten directly by zooplankton (90%), medium pelagics (25%), benthos, small demersals and penaeid shrimps; the source notes only 38% of its production is grazed, the rest sinking to detritus. Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2.",
+   "layout": {
+    "x": 44,
+    "y": 6.0
+   },
+   "metrics": {
+    "biomass": 110.29
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Dead organic matter - the recycled fuel of this detritivorous web, from phytoplankton sink-out to trawl discards. Functional group matching the source's single detritus compartment (biomass after Ebrahimi et al. 2014). Eaten by small demersals (25.5%), benthos (26.6%), penaeid shrimps (20%), medium pelagics (18%), crustaceans (11.8%), cephalopods (8.3%) and rays (7%). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2.",
+   "layout": {
+    "x": 82,
+    "y": 6.0
+   },
+   "metrics": {
+    "biomass": 2.511
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "bentho-pelagics",
+   "predator": "sharks",
+   "weight": 0.01
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "sharks",
+   "weight": 0.1
+  },
+  {
+   "prey": "medium-demersals",
+   "predator": "sharks",
+   "weight": 0.03
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "sharks",
+   "weight": 0.77
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "sharks",
+   "weight": 0.04
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "sharks",
+   "weight": 0.05
+  },
+  {
+   "prey": "medium-demersals",
+   "predator": "rays",
+   "weight": 0.03
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "rays",
+   "weight": 0.24
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "rays",
+   "weight": 0.12
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "rays",
+   "weight": 0.4
+  },
+  {
+   "prey": "benthos",
+   "predator": "rays",
+   "weight": 0.14
+  },
+  {
+   "prey": "detritus",
+   "predator": "rays",
+   "weight": 0.07
+  },
+  {
+   "prey": "mesopelagics",
+   "predator": "bentho-pelagics",
+   "weight": 0.46
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "bentho-pelagics",
+   "weight": 0.23
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "bentho-pelagics",
+   "weight": 0.04
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "bentho-pelagics",
+   "weight": 0.17
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "bentho-pelagics",
+   "weight": 0.04
+  },
+  {
+   "prey": "benthos",
+   "predator": "bentho-pelagics",
+   "weight": 0.04
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "mesopelagics",
+   "weight": 0.11
+  },
+  {
+   "prey": "medium-demersals",
+   "predator": "mesopelagics",
+   "weight": 0.01
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "mesopelagics",
+   "weight": 0.14
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "mesopelagics",
+   "weight": 0.03
+  },
+  {
+   "prey": "benthos",
+   "predator": "mesopelagics",
+   "weight": 0.09
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "mesopelagics",
+   "weight": 0.35
+  },
+  {
+   "prey": "seaweeds",
+   "predator": "mesopelagics",
+   "weight": 0.095
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "medium-pelagics",
+   "weight": 0.05
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "medium-pelagics",
+   "weight": 0.24
+  },
+  {
+   "prey": "benthos",
+   "predator": "medium-pelagics",
+   "weight": 0.005
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "medium-pelagics",
+   "weight": 0.275
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "medium-pelagics",
+   "weight": 0.25
+  },
+  {
+   "prey": "detritus",
+   "predator": "medium-pelagics",
+   "weight": 0.18
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "small-pelagics",
+   "weight": 1.0
+  },
+  {
+   "prey": "bentho-pelagics",
+   "predator": "medium-demersals",
+   "weight": 0.12
+  },
+  {
+   "prey": "mesopelagics",
+   "predator": "medium-demersals",
+   "weight": 0.036
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "medium-demersals",
+   "weight": 0.016
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "medium-demersals",
+   "weight": 0.003
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "medium-demersals",
+   "weight": 0.56
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "medium-demersals",
+   "weight": 0.05
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "medium-demersals",
+   "weight": 0.01
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "medium-demersals",
+   "weight": 0.106
+  },
+  {
+   "prey": "benthos",
+   "predator": "medium-demersals",
+   "weight": 0.046
+  },
+  {
+   "prey": "seaweeds",
+   "predator": "medium-demersals",
+   "weight": 0.0066
+  },
+  {
+   "prey": "detritus",
+   "predator": "medium-demersals",
+   "weight": 0.003
+  },
+  {
+   "prey": "bentho-pelagics",
+   "predator": "small-demersals",
+   "weight": 0.02
+  },
+  {
+   "prey": "mesopelagics",
+   "predator": "small-demersals",
+   "weight": 0.013
+  },
+  {
+   "prey": "medium-demersals",
+   "predator": "small-demersals",
+   "weight": 0.022
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "small-demersals",
+   "weight": 0.025
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "small-demersals",
+   "weight": 0.148
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "small-demersals",
+   "weight": 0.123
+  },
+  {
+   "prey": "benthos",
+   "predator": "small-demersals",
+   "weight": 0.146
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "small-demersals",
+   "weight": 0.05
+  },
+  {
+   "prey": "seaweeds",
+   "predator": "small-demersals",
+   "weight": 0.003
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "small-demersals",
+   "weight": 0.015
+  },
+  {
+   "prey": "detritus",
+   "predator": "small-demersals",
+   "weight": 0.255
+  },
+  {
+   "prey": "sharks",
+   "predator": "cephalopods",
+   "weight": 0.0006
+  },
+  {
+   "prey": "rays",
+   "predator": "cephalopods",
+   "weight": 0.003
+  },
+  {
+   "prey": "bentho-pelagics",
+   "predator": "cephalopods",
+   "weight": 0.03
+  },
+  {
+   "prey": "mesopelagics",
+   "predator": "cephalopods",
+   "weight": 0.04
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "cephalopods",
+   "weight": 0.213
+  },
+  {
+   "prey": "medium-demersals",
+   "predator": "cephalopods",
+   "weight": 0.063
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "cephalopods",
+   "weight": 0.216
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "cephalopods",
+   "weight": 0.1
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "cephalopods",
+   "weight": 0.14
+  },
+  {
+   "prey": "benthos",
+   "predator": "cephalopods",
+   "weight": 0.056
+  },
+  {
+   "prey": "detritus",
+   "predator": "cephalopods",
+   "weight": 0.083
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "penaeid-shrimps",
+   "weight": 0.02
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "penaeid-shrimps",
+   "weight": 0.01
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "penaeid-shrimps",
+   "weight": 0.65
+  },
+  {
+   "prey": "benthos",
+   "predator": "penaeid-shrimps",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "penaeid-shrimps",
+   "weight": 0.01
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "penaeid-shrimps",
+   "weight": 0.01
+  },
+  {
+   "prey": "detritus",
+   "predator": "penaeid-shrimps",
+   "weight": 0.2
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "crustaceans",
+   "weight": 0.01
+  },
+  {
+   "prey": "benthos",
+   "predator": "crustaceans",
+   "weight": 0.55
+  },
+  {
+   "prey": "detritus",
+   "predator": "crustaceans",
+   "weight": 0.118
+  },
+  {
+   "prey": "medium-pelagics",
+   "predator": "benthos",
+   "weight": 0.017
+  },
+  {
+   "prey": "small-demersals",
+   "predator": "benthos",
+   "weight": 0.045
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "benthos",
+   "weight": 0.022
+  },
+  {
+   "prey": "crustaceans",
+   "predator": "benthos",
+   "weight": 0.042
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthos",
+   "weight": 0.067
+  },
+  {
+   "prey": "seaweeds",
+   "predator": "benthos",
+   "weight": 0.017
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "benthos",
+   "weight": 0.047
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthos",
+   "weight": 0.266
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "zooplankton",
+   "weight": 0.9
+  }
+ ]
+}
