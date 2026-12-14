@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "id": "brouage-mudflat",
+    "name": "Brouage Mudflat",
+    "location": "Brouage Mudflat, Marennes-Oléron Bay, France",
+    "biome": "estuary",
+    "lat": 45.88,
+    "lng": -1.1,
+    "provenance": "empirical",
+    "tagline": "A microscopic biofilm grows 84% of this mudflat's food - and wintering shorebirds sit at the top",
+    "citations": [
+      "Leguerrier, D., Niquil, N., Boileau, N., Rzeznik, J., Sauriau, P.-G., Le Moine, O. & Bacher, C. (2003). Numerical analysis of the food web of an intertidal mudflat ecosystem on the Atlantic coast of France. Marine Ecology Progress Series 246: 17-37. https://doi.org/10.3354/meps246017",
+      "Compartments and biomasses = Table 1; constraints = Tables 2-4; inputs, exports and respiration = Table 5; internal flow solution = Table 6 of the open published PDF (https://www.int-res.com/articles/meps2003/246/m246p017.pdf). Edge weights are each consumption flow's share of the consumer's total modelled consumption, computed from the printed Table 6 flows in gC m-2 yr-1; flows to detritus (egestion and mortality), the two physical resuspension flows (microphytobenthos to phytoplankton, benthic detritus to suspended detritus) and the 24 internal flows that resolved to zero are omitted as non-trophic links, as is the suspended-detritus import (Input -> PDT = 0, the 25th zero flow). The a priori flow structure (72 internal From/To pairs, numbered 4-75) was cross-checked against the LIMBrouageMudflat model object in the CRAN LIM package and matches exactly."
+    ],
+    "sourceUrl": "https://doi.org/10.3354/meps246017",
+    "licenseNote": "Structure, biomasses and flows are the inverse-analysis (linear inverse model) solution of Leguerrier et al. (2003) for the Brouage mudflat, eastern Marennes-Oléron Bay (annual-average carbon flows normalized per m2 of intertidal flat). All 16 published compartments are used at source resolution - nothing pooled, split or renamed beyond display names. Edge weights are diet shares derived from the published carbon flows (each prey flow divided by the consumer's total modelled food intake); they are inverse-model estimates under sparse constraints, not stomach-content measurements. Of the 95 a priori flows, 25 resolved to zero - including every non-bacterial detritus-utilisation link - and those edges are not drawn. The paper itself flags the nekton, pelagic protozoa and bacterial compartments as most in need of additional data. Non-trophic flows (faeces and mortality to the two detritus compartments, physical resuspension, respiration, imports, exports and the oyster fishery) are kept as node metrics or noted in descriptions, not drawn as feeding links. Trophic levels are computed from the derived diet matrix with producers and detritus fixed at 1; the source prints none. Biomass metrics are gC m-2 (Table 1; values the source prints in parentheses were taken from other ecosystems); import, export and respiration metrics are gC m-2 yr-1 (Table 5), where 'import' for the two producers is the modelled net primary production. The map pin (45.88, -1.10) is the study site's gazetteer location. Reuse requires citing Leguerrier et al. (2003).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-13"
+  },
+  "nodes": [
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Shorebirds and common shelducks wintering on the flats - dunlins (Calidris alpina) and knots (C. canutus) alone are 68% of the birds feeding on the mudflat. They are the web's apex predators (trophic level 3.7, nothing eats them): their modelled diet is facultative suspension feeders (43%), deposit feeders (35%), benthic predators (14%), suspension feeders (5%) and nekton (3%). The paper's analysis found bird production is capped by macrofaunal production - the birds are hungry because the flats can only grow so many worms and crustaceans. Functional group pooling the source's terrestrial 'Birds' compartment (pbd), whose shorebird species are listed but not resolved individually. Export metric (1.3 gC m-2 yr-1) is bird production leaving the system; respiration is 1.3 (Table 5).",
+      "metrics": {
+        "export": 1.3,
+        "respiration": 1.3
+      },
+      "layout": {
+        "x": 58,
+        "y": 90
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shorebird"
+      }
+    },
+    {
+      "id": "benthic-predators",
+      "displayName": "Benthic predators",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous and carnivorous benthic macrofauna - crabs, shrimps and predatory worms hunting the sediment surface - the top of the benthic chain (trophic level 3.5). The model feeds them mostly on other macrofauna: facultative suspension feeders (44% of diet), deposit feeders (37%), benthic bacteria (13%), suspension feeders (5%) and cultivated oysters (1%); birds take 14.5% of their production. Their macrofaunal production reached the maximum the inverse analysis allowed. Functional group pooling the source's 'Predators' compartment (bpr) - macrofauna over 1 mm classified by feeding habit, not enumerated to species. Biomass 0.24 gC m-2; respiration 1.8 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.24,
+        "respiration": 1.8
+      },
+      "layout": {
+        "x": 30,
+        "y": 78
+      }
+    },
+    {
+      "id": "deposit-feeders",
+      "displayName": "Deposit feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.69,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic macrofauna over 1 mm that ingest sediment and digest what it holds - the worms and surface-grazing gastropods of the ridges-and-runnels sediment. They eat benthic bacteria (69% of diet) and microphytobenthos (31%), egesting the remainder to benthic detritus, and are eaten by benthic predators (37% of their losses) and birds (35%). Functional group pooling the source's 'Deposit feeders' compartment (bdp), classified by feeding habit rather than species. Biomass 0.68 gC m-2; respiration 5.5 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.68,
+        "respiration": 5.5
+      },
+      "layout": {
+        "x": 62,
+        "y": 58
+      }
+    },
+    {
+      "id": "cultivated-oysters",
+      "displayName": "Cultivated oysters",
+      "kind": "functional-group",
+      "trophicLevel": 2.55,
+      "functionalRole": "primary-consumer",
+      "description": "Oyster farms cover 18% of the study site, and this compartment carries the web's largest animal biomass (21.1 gC m-2 measured at the farms). The modelled oysters filter phytoplankton (51% of diet), pelagic bacteria (37%) and zooplankton (12%); the only wild predator on them is the benthic-predator guild (1% of its diet), while humans remove 3.3 gC m-2 yr-1 (the fishery export). Functional group pooling the source's 'Cultivated oysters' compartment (bco) - the bay's Pacific oyster stock, measured at the farms rather than outside them. Respiration 12.8 gC m-2 yr-1 (Table 5).",
+      "metrics": {
+        "biomass": 21.1,
+        "export": 3.3,
+        "respiration": 12.8
+      },
+      "layout": {
+        "x": 86,
+        "y": 57
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oyster"
+      }
+    },
+    {
+      "id": "facultative-suspension-feeders",
+      "displayName": "Facultative suspension feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.54,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic macrofauna over 1 mm that switch between filtering the water column and deposit feeding - the one macrofaunal guild feeding across both benthic and pelagic prey pools: benthic bacteria (40% of diet), phytoplankton (37%), pelagic bacteria (13%) and microphytobenthos (10%). Benthic predators take 44% of their production and birds 43%. Functional group pooling the source's 'Facultative suspension feeders' compartment (bfs), classified by feeding habit rather than species. Biomass 0.85 gC m-2; respiration 7.0 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.85,
+        "respiration": 7.0
+      },
+      "layout": {
+        "x": 40,
+        "y": 56
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.53,
+      "functionalRole": "primary-consumer",
+      "description": "The tiny animals living between sediment grains, 63 um to 1 mm. A small biomass (0.37 gC m-2) but, in the paper's words, a very active compartment: its modelled consumption of benthic bacteria (52.75 gC m-2 yr-1) plus microphytobenthos grazing (47.51) turns over faster than the macrofauna's, and it egests 53.53 gC m-2 yr-1 to benthic detritus. Nekton takes 14% of its production. Diet: benthic bacteria (53%) and microphytobenthos (47%). Functional group pooling the source's 'Meiofauna' compartment (bmi). Respiration 29.7 gC m-2 yr-1 (Table 5).",
+      "metrics": {
+        "biomass": 0.37,
+        "respiration": 29.7
+      },
+      "layout": {
+        "x": 14,
+        "y": 55
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
+      }
+    },
+    {
+      "id": "pelagic-protozoa",
+      "displayName": "Pelagic protozoa",
+      "kind": "functional-group",
+      "trophicLevel": 2.47,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic flagellates, dinoflagellates and ciliates (5-100 um) plus microzooplankton under 50 um - the microbial loop's grazers. They eat phytoplankton (53% of diet) and pelagic bacteria (47%) and are eaten in turn by zooplankton (31% of its diet). The paper's sensitivity analysis singled this compartment out as one of three most needing more data (its biomass was taken from another ecosystem). Functional group pooling the source's 'Pelagic protozoa' compartment (ppz). Biomass 0.11 gC m-2 (literature value in the source); respiration 31.4 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.11,
+        "respiration": 31.4
+      },
+      "layout": {
+        "x": 52,
+        "y": 44
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Protozoa"
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.45,
+      "functionalRole": "primary-consumer",
+      "description": "The water column's small crustaceans and larval stages - microplankton (50 um to 1 mm) and mesoplankton (1-5 mm). They graze phytoplankton (69% of diet) and pelagic protozoa (31%), and are eaten by nekton (5.37 gC m-2 yr-1) and - a link the source allowed and resolved - the cultivated oysters (3.63). Functional group pooling the source's 'Zooplankton' compartment (pzp). Biomass 0.16 gC m-2; respiration 18.0 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.16,
+        "respiration": 18.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 42
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      }
+    },
+    {
+      "id": "nekton",
+      "displayName": "Nekton",
+      "kind": "functional-group",
+      "trophicLevel": 2.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes, pelagic decapods and molluscs over 5 mm - the mobile predators and grazers of the water column and surface flats: sole, brown shrimp (Crangon crangon), whiting, sea bass, cuttlefish (Sepia officinalis), red mullet, squid (Alloteuthis) and thinlip mullet (Liza ramada) dominate local landings. The model makes them the web's biggest consumer (120.3 gC m-2 yr-1 of food): microphytobenthos grazed off the flats (67.5% of diet), phytoplankton (14%), meiofauna (14%) and zooplankton (4%). Notably, nekton did NOT feed on benthic macrofauna in the final solution - a link the a priori model allowed but the inverse analysis zeroed. Birds take a small share (3% of bird diet); the fishery exports 46 gC m-2 yr-1. Functional group pooling the source's 'Nekton' compartment (pnk), whose biomass was not determined. Respiration 45.9 gC m-2 yr-1 (Table 5).",
+      "metrics": {
+        "export": 46.0,
+        "respiration": 45.9
+      },
+      "layout": {
+        "x": 76,
+        "y": 38
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nekton"
+      }
+    },
+    {
+      "id": "benthic-bacteria",
+      "displayName": "Benthic bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Free and attached bacteria in the sediment - the single largest consumer of benthic detritus (170.43 gC m-2 yr-1, its entire diet) and the hub of the web's microbial pathway: meiofauna, deposit feeders, facultative suspension feeders and benthic predators all graze it. The paper highlights the system's high bacterial activity. Functional group pooling the source's 'Benthic bacteria' compartment (bbc), estimated by the source at half the microphytobenthic biomass. Biomass 1.94 gC m-2; respiration 79.0 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 1.94,
+        "respiration": 79.0
+      },
+      "layout": {
+        "x": 12,
+        "y": 26
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bacteria"
+      }
+    },
+    {
+      "id": "pelagic-bacteria",
+      "displayName": "Pelagic bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria of the turbid water column, fed almost entirely by suspended detritus (130.35 gC m-2 yr-1, the whole of their resolved diet) - the pelagic half of the microbial loop. Pelagic protozoa graze them (27.2), with smaller flows to the cultivated oysters (10.93) and facultative suspension feeders (2.28). The paper flags bacterial compartments among those most needing more data; their biomass here comes from another ecosystem. Functional group pooling the source's 'Pelagic bacteria' compartment (pbc). Biomass 0.10 gC m-2 (literature value in the source); respiration 53.7 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.1,
+        "respiration": 53.7
+      },
+      "layout": {
+        "x": 36,
+        "y": 25
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bacteria"
+      }
+    },
+    {
+      "id": "suspension-feeders",
+      "displayName": "Suspension feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Strictly suspension-feeding benthic macrofauna over 1 mm. The a priori model allowed them phytoplankton, pelagic bacteria, protozoa and zooplankton - and the inverse solution fed them phytoplankton alone (1.84 gC m-2 yr-1, 100% of diet); the paper notes suspension feeders ingested no protozoa, bacteria or zooplankton. They are eaten by benthic predators (5% of its diet) and birds (5%). Functional group pooling the source's 'Suspension feeders' compartment (bff), classified by feeding habit rather than species. Biomass 0.08 gC m-2; respiration 0.8 gC m-2 yr-1 (Tables 1 & 5).",
+      "metrics": {
+        "biomass": 0.08,
+        "respiration": 0.8
+      },
+      "layout": {
+        "x": 62,
+        "y": 27
+      }
+    },
+    {
+      "id": "suspended-detritus",
+      "displayName": "Suspended detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Particulate organic carbon drifting in the water column. Although the model allowed river and tidal import, the solution found none - 'there was no import of detritus' - so everything in this compartment is locally produced: faeces and mortality from phytoplankton, protozoa, zooplankton, nekton and birds. Only pelagic bacteria consume it; the model allowed other detritivory but resolved every such link to zero. Advection exports 17 gC m-2 yr-1. Functional group matching the source's 'Suspended detritus' compartment (pdt); the source determined no biomass for it.",
+      "metrics": {
+        "import": 0.0,
+        "export": 17.0
+      },
+      "layout": {
+        "x": 88,
+        "y": 9
+      }
+    },
+    {
+      "id": "benthic-detritus",
+      "displayName": "Benthic detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Particulate organic matter in the sediment - the web's waste-processing pool. It receives egestion and mortality from nearly every benthic compartment (microphytobenthos 101, meiofauna 54, bacteria 22, oysters 13, deposit feeders 6, facultative suspension feeders 8, suspension feeders 1, nekton 28, birds 0.5 gC m-2 yr-1) and is eaten exclusively by benthic bacteria: although the model allowed protozoa, zooplankton, macrofauna, nekton and meiofauna to use detritus, every one of those links resolved to zero. Burial exports 26 gC m-2 yr-1. Functional group matching the source's 'Benthic detritus' compartment (bdt); the source determined no biomass for it.",
+      "metrics": {
+        "export": 26.0
+      },
+      "layout": {
+        "x": 66,
+        "y": 7
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pelagic primary producers - microalgae of the turbid water column, where high turbidity shelves production to the thin surface layer. Per Table 1 this compartment also includes microphytobenthos resuspended off the flats. Its modelled net primary production is 75 gC m-2 yr-1 (16% of the system's total); it feeds protozoa (53% of their diet), zooplankton (69%), suspension feeders, facultative suspension feeders, oysters (51%) and nekton (14%), while 45 gC m-2 yr-1 of it dies into suspended detritus and 63 is exported. Functional group matching the source's 'Phytoplankton' compartment (pph). Biomass 2.54 gC m-2 (Table 1); import metric = net primary production, export 63 and respiration 3.6 gC m-2 yr-1 (Table 5).",
+      "metrics": {
+        "biomass": 2.54,
+        "import": 75.0,
+        "export": 63.0,
+        "respiration": 3.6
+      },
+      "layout": {
+        "x": 42,
+        "y": 9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The diatom biofilm coating the sediment surface - the mudflat's true engine, producing 391 gC m-2 yr-1, 84% of the system's 466 total primary production. At low tide it migrates up to the surface; 30-70% of the biofilm is resuspended at high tide (137 gC m-2 yr-1 passing into the water column, counted in the phytoplankton compartment), 101 dies into benthic detritus, and the rest is grazed - by meiofauna, deposit and facultative suspension feeders, suspension feeders, and above all nekton (81 gC m-2 yr-1, two-thirds of the nekton's diet). Functional group matching the source's 'Microphytobenthos' compartment (bph). Biomass 3.8 gC m-2 (Table 1; biofilm stock 137-319 gC m-2); import metric = net primary production and respiration 18.6 gC m-2 yr-1 (Table 5).",
+      "metrics": {
+        "biomass": 3.8,
+        "import": 391.0,
+        "respiration": 18.6
+      },
+      "layout": {
+        "x": 16,
+        "y": 8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Microphytobenthos"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "deposit-feeders",
+      "predator": "birds",
+      "weight": 0.352
+    },
+    {
+      "prey": "facultative-suspension-feeders",
+      "predator": "birds",
+      "weight": 0.428
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "birds",
+      "weight": 0.046
+    },
+    {
+      "prey": "benthic-predators",
+      "predator": "birds",
+      "weight": 0.145
+    },
+    {
+      "prey": "nekton",
+      "predator": "birds",
+      "weight": 0.029
+    },
+    {
+      "prey": "benthic-bacteria",
+      "predator": "benthic-predators",
+      "weight": 0.127
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "benthic-predators",
+      "weight": 0.369
+    },
+    {
+      "prey": "facultative-suspension-feeders",
+      "predator": "benthic-predators",
+      "weight": 0.444
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "benthic-predators",
+      "weight": 0.048
+    },
+    {
+      "prey": "cultivated-oysters",
+      "predator": "benthic-predators",
+      "weight": 0.012
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "nekton",
+      "weight": 0.675
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nekton",
+      "weight": 0.138
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "nekton",
+      "weight": 0.142
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nekton",
+      "weight": 0.045
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cultivated-oysters",
+      "weight": 0.506
+    },
+    {
+      "prey": "pelagic-bacteria",
+      "predator": "cultivated-oysters",
+      "weight": 0.371
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cultivated-oysters",
+      "weight": 0.123
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "meiofauna",
+      "weight": 0.474
+    },
+    {
+      "prey": "benthic-bacteria",
+      "predator": "meiofauna",
+      "weight": 0.526
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "deposit-feeders",
+      "weight": 0.307
+    },
+    {
+      "prey": "benthic-bacteria",
+      "predator": "deposit-feeders",
+      "weight": 0.693
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "facultative-suspension-feeders",
+      "weight": 0.096
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "facultative-suspension-feeders",
+      "weight": 0.367
+    },
+    {
+      "prey": "benthic-bacteria",
+      "predator": "facultative-suspension-feeders",
+      "weight": 0.403
+    },
+    {
+      "prey": "pelagic-bacteria",
+      "predator": "facultative-suspension-feeders",
+      "weight": 0.134
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pelagic-protozoa",
+      "weight": 0.534
+    },
+    {
+      "prey": "pelagic-bacteria",
+      "predator": "pelagic-protozoa",
+      "weight": 0.466
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.692
+    },
+    {
+      "prey": "pelagic-protozoa",
+      "predator": "zooplankton",
+      "weight": 0.308
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "suspension-feeders",
+      "weight": 1.0
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "benthic-bacteria",
+      "weight": 1.0
+    },
+    {
+      "prey": "suspended-detritus",
+      "predator": "pelagic-bacteria",
+      "weight": 1.0
+    }
+  ]
+}

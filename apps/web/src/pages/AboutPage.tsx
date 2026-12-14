@@ -225,6 +225,16 @@ const webSources = [
     href: 'https://doi.org/10.1038/scientificamerican1061-68',
     note: 'Swan 1961, Scientific American 205(4):68-78; field-observation web via Mangal network 1593, all 30 links qualitative; aeolian links reconciled against Swan\'s Himalayan Journal 46 account, "The Highest Life".',
   },
+  {
+    name: 'Brouage Mudflat',
+    href: 'https://doi.org/10.3354/meps246017',
+    note: 'Leguerrier et al. 2003, Marine Ecology Progress Series 246:17-37 (open PDF); inverse-analysis flow solution Tables 5-6, 16 compartments at source resolution; weights are diet shares derived from the published carbon flows.',
+  },
+  {
+    name: 'Qassinnguit Glacier Foreland',
+    href: 'https://doi.org/10.1002/ece3.70687',
+    note: 'Gravesen et al. 2024, Ecology and Evolution 14(12):e70687 (CC BY); DNA gut-content food web Figure 6 from three focal predators, 44 prey taxa pooled to 16 nodes along the source\'s own ring taxonomy, all edges qualitative.',
+  },
 ]
 
 function ArrowUpRightIcon() {
