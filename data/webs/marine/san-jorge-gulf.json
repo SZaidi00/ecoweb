@@ -1,0 +1,1111 @@
+{
+  "meta": {
+    "id": "san-jorge-gulf",
+    "name": "San Jorge Gulf",
+    "location": "San Jorge Gulf, Patagonia, Argentina",
+    "biome": "marine",
+    "lat": -45.9,
+    "lng": -65.5,
+    "provenance": "composite",
+    "tagline": "A trawl-fished Patagonian gulf where hake, red shrimp and squat lobsters hold a near-five-level web together",
+    "citations": [
+      "Funes, M., Saravia, L.A., Cordone, G., Iribarne, O.O. & Galván, D.E. (2022). Network analysis suggests changes in food web stability produced by bottom trawl fishery in Patagonia. Scientific Reports 12, 10876. https://doi.org/10.1038/s41598-022-14363-y (open access, CC BY 4.0) — first high-resolution food web of the San Jorge Gulf: 165 species/trophospecies, 1015 diet-weighted links, trophic levels in Supplementary Table S1.",
+      "Funes, M. et al. (2022). Source data of the San Jorge Gulf food web (no-fishery scenario, TSV edge list Data/TTSinPescaInteraccion.dat: prey, predator, diet weight; Supplementary Information with Table S1 trophic levels and Table S2). GitHub: https://github.com/EcoComplex/NetworkGolfoSanJorge — mirrored at Zenodo: https://doi.org/10.5281/zenodo.6627973 (v1.0.1)."
+    ],
+    "sourceUrl": "https://github.com/EcoComplex/NetworkGolfoSanJorge",
+    "licenseNote": "Source and license: San Jorge Gulf food web as published by Funes et al. (2022, Scientific Reports 12:10876, CC BY 4.0, https://doi.org/10.1038/s41598-022-14363-y); machine-readable edge list and Supplementary Information openly deposited at GitHub EcoComplex/NetworkGolfoSanJorge (https://github.com/EcoComplex/NetworkGolfoSanJorge) and Zenodo 10.5281/zenodo.6627973 (the repository states no separate data/code license; the article is CC BY 4.0). PROVENANCE: the web's links and diet weights were assembled by the authors from 137 published diet studies (stomach-content analyses and direct observations; neighbouring-area studies used only for prey also recorded in the gulf; expert estimates only where no data existed), then reviewed by San Jorge Gulf experts — i.e. curated from diet literature within a single published synthesis, hence the composite badge. Diets are prey wet-weight percentages (number or frequency of occurrence used when wet weight was unavailable). SCENARIO: this web is the published no-fishery scenario (165 nodes, 1015 links); the paper's fishery scenario adds FISHERY and DISCARD nodes (69 links) representing the bottom-trawl fleet and hake discards — human activity, not trophic nodes — and is excluded here. MATRIX VERIFICATION: all 156 source predator columns sum to 1.000 exactly and the file contains no duplicate (prey, predator) pairs (1015 unique links as reported). AGGREGATION (165 source nodes -> 22 nodes; every source node used exactly once; no invented splits; no functional-group mapping shipped by the source, so pools follow taxonomic affinity and trophic role as recorded in the source's own trophic levels): producers pooled to phytoplankton and macroalgae; non-living pools to detritus/POM/biofilm; small prey to zooplankton; sessile filter feeders to bivalves/barnacles/ascidians; grazing molluscs to gastropods; worms to polychaetes; small benthic crustaceans to amphipods/isopods; swimming decapods to shrimps (incl. the pelagic squat lobster Munida gregaria); crab-like decapods and stomatopods to crabs; echinoderms, and sponges/soft corals/bryozoans, pooled likewise; schooling planktivores to small pelagic fish; squid/octopus to cephalopods; 36 bottom fish to demersal fish (incl. hagfish Myxine spp); skates/rays to rays & skates; large elasmobranchs to sharks; pinnipeds, seabirds and toothed whales pooled by guild; Argentine hake and southern right whale kept as single species. POOLING RULE: pooled predator diets are the arithmetic mean of member predators' diet columns (the source publishes the network only, with no biomass/consumption data to weight by); pooled prey shares within a column are summed; weights rounded to 3 decimals; 3 pooled trace links below 0.0005 omitted. TROPHIC LEVELS: single-species nodes (Argentine hake, southern right whale) keep the source's Supplementary Table S1 non-fishing trophic levels; pooled nodes' trophic levels are curator-computed with the source's own formula (TL = 1 + diet-weighted mean prey TL, per Kones et al. 2009 as given in the source's Supplementary Methods) applied to the pooled web, with diets renormalized after within-pool drops. WITHIN-POOL LINKS: 74 links (5.4% of total diet weight) omitted as self-loops per house convention — including hake cannibalism (0.20 of hake diet), Carcinus maenas cannibalism (0.07), Illex argentinus cannibalism (0.05), and cross-member feeding such as arrow worms/krill/comb jelly/Themisto eating other zooplankton and predatory worms (Aphrodite, Glyceridae) eating other polychaetes; consequently several pooled diets sum below 1 (hake 0.80, zooplankton 0.59, polychaetes 0.80, cephalopods 0.94, demersal fish 0.96, all others 0.97-1.00). EDGES: all listed edges carry source-documented diet weights (0% qualitative). LAYOUT: deterministic 6-band trophic layout (basal y=4 to apex y=93), pelagic pathway to the left, benthic pathway to the right.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microalgae at the base of the pelagic food chain, turning sunlight into food for the whole gulf. Functional group pooling the source's three producer compartments 'phytoplankton', 'Diatomeas' (diatoms) and 'Cyanobacteria', because all three are primary producers assigned trophic level 1 by the source. Grazed by zooplankton (46% of zooplankton's diet), bivalves (30%), amphipods & isopods (40%) and small pelagic fish.",
+      "layout": {
+        "x": 20,
+        "y": 4
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Large seaweeds of the rocky shores and shallow subtidal. Functional group pooling the source's 'Macroalgae' and 'coralline red algae' compartments (both trophic level 1), the attached primary producers of the gulf. Cropped by gastropods (4% of their diet), crabs (1.5%) and demersal fish, and shelter for amphipods and isopods.",
+      "layout": {
+        "x": 85,
+        "y": 4
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Macroalgae"
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus, POM & biofilm",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter raining onto the seabed and coating surfaces as biofilm. Functional group pooling the source's three non-living basal compartments 'detritus', 'POM' (particulate organic matter) and 'biofilm', because all three are the same resource measured in different places. The single most-used food source in the gulf: major diet item for polychaetes (74%), bivalves (66%), gastropods (76%), echinoderms (75%), sessile invertebrates (80%), crabs (67%) and amphipods & isopods (35%).",
+      "layout": {
+        "x": 52,
+        "y": 4
+      },
+      "alsoKnownAs": [
+        "Detritus",
+        "POM",
+        "Particulate organic matter"
+      ]
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting and weakly swimming small animals — copepods, krill, ostracods, mysids, arrow worms, the amphipod Themisto gaudichaudii and the comb jelly Mnemiopsis leidyi — plus foraminifera, which the source assigns to the basal level. Functional group pooling nine source compartments (zooplankton, Copepoda, Ostracoda, Mysidacea, Euphausiacea, Chaetognatha, Themisto gaudichaudii, Mnemiopsis leidyi, Foraminifera); the source resolved these small prey separately but they share the same 'small drifting prey' role. The pool's in-web diet is phytoplankton (46%) and detritus (12%), summing to 0.59 because arrow worms, krill, the comb jelly and Themisto feed on other members of this same pool (dropped as self-loops).",
+      "layout": {
+        "x": 12,
+        "y": 20
+      },
+      "alsoKnownAs": [
+        "Euphausiacea",
+        "Krill",
+        "Copepoda"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves, barnacles & sea squirts",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Sessile filter feeders straining plankton and detritus from the water. Functional group pooling the source's bivalve compartments (unsorted 'Bivalve', the scallop Aequipecten tehuelchus, mussels Mytilus edulis, Aulacomya atra, Perumytilus purpuratus) with barnacles (Balanus spp) and sea squirts (Ascidiacea); the source measured these taxa separately, but all share the suspension-feeder role. Diet: detritus (66%), phytoplankton (30%), zooplankton (4%).",
+      "layout": {
+        "x": 32,
+        "y": 20
+      },
+      "alsoKnownAs": [
+        "Mytilus edulis",
+        "Aequipecten tehuelchus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bivalvia"
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes & other worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Segmented worms, spoon worms and roundworms — the soft-bodied processing layer of the seabed. Functional group pooling the source's 'Polychaeta', 'Nereididae', 'Eunicidae', the predatory polychaete 'Glyceridae', 'Echiurids', 'Nematoda' and 'Aphrodite' (a sea mouse); all worm-like benthos measured separately in the source but sharing the same role. Diet: detritus (74%) and amphipods & isopods (6%); sums to 0.80 because Aphrodite and Glyceridae prey on other members of this pool (dropped as self-loops).",
+      "layout": {
+        "x": 50,
+        "y": 20
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Snails, chitons & sea slugs",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Grazing sea snails, chitons and one large predatory sea slug. Functional group pooling the source's 'Gasteropods', 'Trophon geversianus', 'Nacella magellanica', 'Tegula patagonica', 'Fissurella spp', 'chiton', 'Odontocymbiola magellanica', 'Buccinanops globulosus' and the predatory Pleurobranchaea maculata; mostly algal grazers and detritivores with similar predators. Diet: detritus (76%), macroalgae (4%) and small animal prey (bivalves, polychaetes, other snails).",
+      "layout": {
+        "x": 64,
+        "y": 20
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gastropoda"
+      }
+    },
+    {
+      "id": "sessile-invertebrates",
+      "displayName": "Sponges, soft corals & bryozoans",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Sessile colonial animals of the seabed. Functional group pooling the source's 'Cnidaria', 'Renilla sp' (a sea pen), 'Hydrozoa', 'Porifera' and 'Bryozoa'; the source measured these separately, but all are passive suspension feeders glued to the bottom. Diet: detritus (80%) and zooplankton (20%). Few animals eat them.",
+      "layout": {
+        "x": 91,
+        "y": 20
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sponge"
+      }
+    },
+    {
+      "id": "amphipods-isopods",
+      "displayName": "Amphipods & isopods",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Small scud-like and pill-bug-like crustaceans scraping the seabed and drifting in the water column. Functional group pooling the source's 'Amphipoda' and 'isopods' compartments, which the source already measured as trophospecies because species-level diets were unavailable. The web's single most important prey group — eaten by 12 of the web's pools, including demersal fish (26% of their diet), small pelagic fish (23%) and cephalopods (24%). Diet: phytoplankton (40%), detritus (35%), zooplankton (25%).",
+      "layout": {
+        "x": 10,
+        "y": 34
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Amphipoda"
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.26,
+      "functionalRole": "primary-consumer",
+      "description": "Sea urchins, brittle stars, sea stars and sea cucumbers. Functional group pooling the source's 'echinoids', the sea urchins 'Arbacia dufresnii' and 'Pseudoechinus magellanicus', 'ophiuroids', 'Holothurians' and 'Asteroidea'; mostly slow grazers and detritivores (the sea stars are predators), measured separately in the source but sharing the same predators. Diet: detritus (75%) and bivalves (25%).",
+      "layout": {
+        "x": 78,
+        "y": 22
+      },
+      "alsoKnownAs": [
+        "Arbacia dufresnii",
+        "Sea urchins"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Echinoderm"
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Shrimps & squat lobsters",
+      "kind": "functional-group",
+      "trophicLevel": 2.59,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small swimming decapods — including the Argentine red shrimp, the gulf's other fishery giant. Functional group pooling the source's 'Pleoticus muelleri' (Argentine red shrimp), 'Artemesia longinaris', 'Austropandalus grayi', the pelagic squat lobster 'Munida gregaria' and the snapping shrimp 'Betaeus truncatus'; the source resolved each species separately (they are among the web's most-connected nodes), but they share the small-omnivore role. Diet: detritus (41%), zooplankton (16%), amphipods & isopods (11%).",
+      "layout": {
+        "x": 42,
+        "y": 36
+      },
+      "alsoKnownAs": [
+        "Pleoticus muelleri",
+        "Argentine red shrimp",
+        "Munida gregaria"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Munida_gregaria"
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs & mantis shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "Walking crustaceans of the seabed, from tiny mud crabs to the southern king crab. Functional group pooling 17 source compartments of crab-like decapods and stomatopods: 'Decapoda', 'Libinia spinosa', 'Libidoclaea granaria', 'Majidae', 'Ovalipes trimaculatus', 'Eurypodius latreillii', 'Leurocyclus tuberculosus', 'Peltarion spinosulum', 'Rochinia gracilipes', 'Peisos petrunkevitchi', 'Cyrtograpsus spp', the invasive green crab 'Carcinus maenas', the southern king crab 'Lithodes santolla', the hermit crab 'Pagurus comptus', the mantis shrimps 'Heterosquilla polydactyla' and 'Pterygosquilla armata armata', and 'Leucippa pentagona'; the source resolved these to species or genus, but they share the benthic-omnivore role. Diet: detritus (67%) plus bivalves, polychaetes, shrimps (8%) and other small animals.",
+      "layout": {
+        "x": 68,
+        "y": 34
+      },
+      "alsoKnownAs": [
+        "Carcinus maenas",
+        "Lithodes santolla",
+        "Southern king crab"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carcinus_maenas"
+      }
+    },
+    {
+      "id": "small-pelagic-fish",
+      "displayName": "Small pelagic schooling fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small open-water schooling fish that shuttle energy from plankton to bigger predators. Functional group pooling the source's 'Engraulis anchoita' (Argentine anchovy), 'Sprattus fuegensis' (southern sprat), 'Trachurus lathami' (rough scad), 'Odontesthes spp' (silversides), 'Ramnogaster arcuata', 'Gymnoscopelus nicholsi' (a lanternfish) and 'Scomber colias' (chub mackerel); all planktivorous schooling species measured separately by the source. Diet: zooplankton (61%), amphipods & isopods (23%), crabs (12%).",
+      "layout": {
+        "x": 16,
+        "y": 58
+      },
+      "alsoKnownAs": [
+        "Engraulis anchoita",
+        "Argentine anchovy",
+        "Sprattus fuegensis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Argentine_anchovy"
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Squid & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Soft-bodied hunters — squids, octopuses and cuttlefish. Functional group pooling the source's 'Illex argentinus' (Argentine shortfin squid), 'Doryteuthis gahi', 'Doryteuthis sanpaulensis', 'Eledone massyae', 'Semirossia tenera', 'Enteroctopus megalocyathus', 'Octopus tehuelchus' and 'Robsonella fontaniana'; species-level resolution in the source, pooled here because they share the mobile-invertebrate-predator role. Diet: amphipods & isopods (24%), crabs (22%), shrimps (16%), zooplankton (15%).",
+      "layout": {
+        "x": 40,
+        "y": 58
+      },
+      "alsoKnownAs": [
+        "Illex argentinus",
+        "Doryteuthis gahi"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal & bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom and near-bottom fish — croakers, flatfish, rockfish, eelpouts and their kin, plus the scavenging hagfish Myxine spp. Functional group pooling 36 source compartments: Pseudopercis semifasciata, Percophis brasiliensis, Cynoscion guatucupa, Paralichthys spp, Genypterus blacodes and G. brasiliensis, Macruronus magellanicus, Seriolella porosa and S. punctata, Acanthistius patachonicus, Sebastes oculatus, Polyprion americanus, Salilota australis, Stromateus brasiliensis, Parona signata, Dules auriga, Xystreuris rasile, Pinguipes brasilianus, Mullus argentinae, Urophycis brasiliensis, Nemadactylus bergi, Cheilodactylus bergi, Eleginops maclovinus, Patagonotothen spp, Raneya spp, Bassanago albescens, Congiopodus peruvianus, Triathalassothia argentina, Helcogrammoides cunninghami, Bovichthys argentinus, Cottoperca gobio, Agonopsis chiloensis, Austrolycus laticinctus, Iluocoetes sp, Ribeiroclinus eigenmanni and Myxine spp. The source resolved these species separately (many are named in the paper's degree table); pooled here because they share the demersal-predator role and the same predators. Diet: amphipods & isopods (26%), crabs (15%), zooplankton (12%), polychaetes (8%), shrimps (8%).",
+      "layout": {
+        "x": 62,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Demersal_fish"
+      }
+    },
+    {
+      "id": "hake",
+      "displayName": "Argentine hake",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Merluccius hubbsi — the gulf's flagship fishery target and a mid-web piscivore eaten by everything from sea lions to orca. A single-species node exactly as resolved in the source (species-level diet data), keeping the source's published trophic level 3.6. Eats mainly shrimps (29% of diet), zooplankton (22%), crabs (9%) and squid (9%); its in-web diet sums to 0.80 because the source documents 20% hake cannibalism, dropped as a self-loop. Preyed on by pinnipeds (15% of their diet), dolphins (14%), sharks (10%) and seabirds (3%).",
+      "layout": {
+        "x": 28,
+        "y": 76
+      },
+      "alsoKnownAs": [
+        "Merluccius hubbsi"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Argentine_hake"
+      }
+    },
+    {
+      "id": "rays-skates",
+      "displayName": "Rays & skates",
+      "kind": "functional-group",
+      "trophicLevel": 3.69,
+      "functionalRole": "top-consumer",
+      "description": "Bottom-dwelling elasmobranchs with flattened bodies and grinding diets. Functional group pooling ten source compartments: Zearaja chilensis, Dipturus chilensis, Atlantoraja castelnaui, A. cyclophora, Psammobatis spp, Bathyraja spp, Sympterygia spp, Discopyge tschudii, Myliobatis goodei and Raja flavirostris; the source resolved each species separately, but they share the benthic-mesopredator role. Diet: demersal fish (24%), crabs (21%), shrimps (17%), polychaetes (13%).",
+      "layout": {
+        "x": 56,
+        "y": 76
+      },
+      "alsoKnownAs": [
+        "Bathyraja spp",
+        "Zearaja chilensis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Batoidea"
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.87,
+      "functionalRole": "top-consumer",
+      "description": "The gulf's breeding seabird colonies — penguins, cormorants, gulls, terns and albatrosses. Functional group pooling the source's Spheniscus magellanicus (Magellanic penguin), Phalacrocorax magellanicus, P. atriceps and P. olivaceus (cormorants), Larus dominicanus (kelp gull), Larus atlanticus, Sterna hirundinacea (South American tern), Thalasseus maximus (royal tern), Macronectes giganteus (southern giant petrel), Thalassarche melanophris (black-browed albatross), Procellaria aequinoctialis (white-chinned petrel) and Tachyeres leucocephalus (Chubut steamer duck); species-level nodes in the source, pooled because they share the aerial/marine-scavenger role. Diet: small pelagic fish (34%), demersal fish (15%), crabs (14%), squid (10%).",
+      "layout": {
+        "x": 82,
+        "y": 78
+      },
+      "alsoKnownAs": [
+        "Spheniscus magellanicus",
+        "Magellanic penguin"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Magellanic_penguin"
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks & relatives",
+      "kind": "functional-group",
+      "trophicLevel": 4.04,
+      "functionalRole": "top-consumer",
+      "description": "The gulf's large predatory fishes — dogfish, soupfin, school shark and the angel shark. Functional group pooling the source's Squalus acanthias, Mustelus schmitti, Schroederichthys bivius, Galeorhinus galeus, Notorynchus cepedianus, Callorhinchus callorynchus (an elephantfish) and Squatina guggenheim (angel shark); resolved by species in the source, pooled because they share the large-elasmobranch-predator role. Diet: demersal fish (28%), squid (18%), hake (10%), crabs (9%).",
+      "layout": {
+        "x": 42,
+        "y": 93
+      },
+      "alsoKnownAs": [
+        "Squalus acanthias",
+        "Galeorhinus galeus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shark"
+      }
+    },
+    {
+      "id": "dolphins",
+      "displayName": "Dolphins & orca",
+      "kind": "functional-group",
+      "trophicLevel": 4.33,
+      "functionalRole": "top-consumer",
+      "description": "The gulf's toothed whales — from the tiny Commerson's dolphin to the apex orca. Functional group pooling the source's Orcinus orca, Cephalorhynchus commersonii (Commerson's dolphin), Lagenorhynchus obscurus (dusky dolphin), Lagenorhynchus australis (Peale's dolphin) and Globicephala melas edwardii (long-finned pilot whale); species-level nodes in the source, pooled because they share the toothed-whale-predator role. Diet: squid (31%), hake (14%), small pelagic fish (12%), demersal fish (8%), other dolphins (7%) and sea lions (9%) — orca take South American sea lions and even a southern right whale.",
+      "layout": {
+        "x": 64,
+        "y": 93
+      },
+      "alsoKnownAs": [
+        "Orcinus orca",
+        "Cephalorhynchus commersonii",
+        "Commerson's dolphin"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Killer_whale"
+      }
+    },
+    {
+      "id": "pinnipeds",
+      "displayName": "Sea lions & seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.35,
+      "functionalRole": "top-consumer",
+      "description": "The gulf's breeding pinnipeds. Functional group pooling the source's Otaria flavescens (South American sea lion), Arctocephalus australis (South American fur seal) and Mirounga leonina (southern elephant seal); the three resident species, resolved separately in the source. Diet: demersal fish (40%), squid (26%), hake (15%) and small pelagic fish (17%); the elephant seal is in turn eaten by the broadnose sevengill shark.",
+      "layout": {
+        "x": 84,
+        "y": 92
+      },
+      "alsoKnownAs": [
+        "Otaria flavescens",
+        "South American sea lion",
+        "Arctocephalus australis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/South_American_sea_lion"
+      }
+    },
+    {
+      "id": "right-whale",
+      "displayName": "Southern right whale",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Eubalaena australis — a seasonal giant of the gulf, skim-feeding on swarms of krill and squat lobsters. A single-species node exactly as resolved in the source, keeping the source's published trophic level 3.5. Diet: zooplankton (50%) and shrimps (50%) — the pelagic squat lobster Munida gregaria. Only the orca hunts it here.",
+      "layout": {
+        "x": 86,
+        "y": 58
+      },
+      "alsoKnownAs": [
+        "Eubalaena australis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Southern_right_whale"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amphipods-isopods",
+      "predator": "cephalopods",
+      "weight": 0.235
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "crabs",
+      "weight": 0.012
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "demersal-fish",
+      "weight": 0.264
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "gastropods",
+      "weight": 0.001
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "hake",
+      "weight": 0.03
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "polychaetes",
+      "weight": 0.057
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "rays-skates",
+      "weight": 0.063
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "seabirds",
+      "weight": 0.017
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "sharks",
+      "weight": 0.023
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "shrimp",
+      "weight": 0.114
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "small-pelagic-fish",
+      "weight": 0.233
+    },
+    {
+      "prey": "bivalves",
+      "predator": "cephalopods",
+      "weight": 0.028
+    },
+    {
+      "prey": "bivalves",
+      "predator": "crabs",
+      "weight": 0.068
+    },
+    {
+      "prey": "bivalves",
+      "predator": "demersal-fish",
+      "weight": 0.037
+    },
+    {
+      "prey": "bivalves",
+      "predator": "echinoderms",
+      "weight": 0.25
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gastropods",
+      "weight": 0.067
+    },
+    {
+      "prey": "bivalves",
+      "predator": "rays-skates",
+      "weight": 0.058
+    },
+    {
+      "prey": "bivalves",
+      "predator": "seabirds",
+      "weight": 0.082
+    },
+    {
+      "prey": "bivalves",
+      "predator": "sharks",
+      "weight": 0.066
+    },
+    {
+      "prey": "bivalves",
+      "predator": "shrimp",
+      "weight": 0.01
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "crabs",
+      "weight": 0.003
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "demersal-fish",
+      "weight": 0.053
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "dolphins",
+      "weight": 0.31
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "gastropods",
+      "weight": 0.001
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "hake",
+      "weight": 0.09
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pinnipeds",
+      "weight": 0.26
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "rays-skates",
+      "weight": 0.058
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seabirds",
+      "weight": 0.102
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks",
+      "weight": 0.179
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "shrimp",
+      "weight": 0.016
+    },
+    {
+      "prey": "crabs",
+      "predator": "cephalopods",
+      "weight": 0.216
+    },
+    {
+      "prey": "crabs",
+      "predator": "demersal-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "crabs",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "crabs",
+      "predator": "hake",
+      "weight": 0.09
+    },
+    {
+      "prey": "crabs",
+      "predator": "pinnipeds",
+      "weight": 0.003
+    },
+    {
+      "prey": "crabs",
+      "predator": "rays-skates",
+      "weight": 0.208
+    },
+    {
+      "prey": "crabs",
+      "predator": "seabirds",
+      "weight": 0.139
+    },
+    {
+      "prey": "crabs",
+      "predator": "sharks",
+      "weight": 0.089
+    },
+    {
+      "prey": "crabs",
+      "predator": "shrimp",
+      "weight": 0.04
+    },
+    {
+      "prey": "crabs",
+      "predator": "small-pelagic-fish",
+      "weight": 0.117
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.033
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "crabs",
+      "weight": 0.003
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "dolphins",
+      "weight": 0.076
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "hake",
+      "weight": 0.01
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "pinnipeds",
+      "weight": 0.397
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "rays-skates",
+      "weight": 0.244
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "seabirds",
+      "weight": 0.154
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks",
+      "weight": 0.279
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "small-pelagic-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods-isopods",
+      "weight": 0.35
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.657
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.665
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-fish",
+      "weight": 0.028
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.75
+    },
+    {
+      "prey": "detritus",
+      "predator": "gastropods",
+      "weight": 0.756
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes",
+      "weight": 0.743
+    },
+    {
+      "prey": "detritus",
+      "predator": "sessile-invertebrates",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.414
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.125
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crabs",
+      "weight": 0.012
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "demersal-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "sharks",
+      "weight": 0.036
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "shrimp",
+      "weight": 0.042
+    },
+    {
+      "prey": "gastropods",
+      "predator": "cephalopods",
+      "weight": 0.034
+    },
+    {
+      "prey": "gastropods",
+      "predator": "crabs",
+      "weight": 0.029
+    },
+    {
+      "prey": "gastropods",
+      "predator": "demersal-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "gastropods",
+      "predator": "rays-skates",
+      "weight": 0.013
+    },
+    {
+      "prey": "gastropods",
+      "predator": "seabirds",
+      "weight": 0.029
+    },
+    {
+      "prey": "gastropods",
+      "predator": "shrimp",
+      "weight": 0.018
+    },
+    {
+      "prey": "hake",
+      "predator": "cephalopods",
+      "weight": 0.007
+    },
+    {
+      "prey": "hake",
+      "predator": "demersal-fish",
+      "weight": 0.048
+    },
+    {
+      "prey": "hake",
+      "predator": "dolphins",
+      "weight": 0.142
+    },
+    {
+      "prey": "hake",
+      "predator": "pinnipeds",
+      "weight": 0.15
+    },
+    {
+      "prey": "hake",
+      "predator": "seabirds",
+      "weight": 0.027
+    },
+    {
+      "prey": "hake",
+      "predator": "sharks",
+      "weight": 0.099
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "crabs",
+      "weight": 0.015
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "gastropods",
+      "weight": 0.036
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "shrimp",
+      "weight": 0.004
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "amphipods-isopods",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crabs",
+      "weight": 0.017
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimp",
+      "weight": 0.074
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.463
+    },
+    {
+      "prey": "pinnipeds",
+      "predator": "dolphins",
+      "weight": 0.09
+    },
+    {
+      "prey": "pinnipeds",
+      "predator": "sharks",
+      "weight": 0.016
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "cephalopods",
+      "weight": 0.059
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "crabs",
+      "weight": 0.075
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "demersal-fish",
+      "weight": 0.083
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "gastropods",
+      "weight": 0.074
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "rays-skates",
+      "weight": 0.134
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "seabirds",
+      "weight": 0.048
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "sharks",
+      "weight": 0.033
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "shrimp",
+      "weight": 0.062
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "small-pelagic-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "rays-skates",
+      "predator": "dolphins",
+      "weight": 0.004
+    },
+    {
+      "prey": "rays-skates",
+      "predator": "sharks",
+      "weight": 0.009
+    },
+    {
+      "prey": "right-whale",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "cephalopods",
+      "weight": 0.006
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "dolphins",
+      "weight": 0.12
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "gastropods",
+      "weight": 0.009
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "rays-skates",
+      "weight": 0.001
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "shrimp",
+      "weight": 0.026
+    },
+    {
+      "prey": "sharks",
+      "predator": "dolphins",
+      "weight": 0.074
+    },
+    {
+      "prey": "sharks",
+      "predator": "rays-skates",
+      "weight": 0.011
+    },
+    {
+      "prey": "shrimp",
+      "predator": "cephalopods",
+      "weight": 0.161
+    },
+    {
+      "prey": "shrimp",
+      "predator": "crabs",
+      "weight": 0.081
+    },
+    {
+      "prey": "shrimp",
+      "predator": "demersal-fish",
+      "weight": 0.084
+    },
+    {
+      "prey": "shrimp",
+      "predator": "dolphins",
+      "weight": 0.034
+    },
+    {
+      "prey": "shrimp",
+      "predator": "hake",
+      "weight": 0.29
+    },
+    {
+      "prey": "shrimp",
+      "predator": "pinnipeds",
+      "weight": 0.017
+    },
+    {
+      "prey": "shrimp",
+      "predator": "rays-skates",
+      "weight": 0.169
+    },
+    {
+      "prey": "shrimp",
+      "predator": "right-whale",
+      "weight": 0.5
+    },
+    {
+      "prey": "shrimp",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimp",
+      "predator": "sharks",
+      "weight": 0.079
+    },
+    {
+      "prey": "shrimp",
+      "predator": "small-pelagic-fish",
+      "weight": 0.014
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "demersal-fish",
+      "weight": 0.066
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "dolphins",
+      "weight": 0.122
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "hake",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "pinnipeds",
+      "weight": 0.173
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "rays-skates",
+      "weight": 0.026
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.339
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "sharks",
+      "weight": 0.06
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "amphipods-isopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves",
+      "weight": 0.043
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.147
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crabs",
+      "weight": 0.004
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-fish",
+      "weight": 0.117
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hake",
+      "weight": 0.22
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rays-skates",
+      "weight": 0.002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "right-whale",
+      "weight": 0.5
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.013
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sessile-invertebrates",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimp",
+      "weight": 0.162
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.609
+    }
+  ]
+}

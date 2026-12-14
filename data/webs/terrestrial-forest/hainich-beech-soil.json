@@ -1,0 +1,983 @@
+{
+  "meta": {
+    "id": "hainich-beech-soil",
+    "name": "Hainich Beech Forest Soil",
+    "location": "Hainich-Dün Exploratory (plot HEW04), Thuringia, Germany",
+    "biome": "terrestrial-forest",
+    "lat": 51.37,
+    "lng": 10.53,
+    "provenance": "composite",
+    "tagline": "Armoured mites dodge every hunter but centipedes in this beech-forest soil run on root sugars",
+    "citations": [
+      "Digel, C., Curtsdotter, A., Riede, J., Klarner, B. & Brose, U. (2014). Unravelling the complex structure of forest soil food webs: higher omnivory and more trophic levels. Oikos 123(10): 1157–1172. https://doi.org/10.1111/oik.00865 (primary study; 48 forest soil webs assembled from local sampling, stable isotopes, fatty acids, molecular gut contents, feeding trials and literature).",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; plot HEW04 node and edge lists via https://networks.skewed.de/net/gateway_foodwebs).",
+      "Brose, U. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (GATEWAy trait and interaction-classification framework).",
+      "Wubet, T., Kottke, I., Grena, T., Weiss, M. & Oberwinkler, F. (2012). Differences in soil fungal communities between European beech (Fagus sylvatica L.) dominated forests are related to soil and understory vegetation. PLoS ONE 7(10): e46945. https://doi.org/10.1371/journal.pone.0046945 (open access; documents plot HEW04 as a managed European beech age-class stand in Hainich-Dün)."
+    ],
+    "sourceUrl": "https://networks.skewed.de/net/gateway_foodwebs",
+    "licenseNote": "Single-plot belowground food web (plot HEW04, Hainich-Dün Biodiversity Exploratory, a managed European beech Fagus sylvatica age-class stand per Wubet et al. 2012, doi:10.1371/journal.pone.0046945), built programmatically from the CC BY 4.0 GATEWAy v1.0 archive (Brose 2018, doi:10.25829/idiv.283-3-756; Netzschleuder mirror networks.skewed.de/net/gateway_foodwebs, files nodes.csv and edges.csv), whose 48 German belowground components carry citation 'Digel et al. (2014)' (doi:10.1111/oik.00865). GATEWAy stores directed consumer->resource rows; every row here is unweighted (binary presence/absence), so ALL 111 edges are qualitative: true and no diet shares were invented. Archive reconciliation: across all 48 German plots GATEWAy holds 89-168 taxa and 730-3,345 edges, matching the paper's 89-168 taxa and differing by +1 edge from the abstract's 729-3,344 range at both extremes (SEW02 = 730, AEW02 = 3,345, neither containing duplicate rows; 56 and 44 parallel duplicate rows for single linyphiid spiders occur in SEW03 and SEW18 respectively). Plot HEW04 has 116 taxa and 1,196 unique consumer->resource rows (1,014 predacious, 80 fungivorous, 42 detritivorous, 37 herbivorous, 23 bacterivorous; 26 diagonal cannibalism self-loops). Plot scope: one plot only, no union across plots, years or regions; vertebrates were not part of the study's belowground matrix. Aggregation (116 taxa -> 25 nodes, zero novel inter-group links): the source's own 17 pooled basal, protist and nematode guilds and Enchytraeidae are kept (basal pools combined into plants+algae, roots+root exudates, and leaf litter+dead organic matter; amoebae+flagellates+ciliates combined as soil protists; all 5 nematode guilds kept 1:1); the remaining taxa are pooled by taxonomy and documented diet into earthworms (5 lumbricids), millipedes & woodlice (6), slugs & snails (4), soil springtails & symphylans (15 taxa sharing the exact same 7 basal/microbial prey guilds and 4 predators), Mesaphorura sp. (1 nematode-eating springtail genus kept separate by diet), armoured vs omnivorous oribatid mites (14 vs 9 taxa split by whether the source records nematode/enchytraeid prey), predatory mesostigmatid mites (15), plant & root beetles (7, including Lamprohiza splendidula juv. linked to roots and an unresolved Coleoptera sp. with no prey), rove & stone beetles (4), spiders/harvestmen/pseudoscorpions (13), and centipedes (5). An inter-guild edge is drawn iff at least one raw non-self link connected a member of the prey guild to a member of the predator guild. Omitted within-group links: 154 raw rows collapse inside a single guild (spiders/harvestmen 73, predatory mites 56, centipedes 14, rove/stone beetles 9, omnivorous nematodes 1, predatory nematodes 1 — including the 26 diagonal cannibalism self-loops), leaving 1,196 - 154 = 1,042 cross-guild source links that union into 111 unique inter-guild qualitative edges. Source-data anomaly retained & flagged: the spider Gisianus flammeolus has 4 basal links (herbivorous on plants, roots, algae; detritivorous on leaf litter) in GATEWAy, producing basal->spiders-harvestmen edges that are kept verbatim rather than silently dropped. Trophic levels are NOT printed in GATEWAy; they are curator-computed by the Ecopath prey-averaged recursion TL_j = 1 + mean(TL_i over incoming prey guilds) on the self-loop-free pooled graph (basal producers and detritus fixed at 1.00, converged to <1e-12 and rounded to 2 decimals). The 9 resulting trophic-level inversions (e.g. centipedes->spiders-harvestmen, centipedes->rove-beetles, predatory-mites->rove-beetles/spiders-harvestmen, predacious-nematodes->omnivorous-nematodes/omnivorous-oribatids, protists->enchytraeids/soil-springtails-symphylans, nematode-eating-springtail->spiders-harvestmen) are intentional and reflect the source's documented intraguild predation and omnivory loops. Individual body masses (g) exist in GATEWAy but no per-area abundance/biomass, so metrics is omitted. Layout x hints place the brown detrital channel on the left and the green root/plant channel on the right within trophic bands; y = 4 + (TL - 1) * 24. Reuse requires citing Digel et al. (2014) and Brose (2018) under CC BY 4.0.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Leaf litter & soil detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead beech leaves on the forest floor (leaf litter) and partially decomposed soil organic matter (dead organic matter) — the brown-food-web foundation of this forest soil. Functional group pooling the source's two dead-organic-matter compartments because the study's detritivores draw on both as one detrital base. Eleven consumer guilds feed directly on it, led by saprotrophic fungi, soil bacteria, earthworms, enchytraeids, millipedes and woodlice, slugs and snails, and armoured oribatid mites. Removing it collapses saprotrophic fungi in wave 1 and severely stresses bacteria, earthworms, slugs and snails, and fungivorous nematodes in waves 1–2. Pooled source taxa (2): dead organic matter and leaf litter. Trophic level 1.00.",
+      "layout": {
+        "x": 18,
+        "y": 4.0
+      },
+      "alsoKnownAs": [
+        "Detritus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
+    },
+    {
+      "id": "plants-algae",
+      "displayName": "Plants & soil algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Living aboveground beech-forest vegetation ('plants') and microscopic soil-surface algae ('algae') — the photosynthetic base of the green channel. Functional group pooling the source's two living primary-producer pools because both enter the web as ungrazed or grazed living plant carbon at trophic level 1. Eaten by seven consumer guilds: plant and root beetles, slugs and snails, soil springtails and symphylans, enchytraeids, omnivorous nematodes, armoured oribatids, and (via the source's basal links for the spider Gisianus flammeolus) spiders and harvestmen. Pooled source taxa (2): algae and plants. Trophic level 1.00.",
+      "layout": {
+        "x": 52,
+        "y": 4.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Primary_producer"
+      }
+    },
+    {
+      "id": "roots-exudates",
+      "displayName": "Roots & root exudates",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Living beech fine roots ('roots') and the sugars and amino acids they leak into the soil ('root exudates') — the hidden belowground plant-carbon channel. Functional group pooling the source's two living belowground plant pools because both supply living root-derived carbon to the same rhizosphere consumers. Mycorrhizal fungi and root-feeding nematodes depend on this pool alone and collapse if it is removed; soil bacteria, plant and root beetles, enchytraeids, omnivorous nematodes, and soil springtails and symphylans also draw on it directly. Pooled source taxa (2): root exudates and roots. Trophic level 1.00.",
+      "layout": {
+        "x": 84,
+        "y": 4.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rhizosphere"
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Soil bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic bacteria decomposing soil organic matter and absorbing root exudates — the base of the bacterial energy channel. Functional group matching the source's single 'bacteria' pool, which aggregates all soil bacterial taxa because decomposition was not resolved to species. Bacteria eat detritus and root exudates, and are grazed by seven guilds including protists, bacteria-feeding nematodes, enchytraeids, millipedes and woodlice, soil springtails and symphylans, armoured oribatids, and omnivorous nematodes. Removing bacteria collapses protists and bacteria-feeding nematodes in wave 1 and severely stresses earthworms and predatory nematodes in wave 2. Pooled source taxa (1): bacteria. Trophic level 2.00.",
+      "layout": {
+        "x": 8,
+        "y": 28.0
+      },
+      "alsoKnownAs": [
+        "Bacteria"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
+      }
+    },
+    {
+      "id": "saprotrophic-fungi",
+      "displayName": "Saprotrophic fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Free-living decomposer fungi ('saphrophytes' in the source spelling) breaking down dead leaf litter and soil organic matter — the base of the fungal energy channel. Functional group matching the source's single saprotrophic-fungi pool, which aggregates all decomposer fungal taxa because the study did not resolve them to species. They feed solely on detritus and are eaten by nine guilds, including fungus-feeding nematodes, earthworms, enchytraeids, millipedes and woodlice, slugs and snails, and both oribatid-mite guilds. Removing detritus collapses this guild in wave 1. Pooled source taxa (1): saphrophytes. Trophic level 2.00.",
+      "layout": {
+        "x": 25,
+        "y": 28.0
+      },
+      "alsoKnownAs": [
+        "Saprophytic fungi",
+        "Decomposer (saprotrophic) fungi"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Saprotrophic_nutrition"
+      }
+    },
+    {
+      "id": "plant-beetles",
+      "displayName": "Plant & root beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Beetles feeding on living beech foliage and roots: weevils (Curculionidae, Cryptorhynchinae, Phyllobius oblongus), click-beetle wireworms (Athous vittatus, A. zebei), the glow-worm larva Lamprohiza splendidula (linked to roots in the source), and one unresolved beetle node (Coleoptera sp., which has no recorded prey in this plot). Functional group pooling 7 source taxa by their documented plant/root diet; together they eat only plants/algae and roots/exudates and are preyed on by centipedes, rove and stone beetles, and spiders and harvestmen. Pooled source taxa (7): Athous vittatus (juv), Athous zebei (juv) {m}, Coleoptera sp., Cryptorhynchinae sp., Curculionidae sp. (juv), Lamprohiza splendidula (juv), and Phyllobius oblongus. Trophic level 2.00.",
+      "layout": {
+        "x": 55,
+        "y": 28.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Weevil"
+      }
+    },
+    {
+      "id": "mycorrhizal-fungi",
+      "displayName": "Mycorrhizal fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Symbiotic fungi ('mykorrhiza' in the source spelling) living on beech roots and trading soil nutrients for plant sugars. Functional group matching the source's single 'mykorrhiza' pool, which aggregates all mycorrhizal fungal taxa in the plot. In the source matrix they draw entirely on roots and root exudates (curator-computed trophic level 2.00 as a living-plant carbon consumer), and they are grazed by seven detritivore and microbivore guilds led by fungus-feeding nematodes, soil springtails and symphylans, millipedes and woodlice, enchytraeids, and armoured oribatids. Removing roots and root exudates collapses them in wave 1. Pooled source taxa (1): mykorrhiza. Trophic level 2.00.",
+      "layout": {
+        "x": 78,
+        "y": 28.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mycorrhiza"
+      }
+    },
+    {
+      "id": "root-feeding-nematodes",
+      "displayName": "Root-feeding nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Plant-parasitic nematodes piercing living beech roots to feed on root tissue and sap. Functional group matching the source's own 'root feeding nematodes' guild, which pools all plant-feeding nematode species because the study measured nematodes by feeding guild rather than species. They depend solely on roots and root exudates and collapse if that pool is removed; five predator guilds eat them, including predatory mites, predatory nematodes, omnivorous oribatids, omnivorous nematodes, and the nematode-eating springtail Mesaphorura. Pooled source taxa (1): root feeding nematodes. Trophic level 2.00.",
+      "layout": {
+        "x": 94,
+        "y": 28.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Plant-parasitic_nematode"
+      }
+    },
+    {
+      "id": "slugs-snails",
+      "displayName": "Slugs & snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Forest-floor gastropods — mountain bulin snails (Ena montana, adults and juveniles), rounded discus snails (Discus rotundatus juveniles), and incense snails (Monachoides incarnatus juveniles). Functional group pooling 4 source taxa because all are slow-moving molluscan grazers of the litter layer sharing the same two predators (rove and stone beetles, and spiders and harvestmen). They graze detritus, saprotrophic fungi, and living plants/algae. Pooled source taxa (4): Discus rotundatus (juv), Ena montana, Ena montana (juv), and Monachoides incarnatus (juv). Trophic level 2.33.",
+      "layout": {
+        "x": 40,
+        "y": 35.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gastropoda"
+      }
+    },
+    {
+      "id": "armoured-oribatids",
+      "displayName": "Armoured oribatid mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Heavily sclerotized 'armoured' oribatid mites — including Phthiracarus globosus, Nothrus palustris, Chamobates, Quadroppia, Tectocepheus, Oribatella, Oribatula, Atropacarus, Eupelops, and Pantelozetes paolii — that graze on detritus, fungi, bacteria and algae but do not take animal prey in this plot. Functional group aggregating 14 source taxa separated from the plot's omnivorous oribatids by their documented diet. Their hard shell protects adults from mites and spiders: in this plot only centipedes and predatory rove/stone beetles (Scydmaenidae) eat them, so removing centipedes releases this entire guild from its main predator. Pooled source taxa (14): Atropacarus striculus, Chamobates cuspidatus, Chamobates voigtsi, Eupelops plicatus, Nothrus palustris, Oribatella calcarata, Oribatula tibialis, Pantelozetes paolii, Phthiracarus globosus, Quadroppia monstruosa, Quadroppia quadricarinata, Tectocepheus minor, Tectocepheus velatus alatus, and Tectocepheus velatus sarekensis. Trophic level 2.60.",
+      "layout": {
+        "x": 12,
+        "y": 42.4
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oribatida"
+      }
+    },
+    {
+      "id": "soil-springtails-symphylans",
+      "displayName": "Springtails & symphylans",
+      "kind": "functional-group",
+      "trophicLevel": 2.71,
+      "functionalRole": "primary-consumer",
+      "description": "Small soil-dwelling microbivorous and detritivorous arthropods: 13 springtail taxa (Ceratophysella, Folsomia, Protaphorura, Onychiuridae, Megalothorax, Parisotoma, Deuteraphorura, Supraphorura, Oncopodura, Lepidocyrtus, Tomocerus flavescens, Sminthurinus aureus) plus two symphylan taxa (Scutigerella immaculata and Scolopendrella cf. subnuda). Functional group pooling 15 source taxa because all share the same seven basal/microbial food sources (bacteria, protists, saprotrophic and mycorrhizal fungi, detritus, plants/algae, roots/exudates) and the same four predators (centipedes, predatory mites, rove and stone beetles, spiders and harvestmen). The nematode-eating springtail Mesaphorura is kept separate. Pooled source taxa (15): Ceratophysella armata, Ceratophysella denticulata, Deuteraphorura inermis, Folsomia quadrioculata, Lepidocyrtus lanuginosus, Megalothorax minimus, Oncopodura crassicornis, Onychiuridae, Parisotoma notabilis, Protaphorura armata, Scolopendrella cf. subnuda {s}, Scutigerella immaculata {m}, Sminthurinus aureus, Supraphorura furcifera, and Tomocerus flavescens. Trophic level 2.71.",
+      "layout": {
+        "x": 30,
+        "y": 45.0
+      },
+      "alsoKnownAs": [
+        "Springtails (collembola)"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphyla"
+      }
+    },
+    {
+      "id": "enchytraeids",
+      "displayName": "Enchytraeids (potworms)",
+      "kind": "functional-group",
+      "trophicLevel": 2.71,
+      "functionalRole": "primary-consumer",
+      "description": "Small white segmented worms (potworms) burrowing through the humus layer. Functional group matching the source's single family-level 'Enchytraeidae' node, which pools all enchytraeid species because the study did not identify them individually. They are broad basal omnivores eating bacteria, protists, saprotrophic and mycorrhizal fungi, detritus, and plant/root material, and are eaten by predatory mites, rove and stone beetles, and omnivorous oribatids. Pooled source taxa (1): Enchytraeidae. Trophic level 2.71.",
+      "layout": {
+        "x": 62,
+        "y": 45.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Enchytraeidae"
+      }
+    },
+    {
+      "id": "millipedes-woodlice",
+      "displayName": "Millipedes & woodlice",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "primary-consumer",
+      "description": "Litter-shredding myriapods and crustaceans: julid and glomerid millipedes (Julidae, Glomeris connexa, Glomeris sp., Allaiulus nitidus) and common woodlice (Trichoniscus pusillus, Trichoniscus sp.). Functional group pooling 6 source taxa because all fragment dead leaf litter and ingest bacteria and fungi, and all three are eaten by the same three predators (centipedes, rove and stone beetles, and spiders and harvestmen). Pooled source taxa (6): Allaiulus nitidus {xl}, Glomeris connexa, Glomeris sp., Julidae sp., Trichoniscus pusillus {m}, and Trichoniscus sp.. Trophic level 2.75.",
+      "layout": {
+        "x": 46,
+        "y": 46.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritivore"
+      }
+    },
+    {
+      "id": "protists",
+      "displayName": "Soil protists",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Microscopic single-celled bacterivores — amoebae, flagellates and ciliates — grazing on soil bacteria and releasing plant-available nutrients. Functional group pooling the source's three protist pools ('amoebae', 'flagellates', 'ciliates') because all three feed exclusively on bacteria and share the same five predators (earthworms, enchytraeids, soil springtails and symphylans, omnivorous nematodes, and predatory nematodes). Removing bacteria collapses all three in wave 1. Pooled source taxa (3): amoebae, ciliates, and flagellates. Trophic level 3.00.",
+      "layout": {
+        "x": 4,
+        "y": 52.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Protist"
+      }
+    },
+    {
+      "id": "bacterivorous-nematodes",
+      "displayName": "Bacterivorous nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bacterial-grazing nematodes that accelerate nitrogen mineralization by consuming soil bacteria. Functional group matching the source's own 'bacterivorous nematodes' guild, which pools all bacterivorous nematode species measured together. They eat only soil bacteria and collapse if bacteria are removed; five predator guilds consume them, including predatory mites, predatory nematodes, omnivorous oribatids, omnivorous nematodes, and Mesaphorura springtails. Pooled source taxa (1): bacterivorous nematodes. Trophic level 3.00.",
+      "layout": {
+        "x": 20,
+        "y": 52.0
+      },
+      "alsoKnownAs": [
+        "Bacteria-feeding nematodes",
+        "Bacteria-eating nematodes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematode"
+      }
+    },
+    {
+      "id": "fungivorous-nematodes",
+      "displayName": "Fungivorous nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fungal-hypha-grazing nematodes feeding on both saprotrophic and mycorrhizal fungi. Functional group matching the source's own 'fungivorous nematodes' guild, which pools all fungivorous nematode species measured together. Losing detritus collapses their saprotrophic-fungi food source and severely stresses them (50% diet loss); they are eaten by five guilds including predatory mites, predatory nematodes, omnivorous oribatids, omnivorous nematodes, and Mesaphorura. Pooled source taxa (1): fungivorous nematodes. Trophic level 3.00.",
+      "layout": {
+        "x": 36,
+        "y": 52.0
+      },
+      "alsoKnownAs": [
+        "Fungus-feeding nematodes",
+        "Fungal-feeding nematodes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematode"
+      }
+    },
+    {
+      "id": "earthworms",
+      "displayName": "Earthworms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Lumbricid earthworms (Aporrectodea caliginosa adults and juveniles, Lumbricus juveniles, and Octolasion tyrtaeum juveniles) engineering the soil and ingesting detritus, saprotrophic fungi and protists. Functional group pooling 5 source taxa (adult and juvenile lumbricids) because the study's matrix assigns all of them the same three food sources. No invertebrate predator is recorded eating earthworms in this plot's matrix — vertebrate predators such as moles, shrews and thrushes were outside the study's belowground scope — so removing earthworms only releases their three food pools in the simulation. Pooled source taxa (5): Aporrectodea caliginosa, Aporrectodea caliginosa (juv) {xl}, Lumbricus sp. (juv), Octolasion tyrtaeum (juv) {xxl}, and Octolasion tyrtaeum{xxxl}. Trophic level 3.00.",
+      "layout": {
+        "x": 78,
+        "y": 52.0
+      },
+      "alsoKnownAs": [
+        "Soil-feeding earthworms"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Earthworm"
+      }
+    },
+    {
+      "id": "omnivorous-nematodes",
+      "displayName": "Omnivorous nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nematodes that switch between plant roots, detritus, microbes, protists and other nematodes — a hallmark of the high omnivory Digel et al. (2014) documented in forest soils. Functional group matching the source's own 'omnivorous nematodes' guild, which pools all omnivorous nematode species measured together. They feed on 11 of the web's other guilds and are eaten by predatory mites, predatory nematodes, omnivorous oribatids, and Mesaphorura springtails. Pooled source taxa (1): omnivorous nematodes. 1 within-guild source link is omitted per atlas convention. Trophic level 3.17.",
+      "layout": {
+        "x": 90,
+        "y": 56.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematode"
+      }
+    },
+    {
+      "id": "omnivorous-oribatids",
+      "displayName": "Omnivorous oribatid mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "Oribatid mites documented in this plot eating animal prey as well as fungi and detritus: Oppiella (nova, falcata, subpectinata, obsoleta), Suctobelbella, Dissorhina ornata, Hypochthonius (luteus, rufulus), and juvenile oribatids (Oribatida sp. juv.). Functional group aggregating 9 source taxa separated from the strictly detritus/fungus-feeding armoured oribatids by their recorded consumption of all five nematode guilds (and enchytraeids for Oppiella, Suctobelbella and juveniles). Unlike armoured adults, they are hunted by predatory mites as well as centipedes and rove/stone beetles. Pooled source taxa (9): Dissorhina ornata, Hypochthonius luteus, Hypochthonius rufulus, Oppiella falcata, Oppiella nova, Oppiella obsoleta, Oppiella subpectinata, Oribatida sp. (juv), and Suctobelbella sp.. Trophic level 3.52.",
+      "layout": {
+        "x": 18,
+        "y": 64.5
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oribatida"
+      }
+    },
+    {
+      "id": "spiders-harvestmen",
+      "displayName": "Spiders, harvestmen & pseudoscorpions",
+      "kind": "functional-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Eight-legged arthropod predators of the forest floor and lower litter: money spiders and larger spiders (Linyphiidae, Diplocephalus picinus, Robertus lividus, Walckenaeria cucullata, Tapinocyba pallens, Hahnia pusilla, Coelotes terrestris, Ozyptila trux, Clubionidae, Theridiidae, Gisianus flammeolus), harvestmen (Phalangiidae) and a pseudoscorpion (Neobisium sp.). Functional group pooling 13 source taxa because all share the same predator set (centipedes, rove/stone beetles, and for some spiders predatory mites). Most eat springtails, mites, beetles, millipedes, woodlice, slugs and snails; the source also records unusual basal links (plants, roots, algae and leaf litter) for the tiny spider Gisianus flammeolus, which are retained as published. Pooled source taxa (13): Clubionidae (juv), Coelotes terrestris, Diplocephalus picinus, Gisianus flammeolus, Hahnia pusilla (juv), Linyphiidae (juv), Neobisium sp., Ozyptila trux, Phalangiidae sp. (juv), Robertus lividus, Tapinocyba pallens, Theridiidae sp. (juv), and Walckenaeria cucullata. 73 within-guild source links are omitted per atlas convention. Trophic level 3.67.",
+      "layout": {
+        "x": 48,
+        "y": 68.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arachnida"
+      }
+    },
+    {
+      "id": "predacious-nematodes",
+      "displayName": "Predatory nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nematodes that hunt and consume other nematodes and protists. Functional group matching the source's own 'predacious nematodes' guild, which pools all predatory nematode species measured together. They eat all five nematode guilds (including their own guild's prey base) plus protists, and are eaten by predatory mites, omnivorous nematodes, omnivorous oribatids, and Mesaphorura springtails. Removing bacteria severely stresses them in wave 2 as bacterial-feeding nematodes and protists collapse. Pooled source taxa (1): predacious nematodes. 1 within-guild source link is omitted per atlas convention. Trophic level 3.83.",
+      "layout": {
+        "x": 40,
+        "y": 71.9
+      },
+      "alsoKnownAs": [
+        "Predacious nematodes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematode"
+      }
+    },
+    {
+      "id": "nematode-eating-springtail",
+      "displayName": "Nematode-eating springtail (Mesaphorura)",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mesaphorura sp. — a tiny soil springtail genus documented in this plot feeding on all five nematode guilds (bacteria-, fungus-, root-feeding, omnivorous and predatory nematodes) rather than on microbes or plants. Functional group matching the source's single 'Mesaphorura sp.' genus-level pool, kept separate from the other 13 springtail taxa because its animal diet is distinct. It is eaten by spiders and harvestmen, rove and stone beetles, centipedes, and predatory mites. Pooled source taxa (1): Mesaphorura sp.. Trophic level 4.00.",
+      "layout": {
+        "x": 60,
+        "y": 76.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Collembola"
+      }
+    },
+    {
+      "id": "predatory-mites",
+      "displayName": "Predatory mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "Mesostigmatid hunting mites (Veigaia nemorensis, Lysigamasus lapponicus, Geholaspis, Epicrius, Macrocheles dentatus, Pachylaelaps fuscinuliger, Prozercon fimbriatus, Uropoda, Uroseius cylindricus, Leptogamasus). Functional group pooling 15 source taxa (adults and juveniles) because all are micro-predators sharing the same prey base and predators. They hunt nematodes, enchytraeids, soil springtails and symphylans, and soft-bodied juvenile oribatid mites, and fall prey to centipedes, rove/stone beetles, and spiders and harvestmen. Pooled source taxa (15): Epicrius canestrinii, Geholaspis mandibularis, Geholaspis sp. (juv), Leptogamasus sp. (juv), Lysigamasus lapponicus, Lysigamasus sp. (juv), Macrocheles dentatus, Pachylaelaps fuscinuliger, Prozercon fimbriatus, Uropoda athiasae, Uropoda cassidea (juv), Uropoda minima, Uroseius cylindricus, Veigaia nemorensis, and Veigaia nemorensis (juv). 56 within-guild source links are omitted per atlas convention. Trophic level 4.16.",
+      "layout": {
+        "x": 76,
+        "y": 79.8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mesostigmata"
+      }
+    },
+    {
+      "id": "rove-beetles",
+      "displayName": "Rove & stone beetles",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "Fast-moving predatory beetles: rove beetles (Staphylinidae spec., Liogluta longiuscula, Stenus fuscicornis) and ant-like stone beetles (Scydmaenidae sp2). Functional group pooling 4 source taxa because all are generalist arthropod predators sharing the same prey base and the same two predators (centipedes and spiders/harvestmen). Notably, Scydmaenidae sp2 is one of only two predator guilds able to tackle the armoured oribatid mites. Their pooled diet spans 11 animal guilds, from springtails and enchytraeids to rival predatory mites, centipedes and spiders. Pooled source taxa (4): Liogluta longiuscula, Scydmaenidae sp2, Staphylinidae spec, and Stenus fuscicornis. 9 within-guild source links are omitted per atlas convention. Trophic level 4.16.",
+      "layout": {
+        "x": 90,
+        "y": 79.8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Staphylinidae"
+      }
+    },
+    {
+      "id": "centipedes",
+      "displayName": "Centipedes",
+      "kind": "functional-group",
+      "trophicLevel": 4.29,
+      "functionalRole": "top-consumer",
+      "description": "The top invertebrate predators of this belowground web: Lithobius stone centipedes and soil geophilomorph centipedes (Geophilus ribauti, G. insculptus, G. electricus). Functional group pooling 5 source taxa because all are fast, venom-clawed hunters sharing the same nine prey guilds. They are the principal (with Scydmaenidae) predators of heavily armoured oribatid mites, and also eat predatory mites, springtails, millipedes, woodlice, beetles and spiders. Removing centipedes releases nine prey guilds from predation; rove beetles and spiders/harvestmen in turn feed on them. Pooled source taxa (5): Geophilus electricus, Geophilus insculptus, Geophilus ribauti, Lithobius sp., and Lithobius sp2 {s}. 14 within-guild source links are omitted per atlas convention. Trophic level 4.29.",
+      "layout": {
+        "x": 50,
+        "y": 83.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Centipede"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "armoured-oribatids",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "armoured-oribatids",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "armoured-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bacterivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "millipedes-woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "protists",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "nematode-eating-springtail",
+      "qualitative": true
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "predacious-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "centipedes",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "centipedes",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "armoured-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "earthworms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "millipedes-woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "saprotrophic-fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "slugs-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "enchytraeids",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "enchytraeids",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "enchytraeids",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "nematode-eating-springtail",
+      "qualitative": true
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "predacious-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "armoured-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "fungivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "millipedes-woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "mycorrhizal-fungi",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "nematode-eating-springtail",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "nematode-eating-springtail",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "nematode-eating-springtail",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nematode-eating-springtail",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "nematode-eating-springtail",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predacious-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-oribatids",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-oribatids",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-oribatids",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "armoured-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "plant-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "slugs-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "plants-algae",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "predacious-nematodes",
+      "predator": "nematode-eating-springtail",
+      "qualitative": true
+    },
+    {
+      "prey": "predacious-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "predacious-nematodes",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "predacious-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "protists",
+      "predator": "earthworms",
+      "qualitative": true
+    },
+    {
+      "prey": "protists",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "protists",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "protists",
+      "predator": "predacious-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "protists",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-nematodes",
+      "predator": "nematode-eating-springtail",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-nematodes",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-nematodes",
+      "predator": "predacious-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "mycorrhizal-fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "plant-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "root-feeding-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-exudates",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-beetles",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-beetles",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "armoured-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "earthworms",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "enchytraeids",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "fungivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "millipedes-woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "omnivorous-oribatids",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "slugs-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "saprotrophic-fungi",
+      "predator": "soil-springtails-symphylans",
+      "qualitative": true
+    },
+    {
+      "prey": "slugs-snails",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "slugs-snails",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "soil-springtails-symphylans",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "soil-springtails-symphylans",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "soil-springtails-symphylans",
+      "predator": "rove-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "soil-springtails-symphylans",
+      "predator": "spiders-harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders-harvestmen",
+      "predator": "centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders-harvestmen",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders-harvestmen",
+      "predator": "rove-beetles",
+      "qualitative": true
+    }
+  ]
+}

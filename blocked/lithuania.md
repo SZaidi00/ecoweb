@@ -43,3 +43,12 @@ None. The sweep's negative results are consistent with what I saw: EcoBase's onl
 - Research file moved `researched/lithuania.md` → `verified/lithuania-research.md`; ledger Researched paths updated.
 
 **Next:** run /foodweb-implement in a new chat only if the user accepts an explicitly labelled potential-link metaweb for `lithuanian-tetrapod-metaweb`; otherwise park Lithuania. If estuarine coverage ever reopens, the 23-group 2015 Curonian model is the first appendix candidate to promote.
+
+---
+
+## Stage-3 outcome (2026-12-14) — parked in `blocked/`
+
+- `lithuanian-tetrapod-metaweb` → **`blocked`** (see `lithuanian-tetrapod-metaweb (blocked)` in `ECOSYSTEMS.md`). No web JSON was built.
+- **Blocking gate:** the Maiorano et al. (2013) 300 m distribution layer upscaled to 10 × 10 km cells (`MASTER.bin10000_opthab_tresh0.Rdata`) required by the verified spec to select a source-defined Lithuanian species pool was never deposited in any public archive (absent from TETRA-EU, O'Connor 2020, Maiorano 2013 SI, Galiana 2021, Mestre 2025, and O'Connor 2024's Zenodo `10.5281/zenodo.10679902`, whose R code references it at an un-deposited local path). Substituting IUCN/GBIF layers is not permitted under the verified spec.
+- **Additional Stage-3 findings:** count skew reconciled (O'Connor 2020 §2.2: 883 basal + intermediate + 40 top = 1,136 interacting species); 24 adult-matrix taxa lack SBM groups; 910/1,164 adult-matrix taxa (78.2%) have zero tetrapod prey (no producers/detritus/invertebrates/fish in TETRA-EU); 46-group pooling produces 100%-density links between generalist predator groups (wolf+fox g42, eagle-owl g46) and 8+ other groups each.
+- **Revisit conditions:** (1) author deposit of the Maiorano-2013 10-km species-presence layer or per-ecoregion species lists (or an explicit human ruling on an alternative distribution layer); (2) human ruling accepting a clearly labelled potential-link composite and a sourced basal-resource layer; or (3) estuarine saturation reopening, in which case promote `curonian-lagoon-linked-npzd-ewe` (23 groups, open Table 2 matrix).

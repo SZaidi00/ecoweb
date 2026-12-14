@@ -340,6 +340,16 @@ const webSources = [
     href: 'https://lab.rockefeller.edu/cohenje/PDFs/281MemmottMartinezCohenPredsParasitoidsPathogensJAnimEcol200.pdf',
     note: 'Memmott, Martinez & Cohen 2000, Journal of Animal Ecology 69(1):1-15 (open PDF via J.E. Cohen\'s Rockefeller laboratory, after Waloff\'s 1956–1968 field programme); all 154 taxa and 370 links transcribed from Appendix I and pooled to 20 nodes along the source\'s feeding niches (Fig. 3), primary vs hyperparasitoids (Fig. 3c–d) and predator orders (Fig. 2); all 49 inter-guild edges qualitative.',
   },
+  {
+    name: 'San Jorge Gulf',
+    href: 'https://doi.org/10.1038/s41598-022-14363-y',
+    note: 'Funes, Saravia, Cordone, Iribarne & Galván 2022, Scientific Reports 12:10876 (open access, CC BY 4.0); no-fishery scenario of the high-resolution gulf web (165 species/trophospecies, 1015 diet-weighted links from 137 diet studies; machine-readable edge list and Supplementary Tables S1–S2 on GitHub EcoComplex/NetworkGolfoSanJorge and Zenodo 10.5281/zenodo.6627973), pooled to 22 nodes; within-pool links omitted as self-loops.',
+  },
+  {
+    name: 'Hainich Beech Forest Soil',
+    href: 'https://doi.org/10.1111/oik.00865',
+    note: 'Digel, Curtsdotter, Riede, Klarner & Brose 2014, Oikos 123(10):1157-1172; single-plot belowground web (HEW04, Hainich-Dün) from the CC BY 4.0 GATEWAy v1.0 archive (Brose 2018, doi:10.25829/idiv.283-3-756, via Netzschleuder gateway_foodwebs), 116 taxa and 1,196 binary feeding links pooled to 25 diet- and taxonomy-defined guilds; all edges qualitative.',
+  },
 ]
 
 function ArrowUpRightIcon() {
