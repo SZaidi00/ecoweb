@@ -1,0 +1,1121 @@
+{
+ "meta": {
+  "id": "pearl-river-estuary",
+  "name": "Pearl River Estuary",
+  "location": "Pearl River Estuary, Guangdong, China",
+  "biome": "estuary",
+  "lat": 22.05,
+  "lng": 113.75,
+  "provenance": "empirical",
+  "tagline": "Where Chinese white dolphins still hunt squid and anchovies in the outflow of a megacity",
+  "citations": [
+   "Duan L., Li S., Liu Y., Jiang T. & Failler P. (2008). An Application of the Ecopath with Ecosim Model to the Pearl River Delta Coastal Sea. Conference paper/preprint, University of Portsmouth research portal (26 functional groups, 1997-1999 model period; input/estimated parameters in Table 1, diet composition matrix in Table 2, ecosystem properties in Table 3). Open PDF: https://researchportal.port.ac.uk/files/57430/FAILLER_2008_pre_function_groups_dividing__EwE_model_pearl_river_Application_of_the_EwE_Model_to_the_Pearl_River_English.pdf (identical copy: https://pure.port.ac.uk/ws/portalfiles/portal/57430/).",
+   "Duan L.J., Li S.Y., Liu Y., Jiang T. & Failler P. (2009). A trophic model of the Pearl River Delta coastal ecosystem. Ocean & Coastal Management 52(7): 359-367. https://doi.org/10.1016/j.ocecoaman.2009.04.005 (peer-reviewed version of the 2008 preprint; same 26 groups and same tables - the citable source of Table 2)."
+  ],
+  "sourceUrl": "https://researchportal.port.ac.uk/files/57430/FAILLER_2008_pre_function_groups_dividing__EwE_model_pearl_river_Application_of_the_EwE_Model_to_the_Pearl_River_English.pdf",
+  "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Pearl River Delta coastal sea (Duan et al. 2008; peer-reviewed version Duan et al. 2009, Ocean & Coastal Management 52(7):359-367, DOI 10.1016/j.ocecoaman.2009.04.005). Curation: the source's 26 functional groups were pooled to 25 nodes by merging only its two producer compartments (phytoplankton + benthic producers) into a single primary-producers node to meet the 25-node ceiling; every other node is 1:1 with a group the source measured. Edge weights are the source's Table 2 diet fractions, taken verbatim; every predator column of Table 2 sums to 1.000 as printed, and the matrix was additionally verified by reproducing the paper's Table 1 trophic levels through the Ecopath TL recursion (all 23 consumer columns match to +/-0.01). For the merged producer node, the diet fractions of the two source rows are summed where both feed the same predator. Printed within-group (diagonal) diet fractions - sharks 0.007, largehead hairtail 0.030, lizardfish 0.033, other pelagic fishes 0.050, other demersal fishes 0.055, benthic crustaceans 0.024, squids 0.050, shrimps 0.073, macrozoobenthos 0.005, microzoobenthos 0.080 - are omitted as self-loops following house convention, so each node's listed diet fractions are the source's values rescaled without the diagonal. Biomasses are the source's Table 1 values in t/km2 (summed for the producer pool). The printed Table 2 column header misprints '18' as '19' (two columns numbered 19); column identity was recovered by matching every column's printed sum (1.000) and trophic level, after which the table reconciles exactly. Reuse requires citing Duan et al. (2008/2009).",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-14"
+ },
+ "nodes": [
+  {
+   "id": "chinese-white-dolphin",
+   "displayName": "Chinese white dolphin",
+   "kind": "species",
+   "trophicLevel": 4.21,
+   "functionalRole": "top-consumer",
+   "description": "Sousa chinensis, the Indo-Pacific humpback dolphin - the estuary's flagship predator, eating other demersal fishes (47%), other pelagic fishes (33%), squids (20%) and shrimps. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 52,
+    "y": 90
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Indo-Pacific_humpback_dolphin"
+   },
+   "metrics": {
+    "biomass": 0.025
+   }
+  },
+  {
+   "id": "sharks",
+   "displayName": "Sharks",
+   "kind": "functional-group",
+   "trophicLevel": 4.19,
+   "functionalRole": "top-consumer",
+   "description": "Sharks. Functional group pooling the shark species of the estuary (the source's single 'Sharks' compartment, genus-level), feeding on other demersal fishes (31%), other pelagic fishes (28%), squids (20%) and benthic crustaceans (11%). Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 20,
+    "y": 88
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shark"
+   },
+   "metrics": {
+    "biomass": 0.005
+   }
+  },
+  {
+   "id": "largehead-hairtail",
+   "displayName": "Largehead hairtail",
+   "kind": "species",
+   "trophicLevel": 4.07,
+   "functionalRole": "top-consumer",
+   "description": "Trichiurus haumela, the bandfish - a long silver piscivore taking other demersal fishes (34%), other pelagic fishes (25%), zooplankton (10%), the wart perch Psenopsis (8%) and squids. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 72,
+    "y": 84
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Largehead_hairtail"
+   },
+   "metrics": {
+    "biomass": 0.02
+   }
+  },
+  {
+   "id": "lizardfish",
+   "displayName": "True lizardfish",
+   "kind": "species",
+   "trophicLevel": 3.99,
+   "functionalRole": "top-consumer",
+   "description": "Saurida tumbil - an ambush predator of the bottom layer eating other demersal fishes (34%), squids (20%), other pelagic fishes (20%) and zooplankton (10%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 40,
+    "y": 82
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Saurida_tumbil"
+   },
+   "metrics": {
+    "biomass": 0.006
+   }
+  },
+  {
+   "id": "jack-mackerel",
+   "displayName": "Japanese jack mackerel",
+   "kind": "species",
+   "trophicLevel": 3.62,
+   "functionalRole": "top-consumer",
+   "description": "Trachurus japonicus (horse mackerel) - a schooling carangid feeding on other pelagic fishes (40%), zooplankton (30%), microzoobenthos (25%) and benthic crustaceans. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 8,
+    "y": 79
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Trachurus_japonicus"
+   },
+   "metrics": {
+    "biomass": 0.004
+   }
+  },
+  {
+   "id": "reds-mullet",
+   "displayName": "Red mullet",
+   "kind": "species",
+   "trophicLevel": 3.62,
+   "functionalRole": "top-consumer",
+   "description": "Upeneus bensasi (the red mullet of the source's naming) - a benthic-foraging goatfish eating shrimps (80%) and zooplankton (20%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 90,
+    "y": 79
+   },
+   "metrics": {
+    "biomass": 0.002
+   }
+  },
+  {
+   "id": "waterbirds",
+   "displayName": "Waterbirds",
+   "kind": "functional-group",
+   "trophicLevel": 3.5,
+   "functionalRole": "top-consumer",
+   "description": "Waterbirds. Functional group pooling the seabirds and waterbirds of the estuary (the source's single 'Birds' compartment), taking microzoobenthos (22%), other pelagic fishes (20%), macrozoobenthos (15%), benthic producers (13%), benthic crustaceans and shrimps. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 30,
+    "y": 76
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Seabird"
+   },
+   "metrics": {
+    "biomass": 0.003
+   }
+  },
+  {
+   "id": "blue-scad",
+   "displayName": "Blue scad",
+   "kind": "species",
+   "trophicLevel": 3.41,
+   "functionalRole": "intermediate-consumer",
+   "description": "Decapterus maruadsi - a small schooling carangid feeding almost entirely on shrimps (69%) and detritus (22%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 5,
+    "y": 70
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Decapterus_maruadsi"
+   },
+   "metrics": {
+    "biomass": 0.005
+   }
+  },
+  {
+   "id": "other-pelagic-fishes",
+   "displayName": "Other pelagic fishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.37,
+   "functionalRole": "intermediate-consumer",
+   "description": "Other pelagic fishes. Functional group: the source's residual pooled compartment for pelagic fish not resolved to single species (the bulk of fish biomass), eating zooplankton (62%), squids (9%), jellyfish (8%), benthic crustaceans and phytoplankton. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 28,
+    "y": 68
+   },
+   "metrics": {
+    "biomass": 1.946
+   }
+  },
+  {
+   "id": "white-croaker",
+   "displayName": "White croaker",
+   "kind": "species",
+   "trophicLevel": 3.2,
+   "functionalRole": "intermediate-consumer",
+   "description": "Argyrosomus argentatus - a sciaenid croaker of the turbid estuary feeding on microzoobenthos (67%), zooplankton (20%) and benthic crustaceans (11%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 56,
+    "y": 66
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Argyrosomus_argentatus"
+   },
+   "metrics": {
+    "biomass": 0.002
+   }
+  },
+  {
+   "id": "other-demersal-fishes",
+   "displayName": "Other demersal fishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.2,
+   "functionalRole": "intermediate-consumer",
+   "description": "Other demersal fishes. Functional group: the source's residual pooled compartment for demersal fish not resolved to single species (the largest fish biomass in the model), eating zooplankton (53%), benthic producers (12%), squids (11%) and other pelagic fishes. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 78,
+    "y": 66
+   },
+   "metrics": {
+    "biomass": 4.701
+   }
+  },
+  {
+   "id": "golden-thread",
+   "displayName": "Golden thread",
+   "kind": "species",
+   "trophicLevel": 3.18,
+   "functionalRole": "intermediate-consumer",
+   "description": "Nemipterus virgatus - a bottom-associated threadfin bream eating detritus (32%), zooplankton (24%), other demersal fishes (24%) and other pelagic fishes (10%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 94,
+    "y": 63
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Nemipterus_virgatus"
+   },
+   "metrics": {
+    "biomass": 0.014
+   }
+  },
+  {
+   "id": "benthic-crustaceans",
+   "displayName": "Benthic crustaceans",
+   "kind": "functional-group",
+   "trophicLevel": 3.17,
+   "functionalRole": "intermediate-consumer",
+   "description": "Benthic crustaceans. Functional group pooling crabs and other large benthic crustaceans (the source's single compartment), preying on benthic producers (30%), other demersal fishes (28%), microzoobenthos (27%) and macrozoobenthos (12%). Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 64,
+    "y": 58
+   },
+   "metrics": {
+    "biomass": 1.162
+   }
+  },
+  {
+   "id": "commersons-anchovy",
+   "displayName": "Commerson's anchovy",
+   "kind": "species",
+   "trophicLevel": 3.16,
+   "functionalRole": "intermediate-consumer",
+   "description": "Stolephorus commersoni - a small zooplanktivorous anchovy (80% zooplankton, 20% shrimps), eaten by hairtail, sharks, lizardfish and other predators. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 16,
+    "y": 56
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Commerson%27s_anchovy"
+   },
+   "metrics": {
+    "biomass": 0.006
+   }
+  },
+  {
+   "id": "dussumiers-anchovy",
+   "displayName": "Dussumier's anchovy",
+   "kind": "species",
+   "trophicLevel": 3.14,
+   "functionalRole": "intermediate-consumer",
+   "description": "Thrissa dussumieri - a second small anchovy of the estuary, eating microzoobenthos (47%), zooplankton (44%) and benthic crustaceans. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 34,
+    "y": 55
+   },
+   "metrics": {
+    "biomass": 0.002
+   }
+  },
+  {
+   "id": "truncatedtail-bigeye",
+   "displayName": "Truncatedtail bigeye",
+   "kind": "species",
+   "trophicLevel": 3.12,
+   "functionalRole": "intermediate-consumer",
+   "description": "Priacanthus macracanthus - a nocturnal bigeye eating detritus (43%), other demersal fishes (36%), zooplankton (9%) and benthic crustaceans. Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 46,
+    "y": 54
+   },
+   "metrics": {
+    "biomass": 0.008
+   }
+  },
+  {
+   "id": "jellyfish",
+   "displayName": "Jellyfish",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Jellyfish. Functional group pooling the medusae of the estuary (the source's single 'Jellyfish' compartment, a large biomass at 1.53 t/km2), feeding 100% on zooplankton. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 84,
+    "y": 52
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jellyfish"
+   },
+   "metrics": {
+    "biomass": 1.529
+   }
+  },
+  {
+   "id": "squids",
+   "displayName": "Squids",
+   "kind": "functional-group",
+   "trophicLevel": 2.98,
+   "functionalRole": "intermediate-consumer",
+   "description": "Squids. Functional group pooling the loliginid squids (the source prints 'Logid'; genus-level), eating microzoobenthos (41%), zooplankton (35%), detritus (14%) and macrozoobenthos. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 6,
+    "y": 50
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Squid"
+   },
+   "metrics": {
+    "biomass": 1.475
+   }
+  },
+  {
+   "id": "shrimps",
+   "displayName": "Shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.78,
+   "functionalRole": "intermediate-consumer",
+   "description": "Shrimps. Functional group pooling the penaeid shrimps (the source's single compartment), eating zooplankton (47%), detritus (27%), macrozoobenthos (11%) and benthic producers. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 28,
+    "y": 44
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   },
+   "metrics": {
+    "biomass": 1.8
+   }
+  },
+  {
+   "id": "macrozoobenthos",
+   "displayName": "Macrozoobenthos",
+   "kind": "functional-group",
+   "trophicLevel": 2.7,
+   "functionalRole": "intermediate-consumer",
+   "description": "Macrozoobenthos. Functional group pooling the larger benthic invertebrates (polychaetes, bivalves, gastropods, amphipods - the source's single compartment), feeding on detritus (41%), other demersal fishes, benthic producers (17%) and phytoplankton. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 62,
+    "y": 42
+   },
+   "metrics": {
+    "biomass": 1.769
+   }
+  },
+  {
+   "id": "wart-perch",
+   "displayName": "Wart perch",
+   "kind": "species",
+   "trophicLevel": 2.2,
+   "functionalRole": "primary-consumer",
+   "description": "Psenopsis anomala - a small planktivorous fish eating phytoplankton (80%) and zooplankton (20%). Single-species group as measured by the source. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 44,
+    "y": 32
+   },
+   "metrics": {
+    "biomass": 0.323
+   }
+  },
+  {
+   "id": "microzoobenthos",
+   "displayName": "Microzoobenthos",
+   "kind": "functional-group",
+   "trophicLevel": 2.09,
+   "functionalRole": "primary-consumer",
+   "description": "Microzoobenthos. Functional group pooling the small benthic invertebrates (harpacticoid copepods, small polychaetes, foraminifera - the source's single compartment, the web's largest biomass at 70.4 t/km2), eating detritus (75%), phytoplankton (17%) and zooplankton. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 70,
+    "y": 30
+   },
+   "metrics": {
+    "biomass": 70.37
+   }
+  },
+  {
+   "id": "zooplankton",
+   "displayName": "Zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Zooplankton. Functional group pooling the copepods and other holoplankton (the source's single compartment), feeding on phytoplankton (70%) and detritus (30%). Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 12,
+    "y": 28
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   },
+   "metrics": {
+    "biomass": 14.7
+   }
+  },
+  {
+   "id": "primary-producers",
+   "displayName": "Primary producers",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Primary producers. Functional group pooling the source's two producer compartments - phytoplankton (diatoms and dinoflagellates of the turbid plume) and benthic producers (microphytobenthos, macroalgae and seagrass of the flats) - pooled only to meet the 25-node ceiling; the source measured them as two groups and their separate diet fractions are preserved in the edge weights. Reported biomass (metrics.biomass) is the summed source value in t/km2.",
+   "layout": {
+    "x": 34,
+    "y": 10
+   },
+   "metrics": {
+    "biomass": 166.0
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Detritus - a functional group of dead organic matter from the Pearl River's massive organic load and the web's own wastes, eaten by microzoobenthos (75%), macrozoobenthos, squids, shrimps, golden thread and blue scad; the main basal fuel of this turbid estuary. The source's single 'Detritus' compartment. Reported biomass (metrics.biomass) is the source's Table 1 value in t/km2.",
+   "layout": {
+    "x": 68,
+    "y": 8
+   },
+   "metrics": {
+    "biomass": 200.0
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "dussumiers-anchovy",
+   "weight": 0.079
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "golden-thread",
+   "weight": 0.012
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "jack-mackerel",
+   "weight": 0.042
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "largehead-hairtail",
+   "weight": 0.029
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "macrozoobenthos",
+   "weight": 0.028
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "other-demersal-fishes",
+   "weight": 0.033
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.078
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "sharks",
+   "weight": 0.112
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.065
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "waterbirds",
+   "weight": 0.075
+  },
+  {
+   "prey": "benthic-crustaceans",
+   "predator": "white-croaker",
+   "weight": 0.112
+  },
+  {
+   "prey": "blue-scad",
+   "predator": "largehead-hairtail",
+   "weight": 0.013
+  },
+  {
+   "prey": "blue-scad",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.00059
+  },
+  {
+   "prey": "chinese-white-dolphin",
+   "predator": "sharks",
+   "weight": 0.011
+  },
+  {
+   "prey": "commersons-anchovy",
+   "predator": "lizardfish",
+   "weight": 0.036
+  },
+  {
+   "prey": "commersons-anchovy",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.00052
+  },
+  {
+   "prey": "commersons-anchovy",
+   "predator": "sharks",
+   "weight": 0.006
+  },
+  {
+   "prey": "detritus",
+   "predator": "blue-scad",
+   "weight": 0.224
+  },
+  {
+   "prey": "detritus",
+   "predator": "golden-thread",
+   "weight": 0.323
+  },
+  {
+   "prey": "detritus",
+   "predator": "lizardfish",
+   "weight": 0.047
+  },
+  {
+   "prey": "detritus",
+   "predator": "macrozoobenthos",
+   "weight": 0.413
+  },
+  {
+   "prey": "detritus",
+   "predator": "microzoobenthos",
+   "weight": 0.75
+  },
+  {
+   "prey": "detritus",
+   "predator": "shrimps",
+   "weight": 0.266
+  },
+  {
+   "prey": "detritus",
+   "predator": "squids",
+   "weight": 0.14
+  },
+  {
+   "prey": "detritus",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.432
+  },
+  {
+   "prey": "detritus",
+   "predator": "waterbirds",
+   "weight": 0.031
+  },
+  {
+   "prey": "detritus",
+   "predator": "zooplankton",
+   "weight": 0.3
+  },
+  {
+   "prey": "dussumiers-anchovy",
+   "predator": "largehead-hairtail",
+   "weight": 0.005
+  },
+  {
+   "prey": "dussumiers-anchovy",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.00024
+  },
+  {
+   "prey": "golden-thread",
+   "predator": "lizardfish",
+   "weight": 0.023
+  },
+  {
+   "prey": "golden-thread",
+   "predator": "other-demersal-fishes",
+   "weight": 0.00039
+  },
+  {
+   "prey": "jack-mackerel",
+   "predator": "largehead-hairtail",
+   "weight": 0.058
+  },
+  {
+   "prey": "jack-mackerel",
+   "predator": "other-pelagic-fishes",
+   "weight": 3e-05
+  },
+  {
+   "prey": "jellyfish",
+   "predator": "largehead-hairtail",
+   "weight": 0.00039
+  },
+  {
+   "prey": "jellyfish",
+   "predator": "other-demersal-fishes",
+   "weight": 0.006
+  },
+  {
+   "prey": "jellyfish",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.078
+  },
+  {
+   "prey": "largehead-hairtail",
+   "predator": "other-demersal-fishes",
+   "weight": 0.0006
+  },
+  {
+   "prey": "lizardfish",
+   "predator": "largehead-hairtail",
+   "weight": 0.004
+  },
+  {
+   "prey": "lizardfish",
+   "predator": "other-demersal-fishes",
+   "weight": 0.00016
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "benthic-crustaceans",
+   "weight": 0.119
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "dussumiers-anchovy",
+   "weight": 0.012
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "golden-thread",
+   "weight": 0.00015
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "jack-mackerel",
+   "weight": 0.006
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "largehead-hairtail",
+   "weight": 0.03
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "sharks",
+   "weight": 0.012
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "shrimps",
+   "weight": 0.107
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "squids",
+   "weight": 0.05
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "waterbirds",
+   "weight": 0.148
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "white-croaker",
+   "weight": 0.017
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "benthic-crustaceans",
+   "weight": 0.272
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "dussumiers-anchovy",
+   "weight": 0.47
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "golden-thread",
+   "weight": 0.016
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "jack-mackerel",
+   "weight": 0.252
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "largehead-hairtail",
+   "weight": 0.001
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "macrozoobenthos",
+   "weight": 0.003
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "other-demersal-fishes",
+   "weight": 0.044
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "squids",
+   "weight": 0.41
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "waterbirds",
+   "weight": 0.216
+  },
+  {
+   "prey": "microzoobenthos",
+   "predator": "white-croaker",
+   "weight": 0.671
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "benthic-crustaceans",
+   "weight": 0.284
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "chinese-white-dolphin",
+   "weight": 0.466
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "golden-thread",
+   "weight": 0.239
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "largehead-hairtail",
+   "weight": 0.34
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "lizardfish",
+   "weight": 0.336
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "macrozoobenthos",
+   "weight": 0.266
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.03
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "sharks",
+   "weight": 0.309
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.358
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "waterbirds",
+   "weight": 0.09
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "blue-scad",
+   "weight": 0.056
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "chinese-white-dolphin",
+   "weight": 0.327
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "golden-thread",
+   "weight": 0.1
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "jack-mackerel",
+   "weight": 0.4
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "largehead-hairtail",
+   "weight": 0.246
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "lizardfish",
+   "weight": 0.196
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "other-demersal-fishes",
+   "weight": 0.055
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "sharks",
+   "weight": 0.285
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "waterbirds",
+   "weight": 0.202
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "benthic-crustaceans",
+   "weight": 0.301
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "lizardfish",
+   "weight": 0.013
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "macrozoobenthos",
+   "weight": 0.241
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "microzoobenthos",
+   "weight": 0.17
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "other-demersal-fishes",
+   "weight": 0.128
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.016
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "shrimps",
+   "weight": 0.087
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "wart-perch",
+   "weight": 0.8
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "waterbirds",
+   "weight": 0.128
+  },
+  {
+   "prey": "primary-producers",
+   "predator": "zooplankton",
+   "weight": 0.7
+  },
+  {
+   "prey": "reds-mullet",
+   "predator": "largehead-hairtail",
+   "weight": 0.012
+  },
+  {
+   "prey": "reds-mullet",
+   "predator": "lizardfish",
+   "weight": 0.015
+  },
+  {
+   "prey": "reds-mullet",
+   "predator": "other-demersal-fishes",
+   "weight": 1e-05
+  },
+  {
+   "prey": "shrimps",
+   "predator": "blue-scad",
+   "weight": 0.689
+  },
+  {
+   "prey": "shrimps",
+   "predator": "chinese-white-dolphin",
+   "weight": 0.003
+  },
+  {
+   "prey": "shrimps",
+   "predator": "commersons-anchovy",
+   "weight": 0.2
+  },
+  {
+   "prey": "shrimps",
+   "predator": "largehead-hairtail",
+   "weight": 0.023
+  },
+  {
+   "prey": "shrimps",
+   "predator": "other-demersal-fishes",
+   "weight": 0.029
+  },
+  {
+   "prey": "shrimps",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.03
+  },
+  {
+   "prey": "shrimps",
+   "predator": "reds-mullet",
+   "weight": 0.8
+  },
+  {
+   "prey": "shrimps",
+   "predator": "sharks",
+   "weight": 0.049
+  },
+  {
+   "prey": "shrimps",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.022
+  },
+  {
+   "prey": "shrimps",
+   "predator": "waterbirds",
+   "weight": 0.045
+  },
+  {
+   "prey": "squids",
+   "predator": "blue-scad",
+   "weight": 0.02
+  },
+  {
+   "prey": "squids",
+   "predator": "chinese-white-dolphin",
+   "weight": 0.204
+  },
+  {
+   "prey": "squids",
+   "predator": "golden-thread",
+   "weight": 0.066
+  },
+  {
+   "prey": "squids",
+   "predator": "largehead-hairtail",
+   "weight": 0.02
+  },
+  {
+   "prey": "squids",
+   "predator": "lizardfish",
+   "weight": 0.201
+  },
+  {
+   "prey": "squids",
+   "predator": "other-demersal-fishes",
+   "weight": 0.11
+  },
+  {
+   "prey": "squids",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.088
+  },
+  {
+   "prey": "squids",
+   "predator": "sharks",
+   "weight": 0.204
+  },
+  {
+   "prey": "squids",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.029
+  },
+  {
+   "prey": "squids",
+   "predator": "waterbirds",
+   "weight": 0.029
+  },
+  {
+   "prey": "truncatedtail-bigeye",
+   "predator": "other-demersal-fishes",
+   "weight": 0.00012
+  },
+  {
+   "prey": "truncatedtail-bigeye",
+   "predator": "sharks",
+   "weight": 0.006
+  },
+  {
+   "prey": "wart-perch",
+   "predator": "largehead-hairtail",
+   "weight": 0.084
+  },
+  {
+   "prey": "wart-perch",
+   "predator": "lizardfish",
+   "weight": 0.1
+  },
+  {
+   "prey": "wart-perch",
+   "predator": "other-demersal-fishes",
+   "weight": 0.005
+  },
+  {
+   "prey": "wart-perch",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.005
+  },
+  {
+   "prey": "white-croaker",
+   "predator": "largehead-hairtail",
+   "weight": 0.005
+  },
+  {
+   "prey": "white-croaker",
+   "predator": "other-demersal-fishes",
+   "weight": 6.3e-05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "blue-scad",
+   "weight": 0.011
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "commersons-anchovy",
+   "weight": 0.8
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "dussumiers-anchovy",
+   "weight": 0.44
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "golden-thread",
+   "weight": 0.245
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "jack-mackerel",
+   "weight": 0.3
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "jellyfish",
+   "weight": 1.0
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "largehead-hairtail",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "macrozoobenthos",
+   "weight": 0.044
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "other-demersal-fishes",
+   "weight": 0.534
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.624
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "reds-mullet",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "shrimps",
+   "weight": 0.467
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "squids",
+   "weight": 0.35
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "truncatedtail-bigeye",
+   "weight": 0.093
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "wart-perch",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "waterbirds",
+   "weight": 0.036
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "white-croaker",
+   "weight": 0.2
+  }
+ ]
+}

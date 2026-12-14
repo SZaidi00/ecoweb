@@ -250,6 +250,21 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.ecolmodel.2015.05.026',
     note: 'Tecchio et al. 2015, Ecological Modelling 312:91-101 (open Archimer manuscript); common diet matrix Table 2 and Fosse Sud balanced trophic levels (supplementary Table 3), 15 functional groups at source resolution; two printed self-loops and the Import row omitted as non-edges.',
   },
+  {
+    name: 'Gulf of Nicoya',
+    href: 'https://revistas.ucr.ac.cr/index.php/rbt/article/view/29645',
+    note: 'Wolff, Koch, Chavarría & Vargas 1998, Revista de Biología Tropical 46(S6):63-79 (open UCR archive); diet matrix Table 3 and groups Table 1, cross-checked against the machine-readable reprint in Wolff 2006 (54(S1):69-86, Table 1), 21 groups mapped one-to-one; five cannibalism self-loops omitted.',
+  },
+  {
+    name: 'Aiguillon Cove',
+    href: 'https://doi.org/10.1016/j.ecss.2006.04.001',
+    note: 'Degré et al. 2006, Estuarine, Coastal and Shelf Science 69(1-2):107-124 (open HAL manuscript); summer (15 Mar-14 Oct) coupled inverse-model solution, consumer diet percentages and flows Table 5, physical fluxes Table 4, 16 compartments at source resolution; two cannibalism self-loops and detritus internal loops omitted.',
+  },
+  {
+    name: 'Pearl River Estuary',
+    href: 'https://doi.org/10.1016/j.ocecoaman.2009.04.005',
+    note: 'Duan, Li, Liu, Jiang & Failler 2008/2009, Ocean & Coastal Management 52(7):359-367 (open preprint via University of Portsmouth research portal); diet composition matrix Table 2, 26 groups merged to 25 nodes (producers pooled); within-group self-loops omitted.',
+  },
 ]
 
 function ArrowUpRightIcon() {

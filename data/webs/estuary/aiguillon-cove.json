@@ -1,0 +1,449 @@
+{
+  "meta": {
+    "id": "aiguillon-cove",
+    "name": "Aiguillon Cove",
+    "location": "Aiguillon Cove (Baie de l'Aiguillon), Sèvre Niortaise estuary, Nouvelle-Aquitaine, France",
+    "biome": "estuary",
+    "lat": 46.3,
+    "lng": -1.15,
+    "provenance": "empirical",
+    "tagline": "Tidal detritus feeds the mudflat — and grazing mullet carry 30% of their carbon budget back out to sea",
+    "citations": [
+      "Degré, D., Leguerrier, D., Armynot du Chatelet, E., Rzeznik, J., Auguet, J.-C., Dupuy, C., Marquis, E., Fichet, D., Struski, C., Joyeux, E., Sauriau, P.-G. & Niquil, N. (2006). Comparative analysis of the food webs of two intertidal mudflats during two seasons using inverse modelling: Aiguillon Cove and Brouage Mudflat, France. Estuarine, Coastal and Shelf Science 69(1-2): 107-124. https://doi.org/10.1016/j.ecss.2006.04.001",
+      "Matrix, compartments and flows: Aiguillon Cove summer (15 March - 14 October) solution of the coupled two-season linear-inverse model - compartments and biomasses = Table 1 of the open HAL manuscript (https://hal.science/hal-00096044/document); fixed seasonal equations = Table 2; annual inequalities = Table 3; physical inputs, exports, resuspension and respiration = Table 4; internal biological flows and printed consumer diet percentages = Table 5; whole-system sums and detritivory/herbivory ratios = Table 6. Companion inter-site comparison: Leguerrier, Degré & Niquil (2007), Estuarine, Coastal and Shelf Science 74: 403-418 (https://doi.org/10.1016/j.ecss.2007.04.014), not mixed into this web."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecss.2006.04.001",
+    "licenseNote": "Structure, biomasses and diet composition are the coupled two-season inverse-analysis (linear inverse model) solution of Degré et al. (2006) for Aiguillon Cove (Baie de l'Aiguillon, mouth of the Sèvre Niortaise, French Atlantic coast), normalized per m2 of intertidal flat. One source season is shown: summer (15 March - 14 October, 7-month mean, flows in gC m-2 month-1). Summer was chosen over winter because in the winter solution pelagic microfauna (pmic) has zero ingestion - an artifact the authors explicitly flag in Section 4 ('a mathematical artefact that the consumption in this compartment occurred only during summertime', since microfauna were constrained only at the annual scale); in summer all 16 compartments have resolved food sources. All 16 Aiguillon compartments are used 1:1 at source resolution - nothing pooled with Brouage, averaged across seasons, split or merged. Edge weights are the consumer diet percentages printed in Table 5 ('Diet of the consumer (%)'), cross-checked cell-by-cell against flow / total consumer intake from the printed Table 5 flows. None of the internal biological flows in Table 5 were fixed directly by equations ('No flow value is in bold as no flow was directly determined by equations'): they are least-squares inverse-model estimates under sparse constraints (several diets were set from literature availability ranges), not stomach-content measurements. Only consumption links are drawn (26 weighted edges). Omitted per atlas convention and the source's own accounting: the two printed diagonal self-loops (annelids to annelids 0.09, arthropods to arthropods 0.08 - drawn diet weights for those two predators sum to 0.91 each, with printed shares left un-renormalized); the two detritus self-loops (pdet to pdet 42.3 and bdet to bdet 15.89, which represent bacterial uptake/viral lysis inside the pooled detritus+bacteria compartments, Section 2.4); all egestion and mortality flows to pelagic and benthic detritus (Table 5 flows 77-90); physical resuspension (microphytobenthos to phytoplankton, 1.74) and sedimentation (pelagic to benthic detritus, 53.11); imports, advection exports, burial, fishery harvest and respiration (Table 4); and all zero flows, including the 14 a priori null flows listed in the Table 5 caption. In Aiguillon the two detritus compartments each pool detritus and bacteria (unlike Brouage 2003, which separated bacteria); phytoplankton includes resuspended microphytobenthos. Trophic levels are not printed in the source; they are computed here by the standard Ecopath/Lindeman recursion (TL = 1 + sum of diet share x prey TL) on the drawn matrix with producers and detritus fixed at 1.0, giving a strictly upward acyclic web. Biomass metrics are Table 1 summer averages in gC m-2 (benthic foraminifera, meiofauna, juvenile fish and shorebirds have seasonal values; microphytobenthos prints only March 5.600 and October 7.556 snapshots so no single biomass metric is set; no Aiguillon biomass is printed for cultured shellfish, mullet or detritus; pelagic microfauna and mesozooplankton biomasses were borrowed from the Bay of Biscay and Marennes-Oleron Bay respectively). Import, export and respiration metrics are summer flows in gC m-2 month-1 from Tables 2 and 4: 'import' for microphytobenthos is the fixed net primary production (32.1) and for phytoplankton the printed gross primary production (0.80, since net production was bounded only annually). Stage-3 curation note: the Stage-1/2 region files recommended picking either Brouage or Aiguillon rather than both; Brouage had already shipped, and Aiguillon was curated when the user requested the remaining verified France candidate - flag for human review whether both mudflats should remain in the atlas. The map pin (46.30, -1.15) is the study site's location in central Aiguillon Cove (Figure 1). Reuse requires citing Degré et al. (2006).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-13"
+  },
+  "nodes": [
+    {
+      "id": "shorebirds",
+      "displayName": "Shorebirds",
+      "kind": "functional-group",
+      "functionalRole": "top-consumer",
+      "description": "Migratory waders wintering on the cove - mainly dunlins (Calidris alpina), knots (Calidris canutus) and black-tailed godwits (Limosa limosa), counted monthly by the Baie de l'Aiguillon Nature Reserve managers. They sit at the top of the web (trophic level 3.08, nothing eats them): in summer their diet is wild bivalves (55%), mudsnails (20%), annelids (20%) and benthic arthropods (5%), totalling just 0.016 gC m-2 month-1 (fixed from bird counts and the Wolff et al. 1975 equation). Bird activity jumps 139% in winter when migrants arrive, yet their predation removes only 1-2% of Aiguillon's macrofauna biomass per season - far weaker top-down control than on neighbouring Brouage (11-23%). Functional group pooling the source's 'shorebirds' compartment (limi), whose species are named but not resolved individually. Metrics are summer values in gC m-2 (biomass, Table 1) and gC m-2 month-1 (export and respiration, Table 4).",
+      "metrics": {
+        "biomass": 0.055,
+        "export": 0.01,
+        "respiration": 0.01
+      },
+      "layout": {
+        "x": 62,
+        "y": 80
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shorebird"
+      },
+      "trophicLevel": 3.08
+    },
+    {
+      "id": "juvenile-flatfish",
+      "displayName": "Juvenile flatfish",
+      "kind": "functional-group",
+      "functionalRole": "intermediate-consumer",
+      "description": "Young carnivorous flatfish - mainly common sole (Solea solea) recruiting to the cove, one of the Bay of Biscay's key nursery grounds. In the Aiguillon model they are specialist bivalve predators: 100% of their summer diet is wild bivalves (0.05 gC m-2 month-1, trophic level 3.0), while the a priori links to annelids and meiofauna resolved to zero. They feed most heavily in summer (taking 3.3% of macrofauna biomass vs 1.1% in winter), and nothing in the model preys on them. Functional group pooling the source's 'juvenile fish' compartment (pjuv), dominated by juvenile sole but not resolved to a single species. Metrics are summer values: biomass in gC m-2 (Table 1, Breton Sound nursery surveys) and export/respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.007,
+        "export": 0.01,
+        "respiration": 0.02
+      },
+      "layout": {
+        "x": 32,
+        "y": 76
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_sole"
+      },
+      "trophicLevel": 3.0
+    },
+    {
+      "id": "arthropods",
+      "displayName": "Benthic arthropods",
+      "kind": "functional-group",
+      "functionalRole": "intermediate-consumer",
+      "description": "Benthic crustaceans over 1 mm - amphipods, isopods and small crabs and shrimps living on and in the mud. They are both predators and detritivores: in summer they eat benthic detritus (48%), wild bivalves (30%), benthic foraminifera (10%) and mudsnails (3%); the source also prints an 8% cannibalism term (column sums to 99% through source rounding), omitted here as a self-loop so drawn weights sum to 0.91. Their diet was constrained from wide literature ranges (50-100% detritivory, 20-70% carnivory), and their modelled production hit the maximum the inverse analysis allowed. Shorebirds take 5% of their diet from them. Functional group pooling the source's 'arthropods' compartment (bart), classified as a whole without species resolution. Metrics are summer values: biomass in gC m-2 (Table 1) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.285,
+        "respiration": 3.13
+      },
+      "layout": {
+        "x": 56,
+        "y": 52
+      },
+      "trophicLevel": 2.34
+    },
+    {
+      "id": "annelids-and-nemerteans",
+      "displayName": "Annelids & nemerteans",
+      "kind": "functional-group",
+      "functionalRole": "intermediate-consumer",
+      "description": "Polychaete worms and ribbon worms of the sediment - mainly Hediste diversicolor, Neanthes succinea and Nephtys hombergii. They mix grazing, carnivory and detritus feeding: in summer their 6.08 gC m-2 month-1 intake is microphytobenthos (29%), meiofauna (27%), benthic detritus (21%) and benthic foraminifera (14%), plus 9% cannibalism within the annelid guild (printed in Table 5, omitted here as a self-loop so drawn weights sum to 0.91). Diet shares were averaged from literature ranges across the three main polychaetes. They are a major prey of shorebirds (20% of bird diet; trophic level 2.32). Functional group pooling the source's 'annelids & nemerteans' compartment (bann / nn). Metrics are summer values: biomass in gC m-2 (Table 1) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.871,
+        "respiration": 3.98
+      },
+      "layout": {
+        "x": 28,
+        "y": 52
+      },
+      "trophicLevel": 2.32
+    },
+    {
+      "id": "benthic-foraminifera",
+      "displayName": "Benthic foraminifera",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled shelled protists living in the surface sediment, counted in March and October 2002 cores across 91 stations. They are one of the most active living compartments in Aiguillon Cove: in summer they consume 10.73 gC m-2 month-1, grazing microphytobenthos (70%) and ingesting benthic detritus (30%). Annelids take 14% of their diet from foraminifera and benthic arthropods 10%. Functional group pooling the source's 'benthic foraminifera' compartment (bfor), whose species were enumerated for palaeo-sea-level work rather than resolved into separate diet nodes. Metrics are summer values: biomass in gC m-2 (Table 1, Armynot du Chatelet et al. 2005) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.35,
+        "respiration": 8.19
+      },
+      "layout": {
+        "x": 32,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Foraminifera"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Wild bivalves",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "The peppery furrow shell (Scrobicularia plana) and Baltic tellin (Macoma balthica) - the largest wild macrobenthic compartment in Aiguillon Cove, tracked monthly at two stations from January 2002 to April 2003. Unlike classic filter feeders, Aiguillon's bivalves run overwhelmingly on detritus: 70% of their summer diet is pelagic detritus (12.07 gC m-2 month-1) and 21% benthic detritus (3.67), with only 9% microphytobenthos grazing (1.50, which drops to zero in winter). They are the linchpin prey of the upper web: juvenile flatfish eat 100% bivalves, shorebirds 55% and benthic arthropods 30%. The sensitivity analysis singled out bivalve production as a top driver of the whole cove's fluxes. Functional group pooling the source's 'bivalves' compartment (bbiv). Metrics are summer values: biomass in gC m-2 (Table 1; March 2.513, October 3.292) and respiration in gC m-2 month-1 (Table 4; mortality plus egestion fixed at 15.4).",
+      "metrics": {
+        "biomass": 2.999,
+        "respiration": 1.84
+      },
+      "layout": {
+        "x": 44,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Scrobicularia_plana"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "cultured-oysters-and-mussels",
+      "displayName": "Cultured oysters & mussels",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Farmed Pacific oysters (Crassostrea gigas) and mussels (Mytilus edulis) grown on tidal racks and tables - about 2% mussel culture and 1% oyster culture on a mean square metre of the cove, far less than in Marennes-Oleron Bay. In Aiguillon's summer solution they filter pelagic detritus alone (1.32 gC m-2 month-1, 100% of diet); the a priori links to phytoplankton and pelagic microfauna resolved to zero. Commercial harvest removes 0.02 gC m-2 month-1, with 0.35 gC m-2 month-1 of pseudo-faeces and mortality sinking to benthic detritus. Functional group pooling the source's 'oysters & mussels' (shellfish culture) compartment (cult), which the paper defines as C. gigas plus M. edulis in Aiguillon. No Aiguillon biomass is printed; metrics are summer export (harvest, Table 2/4) and respiration (Table 4) in gC m-2 month-1.",
+      "metrics": {
+        "export": 0.02,
+        "respiration": 0.15
+      },
+      "layout": {
+        "x": 56,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pacific_oyster"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "grazing-mullet",
+      "displayName": "Grazing mullet",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Thinlip mullet (Liza ramada, also Chelon ramada) and other grazing fish riding the tide onto the flats and salt-marsh creeks. Mullet are the cove's biggest animal consumer and its signature export vector: in summer they eat 23.44 gC m-2 month-1, split almost evenly between microphytobenthos (51%) and benthic detritus (49%), and export 7.03 gC m-2 month-1 - 30% of their total activity - carrying locally grown mudflat carbon out of the system. In Brouage their activity was a fraction of this. The authors caution that mullet were nearly unconstrained by local data and the exported biomass implies unrealistically high standing stocks if taken literally. Functional group pooling the source's 'grazing fish' compartment (bmul), dominated by Liza ramada. No Aiguillon biomass is printed; metrics are summer export and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "export": 7.03,
+        "respiration": 9.43
+      },
+      "layout": {
+        "x": 68,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Thinlip_mullet"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Interstitial animals between 63 um and 1 mm - mainly nematodes with a few copepods - living between the mud grains. In Aiguillon Cove they are pure detritivores: 100% of their summer intake (13.34 gC m-2 month-1) comes from benthic detritus, and the a priori link to microphytobenthos resolved to zero in both seasons (unlike Brouage, where nematodes heavily grazed the biofilm). They pass that energy up to annelids, which take 27% of their diet from meiofauna; the paper stresses meiofauna should never be omitted from mudflat food-web models because they structure energy transfer between levels. Functional group pooling the source's 'meiofauna' compartment (bnem). Metrics are summer values: biomass in gC m-2 (Table 1, Fichet unpub. data) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.992,
+        "respiration": 6.17
+      },
+      "layout": {
+        "x": 20,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Mesozooplankton",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Copepods and other mesozooplankton (roughly 0.2-5 mm) swept over the mudflat by the tide. In summer they take 69% of their diet from pelagic detritus (1.22 gC m-2 month-1) and 31% from phytoplankton (0.56, the model's fixed grazing constraint in Table 2). Aiguillon had no local mesozooplankton measurements: biomass (0.102 gC m-2 summer) was borrowed from Marennes-Oleron Bay (Sautour & Castel 1993) and parameters came from literature ranges. Tidal export carries 0.71 gC m-2 month-1 out of the cove. Functional group pooling the source's 'mesozooplankton' compartment (pmes), mainly copepods. Metrics are summer biomass (Table 1, Marennes-Oleron Bay value) and export/respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.102,
+        "export": 0.71,
+        "respiration": 0.25
+      },
+      "layout": {
+        "x": 82,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Copepod"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "mudsnails",
+      "displayName": "Mudsnails",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Small grazing and deposit-feeding gastropods of the flats, overwhelmingly the laver spire shell Hydrobia ulvae (now Peringia ulvae), whose population dynamics were followed monthly. In Aiguillon Cove they are strict biofilm grazers: 100% of their summer diet is microphytobenthos (1.30 gC m-2 month-1, fixed in Table 2, with 50% of grazing assumed to occur during daytime low tide), while the benthic-detritus link resolved to zero (in Brouage, by contrast, gastropods took 80% detritus). Shorebirds take 20% of their diet from mudsnails and benthic arthropods 3%. Functional group pooling the source's 'gastropods' compartment (bgas), dominated by H. ulvae. Metrics are summer values: biomass in gC m-2 (Table 1; peaks at 1.655 in October) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 1.098,
+        "respiration": 0.91
+      },
+      "layout": {
+        "x": 8,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Peringia_ulvae"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "pelagic-microfauna",
+      "displayName": "Pelagic microfauna",
+      "kind": "functional-group",
+      "functionalRole": "primary-consumer",
+      "description": "Microzooplankton of the turbid water column - ciliates and heterotrophic flagellates. In the summer solution they consume pelagic detritus alone (9.24 gC m-2 month-1, 100% of diet), and tidal advection exports 8.13 gC m-2 month-1 off the flats. Honesty caveat from the source: the authors explicitly state that microfauna activity appearing only in summer is a mathematical artefact of annual-only constraints (winter ingestion collapsed to zero), so this compartment was not interpreted in the paper's discussion; the summer season is shown here so every consumer retains its modelled food source. Local Aiguillon data were missing, so biomass (0.027 gC m-2 summer) was taken from the Bay of Biscay (Table 1). Functional group pooling the source's 'pelagic microfauna' compartment (pmic). Metrics are summer biomass (Table 1) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "biomass": 0.027,
+        "respiration": 1.11
+      },
+      "layout": {
+        "x": 94,
+        "y": 30
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ciliate"
+      },
+      "trophicLevel": 2.0
+    },
+    {
+      "id": "benthic-detritus",
+      "displayName": "Benthic detritus & bacteria",
+      "kind": "functional-group",
+      "functionalRole": "detritus",
+      "description": "Organic matter in the sediment pooled together with its decomposer bacteria - in Aiguillon Cove (unlike the 2003 Brouage model) benthic POC, DOC and benthic bacteria form a single compartment. It receives 53.11 gC m-2 month-1 of sinking pelagic detritus plus egestion and mortality from across the flats (wild bivalves 13.68, mullet 6.98, meiofauna 5.34, annelids 1.47, arthropods 1.54, foraminifera 1.07, mudsnails 0.26, cultured shellfish 0.35). It is eaten by meiofauna (100% of diet) and by mullet (49%), arthropods (48%), foraminifera (30%), bivalves (21%) and annelids (21%). The printed internal loop (bdet to bdet, 15.89) represents bacterial uptake and remineralisation inside this pooled compartment and is omitted as a self-loop; bacterial respiration is 14.30 and burial exports 31.96 gC m-2 month-1. Functional group pooling benthic detritus and bacteria (bdet, Table 1); no Aiguillon biomass is printed. Respiration metric is in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "respiration": 14.3
+      },
+      "layout": {
+        "x": 64,
+        "y": 6
+      },
+      "trophicLevel": 1.0
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "functionalRole": "producer",
+      "description": "The living diatom biofilm coating the intertidal mud - Aiguillon Cove's primary producer by a wide margin. Summer net primary production is fixed at 32.1 gC m-2 month-1 (~1.1 gC m-2 per day; 26.01 in winter), more than 97% of the cove's local primary production. It feeds grazing mullet (11.99 gC m-2 month-1), benthic foraminifera (7.51), annelids (1.77), mudsnails (1.30) and wild bivalves (1.50); only 1.74 (6.3% of production) is resuspended into the water column in summer, versus 30% in winter storms, and 10.44 is respired. Table 1 reports standing stocks of 5.600 gC m-2 in March and 7.556 in October (no seasonal average printed, so no single biomass metric is set). Functional group matching the source's 'microphytobenthos' compartment (bphy). Import metric = net primary production (Table 2) and respiration in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "import": 32.1,
+        "respiration": 10.44
+      },
+      "layout": {
+        "x": 18,
+        "y": 8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Microphytobenthos"
+      },
+      "trophicLevel": 1.0
+    },
+    {
+      "id": "pelagic-detritus",
+      "displayName": "Pelagic detritus & bacteria",
+      "kind": "functional-group",
+      "functionalRole": "detritus",
+      "description": "Suspended particulate and dissolved organic matter in the water column pooled with pelagic bacteria (unlike Brouage 2003, where bacteria, DOC and POC were separate compartments). This is the cove's largest single material gateway: in summer the tide and Sevre Niortaise River import 194.08 + 5.23 = 199.31 gC m-2 month-1 of detritus, dwarfing local primary production, while 85.08 is exported and 53.11 sinks to the sediment. Within the web it feeds wild bivalves (70% of their diet), pelagic microfauna (100%), cultured oysters and mussels (100%) and mesozooplankton (69%). The printed internal loop (pdet to pdet, 42.3) is bacterial uptake and viral lysis inside the pooled compartment and is omitted as a self-loop; bacterial respiration is 38.07 gC m-2 month-1. Functional group pooling pelagic detritus and bacteria (pdet, Table 1); no Aiguillon biomass is printed. Respiration metric is in gC m-2 month-1 (Table 4).",
+      "metrics": {
+        "respiration": 38.07
+      },
+      "layout": {
+        "x": 88,
+        "y": 6
+      },
+      "trophicLevel": 1.0
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "functionalRole": "producer",
+      "description": "Microalgae suspended in the turbid water column (mean depth 3.3 m over the flats), pooled in Table 1 with microphytobenthos resuspended off the sediment. The compartment is fed by oceanic inflow through the Pertuis Breton (20.10 gC m-2 month-1 in summer), the Sevre Niortaise River (2.85), local gross primary production (0.80) and resuspended biofilm (1.74). Mesozooplankton take 31% of their diet from it, and tidal advection exports 24.87 gC m-2 month-1 back to the sea - part of the cove's net export of living, high-quality organic matter. Functional group matching the source's 'phytoplankton & resuspended microphytobenthos' compartment (pphy). Metrics are summer values in gC m-2 (biomass, Table 1, REPHY network) and gC m-2 month-1 (import = gross primary production, Table 4 flow 22, since net production was only bounded annually at 1.14-2.86 in Table 3; export and respiration, Table 4).",
+      "metrics": {
+        "biomass": 0.709,
+        "import": 0.8,
+        "export": 24.87,
+        "respiration": 0.04
+      },
+      "layout": {
+        "x": 40,
+        "y": 8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "trophicLevel": 1.0
+    }
+  ],
+  "edges": [
+    {
+      "prey": "pelagic-detritus",
+      "predator": "pelagic-microfauna",
+      "weight": 1.0
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "benthic-foraminifera",
+      "weight": 0.7
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "benthic-foraminifera",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.31
+    },
+    {
+      "prey": "pelagic-detritus",
+      "predator": "mesozooplankton",
+      "weight": 0.69
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "meiofauna",
+      "weight": 1.0
+    },
+    {
+      "prey": "pelagic-detritus",
+      "predator": "bivalves",
+      "weight": 0.7
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "bivalves",
+      "weight": 0.09
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "bivalves",
+      "weight": 0.21
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "mudsnails",
+      "weight": 1.0
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "annelids-and-nemerteans",
+      "weight": 0.29
+    },
+    {
+      "prey": "benthic-foraminifera",
+      "predator": "annelids-and-nemerteans",
+      "weight": 0.14
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "annelids-and-nemerteans",
+      "weight": 0.27
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "annelids-and-nemerteans",
+      "weight": 0.21
+    },
+    {
+      "prey": "benthic-foraminifera",
+      "predator": "arthropods",
+      "weight": 0.1
+    },
+    {
+      "prey": "bivalves",
+      "predator": "arthropods",
+      "weight": 0.3
+    },
+    {
+      "prey": "mudsnails",
+      "predator": "arthropods",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "arthropods",
+      "weight": 0.48
+    },
+    {
+      "prey": "pelagic-detritus",
+      "predator": "cultured-oysters-and-mussels",
+      "weight": 1.0
+    },
+    {
+      "prey": "bivalves",
+      "predator": "juvenile-flatfish",
+      "weight": 1.0
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "grazing-mullet",
+      "weight": 0.51
+    },
+    {
+      "prey": "benthic-detritus",
+      "predator": "grazing-mullet",
+      "weight": 0.49
+    },
+    {
+      "prey": "bivalves",
+      "predator": "shorebirds",
+      "weight": 0.55
+    },
+    {
+      "prey": "mudsnails",
+      "predator": "shorebirds",
+      "weight": 0.2
+    },
+    {
+      "prey": "annelids-and-nemerteans",
+      "predator": "shorebirds",
+      "weight": 0.2
+    },
+    {
+      "prey": "arthropods",
+      "predator": "shorebirds",
+      "weight": 0.05
+    }
+  ]
+}

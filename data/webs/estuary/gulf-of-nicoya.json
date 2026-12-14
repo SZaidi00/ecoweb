@@ -1,0 +1,953 @@
+{
+  "meta": {
+    "id": "gulf-of-nicoya",
+    "name": "Gulf of Nicoya",
+    "location": "Gulf of Nicoya, Puntarenas & Guanacaste, Costa Rica",
+    "biome": "estuary",
+    "lat": 9.8,
+    "lng": -84.8,
+    "provenance": "empirical",
+    "tagline": "Overexploited shrimps turn mangrove detritus into food for 12 predator guilds in Costa Rica's most fished estuary",
+    "citations": [
+      "Wolff, M., Koch, V., Chavarria, J.B. & Vargas, J.A. (1998). A trophic flow model of the Golfo de Nicoya, Costa Rica. Revista de Biologia Tropical 46(S6):63-79. Open journal archive record: https://revistas.ucr.ac.cr/index.php/rbt/article/view/29645 (open PDF: https://revistas.ucr.ac.cr/index.php/rbt/article/download/29645/29628). Group composition = Table 1 (p. 69); input parameters & balanced biomass = Table 2 (p. 70); prey-predator diet matrix = Table 3 (p. 72).",
+      "Wolff, M. (2006). Biomass flow structure and resource potential of two mangrove estuaries: insights from comparative modelling in Costa Rica and Brazil. Revista de Biologia Tropical 54(S1):69-86. Open PDF: https://tropicalstudies.org/rbt/attachments/suppls/sup54-1%20EACR%20IV/Wolff%20M%20-%20Biomass%20flow%20structure.pdf. Machine-readable reprint of the same 1993-95 Gulf of Nicoya model: balanced trophic levels, biomasses and full diet matrix = Table 1 (p. 74); Mixed Trophic Impact analysis = Table 4 (p. 80).",
+      "Registry: EcoBase model 677 (https://ecobase.ecopath.org/php/protect/base_model.php?lang=&provenance=web&ident=&pass=&action=base&model=677), Gulf of Nicoya estuary, 1993-1995, 21 functional groups, 1 fleet."
+    ],
+    "sourceUrl": "https://revistas.ucr.ac.cr/index.php/rbt/article/view/29645",
+    "licenseNote": "Structure, balanced trophic levels, biomasses and diet composition are from the 1993-95 Ecopath II model of the Gulf of Nicoya (Wolff et al. 1998, Rev. Biol. Trop. 46(S6):63-79; 1,530 km2 study area), built from RV Skimmer (1979-81) and RV Victor Hensen (1993/94) surveys, INCOPESCA landing statistics, CIMAR/UCR benthic and plankton studies, and published diet literature. All 21 source compartments are used one-to-one within this atlas's 25-node ceiling - nothing pooled further, split, or blended with the 2013 Alms & Wolff (2019) snapshot or with Golfo Dulce. Every compartment is encoded as a functional-group node because even the narrowest source guilds pool multiple species (e.g. Squids = 2 species, Lizardfish = 3 species, Sea catfish = 4+ species). All 21 aggregation statements quote the exact taxa listed in Wolff et al. (1998) Table 1. The printed DOI 10.15517/rbt.v46i6.29645 does not resolve (HTTP 404; never deposited in Crossref), so citations use the live UCR journal archive URLs. Edge weights are the printed diet fractions of prey in predator diets, verified cell-for-cell across two independent open sources: Wolff et al. (1998) Table 3 (scanned PDF p. 72) and Wolff (2006) Table 1 (machine-readable PDF p. 74). Both print the 17 consumer columns (groups 4-20) and omit producer columns 1-3 and detritus column 21, which have no consumption; all 17 printed columns sum to 1.000 as published (118 non-zero cells). Five diagonal within-group cannibalism cells (Zooplankton 0.05, Squids 0.10, Scianids & Lutjanids 0.01, Morays & eels 0.02, Endobenthos 0.04) are omitted as self-edges per atlas convention, so those five columns sum to 0.95, 0.90, 0.99, 0.98 and 0.96 respectively. All 113 retained edges are weighted (0% qualitative). Trophic levels are the published balanced Ecopath values from Wolff (2006) Table 1, independently reproduced to within +/-0.0044 by solving TL_j = 1 + sum_i DC_ij x TL_i on the full 21-group matrix including self-loops. Biomass metrics (t/km2 wet weight = g/m2) are Wolff (2006) Table 1 values (identical to the balanced values in brackets in Wolff et al. 1998 Table 2; Detritus has no printed biomass and carries no metrics). Nine printed omnivory/intraguild links where predator TL is slightly below prey TL (Zooplankton 2.05 -> Epibenthos 2.01 at 0.01; Squids 3.54 -> Small demersals 3.03 at 0.03, Sea catfish 3.50 at 0.10, Sea & shore birds 3.35 at 0.05; Flatfish 3.08 -> Small demersals 3.03 at 0.05; Snappers & grunts 3.67 -> Lizardfish 3.64 at 0.05 and Scianids & lutjanids 3.62 at 0.05; Lizardfish 3.64 -> Scianids & lutjanids 3.62 at 0.02; Rays & sharks 3.90 -> Morays & eels 3.84 at 0.02) are retained as published. The fishery (total catch 3.38 t/km2/yr, mean trophic level 4.06, 0.3% gross efficiency) is not a compartment in the printed diet matrix and is documented in descriptions/metadata rather than added as an unsourced node. Biome-saturation note: estuary already exceeds the soft cap of 3 webs; this build follows the explicit Stage-2 recommendation in verified/costa-rica.md to ship Gulf of Nicoya first as Costa Rica's highest-scoring Tier 1 candidate while holding back Golfo Dulce. Source articles and tables are (c) Universidad de Costa Rica / Revista de Biologia Tropical; reuse requires citing Wolff et al. (1998) and Wolff (2006). Map pin (9.8, -84.8) marks the central interior basin of the gulf.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-13"
+  },
+  "nodes": [
+    {
+      "id": "rays-and-sharks",
+      "displayName": "Rays & sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Rays & sharks - the Gulf of Nicoya's apex predator compartment (trophic level 3.90). They are opportunistic predators of the seafloor and lower water column, eating epibenthos (20% of diet), small demersal fish (16%), predatory crabs (15%), sea catfish (10%), small pelagic fish (10%), flatfish (8%), shrimps (5%), scianids & lutjanids (5%), snappers & grunts (4%), morays & eels (3%), carangids (2%) and lizardfish (2%). Only morays & eels take a small share (3% of their diet) back. Rays & sharks also sit near the mean trophic level of the gulf's fishery (4.06). Functional group pooling six named elasmobranchs and other rays and sharks measured together in Wolff et al. (1998) Table 1 - Dasyatis longus (now Hypanus longus), Urotrygon chilensis, Raya velezi, Rhinobates leucorhynchus, Narcine brasiliensis and the brown smoothhound shark Mustelus lunulatus - because the source model did not resolve their diets separately. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hypanus_longus"
+      },
+      "metrics": {
+        "biomass": 0.09
+      },
+      "layout": {
+        "x": 72,
+        "y": 90
+      }
+    },
+    {
+      "id": "morays-and-eels",
+      "displayName": "Morays & eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.84,
+      "functionalRole": "top-consumer",
+      "description": "Morays & eels - large predatory eels of the gulf's reefs, mangrove roots and soft bottoms (trophic level 3.84). They eat epibenthos (30% of diet), small demersal fish (14%), predatory crabs (10%), flatfish (8%), shrimps (5%), squids (5%), small pelagic fish (5%), sea catfish (5%), snappers & grunts (5%), scianids & lutjanids (5%), lizardfish (4%) and rays & sharks (2%), plus 2% within-group cannibalism (omitted as a self-loop). Rays & sharks take 3% of their diet from this group. Functional group pooling Cynoponticus coniceps 'and others' measured together as the source's 'Morays & eels' compartment (Wolff et al. 1998 Table 1), because eel diets were not resolved by species. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cynoponticus_coniceps"
+      },
+      "metrics": {
+        "biomass": 0.16
+      },
+      "layout": {
+        "x": 90,
+        "y": 85
+      }
+    },
+    {
+      "id": "snappers-and-grunts",
+      "displayName": "Snappers & grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Snappers & grunts - prized predatory reef and estuarine fishes (trophic level 3.67) and a core target of the gulf's artisanal fishery. They eat epibenthos (20% of diet), small pelagic fish (18%), small demersal fish (15%), shrimps (10%), carangids (10%), zooplankton (5%), squids (5%), flatfish (5%), endobenthos (5%), predatory crabs (5%) and lizardfish (2%). They are eaten by lizardfish (5% of diet), scianids & lutjanids (5%), morays & eels (5%) and rays & sharks (4%). Functional group pooling five named fishes and other snappers, grunts and sea breams measured together in Wolff et al. (1998) Table 1 - Lutjanus guttatus, other Lutjanus spp., Haemulon scuderi, Anisotremus dovii and Calamus brachisomus - because stomach-content and landing data were aggregated into one guild. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lutjanus"
+      },
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 36,
+        "y": 88
+      }
+    },
+    {
+      "id": "lizardfish",
+      "displayName": "Lizardfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "Lizardfish - ambush predators of sandy and muddy bottoms (trophic level 3.64) that snap up prey swimming just above the sediment. Their diet is split evenly among shrimps, small pelagic fish, small demersal fish and epibenthos (20% each), plus predatory crabs (10%), flatfish (5%) and snappers & grunts (5%). They are eaten by morays & eels (4% of diet), snappers & grunts (2%), scianids & lutjanids (2%) and rays & sharks (2%). Functional group pooling three Synodus species measured together in Wolff et al. (1998) Table 1 - Synodus scituliceps, S. evermanni and S. sechurae - because the model treated the lizardfish guild as one compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Synodus_scituliceps"
+      },
+      "metrics": {
+        "biomass": 0.19
+      },
+      "layout": {
+        "x": 54,
+        "y": 86
+      }
+    },
+    {
+      "id": "carangids",
+      "displayName": "Carangids",
+      "kind": "functional-group",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "Carangids - fast-swimming jacks, pompanos and butterfishes ('Carangids & others' in the source), including the Pacific crevalle jack, a major artisanal catch (trophic level 3.63). They hunt small pelagic fish (50% of diet), squids (20%), zooplankton (12%), shrimps (6%), epibenthos (5%), predatory crabs (5%) and small demersal fish (2%). They are eaten by snappers & grunts (10% of diet) and rays & sharks (2%). Functional group pooling ten species measured together in Wolff et al. (1998) Table 1 - Caranx caninus, C. otrynter, C. speciosus, C. vinctus, Peprilus medius, P. snyderi, Selene brevortii, S. oerstedii, S. peruviana and Trachinotus paitensis - because the source grouped these similar-sized pelagic predators together. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Caranx_caninus"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 18,
+        "y": 85
+      }
+    },
+    {
+      "id": "scianids-and-lutjanids",
+      "displayName": "Scianids & lutjanids",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "Scianids & lutjanids - large croakers, corvina and snappers that are among the most important fishery targets in the inner gulf (trophic level 3.62). They eat epibenthos (35% of diet), small pelagic fish (10%), small demersal fish (10%), flatfish (10%), zooplankton (7%), shrimps (5%), squids (5%), sea catfish (5%), snappers & grunts (5%), predatory crabs (5%) and lizardfish (2%), plus 1% within-group cannibalism (omitted as a self-loop). Rays & sharks and morays & eels each take 5% of their diet from this group. Functional group pooling Cynoscion albus, C. phoxocephalus and other Cynoscion spp. measured together in Wolff et al. (1998) Table 1 (where the compartment is labelled 'Large Scianids' and reprinted as 'Scianids & Lutjanids' in Wolff 2006 Table 1 with the same diet column). Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cynoscion"
+      },
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 72,
+        "y": 81
+      }
+    },
+    {
+      "id": "squids",
+      "displayName": "Squids",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "top-consumer",
+      "description": "Squids - fast-growing cephalopod predators of the central and outer gulf (trophic level 3.54). They eat small pelagic fish (65% of diet) and shrimps (20%), plus zooplankton (5%) and 10% within-group cannibalism (omitted as a self-loop). Despite their high trophic level they are heavily preyed upon by carangids (20% of diet), sea catfish (10%), snappers & grunts (5%), scianids & lutjanids (5%), morays & eels (5%), sea & shore birds (5%) and small demersal fish (3%). Functional group pooling two squid species measured together in Wolff et al. (1998) Table 1 - Loliolopsis diomedeae and Lolliguncula panamensis - because the source did not model their diets separately. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Loliginidae"
+      },
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 28,
+        "y": 80
+      }
+    },
+    {
+      "id": "sea-catfish",
+      "displayName": "Sea catfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Sea catfish - whiskered bottom-feeding ariid catfishes ('Catfish' in the source), one of the dominant fish families of the inner gulf and a mainstay of the artisanal fishery (trophic level 3.50). They eat epibenthos (40% of diet), small pelagic fish (20%), small demersal fish (20%), shrimps (10%) and squids (10%). They are eaten by rays & sharks (10% of diet), scianids & lutjanids (5%) and morays & eels (5%). Functional group pooling four named sea catfishes and other ariids measured together in Wolff et al. (1998) Table 1 - Arius dasycephalus, A. dovii, A. platypogon and A. osculus - because the source modelled them as a single catfish compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ariidae"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 88,
+        "y": 77
+      }
+    },
+    {
+      "id": "sea-and-shore-birds",
+      "displayName": "Sea & shore birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea & shore birds - pelicans, boobies, frigatebirds, cormorants, anhingas, terns and shorebirds ('Sea/shore birds' in the source), sitting at the top of the gulf's food web with no predators in the model (trophic level 3.35). They eat small pelagic fish (45% of diet), epibenthos (30%), endobenthos (10%), shrimps (6%), squids (5%) and predatory crabs (4%). The authors note that bird biomass and consumption were rough literature-based estimates. Functional group pooling eight named seabirds and other sea/shore birds measured together in Wolff et al. (1998) Table 1 - Pelecanus spp., Podiceps dominicus, Sula spp., Phalacrocorax olivaceus, Oceanodroma microsoma, Fregata magnificens and Anhinga anhinga - because bird diets were estimated from general literature rather than species-specific local studies. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pelecanus"
+      },
+      "metrics": {
+        "biomass": 0.05
+      },
+      "layout": {
+        "x": 85,
+        "y": 65
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfish - lefteye and righteye flounders lying camouflaged on the gulf's muddy and sandy bottoms (trophic level 3.08). They eat epibenthos (60% of diet), shrimps (20%), detritus (8%), small pelagic fish (5%), endobenthos (5%) and predatory crabs (2%). They are eaten by scianids & lutjanids (10% of diet), rays & sharks (8%), morays & eels (8%), small demersal fish (5%), snappers & grunts (5%) and lizardfish (5%). Functional group pooling nine named flatfishes and other flounders measured together in Wolff et al. (1998) Table 1 - Achirus klunzingeri, Syacium ovale, S. latifrons, Symphurus chabanaudi, S. callopterus, S. elongatus, Cyclopsetta querna, Etropus crossotus and Citharichthys platophrys - because flatfish diets were aggregated into one compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Achirus_klunzingeri"
+      },
+      "metrics": {
+        "biomass": 0.78
+      },
+      "layout": {
+        "x": 25,
+        "y": 64
+      }
+    },
+    {
+      "id": "predatory-crabs",
+      "displayName": "Predatory crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory crabs - swimming crabs, mantis shrimps and other large carnivorous crustaceans of the bottom and mangrove edge (trophic level 3.05). They eat epibenthos (50% of diet), shrimps (15%), detritus (15%), endobenthos (10%) and small demersal fish (10%). They are a key link to higher predators, eaten by rays & sharks (15% of diet), morays & eels (10%), lizardfish (10%), carangids (5%), snappers & grunts (5%), scianids & lutjanids (5%), sea & shore birds (4%) and flatfish (2%). Functional group pooling seven named crustaceans plus callappid and xanthid crabs measured together in Wolff et al. (1998) Table 1 - Callinectes toxotes, C. sapidus, C. arcuatus, Portunus asper, P. iridescens, P. acuminatus, Euphylax robustus and Squilla spp. - because the source grouped these active benthic predators together. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Callinectes"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 65,
+        "y": 64
+      }
+    },
+    {
+      "id": "small-demersals",
+      "displayName": "Small demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small demersal fish - small and juvenile bottom-associated fishes ('Small demersal fish' in the source), holding the third-largest fish biomass in the gulf (trophic level 3.03). They eat epibenthos (50% of diet), shrimps (12%), microphytobenthos (10%), zooplankton (10%), flatfish (5%), endobenthos (5%), detritus (5%) and squids (3%). They are heavily preyed upon by lizardfish (20% of diet), rays & sharks (16%), snappers & grunts (15%), morays & eels (14%), scianids & lutjanids (10%), sea & shore birds (10%) and carangids (2%). Functional group pooling small and juvenile sciaenids, haemulids, triglids, gerreids, serranids, scorpaenids and gobies measured together in Wolff et al. (1998) Table 1, because bottom-trawl surveys and stomach contents did not resolve this diverse juvenile/small-fish assemblage into separate species diets. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "metrics": {
+        "biomass": 1.3
+      },
+      "layout": {
+        "x": 45,
+        "y": 66
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.53,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimps - the keystone converters of the Gulf of Nicoya (trophic level 2.53), turning mangrove litter, detritus and benthic invertebrates into prey biomass for 12 predator groups: squids (20% of diet), carangids (6%), small demersal fish (12%), flatfish (20%), sea catfish (10%), snappers & grunts (10%), lizardfish (20%), scianids & lutjanids (5%), rays & sharks (5%), morays & eels (5%), predatory crabs (15%) and sea & shore birds (6%). They eat detritus (30% of diet), zooplankton (25%), endobenthos (15%), microphytobenthos (10%), mangroves (10%) and epibenthos (10%). White shrimp (Penaeus vannamei) was the region's most heavily overfished resource: catches fell from ~1,326 t in 1983/84 to 759 t in 1995, and the source's Mixed Trophic Impact analysis shows shrimp losses ripple negatively across squids and predatory fishes while other species cannot compensate. Functional group pooling penaeid and pandalid shrimps measured together in Wolff et al. (1998) Table 1 - Penaeus spp. (dominated in the fishery by white shrimp Penaeus vannamei), Trachypenaeus spp., Solenocera spp., Sicyonia spp. and Pandalidae - because shrimp surveys and landings were aggregated by shrimp guild rather than by individual species. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Penaeus_vannamei"
+      },
+      "metrics": {
+        "biomass": 1.5
+      },
+      "layout": {
+        "x": 30,
+        "y": 42
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Small pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "primary-consumer",
+      "description": "Small pelagic fish - small schooling fishes of the open water column ('Small pelagics' in the source), holding the largest fish biomass in the model (trophic level 2.42). They eat phytoplankton (60% of diet) and zooplankton (40%). They are the principal forage fish of the gulf, eaten by squids (65% of diet), carangids (50%), sea & shore birds (45%), sea catfish (20%), lizardfish (20%), snappers & grunts (18%), scianids & lutjanids (10%), rays & sharks (10%), morays & eels (5%) and flatfish (5%). Functional group pooling four small pelagic fishes measured together in Wolff et al. (1998) Table 1 - Neopisthopterus tropicus (tropical longtail herring), Anchoa lucida, other Anchoa spp. and Opisthopterus spp. - because the source grouped these small plankton-eating schooling fishes into one forage compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "metrics": {
+        "biomass": 2.6
+      },
+      "layout": {
+        "x": 78,
+        "y": 42
+      }
+    },
+    {
+      "id": "endobenthos",
+      "displayName": "Endobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Endobenthos - infaunal invertebrates burrowing in the gulf's organic-rich mud and sand ('Endobenthos' in the source), dominated by deposit-feeding polychaete worms (trophic level 2.10). They eat detritus (62% of diet), phytoplankton (14%), microphytobenthos (10%), mangroves (5%) and zooplankton (5%), plus 4% within-group cannibalism (omitted as a self-loop). They are eaten by shrimps (15% of diet), predatory crabs (10%), sea & shore birds (10%), small demersal fish (5%), flatfish (5%) and snappers & grunts (5%). Functional group pooling capitelid and spionid polychaetes and other sediment-dwelling invertebrates measured together in Wolff et al. (1998) Table 1, because infaunal cores quantified this deposit-feeding community as a single compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      },
+      "metrics": {
+        "biomass": 0.35
+      },
+      "layout": {
+        "x": 14,
+        "y": 38
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton - drifting animals larger than 300 micrometres ('Zooplankton (>300u)' in the source) and the largest consumer of phytoplankton in the pelagic zone (trophic level 2.05). They eat phytoplankton (75% of diet) and detritus (20%), plus 5% within-group cannibalism (omitted as a self-loop). They are eaten by small pelagic fish (40% of diet), shrimps (25%), carangids (12%), small demersal fish (10%), scianids & lutjanids (7%), snappers & grunts (5%), endobenthos (5%) and epibenthos (1%). Functional group pooling neritic and oceanic copepods, bivalve larvae, foraminifers, ostracods, mysids, nauplii, fish eggs, chaetognaths and other >300-micrometre zooplankton measured together in Wolff et al. (1998) Table 1, because plankton tows were modelled as one size-fractionated compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      },
+      "metrics": {
+        "biomass": 4.0
+      },
+      "layout": {
+        "x": 58,
+        "y": 40
+      }
+    },
+    {
+      "id": "epibenthos",
+      "displayName": "Epibenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Epibenthos - bottom-dwelling and mangrove-root epifauna ('Epibenthos' in the source), holding the second-largest biomass in the entire model (12 t/km2; trophic level 2.01). About 90% of the gulf's epifaunal biomass lives on mangrove roots, whose submerged surface area is roughly twice the ground area of the mangrove forest. They eat phytoplankton (60% of diet), detritus (23%), microphytobenthos (15%), mangroves (1%) and zooplankton (1%). They are the single most important prey compartment in the web, feeding 12 predator groups including small demersal fish (50% of diet), predatory crabs (50%), flatfish (60%), sea catfish (40%), scianids & lutjanids (35%), sea & shore birds (30%), morays & eels (30%), snappers & grunts (20%), lizardfish (20%), rays & sharks (20%), shrimps (10%) and carangids (5%). Functional group pooling gastropods, bivalves, majid, parthenopid and leucosiid crabs, pagurid and diogenid hermit crabs, sea urchins and sea stars measured together in Wolff et al. (1998) Table 1, because mangrove-root and bottom epifauna were surveyed and modelled as one filter-feeding/grazing compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "metrics": {
+        "biomass": 12.0
+      },
+      "layout": {
+        "x": 40,
+        "y": 38
+      }
+    },
+    {
+      "id": "mangroves",
+      "displayName": "Mangroves",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Mangroves - tidal forests fringing the shallow inner gulf, covering only ~1% of the gulf's area (~15 km2) yet holding 75.7% of total system biomass (100 t/km2 averaged over the whole gulf; trophic level 1). They contribute only ~1% of primary production, but their twice-daily tidal flushing exports leaf litter into the detritus pool, while their aerial roots provide hard substrate for ~90% of the gulf's epifaunal biomass. Within the diet matrix they are eaten directly by shrimps (10% of diet), endobenthos (5%) and epibenthos (1%). Functional group pooling three mangrove tree genera measured together in Wolff et al. (1998) Table 1 - Rhizophora sp., Avicennia sp. and Pelliciera sp. - because mangrove litter production and biomass were modelled as a single habitat-forming producer compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mangrove"
+      },
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 12,
+        "y": 8
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microphytobenthos - microscopic benthic diatoms and algae living on the gulf's intertidal mudflats ('Microphytes' in Wolff et al. 1998 Table 1; trophic level 1). Despite holding a small standing biomass (0.5 t/km2), their high turnover fuels mudflat grazers and filter feeders: they are eaten by epibenthos (15% of diet), shrimps (10%), small demersal fish (10%) and endobenthos (10%). Functional group representing the pooled benthic diatom assemblage ('Benthic diatoms' in Wolff et al. 1998 Table 1), measured as one mudflat primary-producer compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Biofilm"
+      },
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 38,
+        "y": 8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton - suspended diatoms, dinoflagellates and other planktonic algae of the gulf's waters (trophic level 1), with a standing biomass of 6 t/km2. They are eaten by epibenthos (60% of diet), small pelagic fish (60%), zooplankton (75%) and endobenthos (14%), forming the base of the pelagic food chain alongside the detritus pathway. Functional group pooling diatoms, dinoflagellates and other phytoplankton ('Diatoms, dinoflagellates and others' in Wolff et al. 1998 Table 1), measured together as one pelagic primary-producer compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Wolff (2006) Table 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "metrics": {
+        "biomass": 6.0
+      },
+      "layout": {
+        "x": 62,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus - dead organic matter and associated decomposer bacteria ('Detritus & bacteria' in Wolff et al. 1998 Table 1; trophic level 1), fuelled heavily by mangrove leaf litter, fecal pellets from the dense epibenthos, and unconsumed plankton and benthos production. It is the single largest diet item for endobenthos (62% of diet), shrimps (30%), epibenthos (23%), zooplankton (20%), predatory crabs (15%), flatfish (8%) and small demersal fish (5%). In the model ~482 t/km2 of detritus is exported or sedimented out of the system each year. Functional group representing the pooled non-living detritus and bacteria compartment, kept as an unsplit 'black box' because the source did not partition benthic versus pelagic or particulate versus dissolved organic matter (Table 2 reports no standing biomass for this pool).",
+      "layout": {
+        "x": 88,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.75
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "mangroves",
+      "predator": "shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.25
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "squids",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "squids",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "squids",
+      "weight": 0.65
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagics",
+      "weight": 0.6
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "carangids",
+      "weight": 0.12
+    },
+    {
+      "prey": "shrimps",
+      "predator": "carangids",
+      "weight": 0.06
+    },
+    {
+      "prey": "squids",
+      "predator": "carangids",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "carangids",
+      "weight": 0.5
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "carangids",
+      "weight": 0.02
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "carangids",
+      "weight": 0.05
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "carangids",
+      "weight": 0.05
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "small-demersals",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-demersals",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "small-demersals",
+      "weight": 0.12
+    },
+    {
+      "prey": "squids",
+      "predator": "small-demersals",
+      "weight": 0.03
+    },
+    {
+      "prey": "flatfish",
+      "predator": "small-demersals",
+      "weight": 0.05
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "small-demersals",
+      "weight": 0.05
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "small-demersals",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-demersals",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "flatfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "flatfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "flatfish",
+      "weight": 0.6
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "flatfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "flatfish",
+      "weight": 0.08
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sea-catfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "squids",
+      "predator": "sea-catfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "sea-catfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "sea-catfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "sea-catfish",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "snappers-and-grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "snappers-and-grunts",
+      "weight": 0.1
+    },
+    {
+      "prey": "squids",
+      "predator": "snappers-and-grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "snappers-and-grunts",
+      "weight": 0.18
+    },
+    {
+      "prey": "carangids",
+      "predator": "snappers-and-grunts",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "snappers-and-grunts",
+      "weight": 0.15
+    },
+    {
+      "prey": "flatfish",
+      "predator": "snappers-and-grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "snappers-and-grunts",
+      "weight": 0.02
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "snappers-and-grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "snappers-and-grunts",
+      "weight": 0.2
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "snappers-and-grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "lizardfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "lizardfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "lizardfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "flatfish",
+      "predator": "lizardfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "snappers-and-grunts",
+      "predator": "lizardfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "lizardfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "lizardfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.07
+    },
+    {
+      "prey": "shrimps",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.05
+    },
+    {
+      "prey": "squids",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.1
+    },
+    {
+      "prey": "flatfish",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.1
+    },
+    {
+      "prey": "sea-catfish",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.05
+    },
+    {
+      "prey": "snappers-and-grunts",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.05
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.02
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.35
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "scianids-and-lutjanids",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "rays-and-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "rays-and-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "carangids",
+      "predator": "rays-and-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "rays-and-sharks",
+      "weight": 0.16
+    },
+    {
+      "prey": "flatfish",
+      "predator": "rays-and-sharks",
+      "weight": 0.08
+    },
+    {
+      "prey": "sea-catfish",
+      "predator": "rays-and-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "snappers-and-grunts",
+      "predator": "rays-and-sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "rays-and-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "scianids-and-lutjanids",
+      "predator": "rays-and-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "morays-and-eels",
+      "predator": "rays-and-sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "rays-and-sharks",
+      "weight": 0.2
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "rays-and-sharks",
+      "weight": 0.15
+    },
+    {
+      "prey": "shrimps",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "squids",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "morays-and-eels",
+      "weight": 0.14
+    },
+    {
+      "prey": "flatfish",
+      "predator": "morays-and-eels",
+      "weight": 0.08
+    },
+    {
+      "prey": "sea-catfish",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "snappers-and-grunts",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "morays-and-eels",
+      "weight": 0.04
+    },
+    {
+      "prey": "scianids-and-lutjanids",
+      "predator": "morays-and-eels",
+      "weight": 0.05
+    },
+    {
+      "prey": "rays-and-sharks",
+      "predator": "morays-and-eels",
+      "weight": 0.02
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "morays-and-eels",
+      "weight": 0.3
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "morays-and-eels",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "endobenthos",
+      "weight": 0.14
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "endobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "mangroves",
+      "predator": "endobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "endobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "endobenthos",
+      "weight": 0.62
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "epibenthos",
+      "weight": 0.6
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "epibenthos",
+      "weight": 0.15
+    },
+    {
+      "prey": "mangroves",
+      "predator": "epibenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "epibenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "epibenthos",
+      "weight": 0.23
+    },
+    {
+      "prey": "shrimps",
+      "predator": "predatory-crabs",
+      "weight": 0.15
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "predatory-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "predatory-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "predatory-crabs",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "predatory-crabs",
+      "weight": 0.15
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.06
+    },
+    {
+      "prey": "squids",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.45
+    },
+    {
+      "prey": "endobenthos",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.3
+    },
+    {
+      "prey": "predatory-crabs",
+      "predator": "sea-and-shore-birds",
+      "weight": 0.04
+    }
+  ]
+}
