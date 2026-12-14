@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "id": "gom-seep-macrobenthos",
+    "name": "Gulf of Mexico Cold-Seep Macrobenthos",
+    "location": "Northern Gulf of Mexico lower slope, USA (Green Canyon GC852, Atwater Valley AT340 & Alaminos Canyon AC601)",
+    "biome": "marine",
+    "lat": 27.117,
+    "lng": -91.165,
+    "provenance": "empirical",
+    "tagline": "Sulfur-oxidizing Beggiatoa mats and sunlit marine snow share a deep-seep invertebrate world 1,400–2,400 m down",
+    "citations": [
+      "Demopoulos, A.W.J., Gualtieri, D. & Kovacs, K. (2010). Food-web structure of seep sediment macrobenthos from the Gulf of Mexico. Deep-Sea Research II 57(21-23): 1972-1981. https://doi.org/10.1016/j.dsr2.2010.05.011",
+      "Demopoulos, A.W.J., Gualtieri, D. & Kovacs, K. (2012). Food-web structure of seep sediment macrobenthos from the Gulf of Mexico (Chapter 3), and Macrofaunal community structure and sediment environmental characteristics in three seep ecosystems (Chapter 4). In: Ross, S.W. et al., Deepwater Program: Studies of Gulf of Mexico lower continental slope communities related to chemosynthetic and hard substrate habitats. U.S. Geological Survey Open-File Report 2012-1032, pp. 18-44. https://pubs.usgs.gov/of/2012/1032/"
+    ],
+    "sourceUrl": "https://pubs.usgs.gov/of/2012/1032/",
+    "licenseNote": "USGS Open-File Report 2012-1032 is a U.S. Geological Survey publication (public domain unless otherwise noted; cite Demopoulos, Gualtieri & Kovacs 2012 in Ross et al. 2012); the companion journal article Demopoulos et al. 2010 is paywalled at Elsevier, and only its public abstract (USGS Publications Warehouse 70003588) is used here. The map pin is Green Canyon GC852 (27°07.0'N, 91°09.9'W, ~1,400-1,449 m, Table 3.1); nodes pool infauna across all three study sites - GC852 (~1,428 m), AC601 (~2,384-2,391 m) and AT340 (~2,222-2,255 m) - because the source's own ANOVAs found no significant site differences in consumer δ13C or δ15N (F=0.636, p=0.533; F=0.105, p=0.900, §3.3.3) or in primary-source pools (§3.3.2). Consumers follow the source's own taxonomic groups (Fig. 3.2): polychaete families named in the text (Dorvilleidae, Maldanidae, Paraonidae) are pooled back into Polychaetes, and cumaceans, gammarid amphipods and ostracods are pooled as Small crustaceans alongside the separately resolved Tanaids and Copepods, because the authors' isotope assignments operate at these broad group levels rather than per species. The source contains no predator-prey link matrix: every edge is a qualitative basal-resource link inferred by the authors from dual δ13C/δ15N signatures (240 infaunal samples, Fig. 3.2 and §3.3.3-3.4), never a gut-content observation, and no weight was invented. The published paper's two-source mixing models estimated Beggiatoa utilization at 60% to 100% across Beggiatoa-consuming infauna at Green Canyon and Atwater Valley (USGS abstract); because that is a range across taxa rather than a per-consumer diet share, it is reported here as text and NOT converted into edge weights. Two further caveats: (1) isotope assimilation does not prove exclusive diets - specialists assigned to one source may still sample others, and pooling guilds spreads a specialist's source across the guild, so the cascade simulation's equal-share split across qualitative links is a structural simplification; (2) methane-oxidizing microbes and bacterial symbionts were NOT measured isotopically in this study - they are unmeasured endmembers inferred by the authors from consumer δ13C down to -54.6‰ and δ15N of -8 to 0‰ (§3.3.3, §3.4), and are labeled as inferred producers. Bulk sediment and resuspended surface organic matter (SOM) were measured as intermediate pools between POM and Beggiatoa (Fig. 3.2) but were not uniquely partitioned into diets by the authors, so they are not drawn as separate nodes. Isopods counted in the companion community survey (Chapter 4) without isotope assignments, and one unidentified phytoplankton-feeding crustacean at GC852 (§3.3.3.1), are omitted rather than given invented diets. All trophic levels are curator-assigned (1 = basal sources, ~2 = primary consumers feeding directly on them) because the source computed no isotopic trophic positions. Reuse requires citing Demopoulos et al. 2010 and Ross et al. 2012 (USGS OFR 2012-1032).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "methanotrophic-microbes",
+      "displayName": "Methane-oxidizing microbes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Unmeasured microbes that oxidize seep methane (methane-oxidizing archaea and bacteria) into organic carbon. Functional group pooling the inferred methane-derived carbon endmember, which was NOT sampled for isotopes in this study but inferred by the authors from Green Canyon nematodes (δ13C -54.6 ± 0.1‰) and a gastropod (δ13C -50.4‰; -54.1‰ in the published abstract) - far lighter than any measured source - and from the methane endmember of Atwater Valley's intermediate consumers (§3.3.3, §3.4).",
+      "layout": { "x": 14, "y": 6 }
+    },
+    {
+      "id": "beggiatoa-bacteria",
+      "displayName": "Beggiatoa bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Filamentous sulfur-oxidizing bacteria forming visible white mats and filaments on the sediment surface around the seeps, fixing carbon chemosynthetically without sunlight. Functional group pooling the free-living Beggiatoa filaments collected from box cores (δ13C -39.4 to -22.9‰, δ15N -6.8 to 5.1‰ - the most 13C- and 15N-depleted measured source, §3.3.2). Present in 6 of 9 Green Canyon cores and 5 of 7 Atwater Valley cores; the published mixing models estimate Beggiatoa supplied 60–100% of nutrition for the infauna utilizing it at those two sites (USGS abstract).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Beggiatoa"
+      },
+      "layout": { "x": 40, "y": 6 }
+    },
+    {
+      "id": "bacterial-symbionts",
+      "displayName": "Bacterial symbionts",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Chemoautotrophic or nitrogen-fixing bacteria living on the outside (ectosymbionts) or inside of invertebrate hosts and translocating nutrition to them. Functional group pooling the inferred symbiont pathway: the source did not isolate symbionts here, but measured δ15N of -8 to 0‰ across nematodes, polychaetes, tanaids, cumaceans, gastropods and aplacophorans, a signature it attributes to bacterial symbiosis using locally fixed, 15N-depleted nitrogen (ectosymbioses are documented on seep nematodes in the cited literature, §3.3.3.3, §3.4). Edges to hosts represent nutritional translocation, not predation.",
+      "layout": { "x": 64, "y": 6 }
+    },
+    {
+      "id": "photosynthetic-pom",
+      "displayName": "Marine snow (POM)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Particulate organic matter - dead phytoplankton and other organic particles raining down from the sunlit Gulf of Mexico far above - the deep seep's direct link to photosynthesis. Functional group pooling the suspended particulate organic matter filtered from 3 L of surface seawater at each site, the most 13C- and 15N-enriched measured source (Fig. 3.2; no significant difference among the three sites, §3.3.2). Sinking flux declines with depth, making its continued importance at 1,400–2,400 m notable.",
+      "layout": { "x": 86, "y": 6 }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Gastropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Seep snails and their relatives (>300 µm) crawling through the surface sediment. Functional group pooling the gastropod molluscs measured at Green Canyon and Atwater Valley, because the source did not identify them to species. At Green Canyon, one individual was extremely 13C-depleted (δ13C -50.4‰, δ15N -1.1‰), implicating methane-oxidizing microbes, while other Green Canyon molluscs matched Beggiatoa; at Atwater Valley, gastropods were depleted relative to measured sources with low δ15N, implicating symbionts (§3.3.3.1, §3.3.3.3, §3.4).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gastropoda"
+      },
+      "layout": { "x": 4, "y": 26 }
+    },
+    {
+      "id": "aplacophorans",
+      "displayName": "Shell-less molluscs",
+      "alsoKnownAs": ["Shell-less molluscs (Aplacophora)"],
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Aplacophorans - small, shell-less, worm-like molluscs burrowing in the seep sediment. Functional group: the source identifies them only to class level (Aplacophora) at Atwater Valley, where they were among the taxa most depleted in 15N relative to measured sources - interpreted as possible bacterial symbiosis and/or unmeasured methane-derived carbon rather than photosynthetic detritus (§3.3.3.3, §3.4).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Aplacophora"
+      },
+      "layout": { "x": 12, "y": 25 }
+    },
+    {
+      "id": "nematodes",
+      "displayName": "Nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Microscopic roundworms threading the top centimetres of seep sediment - the most 13C-depleted animals in the entire study. Functional group pooling the nematodes (>300 µm fraction) measured at all three sites, because the source did not separate them by species. Green Canyon nematodes averaged δ13C -54.6 ± 0.1‰ and δ15N -6.1 ± 0.2‰ (methane-oxidizing microbes and/or symbionts), other Green Canyon and Alaminos Canyon nematodes matched chemosynthetic Beggiatoa, and Atwater Valley held both photosynthetic (POM-matching) and intermediate individuals (§3.3.3).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nematoda"
+      },
+      "layout": { "x": 20, "y": 24 }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Small crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Small benthic crustaceans other than the dominant tanaids and phytoplankton-feeding copepods. Functional group pooling three measured groups: cumaceans (hooded shrimps; photosynthetic POM at Green Canyon and Atwater Valley, plus 15N-depleted symbiotic individuals at Atwater Valley), gammarid amphipods (intermediate POM–methane/Beggiatoa at Atwater Valley), and ostracods or seed shrimps (chemoautotrophic with δ15N -4.9 to 5.2‰ at Alaminos Canyon; intermediate POM–methane/Beggiatoa at Atwater Valley). Pooled because the source resolved no species-level diets within these overlapping small-crustacean guilds (§3.3.3).",
+      "layout": { "x": 29, "y": 25 }
+    },
+    {
+      "id": "tanaids",
+      "displayName": "Tanaids",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans that dominate the seep infauna by numbers - 64% of all macrofauna in the Alaminos Canyon core and the dominant crustacean at Green Canyon and Atwater Valley (Chapter 4). Functional group pooling the tanaid crustaceans across all three sites, including the measured 'Tanaid sp. A' at Alaminos Canyon (δ13C -34.8 to -26.0‰, low δ15N, chemoautotrophic). Atwater Valley tanaids spanned 15N-depleted (symbiotic) to intermediate POM–methane/Beggiatoa signatures (§3.3.3, §4.3.2).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Tanaidacea"
+      },
+      "layout": { "x": 37, "y": 24 }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Bristle worms making up 21–57% of macrofaunal abundance across the three seeps (Chapter 4). Functional group pooling all polychaete annelids measured, following the source's own Polychaeta grouping (Fig. 3.2): Alaminos Canyon polychaetes ran on photosynthetic POM, as did Green Canyon dorvilleids (Dorvilleidae) and Atwater Valley maldanids (Maldanidae); Green Canyon polychaetes matched Beggiatoa; Atwater Valley paraonids (Paraonidae, 'paranoid' in the report's spelling) fell between POM and methane/Beggiatoa; and several polychaete species had δ15N of -8 to 0‰, implicating bacterial symbionts (§3.3.3, §3.4).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      },
+      "layout": { "x": 46, "y": 25 }
+    },
+    {
+      "id": "brittle-stars",
+      "displayName": "Brittle stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Spiny-armed echinoderms (Ophiuroidea) moving over the Green Canyon seep sediment. Functional group: the source identifies them only to class level and did not separate species. Notably, Green Canyon brittle stars appear in BOTH of the source's diet groupings - some individuals matched Beggiatoa-derived carbon and others had phytoplankton-like signatures (δ13C > -25‰, δ15N > 3‰), making them a bridge between the seep's chemosynthetic and photosynthetic energy pathways (§3.3.3.1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ophiuroidea"
+      },
+      "layout": { "x": 55, "y": 27 }
+    },
+    {
+      "id": "sipunculid",
+      "displayName": "Peanut worm",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "An unsegmented marine worm (Sipunculida) burrowing in the Alaminos Canyon seep sediment. Functional group: the source reports 'a sipunculid' at phylum level without a species name, so it is kept as one pooled node at that measured resolution. Its δ13C and δ15N values indicated nutrition from photosynthetically produced sources (sinking POM) rather than local chemosynthesis (§3.3.3.2).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sipuncula"
+      },
+      "layout": { "x": 63, "y": 25 }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small clams and their relatives in the seep sediment. Functional group pooling the bivalve molluscs explicitly resolved at Alaminos Canyon, where they derived their nutrition from photosynthetically produced sources (sinking POM) - one of the few animal groups at that 2,391 m site tied to surface photosynthesis (§3.3.3.2). At Green Canyon, molluscs were reported only at phylum level ('molluscs') without separating classes, so the explicit class-level bivalve link comes from Alaminos Canyon.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bivalvia"
+      },
+      "layout": { "x": 71, "y": 24 }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Minute crustaceans living among the Green Canyon seep sediments. Functional group: the source reports copepods at class/subclass resolution without naming species, noting individuals with enriched δ13C (> -25‰) and δ15N (> 3‰) consistent with a phytoplankton-derived diet from sinking marine snow (§3.3.3.1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Copepoda"
+      },
+      "layout": { "x": 79, "y": 25 }
+    },
+    {
+      "id": "crinoids",
+      "displayName": "Crinoids",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Feather stars and sea lilies (Crinoidea) suspending arms above the Green Canyon seep sediment to filter passing particles. Functional group: identified only to class level in the source, with no species separated. Their enriched δ13C (> -25‰) and δ15N (> 3‰) at Green Canyon indicated a phytoplankton-derived diet from sinking photosynthetic POM (§3.3.3.1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crinoidea"
+      },
+      "layout": { "x": 87, "y": 26 }
+    },
+    {
+      "id": "sea-anemone",
+      "displayName": "Sea anemone",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "A solitary tentacled cnidarian (Anthozoa) recorded at Atwater Valley. Functional group: the source reports 'an anemone' at class level with no genus or species. It holds the most enriched carbon and nitrogen signature of all 240 infaunal samples (Fig. 3.2C: roughly δ13C -17.5‰, δ15N 11.8‰) and is grouped by the authors with the animals most enriched in 13C and 15N, drawing its carbon from photosynthetic POM - with δ15N sitting ~5‰ above the POM box (§3.3.3.3).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_anemone"
+      },
+      "layout": { "x": 95, "y": 28 }
+    }
+  ],
+  "edges": [
+    { "prey": "methanotrophic-microbes", "predator": "nematodes", "qualitative": true },
+    { "prey": "methanotrophic-microbes", "predator": "gastropods", "qualitative": true },
+    { "prey": "methanotrophic-microbes", "predator": "aplacophorans", "qualitative": true },
+    { "prey": "methanotrophic-microbes", "predator": "tanaids", "qualitative": true },
+    { "prey": "methanotrophic-microbes", "predator": "polychaetes", "qualitative": true },
+    { "prey": "methanotrophic-microbes", "predator": "small-crustaceans", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "nematodes", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "gastropods", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "tanaids", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "polychaetes", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "small-crustaceans", "qualitative": true },
+    { "prey": "beggiatoa-bacteria", "predator": "brittle-stars", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "nematodes", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "gastropods", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "aplacophorans", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "small-crustaceans", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "tanaids", "qualitative": true },
+    { "prey": "bacterial-symbionts", "predator": "polychaetes", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "nematodes", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "small-crustaceans", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "tanaids", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "polychaetes", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "brittle-stars", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "sipunculid", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "bivalves", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "copepods", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "crinoids", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "sea-anemone", "qualitative": true }
+  ]
+}

@@ -330,6 +330,16 @@ const webSources = [
     href: 'https://doi.org/10.1371/journal.pone.0075439',
     note: 'Tomczak et al. 2013, PLOS ONE 8(10):e75439 (open access, CC BY 4.0), BaltProWeb model after Tomczak et al. 2012, Ecological Modelling 230:123-147; 1974 Ecopath diet composition matrix (File S1, Table S2) and balanced inputs (Table S1), 21 functional groups pooled to 16 nodes (sprat, herring and four cod stanzas merged) with consumption-weighted diet shares; within-pool cannibalism and external Import rows omitted.',
   },
+  {
+    name: 'Gulf of Mexico Cold-Seep Macrobenthos',
+    href: 'https://pubs.usgs.gov/of/2012/1032/',
+    note: 'Demopoulos, Gualtieri & Kovacs 2010, Deep-Sea Research II 57(21-23):1972-1981, with its open expanded report version in USGS OFR 2012-1032 (Chapters 3–4, public domain); pooled across three lower-slope seeps (GC852, AT340, AC601) per the source\'s non-significant site ANOVAs, 16 nodes following the source\'s taxonomic guilds (polychaete families and small crustaceans pooled); all 28 edges qualitative from δ13C/δ15N basal-source assignments, with Beggiatoa 60–100% mixing-model utilization kept as a reported range rather than edge weights.',
+  },
+  {
+    name: 'Scotch Broom Scrub (Silwood Park)',
+    href: 'https://lab.rockefeller.edu/cohenje/PDFs/281MemmottMartinezCohenPredsParasitoidsPathogensJAnimEcol200.pdf',
+    note: 'Memmott, Martinez & Cohen 2000, Journal of Animal Ecology 69(1):1-15 (open PDF via J.E. Cohen\'s Rockefeller laboratory, after Waloff\'s 1956–1968 field programme); all 154 taxa and 370 links transcribed from Appendix I and pooled to 20 nodes along the source\'s feeding niches (Fig. 3), primary vs hyperparasitoids (Fig. 3c–d) and predator orders (Fig. 2); all 49 inter-guild edges qualitative.',
+  },
 ]
 
 function ArrowUpRightIcon() {

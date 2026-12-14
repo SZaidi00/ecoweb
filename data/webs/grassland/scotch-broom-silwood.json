@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "id": "scotch-broom-silwood",
+    "name": "Scotch Broom Scrub (Silwood Park)",
+    "location": "Silwood Park, Berkshire, England, UK",
+    "biome": "grassland",
+    "lat": 51.41,
+    "lng": -0.64,
+    "provenance": "empirical",
+    "tagline": "Europe's richest terrestrial web: one shrub, 154 species, and an army of parasitoid wasps",
+    "citations": [
+      "Memmott, J., Martinez, N.D. & Cohen, J.E. 2000. Predators, parasitoids and pathogens: species richness, trophic generality and body sizes in a natural food web. Journal of Animal Ecology 69(1): 1–15. https://doi.org/10.1046/j.1365-2656.2000.00367.x (open PDF via J.E. Cohen's Rockefeller laboratory: https://lab.rockefeller.edu/cohenje/PDFs/281MemmottMartinezCohenPredsParasitoidsPathogensJAnimEcol200.pdf — all 154 taxa and 370 feeding links transcribed from Appendix I, pp. 13–15; feeding niches from p. 4 and Fig. 3; predator orders from Fig. 2)",
+      "Waloff, N. 1968. Studies on the insect fauna on Scotch broom Sarothamnus scoparius (L.) Wimmer. Advances in Ecological Research 5: 87–208 (the underlying 12-year field programme, 1956–1968, at Silwood Park; cited by Memmott et al. 2000)"
+    ],
+    "sourceUrl": "https://lab.rockefeller.edu/cohenje/PDFs/281MemmottMartinezCohenPredsParasitoidsPathogensJAnimEcol200.pdf",
+    "licenseNote": "All 154 taxa and 370 feeding links were transcribed directly from Appendix I (pp. 13–15) of Memmott, Martinez & Cohen (2000), which reproduces the broom community data collated by Waloff (1968) from 31 published papers and six unpublished theses. Transcription checksums match the paper's Summary exactly: 154 taxa = 1 plant + 19 herbivores + 5 omnivores + 66 parasitoids + 60 predators + 3 pathogens, and 370 links. The source documents presence/absence of feeding links only (from host rearing, precipitin gut tests and field observation), so EVERY edge is qualitative; no diet shares or interaction strengths exist in the source. Aggregation (154 → 20 nodes, zero novel inter-group links): herbivores follow the paper's five non-empty feeding niches (Fig. 3: External split into sap-feeders vs folivores per Appendix I, Miner, Gall former, Concealed pod-feeders, Root feeder); omnivorous mirid bugs are kept as their own Appendix I category; parasitoids are split into 48 primary parasitoids and 18 hyperparasitoids (attacking other parasitoids or predatory insects); pathogens pool the 3 'DISEASE' species; predators follow the paper's order-level groups (Fig. 2: birds, spiders, Hemiptera, Diptera) with Coleoptera subdivided by each species' documented Appendix I diet into aphid-specialist ladybirds (7), ground/rove beetles (13) and the single miner beetle Laemophloeus ater (94), plus Neuroptera (2) and a 5-species residual arthropod guild. An inter-guild edge is drawn iff at least one pooled species eats at least one species of the prey guild. Omitted per atlas convention: 16 within-pool links (11 mirid-on-mirid links among codes 20–24; 4 within-hyperparasitoid links 81→81, 82→82, 82→84, 82→86; and 1 self-link 95→95), leaving 354 cross-guild source links represented by 49 qualitative inter-guild edges. Trophic levels are NOT reported in the source; they are curator-computed prey-averaged values (producer = 1.0; consumer = 1 + mean of its prey guilds' trophic levels, solved iteratively on the pooled graph) and disclosed as such. Four minor Latin-name print spellings in Appendix I were normalized in species lists (Aphis sarathhamni → sarothamni; Phoeophthorus → Phloeophthorus; Asciodema obseletum → obsoletum; Aphanoginus → Aphanogmus). The paper prints the study-site coordinates as 51°24'N, 0°34'W (p. 3); the map pin uses the verified Silwood Park centroid (51.41 N, 0.64 W).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "scotch-broom",
+      "displayName": "Scotch broom",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The sole producer and host plant of this source web: a nitrogen-fixing leguminous shrub (1.8–2.4 m tall, living 10–15 years) that forms dense stands on disturbed ground at Silwood Park, where Waloff's 12-year study (1956–1968) recorded 19 herbivore species feeding on it. (Cytisus scoparius, Appendix I code 1.)",
+      "layout": {
+        "x": 50,
+        "y": 6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cytisus_scoparius"
+      }
+    },
+    {
+      "id": "external-folivores",
+      "displayName": "External leaf-eaters",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "External leaf-chewers — the broom leaf beetle Phytodecta olivacea and the geometrid moths Chesias legatella and C. rufata — grouped in Appendix I as 'FOLIVORE' (feeding niche 'External'). Functional group pooling 3 source taxa. Pooled species (Appendix I codes 7, 9, 10): Phytodecta olivacea, Chesias legatella, Chesias rufata.",
+      "layout": {
+        "x": 10,
+        "y": 22
+      }
+    },
+    {
+      "id": "sap-feeders",
+      "displayName": "Aphids & psyllids",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "External plant-sap feeders — two aphids, two psyllids and the plant bug Ptezodoratus lituratus — grouped in Appendix I as 'SAP-FEEDER' (feeding niche 'External' in Fig. 3). They are the web's central prey hub, eaten by nine consumer guilds from ladybirds and hoverflies to birds and primary parasitoids. Functional group pooling 5 source taxa. Pooled species (Appendix I codes 11, 12, 13, 14, 15): Acyrthosiphon spartii, Aphis sarothamni, Arytaina spartii, Arytaina genistae, Ptezodoratus lituratus.",
+      "layout": {
+        "x": 28,
+        "y": 22
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Aphid"
+      }
+    },
+    {
+      "id": "stem-leaf-miners",
+      "displayName": "Stem & leaf miners",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mining beetles and a moth that tunnel inside broom stems and leaves (Appendix I 'MINER', feeding niche 'Miner' in Fig. 3). The authors note these broom miners were actually stem miners rather than leaf miners, but group them with leaf miners because birds prey on them heavily. Functional group pooling 4 source taxa. Pooled species (Appendix I codes 16, 17, 18, 19): Apion immune, Leucoptera spartifoliella, Phloeophthorus rhododactylus, Halystinus obscurus.",
+      "layout": {
+        "x": 48,
+        "y": 22
+      }
+    },
+    {
+      "id": "concealed-pod-feeders",
+      "displayName": "Pod & seed feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Seed beetles and gall midges whose larvae develop concealed inside broom seed pods (Appendix I location 'P', feeding niche 'Concealed' in Fig. 3). Protection inside the pod shields them from almost all predators: none of the 60 predator species attacks the two Apion/Bruchidius beetles or Contarinia, while Clinodiplosis is eaten only by the pod-dwelling predatory midge Lestodiplosis; all four are attacked by primary parasitoids. Functional group pooling 4 source taxa. Pooled species (Appendix I codes 2, 3, 4, 5): Bruchidius ater, Apion fuscicostre, Contarinia pulchripes, Clinodiplosis sarothamni.",
+      "layout": {
+        "x": 66,
+        "y": 22
+      }
+    },
+    {
+      "id": "gall-formers",
+      "displayName": "Gall midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Two gall-forming midges (including inquiline species, following the Hawkins 1988 classification) that induce galls on broom (Appendix I location 'PG', feeding niche 'Gall former' in Fig. 3). No predator in the source web eats them; they are attacked only by parasitoids and facultative hyperparasitoids. Functional group pooling 2 source taxa. Pooled species (Appendix I codes 6, 154): Asphondylia sarothamni, Trotteria sarothamni.",
+      "layout": {
+        "x": 80,
+        "y": 22
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gall_midge"
+      }
+    },
+    {
+      "id": "root-feeding-weevil",
+      "displayName": "Root-feeding weevil",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The web's only below-ground herbivore (Appendix I 'ROOT-FEEDER', location 'R', feeding niche 'Root feeder' in Fig. 3), a weevil whose larvae feed on broom roots. Measured at species level; despite living underground it is eaten by ground beetles and mites, attacked by two parasitoid wasps (Centistes excrucians and the egg parasitoid Patasson diana), and infected by Beauveria. (Sitona regensteinensis, Appendix I code 8.)",
+      "layout": {
+        "x": 92,
+        "y": 22
+      }
+    },
+    {
+      "id": "omnivorous-mirid-bugs",
+      "displayName": "Omnivorous mirid bugs",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "External-feeding plant bugs (Miridae) that suck both broom sap and other herbivores — aphids/psyllids, the leaf beetle Phytodecta, and each other (Appendix I 'OMNIVORE', grouped with external feeders on p. 4). Kept as their own functional group because the source classifies them separately from strict herbivores and strict predators. Functional group pooling 5 source taxa. Pooled species (Appendix I codes 20, 21, 22, 23, 24): Orthotylus adenocarpi, Orthotylus virescens, Orthotylus conicolor, Heterocordylus tibialis, Asciodema obsoletum.",
+      "layout": {
+        "x": 14,
+        "y": 40
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Miridae"
+      }
+    },
+    {
+      "id": "insect-pathogens",
+      "displayName": "Insect pathogens",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Microbial pathogens recorded killing broom herbivores: one bacterium (Bacillus sp. nr lentus on the miner Leucoptera spartifoliella) and two fungi (Beauveria sp. and Paecilomyces sp. on the leaf beetle Phytodecta olivacea and the root weevil Sitona regensteinensis). Pooled from Appendix I's 'DISEASE' category (labelled 'FUNGI' in the table's order column, though the Summary explicitly notes the web contains both bacteria and fungi). Functional group pooling 3 source taxa. Pooled species (Appendix I codes 33, 34, 58): Bacillus sp. nr lentus, Beauveria sp., Paecilomyces sp.",
+      "layout": {
+        "x": 90,
+        "y": 46
+      }
+    },
+    {
+      "id": "predatory-flies",
+      "displayName": "Hoverflies & predatory flies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory Diptera (Fig. 2d): four aphid-eating hoverflies (Syrphidae: three Syrphus spp. and Platycheirus scutatus) plus Phaenobremia sp. (Cecidomyiidae) on aphids, and Lestodiplosis sp., a predatory midge living inside seed pods where it eats Clinodiplosis sarothamni and itself. Functional group pooling 6 source taxa. Pooled species (Appendix I codes 95, 132, 138, 145, 146, 147): Lestodiplosis sp., Phaenobremia sp., Platycheirus scutatus, Syrphus luniger, Syrphus vitripennis, Syrphus calteatus.",
+      "layout": {
+        "x": 22,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hoverfly"
+      }
+    },
+    {
+      "id": "ladybirds",
+      "displayName": "Ladybirds & aphid beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Aphid- and psyllid-specialist beetles: six ladybirds (Coccinellidae) plus the soldier beetle Rhagonycha elongata, all of which feed exclusively on the broom's sap-feeders (species 11–14) in Appendix I. Split from ground/rove beetles by their documented specialist diet; corresponds to the aphid-eating core of the paper's Coleoptera predator group (Fig. 2c). Functional group pooling 7 source taxa. Pooled species (Appendix I codes 97, 98, 99, 107, 111, 139, 141): Adalia bipunctata, Adalia decempunctata, Anatis ocellata, Coccinella septempunctata, Exochomus quadripustulatus, Propylea quatuordecimpunctata, Rhagonycha elongata.",
+      "layout": {
+        "x": 34,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ladybird"
+      }
+    },
+    {
+      "id": "lacewings",
+      "displayName": "Lacewings",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Green and brown lacewings (Neuroptera: Chrysopa carnea and Hemerobius sp.), specialist predators of broom aphids/psyllids (species 11–12 and 13–14 respectively). Functional group pooling 2 source taxa. Pooled species (Appendix I codes 106, 118): Chrysopa carnea, Hemerobius sp.",
+      "layout": {
+        "x": 45,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lacewing"
+      }
+    },
+    {
+      "id": "miner-beetle",
+      "displayName": "Miner beetle (Laemophloeus ater)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A flat bark beetle (Laemophloeus ater, Laemophloeidae; coded as a miner predator in Appendix I, location 'M') that hunts inside broom stems on the mining beetles Phloeophthorus rhododactylus and Halystinus obscurus. Measured at species level; eaten by blue and great tits and parasitized by three wasps. (Laemophloeus ater, Appendix I code 94.)",
+      "layout": {
+        "x": 66,
+        "y": 56
+      }
+    },
+    {
+      "id": "ground-and-foliage-beetles",
+      "displayName": "Ground & rove beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Ground beetles (Carabidae: Abax, Feronia, Harpalus, Leistus) and rove beetles (Staphylinidae: Ilyobates, Ocypus, Oxypoda, Philonthus, Staphylinus, Stenus, Tachynus, Xantholinus) hunting on the soil surface and foliage. They eat the root-feeding weevil and/or the external leaf beetle Phytodecta olivacea; split from aphid-specialist ladybirds and the miner beetle by their documented prey. Functional group pooling 13 source taxa. Pooled species (Appendix I codes 96, 112, 113, 117, 121, 123, 127, 128, 134, 142, 143, 148, 151): Abax parallelopipedus, Feronia madidus, Feronia nigra, Harpalus rubripes, Ilyobates nigricollis, Leistus spp., Ocypus compressus, Oxypoda longiuscula, Philonthus politus, Staphylinus sp., Stenus sp., Tachynus rufipes, Xantholinus linearis.",
+      "layout": {
+        "x": 80,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ground_beetle"
+      }
+    },
+    {
+      "id": "primary-parasitoids",
+      "displayName": "Primary parasitoids",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Parasitoid wasps (45 species of Hymenoptera) and flies (3 species of Diptera: two tachinids and a phorid) that develop at the expense of broom herbivores or omnivorous mirid bugs, without attacking other parasitoids. Includes aphid parasitoids (Aphidius, Ephedrus, Praon), mirid parasitoids (Leiophron, Anaphes, Erythmelus, Patasson), moth and beetle parasitoids (Apanteles, Macquartia, Meigenia, Perilitus, Centistes), miner parasitoids (Chrysocharis, Necremnus, Dinotiscus, Eupelmella) and pod/gall parasitoids (Habrocytus, Inostemma, Platygaster, Systasis). Separated from hyperparasitoids following the paper's primary-vs-hyperparasitoid distinction (Fig. 3c–d). Functional group pooling 48 source taxa. Pooled species (Appendix I codes 25, 26, 27, 29, 30, 31, 32, 35, 36, 37, 39, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 65, 66, 67, 68, 69, 70, 71, 72, 73, 75, 76, 77, 78, 79, 80): Anaphes autumnalis, Aphidius sp. 1, Aphidius sp. 2, Apanteles fulvipes, Apanteles vitripennis, Asolcus sp. 1, Asolcus sp. 2, Centistes excrucians, Cheiropachys colon, Chrysocharis gemma, Dinotiscus bidentulus, Entodon sp. nr cyanellus, Ephedrus sp., Erythmelus goochi, Eupelmella vesicularis, Eurytoma sp. nr morio, Habrocytus sequester, Inostemma lycon, Leiophron heterocordyli, Leiophron orthotyli, Leiophron apicalis, Macquartia brevicornis, Meigenia mutabilis, Microctonus aethiops-secalis complex, Microlitis fordi, Necremnus metalarus, Necremnus sp., Nepiesta sp., Patasson diana, Patasson brachygaster, Perilitus dubius, Phoridae sp., Platygaster sp., Praon sp., Pringalio soemias, Prionomitus mitratus, Pseudocatolaccus thoracicus, Raphitelus maculatus, Spathius rubidus, Systasis encyrtoides, Telenomus truncatus, Telenomus sokolovi, Tetrastichus nr galactopus, Tetrastichus sp., Triaspis sp. nr obscurellus, Trichogramma sp. 1, Trichogramma sp. 2, Ablaxis sp.",
+      "layout": {
+        "x": 56,
+        "y": 56
+      }
+    },
+    {
+      "id": "other-arthropod-predators",
+      "displayName": "Mites, harvestman, earwig & cockroach",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small arthropod predators outside the main insect guilds above, each represented by one or two species: two mites (Anystis baccarum, Pergamasus crassipes; Acarina), the harvestman Platybonnus triangularis (Opiliones), the common earwig Forficula auricularia (Dermaptera) and the cockroach Ectobius laponicus (Dictyoptera). Pooled across these four orders to keep the web within the 25-node ceiling without losing their documented links. Functional group pooling 5 source taxa. Pooled species (Appendix I codes 103, 109, 114, 131, 137): Anystis baccarum, Ectobius laponicus, Forficula auricularia, Pergamasus crassipes, Platybonnus triangularis.",
+      "layout": {
+        "x": 8,
+        "y": 56
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Earwig"
+      }
+    },
+    {
+      "id": "predatory-bugs",
+      "displayName": "Predatory bugs",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Predatory Hemiptera (Anthocoris flower bugs, mirids, a damsel bug Nabis and a shield bug Halysia) that hunt externally feeding herbivores — aphids/psyllids, the leaf beetle Phytodecta, and omnivorous mirid bugs. Matches the Hemiptera predator group of Fig. 2e (excluding the omnivorous mirids). Functional group pooling 9 source taxa. Pooled species (Appendix I codes 100, 101, 102, 108, 116, 119, 120, 126, 136): Anthocoris nemoralis, Anthocoris nemorum, Anthocoris sarothamni, Deraeocoris ruber, Halysia sexdecimguttata, Himacerus apterus, Heterotoma merioptera, Nabis flavomarginatus, Plagiognathus arbustorum.",
+      "layout": {
+        "x": 20,
+        "y": 66
+      }
+    },
+    {
+      "id": "broom-birds",
+      "displayName": "Broom-feeding birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "The five bird species recorded preying on broom arthropods (Fig. 2a): chaffinch, blue tit, great tit, dunnock and lesser whitethroat. All five eat aphids/psyllids; blue and great tits additionally eat stem-mining beetles (species 18–19) and the miner beetle Laemophloeus ater. Only feeding links documented in the broom study are included. Functional group pooling 5 source taxa. Pooled species (Appendix I codes 115, 129, 130, 140, 144): Fringilla coelebs, Parus caeruleus, Parus major, Prunella modularis occidentalis, Sylvia curruca curruca.",
+      "layout": {
+        "x": 60,
+        "y": 70
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.36,
+      "functionalRole": "top-consumer",
+      "description": "Web-building and hunting spiders (Araneae, Fig. 2b), the most generalized predators in the web alongside predatory bugs: they eat sap-feeders, external leaf-eaters, omnivorous mirid bugs, stem/leaf miners (Araneus sp. on Leucoptera), and mites (immature spiders on Anystis baccarum). Includes the source row 'Immature spiders'. Functional group pooling 12 source taxa. Pooled species (Appendix I codes 104, 105, 110, 122, 124, 125, 133, 135, 149, 150, 152, 153): Araneus diadematus, Araneus sp., Evarcha arcuata, Immature spiders, Lyniphia triangularis, Meta segmentata, Philodromus aureolus caespiticolis, Pisaura mirabilis, Theridion ovatum, Theridion redimitum, Xysticus audax, Xysticus cristatus.",
+      "layout": {
+        "x": 32,
+        "y": 70
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Spider"
+      }
+    },
+    {
+      "id": "hyperparasitoids",
+      "displayName": "Hyperparasitoid wasps",
+      "kind": "functional-group",
+      "trophicLevel": 3.52,
+      "functionalRole": "top-consumer",
+      "description": "Parasitoid wasps (all Hymenoptera) that attack other natural enemies: obligate hyperparasitoids of primary parasitoids (Asaphes, Charips and Lygocerus on aphid parasitoids; Mesochorus on Microlitis; Eupelmus, Torymus, Eurytoma, Mesopolobus and Tetrastichus on pod/gall parasitoids), parasitoids of predatory insects (Aphanogmus on the predatory midge Lestodiplosis; Diasparsis, Diospilus and Platygerrhus on the miner beetle), and facultative hyperparasitoids that also attack herbivores directly. Grouped per the paper's hyperparasitoid analysis (Fig. 3d). Functional group pooling 18 source taxa. Pooled species (Appendix I codes 28, 38, 40, 64, 74, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93): Aphanogmus venustus, Diasparsis sp., Diospilus ephippium, Platygerrhus dolosus, Tetrastichus nr flavovarius, Aprostocetus sp. nr aethiops, Aprostocetus brevicornis, Eupelmus urozonius, Eurytoma dentata, Tetrastichus nr attalus, Torymus nr microstigma, Aprostocetus tibialis, Asaphes sp., Charips sp., Lygocerus sp., Mesochorus sp., Mesopolobus mediterraneus, Torymus sp. nr micropterus.",
+      "layout": {
+        "x": 55,
+        "y": 88
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hyperparasitoid"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "scotch-broom",
+      "predator": "concealed-pod-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "external-folivores",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "gall-formers",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "root-feeding-weevil",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "sap-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "stem-leaf-miners",
+      "qualitative": true
+    },
+    {
+      "prey": "scotch-broom",
+      "predator": "omnivorous-mirid-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "omnivorous-mirid-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "omnivorous-mirid-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "concealed-pod-feeders",
+      "predator": "predatory-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "ground-and-foliage-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "insect-pathogens",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-weevil",
+      "predator": "ground-and-foliage-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-weevil",
+      "predator": "insect-pathogens",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "lacewings",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "ladybirds",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "predatory-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "insect-pathogens",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "miner-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "concealed-pod-feeders",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "gall-formers",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-weevil",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "concealed-pod-feeders",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "root-feeding-weevil",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "predatory-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "predatory-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "broom-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "broom-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "external-folivores",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-feeders",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "concealed-pod-feeders",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "gall-formers",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "stem-leaf-miners",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-mirid-bugs",
+      "predator": "primary-parasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-mirid-bugs",
+      "predator": "other-arthropod-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-mirid-bugs",
+      "predator": "predatory-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-mirid-bugs",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "miner-beetle",
+      "predator": "broom-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "miner-beetle",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-flies",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-parasitoids",
+      "predator": "hyperparasitoids",
+      "qualitative": true
+    },
+    {
+      "prey": "other-arthropod-predators",
+      "predator": "spiders",
+      "qualitative": true
+    }
+  ]
+}
