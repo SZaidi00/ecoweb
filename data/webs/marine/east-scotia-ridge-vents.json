@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "id": "east-scotia-ridge-vents",
+    "name": "East Scotia Ridge Vents",
+    "location": "East Scotia Ridge, Southern Ocean, Antarctica (E2 vent field)",
+    "biome": "marine",
+    "lat": -56.09,
+    "lng": -30.32,
+    "provenance": "empirical",
+    "tagline": "Antarctica's yeti crab farms bacteria on its chest - and a predatory seastar is watching",
+    "citations": [
+      "Reid, W.D.K., Sweeting, C.J., Wigham, B.D., Zwirglmaier, K., Hawkes, J.A., McGill, R.A.R., Linse, K. & Polunin, N.V.C. (2013). Spatial Differences in East Scotia Ridge Hydrothermal Vent Food Webs: Influences of Chemistry, Microbiology and Predation on Trophodynamics. PLoS ONE 8(6): e65553. https://doi.org/10.1371/journal.pone.0065553",
+      "Marsh, L., Copley, J.T., Huvenne, V.A.I., Linse, K., Reid, W.D.K., Rogers, A.D., Sweeting, C.J. & Tyler, P.A. (2012). Microdistribution of Faunal Assemblages at Deep-Sea Hydrothermal Vents in the Southern Ocean. PLoS ONE 7(10): e48348. https://doi.org/10.1371/journal.pone.0048348"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0065553",
+    "licenseNote": "Both sources are open access under CC BY. This web is scoped to the E2 vent field (56°05.35′S, 30°19.20′W, ~2,600 m depth) - the of the three sampled sites with the most species and the strongest resolved links. All edges are qualitative: the sources resolve feeding relationships but no diet fractions, so no weights are shown and none were invented. Every edge follows East Scotia Ridge-specific evidence only: the yeti crab's bacterial farm and the peltospiroid endosymbiosis from Reid et al.'s E2 isotope tables (Table 3) and in-text statements; the limpet and barnacle mixed diets of free-living microbes and particulate material from Reid et al.'s Discussion; the anemones' and sponge's assimilation of sinking photosynthetic particles from Reid et al.'s abstract and sulfur-isotope thresholds; the seastar-yeti crab and sea spider-anemone links from behavioural observations at these vents (Marsh et al. 2012) corroborated at E2 by Reid et al.'s isotope matches. Reid et al.'s cross-site generalisations ('related species consume free-living bacteria at other vent sites', citing Mid-Atlantic Ridge and Juan de Fuca studies) are deliberately NOT drawn as edges. Reid et al. explicitly did not compute isotopic trophic positions, so trophic levels here are curator-assigned ecological levels (1 = basal sources). The source measured yeti crab males and females, peltospiroid adults and juveniles, and several Sericosura species separately; each is pooled into one node with a per-node note. Two taxa (Provannidae sp. 1, Sericosura spp.) have no resolved feeding link at E2 and enter the web edgeless rather than with invented diets. Reuse requires citing both papers.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "free-living-bacteria",
+      "displayName": "Free-living vent bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Invisible chemosynthetic microbes - sulfur-oxidising bacteria living on vent rocks and in the shimmering mixing zone where hot fluid meets seawater. Functional group pooling the free-living microbial community as one node, because the source study resolves these bacteria only collectively (rock-scraping and water-column material), not taxon by taxon. At E2 they are the inferred basal food of the grazing limpet and the filter-feeding barnacle.",
+      "layout": { "x": 12, "y": 6 }
+    },
+    {
+      "id": "kiwa-epibiont-bacteria",
+      "displayName": "Yeti-crab epibiont bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The bacterial film the yeti crab cultivates on the setae of its chest and claws - a mix of gamma- and epsilon-Proteobacteria that fixes carbon chemically instead of using sunlight. Functional group pooling the epibiont community sampled from the crab's ventral setae at E2 (δ13C −18.9‰, δ15N 3.3‰), treated as a single node because the source samples the film as one food source. The crab harvests and eats this farm.",
+      "layout": { "x": 34, "y": 6 }
+    },
+    {
+      "id": "peltospiroid-endosymbiont-bacteria",
+      "displayName": "Peltospiroid endosymbiont bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Chemoautotrophic gamma-Proteobacteria living inside the peltospiroid snail's tissues, fixing CO2 via the Calvin-Benson-Bassham cycle and feeding their host directly. Functional group: the source reports a single endosymbiont strain (K. Zwirglmaier, unpublished data cited in Reid et al. 2013) and the host's tissue δ13C (−30.1‰) matches CBB fixation, so the partnership is drawn as one producer-to-host link.",
+      "layout": { "x": 56, "y": 6 }
+    },
+    {
+      "id": "photosynthetic-pom",
+      "displayName": "Sinking photosynthetic particles",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plankton and other organic particles raining down from the sunlit Southern Ocean far above - the vent field's link to photosynthesis. Functional group pooling all photosynthetic particulate organic matter, measured at E2 as 'particulate suspended material' (δ13C −23.2‰, δ15N −0.1‰, δ34S 10.0‰). The source shows the peripheral anemones and the sponge at E2 assimilate a proportion of it.",
+      "layout": { "x": 80, "y": 6 }
+    },
+    {
+      "id": "peltospiroid-gastropod",
+      "displayName": "Peltospiroid vent snail",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The large snail whose dense aggregations (over 1,500 individuals m−2) dominate the vent flanks; later described as Gigantopelta chessoia. Life-stage group pooling the adults and the juveniles under 7 mm shell length that the source measured separately - the juveniles run isotopically heavier (δ13C −23.9‰ vs −30.1‰), suggesting they have not yet established the symbiosis - pooled into one node because the source treats them as one species and resolves no separate feeding links for the young. Adults feed via their endosymbionts.",
+      "layout": { "x": 48, "y": 26 }
+    },
+    {
+      "id": "yeti-crab",
+      "displayName": "Yeti crab (Kiwa sp.)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "The yeti crab Kiwa sp. (described in 2015 as Kiwa tyleri), the furry anomuran that dominates the hottest zones (over 700 individuals m−2). It farms bacteria on the setae of its ventral surface and harvests them for food - the source measured the crab 3.8-4.2‰ enriched in δ15N over its own epibionts. The source measured males and females separately (they differ isotopically) but resolves feeding links at species level, so the sexes are pooled here. Hunted by the stichasterid seastar.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Kiwa_tyleri"
+      },
+      "layout": { "x": 24, "y": 36 }
+    },
+    {
+      "id": "stalked-barnacle",
+      "displayName": "Stalked barnacle (Vulcanolepas sp.)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The stalked vent barnacle Vulcanolepas sp. (later described as Vulcanolepas scotiaensis), a suspension feeder forming dense beds on the cooler fringes of the vent field. The source's isotope values at E2 (δ13C −21.1‰) indicate a mixed diet of free-living microbes and sinking particulate material.",
+      "layout": { "x": 62, "y": 28 }
+    },
+    {
+      "id": "lepetodrilus-limpet",
+      "displayName": "Vent limpet (Lepetodrilus sp.)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small limpet of the genus Lepetodrilus (later described as Lepetodrilus concentricus), grazing the bacterial film off vent surfaces - at E2 it occurs at extraordinary densities on the barnacle beds. The source's isotope values (δ13C −24.9‰) indicate a mixed diet of free-living microbes and sinking particulate material.",
+      "layout": { "x": 74, "y": 30 }
+    },
+    {
+      "id": "provannid-snail",
+      "displayName": "Provannid snail (Provannidae sp. 1)",
+      "kind": "species",
+      "trophicLevel": 1.8,
+      "functionalRole": "primary-consumer",
+      "description": "A provannid snail (Provannidae sp. 1), represented at E2 by a single specimen with the lowest δ15N of the site (4.2‰) - the most basal consumer measured. The source resolves no feeding link for it at E2, so it enters the web without edges rather than with an invented diet.",
+      "layout": { "x": 90, "y": 22 }
+    },
+    {
+      "id": "anemone-pacmanactis",
+      "displayName": "Sea anemone (Pacmanactis sp.)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "A predatory actinostolid anemone of the genus Pacmanactis, holding the outer, cooler ring of the vent field (over 30 individuals m−2). At E2 its δ34S (14.9‰) sits above the 10‰ chemosynthesis threshold, showing it assimilates sinking photosynthetic particles among its food. At the neighbouring E9 field an anemone of this genus was observed egesting a yeti-crab carapace, but at E2 this anemone's nitrogen is lighter than the crab's, so no crab link is drawn here.",
+      "layout": { "x": 60, "y": 40 }
+    },
+    {
+      "id": "anemone-marianactis",
+      "displayName": "Sea anemone (cf Marianactis sp.)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "A second peripheral actinostolid anemone, cf Marianactis sp., isotopically near-identical to Pacmanactis at E2 (δ13C −23.7‰, δ34S 14.0‰) and likewise shown by the source to assimilate sinking photosynthetic particles.",
+      "layout": { "x": 82, "y": 40 }
+    },
+    {
+      "id": "carnivorous-sponge",
+      "displayName": "Carnivorous sponge (Cladorhiza sp.)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "A carnivorous sponge, Cladorhiza sp., rooted at the vent periphery; like its relatives it traps small crustaceans on hook-like spicules, though the source resolves no specific animal prey for it at E2. Its isotopes (δ34S 14.7‰) show it also assimilates sinking photosynthetic particles, drawn here as its documented link.",
+      "layout": { "x": 93, "y": 38 }
+    },
+    {
+      "id": "sea-spider-colossendeis",
+      "displayName": "Sea spider (Colossendeis cf. elephantis)",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "A giant sea spider prowling the vent periphery. Feeding on the peripheral anemones is documented at these vents (Marsh et al. 2012), and at E2 all three of the source's isotope ratios match the anemones almost exactly (δ13C −23.8‰, δ34S 14.9‰) - a strong predator-prey link. At E2 the species is represented by a single specimen.",
+      "layout": { "x": 72, "y": 58 }
+    },
+    {
+      "id": "sea-spider-sericosura",
+      "displayName": "Sea spiders (Sericosura spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small sea spiders of the genus Sericosura. Functional group pooling the several Sericosura species the source reports from these vents (the source itself writes 'spp.' and does not separate them), sampled at E2 from among the anemones. Crucially, the source states they were not observed feeding on either anemones or snails there, so this node honestly carries no resolved links.",
+      "layout": { "x": 12, "y": 40 }
+    },
+    {
+      "id": "stichasterid-seastar",
+      "displayName": "Seven-armed stichasterid seastar",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The seven-armed stichasterid seastar (Stichasteridae sp.; later described as Paulasterias tyleri), the top predator of this web - at every site it holds the highest δ15N of all vent fauna (12.3‰ at E2). Observed preying on the yeti crab (Marsh et al. 2012), and at E2 its carbon-isotope signature tracks the crab's, tracing the chemical fingerprint of the crab's bacterial farm all the way to the top of the web.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Paulasterias_tyleri"
+      },
+      "layout": { "x": 28, "y": 80 }
+    }
+  ],
+  "edges": [
+    { "prey": "free-living-bacteria", "predator": "lepetodrilus-limpet", "qualitative": true },
+    { "prey": "free-living-bacteria", "predator": "stalked-barnacle", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "lepetodrilus-limpet", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "stalked-barnacle", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "anemone-pacmanactis", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "anemone-marianactis", "qualitative": true },
+    { "prey": "photosynthetic-pom", "predator": "carnivorous-sponge", "qualitative": true },
+    { "prey": "kiwa-epibiont-bacteria", "predator": "yeti-crab", "qualitative": true },
+    { "prey": "peltospiroid-endosymbiont-bacteria", "predator": "peltospiroid-gastropod", "qualitative": true },
+    { "prey": "yeti-crab", "predator": "stichasterid-seastar", "qualitative": true },
+    { "prey": "anemone-pacmanactis", "predator": "sea-spider-colossendeis", "qualitative": true },
+    { "prey": "anemone-marianactis", "predator": "sea-spider-colossendeis", "qualitative": true }
+  ]
+}

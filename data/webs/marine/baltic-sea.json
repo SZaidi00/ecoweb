@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "id": "baltic-sea",
+    "name": "Baltic Sea (Baltic Proper)",
+    "location": "Baltic Proper, Central Baltic Sea (ICES subdivisions 25–29, excluding Gulf of Riga)",
+    "biome": "marine",
+    "lat": 58.5,
+    "lng": 19.8,
+    "provenance": "empirical",
+    "tagline": "Cod, sprat, herring and grey seals: the brackish sea whose 1980s regime shift rewired a whole food web",
+    "citations": [
+      "Tomczak, M.T., Heymans, J.J., Yletyinen, J., Niiranen, S., Otto, S.A. & Blenckner, T. (2013). Ecological Network Indicators of Ecosystem Status and Change in the Baltic Sea. PLOS ONE 8(10): e75439. https://doi.org/10.1371/journal.pone.0075439 (open access, CC BY 4.0). BaltProWeb Ecopath diet composition matrix (File S1, Table S2) and balanced 1974 basic inputs, biomass and trophic levels (File S1, Table S1).",
+      "Tomczak, M.T., Niiranen, S., Hjerne, O. & Blenckner, T. (2012). Ecosystem flow dynamics in the Baltic Proper—Using a multi-trophic dataset as a basis for food–web modelling. Ecological Modelling 230: 123–147. https://doi.org/10.1016/j.ecolmodel.2011.12.014 (the BaltProWeb model on which Tomczak et al. 2013 is based).",
+      "Niiranen, S., Blenckner, T., Hjerne, O. & Tomczak, M.T. (2012). Uncertainties in a Baltic Sea Food-Web Model Reveal Challenges for Future Projections. Ambio 41(6): 613–625. https://doi.org/10.1007/s13280-012-0324-z (open access: https://pmc.ncbi.nlm.nih.gov/articles/PMC3428477/ — group definitions: small cod = 2–3 years, Pseudocalanus acuspes, Temora longicornis, other mesozooplankton incl. cladocerans).",
+      "Niiranen, S., Yletyinen, J., Tomczak, M.T., Blenckner, T., Hjerne, O., MacKenzie, B.R., Müller-Karulis, B., Neumann, T. & Meier, H.E.M. (2013). Combined effects of global climate change and regional ecosystem drivers on an exploited marine food web. Global Change Biology 19(11): 3327–3342. https://doi.org/10.1111/gcb.12309 (taxonomic identities: Eastern Baltic cod Gadus morhua callarias, Baltic herring Clupea harengus membras, sprat Sprattus sprattus, Acartia bifilosa & A. longiremis).",
+      "Costalago, D., Bauer, B., Tomczak, M.T., Lundström, K. & Winder, M. (2019). The necessity of a holistic approach when managing marine mammal–fisheries interactions: Environment and fisheries impact are stronger than seal predation. Ambio 48: 552–564. https://doi.org/10.1007/s13280-018-1131-y (open access, CC BY 4.0; Appendix S1 confirms the BaltProWeb seal compartment represents grey seal Halichoerus grypus).",
+      "Korpinen, S., Uusitalo, L., Nordström, M.C., Dierking, J., Tomczak, M.T., Haldin, J., Opitz, S., Bonsdorff, E. & Neuenfeldt, S. (2022). Food web assessments in the Baltic Sea: Models bridging the gap between indicators and policy needs. Ambio 51: 1687–1697. https://doi.org/10.1007/s13280-021-01692-x (open access, CC BY 4.0; Baltic food-web model review)."
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0075439",
+    "licenseNote": "Source and license: BaltProWeb Ecopath model of the open Central Baltic Sea (Baltic Proper, ICES subdivisions 25–29 excluding Gulf of Riga, ~240,000 km²), balanced for 1974, obtained machine-readable from File S1 (Supplementary materials_S1.docx) of Tomczak et al. (2013, PLOS ONE 8(10): e75439, CC BY 4.0; https://doi.org/10.1371/journal.pone.0075439), which explicitly presents 'the current Baltic Ecopath with Ecosim model, based on Tomczak et al. [2012]'. Table S1 gives the 21 functional groups' basic inputs and trophic levels; Table S2 gives the diet (proportion) composition matrix (21 groups + Import row × 17 consumer columns). Stage-3 source note: the archimer ID recorded during Stage-2 verification (48139) redirects to an unrelated handbook, and Tomczak et al. (2012)'s Zenodo mirror (3417387) was removed by a takedown request; the identical BaltProWeb model's complete diet matrix and parameter tables were instead obtained directly from the open-access Tomczak et al. (2013) PLOS ONE supplement, and cross-checked against Niiranen et al. (2012, 2013) and Costalago et al. (2019). Matrix verification: in Table S2 every consumer column satisfies sum(DC) + within-pool self-loops + Import = 1.000 (juvenile sprat sums to 1.0005 due to 3-decimal printing). Nine consumer columns with zero/negligible import reconcile to Table S1's printed trophic levels via the Ecopath recursion TL = 1 + sum(DC × prey TL) with Import at TL 1 (microzooplankton 2.00, Temora 2.20, Acartia 2.20, Pseudocalanus 2.30, other mesozooplankton 2.20, meiozoobenthos 2.00, macrozoobenthos 2.10 vs 2.098, juvenile sprat 3.22 vs 3.221, adult sprat 3.23 vs 3.229, cod larvae 3.28). FLAGGED SOURCE QUIRK: the consumers with substantial printed Import shares carry higher published Table S1 trophic levels than a naive Import=TL1 recursion implies (e.g. juvenile herring 91.2% Import has printed TL 3.28 vs 2.20 implied; adult cod 13.9% Import has printed TL 4.01 vs 3.66 implied). We retain the source's published Table S1 trophic levels (consumption-weighted by Q = B × Q/B across pooled stanzas) rather than overwriting them, preserving the source's intended vertical ordering (sprat 3.23 < herring 3.29 < cod 3.78 < grey seal 4.54). Aggregation (21 functional groups → 16 nodes; every source group used once, no invented splits; the 3 fishing fleets in Fig. 2 are mortality sources, not living web nodes): juvenile (11) + adult (12) sprat → sprat; juvenile (13) + adult (14) herring → herring; cod larvae (15) + juvenile (16) + small/2–3-yr (17) + adult (18) cod → cod (pooling larvae avoids a dead-end node, since Table S2 lists no predator of cod larvae, and captures the well-documented ontogenetic diet shift from copepods and benthos to clupeids). All other 13 groups map 1:1 to source compartments. Edge weights: for pooled prey nodes, source diet fractions of all prey in the pool are summed; for pooled predator stanzas, component diets are averaged weighted by each stanza's total consumption Q = B × (Q/B) from Table S1 (sprat Q: juv 17.13, ad 25.70; herring Q: juv 20.89, ad 11.24; cod Q: larvae 0.012, juv 1.230, small 3.169, ad 1.940); rounded to 3 decimals (the printed precision of Table S2). Within-pool flows are omitted as self-loops per house convention: macrozoobenthos cannibalism (0.030) and cross-stanza cod cannibalism (0.0028 pooled; small cod eating juvenile cod 0.002, adult cod eating juvenile cod 0.001 and small cod 0.005). External diet Import (prey outside the model's explicit functional groups) is omitted as a non-edge per house convention: mysids 0.150, sprat 0.0006 pooled (adult sprat 0.001), herring 0.6612 pooled (juvenile herring 0.912, adult herring 0.195 — flagged above; likely unresolved zooplankton/other prey not assigned to explicit compartments), cod 0.0805 pooled (matches the ~8% cod import noted in Costalago et al. 2019), grey seal 0.399. Consequently listed in-web weights sum to 0.850 (mysids), 0.970 (macrozoobenthos), 0.338 (herring), 0.915 (cod) and 0.601 (grey seal); all other consumers sum to 1.000 (sprat 1.000 after rounding). All 48 edges carry source-documented diet weights (0% qualitative). Taxonomic identities follow the BaltProWeb companion papers: Table S1 labels 'Temora sp.', 'Acartia sp.' and 'Pseudocalanus sp.', which Niiranen et al. (2012, 2013) identify as Temora longicornis, Acartia spp. (mainly A. bifilosa and A. longiremis) and Pseudocalanus acuspes; 'other mesozooplankton' is mainly cladocerans (Niiranen et al. 2013); the 'Seals' compartment is grey seal Halichoerus grypus (Costalago et al. 2019, Appendix S1). Metrics: metrics.biomass is the balanced 1974 standing stock in t/km² wet weight (summed across pooled stanzas); fishery landings (Catch in t/km²/yr, Table S1) are stated in the fish node descriptions. Layout: deterministic 5-band trophic layout (basal producers/detritus y=4, 8 primary consumers y=28, sprat & herring y=54, cod y=78, grey seal y=95) with pelagic pathway left/center and benthic pathway right.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "cyanobacteria",
+      "displayName": "Cyanobacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Nitrogen-fixing blue-green algae that form dense late-summer surface blooms in the brackish Baltic Proper, turning dissolved nitrogen and sunlight into food. Functional group matching the source model's single Cyanobacteria compartment (group 1), tracked separately from other phytoplankton because the source measured its biomass and grazing separately. Eaten in small shares by microzooplankton (0.1%) and the four mesozooplankton groups (5% each). Reported biomass (metrics.biomass) is the balanced 1974 standing stock of 3.4 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Cyanobacteria (blue-green algae)",
+        "Blue-green algae"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cyanobacteria"
+      },
+      "layout": {
+        "x": 36,
+        "y": 4
+      },
+      "metrics": {
+        "biomass": 3.4
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The spring- and summer-blooming diatoms, dinoflagellates and other microscopic algae (other than cyanobacteria) that power the open Baltic Sea. Functional group matching the source model's single Phytoplankton compartment (group 2). Grazed heavily by microzooplankton (45%), the four mesozooplankton groups (40–55%) and mysids (30%); the single largest basal energy source in the web. Reported biomass (metrics.biomass) is the balanced 1974 value of 7.3 t/km² (wet weight, Table S1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "layout": {
+        "x": 52,
+        "y": 4
+      },
+      "metrics": {
+        "biomass": 7.3
+      }
+    },
+    {
+      "id": "water-column-detritus",
+      "displayName": "Water-column detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Sinking dead algae, zooplankton faecal pellets and suspended organic particles in the water column — the recycled fuel of the pelagic microbial loop. Functional group matching the source model's Detritus-water column compartment (group 20), kept separate from sediment detritus because the source tracked the two detritus pools independently. Consumed by microzooplankton (54.9%) and the four mesozooplankton groups (20–35%). Reported biomass (metrics.biomass) is the balanced 1974 value of 3,255.81 t/km² (wet weight as printed in Table S1).",
+      "alsoKnownAs": [
+        "Detritus (water column)"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 12,
+        "y": 4
+      },
+      "metrics": {
+        "biomass": 3255.81
+      }
+    },
+    {
+      "id": "sediment-detritus",
+      "displayName": "Sediment detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Organic matter accumulated on and within the seafloor sediment, fueling the bottom-dwelling invertebrate community. Functional group matching the source model's Detritus-sediment compartment (group 21), kept separate from water-column detritus because the source modeled a distinct benthic detrital pathway. Eaten by meiozoobenthos (100% of diet), macrozoobenthos (90.5%) and mysids (20%). Reported biomass (metrics.biomass) is the balanced 1974 value of 4,651.17 t/km² (wet weight as printed in Table S1).",
+      "alsoKnownAs": [
+        "Detritus (sediment)"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 86,
+        "y": 4
+      },
+      "metrics": {
+        "biomass": 4651.17
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals and protozoa (<0.5 mm — ciliates, heterotrophic flagellates and copepod nauplii) that graze on phytoplankton and recycle detritus in the water column. Functional group matching the source model's microzooplankton compartment (group 3). Feeds on phytoplankton (45%), water-column detritus (54.9%) and a trace of cyanobacteria (0.1%), and is eaten by all four mesozooplankton groups (20–30%). Reported biomass (metrics.biomass) is 3.1 t/km² (wet weight, Table S1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Microzooplankton"
+      },
+      "layout": {
+        "x": 22,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 3.1
+      }
+    },
+    {
+      "id": "temora",
+      "displayName": "Temora longicornis",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A small calanoid copepod and one of the three dominant mesozooplankton grazers of the open Central Baltic Sea. The source's basic input table labels the compartment 'Temora sp.' (group 4); the BaltProWeb companion studies (Niiranen et al. 2012, 2013) identify the modeled population as Temora longicornis. Eats phytoplankton (55%), microzooplankton (20%), water-column detritus (20%) and cyanobacteria (5%). A core prey of sprat (34.4%), mysids (15%) and herring (7.1%), and a minor item for young cod. Reported biomass (metrics.biomass) is 1.9 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Temora sp.",
+        "Temora"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Temora_longicornis"
+      },
+      "layout": {
+        "x": 36,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 1.9
+      }
+    },
+    {
+      "id": "acartia",
+      "displayName": "Acartia copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Small calanoid copepods of the genus Acartia — mainly Acartia bifilosa and A. longiremis in the Central Baltic Proper (Niiranen et al. 2013). Functional group pooling the source's 'Acartia sp.' compartment (group 5), because the model measured the genus as one unit. Diet: phytoplankton (40%), water-column detritus (35%), microzooplankton (20%) and cyanobacteria (5%). Important prey of sprat (20.3%), mysids (10%) and herring (2.4%). Reported biomass (metrics.biomass) is 1.35 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Acartia",
+        "Acartia spp.",
+        "Acartia sp."
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Acartia"
+      },
+      "layout": {
+        "x": 46,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 1.35
+      }
+    },
+    {
+      "id": "pseudocalanus",
+      "displayName": "Pseudocalanus acuspes",
+      "kind": "species",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "The largest-bodied of the Baltic Proper's three main copepods, whose spring generation depends on cold, saline deep water. The source's input table labels the compartment 'Pseudocalanus sp.' (group 6); the BaltProWeb studies (Niiranen et al. 2012, 2013) identify it as Pseudocalanus acuspes. Feeds on phytoplankton (40%), microzooplankton (30%), water-column detritus (25%) and cyanobacteria (5%). A key copepod prey of herring (13.9%) and sprat (26.4%), and the dominant copepod eaten by larval cod (80% of larval cod diet in the source). Reported biomass (metrics.biomass) is 4.3 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Pseudocalanus sp.",
+        "Pseudocalanus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pseudocalanus"
+      },
+      "layout": {
+        "x": 56,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 4.3
+      }
+    },
+    {
+      "id": "other-mesozooplankton",
+      "displayName": "Other mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "The remaining mid-sized zooplankton of the open Baltic Proper — mainly cladocerans (water fleas) and other copepods outside the Temora, Acartia and Pseudocalanus compartments (Niiranen et al. 2012, 2013). Functional group matching the source's 'other mesozooplankton' compartment (group 7), which pools all mesozooplankton not in those three named copepod groups. Eats phytoplankton (50%), water-column detritus (25%), microzooplankton (20%) and cyanobacteria (5%). Key summer prey of sprat (18.8%), herring (2.3%) and mysids (5%). Reported biomass (metrics.biomass) is 4.0 t/km² (wet weight, Table S1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cladocera"
+      },
+      "layout": {
+        "x": 66,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 4.0
+      }
+    },
+    {
+      "id": "mysids",
+      "displayName": "Mysids",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Opossum shrimp (order Mysida) — small, translucent crustaceans that hover near the seabed by day and migrate into the water column at night. Functional group matching the source model's single Mysids compartment (group 8); the model does not resolve mysid species. Omnivorous diet of phytoplankton (30%), sediment detritus (20%), Temora (15%), Acartia (10%), Pseudocalanus (5%) and other mesozooplankton (5%); the remaining 15% of its printed diet is Import from outside the model's explicit groups (omitted as an external non-edge, so in-web weights sum to 0.85). Eaten by cod (13.3%), herring (6.4%) and sprat (0.1%). Reported biomass (metrics.biomass) is 2.7 t/km² (wet weight, Table S1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mysida"
+      },
+      "layout": {
+        "x": 74,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 2.7
+      }
+    },
+    {
+      "id": "meiozoobenthos",
+      "displayName": "Meiozoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Microscopic and barely-visible animals living between sediment grains — nematodes, tiny crustaceans and small worms. Functional group matching the source model's single meiozoobenthos compartment (group 9). Feeds exclusively on sediment detritus (100% of its diet in the model), making it highly vulnerable to bottom hypoxia, and is eaten by macrozoobenthos (6.5%). Reported biomass (metrics.biomass) is 4.8 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Meiobenthos",
+        "Meiofauna"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Meiobenthos"
+      },
+      "layout": {
+        "x": 94,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 4.8
+      }
+    },
+    {
+      "id": "macrozoobenthos",
+      "displayName": "Macrozoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom-dwelling invertebrates visible to the naked eye — the benthic prey base that supplies much of the energy for juvenile and small cod in the open Baltic (Uzars 1994, as cited in Niiranen et al. 2012). Functional group matching the source model's single macrozoobenthos compartment (group 10); individual species are not resolved in the model's tables. Feeds on sediment detritus (90.5%), meiozoobenthos (6.5%) and a 3% cannibalism self-loop (omitted as a self-edge, so in-web weights sum to 0.97). Supplies 28.7% of pooled cod's diet and 1.6% of herring's. Reported biomass (metrics.biomass) is 25.0 t/km² (wet weight, Table S1).",
+      "alsoKnownAs": [
+        "Macrobenthos"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+      },
+      "layout": {
+        "x": 86,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 25.0
+      }
+    },
+    {
+      "id": "sprat",
+      "displayName": "European sprat",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sprattus sprattus — the small, silvery schooling planktivore that boomed across the Central Baltic after the late-1980s cod collapse, becoming the sea's dominant forage fish. Life-stage group pooling the source's juvenile (group 11, ages 0–1) and adult (group 12, ages 2+) sprat stanzas, because both stanzas eat the same copepod prey and share the same predators. Feeds on Temora (34.4%), Pseudocalanus (26.4%), Acartia (20.3%), other mesozooplankton (18.8%) and a trace of mysids (0.1%; plus 0.06% pooled external import omitted). Preyed on by cod (22.6%) and grey seals (4.2%). Reported biomass (metrics.biomass) sums 1.251 + 4.213 = 5.464 t/km² (wet weight, Table S1); 1974 fishery landings in the model total 0.891 t/km²/yr.",
+      "alsoKnownAs": [
+        "Sprat",
+        "Sprattus sprattus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_sprat"
+      },
+      "layout": {
+        "x": 38,
+        "y": 54
+      },
+      "metrics": {
+        "biomass": 5.464
+      }
+    },
+    {
+      "id": "herring",
+      "displayName": "Herring",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Clupea harengus membras — Baltic herring, a schooling planktivore that shares the open-water zooplankton base with sprat and is a key link to top predators. Life-stage group pooling the source's juvenile (group 13, ages 0–2) and adult (group 14, ages 3+) herring stanzas. Resolved in-web diet: Pseudocalanus (13.9%), Temora (7.1%), mysids (6.4%), Acartia (2.4%), other mesozooplankton (2.3%), macrozoobenthos (1.6%) and a trace of juvenile sprat (0.1%). Note: Table S2 assigns 91.2% of juvenile and 19.5% of adult herring diet to 'Import' (66.1% pooled) — prey outside the model's explicit functional groups — which is omitted as an external non-edge, leaving in-web weights summing to 0.338. Eaten by cod (26.8%) and grey seals (29.2%). Reported biomass (metrics.biomass) sums 4.049 + 5.619 = 9.668 t/km² (wet weight, Table S1); 1974 landings total 1.54 t/km²/yr.",
+      "alsoKnownAs": [
+        "Atlantic herring",
+        "Baltic herring",
+        "Clupea harengus",
+        "Clupea harengus membras"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_herring"
+      },
+      "layout": {
+        "x": 64,
+        "y": 54
+      },
+      "metrics": {
+        "biomass": 9.668
+      }
+    },
+    {
+      "id": "cod",
+      "displayName": "Atlantic cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.78,
+      "functionalRole": "top-consumer",
+      "description": "Gadus morhua callarias — Eastern Baltic cod, the top fish predator of the open Baltic Proper, whose collapse around the late 1980s triggered the ecosystem's famous regime shift. Life-stage group pooling all four cod stanzas in the source: larvae (group 15), juveniles (16), small/2–3-year-olds (17) and adults (18), because they form one population whose diet shifts with age from copepods (larvae) and benthos/mysids (juveniles) to sprat and herring (older fish). Consumption-weighted pooled diet: macrozoobenthos (28.7%), herring (26.8%), sprat (22.6%), mysids (13.3%) and a trace of Pseudocalanus (0.1%); 0.28% cross-stanza cod cannibalism and 8.05% external diet import are omitted as non-edges, so in-web weights sum to 0.915. Eaten by grey seals (26.7%). Reported biomass (metrics.biomass) sums 0.000154 + 0.0947 + 0.531 + 0.49 = 1.116 t/km² (wet weight, Table S1); 1974 landings total 0.577 t/km²/yr.",
+      "alsoKnownAs": [
+        "Cod",
+        "Eastern Baltic cod",
+        "Gadus morhua",
+        "Gadus morhua callarias"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 58,
+        "y": 78
+      },
+      "metrics": {
+        "biomass": 1.115854
+      }
+    },
+    {
+      "id": "grey-seal",
+      "displayName": "Grey seal",
+      "kind": "functional-group",
+      "trophicLevel": 4.54,
+      "functionalRole": "top-consumer",
+      "description": "Halichoerus grypus — the Baltic's apex marine mammal, feeding on herring, cod and sprat at the top of the web. Functional group matching the source model's single 'Seals' compartment (group 19), which pools all ages of grey seal (identified as the model's seal group in Costalago et al. 2019, Appendix S1) because the 1974 baseline did not split juvenile and adult seals. Resolved in-web diet: herring (29.2%), cod (26.7%) and sprat (4.2%); the remaining 39.9% of its printed diet is Import (prey outside the model's explicit groups, such as unmodeled fish) and is omitted as an external non-edge, so in-web weights sum to 0.601. Reported biomass (metrics.biomass) is 0.0006 t/km² (wet weight, Table S1; ~0.6 kg/km², reflecting the depleted 1970s Baltic grey-seal population).",
+      "alsoKnownAs": [
+        "Baltic grey seal",
+        "Halichoerus grypus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grey_seal"
+      },
+      "layout": {
+        "x": 62,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.0006
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cyanobacteria",
+      "predator": "microzooplankton",
+      "weight": 0.001
+    },
+    {
+      "prey": "cyanobacteria",
+      "predator": "temora",
+      "weight": 0.05
+    },
+    {
+      "prey": "cyanobacteria",
+      "predator": "acartia",
+      "weight": 0.05
+    },
+    {
+      "prey": "cyanobacteria",
+      "predator": "pseudocalanus",
+      "weight": 0.05
+    },
+    {
+      "prey": "cyanobacteria",
+      "predator": "other-mesozooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 0.45
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "temora",
+      "weight": 0.55
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "acartia",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pseudocalanus",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-mesozooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mysids",
+      "weight": 0.3
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "temora",
+      "weight": 0.2
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "acartia",
+      "weight": 0.2
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "pseudocalanus",
+      "weight": 0.3
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "other-mesozooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "temora",
+      "predator": "mysids",
+      "weight": 0.15
+    },
+    {
+      "prey": "temora",
+      "predator": "sprat",
+      "weight": 0.344
+    },
+    {
+      "prey": "temora",
+      "predator": "herring",
+      "weight": 0.071
+    },
+    {
+      "prey": "acartia",
+      "predator": "mysids",
+      "weight": 0.1
+    },
+    {
+      "prey": "acartia",
+      "predator": "sprat",
+      "weight": 0.203
+    },
+    {
+      "prey": "acartia",
+      "predator": "herring",
+      "weight": 0.024
+    },
+    {
+      "prey": "pseudocalanus",
+      "predator": "mysids",
+      "weight": 0.05
+    },
+    {
+      "prey": "pseudocalanus",
+      "predator": "sprat",
+      "weight": 0.264
+    },
+    {
+      "prey": "pseudocalanus",
+      "predator": "herring",
+      "weight": 0.139
+    },
+    {
+      "prey": "pseudocalanus",
+      "predator": "cod",
+      "weight": 0.001
+    },
+    {
+      "prey": "other-mesozooplankton",
+      "predator": "mysids",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-mesozooplankton",
+      "predator": "sprat",
+      "weight": 0.188
+    },
+    {
+      "prey": "other-mesozooplankton",
+      "predator": "herring",
+      "weight": 0.023
+    },
+    {
+      "prey": "mysids",
+      "predator": "sprat",
+      "weight": 0.001
+    },
+    {
+      "prey": "mysids",
+      "predator": "herring",
+      "weight": 0.064
+    },
+    {
+      "prey": "mysids",
+      "predator": "cod",
+      "weight": 0.133
+    },
+    {
+      "prey": "meiozoobenthos",
+      "predator": "macrozoobenthos",
+      "weight": 0.065
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "herring",
+      "weight": 0.016
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "cod",
+      "weight": 0.287
+    },
+    {
+      "prey": "sprat",
+      "predator": "herring",
+      "weight": 0.001
+    },
+    {
+      "prey": "sprat",
+      "predator": "cod",
+      "weight": 0.226
+    },
+    {
+      "prey": "sprat",
+      "predator": "grey-seal",
+      "weight": 0.042
+    },
+    {
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.268
+    },
+    {
+      "prey": "herring",
+      "predator": "grey-seal",
+      "weight": 0.292
+    },
+    {
+      "prey": "cod",
+      "predator": "grey-seal",
+      "weight": 0.267
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "microzooplankton",
+      "weight": 0.549
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "temora",
+      "weight": 0.2
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "acartia",
+      "weight": 0.35
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "pseudocalanus",
+      "weight": 0.25
+    },
+    {
+      "prey": "water-column-detritus",
+      "predator": "other-mesozooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "mysids",
+      "weight": 0.2
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "meiozoobenthos",
+      "weight": 1.0
+    },
+    {
+      "prey": "sediment-detritus",
+      "predator": "macrozoobenthos",
+      "weight": 0.905
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+ "meta": {
+  "id": "gulf-of-thailand",
+  "name": "Gulf of Thailand (1980)",
+  "location": "Gulf of Thailand (10-50 m shelf), Thailand",
+  "biome": "marine",
+  "lat": 10.5,
+  "lng": 101.0,
+  "provenance": "empirical",
+  "tagline": "The Gulf of Thailand at peak trawling in 1980, when sharks and groupers were already scarce",
+  "citations": [
+   "Christensen, V. (1998). Fishery-induced changes in a marine ecosystem: insight from models of the Gulf of Thailand. Journal of Fish Biology 53(Suppl. A): 128-142. https://doi.org/10.1111/j.1095-8649.1998.tb01023.x (29-group Ecopath/Ecosim models of the 10-50 m Gulf of Thailand shelf comparing 1963 and 1980).",
+   "EcoBase model #412 ('Gulf of Thailande', author Christensen, V.; 29 functional groups, 2 fleets; internal EwE description 'Model of the overexploited Gulf of Thailand 1980'). Open machine-readable diet matrix and parameters via the EcoBase XML web service: https://ecobase.ecopath.org/php/webser/soap-client.php?no_model=412 ; balanced trophic levels: https://ecobase.ecopath.org/php/webser/soap-client_output.php?no_model=412 ; model card: https://ecobase.ecopath.org/php/protect/base_model.php?lang=&provenance=web&ident=&pass=&action=base&model=412",
+   "Pauly, D. & Christensen, V. (1993). Stratified models of large marine ecosystems: a general approach, and an application to the South China Sea, pp. 148-174. In K. Sherman, L.M. Alexander & B.D. Gold (eds), Large Marine Ecosystems: Stress, Mitigation and Sustainability. AAAS Press, Washington, D.C. (predecessor 10-50 m Gulf of Thailand model C; open PDF: https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher+Publications/dpauly/PDF/1993/Books+and+Chapters/StratifiedModelsOfLargeMarineEcosystems.pdf).",
+   "Vivekanandan, E. (2003). Trophic model of the coastal fisheries ecosystem of the southwest coast of India, pp. 381-424. In G. Silvestre et al. (eds), Assessment, Management and Future Directions for Coastal Fisheries in Asian Countries, WorldFish Center Conference Proceedings 67 (p. 389 cites Christensen 1998 for the catch mean trophic level decline from 3.12 in 1963 to 3.01 in 1980, confirming the 1980 snapshot in EcoBase #412; open PDF: https://eprints.cmfri.org.in/8510/1/Chapter-14-Fa.pdf)."
+  ],
+  "sourceUrl": "https://ecobase.ecopath.org/php/webser/soap-client.php?no_model=412",
+  "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Gulf of Thailand 10-50 m soft-bottom shelf published by Christensen (1998, Journal of Fish Biology 53(Suppl. A):128-142, DOI 10.1111/j.1095-8649.1998.tb01023.x) and deposited in the EcoBase repository as model #412 ('Gulf of Thailande', 29 functional groups + 2 fleets; open machine-readable XML via the official EcoBase web service, https://ecobase.ecopath.org/php/webser/soap-client.php?no_model=412 and https://ecobase.ecopath.org/php/webser/soap-client_output.php?no_model=412). SNAPSHOT YEAR CORRECTION (Stage-3 finding): the research ledger described this candidate as the 1963-64 pre-trawl baseline, and EcoBase's model_year metadata field reads 1963, but the deposited parameterisation is the 1980 depleted post-trawl-expansion snapshot. Three independent checks confirm this: (1) the model's own internal EwE description string reads 'Model of the overexploited Gulf of Thailand 1980'; (2) total modelled landings are 11.664 t/km2/yr (demersal 9.344 + pelagic 2.320), matching peak trawl-era extraction rather than 1963; and (3) the landings-weighted mean trophic level of the catch computed from this XML is 3.009, matching the published 3.01 for 1980 (vs 3.12 for 1963, Christensen 1998 as cited by Vivekanandan 2003, WorldFish CP 67, p. 389). It is curated and labelled here as the 1980 web so the pre-trawl label is not misapplied. Matrix verification: the XML holds 135 nonzero diet entries across 27 consumers; every predator column sums to 1.0000 exactly, and iterating the standard Ecopath TL recursion (TL_consumer = 1 + sum(DC * TL_prey), producers and detritus fixed at 1) reproduces all 29 EcoBase output trophic levels to within 5e-7. EwE flags nine detritus-outflow diet cells with detritus_fate=1 (unassimilated matter returning to detritus); these are genuine detritivory links and are retained with their printed weights. Curation (29 -> 25 nodes): four pools were made to meet the 25-node ceiling, each following the source's own structure. (1) 'Juv. sharks' (group 8) merged into 'Sharks' (group 2); (2) 'Juv.Lg.Pisciv.' (group 9) merged into 'Lg. piscivores' (group 3); (3) 'Juv. groupers' (group 10) merged into 'Grouper/snapper' (group 4) — all three are juvenile/adult stanzas of the same predator guilds (the same life-stage merge used for java-sea and celtic-sea-shelf); (4) 'Mackerel' (group 19) merged with 'Sm. pelagics' (group 20), which the source parameterised with identical TL (2.9474), P/B (4.5), Q/B (18), EE (0.95) and diet (90% zooplankton, 10% phytoplankton). No other groups were merged and no links were invented. For merged predators, off-diagonal diet weights are consumption-weighted averages sum(B_c * Q/B_c * DC_ic) / sum(B_c * Q/B_c), rounded to 3 decimals; for prey groups merged into a pool, predator diet shares on the pool are the exact sums of the source shares on its members. No within-pool flows existed in the source, and no pooled weight fell below 0.005. Three printed diagonal cannibalism shares (cephalopods 0.02, benthos 0.05, zooplankton 0.05) are omitted as self-loops per house convention, leaving 112 weighted edges (0% qualitative). Un-merged nodes keep their EcoBase balanced trophic levels (rounded to 2 decimals); merged consumer nodes use the consumption-weighted mean of their components' balanced trophic levels (baffin-bay / celtic-sea-shelf convention). Because the three cannibalism self-loops are omitted from the rendered edges, re-running the TL recursion on the displayed 25-node graph gives slightly lower values (e.g. zooplankton 1.95 vs 2.05, benthos 2.39 vs 2.56, cephalopods 3.22 vs 3.38). Five intentional trophic-level inversions are present and verified: benthos (TL 2.56) -> shrimps (TL 2.42, weight 0.20) is genuine source omnivory; and pooled sharks (TL 3.78, averaging TL 4.39 adults with TL 3.74 juveniles) takes small shares (0.003-0.007) of adult tunas (4.13), Spanish mackerels (3.91), groupers/snappers (3.86) and large piscivores (3.81), which in the unpooled source were eaten only by adult sharks (4.39). Jellyfishes have EE = 0 in the source (no modelled predators or catch), so removing zooplankton collapses jellyfishes in wave 1. metrics.biomass values are standing stocks in t/km2 (wet weight), summed across merged stanzas; reported landings in descriptions are 'total landings' from the XML's two fleets (Pelagic and Demersal). Underlying diet data in Christensen (1998) draw on Gulf of Thailand stomach-content studies (Menasveta 1980/1986, Browder 1990, Liew & Chan 1987), FishBase/regional models and survey catches (Pauly 1979; Pauly & Christensen 1993). Map pin (10.5, 101.0) marks the representative 10-50 m inner-shelf study area within EcoBase's bounding box BOX(99 8.5, 103 13.5). Reuse requires citing Christensen (1998) and EcoBase model #412.",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-14"
+ },
+ "nodes": [
+  {
+   "id": "marine-mammals",
+   "displayName": "Marine mammals",
+   "kind": "functional-group",
+   "trophicLevel": 4.88,
+   "functionalRole": "top-consumer",
+   "description": "Functional group representing the source model's 'M. mammals' compartment (group 1), the apex predator of the Gulf of Thailand shelf (TL 4.88). Because its diet is almost entirely schooling fish and squid-eating predators — tunas (40%), Spanish mackerels (26%), scads (30%), large piscivores (3%) and groupers/snappers (1%) — this compartment parameterises the gulf's fish-eating cetaceans rather than seagrass-grazing dugongs. Nothing in the model preys on it (EE = 0). Reported biomass (metrics.biomass) is the EcoBase balanced standing stock in t/km².",
+   "layout": {
+    "x": 46,
+    "y": 95
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Marine_mammal"
+   },
+   "metrics": {
+    "biomass": 0.025
+   }
+  },
+  {
+   "id": "tunas",
+   "displayName": "Tunas",
+   "kind": "functional-group",
+   "trophicLevel": 4.13,
+   "functionalRole": "top-consumer",
+   "description": "Functional group matching the source's 'Tuna' compartment (group 5), pooling the tunas of the 10–50 m Gulf of Thailand shelf because the model did not split them by species. A fast-turnover apex predator (TL 4.13, P/B 1.2) feeding on small pelagics and mackerels (50%), scads (17%), small demersal piscivores (3%), zooplankton (5%), and the juvenile stanzas of sharks, large piscivores and groupers (5% each, now pooled into their adult guilds). Targeted by the pelagic fleet (0.121 t/km²/yr landings). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 18,
+    "y": 90
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Tuna"
+   },
+   "metrics": {
+    "biomass": 0.372982
+   }
+  },
+  {
+   "id": "spanish-mackerels",
+   "displayName": "Spanish mackerels",
+   "kind": "functional-group",
+   "trophicLevel": 3.91,
+   "functionalRole": "top-consumer",
+   "description": "Functional group matching the source's 'Scomberomorus' compartment (group 7), pooling Spanish mackerels (*Scomberomorus* spp.) of the Gulf of Thailand shelf. Feeds on small pelagics and mackerels (45%), scads (20%), zooplankton (15%), shrimps (10%), cephalopods (5%) and small demersal benthivores (5%). Taken by both the pelagic and demersal fleets. Reported biomass (metrics.biomass) is the model-estimated standing stock in t/km².",
+   "layout": {
+    "x": 36,
+    "y": 88
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Scomberomorus"
+   },
+   "alsoKnownAs": [
+    "Scomberomorus"
+   ],
+   "metrics": {
+    "biomass": 0.28614
+   }
+  },
+  {
+   "id": "groupers-snappers",
+   "displayName": "Groupers and snappers",
+   "kind": "functional-group",
+   "trophicLevel": 3.86,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling the source's 'Grouper/snapper' (group 4, TL 3.91) and 'Juv. groupers' (group 10, TL 3.76) compartments — groupers and snappers of the Gulf of Thailand shelf — which the source measured as juvenile and adult stanzas of the same predator guild and which are merged here to meet the 25-node ceiling. Pooled diet (consumption-weighted): other fishes (26.1%), shrimps (6.5%), zooplankton (13.5%), small pelagics and mackerels (10.5%), cephalopods (6.5%), small demersal benthivores and ponyfishes (6.5% and 8.2%). Reported biomass (metrics.biomass) sums 0.044 + 0.0466 = 0.0906 t/km².",
+   "layout": {
+    "x": 62,
+    "y": 87
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae"
+   },
+   "alsoKnownAs": [
+    "Grouper/snapper"
+   ],
+   "metrics": {
+    "biomass": 0.090623
+   }
+  },
+  {
+   "id": "large-piscivores",
+   "displayName": "Large piscivores",
+   "kind": "functional-group",
+   "trophicLevel": 3.81,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling the source's 'Lg. piscivores' (group 3, TL 3.85) and 'Juv.Lg.Pisciv.' (group 9, TL 3.74) compartments — large piscivorous fishes of the Gulf of Thailand shelf — measured by the source as separate juvenile and adult stanzas and merged here to meet the 25-node ceiling. Pooled diet (consumption-weighted): zooplankton (30%), small pelagics and mackerels (40.2%), scads (10%), small and medium demersal fishes, plus juvenile sharks (5% of the adult diet, now within the pooled sharks node). Reported biomass (metrics.biomass) sums 0.045 + 0.0466 = 0.0916 t/km².",
+   "layout": {
+    "x": 78,
+    "y": 85
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Piscivore"
+   },
+   "alsoKnownAs": [
+    "Lg. piscivores"
+   ],
+   "metrics": {
+    "biomass": 0.091623
+   }
+  },
+  {
+   "id": "sharks",
+   "displayName": "Sharks",
+   "kind": "functional-group",
+   "trophicLevel": 3.78,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling the source's 'Sharks' (group 2, TL 4.39) and 'Juv. sharks' (group 8, TL 3.74) compartments of the Gulf of Thailand shelf, measured as separate juvenile and adult stanzas and merged here to meet the 25-node ceiling. Adults are the model's second-highest predator after marine mammals; juveniles pull the pooled diet toward small pelagics and mackerels (57.2%), scads (10.7%), shrimps (0.3%), benthos (0.7%) and zooplankton (27.9%), with adults contributing tunas, Spanish mackerels, groupers/snappers, large piscivores and small demersal fishes (~0.3–0.7% each; these adult-prey links read as slight TL inversions against the pooled TL). Adult biomass was already depleted to 0.002 t/km² by 1980 (pooled biomass 0.0486 t/km²).",
+   "layout": {
+    "x": 88,
+    "y": 83
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shark"
+   },
+   "alsoKnownAs": [
+    "Juv. sharks"
+   ],
+   "metrics": {
+    "biomass": 0.048623
+   }
+  },
+  {
+   "id": "scads",
+   "displayName": "Scads",
+   "kind": "functional-group",
+   "trophicLevel": 3.53,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Scad' compartment (group 11), schooling carangid fishes of the Gulf of Thailand shelf (TL 3.53). A classic mid-trophic bottleneck: feeds on zooplankton (35%), small pelagics and mackerels (40%), shrimps (10%), benthos (10%) and other fishes (5%), and is eaten by 12 predator groups including marine mammals (30% of their diet), sharks (20%), Spanish mackerels (20%), tunas (17%) and large piscivores (10%). Landings total 1.006 t/km²/yr across both fleets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 24,
+    "y": 76
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carangidae"
+   },
+   "metrics": {
+    "biomass": 0.813588
+   }
+  },
+  {
+   "id": "medium-demersal-benthivores",
+   "displayName": "Medium demersal benthivores",
+   "kind": "functional-group",
+   "trophicLevel": 3.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Med.dem.benth.' compartment (group 14), medium-sized bottom-feeding fishes of the Gulf of Thailand shelf (TL 3.50). Feeds overwhelmingly on benthos (80%), with shrimps (10%), molluscs (5%) and detritus (2%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 70,
+    "y": 74
+   },
+   "metrics": {
+    "biomass": 0.072
+   }
+  },
+  {
+   "id": "rays",
+   "displayName": "Rays",
+   "kind": "functional-group",
+   "trophicLevel": 3.39,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Rays' compartment (group 15), bottom-feeding rays of the Gulf of Thailand shelf (TL 3.39). Feeds on benthos (80%), shrimps (10%) and detritus (10%); taken only in small shares by demersal predators. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 86,
+    "y": 67
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Batoidea"
+   },
+   "metrics": {
+    "biomass": 0.007
+   }
+  },
+  {
+   "id": "cephalopods",
+   "displayName": "Cephalopods",
+   "kind": "functional-group",
+   "trophicLevel": 3.38,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Cephalopods' compartment (group 12), pooling squids, cuttlefishes and octopuses of the Gulf of Thailand shelf (TL 3.38). Feeds on zooplankton (40%), shrimps (30%), benthos (13%), small pelagics and mackerels (12%) and other fishes; a 2% cannibalism share in the source is omitted as a self-loop. One of the largest demersal landings in the model (1.37 t/km²/yr). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 46,
+    "y": 71
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+   },
+   "metrics": {
+    "biomass": 0.35
+   }
+  },
+  {
+   "id": "medium-demersal-piscivores",
+   "displayName": "Medium demersal piscivores",
+   "kind": "functional-group",
+   "trophicLevel": 3.38,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Med.dem.pisc.' compartment (group 6), medium-sized fish-eating bottom fishes of the Gulf of Thailand shelf (TL 3.38). Feeds on zooplankton (40%), benthos (24%), shrimps (20%), other fishes (10%), small demersal piscivores (3%), cephalopods and ponyfishes. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 56,
+    "y": 69
+   },
+   "metrics": {
+    "biomass": 0.164
+   }
+  },
+  {
+   "id": "flatfishes",
+   "displayName": "Flatfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.35,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Flatfish' compartment (group 16), flatfishes of the Gulf of Thailand shelf (TL 3.35). Feeds on benthos (70%), shrimps (10%), molluscs (10%) and detritus (10%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 76,
+    "y": 63
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Flatfish"
+   },
+   "metrics": {
+    "biomass": 0.006
+   }
+  },
+  {
+   "id": "small-demersal-piscivores",
+   "displayName": "Small demersal piscivores",
+   "kind": "functional-group",
+   "trophicLevel": 3.34,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Sm.dem.pisc.' compartment (group 13), small fish-eating demersal fishes of the Gulf of Thailand shelf (TL 3.34). Feeds on zooplankton (35%), benthos (30%), shrimps (30%) and other fishes (5%); a major forage base for larger predators. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 34,
+    "y": 65
+   },
+   "metrics": {
+    "biomass": 0.162
+   }
+  },
+  {
+   "id": "small-demersal-benthivores",
+   "displayName": "Small demersal benthivores",
+   "kind": "functional-group",
+   "trophicLevel": 3.19,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Sm.dem.benth.' compartment (group 17), small bottom-feeding fishes of the Gulf of Thailand shelf (TL 3.19). Feeds on benthos (40%), zooplankton (40%), shrimps (10%) and detritus (10%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 62,
+    "y": 61
+   },
+   "metrics": {
+    "biomass": 0.191
+   }
+  },
+  {
+   "id": "jellyfishes",
+   "displayName": "Jellyfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.05,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Jellyfish' compartment (group 18), gelatinous zooplankton predators of the Gulf of Thailand shelf (TL 3.05). Feeds exclusively on zooplankton (100%); in this 1980 parameterisation its ecotrophic efficiency is set to 0 (no modelled predators or fishery catch). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 14,
+    "y": 58
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jellyfish"
+   },
+   "metrics": {
+    "biomass": 1.0
+   }
+  },
+  {
+   "id": "small-pelagics",
+   "displayName": "Small pelagics and mackerels",
+   "kind": "functional-group",
+   "trophicLevel": 2.95,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling the source's 'Sm. pelagics' (group 20) and 'Mackerel' (group 19) compartments of the Gulf of Thailand shelf, which the source parameterised with identical trophic level (2.95), P/B (4.5), Q/B (18) and diet (90% zooplankton, 10% phytoplankton) and which are merged here to meet the 25-node ceiling. Together they hold the largest fish standing stock in the model and supply 30% of tuna diets, 25% of Spanish mackerel diets, and a quarter of the diets of sharks, large piscivores, scads and juvenile predators. Reported biomass (metrics.biomass) sums 1.1811 + 1.0831 = 2.2642 t/km².",
+   "layout": {
+    "x": 22,
+    "y": 55
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Forage_fish"
+   },
+   "alsoKnownAs": [
+    "Mackerel",
+    "Sm. pelagics"
+   ],
+   "metrics": {
+    "biomass": 2.264178
+   }
+  },
+  {
+   "id": "ponyfishes",
+   "displayName": "Ponyfishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.78,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Ponyfishes' compartment (group 21), ponyfishes/slipmouths (Leiognathidae) of the Gulf of Thailand shelf (TL 2.78). Feeds on phytoplankton (40%), benthos (30%) and zooplankton (30%); an important forage fish for groupers/snappers, cephalopods, small and medium demersal fishes, and the demersal trawl fleet. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 32,
+    "y": 48
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathidae"
+   },
+   "metrics": {
+    "biomass": 0.123
+   }
+  },
+  {
+   "id": "crabs-lobsters",
+   "displayName": "Crabs and lobsters",
+   "kind": "functional-group",
+   "trophicLevel": 2.78,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Crab, lobster' compartment (group 22), crabs and lobsters of the Gulf of Thailand shelf (TL 2.78). Feeds equally on benthos (50%) and detritus (50%); taken by medium demersal benthivores and targeted by the demersal fleet (0.245 t/km²/yr landings). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 84,
+    "y": 50
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Decapoda"
+   },
+   "metrics": {
+    "biomass": 0.042
+   }
+  },
+  {
+   "id": "other-fishes",
+   "displayName": "Other fishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.65,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'O.fish' compartment (group 23), miscellaneous fishes of the Gulf of Thailand shelf not assigned to the named predator guilds (TL 2.65). Omnivorous: benthos (25%), zooplankton (25%), phytoplankton (25%) and detritus (25%). The single largest demersal landing category in the model (2.172 t/km²/yr, mostly trash fish). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 44,
+    "y": 46
+   },
+   "metrics": {
+    "biomass": 0.555
+   }
+  },
+  {
+   "id": "benthos",
+   "displayName": "Benthos",
+   "kind": "functional-group",
+   "trophicLevel": 2.56,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Benthos' compartment (group 24), bottom-dwelling invertebrates of the Gulf of Thailand shelf other than the separately modelled molluscs, shrimps and crabs/lobsters (TL 2.56). Feeds on zooplankton (40%), detritus (30%), phytoplankton (20%) and molluscs (5%); a 5% within-group share is omitted as a self-loop. Keystone basal prey: consumed by 16 predator groups, supplying 80% of ray diets, 70% of flatfish diets, 40% of small demersal benthivore diets and 30% of small demersal piscivore and cephalopod diets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 74,
+    "y": 41
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+   },
+   "metrics": {
+    "biomass": 33.0
+   }
+  },
+  {
+   "id": "shrimps",
+   "displayName": "Shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.42,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'Shrimps' compartment (group 25), shrimps/prawns of the Gulf of Thailand shelf (TL 2.42). Detritus-dominated diet: detritus (70%), benthos (20%) and zooplankton (10%). A central benthic–pelagic link eaten by 15 consumer groups — including 30% of cephalopod and small demersal piscivore diets, 20% of shark, medium demersal piscivore, scad and Spanish mackerel diets, and 10% of grouper/snapper, ray, flatfish, small demersal benthivore and tuna diets — and heavily trawled (0.901 t/km²/yr landings). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 60,
+    "y": 39
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Shrimp"
+   },
+   "metrics": {
+    "biomass": 1.360219
+   }
+  },
+  {
+   "id": "molluscs",
+   "displayName": "Molluscs",
+   "kind": "functional-group",
+   "trophicLevel": 2.21,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group matching the source's 'Molluscs' compartment (group 26), bivalves and gastropods of the Gulf of Thailand shelf (TL 2.21). Feeds on phytoplankton (80%) and zooplankton (20%); eaten by benthos, medium demersal benthivores and flatfishes, and landed by the demersal fleet (0.955 t/km²/yr). Reported biomass (metrics.biomass) is the model-estimated standing stock in t/km².",
+   "layout": {
+    "x": 86,
+    "y": 33
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mollusca"
+   },
+   "metrics": {
+    "biomass": 12.620904
+   }
+  },
+  {
+   "id": "zooplankton",
+   "displayName": "Zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.05,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group matching the source's 'Zooplankton' compartment (group 27), the pelagic herbivore/omnivore base of the Gulf of Thailand shelf (TL 2.05). Feeds on phytoplankton (85%) and detritus (10%); a 5% cannibalism share in the source is omitted as a self-loop. Primary prey of jellyfishes (100%), small pelagics and mackerels (90%), and large piscivores (30%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 20,
+    "y": 30
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   },
+   "metrics": {
+    "biomass": 17.3
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Functional group matching the source's 'Detritus' compartment (group 29), dead organic matter on the Gulf of Thailand shelf (TL 1.00). Receives unassimilated production and fishery discards and is consumed directly by shrimps (70% of their diet), crabs/lobsters (50%), benthos (30%), other fishes (25%), rays, flatfishes and small demersal benthivores (10% each), zooplankton (10%) and medium demersal benthivores (2%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 78,
+    "y": 8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+   },
+   "metrics": {
+    "biomass": 100.0
+   }
+  },
+  {
+   "id": "phytoplankton",
+   "displayName": "Phytoplankton",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Functional group matching the source's 'Phytoplankton' compartment (group 28), the primary producer base of the Gulf of Thailand shelf (TL 1.00; P/B 200, gross production 3,650 t/km²/yr). Grazed by zooplankton (85% of their diet), molluscs (80%), ponyfishes (40%), other fishes (25%), benthos (20%) and small pelagics/mackerels (10%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 24,
+    "y": 8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+   },
+   "metrics": {
+    "biomass": 18.25
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "large-piscivores",
+   "predator": "sharks",
+   "weight": 0.003
+  },
+  {
+   "prey": "groupers-snappers",
+   "predator": "sharks",
+   "weight": 0.007
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "sharks",
+   "weight": 0.572
+  },
+  {
+   "prey": "tunas",
+   "predator": "sharks",
+   "weight": 0.007
+  },
+  {
+   "prey": "spanish-mackerels",
+   "predator": "sharks",
+   "weight": 0.007
+  },
+  {
+   "prey": "scads",
+   "predator": "sharks",
+   "weight": 0.107
+  },
+  {
+   "prey": "small-demersal-piscivores",
+   "predator": "sharks",
+   "weight": 0.007
+  },
+  {
+   "prey": "benthos",
+   "predator": "sharks",
+   "weight": 0.007
+  },
+  {
+   "prey": "shrimps",
+   "predator": "sharks",
+   "weight": 0.003
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "sharks",
+   "weight": 0.279
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "large-piscivores",
+   "weight": 0.402
+  },
+  {
+   "prey": "medium-demersal-piscivores",
+   "predator": "large-piscivores",
+   "weight": 0.033
+  },
+  {
+   "prey": "scads",
+   "predator": "large-piscivores",
+   "weight": 0.1
+  },
+  {
+   "prey": "small-demersal-piscivores",
+   "predator": "large-piscivores",
+   "weight": 0.066
+  },
+  {
+   "prey": "medium-demersal-benthivores",
+   "predator": "large-piscivores",
+   "weight": 0.033
+  },
+  {
+   "prey": "small-demersal-benthivores",
+   "predator": "large-piscivores",
+   "weight": 0.066
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "large-piscivores",
+   "weight": 0.3
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "groupers-snappers",
+   "weight": 0.105
+  },
+  {
+   "prey": "medium-demersal-piscivores",
+   "predator": "groupers-snappers",
+   "weight": 0.032
+  },
+  {
+   "prey": "scads",
+   "predator": "groupers-snappers",
+   "weight": 0.085
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "groupers-snappers",
+   "weight": 0.065
+  },
+  {
+   "prey": "small-demersal-piscivores",
+   "predator": "groupers-snappers",
+   "weight": 0.065
+  },
+  {
+   "prey": "medium-demersal-benthivores",
+   "predator": "groupers-snappers",
+   "weight": 0.032
+  },
+  {
+   "prey": "flatfishes",
+   "predator": "groupers-snappers",
+   "weight": 0.006
+  },
+  {
+   "prey": "small-demersal-benthivores",
+   "predator": "groupers-snappers",
+   "weight": 0.065
+  },
+  {
+   "prey": "ponyfishes",
+   "predator": "groupers-snappers",
+   "weight": 0.082
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "groupers-snappers",
+   "weight": 0.261
+  },
+  {
+   "prey": "shrimps",
+   "predator": "groupers-snappers",
+   "weight": 0.065
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "groupers-snappers",
+   "weight": 0.135
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "small-pelagics",
+   "weight": 0.9
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "small-pelagics",
+   "weight": 0.1
+  },
+  {
+   "prey": "large-piscivores",
+   "predator": "marine-mammals",
+   "weight": 0.03
+  },
+  {
+   "prey": "groupers-snappers",
+   "predator": "marine-mammals",
+   "weight": 0.01
+  },
+  {
+   "prey": "tunas",
+   "predator": "marine-mammals",
+   "weight": 0.4
+  },
+  {
+   "prey": "spanish-mackerels",
+   "predator": "marine-mammals",
+   "weight": 0.26
+  },
+  {
+   "prey": "scads",
+   "predator": "marine-mammals",
+   "weight": 0.3
+  },
+  {
+   "prey": "sharks",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "large-piscivores",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "groupers-snappers",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "tunas",
+   "weight": 0.5
+  },
+  {
+   "prey": "medium-demersal-piscivores",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "scads",
+   "predator": "tunas",
+   "weight": 0.17
+  },
+  {
+   "prey": "small-demersal-piscivores",
+   "predator": "tunas",
+   "weight": 0.03
+  },
+  {
+   "prey": "benthos",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "tunas",
+   "weight": 0.05
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.02
+  },
+  {
+   "prey": "small-demersal-piscivores",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.03
+  },
+  {
+   "prey": "ponyfishes",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.01
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.1
+  },
+  {
+   "prey": "benthos",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.24
+  },
+  {
+   "prey": "shrimps",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "medium-demersal-piscivores",
+   "weight": 0.4
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "spanish-mackerels",
+   "weight": 0.45
+  },
+  {
+   "prey": "scads",
+   "predator": "spanish-mackerels",
+   "weight": 0.2
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "small-demersal-benthivores",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "shrimps",
+   "predator": "spanish-mackerels",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "spanish-mackerels",
+   "weight": 0.15
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "scads",
+   "weight": 0.4
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "scads",
+   "weight": 0.05
+  },
+  {
+   "prey": "benthos",
+   "predator": "scads",
+   "weight": 0.1
+  },
+  {
+   "prey": "shrimps",
+   "predator": "scads",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "scads",
+   "weight": 0.35
+  },
+  {
+   "prey": "small-pelagics",
+   "predator": "cephalopods",
+   "weight": 0.12
+  },
+  {
+   "prey": "ponyfishes",
+   "predator": "cephalopods",
+   "weight": 0.01
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "cephalopods",
+   "weight": 0.02
+  },
+  {
+   "prey": "benthos",
+   "predator": "cephalopods",
+   "weight": 0.13
+  },
+  {
+   "prey": "shrimps",
+   "predator": "cephalopods",
+   "weight": 0.3
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "cephalopods",
+   "weight": 0.4
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "small-demersal-piscivores",
+   "weight": 0.05
+  },
+  {
+   "prey": "benthos",
+   "predator": "small-demersal-piscivores",
+   "weight": 0.3
+  },
+  {
+   "prey": "shrimps",
+   "predator": "small-demersal-piscivores",
+   "weight": 0.3
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "small-demersal-piscivores",
+   "weight": 0.35
+  },
+  {
+   "prey": "ponyfishes",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.01
+  },
+  {
+   "prey": "crabs-lobsters",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.01
+  },
+  {
+   "prey": "other-fishes",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.01
+  },
+  {
+   "prey": "benthos",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.8
+  },
+  {
+   "prey": "shrimps",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.1
+  },
+  {
+   "prey": "molluscs",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.05
+  },
+  {
+   "prey": "detritus",
+   "predator": "medium-demersal-benthivores",
+   "weight": 0.02
+  },
+  {
+   "prey": "benthos",
+   "predator": "rays",
+   "weight": 0.8
+  },
+  {
+   "prey": "shrimps",
+   "predator": "rays",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "rays",
+   "weight": 0.1
+  },
+  {
+   "prey": "benthos",
+   "predator": "flatfishes",
+   "weight": 0.7
+  },
+  {
+   "prey": "shrimps",
+   "predator": "flatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "molluscs",
+   "predator": "flatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "flatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "benthos",
+   "predator": "small-demersal-benthivores",
+   "weight": 0.4
+  },
+  {
+   "prey": "shrimps",
+   "predator": "small-demersal-benthivores",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "small-demersal-benthivores",
+   "weight": 0.4
+  },
+  {
+   "prey": "detritus",
+   "predator": "small-demersal-benthivores",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "jellyfishes",
+   "weight": 1.0
+  },
+  {
+   "prey": "benthos",
+   "predator": "ponyfishes",
+   "weight": 0.3
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "ponyfishes",
+   "weight": 0.3
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "ponyfishes",
+   "weight": 0.4
+  },
+  {
+   "prey": "benthos",
+   "predator": "crabs-lobsters",
+   "weight": 0.5
+  },
+  {
+   "prey": "detritus",
+   "predator": "crabs-lobsters",
+   "weight": 0.5
+  },
+  {
+   "prey": "benthos",
+   "predator": "other-fishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "other-fishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "other-fishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "detritus",
+   "predator": "other-fishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "molluscs",
+   "predator": "benthos",
+   "weight": 0.05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthos",
+   "weight": 0.4
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "benthos",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthos",
+   "weight": 0.3
+  },
+  {
+   "prey": "benthos",
+   "predator": "shrimps",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "shrimps",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "shrimps",
+   "weight": 0.7
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "molluscs",
+   "weight": 0.2
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "molluscs",
+   "weight": 0.8
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "zooplankton",
+   "weight": 0.85
+  },
+  {
+   "prey": "detritus",
+   "predator": "zooplankton",
+   "weight": 0.1
+  }
+ ]
+}

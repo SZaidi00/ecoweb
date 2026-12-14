@@ -310,6 +310,21 @@ const webSources = [
     href: 'https://jifro.ir/article-1-4312-en.pdf',
     note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); five cannibalism self-loops and the Import row omitted.',
   },
+  {
+    name: 'Gulf of Thailand (1980)',
+    href: 'https://doi.org/10.1111/j.1095-8649.1998.tb01023.x',
+    note: 'Christensen 1998, Journal of Fish Biology 53(Suppl. A):128-142; 10-50 m shelf Ecopath model via the open EcoBase #412 XML web service, 29 groups pooled to 25 nodes (three juvenile stanzas merged into their adult predator guilds, plus mackerels with small pelagics); verified as the 1980 depleted snapshot rather than the 1963 baseline (catch mean TL 3.01); three cannibalism self-loops omitted.',
+  },
+  {
+    name: 'East Scotia Ridge Vents',
+    href: 'https://doi.org/10.1371/journal.pone.0065553',
+    note: 'Reid et al. 2013, PLoS ONE 8(6):e65553 (CC BY), with behavioural observations from Marsh et al. 2012, PLoS ONE 7(10):e48348 (CC BY); E2 vent field of the first Antarctic hydrothermal vents, per-species isotope tables, all edges qualitative and assembled per-link from ESR-specific evidence only.',
+  },
+  {
+    name: 'Baltic Sea (Baltic Proper)',
+    href: 'https://doi.org/10.1371/journal.pone.0075439',
+    note: 'Tomczak et al. 2013, PLOS ONE 8(10):e75439 (open access, CC BY 4.0), BaltProWeb model after Tomczak et al. 2012, Ecological Modelling 230:123-147; 1974 Ecopath diet composition matrix (File S1, Table S2) and balanced inputs (Table S1), 21 functional groups pooled to 16 nodes (sprat, herring and four cod stanzas merged) with consumption-weighted diet shares; within-pool cannibalism and external Import rows omitted.',
+  },
 ]
 
 function ArrowUpRightIcon() {
