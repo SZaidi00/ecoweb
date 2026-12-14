@@ -1,0 +1,1171 @@
+{
+  "meta": {
+    "id": "ythan-estuary",
+    "name": "Ythan Estuary",
+    "location": "Ythan Estuary, Aberdeenshire, Scotland, UK",
+    "biome": "estuary",
+    "lat": 57.31,
+    "lng": -1.99,
+    "provenance": "empirical",
+    "tagline": "Europe's classic estuary web: green algal mats and mudflat detritus feed waders, terns, flatfish and otters",
+    "citations": [
+      "Hall, S.J. & Raffaelli, D. 1991. Food-web patterns: lessons from a species-rich web. Journal of Animal Ecology 60(3): 823-841. https://doi.org/10.2307/5416 (primary published food web; DOI corrected at Stage 2 from 10.2307/5419)",
+      "Hudson, L.N., Emerson, R., Jenkins, G.B., Layer, K., Ledger, M.E., Pichler, D.E., Thompson, M.S.A., O'Gorman, E.J., Woodward, G. & Reuman, D.C. 2013. Cheddar: analysis and visualisation of ecological communities in R. Methods in Ecology and Evolution 4(1): 99-104. https://doi.org/10.1111/2041-210X.12005 (machine-readable YthanEstuary dataset, cheddar v0.1-640: https://cran.r-project.org/package=cheddar)",
+      "Emmerson, M.C. & Raffaelli, D. 2004. Predator-prey body size, interaction strength and the stability of a real food web. Journal of Animal Ecology 73(3): 399-409. https://doi.org/10.1111/j.0021-8790.2004.00818.x (co-source of the body-mass and abundance attributes in the cheddar YthanEstuary object)",
+      "Raffaelli, D. 2000. Interactions between macro-algal mats and invertebrates in the Ythan estuary, Aberdeenshire, Scotland. Helgoland Marine Research 54(2-3): 71-79. https://doi.org/10.1007/s101520050004 (manipulative field experiments on Enteromorpha mats, Corophium volutator, Capitella spp. and Nereis diversicolor)",
+      "Raffaelli, D. & Hall, S.J. 1992. Compartments and predation in an estuarine food web. Journal of Animal Ecology 61(3): 551-560. https://doi.org/10.2307/5610 (published compartment-analysis precedent for grouping Ythan taxa; citation verified at Stage 2, not transcribed directly)"
+    ],
+    "sourceUrl": "https://cran.r-project.org/package=cheddar",
+    "licenseNote": "Machine-readable matrix read programmatically with the Python 'rdata' parser from data/YthanEstuary.RData in CRAN package cheddar v0.1-640 (packaged 2026-08-20; https://cran.r-project.org/package=cheddar), whose DESCRIPTION declares License: BSD_2_clause + file LICENSE (Copyright 2014-2016 Lawrence Hudson, Dan Reuman and Rob Emerson; earlier cheddar releases were GPL). Underlying web attributed to Hall & Raffaelli (1991, doi:10.2307/5416) and Emmerson & Raffaelli (2004, doi:10.1111/j.0021-8790.2004.00818.x). Study-site coordinates in the dataset properties are lat 57.309257, long -1.989563 (rounded to 57.31, -1.99 for the map pin). Raw size reconciliation: the cheddar object holds 92 taxa and 417 trophic-link rows — matching the 92-taxon as-published web; Stage-2 network-literature counts of 421 published links vs 395 in the 83-taxon 'conservative' version differ slightly from the 417 rows (414 after removing 3 cannibalism self-loops) in this redistribution, which also carries taxonomy and body-size attributes from Emmerson & Raffaelli (2004). No links were added or dropped except those documented here. Aggregation (92 taxa -> 25 nodes): all 92 taxa are mapped to exactly one node, and every aggregated edge exists iff at least one raw non-self link connected a member of the prey group to a member of the predator group — zero novel inter-group links were introduced. Ten nodes are single source taxa kept at the resolution measured in the study (Corophium volutator, Hydrobia ulvae, Nereis diversicolor, Carcinus maenas, Ammodytes tobianus, adult Platichthys flesus, Anguilla anguilla, Lutra lutra, plus the source's own order-level 'Calanoid copepods' and 'POM (detritus)' kept as functional groups); the other 15 nodes pool taxa by genus/phylum/feeding guild to meet the 25-node ceiling (Raffaelli & Hall 1992 provided compartment precedent, but the 25-node partition here is curator-defined from cheddar's taxonomy and diets, not a transcription of that paper's tables). Nine raw links collapse inside pooled groups and are not drawn as inter-node edges: three cannibalism self-loops (Pomatoschistus microps, Platichthys flesus, Carcinus maenas) and six within-guild predation links (Pomatoschistus minutus -> P. microps; P. microps -> Pollachius virens; P. microps -> Myoxocephalus scorpius; Neomysis integer -> Crangon crangon; Pygospio elegans -> Phyllodoce; Pygospio elegans -> Eteone). One life-stage generalization: in the raw web herring gulls eat juvenile common eiders only; because adult and juvenile eiders are pooled into 'common-eider', the gulls-and-crows -> common-eider edge applies to the pooled eider node. Weights: the source records binary feeding links only (no diet shares or flow rates), so all 127 edges are qualitative: true — body mass (M) and abundance (N) are never used as edge weights. Metrics: omitted because cheddar's metadata labels M.units as 'kg' although values are plainly grams (e.g. otter 12000, herring gull 885, sprat 3) and N.units as 'm^-3' for counts that appear to be estuary- or area-scaled; rather than guess units, mean individual body masses are quoted in prose in grams as printed in M, and N counts are quoted only where labelled as the source's N column. Trophic levels: computed on the aggregated qualitative DAG by TL_i = 1 + mean(TL_j over incoming prey), with producers and detritus at 1.0, rounded to 2 decimals (range 1.00-4.37; zero trophic-level inversions). Layout: deterministic hand-seeded x positions within five trophic bands to place linked chains (copepods -> sprat/herring -> terns; eels/shore/bottom fish -> otter; producers -> grazing wildfowl) near one another, with y = 4 + (TL - 1) * 26 so y ordering strictly follows trophic level; the renderer refines x by barycenter sweeps. Reuse requires citing Hall & Raffaelli (1991), Emmerson & Raffaelli (2004) and Hudson et al. (2013).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "pom-detritus",
+      "displayName": "Detritus (POM)",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Particulate organic matter",
+        "POM (detritus)"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Particulate organic matter and its decomposer microbes — the single basal 'black box' pool at the foot of the Ythan web. Functional group matching the source's single 'POM (detritus)' node, which pools dead organic particles and microbial decomposers because decomposition was not resolved to species. It is the foundation of the mudflat: in the raw web 35 of the 91 consumer taxa feed on it directly, including Corophium amphipods, calanoid copepods, sediment meiofauna, snails, clams, ragworms and brown shrimp. In the cascade, removing detritus collapses Corophium, calanoid copepods and meiofauna in wave 1, collapses sprat and herring in wave 2, and stresses the terns in wave 3, while severely stressing ragworms, Hydrobia snails, small crustaceans and molluscs. Trophic level 1.00 (basal).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Particulate_organic_matter"
+      },
+      "layout": {
+        "x": 24,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "producers",
+      "displayName": "Macroalgae & diatoms",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Primary producers",
+        "Macroalgae",
+        "Green algal mats",
+        "Enteromorpha & wrack"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The estuary's photosynthetic base, dominated in summer by mats of opportunistic green seaweed (Enteromorpha, now largely placed in Ulva). Functional group pooling all three producer nodes in the source — the green-algal genus Enteromorpha, the estuarine wrack Fucus ceranoides and the diatom class Bacillariophyceae ('Diatoms') — because every consumer of wrack and diatoms in the source also grazes Enteromorpha, so pooling them preserves the exact producer-to-consumer links. Nutrient enrichment from agriculture and sewage has driven dense Enteromorpha mats over the Ythan mudflats; manipulative field experiments (Raffaelli 2000) showed these mats severely depress the amphipod Corophium volutator by tangling its feeding appendages, while enriching the sediment for Capitella worms, and that grazing by Nereis diversicolor reduces algal biomass. Mute swans and wigeons feed exclusively on this producer pool and collapse if it is removed. Trophic level 1.00 (basal).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ulva"
+      },
+      "layout": {
+        "x": 80,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "corophium-volutator",
+      "displayName": "Corophium amphipod",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Corophium volutator",
+        "Corophium"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny mud-burrowing amphipod (~9 mg mean body mass in the source's M column) that lines U-shaped tubes in the intertidal silt. Single-species node kept at the exact resolution measured by Hall & Raffaelli (1991). It feeds on detritus (POM) and is the web's great invertebrate keystone: 26 of the source's 91 consumer taxa eat it, including redshank, dunlin, plovers, godwits, turnstone, oystercatcher, shelduck, eider, gulls, eels, gobies, flounder, plaice, sandeels, brown trout, shore crabs and brown shrimp. Raffaelli (2000) called it 'probably the most important invertebrate species in the diets of the estuary's shorebirds, fish and epibenthic crustaceans' — which is why the suppression of Corophium under eutrophic Enteromorpha mats matters so much. Because most of its predators are generalists, removing it stresses rather than collapses them in the qualitative cascade. Trophic level 2.00 (1 + detritus TL 1.0).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Corophium_volutator"
+      },
+      "layout": {
+        "x": 42,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "hydrobia-ulvae",
+      "displayName": "Laver spire shell",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Hydrobia ulvae",
+        "Hydrobia",
+        "Laver spire shell"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A minute (~1.3 mg) mudflat snail that grazes green algae and diatom films and takes up detritus. Single-species node matching the source. In field experiments on the Ythan (Raffaelli 2000), Hydrobia grazing alone did not significantly reduce macro-algal mat biomass. It is eaten by 19 source taxa — shorebirds (oystercatcher, shelduck, redshank, plovers, lapwing, curlew, turnstone, crows), juvenile eiders, sandeels, gobies, eelpouts, plaice and both adult and juvenile flounder — and is the sole documented prey of the carnivorous bubble shell Retusa obtusa (pooled in Molluscs). Trophic level 2.00 (feeds on producers and detritus at TL 1.0).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hydrobia_ulvae"
+      },
+      "layout": {
+        "x": 83,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "nereis-diversicolor",
+      "displayName": "Ragworm",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Nereis diversicolor",
+        "Hediste diversicolor",
+        "Ragworm"
+      ],
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "The common estuarine ragworm (also known as Hediste diversicolor; ~125 mg mean body mass in the source), an omnivorous polychaete that both deposit-feeds on detritus and preys on small invertebrates. Single-species node matching the source. Its documented diet spans six source prey taxa: detritus (POM), Enteromorpha, Fucus wrack, Corophium amphipods, Hydrobia snails and nematodes (pooled in Meiofauna). It is eaten by 26 source taxa, from waders and gulls to gobies, flatfish, eels, trout, brown shrimp and shore crabs. In Ythan field experiments (Raffaelli 2000), Nereis diversicolor was the one invertebrate whose presence significantly reduced macro-algal biomass — a rare grazer check on the algal mats. Trophic level 2.60 computed from its five aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hediste_diversicolor"
+      },
+      "layout": {
+        "x": 45,
+        "y": 45.6
+      }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Small crustaceans",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Amphipods, isopods & barnacles",
+        "Gammarus spp.",
+        "Intertidal small crustaceans"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Scuds, sea slaters and acorn barnacles of the mudflat and intertidal wrack. Functional group pooling ten small-crustacean taxa from the source: the amphipods Gammarus spp., Hyale nilssoni, Talitrus saltator, Bathyporeia pilosa, Nototropis spp. and Parathemisto spp.; the isopods Jaera marina, Idotea emarginata and Eurydice pulchra; and the acorn barnacle Semibalanus balanoides. They are pooled here to stay within the 25-node ceiling: all ten are detritus/algal-grazing or filter-feeding crustaceans, and adding the barnacle introduces no new consumer links beyond those already held by the amphipods and isopods. The amphipod Gammarus spp. alone is eaten by 22 source taxa. Trophic level 2.00 (detritus and producer prey at TL 1.0; Corophium remains separate as the keystone amphipod).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Amphipoda"
+      },
+      "layout": {
+        "x": 58,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "calanoid-copepods",
+      "displayName": "Calanoid copepods",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Calanoida",
+        "Planktonic copepods"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Free-swimming planktonic copepods of the estuarine water column. Functional group matching the source's order-level node Calanoida (kept at order resolution in the study, not split into species). They feed on detritus/POM and are the sole documented food of both European sprat and Atlantic herring in the source web, and are also eaten by lesser sandeels, lesser pipefish, shorthorn sculpins, three-spined sticklebacks and brown trout (the last four pooled in Bottom fish). Removing calanoid copepods collapses sprat and herring in wave 1 of the cascade. Trophic level 2.00 (1 + detritus TL 1.0).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Calanoida"
+      },
+      "layout": {
+        "x": 8,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna & insect larvae",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sediment meiofauna",
+        "Meiofauna",
+        "Meiofauna & fly larvae"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Microscopic and larval animals living between sediment grains and inside the mud. Functional group pooling seven small sediment-dwelling taxa from the source: harpacticoid copepods (order Harpacticoida), ostracods (class Ostracoda), nematode roundworms (phylum Nematoda), foraminiferans (phylum Foraminifera), acarine mites (class Acarina), chironomid midge larvae (family Chironomidae) and other fly larvae/pupae (order Diptera). Every one of these seven groups feeds solely on detritus (POM) in the source and is preyed on by the same suite of gobies, gunnels, eelpouts, flatfish, brown shrimp, shore crabs and redshanks, so pooling them preserves their exact consumer links. Trophic level 2.00 (1 + detritus TL 1.0).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
+      },
+      "layout": {
+        "x": 24,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Molluscs",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Mussels, clams, cockles & snails",
+        "Bivalves & gastropods",
+        "Estuarine molluscs"
+      ],
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Mussels, clams, cockles, periwinkles and mud snails of the Ythan flats. Functional group pooling eight mollusc species from the source: blue mussels Mytilus edulis, Baltic clams Macoma balthica, common cockles Cerastoderma edule, soft-shell clams Mya arenaria, common and rough periwinkles Littorina littorea and L. saxatilis, the sap-sucking sea slug Alderia modesta, and the carnivorous barrel-bubble Retusa obtusa (which eats Hydrobia). Bivalves and periwinkles are pooled here to fit the 25-node ceiling; their consumer sets overlap almost completely (eiders, oystercatchers, waders, gulls, crows, flatfish, gobies, brown shrimp and shore crabs). Blue mussels and periwinkles are the staple prey of adult eiders, while shellfish-eating waders and gulls take cockles, clams and snails. Trophic level 2.33 computed from detritus, producers and Hydrobia prey.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mollusca"
+      },
+      "layout": {
+        "x": 72,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "benthic-worms",
+      "displayName": "Other segmented worms",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Polychaetes & oligochaetes",
+        "Segmented worms",
+        "Lugworms & ragworms"
+      ],
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Burrowing and tube-dwelling worms of the mud and sand. Functional group pooling eleven segmented-worm taxa from the source (all except the flagship ragworm Nereis diversicolor): king ragworms Nereis virens, Pygospio elegans, capitellid worms (family Capitellidae — which increase under organic-rich algal mats, Raffaelli 2000), Manayunkia aestuarina, lugworms Arenicola marina, the oligochaetes Tubificoides benedeni and Tubifex costatus, hesionid worms (Hesionidae), the predatory polychaete genera Phyllodoce and Eteone, and Aricia spp. They are pooled by phylum to fit the node ceiling; two within-guild predation links (Pygospio eaten by Phyllodoce and Eteone) collapse inside the group. Trophic level 2.60 computed from detritus, producer, Hydrobia, Corophium and meiofauna prey.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      },
+      "layout": {
+        "x": 32,
+        "y": 45.6
+      }
+    },
+    {
+      "id": "estuarine-shrimp",
+      "displayName": "Estuarine shrimp",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Brown shrimp & opossum shrimp",
+        "Estuarine prawns & shrimp"
+      ],
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Brown shrimp (Crangon crangon, ~2.3 g) and opossum shrimp (Neomysis integer, ~156 mg) — abundant estuarine malacostracans that link mudflat prey to fish and birds. Functional group pooling these two shrimp-like crustaceans measured separately in the source: Crangon is an opportunistic predator of crabs, snails, amphipods, worms and mysids (and takes some diatoms and mussels), while Neomysis swims above the sediment feeding on harpacticoid copepods. One within-group link (Crangon eating Neomysis) collapses inside the node. Together they are eaten by 32 source taxa, including common terns, eiders, shelduck, redshank, eels, flatfish, gobies, sculpins and sticklebacks. Trophic level 3.18 computed from their nine aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crangon_crangon"
+      },
+      "layout": {
+        "x": 58,
+        "y": 60.7
+      }
+    },
+    {
+      "id": "carcinus-maenas",
+      "displayName": "Shore crab",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Carcinus maenas",
+        "Green crab"
+      ],
+      "trophicLevel": 3.07,
+      "functionalRole": "intermediate-consumer",
+      "description": "The green shore crab (~10 g mean body mass in the source), a voracious omnivore of intertidal pools and mudflats. Single-species node matching the source. It eats 13 source prey taxa — Hydrobia snails, periwinkles, mussels, cockles, Baltic clams, Corophium amphipods, barnacles, isopods, ragworms (Nereis virens and N. diversicolor), nematodes, Enteromorpha and Fucus wrack — plus juvenile conspecifics (the source's cannibalism self-loop, omitted here as an internal edge). In turn it is eaten by 20 source taxa including herons, eiders, oystercatchers, curlews, redshanks, gulls, crows, eels, gobies, sculpins, brown shrimp and adult flounder. Trophic level 3.07 computed from its eight aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carcinus_maenas"
+      },
+      "layout": {
+        "x": 70,
+        "y": 57.8
+      }
+    },
+    {
+      "id": "sprat-herring",
+      "displayName": "Sprat & Atlantic herring",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "European sprat",
+        "Sprattus sprattus",
+        "Clupea harengus",
+        "Clupeids"
+      ],
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling planktivorous fish (~3 g for sprat, ~5 g for juvenile herring in the source) that carry estuarine zooplankton production up to seabirds. Functional group pooling European sprat (Sprattus sprattus) and Atlantic herring (Clupea harengus), which the source measured as separate species but which have identical diets (100% calanoid copepods) and identical predator lists (all four gulls, all three terns, and adult flounder). Because they depend entirely on calanoid copepods in this web, removing copepods collapses them in wave 1 and cuts a sixth of the terns' food supply in wave 2. Trophic level 3.00 (1 + copepod TL 2.00).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_sprat"
+      },
+      "layout": {
+        "x": 8,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "ammodytes-tobianus",
+      "displayName": "Lesser sandeel",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Sandeel",
+        "Ammodytes tobianus"
+      ],
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "The lesser sandeel (~2 g), a slender schooling fish that burrows into clean sand on the estuary margins. Single-species node matching the source. Its documented diet spans nine source prey taxa: Hydrobia snails, calanoid and harpacticoid copepods, barnacles, opossum shrimp, Gammarus amphipods, isopods (Jaera marina), Pygospio worms and blue mussels. Sandeels are a cornerstone forage species for all three Ythan tern species as well as great cormorants, grey herons and adult flounder. Trophic level 3.30 computed from its seven aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ammodytes_tobianus"
+      },
+      "layout": {
+        "x": 20,
+        "y": 63.8
+      }
+    },
+    {
+      "id": "shore-fish",
+      "displayName": "Shore fish (gunnel, eelpout & rockling)",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Rock gunnel",
+        "Pholis gunnellus",
+        "Viviparous eelpout",
+        "Zoarces viviparus",
+        "Fivebeard rockling",
+        "Ciliata mustela"
+      ],
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Elongated bottom fish of rocky shores, seaweed beds and shallow estuarine channels. Functional group pooling three source species: rock gunnel (Pholis gunnellus, ~85 g), viviparous eelpout (Zoarces viviparus, ~1.5 g) and fivebeard rockling (Ciliata mustela, ~10 g). They are pooled to fit the 25-node ceiling while preserving their exact consumer links: together they eat ten prey groups (including shrimp, shore crabs, snails, amphipods, worms, mussels and Enteromorpha grazed by rock gunnels) and are eaten by European otters, great cormorants, grey herons, herring gulls (which take rock gunnels) and Sandwich terns (which take eelpouts). Fivebeard rocklings had no recorded predators in the source. Trophic level 3.28 computed from ten aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pholis_gunnellus"
+      },
+      "layout": {
+        "x": 82,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "bottom-fish",
+      "displayName": "Bottom & estuarine fish",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Bottom fish",
+        "Demersal & estuarine fish",
+        "Gobies, flatfish & sculpins"
+      ],
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "The estuary's community of gobies, juvenile flatfish, sculpins and visiting predatory fish. Functional group pooling ten source fish taxa: common goby (Pomatoschistus microps, ~6.2 g) and sand goby (P. minutus, ~6.2 g), European plaice (Pleuronectes platessa, ~27 g), juvenile European flounder (Platichthys flesus (juvenile), ~27 g vs ~125 g for adults), brown/sea trout (Salmo trutta, ~480 g), coley/saithe (Pollachius virens, ~125 g), shorthorn sculpin (Myoxocephalus scorpius, ~15 g), hooknose (Agonus cataphractus, ~15 g), three-spined stickleback (Gasterosteus aculeatus, ~2 g) and lesser pipefish (Syngnathus rostellatus, ~2 g). They are pooled to fit the 25-node ceiling while keeping every documented consumer link intact. Three within-group predation links collapse inside the node: common gobies eat sand gobies, coley and shorthorn sculpins (and their own young, the source's common-goby cannibalism self-loop). Together they feed European otters, cormorants, herons, gulls, terns and adult flounder. Trophic level 3.38 computed from ten aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pleuronectes_platessa"
+      },
+      "layout": {
+        "x": 34,
+        "y": 65.9
+      }
+    },
+    {
+      "id": "platichthys-flesus",
+      "displayName": "European flounder",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Flounder",
+        "Platichthys flesus"
+      ],
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Adult European flounder (~125 g in the source; juveniles are pooled in Bottom & estuarine fish). Single-species node kept because the source explicitly split adult and juvenile flounder. The adult flounder is the web's most generalist fish predator, linked to 41 of the 91 other source taxa — sprat, herring, sandeels, common gobies, sculpins, plaice, juvenile flounder, brown shrimp, shore crabs, snails, amphipods, isopods, worms, clams, cockles, mussels, meiofauna, fly larvae and even Enteromorpha — and is cannibalistic (self-loop omitted). It is in turn eaten by great cormorants, grey herons and all four gull species. Trophic level 3.50 computed from thirteen aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Platichthys_flesus"
+      },
+      "layout": {
+        "x": 50,
+        "y": 69.0
+      }
+    },
+    {
+      "id": "anguilla-anguilla",
+      "displayName": "European eel",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Anguilla anguilla",
+        "Eel"
+      ],
+      "trophicLevel": 3.45,
+      "functionalRole": "top-consumer",
+      "description": "The Critically Endangered European eel (~90 g in the source), a catadromous predator that grows in fresh and brackish waters before migrating to the Sargasso Sea to spawn. Single-species node matching the source. On the Ythan it eats brown shrimp, opossum shrimp, Corophium amphipods, Gammarus amphipods, isopods (Jaera marina) and ragworms (Nereis diversicolor). It is a key prey fish for European otters, great cormorants, grey herons and common terns — so removing eels severely stresses otters, costing them a third of their documented food supply. Trophic level 3.45 computed from its four aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Anguilla_anguilla"
+      },
+      "layout": {
+        "x": 86,
+        "y": 67.7
+      }
+    },
+    {
+      "id": "lutra-lutra",
+      "displayName": "European otter",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Lutra lutra",
+        "Otter",
+        "Eurasian otter"
+      ],
+      "trophicLevel": 4.37,
+      "functionalRole": "top-consumer",
+      "description": "The European otter (~12 kg mean body mass in the source, the largest predator in the web), which hunts along the estuary and river catchment. Single-species node matching the source. Its documented Ythan diet consists of European eels, brown/sea trout, rock gunnels, viviparous eelpouts and shorthorn sculpins — five fish species pooled here into European eel, Shore fish and Bottom & estuarine fish. Nothing in the source web preys on otters. Removing any one of its three prey groups cuts 33% of its documented food supply and severely stresses it. Trophic level 4.37 (apex of the web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lutra_lutra"
+      },
+      "layout": {
+        "x": 92,
+        "y": 91.6
+      }
+    },
+    {
+      "id": "terns",
+      "displayName": "Terns",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sandwich, common & Arctic terns",
+        "Sterna sandvicensis",
+        "Sterna hirundo",
+        "Sterna paradisaea",
+        "Sandwich tern",
+        "Common tern",
+        "Arctic tern"
+      ],
+      "trophicLevel": 4.27,
+      "functionalRole": "top-consumer",
+      "description": "Plunge-diving seabirds of the Ythan and the adjacent Sands of Forvie, one of mainland Britain's most important tern breeding areas. Functional group pooling all three tern species in the source: Sandwich tern (Sterna sandvicensis, 462 individuals in the source's N column), common tern (Sterna hirundo, 409) and Arctic tern (Sterna paradisaea, 30). Arctic terns take sprat, herring and lesser sandeels; Sandwich terns add eelpouts and juvenile flounder; common terns add eels and brown shrimp. All three depend on the sprat–herring–sandeel forage base, so losing sprat and herring (after copepod loss) cuts a sixth of the tern guild's food supply. Trophic level 4.27 computed from six aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sterna"
+      },
+      "layout": {
+        "x": 18,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "piscivorous-birds",
+      "displayName": "Cormorant & grey heron",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Great cormorant",
+        "Phalacrocorax carbo",
+        "Ardea cinerea",
+        "Fish-eating birds"
+      ],
+      "trophicLevel": 4.33,
+      "functionalRole": "top-consumer",
+      "description": "Large fish-eating birds hunting the estuary channel and shallows. Functional group pooling great cormorants (Phalacrocorax carbo, 2.25 kg) and grey herons (Ardea cinerea, ~1.1 kg), because their documented fish diets overlap almost completely: both take European eels, coley, lesser sandeels, common gobies, viviparous eelpouts, adult flounder and brown/sea trout, with grey herons additionally taking rock gunnels, shorthorn sculpins and shore crabs. Pooling them introduces no new consumer links. Removing eels, shore fish or bottom fish stresses both predators. Trophic level 4.33 computed from six aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Great_cormorant"
+      },
+      "layout": {
+        "x": 64,
+        "y": 90.6
+      }
+    },
+    {
+      "id": "gulls-crows",
+      "displayName": "Gulls & crows",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Herring gull",
+        "Larus argentatus",
+        "Larus marinus",
+        "Larus canus",
+        "Chroicocephalus ridibundus",
+        "Carrion crow",
+        "Rook",
+        "Scavenging birds"
+      ],
+      "trophicLevel": 3.82,
+      "functionalRole": "top-consumer",
+      "description": "Opportunistic avian predators and scavengers patrolling the mudflats and shore. Functional group pooling six species: mew/common gulls (Larus canus), black-headed gulls (Larus ridibundus, listed under Larus in the source), herring gulls (Larus argentatus), great black-backed gulls (Larus marinus), rooks (Corvus frugilegus) and carrion crows (Corvus corone). All four gulls take sprat, herring, flounder and shore crabs; larger gulls also take sandeels, rock gunnels, mussels and cockles, and herring gulls prey on juvenile common eiders (drawn here from the pooled eider node). Crows visit the flats for shore crabs, Hydrobia snails, periwinkles, clams and mussels. Trophic level 3.82 computed from twelve aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gull"
+      },
+      "layout": {
+        "x": 56,
+        "y": 77.3
+      }
+    },
+    {
+      "id": "common-eider",
+      "displayName": "Common eider",
+      "kind": "life-stage-group",
+      "alsoKnownAs": [
+        "Somateria mollissima",
+        "Eider duck",
+        "Eider"
+      ],
+      "trophicLevel": 3.45,
+      "functionalRole": "top-consumer",
+      "description": "The big sea-duck of the Ythan mouth, famous for its down-lined nests on the surrounding dunes and islands. Life-stage group pooling adult (2,150 g) and juvenile (700 g) common eiders (Somateria mollissima), which the source measured as two separate nodes (3,350 adults and 1,834 juveniles in its N column). Adults eat brown shrimp, shore crabs, periwinkles and blue mussels; juveniles have a broader diet adding Hydrobia snails, Corophium amphipods, Gammarus-type crustaceans, ragworms and Baltic clams. Herring gulls specifically prey on juvenile eiders in the source; that link is drawn from this pooled node. Trophic level 3.45 computed from seven aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_eider"
+      },
+      "layout": {
+        "x": 78,
+        "y": 67.7
+      }
+    },
+    {
+      "id": "shorebirds",
+      "displayName": "Waders, oystercatcher & shelduck",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Shorebirds",
+        "Waders & shelduck",
+        "Estuarine waders"
+      ],
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "The mudflat's guild of probing, pecking and siphoning shorebirds. Functional group pooling eleven source species: Eurasian oystercatchers (Haematopus ostralegus), common shelduck (Tadorna tadorna), ringed plovers (Charadrius hiaticula), European golden plovers (Pluvialis apricaria), grey plovers (Pluvialis squatarola), northern lapwings (Vanellus vanellus), dunlins (Calidris alpina), bar-tailed godwits (Limosa lapponica), Eurasian curlews (Numenius arquata), common redshanks (Tringa totanus) and ruddy turnstones (Arenaria interpres). Oystercatchers and redshanks are kept inside the guild because every prey item they take is shared with the other waders and shelduck. Corophium amphipods and Nereis ragworms are the two most widely eaten invertebrates across the guild, alongside Hydrobia snails, periwinkles, clams, cockles and mussels. Trophic level 3.28 computed from ten aggregated prey groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Wader"
+      },
+      "layout": {
+        "x": 94,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "grazing-wildfowl",
+      "displayName": "Mute swan & wigeon",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Grazing wildfowl",
+        "Cygnus olor",
+        "Anas penelope",
+        "Eurasian wigeon",
+        "Mareca penelope"
+      ],
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous waterfowl grazing the green seaweed mats on the estuary. Functional group pooling mute swans (Cygnus olor, ~10.25 kg) and Eurasian wigeons (Anas penelope, ~710 g), because both feed exclusively on the source's Enteromorpha producer node — the mat-forming green algae. Kept separate from the invertebrate-eating shorebirds so that this strict producer dependency is preserved: removing macroalgae and diatoms collapses this guild outright (100% of its documented diet). Trophic level 2.00 (1 + producer TL 1.0).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mute_swan"
+      },
+      "layout": {
+        "x": 94,
+        "y": 30.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "ammodytes-tobianus",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "ammodytes-tobianus",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "ammodytes-tobianus",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "anguilla-anguilla",
+      "predator": "lutra-lutra",
+      "qualitative": true
+    },
+    {
+      "prey": "anguilla-anguilla",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "anguilla-anguilla",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-worms",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "lutra-lutra",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "calanoid-copepods",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "calanoid-copepods",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "calanoid-copepods",
+      "predator": "sprat-herring",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "carcinus-maenas",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "common-eider",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "anguilla-anguilla",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "benthic-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "nereis-diversicolor",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "corophium-volutator",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "anguilla-anguilla",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "estuarine-shrimp",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "benthic-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "molluscs",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "nereis-diversicolor",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "hydrobia-ulvae",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "benthic-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "nereis-diversicolor",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "anguilla-anguilla",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "nereis-diversicolor",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "platichthys-flesus",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "platichthys-flesus",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "benthic-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "calanoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "corophium-volutator",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "hydrobia-ulvae",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "meiofauna",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "molluscs",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "nereis-diversicolor",
+      "qualitative": true
+    },
+    {
+      "prey": "pom-detritus",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "benthic-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "grazing-wildfowl",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "hydrobia-ulvae",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "molluscs",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "nereis-diversicolor",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "lutra-lutra",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "piscivorous-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "ammodytes-tobianus",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "anguilla-anguilla",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "bottom-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "carcinus-maenas",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "common-eider",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "estuarine-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "shore-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "sprat-herring",
+      "predator": "gulls-crows",
+      "qualitative": true
+    },
+    {
+      "prey": "sprat-herring",
+      "predator": "platichthys-flesus",
+      "qualitative": true
+    },
+    {
+      "prey": "sprat-herring",
+      "predator": "terns",
+      "qualitative": true
+    }
+  ]
+}

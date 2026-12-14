@@ -1,0 +1,1344 @@
+{
+ "meta": {
+  "id": "java-sea",
+  "name": "Java Sea (North Coast of Central Java)",
+  "location": "North coast of Central Java, Java Sea, Indonesia",
+  "biome": "marine",
+  "lat": -6.0,
+  "lng": 110.5,
+  "provenance": "empirical",
+  "tagline": "A 1979 snapshot of Indonesia's muddy Sunda Shelf: giant cup sponges, ponyfish, scads and penaeid shrimp",
+  "citations": [
+   "Nurhakim, S. (2003). Marine fisheries resources of the north coast of Central Java: An ecosystem analysis, pp. 299-312. In G. Silvestre, L. Garces, I. Stobutzki, M. Ahmed, R.A. Valmonte-Santos, C. Luna, L. Lachica-Aliño, P. Munro, V. Christensen & D. Pauly (eds.), Assessment, Management and Future Directions for Coastal Fisheries in Asian Countries. WorldFish Center Conference Proceedings 67, 1120 p. Open PDF: https://digitalarchive.worldfishcenter.org/bitstreams/5436c26d-004a-4233-8d5d-6a3d720687fc/download (27 ecological groups, 1979 model; group composition Table 1, balanced parameters and trophic levels Table 2, diet composition matrix Table 3, summary flows Tables 4-6).",
+   "Underlying data sources as documented in Nurhakim (2003): R/V Mutiara IV trawl survey (1979) and LON-LIPI oceanographic surveys (1977-1979); Directorate General of Fisheries (DGF) 1979 landings; fish diets primarily from FishBase (www.fishbase.org); non-fish attributes adapted from Buchary (1999, M.Sc. thesis, UBC), Christensen & Pauly (1993, ICLARM Conference Proceedings 26), Pauly & Christensen (1993), Christensen (1998, Journal of Fish Biology 53:128-142), Silvestre et al. (1993), Aliño et al. (1993) and Opitz (1996)."
+  ],
+  "sourceUrl": "https://digitalarchive.worldfishcenter.org/bitstreams/5436c26d-004a-4233-8d5d-6a3d720687fc/download",
+  "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the north coast of Central Java (1979 parameterisation; R/V Mutiara IV 1979 trawl survey, LON-LIPI 1977-1979 surveys and DGF 1979 landings) published as Nurhakim (2003), WorldFish Center Conference Proceedings 67, pp. 299-312 (open PDF). Table 1 gives the 27 ecological groups, Table 2 the balanced parameters and published trophic levels, and Table 3 (p. 306) the 27 x 24 diet composition matrix (predator groups 3-26). Table 3 was transcribed directly from the PDF text layer by exact cell coordinates and cross-checked against rendered page images at native resolution. Curation (27 -> 25 nodes): to meet the 25-node ceiling, only the two juvenile/adult predator pairs that share identical family lists in Table 1 were merged - juvenile + adult large pelagic predators (groups 12 + 24: Chirocentridae, large Scombridae, Trichiuridae) and juvenile + adult large demersal predators (groups 22 + 25: Ariidae, Carcharhinidae, Muraenesocidae, Serranidae, Sphyrnidae, Stegostomidae, Pristidae, Rhinidae, Rhinobatidae). Pooled diet weights are consumption-weighted averages sum(B_c * Q/B_c * DC_ic) / sum(B_c * Q/B_c) computed from Table 2 and Table 3 and rounded to 3 decimals (matching house Ecopath pooling convention); pooled biomasses are summed (0.28 and 0.39 t/km2); pooled trophic levels were computed by the Ecopath TL recursion against Table 2's published levels (3.38 and 3.16, matching consumption-weighted means of the source TLs, 3.40 and 3.18, to 0.02-0.03). All other 23 nodes map 1:1 to source groups with their published Table 2 trophic levels (note Table 2 prints 3.0 for jellyfishes and 4.1 for marine mammals, whereas TL recursion on the rounded printed diets gives 3.20 and 4.32). Edge weights are the printed Table 3 diet fractions (prey share of predator diet, 0-1). Cells printed as '<0.01' (and one '- / <0.01' pooled trace) are documented trace links drawn as qualitative edges (24 edges); cells printed as '0. 001' (split across lines in the PDF text layer, row 22 col 17) were read as 0.001, which makes cephalopod column 17 sum to 1.000 exactly. Diagonal self-loops are omitted as printed non-edges per house convention: benthic infauna 0.08, structure-associated fish <0.01, miscellaneous pelagics >0.01 (a diagonal sign-flip misprint), cephalopods 0.040, small demersals 0.01, plus within-pool predation in pooled large pelagic predators (0.008) and pooled large demersal predators (0.017, from the adult column's misprinted '217' cell - because that cell falls inside the merged guild, its missing decimal point never enters an off-diagonal edge weight). Two source columns contain typesetting omissions that are preserved verbatim rather than repaired by guesswork: column 8 (structure-associated fish) prints 14 explicit off-diagonal weights summing to 0.87, and column 13 (adult penaeid shrimps) prints six cells summing to 0.29 (four explicit weights summing to 0.28 plus two '<0.01' traces), whereas Table 2's TL of 2.2 for adult penaeid shrimps implies ~0.71 of unprinted basal (TL 1) diet. No replacement weights were invented for either column. In the app's cascade accounting, consumers with mixed weighted and qualitative links distribute the unaccounted remainder (1 - sum of weights) equally among their qualitative links; for 23 of the 25 consumers this leaves trace links at <1% or 0%, but for adult penaeid shrimps the missing 0.71 in the printed source causes its two '<0.01' trace links (benthic producers and large herbivorous zooplankton) to each receive 0.36 of modelled intake, which overstates those two links in wave-1 stress (never collapse, and no secondary cascade propagates from it). Reconciliation check against Table 2 (biomass x P/B x EE minus landings): phytoplankton consumption matches supply to 1.000, and benthic infauna (0.992), macrozoobenthos (0.999), juvenile penaeid shrimp (1.003), adult penaeid shrimp (1.001), crabs and lobsters (0.996), cephalopods (0.999), Decapterus scads (1.008) and clupeoids (1.016) all balance within ~2%. metrics.biomass values are Table 2 standing stocks in t/km2 (including parenthesized model-estimated values). Provenance is 'empirical' (one published Ecopath model of one study area), with the source's own provenance caveat: fish diets were taken primarily from FishBase and non-fish attributes partly adapted from Buchary (1999) and neighbouring Ecopath models (Gulf of Thailand, South China Sea, Brunei coast, Bolinao reef, and to a lesser extent the Caribbean), while biomass and fishery inputs come from the 1977-1979 Java Sea surveys. Marine turtles, marine birds and dugongs were excluded from the source model (low abundance / no population estimates). Map pin (-6.0, 110.5) is the representative Central Java north-coast study site (Fig. 1 spans roughly 5.7-6.8 S, 109-112 E). Copyright WorldFish Center 2003; reproduced for scientific/educational curation with attribution - reuse requires citing Nurhakim (2003).",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-14"
+ },
+ "nodes": [
+  {
+   "id": "marine-mammals",
+   "displayName": "Marine mammals",
+   "kind": "functional-group",
+   "trophicLevel": 4.1,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling the Java Sea's resident dolphins — bottlenose (Tursiops spp.), spinner (Stenella longirostris), Irrawaddy (Orcaella brevirostris) and Indo-Pacific humpback (Sousa chinensis) — and finless porpoises (Neophocaena phocaenoides) with transient sperm (Physeter catodon), Bryde's (Balaenoptera edenii) and minke (B. autorostrata, as printed) whales, because the source merged its dolphin and whale compartments when transient-whale respiration could not be balanced separately. The web's apex predator (TL 4.1), eating cephalopods (41%), clupeoids (27%), small demersals (10%), miscellaneous pelagics (9%), Decapterus scads and Rastrelliger mackerels (4% each), and adult penaeid shrimps and large pelagic predators (2% each). Dugongs were excluded from the model (estimated biomass <0.0001 t/km²), and sea turtles and marine birds were omitted for lack of population estimates. Reported biomass (metrics.biomass) is the Table 2 standing stock in t/km².",
+   "layout": {
+    "x": 36,
+    "y": 92
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Marine_mammal"
+   },
+   "metrics": {
+    "biomass": 0.14
+   }
+  },
+  {
+   "id": "large-pelagic-predators",
+   "displayName": "Large pelagic predators",
+   "kind": "functional-group",
+   "trophicLevel": 3.4,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling juvenile and adult large pelagic predators — wolf herrings (Chirocentridae), large tunas and mackerels (large Scombridae), and hairtails (Trichiuridae) — which the source measured as separate juvenile (group 12, TL 3.2) and adult (group 24, TL 4.0) stages of the same families and which are merged here to meet the 25-node ceiling. Pooled by consumption weight (B × Q/B from Table 2): small herbivorous zooplankton (57.4%), clupeoids (25.4%), miscellaneous pelagics (3.8%), adult penaeid shrimps (3.3%), cephalopods (2.6%), juvenile penaeid shrimps (2.2%), carnivorous zooplankton (1.5%), large demersal predators (1.3%), structure-associated fish (1.0%) and ponyfishes (0.5%), plus <0.01 trace links. Reported biomass (metrics.biomass) sums Table 2's 0.19 + 0.09 = 0.28 t/km²; a 0.8% within-guild predation share is omitted as a self-loop.",
+   "layout": {
+    "x": 22,
+    "y": 76
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Scombridae"
+   },
+   "metrics": {
+    "biomass": 0.28
+   }
+  },
+  {
+   "id": "large-demersal-predators",
+   "displayName": "Large demersal predators",
+   "kind": "functional-group",
+   "trophicLevel": 3.16,
+   "functionalRole": "top-consumer",
+   "description": "Functional group pooling juvenile and adult large demersal predators — sea catfishes (Arius thalassinus), requiem and hammerhead sharks (Carcharhinidae, Sphyrnidae), zebra sharks (Stegostomidae), giant groupers (Epinephelus lanceolatus), moray eels (Muraenesocidae), sawfishes (Pristidae) and guitarfishes (Rhinidae, Rhinobatidae) — measured by the source as juvenile (group 22, TL 3.1) and adult (group 25, TL 3.9) stages of the same families. Because juveniles account for ~90% of the guild's consumption, the pooled diet is dominated by benthic infauna (50.6%), small herbivorous zooplankton (12.6%) and phytoplankton (6.3%, recorded in juvenile diets alongside benthic prey), followed by adult penaeid shrimps (6.0%), macrozoobenthos (5.9%), cephalopods (5.4%) and juvenile penaeid shrimps (4.5%); adults contribute most of the small-demersal (2.0%) and structure-associated-fish (3.0%) shares. Reported biomass (metrics.biomass) sums 0.32 + 0.07 = 0.39 t/km²; within-guild predation (~1.7%, printed as '217' in the adult column) is omitted as a self-loop.",
+   "layout": {
+    "x": 74,
+    "y": 64
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carcharhinidae"
+   },
+   "metrics": {
+    "biomass": 0.39
+   }
+  },
+  {
+   "id": "structure-associated-fish",
+   "displayName": "Structure-associated fish",
+   "kind": "functional-group",
+   "trophicLevel": 3.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group matching the source's 'SAF' compartment: fishes ecologically dependent on living bottom structure (group 10) to complete their life cycle — triggerfishes (Balistidae), demersal carangids, emperors (Lethrinidae), snappers (Lutjanidae), pentapodids, batfishes (Platacidae), threadfins (Polynemidae), porgies (Sparidae), barracudas (Sphyraenidae), parrotfishes (Scaridae), surgeonfishes (Acanthuridae) and puffers (Tetraodontidae). Feeds on large demersal predators (17%), small demersals (13%), macrozoobenthos and crabs and lobsters (11% each), benthic infauna, living bottom structure and adult penaeid shrimps (7% each), and juvenile penaeid shrimps (6%). Source-data flag: the printed Table 3 column for this group sums to 0.87 (a typesetting omission); all 14 off-diagonal weights are transcribed verbatim without inventing the missing share. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 62,
+    "y": 80
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae"
+   },
+   "metrics": {
+    "biomass": 0.32
+   }
+  },
+  {
+   "id": "miscellaneous-pelagics",
+   "displayName": "Miscellaneous pelagics",
+   "kind": "functional-group",
+   "trophicLevel": 3.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of coastal pelagic and semi-demersal fishes: needlefishes (Belonidae), jacks (Carangidae), Bombay duck (Harpodontidae), halfbeaks (Hemirhamphidae), false trevally (Lactaridae), devil rays (Mobulidae), the sciaenid Kathala axillaris, and frigate tunas (Auxis sp.). A generalist omnivore taking clupeoids (12%), small herbivorous zooplankton (11%), phytoplankton and adult penaeid shrimps (10% each), ponyfishes and cephalopods (8% each), and macrozoobenthos (7%), while supplying 9% of marine mammal diets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 42,
+    "y": 82
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carangidae"
+   },
+   "metrics": {
+    "biomass": 0.3
+   }
+  },
+  {
+   "id": "demersal-rays",
+   "displayName": "Demersal rays",
+   "kind": "functional-group",
+   "trophicLevel": 3.4,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling stingrays (Dasyatidae) and eagle rays (Myliobatidae) of the Java Sea shelf. Feeds primarily on macrozoobenthos (50%), with benthic infauna (15%), adult penaeid shrimps, crabs and lobsters, and small demersal fishes (10% each), and cephalopods (5%); almost nothing in the model preys on rays (only a <0.01 trace in large demersal predators). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 86,
+    "y": 74
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
+   },
+   "metrics": {
+    "biomass": 0.09
+   }
+  },
+  {
+   "id": "cephalopods",
+   "displayName": "Cephalopods",
+   "kind": "functional-group",
+   "trophicLevel": 3.2,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling squids (Loligo spp.), cuttlefishes (Sepia spp.) and octopuses (Octopus spp.). A key mid-level predator taking small herbivorous zooplankton (54%, printed to three decimals), juvenile penaeid shrimps (15%), crabs and lobsters (10%), and macrozoobenthos (6%), while itself supplying 41% of marine mammal diets and 2.6% of large pelagic predator diets. Reported biomass (metrics.biomass) is in t/km²; a 4% within-group cannibalism share is omitted as a self-loop.",
+   "layout": {
+    "x": 24,
+    "y": 62
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+   },
+   "metrics": {
+    "biomass": 0.9
+   }
+  },
+  {
+   "id": "decapterus-scads",
+   "displayName": "Decapterus scads",
+   "kind": "functional-group",
+   "trophicLevel": 3.2,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of three scad species measured together by the source: Decapterus macrosoma, D. maruadsi and D. russelli (shortfin, Japanese and redtail scads). Feeds on clupeoids (40%), small herbivorous zooplankton (32%) and phytoplankton (23%), and is heavily fished (0.63 t/km²/yr landings in Table 2) as well as eaten by marine mammals (4%) and miscellaneous pelagics (3%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 10,
+    "y": 58
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Decapterus"
+   },
+   "metrics": {
+    "biomass": 0.24
+   }
+  },
+  {
+   "id": "small-demersal-fishes",
+   "displayName": "Small demersal fishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.1,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling small bottom fishes (average/maximum length <40 cm) across 23 families, including cardinalfishes (Apogonidae), sea catfishes (Ariidae), threadfin breams (Nemipteridae), goatfishes (Mullidae), grunts (Haemulidae), sillaginids (Sillaginidae), lizardfishes (Synodontidae), rabbitfishes (Siganidae), groupers (Serranidae), croakers (Sciaenidae), spadefishes (Ephippidae), boarfishes (Drepanidae), flying gurnards (Dactylopteridae), bigeyes (Priacanthidae), squirrelfishes (Holocentridae), teraponids and stromateids. Feeds chiefly on benthic infauna (51%), macrozoobenthos (10%) and adult penaeid shrimps (8%), and is major prey for structure-associated fish (13%), marine mammals and rays (10% each), and miscellaneous pelagics (5%). Reported biomass (metrics.biomass) is in t/km²; a 1% self-loop is omitted.",
+   "layout": {
+    "x": 56,
+    "y": 58
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Demersal_fish"
+   },
+   "metrics": {
+    "biomass": 0.5
+   }
+  },
+  {
+   "id": "leiognathids",
+   "displayName": "Ponyfishes (leiognathids)",
+   "kind": "functional-group",
+   "trophicLevel": 2.9,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of ponyfishes (slipmouths): Gazza minuta, Leiognathus spp. and Secutor spp. — small schooling fishes that formed their own compartment because of their large contribution to trawl surveys. Takes benthic infauna (45%), adult penaeid shrimps (20%), detritus (20%) and macrozoobenthos (10%), and is eaten by miscellaneous pelagics (8%), marine mammals, structure-associated fish and Decapterus scads (1% each), and large pelagic predators (0.5%). Reported biomass (metrics.biomass) is in t/km²; a 0.1% self-loop is omitted.",
+   "layout": {
+    "x": 40,
+    "y": 52
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathidae"
+   },
+   "metrics": {
+    "biomass": 0.71
+   }
+  },
+  {
+   "id": "clupeoids",
+   "displayName": "Clupeoids (sardines & anchovies)",
+   "kind": "functional-group",
+   "trophicLevel": 2.9,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling the herring, sardine and anchovy families (Clupeidae and Engraulidae). A classic small-pelagic wasp waist: 85% of its diet is small herbivorous zooplankton (plus 8% phytoplankton), while it supplies 40% of Decapterus scad diets, 27% of marine mammal diets, 25.4% of large pelagic predator diets and 12% of miscellaneous pelagic diets, alongside heavy landings (0.71 t/km²/yr in Table 2). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 26,
+    "y": 52
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupeiformes"
+   },
+   "metrics": {
+    "biomass": 0.81
+   }
+  },
+  {
+   "id": "rastrelliger-mackerels",
+   "displayName": "Indian mackerels (Rastrelliger)",
+   "kind": "functional-group",
+   "trophicLevel": 2.6,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of the two Indian mackerels, Rastrelliger brachysoma (short mackerel) and R. kanagurta (Indian mackerel), measured together. Feeds on small herbivorous zooplankton (58%) and phytoplankton (37%), and is eaten by marine mammals (4%) and small demersal fishes (1%), with a <0.01 trace link to large pelagic predators. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 14,
+    "y": 46
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Rastrelliger"
+   },
+   "metrics": {
+    "biomass": 0.12
+   }
+  },
+  {
+   "id": "carnivorous-zooplankton",
+   "displayName": "Carnivorous zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of raptorial zooplankton — arrow worms (Sagitta spp.), predatory annelids and fish larvae (ichthyoplankton) — measured together at TL 3.0. Eats 80% small herbivorous zooplankton and 20% large herbivorous zooplankton, and is in turn eaten by jellyfishes (40%), macrozoobenthos (7%), miscellaneous pelagics (3%), small demersals and clupeoids (2% each), and large pelagic predators (1.5%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 6,
+    "y": 54
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   },
+   "metrics": {
+    "biomass": 0.31
+   }
+  },
+  {
+   "id": "jellyfishes",
+   "displayName": "Jellyfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group of medusoid cnidarians (hydrozoans and scyphozoans, dominated by scyphozoan medusae). Feeds on large herbivorous zooplankton (60%) and carnivorous zooplankton (40%); eaten by miscellaneous pelagics (4%) and in trace amounts by clupeoids. Table 2 prints TL 3.0 (TL recursion on the rounded printed diet gives 3.2). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 38,
+    "y": 58
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Jellyfish"
+   },
+   "metrics": {
+    "biomass": 0.1
+   }
+  },
+  {
+   "id": "crabs-and-lobsters",
+   "displayName": "Crabs and lobsters",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Functional group pooling swimming crabs (Portunidae), spiny lobsters (Palinuridae), slipper lobsters (Scyllaridae) and related decapods. Detritus dominates its diet (59%), supplemented by benthic infauna (15%), juvenile and adult penaeid shrimps (10% each) and macrozoobenthos (5%). Important prey for structure-associated fish (11%), rays and cephalopods (10% each), and small demersals (2%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 64,
+    "y": 40
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Portunidae"
+   },
+   "metrics": {
+    "biomass": 0.63
+   }
+  },
+  {
+   "id": "macrozoobenthos",
+   "displayName": "Macrozoobenthos",
+   "kind": "functional-group",
+   "trophicLevel": 2.3,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of larger (>1.0 mm) bottom invertebrates: conchs, oysters, scallops, clams, cockles, mussels, sea urchins, sea cucumbers and sea stars (molluscs and echinoderms). Feeds on detritus (34%), phytoplankton (29%), benthic producers (15%), small herbivorous zooplankton (14%) and carnivorous zooplankton (7%). A crucial prey bottleneck supplying 50% of ray diets, 11% of structure-associated fish diets, and 10% each of small demersal and ponyfish diets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 82,
+    "y": 36
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+   },
+   "metrics": {
+    "biomass": 2.21
+   }
+  },
+  {
+   "id": "adult-penaeid-shrimps",
+   "displayName": "Adult penaeid shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.2,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of adult shrimps, parameterised from Penaeus spp. and Metapenaeus spp. (though intended to cover all adult shrimps). Eats benthic infauna (17%), detritus (8% as printed), small herbivorous zooplankton (2%) and living bottom structure (1%), with <0.01 traces of benthic producers and large herbivorous zooplankton. Source-data flag: Table 3's adult-shrimp column prints cells summing to only 0.29 (versus TL 2.2 in Table 2, which implies ~0.71 of unprinted basal diet); all printed cells are kept verbatim, so the app's equal-split remainder rule assigns the unaccounted share to the two qualitative trace links. Prey for ponyfishes (20%), miscellaneous pelagics, rays and crabs (10% each), small demersals (8%) and large demersal predators (6%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 48,
+    "y": 34
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   },
+   "metrics": {
+    "biomass": 1.27
+   }
+  },
+  {
+   "id": "benthic-infauna",
+   "displayName": "Benthic infauna",
+   "kind": "functional-group",
+   "trophicLevel": 2.1,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of burrowing bottom animals ≤1.0 mm: polychaete worms, small molluscs, echinoderms, crustaceans, sipunculids and benthic larvae of larger organisms. At 34.48 t/km² it is the shelf's living biomass engine, converting detritus (75% of diet) and phytoplankton (17%) into food for small demersals (51%), large demersal predators (50.6%), ponyfishes (45%), adult penaeid shrimps (17%), and rays and crabs (15% each). Reported biomass (metrics.biomass) is in t/km²; an 8% within-group predation share is omitted as a self-loop.",
+   "layout": {
+    "x": 68,
+    "y": 28
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Infauna"
+   },
+   "metrics": {
+    "biomass": 34.48
+   }
+  },
+  {
+   "id": "living-bottom-structure",
+   "displayName": "Living bottom structure",
+   "kind": "functional-group",
+   "trophicLevel": 2.1,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of sessile biogenic habitat-formers on the sea floor: giant cup sponges (Poterion nautilus, P. neptuni, P. amphitritae), gorgonians (sea fans and whips), soft corals, sea pens and sea anemones. Before intensive trawling expanded in the 1970s, dense giant cup-sponge thickets covered large areas of the Java Sea bed; trawl conflicts and stock declines culminated in Indonesia's 1980 trawl ban in western Indonesian waters. Feeds on detritus (80%), benthic producers (10%), phytoplankton (4%) and herbivorous zooplankton (5%). In the diet matrix it is a modest food source (7% of structure-associated fish diets, 1–2% for several benthic consumers); its larger role as physical nursery habitat for structure-associated fish is described by the source but not captured by diet edges. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 88,
+    "y": 28
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Petrosia"
+   },
+   "metrics": {
+    "biomass": 17.48
+   }
+  },
+  {
+   "id": "small-herbivorous-zooplankton",
+   "displayName": "Small herbivorous zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of small herbivorous zooplankton: copepods, ostracods, cladocerans, larvaceans, and bivalve, barnacle (cirripede), echinoderm and other mollusc larvae. Feeds on phytoplankton (70%) and detritus (30%). The pelagic web's primary bottleneck: supplies 85% of clupeoid diets, 80% of carnivorous zooplankton diets, 58% of Rastrelliger mackerel diets, 57.4% of large pelagic predator diets and 54% of cephalopod diets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 16,
+    "y": 26
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Copepod"
+   },
+   "metrics": {
+    "biomass": 2.43
+   }
+  },
+  {
+   "id": "large-herbivorous-zooplankton",
+   "displayName": "Large herbivorous zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of larger herbivorous/omnivorous zooplankton: mysids, sergestid shrimps, euphausiids (krill), amphipods, luciferid shrimps and other decapod larvae. Feeds on phytoplankton (70%) and detritus (30%), and is the main food of jellyfishes (60%) and carnivorous zooplankton (20%), with smaller shares to miscellaneous pelagics (4%) and Decapterus scads (3%). Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 32,
+    "y": 26
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Euphausiacea"
+   },
+   "metrics": {
+    "biomass": 0.56
+   }
+  },
+  {
+   "id": "juvenile-penaeid-shrimps",
+   "displayName": "Juvenile penaeid shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Functional group of juvenile shrimps (intended to cover all juvenile shrimps, though parameterised from juvenile Penaeus spp. and Metapenaeus spp.). Feeds on phytoplankton (80%) and detritus (20%). A critical nursery link from shallow grounds to offshore predators: supplies 15% of cephalopod diets, 10% of crab and lobster diets, 6% each of structure-associated fish and small demersal diets, and 5% of Rastrelliger mackerel diets. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 50,
+    "y": 26
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   },
+   "metrics": {
+    "biomass": 0.47
+   }
+  },
+  {
+   "id": "benthic-producers",
+   "displayName": "Benthic producers",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Functional group pooling benthic marine algae — epilithic and endolithic algae, reef turf algae, fleshy macroalgae and benthic algae — together with seagrasses (spermatophytes), which the source measured as one basal producer compartment. With 153.00 t/km² it holds by far the largest standing biomass in the model, though most of its production flows to detritus (ecotrophic efficiency <0.01); directly eaten by macrozoobenthos (15%), living bottom structure (10%), small demersals (2%), structure-associated fish (1%) and in trace amounts by clupeoids and adult penaeid shrimps. Reported biomass (metrics.biomass) is in t/km².",
+   "layout": {
+    "x": 78,
+    "y": 8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Seagrass"
+   },
+   "metrics": {
+    "biomass": 153.0
+   }
+  },
+  {
+   "id": "phytoplankton",
+   "displayName": "Phytoplankton",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Functional group dominated by diatoms (Bacteriatrum [as printed], Biddulphia, Bacillaria, Chaetoceros, Coscinodiscus, Ditylum, Eucampia, Hemiaulus, Hemidiscus, Lauderia, Leptocylindricus, Nitzschia, Rhizosolenia, Skeletonema, Streptotheca, Thalassiothrix and Thalassionema spp.) and dinoflagellates (Ceratium, Dinophysis and Peridinium spp.). Fuels 80% of juvenile penaeid shrimp diets, 70% of both herbivorous zooplankton groups, 37% of Rastrelliger mackerel diets, 29% of macrozoobenthos diets and 23% of Decapterus scad diets. Reported biomass (metrics.biomass) is the estimated Table 2 standing stock in t/km².",
+   "layout": {
+    "x": 24,
+    "y": 8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+   },
+   "metrics": {
+    "biomass": 4.68
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Functional group of particulate and dissolved organic matter, receiving ~2,274 t/km²/yr of compartment mortality flows (Table 2; ~2,538 t/km²/yr total flow into detritus in Table 4) and supplying 53% of total system flow (Table 6). The energetic backbone of the muddy shelf: 80% of living bottom structure diets, 75% of benthic infauna diets, 59% of crab and lobster diets, 34% of macrozoobenthos diets and 30% of both herbivorous zooplankton groups. Reported biomass (metrics.biomass) is the Table 2 standing stock in t/km².",
+   "layout": {
+    "x": 50,
+    "y": 8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+   },
+   "metrics": {
+    "biomass": 17.14
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "benthic-infauna",
+   "predator": "adult-penaeid-shrimps",
+   "weight": 0.17
+  },
+  {
+   "prey": "detritus",
+   "predator": "adult-penaeid-shrimps",
+   "weight": 0.08
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "adult-penaeid-shrimps",
+   "weight": 0.02
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "adult-penaeid-shrimps",
+   "weight": 0.01
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "adult-penaeid-shrimps",
+   "qualitative": true
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "adult-penaeid-shrimps",
+   "qualitative": true
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthic-infauna",
+   "weight": 0.75
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "benthic-infauna",
+   "weight": 0.17
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "carnivorous-zooplankton",
+   "weight": 0.8
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "carnivorous-zooplankton",
+   "weight": 0.2
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "cephalopods",
+   "weight": 0.54
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "cephalopods",
+   "weight": 0.15
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "cephalopods",
+   "weight": 0.1
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "cephalopods",
+   "weight": 0.06
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "cephalopods",
+   "weight": 0.03
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "cephalopods",
+   "weight": 0.028
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "cephalopods",
+   "weight": 0.02
+  },
+  {
+   "prey": "detritus",
+   "predator": "cephalopods",
+   "weight": 0.01
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "cephalopods",
+   "weight": 0.01
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "cephalopods",
+   "weight": 0.01
+  },
+  {
+   "prey": "large-demersal-predators",
+   "predator": "cephalopods",
+   "weight": 0.001
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "cephalopods",
+   "weight": 0.001
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "clupeoids",
+   "weight": 0.85
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "clupeoids",
+   "weight": 0.08
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "clupeoids",
+   "weight": 0.03
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "clupeoids",
+   "weight": 0.02
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "clupeoids",
+   "weight": 0.02
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "clupeoids",
+   "qualitative": true
+  },
+  {
+   "prey": "jellyfishes",
+   "predator": "clupeoids",
+   "qualitative": true
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "clupeoids",
+   "qualitative": true
+  },
+  {
+   "prey": "detritus",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.59
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.15
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.1
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.1
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.05
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "crabs-and-lobsters",
+   "weight": 0.01
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "decapterus-scads",
+   "weight": 0.4
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "decapterus-scads",
+   "weight": 0.32
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "decapterus-scads",
+   "weight": 0.23
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "decapterus-scads",
+   "weight": 0.03
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "decapterus-scads",
+   "weight": 0.01
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "decapterus-scads",
+   "weight": 0.01
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "demersal-rays",
+   "weight": 0.5
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "demersal-rays",
+   "weight": 0.15
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "demersal-rays",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "demersal-rays",
+   "weight": 0.1
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "demersal-rays",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "demersal-rays",
+   "weight": 0.05
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "demersal-rays",
+   "qualitative": true
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "demersal-rays",
+   "qualitative": true
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "jellyfishes",
+   "weight": 0.6
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "jellyfishes",
+   "weight": 0.4
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "juvenile-penaeid-shrimps",
+   "weight": 0.8
+  },
+  {
+   "prey": "detritus",
+   "predator": "juvenile-penaeid-shrimps",
+   "weight": 0.2
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "large-demersal-predators",
+   "weight": 0.506
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "large-demersal-predators",
+   "weight": 0.126
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "large-demersal-predators",
+   "weight": 0.063
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "large-demersal-predators",
+   "weight": 0.06
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "large-demersal-predators",
+   "weight": 0.059
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "large-demersal-predators",
+   "weight": 0.054
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "large-demersal-predators",
+   "weight": 0.045
+  },
+  {
+   "prey": "structure-associated-fish",
+   "predator": "large-demersal-predators",
+   "weight": 0.03
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "large-demersal-predators",
+   "weight": 0.02
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "large-demersal-predators",
+   "weight": 0.005
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "large-demersal-predators",
+   "weight": 0.001
+  },
+  {
+   "prey": "marine-mammals",
+   "predator": "large-demersal-predators",
+   "weight": 0.001
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "large-demersal-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "demersal-rays",
+   "predator": "large-demersal-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "large-demersal-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "large-pelagic-predators",
+   "predator": "large-demersal-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "large-herbivorous-zooplankton",
+   "weight": 0.7
+  },
+  {
+   "prey": "detritus",
+   "predator": "large-herbivorous-zooplankton",
+   "weight": 0.3
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "large-pelagic-predators",
+   "weight": 0.574
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "large-pelagic-predators",
+   "weight": 0.254
+  },
+  {
+   "prey": "miscellaneous-pelagics",
+   "predator": "large-pelagic-predators",
+   "weight": 0.038
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "large-pelagic-predators",
+   "weight": 0.033
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "large-pelagic-predators",
+   "weight": 0.026
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "large-pelagic-predators",
+   "weight": 0.022
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "large-pelagic-predators",
+   "weight": 0.015
+  },
+  {
+   "prey": "large-demersal-predators",
+   "predator": "large-pelagic-predators",
+   "weight": 0.013
+  },
+  {
+   "prey": "structure-associated-fish",
+   "predator": "large-pelagic-predators",
+   "weight": 0.01
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "large-pelagic-predators",
+   "weight": 0.005
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "large-pelagic-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "decapterus-scads",
+   "predator": "large-pelagic-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "large-pelagic-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "rastrelliger-mackerels",
+   "predator": "large-pelagic-predators",
+   "qualitative": true
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "leiognathids",
+   "weight": 0.45
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "leiognathids",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "leiognathids",
+   "weight": 0.2
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "leiognathids",
+   "weight": 0.1
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "leiognathids",
+   "weight": 0.01
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "leiognathids",
+   "weight": 0.01
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "leiognathids",
+   "weight": 0.01
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "leiognathids",
+   "weight": 0.01
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "leiognathids",
+   "weight": 0.01
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "leiognathids",
+   "qualitative": true
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "leiognathids",
+   "qualitative": true
+  },
+  {
+   "prey": "detritus",
+   "predator": "living-bottom-structure",
+   "weight": 0.8
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "living-bottom-structure",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "living-bottom-structure",
+   "weight": 0.04
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "living-bottom-structure",
+   "weight": 0.04
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "living-bottom-structure",
+   "weight": 0.01
+  },
+  {
+   "prey": "detritus",
+   "predator": "macrozoobenthos",
+   "weight": 0.34
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "macrozoobenthos",
+   "weight": 0.29
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "macrozoobenthos",
+   "weight": 0.15
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "macrozoobenthos",
+   "weight": 0.14
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "macrozoobenthos",
+   "weight": 0.07
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "macrozoobenthos",
+   "weight": 0.01
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "macrozoobenthos",
+   "weight": 0.01
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "marine-mammals",
+   "weight": 0.41
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "marine-mammals",
+   "weight": 0.27
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "marine-mammals",
+   "weight": 0.1
+  },
+  {
+   "prey": "miscellaneous-pelagics",
+   "predator": "marine-mammals",
+   "weight": 0.09
+  },
+  {
+   "prey": "decapterus-scads",
+   "predator": "marine-mammals",
+   "weight": 0.04
+  },
+  {
+   "prey": "rastrelliger-mackerels",
+   "predator": "marine-mammals",
+   "weight": 0.04
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "marine-mammals",
+   "weight": 0.02
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "marine-mammals",
+   "weight": 0.01
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "marine-mammals",
+   "qualitative": true
+  },
+  {
+   "prey": "large-pelagic-predators",
+   "predator": "marine-mammals",
+   "qualitative": true
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.12
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.11
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.08
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.08
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.07
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.05
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.05
+  },
+  {
+   "prey": "jellyfishes",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.04
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.04
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.03
+  },
+  {
+   "prey": "decapterus-scads",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.03
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.03
+  },
+  {
+   "prey": "structure-associated-fish",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.03
+  },
+  {
+   "prey": "detritus",
+   "predator": "miscellaneous-pelagics",
+   "weight": 0.02
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "miscellaneous-pelagics",
+   "qualitative": true
+  },
+  {
+   "prey": "large-pelagic-predators",
+   "predator": "miscellaneous-pelagics",
+   "qualitative": true
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "rastrelliger-mackerels",
+   "weight": 0.58
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "rastrelliger-mackerels",
+   "weight": 0.37
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "rastrelliger-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "rastrelliger-mackerels",
+   "weight": 0.01
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "small-demersal-fishes",
+   "weight": 0.51
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "small-demersal-fishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "small-demersal-fishes",
+   "weight": 0.08
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "small-demersal-fishes",
+   "weight": 0.06
+  },
+  {
+   "prey": "detritus",
+   "predator": "small-demersal-fishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "small-herbivorous-zooplankton",
+   "predator": "small-demersal-fishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "clupeoids",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "small-demersal-fishes",
+   "weight": 0.02
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "small-demersal-fishes",
+   "weight": 0.01
+  },
+  {
+   "prey": "rastrelliger-mackerels",
+   "predator": "small-demersal-fishes",
+   "weight": 0.01
+  },
+  {
+   "prey": "large-pelagic-predators",
+   "predator": "small-demersal-fishes",
+   "qualitative": true
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "small-demersal-fishes",
+   "qualitative": true
+  },
+  {
+   "prey": "miscellaneous-pelagics",
+   "predator": "small-demersal-fishes",
+   "qualitative": true
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "small-herbivorous-zooplankton",
+   "weight": 0.7
+  },
+  {
+   "prey": "detritus",
+   "predator": "small-herbivorous-zooplankton",
+   "weight": 0.3
+  },
+  {
+   "prey": "large-demersal-predators",
+   "predator": "structure-associated-fish",
+   "weight": 0.17
+  },
+  {
+   "prey": "small-demersal-fishes",
+   "predator": "structure-associated-fish",
+   "weight": 0.13
+  },
+  {
+   "prey": "crabs-and-lobsters",
+   "predator": "structure-associated-fish",
+   "weight": 0.11
+  },
+  {
+   "prey": "macrozoobenthos",
+   "predator": "structure-associated-fish",
+   "weight": 0.11
+  },
+  {
+   "prey": "adult-penaeid-shrimps",
+   "predator": "structure-associated-fish",
+   "weight": 0.07
+  },
+  {
+   "prey": "benthic-infauna",
+   "predator": "structure-associated-fish",
+   "weight": 0.07
+  },
+  {
+   "prey": "living-bottom-structure",
+   "predator": "structure-associated-fish",
+   "weight": 0.07
+  },
+  {
+   "prey": "juvenile-penaeid-shrimps",
+   "predator": "structure-associated-fish",
+   "weight": 0.06
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "structure-associated-fish",
+   "weight": 0.02
+  },
+  {
+   "prey": "large-herbivorous-zooplankton",
+   "predator": "structure-associated-fish",
+   "weight": 0.02
+  },
+  {
+   "prey": "benthic-producers",
+   "predator": "structure-associated-fish",
+   "weight": 0.01
+  },
+  {
+   "prey": "carnivorous-zooplankton",
+   "predator": "structure-associated-fish",
+   "weight": 0.01
+  },
+  {
+   "prey": "detritus",
+   "predator": "structure-associated-fish",
+   "weight": 0.01
+  },
+  {
+   "prey": "leiognathids",
+   "predator": "structure-associated-fish",
+   "weight": 0.01
+  }
+ ]
+}

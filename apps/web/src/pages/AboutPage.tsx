@@ -216,6 +216,11 @@ const webSources = [
     note: 'Polis & Hurd 1995, PNAS 92:4382-4386 (open access); curated composite with Polis & Hurd 1996, American Naturalist 147:396-423 (Figure 2 schematic web, Appendix pp. 416-417 family lists and Tables 1-2); all edges qualitative.',
   },
   {
+    name: 'Boolcoomatta Brown Web',
+    href: 'https://doi.org/10.1007/s10021-022-00810-4',
+    note: 'Wijas, Finlayson & Letnic 2023, Ecosystems 26:969-982; curated composite with Wijas, Cornwell & Letnic 2023, Ecology 104:e4035 and the CC0 Dryad deposit 10.5061/dryad.gb5mkkwt6 (measured species list, feeding guilds, termite and vegetation data); all edges qualitative.',
+  },
+  {
     name: 'Gironde Estuary',
     href: 'https://doi.org/10.3354/meps07294',
     note: 'Lobry et al. 2008, Marine Ecology Progress Series 358:13-25 (open PDF); diet matrix Table 3, 18 compartments + detritus mapped one-to-one.',
@@ -279,6 +284,16 @@ const webSources = [
     name: 'Culbin Sands Lagoon',
     href: 'https://doi.org/10.3989/scimar.2007.71n4649',
     note: 'Mendonça et al. 2009, Zoological Studies 48(2):196-214 (open PDF); stomach-content diet matrix Table 2 and energy flows (150/68/65 kJ m-2 yr-1 to brown shrimp, common goby and plaice), with overwintering-fish flows (Sci. Mar. 71(4):649-660), shorebird exclosure predation (Sci. Mar. 71(3):579-591) and the 53-species benthic pool (Sci. Mar. 72(2):265-278) from the same 1994-1996 field programme; unquantified minor-prey and bird links qualitative.',
+  },
+  {
+    name: 'Ythan Estuary',
+    href: 'https://doi.org/10.2307/5416',
+    note: 'Hall & Raffaelli 1991, Journal of Animal Ecology 60(3):823-841; machine-readable 92-taxon web (417 link rows) with body sizes from Emmerson & Raffaelli 2004 via the BSD-2-Clause cheddar R package (YthanEstuary), aggregated to 25 nodes with zero added inter-group links; macro-algal mat interactions from Raffaelli 2000 (Helgoland Marine Research 54:71-79); all edges qualitative.',
+  },
+  {
+    name: 'Java Sea (North Coast of Central Java)',
+    href: 'https://digitalarchive.worldfishcenter.org/bitstreams/5436c26d-004a-4233-8d5d-6a3d720687fc/download',
+    note: 'Nurhakim 2003, WorldFish Center Conference Proceedings 67:299-312 (open PDF); 1979 Ecopath model, diet composition matrix Table 3 and parameters Table 2, 27 groups pooled to 25 nodes (juvenile and adult stages of the two large-predator guilds merged); <0.01 trace links qualitative.',
   },
 ]
 
@@ -490,8 +505,9 @@ export function AboutPage() {
       </div>
       <p className="mt-4 text-xs leading-relaxed text-muted">
         Data remains attributed to the original authors. Some redistributions
-        carry their own licenses — cheddar is GPL, igraphdata is CC BY-SA 4.0,
-        the Shortgrass Prairie redistribution is CC-BY 4.0. Reuse of any web
+        carry their own licenses — current cheddar releases are BSD-2-Clause
+        (earlier releases were GPL), igraphdata is CC BY-SA 4.0, and the
+        Shortgrass Prairie redistribution is CC-BY 4.0. Reuse of any web
         requires citing its original source; each web’s info panel in the app
         lists exactly what to cite.
       </p>
