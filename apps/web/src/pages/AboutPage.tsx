@@ -321,6 +321,11 @@ const webSources = [
     note: 'Reid et al. 2013, PLoS ONE 8(6):e65553 (CC BY), with behavioural observations from Marsh et al. 2012, PLoS ONE 7(10):e48348 (CC BY); E2 vent field of the first Antarctic hydrothermal vents, per-species isotope tables, all edges qualitative and assembled per-link from ESR-specific evidence only.',
   },
   {
+    name: 'Guaymas Basin Seep Clam Bed',
+    href: 'https://doi.org/10.1371/journal.pone.0162263',
+    note: 'Portail et al. 2016, PLoS ONE 11(9):e0162263 (CC BY); Vasconcelos cold-seep vesicomyid bed (S_VesA) of the Guaymas Basin BIG cruise, per-taxon isotope supplement (S1 Table) and isotope-inferred interactions (Table 4), scoped to the assemblage with the most resolved feeding links of the nine studied; all edges qualitative and cited as potential isotope-inferred links, no cross-assemblage generalisations drawn.',
+  },
+  {
     name: 'Baltic Sea (Baltic Proper)',
     href: 'https://doi.org/10.1371/journal.pone.0075439',
     note: 'Tomczak et al. 2013, PLOS ONE 8(10):e75439 (open access, CC BY 4.0), BaltProWeb model after Tomczak et al. 2012, Ecological Modelling 230:123-147; 1974 Ecopath diet composition matrix (File S1, Table S2) and balanced inputs (Table S1), 21 functional groups pooled to 16 nodes (sprat, herring and four cod stanzas merged) with consumption-weighted diet shares; within-pool cannibalism and external Import rows omitted.',

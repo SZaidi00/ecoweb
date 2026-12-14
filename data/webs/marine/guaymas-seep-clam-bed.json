@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "id": "guaymas-seep-clam-bed",
+    "name": "Guaymas Basin Seep Clam Bed",
+    "location": "Guaymas Basin, Gulf of California, Mexico (Vasconcelos cold seep, S_VesA assemblage)",
+    "biome": "marine",
+    "lat": 27.593,
+    "lng": -111.483,
+    "provenance": "empirical",
+    "tagline": "A bed of giant white clams farms sulfur bacteria - while one worm eats the microbes that eat methane",
+    "citations": [
+      "Portail, M., Olu, K., Dubois, S.F., Escobar-Briones, E., Gelinas, Y., Menot, L. & Sarrazin, J. (2016). Food-Web Complexity in Guaymas Basin Hydrothermal Vents and Cold Seeps. PLoS ONE 11(9): e0162263. https://doi.org/10.1371/journal.pone.0162263"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0162263",
+    "licenseNote": "Portail et al. 2016 is open access under CC BY. This web is scoped to one assemblage - the Vasconcelos cold-seep vesicomyid bed S_VesA (27°35.587'N, 111°28.963'W, ~1,550 m depth) - chosen by an objective rule stated here: of the nine assemblages the source studied, S_VesA carries the most isotope-resolved feeding links (its Table 4 names five predators with specific prey at S_VesA, more than any other assemblage) and the most measured consumers (28 taxa), so it is the source's richest resolved sub-web rather than a cherry-picked one. The source contains no explicit link matrix: every edge is drawn from the source's own Table 4 biotic-interactions table and its per-taxon basal-source statements, all of which the authors frame as isotope-inferred 'potential' links (consumer-prey enrichment of ~3.4‰ δ15N and ~1‰ δ13C) - each edge keeps that uncertainty and no weight was invented, so all edges are qualitative. The source's cross-assemblage generalisations were not turned into edges. Seven taxa measured at S_VesA with no resolved feeding link there (Amphisamytha aff. fauchaldi, Cossura sp., Flabelligeridae, Lacydonia sp., Terrebellidae, Actinaria undet., Munidopsis alvisca) are omitted for web legibility - a curation choice, not a claim that they are unconnected. Four further taxa with no resolved links enter pooled as the deposit-feeding-molluscs guild rather than as four isolated nodes. The source does not compute isotopic trophic positions, so trophic levels are curator-assigned from the source's trophic-guild classifications and δ15N ordering. Reuse requires citing Portail et al. 2016.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "photosynthetic-marine-snow",
+      "displayName": "Photosynthetic marine snow",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plankton and other organic particles raining from the sunlit Gulf of California far above - the seep's link to photosynthesis. Functional group pooling all photosynthesis-derived particulate organic matter; measured at this assemblage as local marine organic particles (δ13C -24.9 ± 1.3‰, δ15N 4.7 ± 1.7‰), against the regional photosynthetic POM endmember of -19.6 ± 0.7‰ δ13C (source Table 2). Documented basal food of the aplacophoran, glycerid, lumbrinerid, cirratulid and levinseniid consumers here.",
+      "layout": { "x": 86, "y": 4 }
+    },
+    {
+      "id": "cbb-thiotrophic-bacteria",
+      "displayName": "Sulfur-oxidizing bacteria (CBB)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Chemosynthetic bacteria that fix CO2 with energy from sulfide via the Calvin-Benson-Bassham cycle - both free-living in the seep sediment and living as endosymbionts in the gills of the two foundation clams. Functional group pooling all CBB thiotrophic production at this seep (δ13C -35 to -30‰, source Table 2), because the source constrains this production as one isotopic endmember rather than resolving individual microbial taxa. Together with methane-based production it is one of the two dominant energy sources of every seep assemblage studied.",
+      "layout": { "x": 52, "y": 6 }
+    },
+    {
+      "id": "aom-methanotrophic-archaea",
+      "displayName": "Methanotrophic archaea (AOM consortium)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microbes in the sediment that consume methane - anaerobic oxidation of methane performed by consortia of archaea with sulfate-reducing bacteria. Functional group pooling the seep's methane-based production (seep methane δ13C -51.0‰), treated as one node because the source resolves only the consortium's extremely depleted carbon signal, not its member taxa. The dorvilleid worm Parougia is this web's documented specialist consumer of this consortium.",
+      "layout": { "x": 16, "y": 6 }
+    },
+    {
+      "id": "archivesica-gigas",
+      "displayName": "Giant white clam (Archivesica gigas)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The giant white vesicomyid clam whose dense bed defines this assemblage, living at ~1,550 m on the Vasconcelos seep. It harbours sulfur-oxidizing CBB endosymbionts in its gills (tissue δ13C -36.1 ± 0.2‰, δ15N 7.1 ± 0.5‰, n=3) and is fed by them directly - the source places vesicomyid tissues squarely in the CBB thiotrophy range. The bed it builds is the habitat the rest of the web sorts itself around.",
+      "layout": { "x": 38, "y": 24 }
+    },
+    {
+      "id": "acharax-johnsoni",
+      "displayName": "Solemyid clam (Acharax johnsoni)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The slender solemyid clam living alongside the vesicomyid bed, also running on gill endosymbionts (δ13C -28.8 ± 0.4‰, δ15N 7.7 ± 0.4‰, n=2) - the source groups solemyids with vesicomyids as users of CBB thiotrophy, at the enriched edge of that source band. The most connected consumer here: hunted by the scale worm Bathykurila guaymasensis and host to both of the web's documented parasites.",
+      "layout": { "x": 64, "y": 24 }
+    },
+    {
+      "id": "parougia-sp",
+      "displayName": "Methane worm (Parougia sp.)",
+      "kind": "species",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "A small dorvilleid polychaete and the web's methane specialist: at δ13C -77.1 ± 2.4‰ (n=4) it is the most isotopically depleted consumer measured at this assemblage, which the source reads as a specialised archivorous diet on the AOM consortium - microbes that eat methane. No predator of it is resolved at this site.",
+      "layout": { "x": 12, "y": 26 }
+    },
+    {
+      "id": "provanna-laevis",
+      "displayName": "Seep snail (Provanna laevis)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A small provannid snail grazing the seep's microbial production (δ13C -37.5 ± 1.8‰, δ15N 8.8 ± 1.2‰, n=3). Documented prey of the ragworm Nereis sandersi.",
+      "layout": { "x": 24, "y": 28 }
+    },
+    {
+      "id": "nicomache-venticola",
+      "displayName": "Bamboo worm (Nicomache venticola)",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A maldanid bamboo worm, classified by the source as a bacterivore feeding on microbial production (δ13C -37.3 ± 5.3‰, δ15N 9.6 ± 1.2‰, n=2). It is the shared prey of two of the web's predators - the ragworm Nereis sandersi and a nemertean ribbon worm.",
+      "layout": { "x": 88, "y": 26 }
+    },
+    {
+      "id": "deposit-feeding-molluscs",
+      "displayName": "Deposit-feeding molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Small molluscs of the clam bed surface grazing and deposit-feeding on the sediment. Functional group pooling four measured taxa that form one tight isotopic cluster and share the same deposit-feeding role: the bivalve Nuculana grasslei (δ13C -35.6 ± 8.9‰, δ15N 11.5 ± 0.7‰) and the gastropods Paralepetopsis sp. (-39.1 ± 0.8‰, 9.0 ± 0.1‰), Retiskenea diploura (-34.0 ± 4.8‰, 11.4 ± 0.5‰) and Eulimella lomana (-34.1 ± 0.7‰, 10.8 ± 0.3‰). Pooled because the source resolves no specific feeding link for any of them at this assemblage; they enter as one guild rather than as four isolated nodes, and honestly carry no resolved links.",
+      "layout": { "x": 70, "y": 20 }
+    },
+    {
+      "id": "sirsoe-grasslei",
+      "displayName": "Hesionid worm (Sirsoe grasslei)",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A hesionid polychaete crawling over the clam bed, a mixed deposit feeder and bacterivore (δ13C -28.7‰, δ15N 11.2‰). Documented prey of the scale worm Bathykurila guaymasensis.",
+      "layout": { "x": 46, "y": 31 }
+    },
+    {
+      "id": "ophiura-sp",
+      "displayName": "Brittle star (Ophiura sp.)",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A brittle star working the sediment around the clams, a deposit feeder that also takes microbial production (δ13C -28.5 ± 0.6‰, δ15N 11.1 ± 0.6‰, n=11 - the best-replicated consumer at this assemblage). Documented prey of the scale worm Bathykurila guaymasensis.",
+      "layout": { "x": 30, "y": 33 }
+    },
+    {
+      "id": "cirratulus-sp",
+      "displayName": "Tentacle worm (Cirratulus sp.)",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A cirratulid polychaete feeding with tentacles spread over the sediment, one of the few consumers here running largely on photosynthetic marine snow (δ13C -24.1 ± 1.3‰, δ15N 15.3 ± 1.5‰, n=6). Documented prey of the lumbrinerid polychaete.",
+      "layout": { "x": 58, "y": 34 }
+    },
+    {
+      "id": "vurdolaker-copepod",
+      "displayName": "Gill copepod (Vurdolaker acharaxis)",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "A parasitic copepod - an undescribed new species at the time of study - plucked from the gill lamellae of the solemyid clam (δ13C -27.9 ± 0.2‰, δ15N 9.9 ± 0.9‰). Its tissue sits about 2‰ above its host's, which the source reads as a potential parasitic relationship documented at this assemblage.",
+      "layout": { "x": 76, "y": 31 }
+    },
+    {
+      "id": "levinsenia-sp",
+      "displayName": "Paraonid worm (Levinsenia sp.)",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A paraonid polychaete deposit feeder sustained largely by photosynthetic marine snow (δ13C -23.2‰, δ15N 16.5‰). Documented prey of the bloodworm Glycera sp. - the source's clearest specific predator-prey pair at this assemblage.",
+      "layout": { "x": 78, "y": 35 }
+    },
+    {
+      "id": "aplacophora",
+      "displayName": "Shell-less molluscs (Aplacophora)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Small worm-like shell-less molluscs creeping through the sediment. Functional group: the source identifies them only to class level (Aplacophora undet.) as deposit feeders sustained by photosynthetic marine snow at this assemblage (δ13C -20.7 ± 0.8‰, δ15N 15.3 ± 1.3‰, n=3), so they are kept as one pooled node at the measured resolution.",
+      "layout": { "x": 92, "y": 35 }
+    },
+    {
+      "id": "nautiniellid-polychaetes",
+      "displayName": "Nautiniellid worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny polychaetes living on and in the solemyid clam. Functional group pooling the nautiniellid family (Nautiniellidae, δ13C -28.3‰, δ15N 9.8‰): the source reads their isotope values - enriched about 2‰ over the host Acharax johnsoni - as a potential parasitic relationship, and draws that link at this assemblage.",
+      "layout": { "x": 62, "y": 40 }
+    },
+    {
+      "id": "bathykurila-guaymasensis",
+      "displayName": "Scale worm (Bathykurila guaymasensis)",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "A polynoid scale worm, an opportunistic predator roaming the clam bed (δ13C -27.8 ± 0.1‰, δ15N 12.6 ± 1.8‰, n=3). The source resolves three specific prey for it here - the brittle star Ophiura sp., the hesionid Sirsoe grasslei and the solemyid clam Acharax johnsoni - making it the most heavily linked predator of this web.",
+      "layout": { "x": 28, "y": 56 }
+    },
+    {
+      "id": "nereis-sandersi",
+      "displayName": "Ragworm (Nereis sandersi)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large ragworm polychaete hunting across the bed (δ13C -37.0 ± 9.1‰, δ15N 13.5 ± 0.7‰, n=3). The source resolves two specific prey: the bamboo worm Nicomache venticola and the snail Provanna laevis.",
+      "layout": { "x": 62, "y": 60 }
+    },
+    {
+      "id": "nemertean-worms",
+      "displayName": "Ribbon worms (Nemertea)",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ribbon worms hunting through the sediment. Functional group: the source identifies them only to phylum level (Nemertina undet., δ13C -34.3 ± 0.1‰, δ15N 12.8 ± 1.2‰, n=2) but resolves one specific prey at this assemblage - the bamboo worm Nicomache venticola - so the phylum is kept as one pooled node.",
+      "layout": { "x": 86, "y": 58 }
+    },
+    {
+      "id": "lumbrineris-sp",
+      "displayName": "Lumbrinerid worm (Lumbrineris sp.)",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "A lumbrinerid polychaete predator running largely on photosynthetic marine snow (δ13C -22.2‰, δ15N 17.1‰) - and a documented predator of the tentacle-feeding polychaete Cirratulus sp.",
+      "layout": { "x": 46, "y": 62 }
+    },
+    {
+      "id": "glycera-sp",
+      "displayName": "Bloodworm (Glycera sp.)",
+      "kind": "species",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "A glycerid bloodworm, the top predator of this bed: its δ15N of 19.5‰ is the highest measured at the assemblage (δ13C -22.4‰, n=1). The source documents it preying on the paraonid Levinsenia sp. while its carbon runs on photosynthetic marine snow - an omnivore straddling the seep's chemosynthetic world and the sunlit one above.",
+      "layout": { "x": 72, "y": 76 }
+    }
+  ],
+  "edges": [
+    { "prey": "cbb-thiotrophic-bacteria", "predator": "archivesica-gigas", "qualitative": true },
+    { "prey": "cbb-thiotrophic-bacteria", "predator": "acharax-johnsoni", "qualitative": true },
+    { "prey": "aom-methanotrophic-archaea", "predator": "parougia-sp", "qualitative": true },
+    { "prey": "photosynthetic-marine-snow", "predator": "aplacophora", "qualitative": true },
+    { "prey": "photosynthetic-marine-snow", "predator": "glycera-sp", "qualitative": true },
+    { "prey": "photosynthetic-marine-snow", "predator": "lumbrineris-sp", "qualitative": true },
+    { "prey": "photosynthetic-marine-snow", "predator": "cirratulus-sp", "qualitative": true },
+    { "prey": "photosynthetic-marine-snow", "predator": "levinsenia-sp", "qualitative": true },
+    { "prey": "ophiura-sp", "predator": "bathykurila-guaymasensis", "qualitative": true },
+    { "prey": "sirsoe-grasslei", "predator": "bathykurila-guaymasensis", "qualitative": true },
+    { "prey": "acharax-johnsoni", "predator": "bathykurila-guaymasensis", "qualitative": true },
+    { "prey": "nicomache-venticola", "predator": "nereis-sandersi", "qualitative": true },
+    { "prey": "provanna-laevis", "predator": "nereis-sandersi", "qualitative": true },
+    { "prey": "nicomache-venticola", "predator": "nemertean-worms", "qualitative": true },
+    { "prey": "levinsenia-sp", "predator": "glycera-sp", "qualitative": true },
+    { "prey": "cirratulus-sp", "predator": "lumbrineris-sp", "qualitative": true },
+    { "prey": "acharax-johnsoni", "predator": "nautiniellid-polychaetes", "qualitative": true },
+    { "prey": "acharax-johnsoni", "predator": "vurdolaker-copepod", "qualitative": true }
+  ]
+}
