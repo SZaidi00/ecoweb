@@ -1,0 +1,592 @@
+{
+  "meta": {
+    "id": "san-simon-bay",
+    "name": "San Simón Bay",
+    "location": "San Simón Bay, Ría de Vigo, Galicia, Spain",
+    "biome": "estuary",
+    "lat": 42.32,
+    "lng": -8.62,
+    "provenance": "empirical",
+    "tagline": "Tide-resuspended microalgae feed the mudflat — while the bay's dominant seagrass is barely eaten",
+    "citations": [
+      "Filgueira, R. & Castro, B.G. 2011. Study of the trophic web of San Simón Bay (Ría de Vigo) by using stable isotopes. Continental Shelf Research 31(5): 476-487. DOI 10.1016/j.csr.2010.10.010."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.csr.2010.10.010",
+    "licenseNote": "All 43 edges are the most-plausible (●) consumer–resource relationships printed in Table 3 (p. 51) and redrawn in Figure 3 of Filgueira & Castro (2011), read directly from the open accepted manuscript (DIGITAL.CSIC handle 10261/44477) and encoded as qualitative: true. No edge weights exist: the authors explicitly developed their 'most plausible diet' protocol to identify likely trophic relationships rather than quantitative diet fractions, so no weights were invented. Stage-3 reconciliation with the machine-readable Mangal mirror (dataset 155 / network 1567, 26 nodes / 70 links, which stores consumer in node_from and resource in node_to): Table 3 contains 46 most-plausible (●) links and 33 less-plausible (○) links; Mangal carries 43 of the 46 ● links (omitting Gammarus -> Sepia >120 mm, large POM >200 µm -> Sepia <67 mm, and Palaemon -> Sepia 67–120 mm), 26 of the 33 ○ links, and one additional potential-only link (Palaemon -> Gobius niger, a grey cell in Table 3). Mangal's 70 links therefore mix most-plausible and less-plausible isotope solutions and miss three of the paper's core links; this web follows the paper's Table 3 and Figure 3 instead. Less-plausible (○) alternatives are NOT drawn as edges — doing so would erase the paper's central distinction — but are documented in each consumer's description alongside the statistically indistinguishable source pairs (§3, p. 17: lugworm/dogwhelk; knotted wrack/cockle; knotted wrack/peppery furrow shell; cockle/carpet shell; gutweed/bladderwrack; rock periwinkle/flat periwinkle). Terrestrial POM (<60 µm) was sampled from the Oitavén-Verdugo River but is omitted because it entered no most- or less-plausible diet in Table 3 (§4.3). Small (<20 µm) marine POM and knotted wrack (Ascophyllum nodosum) are intentionally retained as edgeless nodes because they appear only as less-plausible (○) alternatives in Table 3. Aggregation (26 Mangal / 27 Table 2 samples -> 25 nodes): the only merge pools Cerastoderma edule and Ruditapes decussatus into 'Cockles & carpet shells' (46 -> 43 edges), because the source proved them isotopically indistinguishable in both δ13C and δ15N and assigned them identical most-plausible diets; their three identical prey links each collapse into one. Littorina littorea on rocks vs eelgrass, the three POM size fractions, and the three Sepia officinalis mantle-length classes (<67, 67–120, >120 mm) are all kept separate at the exact resolution the source measured them. Trophic levels are NOT printed in the source; basal organic-matter pools are fixed at 1.0 and consumer levels are curator-computed by the prey-averaged recursion TL_j = 1 + mean(TL_i over most-plausible prey), rounded to 2 decimals (no inversions). Map pin (42.32, -8.62) marks the intertidal sampling stations on the bay's eastern bank (42°19′12″–29″N, 8°36′57″–59″W, §2.2). Mangal's 'Marine POM I/II/III' correspond to >200, 20–200 and <20 µm; its 'Gammarus sp. ' trailing space is trimmed. Copyright Elsevier 2011; accepted manuscript openly archived at DIGITAL.CSIC; reuse requires citing Filgueira & Castro (2011).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "marine-pom-small",
+      "displayName": "Small marine particles (<20 µm)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Suspended organic particles smaller than 20 µm, collected at the peak chlorophyll depth near Rande Strait. Functional group pooling the phytoplankton, microzooplankton and suspended detritus in this size fraction, measured collectively as one isotope sample ('Marine POM III' in the Mangal mirror). Intentionally edgeless here: in Table 3 it is only a less-plausible (○) source for the mussel and enters no consumer's most-plausible diet — a surprisingly small contribution the authors note runs counter to filter-feeders' known retention of particles in this size range.",
+      "layout": {
+        "x": 4,
+        "y": 5
+      }
+    },
+    {
+      "id": "marine-pom-medium",
+      "displayName": "Medium marine particles (20–200 µm)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Suspended organic particles in the 20–200 µm phytoplankton-net fraction, sampled near Rande Strait and averaged across six sampling periods (February 2000–May 2001). Functional group pooling phytoplankton and other suspended organic matter in this size class, measured collectively ('Marine POM II' in Mangal). Together with the >200 µm fraction and resuspended microphytobenthos, it forms the most-plausible diet of all four filter-feeders (cockles/carpet shells, mussels and the peppery furrow shell).",
+      "layout": {
+        "x": 12,
+        "y": 5
+      }
+    },
+    {
+      "id": "marine-pom-large",
+      "displayName": "Large marine particles (>200 µm)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Suspended organic particles larger than 200 µm (δ13C −19.31‰, δ15N 7.44‰), collected by phytoplankton net near Rande Strait. Functional group pooling large phytoplankton, microzooplankton and suspended detritus measured together ('Marine POM I' in Mangal). A most-plausible food for cockles/carpet shells, mussels and — unusually for a cephalopod — cuttlefish smaller than 67 mm mantle length, which gut-content studies had missed because the particles are hard to identify.",
+      "layout": {
+        "x": 20,
+        "y": 5
+      }
+    },
+    {
+      "id": "sediment",
+      "displayName": "Surface sediment",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Top 5 mm of mudflat sediment, sieved to <500 µm (δ13C −24.84‰, δ15N 6.06‰). Functional group pooling the detritus, bacteria and meiofauna contained in that surface layer, which the source sampled as a single mixed compartment. Its only most-plausible consumer is the amphipod Gammarus sp.; for the lugworm it is a less-plausible (○) source, likely because much of the bulk sediment is refractory or isotopically overlaps with the microphytobenthos living on it.",
+      "layout": {
+        "x": 42,
+        "y": 5
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic diatoms and other benthic algae living in the top 2 mm of the mudflat, extracted by their light-seeking movement (δ13C −17.80‰, δ15N 5.56‰). Functional group pooling the whole benthic microalgal community as one compartment, because the source measured it collectively rather than by species. It is the bay's hidden engine: resuspended by tides and bottom currents, it enters the most-plausible diet of seven node groups — all four filter-feeders, rock and flat periwinkles, Gammarus amphipods and lugworms.",
+      "layout": {
+        "x": 32,
+        "y": 7
+      }
+    },
+    {
+      "id": "enteromorpha-intestinalis",
+      "displayName": "Gutweed (Enteromorpha intestinalis)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Tubular green macroalga (now often classified as Ulva intestinalis, but kept distinct from the separately sampled Ulva spp. here). Its carbon and nitrogen isotope signature (δ13C −16.28‰, δ15N 8.43‰) is statistically indistinguishable from bladderwrack (δ13C p=0.505, δ15N p=0.270), yet the source's most-plausible diets assign it specifically to Gammarus amphipods and lugworms, while bladderwrack feeds the periwinkles and Palaemon shrimp.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ulva_intestinalis"
+      },
+      "layout": {
+        "x": 51,
+        "y": 5
+      }
+    },
+    {
+      "id": "ascophyllum-nodosum",
+      "displayName": "Knotted wrack (Ascophyllum nodosum)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Leathery brown rockweed of the intertidal zone (δ13C −16.11‰, δ15N 9.39‰). Intentionally edgeless in the most-plausible web: although all six grazers and omnivores (the three periwinkle groups, Gammarus, Palaemon shrimp and lugworms) could isotopically eat it, Table 3 lists it only as a less-plausible (○) alternative for every one of them, never a most-plausible (●) food.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ascophyllum_nodosum"
+      },
+      "layout": {
+        "x": 60,
+        "y": 5
+      }
+    },
+    {
+      "id": "fucus-vesiculosus",
+      "displayName": "Bladderwrack (Fucus vesiculosus)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Common brown seaweed with air bladders (δ13C −15.80‰, δ15N 8.71‰), isotopically indistinguishable from gutweed. A most-plausible food for all three periwinkle groups, Palaemon shrimp and lugworms; for Gammarus amphipods it is only a less-plausible (○) alternative to gutweed.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Fucus_vesiculosus"
+      },
+      "layout": {
+        "x": 69,
+        "y": 5
+      }
+    },
+    {
+      "id": "ulva-spp",
+      "displayName": "Sea lettuce (Ulva spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Sheet-like green sea lettuces (δ13C −10.46‰, δ15N 8.48‰). Functional group pooled at genus level by the source ('Ulva spp.'), which sampled them collectively as one isotope compartment separate from Enteromorpha intestinalis. A most-plausible food for all three periwinkle groups and Palaemon shrimp, and a less-plausible (○) alternative for Gammarus and lugworms.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ulva"
+      },
+      "layout": {
+        "x": 79,
+        "y": 5
+      }
+    },
+    {
+      "id": "zostera-marina",
+      "displayName": "Eelgrass (Zostera marina)",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The dominant seagrass of San Simón's eastern intertidal flat by biomass (δ13C −8.34‰, δ15N 7.22‰), yet barely eaten directly: its tough, low-nutrition leaves have only one most-plausible consumer, the seagrass-dwelling common periwinkle — and even that likely reflects grazing on epiphytic algae growing on the leaves rather than the seagrass tissue itself. It is a less-plausible (○) source for rock periwinkles, flat periwinkles and lugworms.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zostera_marina"
+      },
+      "layout": {
+        "x": 92,
+        "y": 5
+      }
+    },
+    {
+      "id": "littorina-rocks",
+      "displayName": "Common periwinkle, rock-dwelling (Littorina littorea)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Common periwinkles grazing on rocky substrate, measured separately from conspecifics on eelgrass because their δ13C differs significantly (−13.80‰ vs −10.57‰, p<0.001). Most-plausible diet: microphytobenthos, bladderwrack and sea lettuce; knotted wrack, gutweed and eelgrass are less-plausible (○) alternatives. Eaten by black gobies and Baillon's wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Littorina_littorea"
+      },
+      "layout": {
+        "x": 78,
+        "y": 30
+      }
+    },
+    {
+      "id": "littorina-zostera",
+      "displayName": "Common periwinkle, seagrass-dwelling (Littorina littorea)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Common periwinkles collected on Zostera marina blades, kept as a separate node because the source measured them separately and their carbon signature is significantly enriched over rock-dwelling snails (δ13C −10.57‰, p<0.001). Most-plausible diet: sea lettuce, bladderwrack and eelgrass itself — likely channelled through epiphytic algae on the leaves. Only a less-plausible (○) prey for black gobies and Baillon's wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Littorina_littorea"
+      },
+      "layout": {
+        "x": 89,
+        "y": 30
+      }
+    },
+    {
+      "id": "littorina-obtusata",
+      "displayName": "Flat periwinkle (Littorina obtusata)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small, flattened periwinkle of sheltered shores (δ13C −13.92‰, δ15N 10.77‰), statistically indistinguishable in both isotopes from rock-dwelling L. littorea. Its most-plausible diet matches the rock periwinkle's (microphytobenthos, bladderwrack, sea lettuce; the other three macroalgae/seagrass are less-plausible ○). Eaten by dogwhelks and Palaemon shrimp; a less-plausible (○) prey for gobies and wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Littorina_obtusata"
+      },
+      "layout": {
+        "x": 45,
+        "y": 30
+      }
+    },
+    {
+      "id": "cockles-carpet-shells",
+      "displayName": "Cockles & carpet shells",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shallow-burrowing filter-feeding bivalves: the edible cockle (Cerastoderma edule) and the grooved carpet shell (Ruditapes decussatus). Functional group pooling those two species, which the source measured separately but found statistically indistinguishable in both δ13C (p=0.302) and δ15N (p=0.645) and assigned the identical most-plausible diet — large (>200 µm) and medium (20–200 µm) marine POM plus resuspended microphytobenthos. Pooled into one node to meet the atlas's 25-node ceiling without losing any distinct feeding link. Neither species has a most-plausible predator in the source (the cockle is only a less-plausible ○ prey of black goby).",
+      "layout": {
+        "x": 12,
+        "y": 30
+      }
+    },
+    {
+      "id": "mediterranean-mussel",
+      "displayName": "Mediterranean mussel (Mytilus galloprovincialis)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Epibenthic filter-feeder on hard surfaces (δ13C −17.14‰, δ15N 8.98‰). Most-plausible diet: large (>200 µm) and medium (20–200 µm) marine POM plus resuspended microphytobenthos; small (<20 µm) marine POM is only a less-plausible (○) source, and terrestrial river POM contributes negligibly. Eaten by dogwhelks.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mytilus_galloprovincialis"
+      },
+      "layout": {
+        "x": 23,
+        "y": 30
+      }
+    },
+    {
+      "id": "peppery-furrow-shell",
+      "displayName": "Peppery furrow shell (Scrobicularia plana)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Facultative deposit-feeding mudflat clam (δ13C −15.54‰, δ15N 9.48‰), isotopically similar to knotted wrack and the cockle/carpet-shell pool. Linear mixing models yielded valid diets only when a single food source was allowed — either microphytobenthos or medium (20–200 µm) marine POM — so both are drawn as most-plausible links. Eaten by Palaemon shrimp, black gobies and Baillon's wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Scrobicularia_plana"
+      },
+      "layout": {
+        "x": 34,
+        "y": 30
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Scud amphipods (Gammarus sp.)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Omnivorous benthic amphipods (δ13C −17.48‰, δ15N 10.34‰). Functional group identified to genus only by the source ('Gammarus sp.', labelled 'Gammarus sp. ' with a trailing space in Mangal). Most-plausible diet: surface sediment, microphytobenthos and gutweed; knotted wrack, bladderwrack and sea lettuce are less-plausible (○) alternatives. A key prey of all three cuttlefish size classes, and a less-plausible (○) prey for gobies and wrasses.",
+      "layout": {
+        "x": 56,
+        "y": 30
+      }
+    },
+    {
+      "id": "lugworm",
+      "displayName": "Lugworm (Arenicola marina)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Burrowing polychaete that subducts surface mudflat sediment (δ13C −15.02‰, δ15N 11.21‰). Most-plausible diet: microphytobenthos, gutweed and bladderwrack — likely reflecting both direct grazing on microalgae and assimilation of bacteria degrading macroalgal detritus, rather than digestion of the tough seaweeds themselves (bulk sediment, knotted wrack and sea lettuce are less-plausible ○). Isotopically similar to the dogwhelk, and eaten by black gobies and Baillon's wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arenicola_marina"
+      },
+      "layout": {
+        "x": 67,
+        "y": 30
+      }
+    },
+    {
+      "id": "palaemon-shrimp",
+      "displayName": "Baltic prawn (Palaemon adspersus)",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous intertidal shrimp (δ13C −12.66‰, δ15N 12.92‰). Most-plausible diet: bladderwrack, sea lettuce, flat periwinkles and peppery furrow shells; rock and seagrass periwinkles, knotted wrack, gutweed, lugworms and eelgrass are less-plausible (○) alternatives, and large (>200 µm) marine POM was a potential source. The source notes local gut-content studies instead found POM and small crustaceans dominant, illustrating two-isotope ambiguity. Eaten by small and medium cuttlefish.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Palaemon_adspersus"
+      },
+      "layout": {
+        "x": 62,
+        "y": 52
+      }
+    },
+    {
+      "id": "cuttlefish-small",
+      "displayName": "Common cuttlefish, <67 mm (Sepia officinalis)",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "Juvenile common cuttlefish with dorsal mantle length under 67 mm. Life-stage group aggregating all individually analyzed cuttlefish in this smallest size class, kept separate from the 67–120 mm and >120 mm classes because the source measured the three size classes separately and found their diets shift with size. Most-plausible diet: Palaemon shrimp, Gammarus amphipods and large (>200 µm) marine POM. Trophic level 2.83 is a curator-computed prey-averaged value (source did not compute trophic levels).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sepia_officinalis"
+      },
+      "layout": {
+        "x": 48,
+        "y": 58
+      }
+    },
+    {
+      "id": "dogwhelk",
+      "displayName": "Dog whelk (Nucella lapillus)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory intertidal whelk that drills into shelled prey (δ13C −15.34‰, δ15N 11.85‰), isotopically similar to the lugworm. Most-plausible diet: Mediterranean mussels and flat periwinkles (rock periwinkles are a less-plausible ○ alternative indistinguishable from flat periwinkles). The authors caution that barnacles — an important dogwhelk food elsewhere — were too small to sample here and are missing from the model. Only a less-plausible (○) prey for gobies and wrasses.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nucella_lapillus"
+      },
+      "layout": {
+        "x": 32,
+        "y": 74
+      }
+    },
+    {
+      "id": "black-goby",
+      "displayName": "Black goby (Gobius niger)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-dwelling generalist fish (δ13C −13.92‰, δ15N 13.39‰). Most-plausible diet: rock-dwelling periwinkles, peppery furrow shells and lugworms; seagrass periwinkles, flat periwinkles, dogwhelks and Gammarus amphipods are isotopically compatible but only less-plausible (○), while cockles and large POM are potential (grey) sources. Two-isotope mixing cannot fully separate these mollusc and worm prey. Hunted by medium and large cuttlefish.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gobius_niger"
+      },
+      "layout": {
+        "x": 64,
+        "y": 74
+      }
+    },
+    {
+      "id": "baillons-wrasse",
+      "displayName": "Baillon's wrasse (Symphodus bailloni)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small predatory wrasse of seagrass and rocky shallows (δ13C −13.61‰, δ15N 13.83‰). Most-plausible diet matches the black goby's: rock-dwelling periwinkles, peppery furrow shells and lugworms, with seagrass periwinkles, flat periwinkles, dogwhelks, Gammarus amphipods and Palaemon shrimp as less-plausible (○) alternatives. No predator in the study preyed on it most plausibly.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Symphodus_bailloni"
+      },
+      "layout": {
+        "x": 80,
+        "y": 74
+      }
+    },
+    {
+      "id": "cuttlefish-medium",
+      "displayName": "Common cuttlefish, 67–120 mm (Sepia officinalis)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Subadult common cuttlefish with dorsal mantle length 67–120 mm. Life-stage group aggregating all individually analyzed cuttlefish in this intermediate size class, kept separate from the <67 mm and >120 mm classes because the source measured the three size classes separately and found their diets shift with size. Most-plausible diet: black gobies, Palaemon shrimp and Gammarus amphipods. Together with large cuttlefish it sits at the top of this intertidal web; trophic level 3.5 is curator-computed from its prey.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sepia_officinalis"
+      },
+      "layout": {
+        "x": 58,
+        "y": 93
+      }
+    },
+    {
+      "id": "cuttlefish-large",
+      "displayName": "Common cuttlefish, >120 mm (Sepia officinalis)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Adult common cuttlefish with dorsal mantle length over 120 mm. Life-stage group aggregating all individually analyzed cuttlefish in this largest size class, kept separate from the smaller classes because Palaemon shrimp drops out of its most-plausible diet, leaving black gobies and Gammarus amphipods. The authors note that portunid crabs — an important prey of large cuttlefish in earlier studies — were not sampled and their omission may inflate the apparent plausibility of Gammarus. Co-apex consumer of the web (curator-computed TL 3.5).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sepia_officinalis"
+      },
+      "layout": {
+        "x": 76,
+        "y": 93
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "black-goby",
+      "predator": "cuttlefish-large",
+      "qualitative": true
+    },
+    {
+      "prey": "black-goby",
+      "predator": "cuttlefish-medium",
+      "qualitative": true
+    },
+    {
+      "prey": "enteromorpha-intestinalis",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "enteromorpha-intestinalis",
+      "predator": "lugworm",
+      "qualitative": true
+    },
+    {
+      "prey": "fucus-vesiculosus",
+      "predator": "littorina-obtusata",
+      "qualitative": true
+    },
+    {
+      "prey": "fucus-vesiculosus",
+      "predator": "littorina-rocks",
+      "qualitative": true
+    },
+    {
+      "prey": "fucus-vesiculosus",
+      "predator": "littorina-zostera",
+      "qualitative": true
+    },
+    {
+      "prey": "fucus-vesiculosus",
+      "predator": "lugworm",
+      "qualitative": true
+    },
+    {
+      "prey": "fucus-vesiculosus",
+      "predator": "palaemon-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "cuttlefish-large",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "cuttlefish-medium",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "cuttlefish-small",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-obtusata",
+      "predator": "dogwhelk",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-obtusata",
+      "predator": "palaemon-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-rocks",
+      "predator": "baillons-wrasse",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-rocks",
+      "predator": "black-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "lugworm",
+      "predator": "baillons-wrasse",
+      "qualitative": true
+    },
+    {
+      "prey": "lugworm",
+      "predator": "black-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-large",
+      "predator": "cockles-carpet-shells",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-large",
+      "predator": "cuttlefish-small",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-large",
+      "predator": "mediterranean-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-medium",
+      "predator": "cockles-carpet-shells",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-medium",
+      "predator": "mediterranean-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "marine-pom-medium",
+      "predator": "peppery-furrow-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "mediterranean-mussel",
+      "predator": "dogwhelk",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "cockles-carpet-shells",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "littorina-obtusata",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "littorina-rocks",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "lugworm",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "mediterranean-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "peppery-furrow-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "palaemon-shrimp",
+      "predator": "cuttlefish-medium",
+      "qualitative": true
+    },
+    {
+      "prey": "palaemon-shrimp",
+      "predator": "cuttlefish-small",
+      "qualitative": true
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "baillons-wrasse",
+      "qualitative": true
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "black-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "palaemon-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "sediment",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "ulva-spp",
+      "predator": "littorina-obtusata",
+      "qualitative": true
+    },
+    {
+      "prey": "ulva-spp",
+      "predator": "littorina-rocks",
+      "qualitative": true
+    },
+    {
+      "prey": "ulva-spp",
+      "predator": "littorina-zostera",
+      "qualitative": true
+    },
+    {
+      "prey": "ulva-spp",
+      "predator": "palaemon-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "zostera-marina",
+      "predator": "littorina-zostera",
+      "qualitative": true
+    }
+  ]
+}

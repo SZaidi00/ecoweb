@@ -1,7 +1,7 @@
 # Region: Thailand — multi-biome country sweep
 **Researched:** 2026-11-22 · **Status:** complete (Stage 1 — awaiting verification)
 
-**Scope:** Thailand's estuaries and coastal waters, Andaman Sea coast, freshwater lakes/reservoirs, and terrestrial forests. This extends rather than re-runs the earlier Asia sweep. The already verified `gulf-of-thailand` candidate (Christensen 1998; 1963–64 pre-trawl model; Tier 2) remains owned by `verified/asia-research.md` and `verified/asia.md`; it was not re-scored or duplicated. The separate 1973 coastal Gulf model by Vibunpant et al. (2003) is recorded here as a different model period/source. Coral-reef-specific webs belong to the earlier coral-reef sweep.
+**Scope:** Thailand's estuaries and coastal waters, Andaman Sea coast, freshwater lakes/reservoirs, and terrestrial forests. This extends rather than re-runs the earlier Asia sweep. The already verified `gulf-of-thailand` candidate (Christensen 1998; 1963–64 pre-trawl model; Tier 2) remains owned by `implemented/researched/asia-research.md` and `implemented/verified/asia.md`; it was not re-scored or duplicated. The separate 1973 coastal Gulf model by Vibunpant et al. (2003) is recorded here as a different model period/source. Coral-reef-specific webs belong to the earlier coral-reef sweep.
 
 **Repo context at sweep time:** 16 webs live; no implemented Thailand pin. Biome saturation: marine 6 and freshwater 3 (both saturated), grassland 3, estuary 2, wetland 1, desert 1. Estuarine and terrestrial candidates therefore have the clearest route through the geography gate. Strong marine and freshwater models are appendix-only under the current saturation rule.
 

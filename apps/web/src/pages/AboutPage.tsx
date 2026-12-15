@@ -360,6 +360,16 @@ const webSources = [
     href: 'https://doi.org/10.3856/vol50-issue3-fulltext-2803',
     note: 'Damiano & Lercari 2022, Latin American Journal of Aquatic Research 50(3):397-416 (open SciELO PDF); balanced 2000-2006 Ecopath model with dedicated fishery-discard compartment, diet matrix Tables 1A-2A (pp. 414-416), 38 compartments pooled to 25 nodes after Lercari et al. 2015, Hydrobiologia 742:39-58.',
   },
+  {
+    name: 'San Simón Bay',
+    href: 'https://doi.org/10.1016/j.csr.2010.10.010',
+    note: 'Filgueira & Castro 2011, Continental Shelf Research 31(5):476-487 (open CSIC manuscript); 46 most-plausible (●) isotope links from Table 3 and Figure 3, 26 samples pooled to 25 nodes (cockle and carpet shell merged); less-plausible (○) alternatives kept out of edges and documented per consumer; all edges qualitative.',
+  },
+  {
+    name: 'La Muerte Salt Lake',
+    href: 'https://doi.org/10.1023/A:1014594408119',
+    note: 'Alcorlo, Baltanás & Montes 2001, Hydrobiologia 466:307-316; 1994/95 La Muerte web via Mangal network 1440 (15 nodes, 37 inter-node links + 1 omitted cannibalism self-loop), taxonomy normalized and cross-checked against the authors\' open review (Alcorlo 2004, Ecosistemas 13(2):37-51, Fig. 4B); all edges qualitative.',
+  },
 ]
 
 function ArrowUpRightIcon() {

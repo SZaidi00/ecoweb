@@ -1,7 +1,7 @@
 # Region: South Korea — terrestrial, freshwater, estuarine & surrounding marine waters
 **Researched:** 2026-11-22 · **Status:** complete (Stage 1 — NOT BUILDABLE under current gates; parked)
 
-**Scope:** South Korea's mainland and Jeju Island, its freshwaters and estuaries, and coastal/offshore models explicitly covering Korean waters. North Korea is excluded. The earlier China sweep explicitly excluded Korean waters; its Yellow Sea/Bohai candidates were not re-scored. The verified transboundary `east-china-sea` model remains owned by `verified/asia-research.md` and `verified/asia.md` and was not duplicated. The country was treated as one target, not split into continent-scale subregions.
+**Scope:** South Korea's mainland and Jeju Island, its freshwaters and estuaries, and coastal/offshore models explicitly covering Korean waters. North Korea is excluded. The earlier China sweep explicitly excluded Korean waters; its Yellow Sea/Bohai candidates were not re-scored. The verified transboundary `east-china-sea` model remains owned by `implemented/researched/asia-research.md` and `implemented/verified/asia.md` and was not duplicated. The country was treated as one target, not split into continent-scale subregions.
 
 **Repo context at sweep time:** 17 webs live; no implemented South Korea pin and no previous South Korea ledger entry. Biome saturation: marine 6 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, wetland 1, desert 1. Estuarine, wetland and terrestrial candidates therefore had the clearest route through the geography gate; strong marine and freshwater models are appendix-only under the current saturation rule.
 

@@ -3,7 +3,7 @@
 
 **Scope:** Azerbaijan as one country-scale target, including the Greater and Lesser Caucasus, Talysh/Hyrcanian systems, Nakhchivan, Kura–Aras rivers and reservoirs, inland lakes and wetlands, and the Azerbaijani Caspian coast. Whole-Caspian models are retained only as explicitly transboundary candidates; models confined to Iranian or other countries' waters are not relabelled as Azerbaijani. Country-scale scope follows the existing Turkey, Germany, Ireland, Netherlands, Poland, Saudi Arabia and Spain sweeps. Pollination-only and host–parasite/parasitoid-only networks are outside the current product surface.
 
-**Previous records:** No Azerbaijan file or candidate was present in `researched/`, `researched/notbuildable/`, `verified/`, `implemented/` or the sweep ledger. The earlier Asia sweep recorded only “Caspian Sea — no dedicated Ecopath model surfaced” in `verified/asia-research.md`; that was a lead, not an Azerbaijan candidate. No verified or implemented columns were changed.
+**Previous records:** No Azerbaijan file or candidate was present in `researched/`, `researched/notbuildable/`, `verified/`, `implemented/` or the sweep ledger. The earlier Asia sweep recorded only “Caspian Sea — no dedicated Ecopath model surfaced” in `implemented/researched/asia-research.md`; that was a lead, not an Azerbaijan candidate. No verified or implemented columns were changed.
 
 **Repo context at sweep time:** 28 live webs in `data/webs/index.json`: estuary 10, marine 8, freshwater 3 and grassland 3 (all saturated), terrestrial-forest 2, wetland 1 and desert 1. No Azerbaijani, Caucasus or Caspian web is live. Conventional marine and freshwater candidates are therefore appendix-only even when a matrix exists. A source-honest terrestrial web remains eligible.
 

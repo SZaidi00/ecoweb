@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "id": "los-monegros-salt-lakes",
+    "name": "La Muerte Salt Lake",
+    "location": "La Muerte lagoon, Los Monegros, Zaragoza, Spain",
+    "biome": "wetland",
+    "lat": 41.435,
+    "lng": -0.268,
+    "provenance": "empirical",
+    "tagline": "Desert salt-lake mats feed a five-level chain capped by diving beetles — until the short wet season ends",
+    "citations": [
+      "Alcorlo, P., Baltanás, Á. & Montes, C. 2001. Food-web structure in two shallow salt lakes in Los Monegros (NE Spain): energetic vs dynamic constraints. Hydrobiologia 466: 307-316 (also in Saline Lakes, Developments in Hydrobiology 162, Springer). DOI 10.1023/A:1014594408119.",
+      "Alcorlo, P. 2004. Las redes tróficas en las lagunas salinas temporales de Los Monegros (Zaragoza, España). Ecosistemas 13(2): 37-51. https://revistaecosistemas.net/index.php/ecosistemas/article/download/206/203/405"
+    ],
+    "sourceUrl": "https://doi.org/10.1023/A:1014594408119",
+    "licenseNote": "Scoped to the La Muerte lagoon 1994/95 hydroperiod snapshot (15 nodes / 38 recorded interactions), the only snapshot in Alcorlo, Baltanás & Montes (2001, Hydrobiologia 466:307-316) that meets the atlas's 15-node minimum; Piñol 1994/95 (13 nodes), the 1995/96 mesocosm snapshots of La Muerte (8 nodes) and Piñol (7 nodes), and any cross-lake or cross-year pooling were deliberately NOT merged or padded. Matrix obtained programmatically from the Mangal mirror (dataset 82 / network 1440, pulled 2026-12-14; consumer = node_from, resource = node_to), where every link is binary presence/absence (value=1): 9 gut-content links (5 for Branchinectella media + 4 for Candelacypris aragonica, dissected under a microscope) and 29 laboratory-observation/literature links (including one Hexarthra -> Hexarthra cannibalism self-loop). All 37 retained inter-node edges are qualitative: true; no diet shares exist and none were invented. The single Hexarthra cannibalism self-loop in Mangal is omitted as a non-edge per atlas convention; Figure 4B of Alcorlo (2004) also draws an Agabus -> Agabus cannibalism arrow, likewise omitted (note the 2001/2004 Table 4 reports 1 cannibal species despite both loops appearing in the diagram/mirror). Topology independently cross-checked link-by-link against Figure 4B (1994/95, La Muerte) of the first author's open-access review Alcorlo (2004, Ecosistemas 13(2):37-51, revistaecosistemas.net article 206), which also supplies the taxonomy normalization for Mangal's literal node names: 'Arctodisptomus' -> Arctodiaptomus salinus; 'Candela' -> Candelacypris aragonica (an ostracod, also called Prionocypris aragonica — NOT Candona as Stage 2 speculated); 'nematods' -> Nematoda; 'Fabrea' -> Fabrea salina; 'Hexarthra' -> Hexarthra fennica; 'Cletocamptus' -> Cletocamptus retrogressus; 'Branchinectella' -> Branchinectella media; 'Agabus' -> Agabus nebulosus; 'Moina' kept at genus level (no epithet printed); 'Diptera' (Table 1) labeled 'Scatella' in Fig. 4B; 'algae' pooled by the source across diatoms, green algae and cyanobacteria (Table 2); 'Tapete' -> microbial mat; 'Arcillas con bacterias' -> clay & bacteria. Mangal's auto-taxonomy mismatches for 'algae' (moth Archanara algae) and 'clay and bacteria' (generic Bacteria) were ignored. Node granularity is 1:1 with the source's 15 trophic species (zero further aggregation; the source itself pooled primary producers into one trophic species and did not split ontogenetic stages). Every edge is drawn from the source's own feeding matrix; the matrix mixes direct gut-content evidence with laboratory observation and scientific literature, and is flagged as such rather than treated as all-gut-verified. Trophic levels are NOT printed in the source; basal compartments are fixed at 1.0 and consumer levels are curator-computed by the prey-averaged recursion TL_j = 1 + mean(TL_i over prey), rounded to 2 decimals (zero inversions; longest chain: algae 1.0 -> Fabrea 2.0 -> Hexarthra 2.25 -> Branchinectella 2.45 -> Agabus 3.09). Source finding accurately stated: nutrient (phosphorus) enrichment in 1995/96 mesocosms did NOT significantly restructure the web (added P precipitated with dissolved ions), whereas the short hydroperiod contracted La Muerte's web from 15 nodes (1994/95) to 8 (1995/96). Map pin (41.435, -0.268) uses La Muerte's printed coordinates 41°26′05″N, 0°16′04″W (Alcorlo 2004, p. 38; 11.5 ha, <40 cm deep), refining Stage 1's approximate 41.405, -0.26. Copyright Springer 2001 (chapter); Mangal mirror publicly accessible; Alcorlo 2004 open access; reuse requires citing Alcorlo, Baltanás & Montes (2001) (and Alcorlo 2004 for the taxonomic/figure cross-check).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "algae",
+      "displayName": "Algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Free-water and bottom-dwelling algae of La Muerte lagoon. Functional group pooling all algal taxa into a single basal trophic species, following the source's own aggregation rule (Briand 1983) so every algal group is treated at equal resolution. In the 1994/95 wet season these were mainly benthic and meroplanktonic diatoms (Cyclotella bodanica, Entomoneis alata, Hantzschia amphioxys, Navicula sp., Nitzschia closterium), green algae (Chlamydomonas sp., Dunaliella sp., Oocystis sp., Franceia sp.) and cyanobacteria (Anabaena constricta, Chroococcus sp., Oscillatoria limnetica, Pseudoanabaena sp.; Alcorlo 2004, Table 2). Eaten by seven consumer groups. Mangal's automatic taxonomy mismatched this node to the moth Archanara algae; that mapping is ignored.",
+      "layout": {
+        "x": 22,
+        "y": 6
+      }
+    },
+    {
+      "id": "microbial-mat",
+      "displayName": "Microbial mat",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Living carpet of cyanobacteria, diatoms and heterotrophic microbes coating the lake bed ('Tapete microbiano'). Functional group pooling the mat community, sampled and modeled as one basal compartment because the authors inferred its biomass collectively from primary-production estimates. Sheltered from wind-driven resuspension by the lagoon's layout, these mats stabilize the sediment and supply most of the energy flowing through La Muerte (bottom-up control, unlike consumer-driven Piñol). Eaten by ostracods, flatworms, nematodes and shore-fly larvae.",
+      "layout": {
+        "x": 78,
+        "y": 6
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter derived from all trophic levels of the lagoon ('Detritus'). Functional group matching the source's single detritus compartment. The most widely eaten basal resource in the web: nine consumer groups ingest it, making detritus a major reason the authors classify most of La Muerte's invertebrates as omnivores.",
+      "layout": {
+        "x": 50,
+        "y": 6
+      }
+    },
+    {
+      "id": "clay-and-bacteria",
+      "displayName": "Clay & bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine clay particles with attached bacteria ('Arcillas con bacterias'), kept as a separate basal compartment by the source. Functional group pooling mineral silt and its bacterial film; wind continually resuspends the sediment into La Muerte's shallow (<40 cm), turbid water column, where six grazing and filter-feeding invertebrates consume the particle-bacteria aggregate.",
+      "layout": {
+        "x": 6,
+        "y": 6
+      }
+    },
+    {
+      "id": "fabrea-salina",
+      "displayName": "Brine ciliate (Fabrea salina)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Large halophilic ciliate (Table 1: Fabrea salina) grazing on algae. One of only two intermediate consumers in La Muerte (with Hexarthra fennica) that create a longer food chain above the two-level detrital base. Eaten by the rotifer Hexarthra fennica and the fairy shrimp Branchinectella media.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Fabrea_salina"
+      },
+      "layout": {
+        "x": 12,
+        "y": 28
+      }
+    },
+    {
+      "id": "hexarthra-fennica",
+      "displayName": "Rotifer (Hexarthra fennica)",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Halophilic rotifer (Table 1: Hexarthra fennica*) feeding on algae, detritus, clay-bacteria aggregates and the ciliate Fabrea salina, which places it slightly above strictly basal feeders (curator-computed TL 2.25). The source documents cannibalism on this node (a Hexarthra -> Hexarthra self-loop in Mangal, omitted here per atlas convention). Eaten by Branchinectella media and Agabus nebulosus.",
+      "layout": {
+        "x": 28,
+        "y": 48
+      }
+    },
+    {
+      "id": "moina",
+      "displayName": "Water flea (Moina sp.)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Cladoceran filter-feeder identified to genus only ('Moina*' in Table 1; no species epithet given in either Alcorlo 2001 or 2004). Functional group matching that genus-level resolution. Filter-feeds on algae, detritus and clay-bacteria particles. Eaten by Agabus nebulosus.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Moina"
+      },
+      "layout": {
+        "x": 42,
+        "y": 28
+      }
+    },
+    {
+      "id": "cletocamptus-retrogressus",
+      "displayName": "Harpacticoid copepod (Cletocamptus retrogressus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic harpacticoid copepod (Table 1: Cletocamptus retrogressus*). Consumes algae, detritus and clay-bacteria particles. Eaten by Agabus nebulosus.",
+      "layout": {
+        "x": 56,
+        "y": 28
+      }
+    },
+    {
+      "id": "arctodiaptomus-salinus",
+      "displayName": "Calanoid copepod (Arctodiaptomus salinus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Saline-lake calanoid copepod (Table 1: Arctodiaptomus salinus*; Mangal's literal node name 'Arctodisptomus' is a misspelling, corrected here against the original authors' tables). Consumes algae, detritus and clay-bacteria particles. Eaten by Agabus nebulosus.",
+      "layout": {
+        "x": 70,
+        "y": 28
+      }
+    },
+    {
+      "id": "candelacypris-aragonica",
+      "displayName": "Salt-lake ostracod (Candelacypris aragonica)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Endemic Monegros seed shrimp (Table 1: Candelacypris aragonica*, also known as Prionocypris aragonica; Mangal's truncated node name 'Candela' is corrected against Alcorlo 2004, not Candona as first guessed). Its four feeding links — on algae, microbial mat, detritus and clay-bacteria — are the web's only ostracod gut-content records. In La Muerte this ostracod accounts for the largest share of metazoan biomass and metabolic expenditure, and no predator in the web eats it.",
+      "layout": {
+        "x": 86,
+        "y": 28
+      }
+    },
+    {
+      "id": "turbellaria",
+      "displayName": "Flatworms (Turbellaria)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Free-living flatworms (Table 1: Turbellaria). Functional group pooled at class level by the source. Feed on microbial mat and detritus in the laboratory/literature matrix. Classified as a top consumer in the source's three-category scheme because nothing in the lake eats them, until the diving beetle Agabus nebulosus appeared in 1994/95.",
+      "layout": {
+        "x": 86,
+        "y": 50
+      }
+    },
+    {
+      "id": "nematoda",
+      "displayName": "Nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Aquatic roundworms (Table 1: Nematoda; Mangal's node name 'nematods' is normalized). Functional group pooled at phylum level by the source. Feed on microbial mat and detritus, and are eaten by Agabus nebulosus.",
+      "layout": {
+        "x": 95,
+        "y": 50
+      }
+    },
+    {
+      "id": "diptera-scatella",
+      "displayName": "Shore fly larvae (Diptera: Scatella)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Saline shore-fly larvae (Ephydridae). Functional group listed as the order 'Diptera' in the source's Table 1 and labeled 'Scatella' in its Figure 4B food-web diagram; species-level identity and separate life stages were not resolved in the matrix. Feed on microbial mat and detritus, and are eaten by Agabus nebulosus.",
+      "layout": {
+        "x": 70,
+        "y": 50
+      }
+    },
+    {
+      "id": "branchinectella-media",
+      "displayName": "Fairy shrimp (Branchinectella media)",
+      "kind": "species",
+      "trophicLevel": 2.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Halophilic anostracan (fairy shrimp; Table 1: Branchinectella media*). Omnivore whose five diet links — algae, detritus, clay-bacteria, Fabrea salina and Hexarthra fennica — come directly from dissected gut contents. By also eating Fabrea and Hexarthra it bridges the basal detrital web and the longer predatory chain, and is in turn eaten by Agabus nebulosus.",
+      "layout": {
+        "x": 14,
+        "y": 50
+      }
+    },
+    {
+      "id": "agabus-nebulosus",
+      "displayName": "Diving beetle (Agabus nebulosus)",
+      "kind": "species",
+      "trophicLevel": 3.09,
+      "functionalRole": "top-consumer",
+      "description": "Predatory diving beetle (Table 1: Agabus nebulosus), the apex consumer whose appearance distinguishes La Muerte's 15-node 1994/95 web from the 14-node web without it. Preys on eight invertebrates: Hexarthra fennica, Branchinectella media, Moina, Cletocamptus retrogressus, Arctodiaptomus salinus, Turbellaria, Nematoda and Scatella (Diptera). The source's Figure 4B also shows an Agabus cannibalism self-loop; per atlas convention self-loops are omitted. Curator-computed TL 3.09.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Agabus_nebulosus"
+      },
+      "layout": {
+        "x": 50,
+        "y": 90
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "algae",
+      "predator": "arctodiaptomus-salinus",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "branchinectella-media",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "candelacypris-aragonica",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "cletocamptus-retrogressus",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "fabrea-salina",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "hexarthra-fennica",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "moina",
+      "qualitative": true
+    },
+    {
+      "prey": "arctodiaptomus-salinus",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "branchinectella-media",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "arctodiaptomus-salinus",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "branchinectella-media",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "candelacypris-aragonica",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "cletocamptus-retrogressus",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "hexarthra-fennica",
+      "qualitative": true
+    },
+    {
+      "prey": "clay-and-bacteria",
+      "predator": "moina",
+      "qualitative": true
+    },
+    {
+      "prey": "cletocamptus-retrogressus",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "arctodiaptomus-salinus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "branchinectella-media",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "candelacypris-aragonica",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "cletocamptus-retrogressus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "diptera-scatella",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hexarthra-fennica",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "moina",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nematoda",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "diptera-scatella",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "fabrea-salina",
+      "predator": "branchinectella-media",
+      "qualitative": true
+    },
+    {
+      "prey": "fabrea-salina",
+      "predator": "hexarthra-fennica",
+      "qualitative": true
+    },
+    {
+      "prey": "hexarthra-fennica",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "hexarthra-fennica",
+      "predator": "branchinectella-media",
+      "qualitative": true
+    },
+    {
+      "prey": "microbial-mat",
+      "predator": "candelacypris-aragonica",
+      "qualitative": true
+    },
+    {
+      "prey": "microbial-mat",
+      "predator": "diptera-scatella",
+      "qualitative": true
+    },
+    {
+      "prey": "microbial-mat",
+      "predator": "nematoda",
+      "qualitative": true
+    },
+    {
+      "prey": "microbial-mat",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "moina",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "nematoda",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "turbellaria",
+      "predator": "agabus-nebulosus",
+      "qualitative": true
+    }
+  ]
+}
