@@ -171,6 +171,11 @@ const webSources = [
     note: 'Bozec, Gascuel & Kulbicki 2004, Aquatic Living Resources 17:151-162 (open PDF); Appendix B diet matrix, 25 groups.',
   },
   {
+    name: 'French Frigate Shoals',
+    href: 'https://doi.org/10.1007/BF00306135',
+    note: 'Polovina 1984, Coral Reefs 3:1-11 (open PDF); Table 1 diet matrix, 15 groups — the original ECOPATH model.',
+  },
+  {
     name: 'Mont Saint Michel Bay',
     href: 'https://doi.org/10.1016/j.ecss.2007.06.011',
     note: 'Arbach Leloup et al. 2008, Estuarine, Coastal and Shelf Science 76:111-120; diet matrix Table 3 of the open published PDF, 18 groups + detritus.',
@@ -301,6 +306,11 @@ const webSources = [
     note: 'Hall & Raffaelli 1991, Journal of Animal Ecology 60(3):823-841; machine-readable 92-taxon web (417 link rows) with body sizes from Emmerson & Raffaelli 2004 via the BSD-2-Clause cheddar R package (YthanEstuary), aggregated to 25 nodes with zero added inter-group links; macro-algal mat interactions from Raffaelli 2000 (Helgoland Marine Research 54:71-79); all edges qualitative.',
   },
   {
+    name: 'Lough Hyne',
+    href: 'https://doi.org/10.25829/idiv.283-3-756',
+    note: 'Jacob et al. 2015, in Aquatic Functional Biodiversity (Academic Press), pp. 189-207; species-level web (346 taxa, 5,068 binary links) via the CC BY 4.0 GATEWAy v1.0 archive (Brose 2018, iDiv), pooled to 25 nodes along taxonomy and feeding guilds with zero added inter-group links; five-module precedent from Eskuche-Keith et al. 2023 (Frontiers in Marine Science 9:1046150); all edges qualitative.',
+  },
+  {
     name: 'Java Sea (North Coast of Central Java)',
     href: 'https://digitalarchive.worldfishcenter.org/bitstreams/5436c26d-004a-4233-8d5d-6a3d720687fc/download',
     note: 'Nurhakim 2003, WorldFish Center Conference Proceedings 67:299-312 (open PDF); 1979 Ecopath model, diet composition matrix Table 3 and parameters Table 2, 27 groups pooled to 25 nodes (juvenile and adult stages of the two large-predator guilds merged); <0.01 trace links qualitative.',
@@ -369,6 +379,11 @@ const webSources = [
     name: 'La Muerte Salt Lake',
     href: 'https://doi.org/10.1023/A:1014594408119',
     note: 'Alcorlo, Baltanás & Montes 2001, Hydrobiologia 466:307-316; 1994/95 La Muerte web via Mangal network 1440 (15 nodes, 37 inter-node links + 1 omitted cannibalism self-loop), taxonomy normalized and cross-checked against the authors\' open review (Alcorlo 2004, Ecosistemas 13(2):37-51, Fig. 4B); all edges qualitative.',
+  },
+  {
+    name: 'Chaco Serrano Forest Interior',
+    href: 'https://doi.org/10.1111/1365-2656.13998',
+    note: 'Cagnolo, Bernaschini, Salvo & Valladares 2023, Journal of Animal Ecology 92(10):2067-2077; single interior transect web (97 linked species) from the CC0 Dryad deposit 10.5061/dryad.1g1jwsv2n keyed to Table S1 of the paper\'s Supporting Information, pooled to 19 plant life-form, miner-family and parasitoid-family guilds; all 37 edges qualitative.',
   },
 ]
 

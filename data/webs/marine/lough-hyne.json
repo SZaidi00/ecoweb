@@ -1,0 +1,1429 @@
+{
+  "meta": {
+    "id": "lough-hyne",
+    "name": "Lough Hyne",
+    "location": "Lough Hyne, Co. Cork, Ireland",
+    "biome": "marine",
+    "lat": 51.5,
+    "lng": -9.3,
+    "provenance": "composite",
+    "tagline": "Europe's first marine reserve: 346 species in one tidal lough — sponges, urchins, otters, basking sharks",
+    "citations": [
+      "Jacob, U., Jonsson, T., Berg, S., Brey, T., Eklöf, A., Mintenbeck, K., Möllmann, C., Morissette, L., Rau, A. & Petchey, O.L. (2015). Valuing Biodiversity and Ecosystem Services in a Complex Marine Ecosystem. In: Aquatic Functional Biodiversity (Woodward, Donetti & Loreau, eds), pp. 189-207. Academic Press/Elsevier. https://doi.org/10.1016/b978-0-12-417015-5.00008-6 (primary source of the Lough Hyne species-level food web; GATEWAy attributes all 5,068 links of this component to 'Jacob et al. (2015)')",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; machine-readable 'Lough Hyne' component — 346 nodes and 5,068 consumer-resource link rows — via the Netzschleuder mirror networks.skewed.de/net/gateway_foodwebs, files nodes.csv and edges.csv)",
+      "Brose, U. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919-927. https://doi.org/10.1038/s41559-019-0899-x (GATEWAy compilation framework: links assembled from published accounts, expert knowledge, direct field observation, gut content analysis and extrapolation from similar taxa — the basis of this web's composite badge)",
+      "Eskuche-Keith, P., Hill, D., Hollyman, P.-R., Taylor, M. & O'Gorman, E.J. (2023). Trophic structuring of modularity alters energy flow through marine food webs. Frontiers in Marine Science 9: 1046150. https://doi.org/10.3389/fmars.2022.1046150 (independent network analysis of this web; documents its five modules — macrophyte, amphipod, benthic-consumer, filter-feeder and bentho-pelagic — precedent for pooling along published groupings)"
+    ],
+    "sourceUrl": "https://doi.org/10.25829/idiv.283-3-756",
+    "licenseNote": "Machine-readable web read from the CC BY 4.0 GATEWAy v1.0 archive (Brose 2018, doi:10.25829/idiv.283-3-756; Netzschleuder mirror networks.skewed.de/net/gateway_foodwebs) 'Lough Hyne' component (346 taxa; location 'Ireland/West Cork/Skibbereen', 51.5 N 9.3 W; marine ecosystem), whose per-link citation field attributes all 5,068 links to Jacob et al. (2015, doi:10.1016/b978-0-12-417015-5.00008-6) — the chapter that published this web's 'quantitative food web of the sublittoral zone of Lough Hyne'. GATEWAy stores directed consumer->resource rows; every row is an unweighted binary presence/absence link, so ALL 183 aggregated edges are qualitative: true and no diet shares were invented (the chapter's quantitative rendering was not machine-readable link-by-link). Provenance is composite per the verified spec: the web was assembled by its authors from published accounts, gut contents, expert knowledge and extrapolation. Row hygiene: 5,068 raw rows contain 16 duplicated consumer->resource pairs and 13 cannibalism self-loops; the 5,039 unique non-self rows collapse further where both endpoints fall in one pooled node — 155 within-group rows (including e.g. starfish-eating-starfish and crab-eating-crab links) are dropped per the atlas convention, leaving 183 inter-group edges drawn iff at least one raw link connected the groups; zero novel inter-group links were introduced. Every one of the 346 source taxa maps to exactly one node. Aggregation (346 taxa -> 25 nodes) is curator-defined along taxonomy and documented feeding guild, with the published five-module analysis of Eskuche-Keith et al. (2023) used as grouping precedent; the two amphibians and three diadromous fishes are pooled as the freshwater-affiliated visitor guild because all five enter the lough from its freshwater streams, and the single flatworm is pooled with the polychaete worms as the benthic worm guild. The source's printed names retain their original spellings in the aggregation statements ('Gadhus morhua', 'Ardea cinera', 'Menmbraiporella nitida', 'Microcalanus pusillis'). Trophic levels are prey-averaged on the aggregated web (TL = 1 + mean prey TL; basal pools at 1.0), rounded to 2 decimals. The validator reports 24 trophic-level inversions on the aggregated web (e.g. bivalves->cnidarians, gadoids->sharks-rays, starfish->predatory-sea-slugs): these are source-documented omnivory and intraguild links amplified by mean-TL pooling, retained verbatim and confirmed intentional, mirroring the source web's own omnivory. Layout: deterministic y = 4 + (TL - 1) * 23 with hand-seeded x within trophic bands; the renderer refines x by barycenter sweeps. Reuse requires citing Jacob et al. (2015) and Brose (2018).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-15"
+  },
+  "nodes": [
+    {
+      "id": "detritus-bacteria",
+      "displayName": "Detritus & bacteria",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Detritus",
+        "POM",
+        "Particulate organic matter",
+        "Bacteria"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The lough's dead organic matter and its microbial decomposers — the black-box base of the detrital food chain. Functional group pooling the source web's two detritus nodes ('POM' and 'Detritus') and its single 'Bacteria' node, because all three are basal non-living pools that the source study never resolved to species. Together they are eaten by ten of the web's groups, from amphipods, bivalves and polychaetes to starfish and crabs, and they keep the whole benthic economy running when plant production falters. Trophic level 1.00 (basal). Trophic level 1.00 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 18,
+        "y": 4
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Diatoms",
+        "Planktonic algae"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The drifting microscopic algae of the plankton — diatoms (Nitzschia, Skeletonema, Podosira, Thalassiosira and the source's aggregated 'Diatoms' node) plus the haptophyte Phaeocystis pouchetii, whose blooms can discolour the whole lough. Functional group pooling the six phytoplankton nodes of the source web; they share the same consumers (copepods, bivalves, sessile filter feeders) so pooling loses no links. Filtered out of the water column by zooplankton, bivalves, sponges, bryozoans, sea squirts and barnacles. Trophic level 1.00 (basal). Trophic level 1.00 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "layout": {
+        "x": 48,
+        "y": 4
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos (benthic microalgae)",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "MPB",
+        "Benthic diatoms"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The film of benthic microalgae — mostly motile diatoms — living on and in the sediment surface. Single community-level node of the source web (kind 'functional group' because it pools many microscopic species that the source measured as one compartment). It is grazed by amphipods, bivalves, polychaetes, sea urchins and limpets, and it is one reason Lough Hyne's mudflats are so productive. Trophic level 1.00 (basal). Trophic level 1.00 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Microphytobenthos"
+      },
+      "layout": {
+        "x": 68,
+        "y": 4
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae & kelp",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Seaweeds",
+        "Macrophytes",
+        "Algae"
+      ],
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The lough's seaweed forest: 32 algal taxa from giant kelp-like Himanthalia lorea, Fucus and Ascophyllum wracks, and the invasive wireweed Sargassum-mimic Asparagopsis armata, down to tufted Ceramium, Polysiphonia, Cladophora and Gelidium. Functional group pooling all macroalgal nodes of the source web — every grazer of one seaweed in the source also grazes the others, so the pooled node carries exactly the union of producer-to-consumer links. Kelp and wrack beds shelter whole amphipod cities, and the grazing pressure of urchins and limpets on this node is the web's classic trophic cascade (starfish and lobsters prey on those grazers). Trophic level 1.00 (basal). Trophic level 1.00 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Algae"
+      },
+      "layout": {
+        "x": 88,
+        "y": 4
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton & fish larvae",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Copepods",
+        "Plankton",
+        "Fish eggs & larvae"
+      ],
+      "trophicLevel": 2.26,
+      "functionalRole": "primary-consumer",
+      "description": "The animal plankton that shuttle energy from algae to fish: 18 copepod species (the big Calanus helgolandicus and Metridia lucens down to Oithona and the harpacticoids Thalestris, Diosaccus, Zaus and Tigriopus), two water-flea-like cladocerans (Evadne nordmanni, Podon intermedius), two gelatinous appendicularians (Oikopleura dioica, Fritillaria borealis) that filter phytoplankton on mucus houses, and the source's 'Fish eggs/larvae' node — drifting eggs and baby fish treated by the source as plankton-stage prey. Functional group pooling 23 source taxa, all planktonic filter feeders or plankton-stage resources sharing the same predators. This is the web's great energy-transfer node: 15 groups eat it, including sprat, herring, mackerel, basking shark, wrasse, flatfish and the sea anemones. Removing it collapses most of the fish web. Trophic level 2.26. Trophic level 2.26 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      },
+      "layout": {
+        "x": 30,
+        "y": 33
+      }
+    },
+    {
+      "id": "sessile-filter-feeders",
+      "displayName": "Sponges, bryozoans, sea squirts & barnacles",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sponges",
+        "Bryozoans",
+        "Ascidians",
+        "Barnacles",
+        "Sessile suspension feeders"
+      ],
+      "trophicLevel": 2.32,
+      "functionalRole": "primary-consumer",
+      "description": "The lough's living filter wall: 21 sponge species (Haliclona, Mycale, Phorbas, Cliona, the boring sponge that riddles bivalve shells), 21 encrusting bryozoans (Bugula, Electra, Callopora and allies), four sea squirts (Botryllus, Botrylloides, Lissoclinum, Morchellium) and four barnacles (Semibalanus, Chthamalus, Elminius, Verruca). Functional group pooling 50 source taxa — all are sessile suspension feeders that strain phytoplankton, microphytobenthos resuspensions and bacteria from the water, and all are cleaned off rocks by the same predators (sea slugs, starfish, crabs, wrasse, urchins). Sponge diversity is a Lough Hyne speciality: the tidal rapids deliver constant food-rich water. Trophic level 2.32. Trophic level 2.32 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sponge"
+      },
+      "layout": {
+        "x": 62,
+        "y": 34
+      }
+    },
+    {
+      "id": "grazers",
+      "displayName": "Grazing snails, limpets & sea urchins",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sea urchins",
+        "Limpets",
+        "Periwinkles"
+      ],
+      "trophicLevel": 2.68,
+      "functionalRole": "primary-consumer",
+      "description": "The lawn-mowers of the seaweed beds: four periwinkles (Littorina saxatilis, obtusata, neritoides, littorea), the common limpet Patella vulgata, the seaweed limpet Helcion pellucidum, the herbivorous sea hare Akera bullata, the minute grazer Cerithiopsis tubercularis, and four sea urchins (the purple urchin Paracentrotus lividus — famous at Lough Hyne, where its population booms and busts — plus Psammechinus miliaris, Echinus esculentus and the heart urchin Echinocardium cordatum). Functional group pooling 12 source taxa by shared grazing habit on macroalgae and microphytobenthos; heart urchin is included as a deposit grazer. Eaten by starfish (Asterias rubens is its specialist urchin predator), crabs, lobsters, wrasse, flatfish and birds. Trophic level 2.68. Trophic level 2.68 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_urchin"
+      },
+      "layout": {
+        "x": 80,
+        "y": 43
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Scuds",
+        "Caprellids"
+      ],
+      "trophicLevel": 2.43,
+      "functionalRole": "primary-consumer",
+      "description": "The lough's most diverse little crustaceans: 53 amphipod species, from tube-dwelling Jassa and Corophium mat-builders, leaping shore scuds (Orchestia, Talitrus-like sandhoppers), skeleton shrimps (Caprella) and gammarids (Gammarus, Melita, Leucothoe, Ampelisca) to the pelagic Hyperia and Themisto that swim among the jellyfish and plankton. Functional group pooling all amphipod taxa of the source web — they share predators (flatfish, gadoids, gobies, wrasse, crabs, sandeels) and mostly graze detritus, microalgae and seaweed. Amphipods lining sponge and kelp surfaces are the reason so many fish hunt through the weed beds. Trophic level 2.43. Trophic level 2.43 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Amphipoda"
+      },
+      "layout": {
+        "x": 44,
+        "y": 37
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaete worms",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Ragworms",
+        "Bristle worms"
+      ],
+      "trophicLevel": 3.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bristle worms of every guild: ragworms Hediste (Nereis) diversicolor and Nereis virens that both graze and hunt, tube-worms Spirobis and Lanice conchilega, fan worms Sabellidae, scale worms (Polynoidae, Lepidonotos, the sea mouse Aphrodite aculeata) and free hunters Eumida and Eulalia — plus the single flatworm Turbularia indivisa, pooled here with the worms because it is the source's only benthic flatworm and shares their small-invertebrate diet. Functional group pooling 16 source taxa. Polychaetes are the mud's recycling crew, eaten by flatfish, cod, whiting, gobies, shrimps and birds. Trophic level 3.48 (many are omnivores that also take small crustaceans and molluscs). Trophic level 3.48 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      },
+      "layout": {
+        "x": 56,
+        "y": 60
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves (mussels, clams & scallops)",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Mussels",
+        "Clams"
+      ],
+      "trophicLevel": 2.82,
+      "functionalRole": "primary-consumer",
+      "description": "The filter-feeding molluscs: blue mussels Mytilus edulis and the Mediterranean mussel M. galloprovincialis, the king scallop Pecten maximus, cockles Cerastoderma edule, carpet shells Venus fasciata and V. striatula, Glycymeris, Anomia, Thyasira and Abra alba. Functional group pooling the ten bivalve taxa of the source web; they all filter phytoplankton and detritus and all fall prey to the same shell-crushers — starfish (Asterias rubens pulling mussels open), crabs, lobsters, flatfish, cod and oystercatchers. Mussel beds at the rapids are the lough's richest habitat per square centimetre. Trophic level 2.82. Trophic level 2.82 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bivalvia"
+      },
+      "layout": {
+        "x": 64,
+        "y": 47
+      }
+    },
+    {
+      "id": "cnidarians",
+      "displayName": "Anemones, corals & hydroids",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sea anemones",
+        "Hydroids"
+      ],
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Stinging-cell hunters and passives: sea anemones (Metridium senile, Anemonia sulcata, Anthopleura ballii, Corynactis viridis), the cup coral Caryophyllia smithii, and the feathery hydroids (Obelia, Plumularia, Bougainvillea, Calycella, Lovenella, Cordylophora) that spread like fine gorse over the kelp. Functional group pooling 11 source taxa of the class/groups — anemones catch plankton and small fish and shrimp, hydroids strain the water for copepods. Eaten by nudibranchs (several slug species prey on Anemonia and Corynactis), wrasse and some grazers that crop the overgrowth. Trophic level 3.08. Trophic level 3.08 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_anemone"
+      },
+      "layout": {
+        "x": 84,
+        "y": 52
+      }
+    },
+    {
+      "id": "predatory-sea-slugs",
+      "displayName": "Predatory sea slugs & whelks",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Nudibranchs",
+        "Sea slugs",
+        "Whelks"
+      ],
+      "trophicLevel": 3.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Naked-gilled marine snails and their allies: ten nudibranchs — Archidoris pseudoargus, Onchidoris bilamellata, Adalaria proximata and Acanthodoris pilosa (sponge and bryozoan specialists), Coryphella pellucida and C. pedata (hydroid hunters), Limacia clavigeria, Polycera quadrilineata, Dicata odhneri — plus the predatory sea snail Philine aperta and the whelks Ocenebra erinacea, Hinia incrassata and Lepsiella albomarginata, which drill and crush barnacles and bivalves. Functional group pooling 13 source taxa of carnivorous gastropods. Nudibranchs are so specialised that several eat only one sponge or anemone species — a food-web link of unusual precision. Trophic level 3.47. Trophic level 3.47 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nudibranch"
+      },
+      "layout": {
+        "x": 90,
+        "y": 60
+      }
+    },
+    {
+      "id": "starfish-brittlestars",
+      "displayName": "Starfish & brittlestars",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Sea stars",
+        "Echinoderms"
+      ],
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "The echinoderm clean-up squad: common starfish Asterias rubens (mussel-bed ruler), spiny Marthasterias glacialis, cushion stars Asterina gibbosa and A. phylactica, blood star Henricia oculata, the predatory seven-armed Luidia ciliaris, the brittlestar Ophiothrix fragilis that carpets rock in suspension-feeding mats, and the sea cucumber Aslia lefevrei. Functional group pooling the eight echinoderm taxa of the source web. Their feeding spans grazing (cushion stars), suspension feeding (brittlestar) and predation (Asterias on mussels and urchins) — a deliberately mixed guild kept as one node for the 25-node ceiling; its raw links therefore run both up and down the web (24 documented omnivory inversions across the whole aggregated web are listed in the data note). Eaten by crabs, lobsters, cod and birds. Trophic level 3.42. Trophic level 3.42 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Starfish"
+      },
+      "layout": {
+        "x": 72,
+        "y": 59
+      }
+    },
+    {
+      "id": "decapods",
+      "displayName": "Crabs, shrimps & lobsters",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Shrimps",
+        "Crabs",
+        "Nephrops"
+      ],
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ten-legged crustaceans: the big predators — edible crab Cancer pagurus, velvet swimming crab Necora puber, shore crab Carcinus maenas, spider crabs Maja squinado and Hyas araneus/coarctatus, lobsters Homarus gammarus and Dublin Bay prawn Nephrops norvegicus — plus the small but crucial shrimps Palaemon serratus and Crangon crangon, hermit crabs Pagurus bernhardus and P. prideauxi, and squat lobsters Galathea squamifera/strigosa. Functional group pooling 19 source taxa; all are omnivorous scavenger-predators of the benthos. Brown shrimp and Palaemon are the single most important prey in the lough (each eaten by more than a dozen fish and bird groups — comparable to Ythan's Corophium), while lobster and edible crab sit near the top of the benthic food chain. Trophic level 3.38. Trophic level 3.38 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Decapoda"
+      },
+      "layout": {
+        "x": 40,
+        "y": 58
+      }
+    },
+    {
+      "id": "forage-pelagic-fish",
+      "displayName": "Herring, sprats, mackerel & sandeels",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Pelagic schooling fish",
+        "Sprat",
+        "Herring"
+      ],
+      "trophicLevel": 3.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "The shimmering schools: European sprat Sprattus sprattus, Atlantic herring Clupea harengus, sardine Sardina pilchardus, mackerel Scomber scombrus, horse mackerel Trachurus trachurus, garfish Belone belone, sand smelt Atherina presbyter, and three sandeels Ammodytes tobianus, Hyperoplus lanceolatus and H. immaculatus. Functional group pooling the ten schooling planktivores of the source web; they all hoover copepods, cladocerans and fish larvae and all chase in tight schools that baitfish the lough's famous bass, pollack, cod, seals and seabirds. Trophic level 3.79. Trophic level 3.79 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_herring"
+      },
+      "layout": {
+        "x": 22,
+        "y": 68
+      }
+    },
+    {
+      "id": "gadoids",
+      "displayName": "Cod, pollack & whiting family",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Cod family",
+        "Gadidae"
+      ],
+      "trophicLevel": 4.14,
+      "functionalRole": "top-consumer",
+      "description": "The cod family: Atlantic cod Gadus morhua (printed 'Gadhus morhua' in the source), pollack Pollachius pollachius, saithe P. virens, whiting Merlangius merlangius, pouting Trisopterus luscus, poor cod T. minutus, ling Molva molva and three rocklings (Gaidropsarus mediterraneus, G. vulgaris, Ciliata mustela). Functional group pooling the ten gadiform fishes of the source web — bottom-hunting piscivores with a chin barbel and three dorsal fins, and the classic 'cod eats everything smaller' guild: their aggregated diet spans sandeels, sprats, whiting, crabs, worms, mussels and even small catsharks. Trophic level 4.14. Trophic level 4.14 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 34,
+        "y": 76
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Plaice",
+        "Flounder",
+        "Sole"
+      ],
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The sideways swimmers: sole Solea solea, plaice Pleuronectes platessa, flounder Platichthys flesus, dab Limanda limanda, lemon sole Microstomus kitt, turbot Psetta maxima, brill Scophthalmus rhombus, scaldfish Arnoglossus laterna and the topknots Phrynorhombus norvegicus and Zeugopterus punctatus. Functional group pooling the ten flatfish taxa of the source web; all lie blind-side down on the sediment hunting polychaetes, crustaceans, molluscs and small fish. Sole and plaice are mudflat specialists whose diets make them the worm-and-shrimp link up to seals, rays and humans. Trophic level 4.00. Trophic level 4.00 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Flatfish"
+      },
+      "layout": {
+        "x": 80,
+        "y": 73
+      }
+    },
+    {
+      "id": "gobies-blennies",
+      "displayName": "Gobies & blennies",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Gobies",
+        "Blennies"
+      ],
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "The small benthic perch-and-wait hunters: eleven gobies (two-spotted Gobiusculus flavescens, black Gobius niger, rock G. paganellus, couch's G. couchi, blotched Thorogobius ephippiatus, crystal goby Crystallogobius linearis, the transparent Aphia minuta, Falkenstein's Lesueurigobius friesii, red-mouthed G. cruentatus) and three blennies (tompot Parablennius gattorugine, shanny Lipophrys pholis, Montagu's Coryphoblennius galerita). Functional group pooling the twelve gobiiform/blenniid taxa of the source web — tidepool and under-stone mini-predators of amphipods, copepods and worms, and in turn the snack-size fish that nearly everything bigger eats. Trophic level 3.80. Trophic level 3.80 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Goby"
+      },
+      "layout": {
+        "x": 46,
+        "y": 69
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Wrasse, sculpins & bottom fish",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Bottom fish",
+        "Wrasse"
+      ],
+      "trophicLevel": 3.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "The weed-bed and bottom community: ballan Labrus bergylta and cuckoo wrasse Labrus mixtus with Centrolabrus, Ctenolabrus and corkwing Symphodus melops; sculpions Taurulus bubalis and Myoxocephalus scorpius; gurnard Eutrigla gurnardus; red mullet Mullus surmuletus; John Dory Zeus faber; grey triggerfish Balistes carolinensis; lumpsucker Cyclopterus lumpus; sea snail Liparis montagui; dragonet Callionymus lyra; fifteen-spined stickleback Spinachia spinachia and three-spined Gasterosteus aculeatus; snake pipefish Entelurus aequoreus, Syngnathus rostellatus, S. acus and seahorse Hippocampus hippocampus; rock gunnel Pholis gunnellus; bandfish Cepola macrophthalma; blackspot seabream Pagellus bogaraveo; thicklip grey mullet Chelon labrosus; conger eel Conger conger; and clingfish Lepadogaster candolii. Functional group pooling 26 source taxa of benthic-associated fishes that hunt the weed, stones and sand for invertebrates and small fish — the lough's 'general bottom fish' guild. Wrasses are also the sea urchin's main fish predator. Trophic level 3.91. Trophic level 3.91 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ballan_wrasse"
+      },
+      "layout": {
+        "x": 64,
+        "y": 71
+      }
+    },
+    {
+      "id": "freshwater-visitors",
+      "displayName": "Salmon, sea trout, eel & amphibians",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Salmon & eel",
+        "Diadromous fish"
+      ],
+      "trophicLevel": 4.34,
+      "functionalRole": "top-consumer",
+      "description": "Fish and amphibians tied to the freshwater streams entering this fully marine lough: Atlantic salmon Salmo salar, sea trout Salmo trutta, European eel Anguilla anguilla, common frog Rana temporaria and smooth newt Triturus vulgaris. Functional group pooling the five freshwater-affiliated visitors of the source web — salmon and sea trout pass through on coastal migrations, eels shelter in brackish corners, and the frog and newt are the source's only amphibious links between land and lough. In the raw web they hunt fish, worms and crustaceans and are taken by otters, herons, cormorants and seals. Trophic level 4.34. Trophic level 4.34 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_salmon"
+      },
+      "layout": {
+        "x": 8,
+        "y": 77
+      }
+    },
+    {
+      "id": "basking-shark",
+      "displayName": "Basking shark",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Cetorhinus maximus"
+      ],
+      "trophicLevel": 3.29,
+      "functionalRole": "primary-consumer",
+      "description": "The second-largest fish on Earth, Cetorhinus maximus, a summer visitor to the lough that swims with mouth agape filtering copepods and other zooplankton through its giant gill rakers. Single-species node kept at the source's resolution — and the web's most striking gentle giant: a 'top' fish that eats plankton. In the raw web it takes zooplankton and stray filter feeders, and nothing in the lough eats it. Trophic level 3.29 (plankton diet via the prey-averaged calculation). Trophic level 3.29 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Basking_shark"
+      },
+      "layout": {
+        "x": 12,
+        "y": 56
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks, skates & rays",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Elasmobranchs",
+        "Dogfish",
+        "Skate"
+      ],
+      "trophicLevel": 4.33,
+      "functionalRole": "top-consumer",
+      "description": "The lough's elasmobranchs: angelshark Squatina squatina (a flattened ambush predator now critically endangered), thornback ray Raja clavata, and the small-spotted catsharks Scyliorhinus canicula and S. stellaris. Functional group pooling the four shark and ray taxa of the source web; they cruise the bottom at night taking flatfish, crabs, polychaetes and molluscs. The angelshark buries itself in sand with only its eyes showing — a strategy that made it easy prey for bottom trawls. Trophic level 4.33. Trophic level 4.33 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Elasmobranch"
+      },
+      "layout": {
+        "x": 55,
+        "y": 77
+      }
+    },
+    {
+      "id": "birds-shore-mammals",
+      "displayName": "Seabirds & shore mammals",
+      "kind": "functional-group",
+      "alsoKnownAs": [
+        "Seabirds",
+        "Gulls",
+        "Cormorants"
+      ],
+      "trophicLevel": 4.35,
+      "functionalRole": "top-consumer",
+      "description": "The air-breathing top layer: great black-backed Larus marinus and herring gulls Larus argentatus, cormorant Phalacrocorax carbo and shag P. aristotelis, grey heron Ardea cinerea (printed 'Ardea cinera' in the source), carrion crow Corvus corone, and the shore-running mammals brown rat Rattus norvegicus, wood mouse Apodemus sylvaticus and pygmy shrew Sorex minutus. Functional group pooling the nine bird and small-mammal taxa of the source web — opportunistic predators and scavengers of fish, crabs, molluscs, worms and plankton rafts. The shag and cormorant are the specialist fish-hunters; the gulls take everything from sprats to starfish. Trophic level 4.35. Trophic level 4.35 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_herring_gull"
+      },
+      "layout": {
+        "x": 88,
+        "y": 77
+      }
+    },
+    {
+      "id": "otter",
+      "displayName": "Eurasian otter",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Lutra lutra",
+        "Eurasian otter"
+      ],
+      "trophicLevel": 4.58,
+      "functionalRole": "top-consumer",
+      "description": "Lutra lutra, the Eurasian otter — the lough's most charismatic mustelid, hunting along the shore and through the rapids at night. Single-species node at the source's resolution. In the raw web it takes crabs, bottom fish, salmon and trout, and sea urchins; nothing preys on it. Otters require clean water and plentiful fish, so their presence is the reserve's health certificate. Trophic level 4.58. Trophic level 4.58 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_otter"
+      },
+      "layout": {
+        "x": 72,
+        "y": 86
+      }
+    },
+    {
+      "id": "seal",
+      "displayName": "Grey seal",
+      "kind": "species",
+      "alsoKnownAs": [
+        "Halichoerus grypus",
+        "Grey seal"
+      ],
+      "trophicLevel": 4.96,
+      "functionalRole": "top-consumer",
+      "description": "Halichoerus grypus, the grey seal — the lough's apex predator, hauling out on the islands and hunting cod, flatfish, sprats and herring in the deep basin (the lough is famous for its occasional mass strandings of squid-hunting whales, but the seal is the resident top carnivore of the web). Single-species node at the source's resolution; nothing eats it. Trophic level 4.96. Trophic level 4.96 (prey-averaged over the aggregated web).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grey_seal"
+      },
+      "layout": {
+        "x": 40,
+        "y": 95
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus-bacteria",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "basking-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "basking-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "flatfish",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-visitors",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "birds-shore-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "flatfish",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-sea-slugs",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "sharks-rays",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-sea-slugs",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flatfish",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "forage-pelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "freshwater-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "flatfish",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-sea-slugs",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "sharks-rays",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gadoids",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gobies-blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "otter",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "otter",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-visitors",
+      "predator": "otter",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "otter",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-sea-slugs",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "polychaetes",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "predatory-sea-slugs",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "seal",
+      "qualitative": true
+    },
+    {
+      "prey": "flatfish",
+      "predator": "seal",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "seal",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "seal",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "sessile-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "sessile-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sessile-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sessile-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "flatfish",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "forage-pelagic-fish",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-visitors",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "gadoids",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "starfish-brittlestars",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharks-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-blennies",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "grazers",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-sea-slugs",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "starfish-brittlestars",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-bacteria",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "sessile-filter-feeders",
+      "predator": "zooplankton",
+      "qualitative": true
+    }
+  ]
+}

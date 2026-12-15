@@ -2,12 +2,21 @@
   "slug": "detritus",
   "name": "Detritus",
   "kind": "functional-group",
-  "description": "Detritus - dead organic matter and the bacteria-free detrital pool (trophic level 1), including phytoplankton and zooplankton remains and exported mangrove litter. This system is unusual among tropical estuaries: 'much of the detrital matter produced within the euphotic zone is sedimented away and does not - like in other coastal systems - reenter the food web'. Only bacteria consume it directly in the model; about 22% of total system throughput flows into detritus, of which bacteria use ~80%, and the rest is sedimented or exported (about 5.2% of throughput is exported). The source reports no standing biomass for this pool. Functional group representing the pooled non-living detritus compartment, kept as an unsplit 'black box' because the source did not partition pelagic versus sediment detritus (Table 2 reports no biomass for this pool).",
+  "description": "Bacteria - decomposer bacteria growing on dead organic matter (trophic level 2.00 in Ecopath because they consume detritus at level 1), the microbial engine of this unusually pelagic system. They ingest about 280 g/m2/yr of detritus (85% of their diet; the model also imports 15% external detritus for them - the Import row of Table 3, not a feeding link within the web), of which roughly 15% is mangrove litter, and they process about 80% of the detritus pool. Rather than being a dead end, bacterial production is eaten by small benthos (46% of diet), portunid crabs (43%), epibenthos (27%), shrimps (25%) and zooplankton (13%) - the authors note that 'other potential detritivores are considered to mainly feed on bacteria growing on detritus'. Functional group pooling the decomposer bacteria the source measured together as one 'Bacteria' compartment (Wolff, Hartmann & Koch 1996, Table 1). Reported biomass (metrics.biomass) is in t/km2 wet weight (= g/m2) from Table 2.",
   "sourceWeb": "golfo-dulce",
   "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+    "wikipedia": "https://en.wikipedia.org/wiki/Decomposer"
   },
   "occurrences": [
+    {
+      "web": "baffin-bay",
+      "webName": "Baffin Bay",
+      "biome": "marine",
+      "node": "detritus",
+      "displayName": "Detritus & bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
+    },
     {
       "web": "bahia-malaga",
       "webName": "Bah\u00eda M\u00e1laga",
@@ -81,6 +90,15 @@
       "trophicLevel": 1.0
     },
     {
+      "web": "chesapeake-bay",
+      "webName": "Chesapeake Bay",
+      "biome": "estuary",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
+    {
       "web": "eastern-bering-sea",
       "webName": "Eastern Bering Sea",
       "biome": "marine",
@@ -120,6 +138,18 @@
       "web": "golfo-dulce",
       "webName": "Golfo Dulce",
       "biome": "estuary",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Decomposer"
+      }
+    },
+    {
+      "web": "golfo-dulce",
+      "webName": "Golfo Dulce",
+      "biome": "estuary",
       "node": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
@@ -153,6 +183,18 @@
       "web": "hainich-beech-soil",
       "webName": "Hainich Beech Forest Soil",
       "biome": "terrestrial-forest",
+      "node": "bacteria",
+      "displayName": "Soil bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
+      }
+    },
+    {
+      "web": "hainich-beech-soil",
+      "webName": "Hainich Beech Forest Soil",
+      "biome": "terrestrial-forest",
       "node": "detritus",
       "displayName": "Leaf litter & soil detritus",
       "kind": "functional-group",
@@ -180,6 +222,15 @@
       "trophicLevel": 1.0
     },
     {
+      "web": "hwange-plankton-metaweb",
+      "webName": "Hwange Savanna Waterholes",
+      "biome": "wetland",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
+    {
       "web": "java-sea",
       "webName": "Java Sea (North Coast of Central Java)",
       "biome": "marine",
@@ -199,6 +250,18 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
+    },
+    {
+      "web": "lough-hyne",
+      "webName": "Lough Hyne",
+      "biome": "marine",
+      "node": "detritus-bacteria",
+      "displayName": "Detritus & bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
     },
     {
       "web": "mandinga-lagoon",
@@ -258,6 +321,18 @@
       "trophicLevel": 1.0
     },
     {
+      "web": "rasca-forest-soil",
+      "webName": "R\u00e2\u015fca Beech Forest Soil",
+      "biome": "terrestrial-forest",
+      "node": "bacteria",
+      "displayName": "Soil bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
+      }
+    },
+    {
       "web": "rio-de-la-plata",
       "webName": "R\u00edo de la Plata",
       "biome": "estuary",
@@ -294,6 +369,15 @@
       "web": "seine-southern-channel",
       "webName": "Seine Estuary (Southern Channel)",
       "biome": "estuary",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
+    {
+      "web": "seine-southern-channel",
+      "webName": "Seine Estuary (Southern Channel)",
+      "biome": "estuary",
       "node": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
@@ -307,6 +391,15 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
+    },
+    {
+      "web": "shortgrass-prairie",
+      "webName": "Shortgrass Prairie",
+      "biome": "grassland",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
     },
     {
       "web": "shortgrass-prairie",

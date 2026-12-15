@@ -1,0 +1,474 @@
+{
+  "meta": {
+    "id": "french-frigate-shoals",
+    "name": "French Frigate Shoals",
+    "location": "French Frigate Shoals (Kānemilohaʻi), Northwestern Hawaiian Islands, USA",
+    "biome": "marine",
+    "lat": 23.75,
+    "lng": -166.28,
+    "provenance": "empirical",
+    "tagline": "The original Ecopath model - tiger sharks rule a remote atoll where monk seals and green turtles feed",
+    "citations": [
+      "Polovina, J.J. (1984). Model of a coral reef ecosystem. I. The ECOPATH model and its application to French Frigate Shoals. Coral Reefs 3: 1-11. https://doi.org/10.1007/BF00306135",
+      "Atkinson, M.J. & Grigg, R.W. (1984). Model of a coral reef ecosystem. II. Gross and net benthic primary production at French Frigate Shoals, Hawaii. Coral Reefs 3: 13-22. https://doi.org/10.1007/BF00306136"
+    ],
+    "sourceUrl": "https://georgehbalazs.com/wp-content/uploads/2024/04/Model_of_a_coral_reef_ecosystem.pdf",
+    "licenseNote": "Structure and diet composition are from Polovina (1984), Coral Reefs 3:1-11 (open full-text PDF via georgehbalazs.com): the 15-group ECOPATH biomass-budget model of the reef and nearshore community (shoreline to 365 m depth, ~1,200 km2) of French Frigate Shoals, Northwestern Hawaiian Islands, parametrized from early-1980s field data. Every edge weight is a printed cell of the Table 1 diet matrix (p. 6; each prey's percentage of the predator's total diet), transcribed from the rendered PDF page and verified against the matrix's own checksum: every one of the 13 predator columns sums to exactly 100. No aggregation was needed: the source's 15 species groups map one-to-one onto the 15 nodes, so node granularity is exactly what the source measured. Printed values that are not in-system edges are omitted per house convention: five within-group flows on the matrix diagonal (tiger shark 1%, small pelagics 6%, reef fishes 12.3%, bottom fishes 2.6%, heterotrophic benthos 15%) are cannibalism/intra-group predication omitted as self-loops, so those predators' in-web diet shares sum to less than 1 (0.99, 0.94, 0.877, 0.974, 0.85 respectively) - the 1984 model has no detritus compartment and no Import row. The paper's prose twice contradicts Table 1 (the seabird diet vector on p. 5 swaps the jacks 10% and nearshore-scombrids 2% shares; the zooplankton text on p. 6 says 0.01 benthic algae where Table 1 prints 9%) - Table 1 is self-consistent (column sums of 100) and is transcribed, per the verification record. The source prints no trophic levels; node trophic levels were computed from the transcribed matrix via the standard Ecopath recursion TL_i = 1 + sum(DC_ij * TL_j) over the full matrix including the omitted self-loops, solved to convergence. Biomass and production values quoted in node descriptions are the model's mean annual estimates from Table 3 (kg/km2 over each group's habitat area: 1,200 km2 for most groups, 700 km2 reef habitat for reef fishes/lobsters/benthos, 300 km2 for bottom fishes, 900 km2 for nearshore scombrids). Reuse requires citing Polovina (1984).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-15"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae of the open atoll water. Functional group aggregating the source's single phytoplankton compartment; the model is predator-driven, so the only parameter needed was the production/biomass ratio, estimated at 70/yr (Parsons & Takahashi 1973; Crisp 1975). Mean annual biomass 3,295 kg/km2 (Table 3). Eaten only by zooplankton, which draws 91% of its diet from this compartment.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "metrics": {
+        "biomass": 3295
+      },
+      "layout": {
+        "x": 18,
+        "y": 5
+      }
+    },
+    {
+      "id": "benthic-algae",
+      "displayName": "Benthic algae & corals",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The reef's primary producers as the source measured them: fleshy algae, turf algae - and corals, pooled by the 1984 model into a single benthic-producer compartment, so living coral sits at trophic level 1 alongside the algae its symbionts photosynthesise. Functional group aggregating the source's single benthic-algae compartment; P/B estimated at 12.5/yr (Odum & Odum 1955). The largest living biomass in the model at 342,598 kg/km2 over the 700 km2 reef habitat, with by far the highest production (Table 3). Eaten by zooplankton (9% of its diet), heterotrophic benthos (85%), reef fishes (24.8%) and green turtles (90%).",
+      "metrics": {
+        "biomass": 342598
+      },
+      "layout": {
+        "x": 46,
+        "y": 5
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods and other small drifting animals - this group includes fish larvae. Functional group aggregating the source's single zooplankton compartment; the P/B ratio is size-specific over the range 18-91 (Crisp 1975) and the geometric mean of 40 was taken. Mean annual biomass 899 kg/km2 (Table 3). A pure grazer in the model: 91% phytoplankton and 9% benthic algae, and the single most important forage link of the web, eaten by eleven of the thirteen consumer groups.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      },
+      "metrics": {
+        "biomass": 899
+      },
+      "layout": {
+        "x": 30,
+        "y": 20
+      }
+    },
+    {
+      "id": "turtles",
+      "displayName": "Green sea turtle",
+      "kind": "species",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "The green turtle, Chelonia mydas - the source's sea-turtle group consists of this single species. Estimated density 0.10 benthic algae and 0.10 zooplankton per the model's feeding parameters, giving the 90/10 diet split of Table 1; mean annual biomass 15 kg/km2 (Table 3). Adults graze the algal beds, which is why 90% of the modelled diet is the benthic-algae compartment (turf algae are a documented major food of green turtles at the atoll). Eaten only by tiger sharks.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+      },
+      "metrics": {
+        "biomass": 15
+      },
+      "layout": {
+        "x": 58,
+        "y": 23
+      }
+    },
+    {
+      "id": "heterotrophic-benthos",
+      "displayName": "Heterotrophic benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "All the benthic invertebrates of the reef floor, pooled by the source because the atoll's invertebrate survey data did not support finer trophic resolution. Functional group aggregating the source's single heterotrophic-benthos compartment; P/B estimated at 3.0/yr (Crisp 1975) and mean annual biomass 289,181 kg/km2 over the 700 km2 reef habitat - the largest animal biomass in the model (Table 3). Grazes benthic algae for 85% of its diet, with a 15% within-group flow (the source's own pooled cannibalism/detritivory estimate) omitted as a self-loop per house convention. The reef's great middle link: eaten by reef fishes (45.9% of their diet), lobsters and crabs (98%), and bottom fishes (25.8%).",
+      "metrics": {
+        "biomass": 289181
+      },
+      "layout": {
+        "x": 76,
+        "y": 24
+      }
+    },
+    {
+      "id": "reef-fishes",
+      "displayName": "Reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "The coral-reef fish community excluding the snappers, groupers and carangids counted separately by the source - a mixed assemblage named in the paper: opakapaka and kalekale (Pristipomoides), gindai, onaga (Etelis coruscans), ehu (E. carbunculus), uku (Aprion virescens), hapuupuu (Epinephelus quernus), kahala (S. dumerili) and butaguchi (Pseudocaranx dentex), dominated by the deep-slope eteline snappers. Functional group aggregating the source's single reef-fishes compartment; the largest fish biomass in the model at 23,941 kg/km2 over 700 km2 of reef (Table 3, close to the 15,000 kg/km2 visual-census estimate of Okamoto & Kanenaka 1983). An omnivorous browser: benthic algae 24.8%, heterotrophic benthos 45.9%, zooplankton 17%, with a 12.3% within-group flow omitted as a self-loop. The web's central prey - 85% of the monk seal's diet, 90% of the reef sharks', 80% of the jacks'.",
+      "metrics": {
+        "biomass": 23941
+      },
+      "layout": {
+        "x": 42,
+        "y": 38
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Small pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small surface-schooling fishes and squid: flyingfishes (Exocoetidae), opelu (Decapterus spp.), akule (Selar crumenophthalmus), needlefishes (Belonidae), halfbeaks (Hemiramphidae) and squid, whose bulk is opelu, akule and flyingfish. Functional group aggregating the source's single small-pelagics compartment; mean annual biomass 1,836 kg/km2 (Table 3). A specialist zooplankton-eater at 94% of diet, with a 6% within-group flow omitted as a self-loop. The forage base of the open water: eaten by birds (68% of their diet), nearshore scombrids (48%), tiger sharks, jacks, bottom fishes and reef sharks.",
+      "metrics": {
+        "biomass": 1836
+      },
+      "layout": {
+        "x": 16,
+        "y": 42
+      }
+    },
+    {
+      "id": "lobsters-crabs",
+      "displayName": "Lobsters and crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large benthic crustaceans of the reef: the spiny lobsters Panulirus marginatus and P. penicillatus, the slipper lobster Scyllarides squammosus, and the kona crab Ranina ranina. Functional group aggregating the source's single lobsters-and-crabs compartment; mean annual biomass 2,311 kg/km2 over 700 km2 of reef habitat (Table 3). Diet 98% heterotrophic benthos and 2% zooplankton. Heavily preyed on across the web (monk seals 15%, jacks 12%, bottom fishes 1.8%, reef sharks 5%, tiger sharks 14%) - the paper notes monk seals consume most lobster and crab production.",
+      "metrics": {
+        "biomass": 2311
+      },
+      "layout": {
+        "x": 66,
+        "y": 44
+      }
+    },
+    {
+      "id": "bottom-fishes",
+      "displayName": "Bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "Deep-slope bottom fishes of the 75-220 m depth band, a commercially important multispecies complex anchored by opakapaka (Pristipomoides filamentosus) with kalekale, gindai, onaga, ehu, hapuupuu and butaguchi. Functional group aggregating the source's single bottom-fishes compartment; mean annual biomass 377 kg/km2 over the 300 km2 bottom-fish habitat (Table 3). Mean diet vectors from stomach contents of the predominant species (S. Ralston, pers. comm. Jan 1982): reef fishes 46.9%, heterotrophic benthos 25.8%, small pelagics 12.5%, zooplankton 10.4%, lobsters and crabs 1.8%, with a 2.6% within-group flow omitted as a self-loop. Eaten by nearshore scombrids.",
+      "metrics": {
+        "biomass": 377
+      },
+      "layout": {
+        "x": 84,
+        "y": 58
+      }
+    },
+    {
+      "id": "nearshore-scombrids",
+      "displayName": "Nearshore scombrids",
+      "kind": "functional-group",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "Commercially important tunas and tuna-like fishes of the nearshore surface waters: skipjack tuna (Katsuwonus pelamis), kawakawa (Euthynnus affinis), yellowfin tuna (Thunnus albacares), wahoo (Acanthocybium solandri), dolphin fish (Coryphaena hippurus) and rainbow runner (Elagatis bipinnulata) - grouped by the source from a trolling survey (277 fish) weighted by the 0.58/0.27/0.12/0.03 species biomass catch vector and Oahu stomach-content diets (Tester & Nakamura 1957). Functional group aggregating the source's nearshore-scombrids (and other carnivores) compartment; mean annual biomass 60 kg/km2 over 900 km2 of nearshore habitat (Table 3, printed as 'Nearshore fishes'). Diet 48% small pelagics, 36% zooplankton, 8% reef fishes, 8% bottom fishes. Eaten by birds and tiger sharks.",
+      "metrics": {
+        "biomass": 60
+      },
+      "layout": {
+        "x": 14,
+        "y": 58
+      }
+    },
+    {
+      "id": "jacks",
+      "displayName": "Jacks",
+      "kind": "functional-group",
+      "trophicLevel": 3.99,
+      "functionalRole": "top-consumer",
+      "description": "Reef and nearshore carangids and other large carnivores: ulua (Caranx ignobilis), omilu (Caranx melampygus), ulua (Carangoides ferdau) and the great barracuda (Sphyraena barracuda), grouped by the source from stomach-content analysis (Sudekum 1983). Functional group aggregating the source's jacks compartment; mean annual biomass 411 kg/km2 (Table 3). Fast-swimming opportunistic piscivores: diet 80% reef fishes, 8% small pelagics, 12% lobsters and crabs. Eaten by birds (10% of their diet) and tiger sharks.",
+      "metrics": {
+        "biomass": 411
+      },
+      "layout": {
+        "x": 34,
+        "y": 66
+      }
+    },
+    {
+      "id": "reef-sharks",
+      "displayName": "Reef sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "Nearshore warm-water sharks other than the tiger shark, grouped by the source from FFS catch and population estimates (DeCrosta 1981): gray reef shark (Carcharhinus amblyrhynchos), Galapagos shark (C. galapagensis), small blacktip shark (C. limbatus), sandbar shark (C. milberti) and whitetip reef shark (Triaenodon obesus). Functional group aggregating the source's single reef-sharks compartment; mean annual biomass 38 kg/km2 (Table 3), close to the 48 kg/km2 estimate from population counts. Diet 90% reef fishes, 5% small pelagics, 5% lobsters and crabs. Eaten only by tiger sharks.",
+      "metrics": {
+        "biomass": 38
+      },
+      "layout": {
+        "x": 56,
+        "y": 68
+      }
+    },
+    {
+      "id": "monk-seals",
+      "displayName": "Hawaiian monk seal",
+      "kind": "species",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "The Hawaiian monk seal, Monachus schauinslandi - one of the two apex species of the model, with biomass treated as a fixed input from a visual-census estimate of 630 individuals. Its diet is estimated at 85% reef fish and 15% lobster and crab (Table 1), and the model implies it consumes roughly 45 times its weight in food per year. Mean annual biomass 63 kg/km2 (Table 3). One of only two predators in the web not eaten by anything - the other being its only predator here, the tiger shark, which takes 8% of its diet as monk seals.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hawaiian_monk_seal"
+      },
+      "metrics": {
+        "biomass": 63
+      },
+      "layout": {
+        "x": 72,
+        "y": 72
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "The atoll's breeding seabird community: masked booby, red-footed booby (Sula sula), wedge-tailed shearwater (Puffinus pacificus), Laysan albatross (Diomedea immutabilis) and black-footed albatross (D. nigripes) - roughly 160,000 birds producing an estimated peak population of 6 months' residence at French Frigate Shoals (Harrison et al. 1983). Functional group aggregating the source's single birds compartment; mean annual biomass 15 kg/km2 (Table 3) and the highest consumption/biomass ratio in the model. Diet per Table 1 (the paper's prose swaps the jacks and nearshore-scombrids shares; the self-consistent table is transcribed): 68% small pelagics, 15% reef fishes, 10% jacks, 5% zooplankton, 2% nearshore scombrids. Eaten only by tiger sharks (30% of the tiger shark diet).",
+      "metrics": {
+        "biomass": 15
+      },
+      "layout": {
+        "x": 22,
+        "y": 78
+      }
+    },
+    {
+      "id": "tiger-sharks",
+      "displayName": "Tiger shark",
+      "kind": "species",
+      "trophicLevel": 4.52,
+      "functionalRole": "top-consumer",
+      "description": "The tiger shark, Galeocerdo cuvier - the observed apex predator that drives the whole model, and the reason this web exists: Polovina built ECOPATH around its biomass as the fixed input. The diet comes from stomach contents of 27 tiger sharks (DeCrosta 1981): reef fishes 28%, seabirds 30%, lobsters and crabs 14%, monk seals 8%, small pelagics 8%, jacks 5%, reef sharks 3%, plus 1% cannibalism (omitted as a self-loop) and 2% nearshore scombrids - every column sums to exactly 100. Population estimated at 504 individuals of mean weight 100 kg, a density of 42 kg/km2 over the 1,200 km2 model area (Table 3). Nothing in the model eats it.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Tiger_shark"
+      },
+      "metrics": {
+        "biomass": 42
+      },
+      "layout": {
+        "x": 48,
+        "y": 93
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-algae",
+      "predator": "zooplankton",
+      "weight": 0.09
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.91
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "turtles",
+      "weight": 0.9
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "turtles",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.85
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "reef-fishes",
+      "weight": 0.17
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "reef-fishes",
+      "weight": 0.459
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "reef-fishes",
+      "weight": 0.248
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.94
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "lobsters-crabs",
+      "weight": 0.98
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lobsters-crabs",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "bottom-fishes",
+      "weight": 0.125
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "bottom-fishes",
+      "weight": 0.469
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "bottom-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-fishes",
+      "weight": 0.104
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "bottom-fishes",
+      "weight": 0.258
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "nearshore-scombrids",
+      "weight": 0.48
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "nearshore-scombrids",
+      "weight": 0.08
+    },
+    {
+      "prey": "bottom-fishes",
+      "predator": "nearshore-scombrids",
+      "weight": 0.08
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nearshore-scombrids",
+      "weight": 0.36
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "jacks",
+      "weight": 0.08
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "jacks",
+      "weight": 0.8
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "jacks",
+      "weight": 0.12
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "reef-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "reef-sharks",
+      "weight": 0.9
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "reef-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "monk-seals",
+      "weight": 0.85
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "monk-seals",
+      "weight": 0.15
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "birds",
+      "weight": 0.68
+    },
+    {
+      "prey": "jacks",
+      "predator": "birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "nearshore-scombrids",
+      "predator": "birds",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "birds",
+      "weight": 0.05
+    },
+    {
+      "prey": "birds",
+      "predator": "tiger-sharks",
+      "weight": 0.3
+    },
+    {
+      "prey": "monk-seals",
+      "predator": "tiger-sharks",
+      "weight": 0.08
+    },
+    {
+      "prey": "reef-sharks",
+      "predator": "tiger-sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "turtles",
+      "predator": "tiger-sharks",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "tiger-sharks",
+      "weight": 0.08
+    },
+    {
+      "prey": "jacks",
+      "predator": "tiger-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "reef-fishes",
+      "predator": "tiger-sharks",
+      "weight": 0.28
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "tiger-sharks",
+      "weight": 0.14
+    },
+    {
+      "prey": "nearshore-scombrids",
+      "predator": "tiger-sharks",
+      "weight": 0.02
+    }
+  ]
+}
