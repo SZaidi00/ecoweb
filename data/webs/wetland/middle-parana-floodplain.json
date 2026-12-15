@@ -1,0 +1,725 @@
+{
+  "meta": {
+    "id": "middle-parana-floodplain",
+    "name": "Middle Paraná Floodplain",
+    "location": "Floodplain lake, Middle Paraná River, Santa Fe, Argentina",
+    "biome": "wetland",
+    "lat": -31.68,
+    "lng": -60.72,
+    "provenance": "composite",
+    "tagline": "River mud and an invasive golden mussel feed giant catfish in this short, flood-pulse-driven web",
+    "citations": [
+      "Saigo, M., Zilli, F.L., Marchese, M.R. & Demonte, D. (2015). Trophic level, food chain length and omnivory in the Paraná River: a food web model approach in a floodplain river system. Ecological Research 30: 843–852. https://doi.org/10.1007/s11284-015-1283-1 (open typeset PDF via CONICET: https://ri.conicet.gov.ar/server/api/core/bitstreams/b3fcfe62-1d44-46c0-81b4-71e36da6da3d/content; Table 1 gut-content links, Table 2 isotope signatures, Table 3 DIC basal-resource selection, Figs. 1–2 and Table 4).",
+      "Marchese, M.R., Saigo, M., Zilli, F.L., Capello, S., Devercelli, M., Montalto, L., Paporello, G. & Wantzen, K.M. (2014). Food webs of the Paraná River floodplain: assessing basal sources using stable carbon and nitrogen isotopes. Limnologica 46: 22–30. https://doi.org/10.1016/j.limno.2013.11.004 (basal-resource and primary-consumer isotope dataset incorporated into Saigo et al. 2015 Table 2)."
+    ],
+    "sourceUrl": "https://ri.conicet.gov.ar/server/api/core/bitstreams/b3fcfe62-1d44-46c0-81b4-71e36da6da3d/content",
+    "licenseNote": "Curated composite built from Saigo, Zilli, Marchese & Demonte (2015), Ecological Research 30:843-852 (doi:10.1007/s11284-015-1283-1; open typeset CONICET PDF). NODE SET (24 nodes, no further aggregation): the 21 consumer taxa listed in Table 1 (10 invertebrates + 11 fishes) plus the 3 basal resources selected by the paper's stepwise deviance-information-criterion (DIC) isotope model selection (Table 3): benthic organic matter (BOM), seston and epiphyton (lowest DIC 588.33 when C3 and C4 plants were excluded). The authors' coarser 11-trophospecies aggregation (Fig. 1, Jaccard >= 0.50) was NOT used because it falls below the atlas's 15-node floor. PROVENANCE: badged composite because Table 1 compiles 'possible trophic links ... based on previous findings in the literature' from ~30 published gut-content studies across the Paraná basin rather than one local gut-content survey; those links are combined with local adult-fish and invertebrate stable-isotope sampling (Nov 2009-Dec 2010 at 31°41'S 60°43'W, a permanently connected floodplain lake) and basal-resource/primary-consumer isotope data from Marchese et al. (2014, Limnologica 46:22-30, marked * in Table 2). MACROPHYTES EXCLUDED: Table 1 listed living macrophytes for 9 consumers (H. curvispina, T. borellianus, M. borellii, P. argentinus, P. canaliculata, L. obtusidens, P. granulosus, S. borellii and B. orbignyanus), but the source explicitly excluded both C3 macrophytes and C4 grasses ('Model selection excluded macrophytes as relevant resources'); those 9 links are omitted and macrophytes are not reinserted as a node (epiphyton is the algae growing on macrophytes, not the plants themselves). SPECIAL CASES: (1) Brycon orbignyanus (printed 'Brycon orbygnanus' in Table 1, 'Brycon orbignanus' in Table 2) had ONLY macrophytes in Table 1; to avoid a foodless node, its BOM + epiphyton links follow the paper's own selected model (Fig. 2), where B. orbignyanus is pooled into Detritivorous fishes receiving 0.47 BOM + 0.53 epiphyton, corroborated by its δ13C (-25.45 ± 0.33‰) matching BOM (-25.78‰) rather than C3 (-28.95‰) or C4 (-11.92‰). (2) Pomacea canaliculata's Table 1 entry also lists filamentous algae and bryozoans: filamentous algae correspond to the epiphytic algal compartment in the selected model (Fig. 2: 0.59 BOM + 0.41 epiphyton); bryozoans were not among the source's five candidate basal resources and are not added as extra nodes. (3) Libellulidae nymphs' 'crustaceans' entry in Table 1 is resolved to the four crustaceans analyzed in the study (H. curvispina, T. borellianus, M. borellii, P. argentinus). WEIGHTS — ALL 67 EDGES QUALITATIVE: per-species IsoWeb diet proportions were never published (no ESM exists). Stage 3 verified that Fig. 2 DOES print numeric IsoWeb proportions beside its arrows, but only for the pooled 11-trophospecies model (all incoming shares per node sum to 1.00: Large Siluriformes 0.52/0.23/0.25; Predatory fishes 0.42/0.28/0.30; P. maculatus 0.22/0.25/0.53; Generalist fishes 0.47/0.53; Detritivorous fishes 0.47/0.53; P. canaliculata 0.59/0.41; Hirudinea 0.5/0.5; Predatory invertebrates 0.47/0.53; T. borellianus 0.47/0.53; Collectors 0.44/0.56; L. fortunei 1.0). Distributing those pooled weights across unmeasured individual species would invent resolution, so every edge is qualitative: true and the Fig. 2 pooled shares are quoted in node descriptions as text only. TROPHIC LEVELS: the paper prints only web-wide parameters for its 11-group model (Table 4: mean TL 2.67 binary / 2.63 weighted; BFCL 4.0 / WFCL 3.66 / SFCL 3.41; omnivory 0.36 / 0.35). Node trophicLevel values here are curator-computed binary prey-averaged trophic levels (PATL; source Eqs. 1-2: basal = 1.0, TL_i = 1 + mean(TL_prey)), solved as simultaneous linear equations because Table 1 documents mutual predation between Hoplias malabaricus and Salminus brasiliensis; rounded to 2 decimals (24-node consumer mean = 2.78). Two trophic-level inversions arise directly from Table 1's documented intraguild predation and are retained intentionally: (a) H. malabaricus (4.01) eats S. brasiliensis (3.99) — the reciprocal half of their mutual predation; (b) Pseudoplatystoma reticulatum (3.85) eats S. brasiliensis (3.99) — surubí's other documented prey are low-TL sábalo (2.00), curimbatá (2.00) and yellow catfish (3.41), lowering its prey average below dorado's. Isotope values (δ13C, δ15N, n) are quoted in descriptions rather than metrics because the schema's metrics fields cover biomass/respiration/import/export, which the study did not report. Same-system alternate datasets (Carvalho et al. 2017, doi:10.1071/MF15095; Borzone Mas et al. 2025, doi:10.1086/735914) were NOT merged. Minor spelling variants in the source ('Ciphocharax platanus', 'Trichodactyus borellianus' in Table 1, 'Macrobrachium borelli' in Table 2) are normalized to the accepted names noted in Table 2 and the text. LAYOUT: deterministic trophic-band layout seeded from the curated x/y hints (y: TL 1 -> 6, TL 2.0-2.5 -> 20-28, TL 2.67-3.41 -> 44-58, TL 3.47-4.01 -> 80-92); the renderer's barycenter sweeps refine within-band ordering. Copyright in the article remains with The Ecological Society of Japan / Springer; factual feeding relationships are encoded with attribution. Reuse requires citing Saigo et al. (2015) (and Marchese et al. 2014 for isotope data).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-15"
+  },
+  "nodes": [
+    {
+      "id": "benthic-organic-matter",
+      "displayName": "Benthic organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Decaying plant and animal matter, feces and associated bacteria accumulated in the top 2–3 cm of lake sediment — the benthic engine of this floodplain web. Functional group pooled from bulk sediment samples taken with a Tamura grab, because the source measured bulk sediment organic matter rather than separate detrital and microbial species. Together with epiphyton, it feeds the collectors (naidid worms, midge larvae and scuds) and the detritivorous fishes led by the sábalo (Prochilodus lineatus), the most abundant fish in the Middle Paraná. In the source's 11-group isotope model (Fig. 2), benthic organic matter supplied 44% of collector diet, 47% of detritivorous-fish diet and 59% of apple-snail diet (mean δ¹³C −25.78 ± 1.27‰, δ¹⁵N 3.46 ± 0.43‰, n = 8; Table 2). Trophic level 1.00.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 20,
+        "y": 6
+      }
+    },
+    {
+      "id": "epiphyton",
+      "displayName": "Epiphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae and associated microbes growing attached to the leaves and stems of aquatic macrophytes, scraped and separated from sediment detritus with colloidal silica (Ludox). Functional group pooled as a single periphyton compartment because the source sampled the attached algal community as a whole (mean δ¹³C −30.93 ± 8.26‰, δ¹⁵N 7.46 ± 2.75‰, n = 4; Table 2). This is the algae on the plants, not the macrophytes themselves: the source's stepwise isotope model selection explicitly excluded living macrophytes (both C3 and C4) as direct food resources. Epiphyton feeds the collectors, river crab, both shrimps, apple snail, sábalo, pirapita and armored catfish; in Fig. 2 it supplied 56% of collector diet and 53% of detritivorous-fish diet. Trophic level 1.00.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Periphyton"
+      },
+      "layout": {
+        "x": 50,
+        "y": 6
+      }
+    },
+    {
+      "id": "seston",
+      "displayName": "Seston",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Suspended particles drifting through the open water — riverine phytoplankton, fine suspended organic matter and microbes washed into the permanently connected floodplain lake from the main stem of the Paraná. Functional group pooled from integrated subsurface water samples filtered onto glass-fiber filters, because the source measured bulk suspended particulate matter rather than individual plankton species (mean δ¹³C −25.86 ± 1.45‰, δ¹⁵N 8.06 ± 2.57‰, n = 20; Table 2). Its single consumer in the study is the invasive golden mussel (Limnoperna fortunei; 100% seston in Fig. 2), which channels riverine pelagic production into bottom-associated fishes. Trophic level 1.00.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Seston"
+      },
+      "layout": {
+        "x": 85,
+        "y": 6
+      }
+    },
+    {
+      "id": "naididae",
+      "displayName": "Aquatic worms (Naididae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small segmented worms living in and on the lake sediment, grazing on deposited organic matter and attached algae. Functional group pooled at family level (Oligochaeta: Naididae), exactly as the source grouped its gut-content and isotope records (mean δ¹³C −27.23 ± 1.38‰, δ¹⁵N 7.14 ± 0.70‰, n = 6; Table 2). A core member of the source's 'collectors' trophospecies alongside midge larvae and scuds, it is one of the busiest prey hubs in the web, eaten by river crabs, both shrimps, apple snails, dragonfly nymphs, leeches and yellow catfish. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Naididae"
+      },
+      "layout": {
+        "x": 8,
+        "y": 22
+      }
+    },
+    {
+      "id": "chironominae-larvae",
+      "displayName": "Midge larvae (Chironominae)",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midge larvae burrowing in sediment and among submerged vegetation. Life-stage group pooled from chironomine midge larvae (Diptera: Chironomidae: Chironominae), because the source's gut-content synthesis and whole-larva isotope samples (mean δ¹³C −26.99 ± 1.38‰, δ¹⁵N 7.88 ± 1.63‰, n = 5; Table 2) did not resolve adult midges or individual chironomine species. Grouped by the authors into the 'collectors' trophospecies, it shares the same seven predators as naidid worms: river crab, both shrimps, apple snail, dragonfly nymphs, leeches and yellow catfish. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Chironominae"
+      },
+      "layout": {
+        "x": 22,
+        "y": 22
+      }
+    },
+    {
+      "id": "hyalella-curvispina",
+      "displayName": "Scud (Hyalella curvispina)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small freshwater amphipod (side-swimmer) grazing on epiphyton and sediment detritus among flooded vegetation. Measured as a single species in the source study (mean δ¹³C −23.16 ± 3.70‰, δ¹⁵N 10.17 ± 1.43‰, n = 4; Table 2). Table 1 also listed living macrophytes in its diet, but the source's isotope model selection excluded macrophytes, leaving epiphyton and benthic organic matter. It belongs to the authors' 'collectors' group and is preyed on by river crabs, dragonfly nymphs and yellow catfish; its relatively enriched nitrogen signature (δ¹⁵N 10.17‰) hints at occasional animal prey beyond the binary links listed. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hyalella",
+        "iNaturalist": "https://www.inaturalist.org/taxa/900409-Hyalella-curvispina"
+      },
+      "layout": {
+        "x": 36,
+        "y": 22
+      }
+    },
+    {
+      "id": "limnoperna-fortunei",
+      "displayName": "Golden mussel (Limnoperna fortunei)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "An invasive Asian freshwater mussel that spread up the Paraná River in the late 20th century, filtering suspended seston from the water column (100% seston in the source's Fig. 2; mean δ¹³C −26.32 ± 0.81‰, δ¹⁵N 7.15 ± 1.34‰, n = 3). Measured as a single species. It forms its own trophospecies in the paper's cluster analysis (Fig. 1) and acts as a living bridge between riverine pelagic production and bottom-feeding fishes: four fish species eat it — yellow catfish, boga de la laguna, boga and armored catfish. In the source's 11-group weighted web (Fig. 2) it supplied 53% of both the yellow-catfish and generalist-fish diets. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Limnoperna_fortunei"
+      },
+      "layout": {
+        "x": 88,
+        "y": 24
+      }
+    },
+    {
+      "id": "prochilodus-lineatus",
+      "displayName": "Sábalo (Prochilodus lineatus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The streaked prochilod or sábalo — an abundant migratory detritivore that strains sediment organic matter and epiphyton through its gill rakers. Measured as a single species (mean δ¹³C −28.20 ± 2.00‰, δ¹⁵N 8.80 ± 0.80‰, n = 13; Table 2). The source highlights it as the most abundant fish in the Middle Paraná and the main conduit carrying benthic detritus up to large catfish and predatory fishes. It has four documented predators here: surubí, manduvá, golden dorado and tararira. In the source's 11-group model (Fig. 2), detritivorous fishes as a whole supplied 52% of large-catfish diet and 42% of predatory-fish diet. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Prochilodus_lineatus"
+      },
+      "layout": {
+        "x": 50,
+        "y": 20
+      }
+    },
+    {
+      "id": "cyphocharax-platanus",
+      "displayName": "Curimbatá (Cyphocharax platanus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small toothless detritivorous characin (printed 'Ciphocharax platanus' in the source's Table 1) feeding specifically on benthic organic matter (mean δ¹³C −28.54 ± 2.67‰, δ¹⁵N 8.56 ± 1.27‰, n = 5; Table 2). Measured as a single species and grouped with sábalo and pirapita into the source's 'detritivorous fishes' trophospecies. It is eaten by surubí, manduvá, golden dorado and tararira. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cyphocharax",
+        "iNaturalist": "https://www.inaturalist.org/taxa/612296-Cyphocharax-platanus"
+      },
+      "layout": {
+        "x": 62,
+        "y": 20
+      }
+    },
+    {
+      "id": "brycon-orbignyanus",
+      "displayName": "Pirapita (Brycon orbignyanus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A large herbivorous-detritivorous characin of the Paraná basin (printed 'Brycon orbygnanus' in Table 1 and 'Brycon orbignanus' in Table 2). Measured as a single species (mean δ¹³C −25.45 ± 0.33‰, δ¹⁵N 8.54 ± 0.79‰, n = 3). Table 1 listed only living macrophytes as its food, but the paper's stepwise isotope selection excluded macrophytes; its basal links here follow the source's own selected model (Fig. 2), where pirapita is pooled into 'detritivorous fishes' supported by benthic organic matter (0.47) and epiphyton (0.53), and its δ¹³C (−25.45‰) matches sediment organic matter (−25.78‰) far better than C3 (−28.95‰) or C4 (−11.92‰) plants. Eaten by surubí and golden dorado. Trophic level 2.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Brycon",
+        "iNaturalist": "https://www.inaturalist.org/taxa/147477-Brycon-orbignyanus"
+      },
+      "layout": {
+        "x": 74,
+        "y": 20
+      }
+    },
+    {
+      "id": "pomacea-canaliculata",
+      "displayName": "Apple snail (Pomacea canaliculata)",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "The channeled apple snail — a large amphibious snail scraping algae and detritus and also consuming small invertebrates (mean δ¹³C −26.58 ± 1.31‰, δ¹⁵N 6.50 ± 0.71‰, n = 8; Table 2). Measured as a single species and forming its own trophospecies in Fig. 1. Table 1 listed benthic organic matter, filamentous algae, macrophytes, bryozoans, naidid worms and midge larvae; macrophytes were excluded by the source's model selection, filamentous algae correspond to the epiphytic algal resource in the selected model (Fig. 2: 59% benthic organic matter, 41% epiphyton), and bryozoans were outside the five basal resources modeled. Its documented predator in the web is the leech (Hirudinea). Trophic level 2.50 (prey-averaged across its four modeled prey).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pomacea_canaliculata"
+      },
+      "layout": {
+        "x": 30,
+        "y": 28
+      }
+    },
+    {
+      "id": "pterodoras-granulosus",
+      "displayName": "Armado chancho (Pterodoras granulosus)",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A heavily armored doradid catfish (known locally as armado chancho) that grazes attached algae and crushes mollusks (mean δ¹³C −25.32‰, δ¹⁵N 9.50‰, n = 1; Table 2). Measured as a single species. Table 1 listed epiphyton, macrophytes and golden mussel; macrophytes were excluded by the source's model selection, leaving epiphyton and the invasive golden mussel. The authors grouped it with boga and boga de la laguna as 'generalist fishes', which obtained 53% of their diet from golden mussel and 47% from collectors in Fig. 2. No predator of this armored catfish was documented in Table 1. Trophic level 2.50 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pterodoras_granulosus"
+      },
+      "layout": {
+        "x": 72,
+        "y": 28
+      }
+    },
+    {
+      "id": "macrobrachium-borellii",
+      "displayName": "River prawn (Macrobrachium borellii)",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "A native freshwater prawn with enlarged claws, feeding on attached algae and small bottom invertebrates (mean δ¹³C −25.32 ± 1.80‰, δ¹⁵N 11.97 ± 0.19‰, n = 6; Table 2). Measured as a single species. Table 1 listed epiphyton, macrophytes, naidid worms and midge larvae; macrophytes were excluded by the source's model selection. Grouped by the authors into 'predatory invertebrates' with glass shrimp and dragonfly nymphs (which drew 47% of their diet from collectors and 53% from river crabs in Fig. 2), it is eaten by dragonfly nymphs, yellow catfish, golden dorado and tararira. Trophic level 2.67 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Macrobrachium",
+        "iNaturalist": "https://www.inaturalist.org/taxa/434966-Macrobrachium-borellii"
+      },
+      "layout": {
+        "x": 20,
+        "y": 46
+      }
+    },
+    {
+      "id": "palaemonetes-argentinus",
+      "displayName": "Glass shrimp (Palaemonetes argentinus)",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small transparent palaemonid shrimp (now often placed in Palaemon as P. argentinus) grazing on epiphyton and picking naidid worms and midge larvae from vegetation and sediment (mean δ¹³C −25.93 ± 2.23‰, δ¹⁵N 11.06 ± 0.74‰, n = 3; Table 2). Measured as a single species; living macrophytes listed in Table 1 were excluded by the source's model selection. Belongs to the 'predatory invertebrates' trophospecies and is eaten by dragonfly nymphs and yellow catfish. Trophic level 2.67 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Palaemon_(crustacean)",
+        "iNaturalist": "https://www.inaturalist.org/taxa/1072081-Palaemon-argentinus"
+      },
+      "layout": {
+        "x": 33,
+        "y": 46
+      }
+    },
+    {
+      "id": "trichodactylus-borellianus",
+      "displayName": "River crab (Trichodactylus borellianus)",
+      "kind": "species",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small South American freshwater crab (now frequently classified as Mikrotrichodactylus borellianus) that both grazes epiphyton and actively preys on bottom invertebrates (mean δ¹³C −25.64 ± 1.78‰, δ¹⁵N 10.32 ± 0.78‰, n = 6; Table 2). Measured as a single species and forming its own trophospecies in Fig. 1. Living macrophytes listed in Table 1 were excluded by the source's model selection, leaving epiphyton, naidid worms, midge larvae and scuds. It supplies 53% of the predatory-invertebrate diet in Fig. 2 and is eaten by dragonfly nymphs and yellow catfish. Trophic level 2.75 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Trichodactylidae",
+        "iNaturalist": "https://www.inaturalist.org/taxa/1641323-Mikrotrichodactylus-borellianus"
+      },
+      "layout": {
+        "x": 45,
+        "y": 44
+      }
+    },
+    {
+      "id": "leporinus-obtusidens",
+      "displayName": "Boga de la laguna (Leporinus obtusidens)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A deep-bodied headstander (now often placed in Arhinolemur as A. obtusidens) known in Argentina as boga de la laguna (mean δ¹³C −25.30‰, δ¹⁵N 8.40‰, n = 1; Table 2). Measured as a single species. Table 1 listed macrophytes and golden mussel; after macrophytes were excluded by the source's model selection, the invasive golden mussel is its sole documented food here — matching its well-known molluscivory on mussel-encrusted rocks in the Paraná and Río de la Plata. Eaten by golden dorado and tararira. Trophic level 3.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arhinolemur_obtusidens"
+      },
+      "layout": {
+        "x": 82,
+        "y": 44
+      }
+    },
+    {
+      "id": "schizodon-borellii",
+      "displayName": "Boga (Schizodon borellii)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "An anostomid headstander known locally as boga, with strong jaws for scraping and crushing hard prey (mean δ¹³C −25.50‰, δ¹⁵N 9.10‰, n = 1; Table 2). Measured as a single species. Table 1 listed macrophytes and golden mussel; macrophytes were excluded by the source's stepwise isotope selection, leaving the invasive golden mussel as its documented prey in the model. Grouped with boga de la laguna and armored catfish as 'generalist fishes', and eaten by golden dorado. Trophic level 3.00 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Schizodon_borellii"
+      },
+      "layout": {
+        "x": 93,
+        "y": 44
+      }
+    },
+    {
+      "id": "hirudinea",
+      "displayName": "Leeches (Hirudinea)",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory and parasitic segmented worms of the littoral zone, feeding on small worms, midge larvae and snails (mean δ¹³C −26.13 ± 1.62‰, δ¹⁵N 9.70 ± 0.74‰, n = 4; Table 2). Functional group pooled at class level (Hirudinea), because the source synthesized leech diets from regional literature without separating species. Forming its own trophospecies in Fig. 1, it eats naidid worms, midge larvae and apple snails (50% collectors and 50% apple snail in Fig. 2) and is eaten by yellow catfish (Pimelodus maculatus). Trophic level 3.17 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Leech"
+      },
+      "layout": {
+        "x": 12,
+        "y": 54
+      }
+    },
+    {
+      "id": "libellulidae-nymphs",
+      "displayName": "Dragonfly nymphs (Libellulidae)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Aquatic dragonfly nymphs — sit-and-wait insect predators armed with an extendable hinged jaw (labium) — hunting among submerged vegetation (mean δ¹³C −27.49 ± 3.78‰, δ¹⁵N 10.39 ± 0.85‰, n = 6; Table 2). Life-stage group pooled from libellulid nymphs (Odonata: Libellulidae), because the source measured nymphs as a single family-level group and did not include adults in the aquatic web. Table 1 lists 'Oligochaeta, Chironominae, crustaceans'; the crustacean links are drawn to the four crustaceans analyzed in the study (scud, river crab, river prawn and glass shrimp). Grouped by the authors into 'predatory invertebrates', they are eaten by golden dorado. Trophic level 3.35 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Libellulidae"
+      },
+      "layout": {
+        "x": 31,
+        "y": 58
+      }
+    },
+    {
+      "id": "pimelodus-maculatus",
+      "displayName": "Bagre amarillo (Pimelodus maculatus)",
+      "kind": "species",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "The yellow catfish or bagre amarillo — an opportunistic bottom-feeding catfish with an exceptionally broad menu of eight documented prey groups: naidid worms, midge larvae, scuds, river prawns, glass shrimp, river crabs, leeches and golden mussels (mean δ¹³C −26.20 ± 1.85‰, δ¹⁵N 10.78 ± 0.99‰, n = 3; Table 2). Measured as a single species and forming its own trophospecies in Fig. 1 (diet there: 22% collectors, 25% river crab, 53% golden mussel). It is a pivotal mid-level predator, eaten by surubí, manduvá, golden dorado and tararira. Trophic level 3.41 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pimelodus_maculatus"
+      },
+      "layout": {
+        "x": 58,
+        "y": 56
+      }
+    },
+    {
+      "id": "ageneiosus-brevifilis",
+      "displayName": "Manduvá (Ageneiosus brevifilis)",
+      "kind": "species",
+      "trophicLevel": 3.47,
+      "functionalRole": "top-consumer",
+      "description": "The sailfin catfish or manduvá — a predatory driftwood catfish with a large mouth, feeding on sábalo, curimbatá and yellow catfish (mean δ¹³C −26.38 ± 0.08‰, δ¹⁵N 10.63 ± 0.66‰, n = 3; Table 2). Measured as a single species and grouped with surubí into the 'Large Siluriformes' trophospecies at the top of the web (Fig. 2 pooled diet: 52% detritivorous fishes, 23% yellow catfish, 25% predatory fishes). No predator of manduvá was documented in Table 1. Trophic level 3.47 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ageneiosus"
+      },
+      "layout": {
+        "x": 26,
+        "y": 80
+      }
+    },
+    {
+      "id": "pseudoplatystoma-reticulatum",
+      "displayName": "Surubí (Pseudoplatystoma reticulatum)",
+      "kind": "species",
+      "trophicLevel": 3.85,
+      "functionalRole": "top-consumer",
+      "description": "The reticulated shovelnose catfish or surubí — an iconic large migratory catfish of the Paraná basin, feeding on sábalo, curimbatá, yellow catfish and even golden dorado (mean δ¹³C −28.40 ± 0.23‰, δ¹⁵N 11.00 ± 0.27‰, n = 2; Table 2). Measured as a single species and grouped with manduvá as 'Large Siluriformes'. The source found that large catfish depend more strongly on low-trophic-level detritivorous fishes (especially sábalo) than on other catfish or predatory fishes, which helps keep this food chain short — and is why surubí's prey-averaged trophic level (3.85) sits slightly below that of its dorado prey (3.99). No predator of surubí was documented in Table 1. Trophic level 3.85 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pseudoplatystoma_reticulatum"
+      },
+      "layout": {
+        "x": 46,
+        "y": 88
+      }
+    },
+    {
+      "id": "hoplias-malabaricus",
+      "displayName": "Tararira (Hoplias malabaricus)",
+      "kind": "species",
+      "trophicLevel": 4.01,
+      "functionalRole": "top-consumer",
+      "description": "The wolf fish or tararira — an ambush predator lurking in flooded vegetation, eating river prawns, sábalo, boga de la laguna, yellow catfish and golden dorado (mean δ¹³C −27.11 ± 0.92‰, δ¹⁵N 11.35 ± 0.35‰, n = 2; Table 2). Measured as a single species. Table 1 documents mutual predation between tararira and golden dorado (each eats the other); in the paper's 11-group aggregation both were merged into 'predatory fishes' (Fig. 2 pooled diet: 42% detritivorous fishes, 28% yellow catfish, 30% collectors). This two-way link creates one of the web's two trophic-level inversions (4.01 eating 3.99). Eaten by golden dorado. Trophic level 4.01 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hoplias_malabaricus"
+      },
+      "layout": {
+        "x": 68,
+        "y": 92
+      }
+    },
+    {
+      "id": "salminus-brasiliensis",
+      "displayName": "Golden dorado (Salminus brasiliensis)",
+      "kind": "species",
+      "trophicLevel": 3.99,
+      "functionalRole": "top-consumer",
+      "description": "The golden dorado — a powerful, fast-swimming migratory characin (studied in several cited diet papers under its synonym Salminus maxillosus) with eight documented prey: river prawns, dragonfly nymphs, sábalo, curimbatá, manduvá, tararira, yellow catfish and boga de la laguna (mean δ¹³C −26.94 ± 0.92‰, δ¹⁵N 10.26 ± 0.07‰, n = 3; Table 2). Measured as a single species and grouped with tararira into 'predatory fishes' in Fig. 1–2. Despite its apex reputation, it feeds heavily on detritus-eating fish such as sábalo and curimbatá, and is itself eaten by surubí and tararira (those two links are the web's only trophic-level inversions, 3.99 → 3.85 and 3.99 → 4.01). Trophic level 3.99 (prey-averaged).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Salminus_brasiliensis"
+      },
+      "layout": {
+        "x": 86,
+        "y": 86
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cyphocharax-platanus",
+      "predator": "ageneiosus-brevifilis",
+      "qualitative": true
+    },
+    {
+      "prey": "pimelodus-maculatus",
+      "predator": "ageneiosus-brevifilis",
+      "qualitative": true
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "ageneiosus-brevifilis",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "brycon-orbignyanus",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "brycon-orbignyanus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "chironominae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "chironominae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "cyphocharax-platanus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "hirudinea",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "hirudinea",
+      "qualitative": true
+    },
+    {
+      "prey": "pomacea-canaliculata",
+      "predator": "hirudinea",
+      "qualitative": true
+    },
+    {
+      "prey": "leporinus-obtusidens",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium-borellii",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "pimelodus-maculatus",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "salminus-brasiliensis",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "hyalella-curvispina",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "hyalella-curvispina",
+      "qualitative": true
+    },
+    {
+      "prey": "limnoperna-fortunei",
+      "predator": "leporinus-obtusidens",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "hyalella-curvispina",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium-borellii",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "palaemonetes-argentinus",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "trichodactylus-borellianus",
+      "predator": "libellulidae-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "seston",
+      "predator": "limnoperna-fortunei",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "macrobrachium-borellii",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "macrobrachium-borellii",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "macrobrachium-borellii",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "naididae",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "naididae",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "palaemonetes-argentinus",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "palaemonetes-argentinus",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "palaemonetes-argentinus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "hirudinea",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "hyalella-curvispina",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "limnoperna-fortunei",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium-borellii",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "palaemonetes-argentinus",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "trichodactylus-borellianus",
+      "predator": "pimelodus-maculatus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "pomacea-canaliculata",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "pomacea-canaliculata",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "pomacea-canaliculata",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "pomacea-canaliculata",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-organic-matter",
+      "predator": "prochilodus-lineatus",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "prochilodus-lineatus",
+      "qualitative": true
+    },
+    {
+      "prey": "cyphocharax-platanus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "qualitative": true
+    },
+    {
+      "prey": "pimelodus-maculatus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "qualitative": true
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "qualitative": true
+    },
+    {
+      "prey": "salminus-brasiliensis",
+      "predator": "pseudoplatystoma-reticulatum",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "pterodoras-granulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "limnoperna-fortunei",
+      "predator": "pterodoras-granulosus",
+      "qualitative": true
+    },
+    {
+      "prey": "ageneiosus-brevifilis",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "cyphocharax-platanus",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "hoplias-malabaricus",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "leporinus-obtusidens",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "libellulidae-nymphs",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium-borellii",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "pimelodus-maculatus",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "salminus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "limnoperna-fortunei",
+      "predator": "schizodon-borellii",
+      "qualitative": true
+    },
+    {
+      "prey": "chironominae-larvae",
+      "predator": "trichodactylus-borellianus",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "trichodactylus-borellianus",
+      "qualitative": true
+    },
+    {
+      "prey": "hyalella-curvispina",
+      "predator": "trichodactylus-borellianus",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae",
+      "predator": "trichodactylus-borellianus",
+      "qualitative": true
+    }
+  ]
+}

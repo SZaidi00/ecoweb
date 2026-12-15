@@ -385,6 +385,11 @@ const webSources = [
     href: 'https://doi.org/10.1111/1365-2656.13998',
     note: 'Cagnolo, Bernaschini, Salvo & Valladares 2023, Journal of Animal Ecology 92(10):2067-2077; single interior transect web (97 linked species) from the CC0 Dryad deposit 10.5061/dryad.1g1jwsv2n keyed to Table S1 of the paper\'s Supporting Information, pooled to 19 plant life-form, miner-family and parasitoid-family guilds; all 37 edges qualitative.',
   },
+  {
+    name: 'Middle Paraná Floodplain',
+    href: 'https://ri.conicet.gov.ar/server/api/core/bitstreams/b3fcfe62-1d44-46c0-81b4-71e36da6da3d/content',
+    note: 'Saigo, Zilli, Marchese & Demonte 2015, Ecological Research 30:843-852 (open CONICET PDF; basal-resource isotopes from Marchese et al. 2014, Limnologica 46:22-30); 21 consumer taxa from Table 1 plus the 3 DIC-selected basal resources (benthic organic matter, seston, epiphyton; macrophytes excluded by the source), 67 qualitative edges (per-species IsoWeb weights unpublished; Fig. 2\'s 11-group weights not split).',
+  },
 ]
 
 function ArrowUpRightIcon() {
