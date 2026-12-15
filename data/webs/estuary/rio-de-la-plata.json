@@ -1,0 +1,1408 @@
+{
+  "meta": {
+    "id": "rio-de-la-plata",
+    "name": "Río de la Plata",
+    "location": "Outer and middle Río de la Plata estuary and adjacent Atlantic shelf (Argentina–Uruguay, to the 50 m isobath)",
+    "biome": "estuary",
+    "lat": -36.8,
+    "lng": -55.8,
+    "provenance": "empirical",
+    "tagline": "Sea lions, dolphins and seabirds scavenging fishery discards where two nations' fleets meet",
+    "citations": [
+      "Damiano, G. & Lercari, D. (2022). Using trophic modeling: evaluating fisheries discard effect on the Río de la Plata Estuary and coastal shelf. Latin American Journal of Aquatic Research 50(3): 397–416. https://doi.org/10.3856/vol50-issue3-fulltext-2803 (open access: https://www.scielo.cl/pdf/lajar/v50n3/0718-560X-lajar-50-03-0397.pdf — Supplementary Tables 1A–2A printed in-article on journal pp. 414–416: 38 functional groups, balanced 2000–2006 Ecopath model with dedicated fishery-discard detritus compartment, and full diet composition matrix).",
+      "Lercari, D., Horta, S., Martínez, G., Calliari, D. & Bergamino, L. (2015). A food web analysis of the Río de la Plata estuary and adjacent shelf ecosystem: trophic structure, biomass flows, and the role of fisheries. Hydrobiologia 742: 39–58. https://doi.org/10.1007/s10750-014-1964-8 (the base Ecopath model underlying Damiano & Lercari 2022; input data sources in Lercari, Vögler & Velasco 2014, Fisheries Centre Research Reports 22)."
+    ],
+    "sourceUrl": "https://doi.org/10.3856/vol50-issue3-fulltext-2803",
+    "licenseNote": "Source and license: balanced 2000–2006 Ecopath model of the outer/middle Río de la Plata estuary and adjacent shelf (70,500 km², to the 50 m isobath) from Damiano & Lercari (2022, Lat. Am. J. Aquat. Res. 50(3):397–416, open-access SciELO/LAJAR PDF; representative map pin placed at 36.8°S 55.8°W inside the shaded study area of Fig. 1). The 2022 discard variant is used on its own (never mixed with the 2015 base matrix). Primary inputs (B, P/B, Q/B, P/Q, EE, printed trophic levels) = Table 1A (journal p. 414); diet composition matrix = Table 2A (journal pp. 415–416), printed as landscape page art and transcribed at 300 dpi from native-resolution row/column strips (Table 2A prints 37 prey rows — omitting Other freshwater fishes — 35 consumer columns plus Import and Sum rows). Matrix verification: every consumer column was checked against both the printed Sum row and the Ecopath trophic-level recursion against Table 1A. 24 of 35 columns reconcile to 1.000 ± 0.0011 (13 to ±0.0005); 11 columns carry small source printing residuals kept verbatim (Other marine fishes 0.9692 incl. 0.11489 Import; Franciscana 0.9890 incl. 0.07485 Import; C. guatucupa youth 0.9911 incl. 0.19571 Import; Mytilidae 0.9950; adult M. furnieri 0.9900; Mustelus 1.0028 incl. 0.11000 Import; Urophycis 1.0051; pelagic fishes 1.0097 incl. 0.10271 Import; seabirds 1.0091 incl. 0.19000 Import; C. guatucupa adult 1.0108 incl. 0.39677 Import; Prionotus 1.0125 incl. 0.16383 Import). All other consumer columns reconcile to ~1.000 including their printed Import rows. Imported diet (prey outside the model's explicit compartments) is omitted as a non-edge per atlas convention, so listed in-web weights sum to less than 1 for consumers with Import or omitted within-pool links; the app's cascade engine normalizes each consumer's documented in-web shares. Aggregation (38 source compartments → 25 nodes; every compartment used once, no invented splits): (1) Other freshwater fishes (B = 0.004 t/km², TL 2.3) was omitted because Table 2A gives it neither a prey row nor a consumer column (zero matrix links; keeping it would create an isolated node); (2) Mustelus schmitti + Squatina guggenheim + Rays → Coastal sharks & rays (3→1, coastal benthic elasmobranchs; keeps tope shark separate); (3) Genidens + Porichthys + Sciaenidae + Prionotus + Hard bottom fishes → Sea catfishes, drums & bottom fishes (4→1 demersal fish guilds); (4) Rapana venosa + Large Gastropoda → Whelks (2→1 predatory gastropods; within-pool whelk predation omitted); (5) Bivalvia estuarina + Mytilidae + Large bivalves → Estuarine bivalves & mussels (3→1 filter-feeding bivalves; Asian clam kept separate as an invasive flagship); (6) Polychaeta + Heleobia + Rock bottom benthic invertebrates + Other benthic invertebrates → Polychaetes & other benthos (4→1 TL ~2.0–2.2 detritus/phytoplankton-feeding macrobenthos); (7) Zooplankton H-O + Zooplankton C-O → Zooplankton (2→1; within-pool C-O grazing on H-O omitted as a self-loop). All four croaker/weakfish life stages (adult and juvenile Micropogonias furnieri and Cynoscion guatucupa), both dolphins, sea lion, seabirds, tope shark, Brazilian codling, squids, Other marine fishes (hake/conger/kingklip), pelagic fishes, flatfishes, Asian clam, phytoplankton, detritus and discards map 1:1 to source compartments. Edge weights: for pooled prey nodes, source diet fractions of all prey in the pool are summed; for pooled predator nodes, component diets are averaged weighted by each compartment's total consumption Q = B × (Q/B) from Table 1A, then rounded to 3 decimals. Ten sub-0.0005 pooled trace links (<0.05% of predator diet) were omitted: hake→sea lion (0.00010), codling→coastal sharks/rays (0.00027), zooplankton→coastal sharks/rays (0.00022), discards→coastal sharks/rays (0.00043, from Mustelus schmitti's 0.00400 discard share; Table 3 consumption 0.0124 t/km²/yr and electivity 0.32 are stated on the node), codling→demersal bottom fishes (0.00009), bivalves→demersal bottom fishes (0.00014), coastal sharks/rays→C. guatucupa juvenile (0.00037), squids→C. guatucupa juvenile (0.00044), codling→pelagic fishes (0.00035), C. guatucupa juvenile→pelagic fishes (0.00040). Within-pool cannibalism and intra-guild predation are omitted as self-loops per atlas convention (largest: H-O zooplankton→C-O zooplankton 0.3009 Q-weighted within zooplankton, Sciaenidae→Prionotus/Genidens within demersal bottom fishes, C-O cannibalism 0.1003, flatfish cannibalism 0.0944, hard-bottom cannibalism 0.0762, squid cannibalism 0.0631, shrimp cannibalism 0.0499). All 159 retained edges carry source-documented diet weights (0% qualitative). Trophic levels are the published Table 1A values for 1:1 nodes and Q-weighted averages for pooled nodes (rounded to 2 decimals). Trophic-level inversions flagged by the validator are confirmed intentional source/pooling effects (e.g. seabirds at TL 3.50 scavenging TL 3.60 Brazilian codling; TL 2.63 coastal sharks & rays eating TL 2.8–3.6 fishes/squids via the ray component; TL 2.00 bivalves/shrimps eating TL 2.02 pooled zooplankton or TL 2.002 pooled benthos). SOURCE CAVEAT: adult striped weakfish (Cynoscion guatucupa adult) has a printed Table 2A diet dominated by detritus (25.8%), zooplankton (17.1%) and 39.7% Import — unusually low for an adult piscivore — kept verbatim rather than reconstructed. Fisheries fleets (UA, UI, AA, AI) are mortality sources in Table 1 of the article, not living web nodes, and are excluded. metrics.biomass is standing stock in t/km² wet weight from Table 1A (summed across pooled compartments). Layout: deterministic 4-band trophic layout (basal producers/detritus/discards y=5, primary consumers y=28, mid-level consumers y=45–62, upper/apex predators y=78–95) with the pelagic pathway on the left and the benthic pathway on the right.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-14"
+  },
+  "nodes": [
+    {
+      "id": "bottlenose-dolphin",
+      "displayName": "Bottlenose dolphin",
+      "kind": "species",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Common bottlenose dolphin (Tursiops truncatus), the largest apex predator in the Río de la Plata model at trophic level 3.9. Single-species compartment matching the source model (Table 1A). Feeds mainly on adult (65.9%) and juvenile (20.4%) whitemouth croakers and striped weakfish (6.6% adult, 0.2% juvenile), with small shares of Brazilian codling, sea catfishes, pelagic fishes and sciaenids (diet matrix Table 2A). Reported biomass (metrics.biomass) is 0.011 t/km² (wet weight, Table 1A).",
+      "alsoKnownAs": [
+        "Common bottlenose dolphin",
+        "Tursiops truncatus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+      },
+      "layout": {
+        "x": 36,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.011
+      }
+    },
+    {
+      "id": "franciscana-dolphin",
+      "displayName": "Franciscana dolphin",
+      "kind": "species",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Franciscana (Pontoporia blainvillei), a small, shy river dolphin endemic to the SW Atlantic and one of the world's most threatened cetaceans because of artisanal gillnet bycatch. Single-species compartment (trophic level 3.9, Table 1A). Eats juvenile striped weakfish (23.9%), juvenile whitemouth croakers (22.9%), squids (18.2%), other sciaenids (8.6%), pelagic fishes (6.6%), shrimps (6.9%) and Brazilian codling (2.0%), plus 7.5% imported prey (Table 2A). Reported biomass (metrics.biomass) is 0.0142 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Franciscana",
+        "La Plata dolphin",
+        "Pontoporia blainvillei"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Franciscana"
+      },
+      "layout": {
+        "x": 18,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.0142
+      }
+    },
+    {
+      "id": "south-american-sea-lion",
+      "displayName": "South American sea lion",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "South American sea lion (Otaria flavescens), a familiar haul-out resident around Montevideo, Punta del Este and the Río de la Plata islands at trophic level 3.7. Single-species compartment (Table 1A). Preys on juvenile striped weakfish (26.9%), juvenile (21.9%) and adult (10.5%) whitemouth croakers, pelagic fishes (13.6%), adult striped weakfish (5.2%) and flatfishes (0.5%), and scavenges 5.1% fishery discards — one of the five discard consumers highlighted by Damiano & Lercari (2022, Table 3; electivity 0.94). Reported biomass (metrics.biomass) is 0.0186 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Otaria flavescens"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/South_American_sea_lion"
+      },
+      "layout": {
+        "x": 55,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.0186
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Gulls, cormorants, penguins, albatrosses and petrels foraging over the estuary and shelf. Functional group pooling all seabird species into one compartment because the source model did not split diets by species (Table 1A, trophic level 3.5). Eats juvenile whitemouth croakers (30.5%), juvenile striped weakfish (12.4%), pelagic fishes (8.4%), Brazilian codling (0.8%), squids (0.5%), shrimps and other benthos, plus 10.0% fishery discards (electivity 0.97, Table 3) and 5.3% detritus (Table 2A). Reported biomass (metrics.biomass) is 0.0097 t/km² (Table 1A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Seabird"
+      },
+      "layout": {
+        "x": 70,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.0097
+      }
+    },
+    {
+      "id": "tope-shark",
+      "displayName": "Tope shark",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Tope or school shark (Galeorhinus galeus), a migratory coastal shark at trophic level 3.7. Single-species compartment (Table 1A). Feeds heavily on adult striped weakfish (31.1%), sea catfishes and toadfishes (22.1%), juvenile striped weakfish (10.3%), other sciaenids (7.4%), squids (1.6%) and flatfishes (1.3%), with minor detritus (10.6%) and other benthos (3.8%) in the balanced diet (Table 2A). Reported biomass (metrics.biomass) is 0.0142 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "School shark",
+        "Galeorhinus galeus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/School_shark"
+      },
+      "layout": {
+        "x": 86,
+        "y": 95
+      },
+      "metrics": {
+        "biomass": 0.0142
+      }
+    },
+    {
+      "id": "coastal-sharks-and-rays",
+      "displayName": "Coastal sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 2.63,
+      "functionalRole": "intermediate-consumer",
+      "description": "Narrowmose smoothhound (Mustelus schmitti), angular angelshark (Squatina guggenheim) and rays. Functional group pooling three coastal benthic elasmobranch compartments (source trophic levels 3.0, 2.9 and 2.5; pooled trophic level 2.63 weighted by compartment consumption Q = B × Q/B) to stay within the 25-node ceiling while keeping tope shark separate. Together they eat other benthic invertebrates and polychaetes (~37%), shrimps (~17%), striped weakfish juveniles (~4.9%), squids, croakers and flatfishes (Table 2A). The smoothhound component also scavenges fishery discards (0.0124 t/km²/yr, electivity 0.32; 0.40% of smoothhound diet, Table 3 — pooled share 0.0004 omitted as a sub-0.0005 trace). Combined reported biomass (metrics.biomass) is 9.5673 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Mustelus schmitti",
+        "Squatina guggenheim",
+        "Narrownose smoothhound",
+        "Angular angelshark"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Narrownose_smooth-hound"
+      },
+      "layout": {
+        "x": 88,
+        "y": 60
+      },
+      "metrics": {
+        "biomass": 9.5673
+      }
+    },
+    {
+      "id": "brazilian-codling",
+      "displayName": "Brazilian codling",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Brazilian codling (Urophycis brasiliensis), a deep-bodied gadiform of the outer estuary and inner shelf at trophic level 3.6. Single-species compartment (Table 1A). Feeds mainly on juvenile striped weakfish (45.6%), adult striped weakfish (20.1%), shrimps (20.8%), other marine fishes (1.0%), flatfishes and sea catfishes (~2–5%), and scavenges 2.6% fishery discards (Table 3; consumption 0.0148 t/km²/yr, electivity 0.94). Reported biomass (metrics.biomass) is 0.1381 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Urophycis brasiliensis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Urophycis"
+      },
+      "layout": {
+        "x": 52,
+        "y": 78
+      },
+      "metrics": {
+        "biomass": 0.1381
+      }
+    },
+    {
+      "id": "squids",
+      "displayName": "Squids",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squids, dominated in the SW Atlantic by the Argentine shortfin squid (Illex argentinus). Functional group pooling squid species because the source model tracked squid biomass and diets together (Table 1A, trophic level 3.4). Feeds predominantly on pelagic fishes (68.3%), other benthic invertebrates (24.3%), cannibalism on squids (6.3%, omitted as a within-group self-loop) and polychaetes (1.1%) (Table 2A). Reported biomass (metrics.biomass) is 0.0653 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Argentine shortfin squid"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Illex"
+      },
+      "layout": {
+        "x": 26,
+        "y": 80
+      },
+      "metrics": {
+        "biomass": 0.0653
+      }
+    },
+    {
+      "id": "hake-and-other-marine-fishes",
+      "displayName": "Hake & other marine fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Argentine hake (Merluccius hubbsi), conger (Conger orbignyanus) and kingklip (Percophis brasiliensis). Functional group pooling these demersal marine fishes exactly as the source compartment 'Other marine fishes' defines them (p. 403; Table 1A, trophic level 3.0). Feeds on other benthic invertebrates and polychaetes (~24%), juvenile whitemouth croakers (12.3%), shrimps (15.2%), squids (2.3%) and estuarine bivalves (6.6%), with 11.5% imported prey (Table 2A). Reported biomass (metrics.biomass) is 0.2193 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Argentine hake",
+        "Merluccius hubbsi",
+        "Other marine fishes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Argentine_hake"
+      },
+      "layout": {
+        "x": 72,
+        "y": 62
+      },
+      "metrics": {
+        "biomass": 0.2193
+      }
+    },
+    {
+      "id": "demersal-bottom-fishes",
+      "displayName": "Sea catfishes, drums & bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea catfishes and toadfishes (Genidens + Porichthys), other sciaenids (Sciaenidae), sea robins (Prionotus) and hard-bottom fishes. Functional group pooling four demersal fish compartments from Table 1A (source trophic levels 3.2, 2.7, 3.0 and 2.8; pooled trophic level 2.80 weighted by Q = B × Q/B) to keep the web at 25 nodes without inventing species splits. Feeds on other benthic invertebrates and polychaetes (~40%), shrimps (~19%), other sciaenids and bottom fishes, detritus (~13%) and small shares of weakfish and croaker juveniles (Table 2A). Combined reported biomass (metrics.biomass) is 4.7627 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Genidens + Porichthys",
+        "Sciaenidae",
+        "Prionotus",
+        "Hard bottom fishes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Demersal_fish"
+      },
+      "layout": {
+        "x": 90,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 4.7627
+      }
+    },
+    {
+      "id": "flatfishes",
+      "displayName": "Flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flounders and soles (Pleuronectiformes) lying camouflaged on sandy and muddy bottoms. Functional group matching the source's single 'Flat fishes' compartment (Table 1A, trophic level 2.9). Feeds on other benthic invertebrates (33.4%), detritus (33.0%), pelagic fishes (11.5%), juvenile whitemouth croakers (10.0%) and squids (0.6%), and scavenges 1.1% fishery discards (Table 3 lists flounders as a major discard consumer: 0.0257 t/km²/yr, electivity 0.72). Reported biomass (metrics.biomass) is 0.7651 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Flat fishes",
+        "Flounders"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Flatfish"
+      },
+      "layout": {
+        "x": 82,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 0.7651
+      }
+    },
+    {
+      "id": "whitemouth-croaker-adult",
+      "displayName": "Whitemouth croaker (adult)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Adult whitemouth croaker (Micropogonias furnieri), the main target of both Argentine and Uruguayan fisheries in the study area. Life-stage functional group pooling all mature whitemouth croaker individuals because the source model measured adult and juvenile stanzas independently (Table 1A, trophic level 3.0). Feeds overwhelmingly on estuarine bivalves and mussels (79.1% of diet, chiefly Corbicula and other estuarine bivalves), with shrimps (5.6%), other benthos (7.0%) and polychaetes (2.7%) (Table 2A). The single most important prey of bottlenose dolphins (65.9% of dolphin diet). Reported biomass (metrics.biomass) is 6.0159 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Micropogonias furnieri"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Micropogonias"
+      },
+      "layout": {
+        "x": 42,
+        "y": 62
+      },
+      "metrics": {
+        "biomass": 6.0159
+      }
+    },
+    {
+      "id": "whitemouth-croaker-juvenile",
+      "displayName": "Whitemouth croaker (juvenile)",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Juvenile whitemouth croaker (Micropogonias furnieri), abundant on shallow muddy bottoms and a staple prey of franciscana dolphins, sea lions, seabirds, tope sharks and larger fishes. Life-stage functional group pooling all juvenile whitemouth croaker individuals per the source's two-stanza structure (Table 1A, trophic level 2.9). Eats shrimps (60.7%), polychaetes (9.0%), detritus (14.3%), zooplankton (4.5%) and sciaenids (1.2%) (Table 2A). Reported biomass (metrics.biomass) is 4.9077 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Micropogonias furnieri",
+        "Whitemouth croaker"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Micropogonias"
+      },
+      "layout": {
+        "x": 55,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 4.9077
+      }
+    },
+    {
+      "id": "striped-weakfish-adult",
+      "displayName": "Striped weakfish (adult)",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Adult striped weakfish (Cynoscion guatucupa), a commercially important predator at trophic level 2.8. Life-stage functional group pooling all mature striped weakfish individuals per the source's two-stanza model (Table 1A). In the printed diet matrix (Table 2A) its diet is dominated by zooplankton (17.1%), detritus (25.8%) and juvenile whitemouth croakers (8.0%) and striped weakfish (3.6%), with 39.7% external Import — a printed diet composition that sits unusually low for an adult piscivore and is preserved verbatim from Table 2A (see web data notes). Reported biomass (metrics.biomass) is 7.0798 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Cynoscion guatucupa",
+        "Striped weakfish"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cynoscion"
+      },
+      "layout": {
+        "x": 34,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 7.0798
+      }
+    },
+    {
+      "id": "striped-weakfish-juvenile",
+      "displayName": "Striped weakfish (juvenile)",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Juvenile striped weakfish (Cynoscion guatucupa), a major forage fish linking bottom invertebrates to dolphins, sea lions, seabirds, sharks and adult fishes. Life-stage functional group pooling all juvenile striped weakfish individuals because the source model measured juvenile and adult stanzas separately (Table 1A, trophic level 2.9). Eats shrimps (56.2%), detritus (9.4%), zooplankton (9.0%), juvenile whitemouth croakers (1.9%) and other fishes (Table 2A). Reported biomass (metrics.biomass) is 9.7492 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Cynoscion guatucupa",
+        "Striped weakfish"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cynoscion"
+      },
+      "layout": {
+        "x": 28,
+        "y": 62
+      },
+      "metrics": {
+        "biomass": 9.7492
+      }
+    },
+    {
+      "id": "pelagic-fishes",
+      "displayName": "Pelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling fishes of the open estuary and shelf waters (anchovies, sardines, menhaden and juveniles of larger species). Functional group matching the source's single Pelagic fishes compartment (Table 1A, trophic level 2.4). Feeds mainly on zooplankton (39.0%), detritus (26.5%) and phytoplankton (20.5%), with small shares of squids (0.9%), shrimps (1.4%) and cannibalism on pelagic fishes (0.9%, omitted as a self-loop) (Table 2A). The key forage base for squids (68.3% of squid diet), bottlenose and franciscana dolphins, sea lions and seabirds. Reported biomass (metrics.biomass) is 4.3807 t/km² (Table 1A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pelagic_fish"
+      },
+      "layout": {
+        "x": 12,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 4.3807
+      }
+    },
+    {
+      "id": "whelks",
+      "displayName": "Whelks (incl. invasive Rapana)",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Veined whelk (Rapana venosa) and native large gastropods. Functional group pooling the invasive Rapana venosa compartment (source trophic level 3.0, biomass 15.189 t/km²) with native Large Gastropoda (trophic level 2.7, biomass 2.81 t/km²) — two predatory whelk guilds that crush and eat bivalves; pooled trophic level 2.90 is consumption-weighted by Q = B × Q/B. Rapana alone eats estuarine bivalves and mussels (61.4%), large bivalves (16.7%), mussels/Mytilidae (11.1%) and the invasive Asian clam (10.8%), while native large gastropods eat large bivalves (56.0%), estuarine bivalves (10.5%) and detritus (28.5%) (Table 2A). Combined reported biomass (metrics.biomass) is 17.999 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Rapana venosa",
+        "Veined whelk",
+        "Large Gastropoda"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rapana_venosa"
+      },
+      "layout": {
+        "x": 66,
+        "y": 45
+      },
+      "metrics": {
+        "biomass": 17.999
+      }
+    },
+    {
+      "id": "asian-clam",
+      "displayName": "Asian clam",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Asian clam (Corbicula fluminea), a small invasive freshwater-brackish bivalve that arrived in the Río de la Plata basin in the 20th century and now forms dense beds filtering plankton from the water. Single-species compartment (Table 1A, trophic level 2.0). Filters phytoplankton (80%) and detritus (20%) (Table 2A). Eaten by invasive veined whelks (10.8% of Rapana diet), native large gastropods, other sciaenids and rays. Reported biomass (metrics.biomass) is 11.928 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Corbicula fluminea",
+        "Golden clam"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Corbicula_fluminea"
+      },
+      "layout": {
+        "x": 90,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 11.928
+      }
+    },
+    {
+      "id": "bivalves-and-mussels",
+      "displayName": "Estuarine bivalves & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Estuarine bivalves (Bivalvia estuarina), mussels (Mytilidae) and large bivalves. Functional group pooling three filter-feeding bivalve compartments (all trophic level 2.0 in Table 1A), while keeping the invasive Asian clam separate. Filter-feeds on phytoplankton (~81%), detritus (~18%) and a trace of zooplankton (1.8% from the mussel component) (Table 2A). This pool is the dominant prey of adult whitemouth croakers (79.1% of diet) and invasive veined whelks (61.4% estuarine bivalves). Combined reported biomass (metrics.biomass) is 63.305 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Bivalvia estuarina",
+        "Mytilidae",
+        "Large bivalves",
+        "Bivalves"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bivalvia"
+      },
+      "layout": {
+        "x": 76,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 63.305
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Penaeid and other estuarine-marine shrimps, the single most important invertebrate forage group in the web. Functional group matching the source's single Shrimps compartment (Table 1A, trophic level 2.0). Feeds on detritus (65.0%), phytoplankton (12.4%), zooplankton (2.3%), polychaetes (0.9%), cannibalism on shrimps (5.0%, omitted as a self-loop) and 14.0% imported food (Table 2A). Reported biomass (metrics.biomass) is 46.582 t/km² (Table 1A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shrimp"
+      },
+      "layout": {
+        "x": 58,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 46.582
+      }
+    },
+    {
+      "id": "polychaetes-and-benthos",
+      "displayName": "Polychaetes & other benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Polychaete worms (Polychaeta), mud snails (Heleobia), rock-bottom invertebrates (sponges, ascidians, cnidarians) and other benthic invertebrates. Functional group pooling four benthic invertebrate compartments (source trophic levels 2.0–2.2; pooled trophic level 2.00 weighted by Q = B × Q/B) that share detritus- and phytoplankton-based diets and the same bottom-feeding predators. Feeds on detritus (~53%), phytoplankton (~41%), zooplankton (~4.4%) and rock-bottom invertebrates/mussels (~4.4% combined, Table 2A). Together with shrimps, the main prey of demersal fishes, flatfishes, coastal sharks and rays, and squids. Combined reported biomass (metrics.biomass) is 20.0542 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Polychaeta",
+        "Heleobia",
+        "Rock bottom benthic invertebrates",
+        "Other benthic invertebrates",
+        "Polychaetes"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polychaete"
+      },
+      "layout": {
+        "x": 40,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 20.0542
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.02,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous/omnivorous zooplankton (Zooplankton H-O, copepods and cladocerans) and carnivorous/omnivorous zooplankton (Zooplankton C-O, such as chaetognaths, jellyfish and predatory copepods). Functional group pooling the source's two zooplankton compartments (trophic levels 2.0 and 2.5; pooled trophic level 2.02 weighted by Q = B × Q/B); within-pool grazing by C-O on H-O (30.1% of C-O diet) and C-O cannibalism (10.0%) are omitted as self-loops. Feeds on phytoplankton (~39%), detritus (~14%) and 30.3% external Import (Table 2A). Reported biomass (metrics.biomass) is 6.1586 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Zooplankton H-O",
+        "Zooplankton C-O"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      },
+      "layout": {
+        "x": 20,
+        "y": 28
+      },
+      "metrics": {
+        "biomass": 6.1586
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae — diatoms, dinoflagellates and flagellates — fueled by the Río de la Plata's enormous nutrient-rich freshwater discharge (the 'River of Silver' plume). Functional group matching the source model's single Phytoplankton compartment (Table 1A, trophic level 1). The primary producer at the base of both the pelagic chain (zooplankton → pelagic fishes → squids and dolphins) and the benthic filter-feeder chain (bivalves, clams and shrimps → croakers and whelks). Reported biomass (metrics.biomass) is 42.0 t/km² (Table 1A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "layout": {
+        "x": 24,
+        "y": 5
+      },
+      "metrics": {
+        "biomass": 42.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Decomposing organic matter, faecal pellets and suspended/benthic particulate organic matter recycled by bacteria and detritivores. Functional group matching the source model's main Detritus compartment (Table 1A, trophic level 1), kept separate from the fisheries Discard compartment so the discard subsidy can be traced on its own. Eaten directly by shrimps (65.0%), flatfishes (33.0%), pelagic fishes (26.5%), polychaetes and other benthos (~53%) and juvenile croakers and weakfish (Table 2A). Reported biomass (metrics.biomass) is 191.48 t/km² (Table 1A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 54,
+        "y": 5
+      },
+      "metrics": {
+        "biomass": 191.48
+      }
+    },
+    {
+      "id": "fishery-discards",
+      "displayName": "Fishery discards",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead or dying non-target fish and invertebrates thrown back overboard by Uruguayan and Argentine artisanal and industrial fleets (assumed 100% mortality in the model). Functional group matching the source's dedicated Discard detritus compartment (Table 1A, trophic level 1), added by Damiano & Lercari (2022) to the 2015 base model to test zero-discard policies. Consumed by five predator groups (Table 3): seabirds (10.0% of diet), South American sea lions (5.1%), Brazilian codling (2.6%), flatfishes (1.1%) and narrowmose smoothhounds (0.4% of smoothhound diet, 0.0124 t/km²/yr — pooled into Coastal sharks & rays at 0.0004 and omitted as a sub-0.0005 trace). Ecotrophic efficiency is 0.94, meaning 94% of discard production is eaten in the system. Reported biomass (metrics.biomass) is 0.1461 t/km² (Table 1A).",
+      "alsoKnownAs": [
+        "Discard",
+        "Discards",
+        "Bycatch discards"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Discards"
+      },
+      "layout": {
+        "x": 82,
+        "y": 5
+      },
+      "metrics": {
+        "biomass": 0.1461
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "asian-clam",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.039
+    },
+    {
+      "prey": "asian-clam",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.035
+    },
+    {
+      "prey": "asian-clam",
+      "predator": "whelks",
+      "weight": 0.072
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "brazilian-codling",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.113
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.066
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "polychaetes-and-benthos",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.001
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "whelks",
+      "weight": 0.817
+    },
+    {
+      "prey": "bivalves-and-mussels",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.791
+    },
+    {
+      "prey": "brazilian-codling",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.004
+    },
+    {
+      "prey": "brazilian-codling",
+      "predator": "franciscana-dolphin",
+      "weight": 0.02
+    },
+    {
+      "prey": "brazilian-codling",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "brazilian-codling",
+      "predator": "seabirds",
+      "weight": 0.008
+    },
+    {
+      "prey": "brazilian-codling",
+      "predator": "south-american-sea-lion",
+      "weight": 0.002
+    },
+    {
+      "prey": "coastal-sharks-and-rays",
+      "predator": "brazilian-codling",
+      "weight": 0.012
+    },
+    {
+      "prey": "coastal-sharks-and-rays",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "coastal-sharks-and-rays",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.022
+    },
+    {
+      "prey": "coastal-sharks-and-rays",
+      "predator": "south-american-sea-lion",
+      "weight": 0.064
+    },
+    {
+      "prey": "coastal-sharks-and-rays",
+      "predator": "tope-shark",
+      "weight": 0.038
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.006
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "brazilian-codling",
+      "weight": 0.024
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.022
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "franciscana-dolphin",
+      "weight": 0.086
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.105
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "seabirds",
+      "weight": 0.118
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "south-american-sea-lion",
+      "weight": 0.041
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.038
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.001
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "tope-shark",
+      "weight": 0.297
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.014
+    },
+    {
+      "prey": "demersal-bottom-fishes",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.013
+    },
+    {
+      "prey": "detritus",
+      "predator": "asian-clam",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves-and-mussels",
+      "weight": 0.22
+    },
+    {
+      "prey": "detritus",
+      "predator": "brazilian-codling",
+      "weight": 0.021
+    },
+    {
+      "prey": "detritus",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.421
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.291
+    },
+    {
+      "prey": "detritus",
+      "predator": "flatfishes",
+      "weight": 0.33
+    },
+    {
+      "prey": "detritus",
+      "predator": "pelagic-fishes",
+      "weight": 0.265
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes-and-benthos",
+      "weight": 0.621
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.053
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.65
+    },
+    {
+      "prey": "detritus",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.258
+    },
+    {
+      "prey": "detritus",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.094
+    },
+    {
+      "prey": "detritus",
+      "predator": "tope-shark",
+      "weight": 0.106
+    },
+    {
+      "prey": "detritus",
+      "predator": "whelks",
+      "weight": 0.095
+    },
+    {
+      "prey": "detritus",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.143
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "fishery-discards",
+      "predator": "brazilian-codling",
+      "weight": 0.026
+    },
+    {
+      "prey": "fishery-discards",
+      "predator": "flatfishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "fishery-discards",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "fishery-discards",
+      "predator": "south-american-sea-lion",
+      "weight": 0.051
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "brazilian-codling",
+      "weight": 0.005
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.005
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "seabirds",
+      "weight": 0.002
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "south-american-sea-lion",
+      "weight": 0.005
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "tope-shark",
+      "weight": 0.013
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.005
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "brazilian-codling",
+      "weight": 0.01
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.001
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "franciscana-dolphin",
+      "weight": 0.001
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "pelagic-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "seabirds",
+      "weight": 0.009
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.002
+    },
+    {
+      "prey": "hake-and-other-marine-fishes",
+      "predator": "tope-shark",
+      "weight": 0.005
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.061
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "brazilian-codling",
+      "weight": 0.015
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.015
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.013
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "flatfishes",
+      "weight": 0.115
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "franciscana-dolphin",
+      "weight": 0.066
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.036
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "seabirds",
+      "weight": 0.084
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "south-american-sea-lion",
+      "weight": 0.136
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "squids",
+      "weight": 0.683
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.009
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.001
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "tope-shark",
+      "weight": 0.051
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.006
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.009
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "asian-clam",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves-and-mussels",
+      "weight": 0.759
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pelagic-fishes",
+      "weight": 0.205
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "polychaetes-and-benthos",
+      "weight": 0.302
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps",
+      "weight": 0.124
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.009
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.58
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "brazilian-codling",
+      "weight": 0.025
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.18
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.313
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "flatfishes",
+      "weight": 0.343
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "franciscana-dolphin",
+      "weight": 0.002
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "pelagic-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "shrimps",
+      "weight": 0.011
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "squids",
+      "weight": 0.254
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.009
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.006
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "tope-shark",
+      "weight": 0.038
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "whelks",
+      "weight": 0.007
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.098
+    },
+    {
+      "prey": "polychaetes-and-benthos",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.094
+    },
+    {
+      "prey": "shrimps",
+      "predator": "brazilian-codling",
+      "weight": 0.208
+    },
+    {
+      "prey": "shrimps",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.084
+    },
+    {
+      "prey": "shrimps",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.096
+    },
+    {
+      "prey": "shrimps",
+      "predator": "franciscana-dolphin",
+      "weight": 0.069
+    },
+    {
+      "prey": "shrimps",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.152
+    },
+    {
+      "prey": "shrimps",
+      "predator": "pelagic-fishes",
+      "weight": 0.014
+    },
+    {
+      "prey": "shrimps",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "shrimps",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.562
+    },
+    {
+      "prey": "shrimps",
+      "predator": "tope-shark",
+      "weight": 0.007
+    },
+    {
+      "prey": "shrimps",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.056
+    },
+    {
+      "prey": "shrimps",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.607
+    },
+    {
+      "prey": "squids",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.002
+    },
+    {
+      "prey": "squids",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "squids",
+      "predator": "flatfishes",
+      "weight": 0.006
+    },
+    {
+      "prey": "squids",
+      "predator": "franciscana-dolphin",
+      "weight": 0.182
+    },
+    {
+      "prey": "squids",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.023
+    },
+    {
+      "prey": "squids",
+      "predator": "pelagic-fishes",
+      "weight": 0.009
+    },
+    {
+      "prey": "squids",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "squids",
+      "predator": "south-american-sea-lion",
+      "weight": 0.004
+    },
+    {
+      "prey": "squids",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.001
+    },
+    {
+      "prey": "squids",
+      "predator": "tope-shark",
+      "weight": 0.016
+    },
+    {
+      "prey": "striped-weakfish-adult",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.064
+    },
+    {
+      "prey": "striped-weakfish-adult",
+      "predator": "brazilian-codling",
+      "weight": 0.201
+    },
+    {
+      "prey": "striped-weakfish-adult",
+      "predator": "franciscana-dolphin",
+      "weight": 0.011
+    },
+    {
+      "prey": "striped-weakfish-adult",
+      "predator": "south-american-sea-lion",
+      "weight": 0.052
+    },
+    {
+      "prey": "striped-weakfish-adult",
+      "predator": "tope-shark",
+      "weight": 0.311
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.002
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "brazilian-codling",
+      "weight": 0.456
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.049
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "franciscana-dolphin",
+      "weight": 0.239
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.033
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "seabirds",
+      "weight": 0.124
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "south-american-sea-lion",
+      "weight": 0.269
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.036
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "tope-shark",
+      "weight": 0.103
+    },
+    {
+      "prey": "striped-weakfish-juvenile",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.02
+    },
+    {
+      "prey": "whelks",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.004
+    },
+    {
+      "prey": "whelks",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.035
+    },
+    {
+      "prey": "whelks",
+      "predator": "tope-shark",
+      "weight": 0.002
+    },
+    {
+      "prey": "whitemouth-croaker-adult",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.659
+    },
+    {
+      "prey": "whitemouth-croaker-adult",
+      "predator": "franciscana-dolphin",
+      "weight": 0.011
+    },
+    {
+      "prey": "whitemouth-croaker-adult",
+      "predator": "south-american-sea-lion",
+      "weight": 0.105
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.204
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "coastal-sharks-and-rays",
+      "weight": 0.015
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.012
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "flatfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "franciscana-dolphin",
+      "weight": 0.229
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.123
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "seabirds",
+      "weight": 0.305
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "south-american-sea-lion",
+      "weight": 0.219
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.08
+    },
+    {
+      "prey": "whitemouth-croaker-juvenile",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.019
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves-and-mussels",
+      "weight": 0.018
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-bottom-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hake-and-other-marine-fishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-fishes",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "polychaetes-and-benthos",
+      "weight": 0.044
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.026
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "striped-weakfish-adult",
+      "weight": 0.171
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "striped-weakfish-juvenile",
+      "weight": 0.09
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "whitemouth-croaker-adult",
+      "weight": 0.025
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "whitemouth-croaker-juvenile",
+      "weight": 0.045
+    }
+  ]
+}

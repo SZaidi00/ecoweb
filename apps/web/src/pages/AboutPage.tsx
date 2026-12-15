@@ -276,6 +276,11 @@ const webSources = [
     note: 'Wolff, Koch, Chavarría & Vargas 1998, Revista de Biología Tropical 46(S6):63-79 (open UCR archive); diet matrix Table 3 and groups Table 1, cross-checked against the machine-readable reprint in Wolff 2006 (54(S1):69-86, Table 1), 21 groups mapped one-to-one; five cannibalism self-loops omitted.',
   },
   {
+    name: 'Golfo Dulce',
+    href: 'https://revistas.ucr.ac.cr/index.php/rbt/article/view/29567',
+    note: 'Wolff, Hartmann & Koch 1996, Revista de Biología Tropical 44(S3):215-231 (open UCR archive); diet matrix Table 3 and input values Table 2, 21 groups (20 living + detritus) mapped one-to-one; transcription verified by column-sum and ecotrophic-efficiency flow reconciliation; six cannibalism self-loops and the two Import cells omitted.',
+  },
+  {
     name: 'Aiguillon Cove',
     href: 'https://doi.org/10.1016/j.ecss.2006.04.001',
     note: 'Degré et al. 2006, Estuarine, Coastal and Shelf Science 69(1-2):107-124 (open HAL manuscript); summer (15 Mar-14 Oct) coupled inverse-model solution, consumer diet percentages and flows Table 5, physical fluxes Table 4, 16 compartments at source resolution; two cannibalism self-loops and detritus internal loops omitted.',
@@ -349,6 +354,11 @@ const webSources = [
     name: 'Hainich Beech Forest Soil',
     href: 'https://doi.org/10.1111/oik.00865',
     note: 'Digel, Curtsdotter, Riede, Klarner & Brose 2014, Oikos 123(10):1157-1172; single-plot belowground web (HEW04, Hainich-Dün) from the CC BY 4.0 GATEWAy v1.0 archive (Brose 2018, doi:10.25829/idiv.283-3-756, via Netzschleuder gateway_foodwebs), 116 taxa and 1,196 binary feeding links pooled to 25 diet- and taxonomy-defined guilds; all edges qualitative.',
+  },
+  {
+    name: 'Río de la Plata',
+    href: 'https://doi.org/10.3856/vol50-issue3-fulltext-2803',
+    note: 'Damiano & Lercari 2022, Latin American Journal of Aquatic Research 50(3):397-416 (open SciELO PDF); balanced 2000-2006 Ecopath model with dedicated fishery-discard compartment, diet matrix Tables 1A-2A (pp. 414-416), 38 compartments pooled to 25 nodes after Lercari et al. 2015, Hydrobiologia 742:39-58.',
   },
 ]
 
