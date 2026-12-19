@@ -1,0 +1,527 @@
+{
+  "meta": {
+    "id": "nepenthes-albomarginata-web",
+    "name": "Nepenthes albomarginata Pitcher Web",
+    "location": "West Malaysia (Pahang; exact field site unstated in open records)",
+    "biome": "terrestrial-forest",
+    "lat": 2.9747,
+    "lng": 103.1227,
+    "provenance": "empirical",
+    "tagline": "Inside one Malaysian pitcher plant, drowned insects feed a three-level web of larvae, mites and a crab spider",
+    "citations": [
+      "Beaver, R.A. 1985. Geographical variation in food web structure in Nepenthes pitcher plants. Ecological Entomology 10(3): 241–248. https://doi.org/10.1111/j.1365-2311.1985.tb00720.x — primary source; 20-node West Malaysian Nepenthes albomarginata web via Mangal dataset 87 / network 1449 (https://mangal.io/api/v2/network/1449).",
+      "Luczkovich, J.J., Borgatti, S.P., Johnson, J.C. & Everett, M.G. 2003. Defining and measuring trophic role similarity in food webs using regular equivalence. Journal of Theoretical Biology 220(3): 303–321. https://doi.org/10.1006/jtbi.2003.3147 — open cross-check: Fig. 3 and Appendix A reproduce Beaver's N. albomarginata web in 19 compartments (combining bacteria and protozoa), via Stiling (2002).",
+      "Netzschleuder network repository, Mangal collection entry beaver_1985__1449 (N=20, E=44), https://networks.skewed.de/net/mangal — independent CSV mirror cross-check (retrieved October 2026 snapshot)."
+    ],
+    "sourceUrl": "https://doi.org/10.1111/j.1365-2311.1985.tb00720.x",
+    "licenseNote": "Empirical web built directly from Mangal network 1449 (beaver_1985__1449, dataset 87, reference 86), the machine-readable mirror of Beaver (1985)'s West Malaysian Nepenthes albomarginata pitcher-plant web, and cross-checked against the Netzschleuder CSV mirror (beaver_1985__1449) and the open Luczkovich et al. (2003) reproduction (Fig. 3 + Appendix A, fetched from UVM). Raw 20-node build (12 single-taxon species compartments + 8 functional-group pools; no curator aggregation or splitting). All 44 links are literature-derived presence/absence records (31 predation + 13 scavenger/decomposition; 0 duplicate pairs, 0 self-loops). The source quantifies no diet shares or flows, so every edge is qualitative: true (100%). Node keys follow Mangal original_name rather than Mangal's automatic taxonomy, which collapses 'live insects' and 'recently drowned insects' onto Insecta, merges the two Anoetidae morphospecies onto one family, drops the tentativeness of 'Megaselia sp. (?nepenthina)', and mis-maps node 23644 'Toxorhynchites klossi' to the crane fly Tipula klossi (corrected here to the predatory mosquito Toxorhynchites klossi per the original name and Luczkovich Appendix A #3). Three-way link reconciliation: collapsing bacteria (23639) and protozoa (23640) into Luczkovich's single compartment 16 reduces the 44 Mangal links to 35; 34 of the 35 match Luczkovich Fig. 3 one-for-one. The single extra Mangal link — Misumenops nepenthicola eating Lestodiplosis syringopais (giving the spider 9 prey rather than 8) — is NOT drawn in Luczkovich Fig. 3; it is retained per the Stage-2 verified spec's Mangal-1449 matrix and the spider's 9-prey count, and flagged here for human review. Source prints no trophic levels: levels are curator-assigned by feeding step — basal subsidies and microbial decomposers = 1.0 (atlas decomposer convention), detritus/microbe-feeding larvae and mites = 2.0, larval predators = 3.0, and the apex crab spider = 3.8 at the top of the longest four-node chain — producing zero trophic-level inversions. Sub-web honesty: per Luczkovich et al. (2003, p. 309), the basal 'producers' (live ants/insects and drowned insects) are really forest consumers importing energy into the pitcher; this is a plant-held microcosm sub-web of the rainforest food web, not a stand-alone primary-production system. Mangal flags all_interactions: false — these are documented feeding links, not a claimed-complete matrix. Beaver (1985) full text is closed at Wiley and neither the abstract nor Luczkovich et al. names the exact West Malaysian field site, so the pin uses Mangal's representative point (2.9747 N, 103.1227 E, in Pahang) without asserting an unverified site name. Reuse requires citing Beaver (1985).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "lestodiplosis-syringopais",
+      "displayName": "Lestodiplosis syringopais",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A predatory gall midge (Cecidomyiidae) whose larvae hunt other fly larvae inside the pitcher — eating Megaselia sp., Endonepenthia schuitemakeri and Dasyhelea nepenthicola. Single-species compartment as the source measured it (Luczkovich Appendix A prints 'syingopais' [sic]). The web's only intraguild predator that is itself prey: Mangal network 1449 records the crab spider Misumenops nepenthicola eating it, creating the pitcher's longest four-node chain (drowned insect → fly larva → Lestodiplosis → spider). Flagged: Luczkovich Figure 3 omits that spider link.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cecidomyiidae"
+      },
+      "layout": {
+        "x": 24,
+        "y": 66
+      }
+    },
+    {
+      "id": "megaselia-sp",
+      "displayName": "Megaselia sp. (?nepenthina)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A scuttle fly (Phoridae) whose larvae scavenge recently drowned insects in the pitcher; the source tentatively suggests the species name '?nepenthina', kept with its question mark because the identification was not confirmed (Mangal's automatic taxonomy drops the uncertainty and maps it to Megaselia nepenthina outright). Single-species compartment as the source measured it. Preyed on by the gall midge Lestodiplosis syringopais and the crab spider Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Megaselia"
+      },
+      "layout": {
+        "x": 14,
+        "y": 40
+      }
+    },
+    {
+      "id": "endonepenthia-schuitemakeri",
+      "displayName": "Endonepenthia schuitemakeri",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A pitcher-specialist scuttle fly (Phoridae) whose larvae feed on recently drowned insects. Single species compartment exactly as the source recorded it; its larval stage is what lives in the pitcher. A key link in the web's longest chain: preyed on by Lestodiplosis syringopais and the crab spider Misumenops nepenthicola, and the sole host of the encyrtid parasitoid wasp in this web — so removing it collapses the wasp in the next wave.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phoridae"
+      },
+      "layout": {
+        "x": 22,
+        "y": 37
+      }
+    },
+    {
+      "id": "tripteroides-tenax",
+      "displayName": "Tripteroides tenax",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A pitcher-breeding mosquito (Culicidae) whose aquatic larvae filter-feed on bacteria and protozoa and scavenge recently drowned insects. Single-species compartment as the source measured it; its original_name in Mangal is 'Tripteroides tenax'. Identical in its pitcher links to Tripteroides bambusa — one of the five structurally equivalent pairs Luczkovich et al. (2003) found. Eaten by the predatory mosquito larva Toxorhynchites klossi and the crab spider Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Tripteroides"
+      },
+      "layout": {
+        "x": 44,
+        "y": 37
+      }
+    },
+    {
+      "id": "tripteroides-bambusa",
+      "displayName": "Tripteroides bambusa",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A pitcher-breeding mosquito (Culicidae) whose larvae eat bacteria, protozoa and recently drowned insects. Single-species compartment; Mangal's original_name abbreviates it 'T. bambusa' (expanded here to Tripteroides bambusa, matching Luczkovich Appendix A #8). Shares its exact predator and prey set with Tripteroides tenax. Eaten by Toxorhynchites klossi and Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Tripteroides"
+      },
+      "layout": {
+        "x": 53,
+        "y": 40
+      }
+    },
+    {
+      "id": "dasyhelea-nepenthicola",
+      "displayName": "Dasyhelea nepenthicola",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A biting midge (Ceratopogonidae) specialised on Nepenthes pitchers; its larvae consume bacteria, protozoa and older organic debris — the only one of the seven aquatic fly larvae in this web that uses older debris rather than freshly drowned insects. Single-species compartment as the source measured it (Luczkovich et al. 2003 misspell it 'Dasychelea' in their text). Preyed on by Lestodiplosis syringopais and the crab spider Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ceratopogonidae"
+      },
+      "layout": {
+        "x": 32,
+        "y": 40
+      }
+    },
+    {
+      "id": "culex-curtipalpis",
+      "displayName": "Culex curtipalpis",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A mosquito (Culicidae) whose aquatic larvae graze on bacteria and protozoa in the pitcher fluid. Single-species compartment as the source recorded it; unlike Tripteroides, it does not take freshly drowned insects in this matrix. Shares its exact links with Culex lucaris (another of Luczkovich et al.'s structurally equivalent pairs). Eaten by both apex insect/spider predators: Toxorhynchites klossi and Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Culex"
+      },
+      "layout": {
+        "x": 62,
+        "y": 37
+      }
+    },
+    {
+      "id": "culex-lucaris",
+      "displayName": "Culex lucaris",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A mosquito (Culicidae) whose larvae graze on bacteria and protozoa in the pitcher. Single-species compartment; Mangal's original_name abbreviates it 'C. lucaris' (expanded here to Culex lucaris, matching Luczkovich Appendix A #13). Ecologically interchangeable in the matrix with Culex curtipalpis. Eaten by Toxorhynchites klossi and Misumenops nepenthicola.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Culex"
+      },
+      "layout": {
+        "x": 70,
+        "y": 40
+      }
+    },
+    {
+      "id": "live-insects",
+      "displayName": "Live visiting insects (ants)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The live insects — chiefly ants — that walk across the rim and walls of the Nepenthes albomarginata pitcher and are ambushed by its resident crab spider. Functional group pooling all live visiting insects as one compartment because Beaver (1985) recorded them as a single basal resource rather than separate prey species. As Luczkovich et al. (2003, p. 309) point out, these 'producers' are really forest consumers importing energy from outside the pitcher: this web is a sub-web of the larger rainforest food web. The crab spider's only non-pitcher prey in this matrix.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Formicidae"
+      },
+      "layout": {
+        "x": 12,
+        "y": 8
+      }
+    },
+    {
+      "id": "recently-drowned-insects",
+      "displayName": "Recently drowned insects",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Freshly drowned insects floating in the pitcher's digestive fluid — the pitcher plant's prey before decomposition sets in. Functional group pooling all recently drowned insect taxa as one compartment, exactly as Beaver (1985) measured them (Mangal's automatic taxonomy maps this and 'live insects' both to Insecta, which would wrongly merge two distinct source compartments). The energetic foundation of the pitcher web: eight consumers depend on it — bacteria, protozoa, four fly larvae (Megaselia, Endonepenthia, Tripteroides tenax, T. bambusa), the hoverfly Nepenthosyrphus and the flesh fly Pierretia urceola. Removing it triggers the web's largest bottom-up cascade.",
+      "layout": {
+        "x": 42,
+        "y": 6
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The pitcher's bacterial decomposers, breaking down recently drowned insects and older organic debris in the pitcher fluid. Functional group pooling all bacteria as one compartment, never resolved to species in the source. Kept separate from protozoa (23640) because Mangal network 1449 records them as distinct nodes (Luczkovich et al. 2003 combine the two into a single compartment 16). Placed at trophic level 1 with the detrital compartments (the decomposer convention used across this atlas), so the seven mosquito, midge and mite consumers that graze them sit at level 2.",
+      "layout": {
+        "x": 36,
+        "y": 13
+      }
+    },
+    {
+      "id": "protozoa",
+      "displayName": "Protozoa",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The unicellular protozoans living in the pitcher fluid alongside the bacteria, consuming drowned insects and organic debris. Functional group pooling all protozoa as one compartment, unresolved to species in the source. Kept as its own node per Mangal network 1449 (in Luczkovich et al. 2003 it is merged with bacteria as compartment 16). Like bacteria, placed at trophic level 1 under the atlas's decomposer convention; the matrix records no protozoa-on-bacteria link, and both microbes share the same seven dipteran and mite grazers.",
+      "layout": {
+        "x": 58,
+        "y": 13
+      }
+    },
+    {
+      "id": "older-organic-debris",
+      "displayName": "Older organic debris",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Older, partially decomposed organic debris accumulating at the bottom of the pitcher — the detrital counterpart to the freshly drowned insects. Functional group pooling all older organic detritus as one compartment, as the source recorded it (no taxon breakdown). Eaten by bacteria, protozoa, the biting midge Dasyhelea nepenthicola and both anoetid mite morphospecies. Distinct from 'recently drowned insects': in Luczkovich et al.'s regular-equivalence analysis it shares a basal class with drowned insects, yet supports a different set of specialist detritivores.",
+      "layout": {
+        "x": 82,
+        "y": 6
+      }
+    },
+    {
+      "id": "misumenops-nepenthicola",
+      "displayName": "Misumenops nepenthicola",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "The pitcher plant's resident crab spider (Thomisidae) and the apex of this microcosm: an ambush predator with the widest diet in the web — nine documented prey, spanning live visiting insects (ants) from the forest canopy/rim and eight aquatic dipteran larvae, including the predatory gall midge Lestodiplosis syringopais. Single-species compartment as the source measured it. Placed at trophic level 3.8 at the top of the web's longest four-node chain (basal subsidy → fly larva → Lestodiplosis → spider); source prints no trophic levels. Removing drowned insects costs it 2/9 of its documented foods via secondary extinctions of Megaselia and Endonepenthia.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Misumenops_nepenthicola"
+      },
+      "layout": {
+        "x": 50,
+        "y": 90
+      }
+    },
+    {
+      "id": "encyrtid-near-tachinaephagus",
+      "displayName": "Encyrtid wasp (near Tachinaephagus)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small parasitoid wasp (Hymenoptera: Encyrtidae), identified in the source only as 'Encyrtid (near Tachinaephagus)' (Luczkovich Appendix A prints 'Trachinaephagus' [sic]). Functional group kept at family/genus-level resolution because the source did not name a confirmed species. Its single recorded link is attacking Endonepenthia schuitemakeri — a parasitoid-host relationship consistent with Tachinaephagus biology — so removing Endonepenthia causes it to collapse outright. No predators of the wasp are recorded in the pitcher web.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Encyrtidae"
+      },
+      "layout": {
+        "x": 86,
+        "y": 64
+      }
+    },
+    {
+      "id": "toxorhynchites-klossi",
+      "displayName": "Toxorhynchites klossi",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A predatory mosquito (Culicidae) whose aquatic larvae devour the larvae of other pitcher mosquitoes — Tripteroides tenax, T. bambusa, Culex curtipalpis and C. lucaris. Single-species compartment as the source measured it (representing its aquatic predatory larval stage in the pitcher). TAXONOMY CORRECTION: Mangal node 23644's original_name is 'Toxorhynchites klossi' (matching Luczkovich Appendix A #3 'Toxorhynchies [sic] klossi'), but Mangal's automatic taxonomy maps it to the crane fly Tipula klossi — a mapping error rejected here. A terminal top predator in this web.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Toxorhynchites"
+      },
+      "layout": {
+        "x": 58,
+        "y": 66
+      }
+    },
+    {
+      "id": "nepenthosyrphus-sp",
+      "displayName": "Nepenthosyrphus sp.",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A pitcher-specialist hoverfly (Syrphidae) whose larvae scavenge recently drowned insects. Recorded only to genus ('Nepenthosyrphus sp.') in the source — kept at that resolution rather than assigned an invented species name. An energy sink in this web: nothing in the pitcher is recorded eating it (Luczkovich et al. place it in their red scavenger-sink class alongside Pierretia urceola and the two anoetid mites), so its fate under bottom-up disturbance is not damped by predators in the matrix.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hoverfly"
+      },
+      "layout": {
+        "x": 79,
+        "y": 37
+      }
+    },
+    {
+      "id": "pierretia-urceola",
+      "displayName": "Pierretia urceola",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A flesh fly (Sarcophagidae) whose larvae scavenge recently drowned insects in the pitcher. Single-species compartment as the source measured it. Like Nepenthosyrphus sp., it is a terminal scavenger in this web — no predator of it is recorded in Mangal network 1449 or in Luczkovich Figure 3 — so removing drowned insects collapses it directly without a further upward ripple.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Flesh_fly"
+      },
+      "layout": {
+        "x": 86,
+        "y": 40
+      }
+    },
+    {
+      "id": "anoetidae-sp-1",
+      "displayName": "Anoetidae sp. 1",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "First of two anoetid mite morphospecies (Acari: Anoetidae) recorded in the pitcher. Functional group representing one unidentified mite morphospecies — kept separate from Anoetidae sp. 2 because Beaver (1985) counted two distinct taxa, even though Mangal's automatic taxonomy maps both to the family Anoetidae and Luczkovich et al. misspell the family 'Anotidae'. Grazes bacteria, protozoa and older organic debris, and has no recorded predators in the pitcher web.",
+      "layout": {
+        "x": 92,
+        "y": 36
+      }
+    },
+    {
+      "id": "anoetidae-sp-2",
+      "displayName": "Anoetidae sp. 2",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Second of two anoetid mite morphospecies (Acari: Anoetidae) recorded in the pitcher. Functional group representing a second unidentified mite morphospecies, kept separate from Anoetidae sp. 1 because the source measured them apart (Mangal's taxonomy collapses both onto Anoetidae). Its documented diet (bacteria, protozoa, older organic debris) and lack of recorded predators make it structurally equivalent to Anoetidae sp. 1.",
+      "layout": {
+        "x": 97,
+        "y": 40
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "culex-lucaris",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "live-insects",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "endonepenthia-schuitemakeri",
+      "predator": "encyrtid-near-tachinaephagus",
+      "qualitative": true
+    },
+    {
+      "prey": "lestodiplosis-syringopais",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "megaselia-sp",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "endonepenthia-schuitemakeri",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "tripteroides-tenax",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "tripteroides-bambusa",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "dasyhelea-nepenthicola",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "megaselia-sp",
+      "predator": "lestodiplosis-syringopais",
+      "qualitative": true
+    },
+    {
+      "prey": "older-organic-debris",
+      "predator": "dasyhelea-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "older-organic-debris",
+      "predator": "anoetidae-sp-1",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "anoetidae-sp-2",
+      "qualitative": true
+    },
+    {
+      "prey": "older-organic-debris",
+      "predator": "anoetidae-sp-2",
+      "qualitative": true
+    },
+    {
+      "prey": "endonepenthia-schuitemakeri",
+      "predator": "lestodiplosis-syringopais",
+      "qualitative": true
+    },
+    {
+      "prey": "dasyhelea-nepenthicola",
+      "predator": "lestodiplosis-syringopais",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "megaselia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "endonepenthia-schuitemakeri",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "tripteroides-tenax",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "tripteroides-tenax",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "tripteroides-tenax",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "tripteroides-bambusa",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "tripteroides-bambusa",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "tripteroides-bambusa",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "dasyhelea-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "pierretia-urceola",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "culex-curtipalpis",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "culex-lucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "anoetidae-sp-1",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "anoetidae-sp-1",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "protozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "older-organic-debris",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "anoetidae-sp-2",
+      "qualitative": true
+    },
+    {
+      "prey": "older-organic-debris",
+      "predator": "protozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "culex-curtipalpis",
+      "predator": "misumenops-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "tripteroides-tenax",
+      "predator": "toxorhynchites-klossi",
+      "qualitative": true
+    },
+    {
+      "prey": "recently-drowned-insects",
+      "predator": "nepenthosyrphus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "dasyhelea-nepenthicola",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "culex-curtipalpis",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "culex-lucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "tripteroides-bambusa",
+      "predator": "toxorhynchites-klossi",
+      "qualitative": true
+    },
+    {
+      "prey": "culex-curtipalpis",
+      "predator": "toxorhynchites-klossi",
+      "qualitative": true
+    },
+    {
+      "prey": "culex-lucaris",
+      "predator": "toxorhynchites-klossi",
+      "qualitative": true
+    }
+  ]
+}

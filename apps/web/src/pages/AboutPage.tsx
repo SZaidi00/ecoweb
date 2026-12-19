@@ -400,6 +400,16 @@ const webSources = [
     href: 'https://doi.org/10.1111/ddi.70133',
     note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 potential links (Maiorano et al. 2020, doi:10.1111/geb.13138) and the CC0 species-presence and metaweb archive of Galiana et al. 2022 (doi:10.5281/zenodo.5759911). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
   },
+  {
+    name: 'Nepenthes albomarginata Pitcher Web',
+    href: 'https://doi.org/10.1111/j.1365-2311.1985.tb00720.x',
+    note: 'Beaver 1985, Ecological Entomology 10(3):241-248; 20-node West Malaysian pitcher-plant web via Mangal network 1449 and the Netzschleuder beaver_1985__1449 mirror, cross-checked against Luczkovich et al. 2003, Journal of Theoretical Biology 220(3):303-321 (Fig. 3 & Appendix A); all 44 links qualitative.',
+  },
+  {
+    name: 'Laramie Basin Saline Wetlands',
+    href: 'https://doi.org/10.1007/s10021-022-00768-3',
+    note: 'Lovvorn 2023, Ecosystems 26:457-472 (Supplementary Appendix Table A1, open DOCX) — food-web model of the oligosaline Chara wetlands (lakes George & Nelson) in Wyoming\'s Laramie Basin, 16 groups with per-group diets traced to the literature; measured basal layer from Hart & Lovvorn 2003, Ecology 84:3317-3326 (open access) and field damselfly diets from Hart & Lovvorn 2005, Hydrobiologia 541:45-54; composite badge with model-balanced diet disclosure (vertebrate predators unresolvable: Wollheim & Lovvorn 1995 and Andrei et al. 2008 full texts closed).',
+  },
 ]
 
 function ArrowUpRightIcon() {

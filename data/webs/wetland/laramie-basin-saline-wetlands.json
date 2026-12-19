@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "id": "laramie-basin-saline-wetlands",
+    "name": "Laramie Basin Saline Wetlands",
+    "location": "Laramie Basin, Wyoming, USA (oligosaline Chara wetlands: lakes George and Nelson)",
+    "biome": "wetland",
+    "lat": 41.3,
+    "lng": -105.6,
+    "provenance": "composite",
+    "tagline": "A flood-irrigated Wyoming wetland where microbial slime, not plants, fuels every link up to predatory beetles",
+    "citations": [
+      "Hart, E.A. & Lovvorn, J.R. 2003. Algal vs. macrophyte inputs to food webs of inland saline wetlands. Ecology 84(12):3317-3326. DOI 10.1890/02-0629 (open access via OpenSIUC, Southern Illinois University Carbondale).",
+      "Hart, E.A. & Lovvorn, J.R. 2005. Patterns of macroinvertebrate abundance in inland saline wetlands: a trophic analysis. Hydrobiologia 541:45-54. DOI 10.1007/s10750-004-4666-9.",
+      "Lovvorn, J.R. 2023. Modeling patterns and controls of food web structure in saline wetlands of a Rocky Mountain basin. Ecosystems 26:457-472. DOI 10.1007/s10021-022-00768-3, including Supplementary Appendix Table A1 (energetics and diets of trophic groups; DOCX supplements obtained from Springer static-content server, file sizes 83 kb + 12 kb as listed).",
+      "Hart, E.A. & Lovvorn, J.R. 2000. Vegetation dynamics and primary production in saline, lacustrine wetlands of a Rocky Mountain basin. Aquatic Botany 66:21-39. DOI 10.1016/S0304-3770(99)00021-2."
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s10021-022-00768-3",
+    "licenseNote": "COMPOSITE WEB, scoped to the OLIGOSALINE (Chara) variant of the Lovvorn (2023) Laramie Basin food-web model. Structure (16 groups, predator diets, habitat splits) and most diet fractions come from Lovvorn (2023) Ecosystems 26:457-472 and its open Supplementary Appendix Table A1, which documents every value used against the literature: (i) amphipod and chironomid gut diets are the field measurements of Hart & Lovvorn (2003, Ecology 84:3317-3326, open access) for lakes George and Nelson (amphipod: 86.5% amorphous detritus/10.5% diatoms/3.0% macrophyte tissue; chironomid: 42.5/56.0/1.5/0); 'amorphous detritus' is the source's term for bacteria + exopolymer secretions and is routed here through the pooled bacteria node exactly as the model routes it; microalgal fractions are split epiphyton/epipelon by the source's own biomass-allocation rules (30/70 for chironomids, 54.3/45.7 for ostracods, all-epiphytic for amphipods/mayflies/caddisflies). (ii) Damselfly diet is the field measurement of Hart & Lovvorn (2005, Hydrobiologia 541:45-54) for George/Nelson (97.5% chironomid larvae, 2.5% cladocerans) as quoted in Appendix Table A1; the appendix also discloses that the model re-spread this diet (to 58/29/10/2/1) to balance energy flows - the measured field diet is drawn here and the balancing disclosed instead. (iii) Diets of mayflies, caddisflies, water boatmen (corixids) and diving beetles (dytiscids) are Lovvorn's syntheses of gut-content studies from other regions (England, British Columbia, Finland, Germany, Newfoundland, etc.), with fractions altered during Ecopath-style balancing where stated in bold in the appendix; they are model-balanced literature estimates in the same evidentiary class as an Ecopath diet matrix, not site measurements. (iv) Ostracod, gastropod and zooplankton diets are the model's assumed/balanced values (zooplankton assumed 100% phytoplankton). Cannibalism self-loops printed in the source (caddisfly 6%, mayfly 4%, dytiscid 5%) and the microbial-loop self-consumption of bacteria are omitted as non-edges per atlas convention, leaving those consumers' printed columns at 0.94-0.96; the bacteria node's two incoming edges are drawn qualitative because the source prints separate (unpooled) diet tables for epiphytic and benthic bacteria. Human-review flag: the predatory-insect layer is model-derived (the balbina 'modeled links' concern) - approved here under the composite+model-disclosure precedent (cf. san-jorge-gulf, namib-fog-oasis) rather than the empirical badge; every fraction above is nonetheless traceable to Appendix Table A1. Excluded as unresolvable from obtainable sources: waterbirds and shorebirds (Wollheim & Lovvorn 1995 full text closed; Andrei et al. 2008, JWM 72:246-253, paywalled and Texas/Oklahoma-scoped) - so the web tops out at predatory insects; the mesosaline Potamogeton variant and its contrasting chironomid/predator dominance are described in node text but not pooled into this web's matrix (the two published models differ and averaging them would invent a third matrix); the emergent bulrush Scirpus acutus has no resolved flow in the model and is omitted. Trophic levels are curator-computed by prey-averaged recursion (basal compartments fixed at 1.0; weighted edges by printed fraction; qualitative edges as unit weight; predators with omitted self-loops renormalized over remaining prey). One matrix-inherent inversion results: diving beetles (TL ~3.5) prey on water boatmen (TL ~3.8), which also prey on damselfly larvae. Copyright Ecological Society of America 2003 and Springer 2005/2023; the OpenSIUC copy of Hart & Lovvorn 2003 is free to read, and reuse of the underlying data requires citing the four sources above.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Suspended microalgae of the open water (the source's 'seston' after zooplankton were screened out; diatom-dominated). Functional group pooling all water-column microalgae because the source studies measured them as one seston compartment (Hart & Lovvorn 2003; biomass and production from Hart & Lovvorn 2000 as used in Lovvorn 2023). Eaten only by zooplankton in this web.",
+      "layout": {
+        "x": 50,
+        "y": 8
+      }
+    },
+    {
+      "id": "epiphyton",
+      "displayName": "Epiphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Periphyton growing on the surfaces of the macroalga Chara \u2014 the single biggest primary-producer compartment in these oligosaline wetlands (mean 6.49 g C/m2, production 13.2 g C/m2/season; Hart & Lovvorn 2000 via Lovvorn 2023 Appendix A1). Functional group pooling the epiphytic diatom-and-green-algal film, which the source measured collectively by the shake-and-filter method. The base that amphipods graze.",
+      "layout": {
+        "x": 26,
+        "y": 8
+      }
+    },
+    {
+      "id": "epipelon",
+      "displayName": "Epipelon (benthic algae)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic microalgae on and in the top sediment ('small sediments' fraction; diatom-dominated). Functional group pooling surficial-sediment microalgae, measured as one compartment by the source (Hart & Lovvorn 2003). Shaded to very low production inside dense Chara stands (P:B 0.75/season vs 13.2 for epiphyton), so it matters mostly as food for the benthic-feeding chironomid larvae.",
+      "layout": {
+        "x": 8,
+        "y": 8
+      }
+    },
+    {
+      "id": "chara",
+      "displayName": "Chara (stonewort)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Stonewort macroalgae (Chara spp.) forming the underwater meadow of the oligosaline wetlands; peak biomass 62.5 g C/m2 (Hart & Lovvorn 2000). Functional group pooling Chara species, which the source tracked as one genus-level macrophyte compartment. Nearly inedible alive \u2014 guts held 0-6% macrophyte tissue \u2014 its main web role is as a surface: epiphyton growing on Chara produces 3x more than epiphyton in mesosaline pondweed beds.",
+      "layout": {
+        "x": 74,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter: sediment organic carbon (2,424 g C/m2) plus dissolved organic carbon in the water column (23.5 g C/m2), pooled as one compartment exactly as in the source's food-web diagram (Lovvorn 2023, Fig. 1 'Detritus: Sediment OM, DOM'). The ultimate sink that feeds the bacteria; Hart & Lovvorn (2003) showed the amorphous fraction of this pool is largely diatom-derived microbial slime, not dead plants.",
+      "layout": {
+        "x": 92,
+        "y": 8
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria & microbial EPS",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "detritus",
+      "description": "Decomposer microbes of plant surfaces and sediments, pooling the source's epiphytic and benthic bacterial compartments (Lovvorn 2023, Fig. 1) because the model treats them with one literature-synthesized energetics set. They consume detritus and epiphyton (shown qualitatively \u2014 the two compartments' diet fractions are not printed pooled), and they are themselves the 'amorphous detritus' (bacteria + exopolymer secretions) that dominates every grazer's gut in the system.",
+      "layout": {
+        "x": 62,
+        "y": 20
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Open-water filter feeders: cladocerans (mainly Daphnia spp.) and calanoid copepods (mainly Diaptomus spp.), pooled as in the source's diagram (Lovvorn 2023, Fig. 1 'Zooplankton'). The model assumed 100% phytoplankton diet for both (bacteria were not measured in the water column); dominant primary consumers of the mesosaline lakes, minor in oligosaline ones. Eaten by damselfly larvae, water boatmen, diving beetles, caddisfly larvae and ostracods.",
+      "layout": {
+        "x": 90,
+        "y": 32
+      }
+    },
+    {
+      "id": "ostracods",
+      "displayName": "Ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.51,
+      "functionalRole": "primary-consumer",
+      "description": "Seed shrimp (meiofaunal crustaceans; 54.3% epiphytic, 45.7% benthic by biomass in these wetlands \u2014 the source's only consumer split across both habitats). Functional group pooling ostracod taxa, which the source sampled and modeled together. Model diet (balanced): 47% bacteria, 39% microalgae (allocated 54.3/45.7 epiphyton/epipelon by their own biomass split), 10% detritus, 4% cladocerans. Eaten by diving beetles.",
+      "layout": {
+        "x": 34,
+        "y": 48
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Pulmonate snails (Lymnaeidae, Physidae, Planorbidae) crawling the Chara canopy \u2014 all epiphytic in field samples. Functional group pooling the source's three gastropod families. Their diet was assumed by the model from epiphyton-scraper energetics: 80% epiphyton, 20% epiphytic bacteria. No predator in this web eats them (dispersal by waterfowl is documented but waterfowl diets are not resolved here).",
+      "layout": {
+        "x": 72,
+        "y": 34
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Freshwater scud (Hyalella azteca)",
+      "kind": "species",
+      "trophicLevel": 2.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "The amphipod Hyalella azteca, measured as a single-species compartment by the source (the rare Gammarus lacustris, found only in Lake George, is excluded per the source's model). Dominant grazer of the oligosaline wetlands \u2014 all individuals epiphytic on Chara. Gut contents (Hart & Lovvorn 2003, oligosaline means): 86.5% amorphous detritus (= bacteria and their EPS), 10.5% diatoms, 3.0% macrophyte tissue (Chara). Too spiny for damselfly larvae to eat (Hart & Lovvorn 2005), so it sits one step below predation \u2014 but water boatmen take 2% of it.",
+      "layout": {
+        "x": 12,
+        "y": 52
+      }
+    },
+    {
+      "id": "chironomid-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-biting midge larvae (Chironomus spp. and Orthocladinae pooled, exactly as in Hart & Lovvorn 2003's gut-analysis design; 30% epiphytic, 70% benthic by biomass). The system's workhorse: gut contents (oligosaline means) 42.5% amorphous detritus (bacteria/EPS), 56% diatoms, 1.5% green algae, 0% macrophyte tissue \u2014 the algae-leaning counterpart to the amphipod. Microalgae split 30/70 epiphyton/epipelon per the source's own allocation rule. Eaten by damselfly larvae (97.5% of their field diet!), caddisflies, water boatmen and diving beetles.",
+      "layout": {
+        "x": 50,
+        "y": 46
+      }
+    },
+    {
+      "id": "mayfly-nymphs",
+      "displayName": "Mayfly nymphs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Ephemeroptera nymphs, all epiphytic in field samples. Functional group pooling the mayfly taxa the source treated as one trophic group. Literature-synthesized model diet: 60% detritus, 36% microalgae (placed on epiphyton because every mayfly was epiphytic), 4% cannibalism (self-loop omitted per atlas convention). Eaten by caddisflies, water boatmen and diving beetles.",
+      "layout": {
+        "x": 54,
+        "y": 34
+      }
+    },
+    {
+      "id": "caddisfly-larvae",
+      "displayName": "Caddisfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Trichoptera larvae \u2014 free-living predatory and omnivorous caddisflies, all epiphytic in field samples. Functional group pooling the source's Trichoptera. Model diet: 25% chironomid larvae, 17% zooplankton (7% cladocerans + 10% copepods), 21% amorphous detritus (bacteria/EPS), 20% filamentous green algae, 11% macrophyte fragments (Chara), 10% mayfly nymphs, 6% cannibalism (omitted). One of the web's two omnivorous middle links. Eaten by diving beetles.",
+      "layout": {
+        "x": 76,
+        "y": 64
+      }
+    },
+    {
+      "id": "damselfly-nymphs",
+      "displayName": "Damselfly nymphs",
+      "kind": "functional-group",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Zygopteran (damselfly) larvae, all epiphytic in field samples \u2014 the mesosaline wetlands' signature predator, present but less abundant here. Functional group pooling zygopteran taxa. Field-measured diet (Hart & Lovvorn 2005, oligosaline means, quoted in Lovvorn 2023 Appendix A1): 97.5% chironomid larvae, 2.5% cladocerans \u2014 and, remarkably, no amphipods even where scuds were abundant. (The model later re-spread this diet to 58/29/10/2/1 across chironomids/ostracods/amphipods/cladocerans/gastropods to balance energy flows; the measured field diet is drawn here.) Eaten by water boatmen.",
+      "layout": {
+        "x": 30,
+        "y": 72
+      }
+    },
+    {
+      "id": "water-boatmen",
+      "displayName": "Water boatmen",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "Corixid bugs (Hemiptera), all epiphytic in field samples. Functional group pooling the corixid taxa of the source's model. The web's intraguild bridge: model diet 40.5% damselfly larvae, 47% chironomid larvae, 6.5% cladocerans, 2% amphipods, 2% mayfly nymphs, 2% microalgae \u2014 synthesized from serological gut work in saline lakes of British Columbia (Reynolds 1975, as used by Lovvorn 2023). The only predator here that eats other predators' young. Eaten in turn by diving beetles.",
+      "layout": {
+        "x": 52,
+        "y": 84
+      }
+    },
+    {
+      "id": "diving-beetles",
+      "displayName": "Diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.49,
+      "functionalRole": "top-consumer",
+      "description": "Dytiscid beetles (larvae and adults), all epiphytic in field samples. Functional group pooling the dytiscid predators of the source's model. Apex of this invertebrate web; model diet 54% chironomid larvae, 15% ostracods, 8% cladocerans, 7% caddisfly larvae, 6% water boatmen, 5% mayfly nymphs, 5% cannibalism (omitted) \u2014 synthesized from gut-content studies across Europe and North America (Lovvorn 2023 Appendix A1). Nothing eats them.",
+      "layout": {
+        "x": 44,
+        "y": 93
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 1.0
+    },
+    {
+      "prey": "bacteria",
+      "predator": "ostracods",
+      "weight": 0.47
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "ostracods",
+      "weight": 0.212
+    },
+    {
+      "prey": "epipelon",
+      "predator": "ostracods",
+      "weight": 0.178
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ostracods",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "ostracods",
+      "weight": 0.1
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "gastropods",
+      "weight": 0.8
+    },
+    {
+      "prey": "bacteria",
+      "predator": "gastropods",
+      "weight": 0.2
+    },
+    {
+      "prey": "bacteria",
+      "predator": "amphipods",
+      "weight": 0.865
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "amphipods",
+      "weight": 0.105
+    },
+    {
+      "prey": "chara",
+      "predator": "amphipods",
+      "weight": 0.03
+    },
+    {
+      "prey": "bacteria",
+      "predator": "chironomid-larvae",
+      "weight": 0.425
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "chironomid-larvae",
+      "weight": 0.1725
+    },
+    {
+      "prey": "epipelon",
+      "predator": "chironomid-larvae",
+      "weight": 0.4025
+    },
+    {
+      "prey": "detritus",
+      "predator": "mayfly-nymphs",
+      "weight": 0.6
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "mayfly-nymphs",
+      "weight": 0.36
+    },
+    {
+      "prey": "chironomid-larvae",
+      "predator": "caddisfly-larvae",
+      "weight": 0.25
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "caddisfly-larvae",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "caddisfly-larvae",
+      "weight": 0.17
+    },
+    {
+      "prey": "bacteria",
+      "predator": "caddisfly-larvae",
+      "weight": 0.21
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "caddisfly-larvae",
+      "weight": 0.2
+    },
+    {
+      "prey": "chara",
+      "predator": "caddisfly-larvae",
+      "weight": 0.11
+    },
+    {
+      "prey": "chironomid-larvae",
+      "predator": "damselfly-nymphs",
+      "weight": 0.975
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "damselfly-nymphs",
+      "weight": 0.025
+    },
+    {
+      "prey": "damselfly-nymphs",
+      "predator": "water-boatmen",
+      "weight": 0.405
+    },
+    {
+      "prey": "chironomid-larvae",
+      "predator": "water-boatmen",
+      "weight": 0.47
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "water-boatmen",
+      "weight": 0.02
+    },
+    {
+      "prey": "amphipods",
+      "predator": "water-boatmen",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "water-boatmen",
+      "weight": 0.065
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "water-boatmen",
+      "weight": 0.02
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "diving-beetles",
+      "weight": 0.06
+    },
+    {
+      "prey": "chironomid-larvae",
+      "predator": "diving-beetles",
+      "weight": 0.54
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "diving-beetles",
+      "weight": 0.07
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "diving-beetles",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "diving-beetles",
+      "weight": 0.08
+    },
+    {
+      "prey": "ostracods",
+      "predator": "diving-beetles",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "epiphyton",
+      "predator": "bacteria",
+      "qualitative": true
+    }
+  ]
+}
