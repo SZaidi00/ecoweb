@@ -465,6 +465,11 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.jmarsys.2014.05.014',
     note: 'Bacalso & Wolff 2014, Journal of Marine Systems 139:103–118; 2010 Ecopath model from official open EcoBase #711 XML web service (dissemination_allow=true, model_year 2010), 37 groups pooled to 25 nodes with 208 weighted diet-share edges (37 -> 25 guild aggregation, Q=B×Q/B-weighted for merged consumers); 19 diagonal and 8 within-pool self-loops omitted, no Import row; balanced TLs from EcoBase output XML. Landings-weighted fishery mean TL 2.947 matches published 2.95, and six named illegal fleets land 23.3% of model catch.',
   },
+  {
+    name: 'Białowieża Summer Vertebrate Predator–Prey Web',
+    href: 'https://doi.org/10.5281/zenodo.3720260',
+    note: 'Sauve & Barraquand 2020, Journal of Animal Ecology 89(7):1628–1644 (doi:10.1111/1365-2656.13227), after Saavedra et al. 2016, Ecology 97(4):865–873 and Jędrzejewska & Jędrzejewski 1998, Predation in Vertebrate Communities (Springer); SeasonalFoodWeb v1.1 archive (GitHub tag identical to Zenodo, MD5-verified; repository code GPL-3.0, Zenodo metadata other-open). Curated composite summer-only vertebrate predator–prey subweb (no producers or plant/predator-to-predator links in source): 21 predators and 124 active prey pooled to 10 predator nodes and 15 prey guilds (25 nodes, 69 weighted diet-share edges, 0% qualitative) using the authors\' summer population-harvest weights (IntakePrey_S × post-breeding density, normalized per pool). Upstream renormalization, redistribution of genus/undetermined shares, and the authors\' ≥10% constant-resource filter on carrion/earthworms/Hymenoptera are fully disclosed.',
+  },
 ]
 
 function ArrowUpRightIcon() {

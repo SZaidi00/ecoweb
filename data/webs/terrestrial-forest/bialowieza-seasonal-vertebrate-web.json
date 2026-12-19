@@ -1,0 +1,769 @@
+{
+  "meta": {
+    "id": "bialowieza-seasonal-vertebrate-web",
+    "name": "Białowieża Summer Vertebrate Predator–Prey Web",
+    "location": "Białowieża Forest, Poland",
+    "biome": "terrestrial-forest",
+    "lat": 52.75,
+    "lng": 23.83,
+    "provenance": "composite",
+    "tagline": "Wolves and lynx collapse without ungulates — freeing other prey from predation",
+    "citations": [
+      "Sauve, A.M.C. & Barraquand, F. (2020). From winter to summer and back: Lessons from the parameterisation of a seasonal food web model for the Białowieża forest. Journal of Animal Ecology 89(7): 1628–1644. https://doi.org/10.1111/1365-2656.13227",
+      "Saavedra, S., Rohr, R.P., Fortuna, M.A., Selva, N. & Bascompte, J. (2016). Seasonal species interactions minimize the impact of species turnover on the likelihood of community persistence. Ecology 97(4): 865–873. https://doi.org/10.1890/15-1013.1",
+      "Jędrzejewska, B. & Jędrzejewski, W. (1998). Predation in Vertebrate Communities: The Białowieża Primeval Forest as a Case Study. Ecological Studies 135, Springer. https://doi.org/10.1007/978-3-662-35364-6",
+      "Sauve, A.M.C. & Barraquand, F. (2020). SeasonalFoodWeb data and code archive, version v1.1. Zenodo https://doi.org/10.5281/zenodo.3720260 (Zenodo isIdenticalTo GitHub github.com/alixsauve/SeasonalFoodWeb tag v1.1; archive MD5 122a7d78e9e20d1a18469cecc0a1b552 verified identical to Zenodo-listed SeasonalFoodWeb-v1.1.zip checksum)."
+    ],
+    "sourceUrl": "https://doi.org/10.5281/zenodo.3720260",
+    "licenseNote": "PROVENANCE & SCOPE: Provenance is 'composite' per Stage-2 verified spec (implemented/verified/poland.md): a multi-study 1985–1996 empirical diet synthesis from Jędrzejewska & Jędrzejewski (1998) whose topology was intersected with Saavedra et al. (2016) by Sauve & Barraquand (2020) and then normalized/redistributed by the authors' code — not one field campaign and not local kill-rate observations for each link. This is a strictly TWO-LEVEL, BIPARTITE summer vertebrate predator–prey subweb, never a complete forest food web: producers/plants, plant→herbivore links and predator→predator (intraguild) links were deliberately excluded by both Saavedra et al. (2016, p. 867) and Sauve & Barraquand (2020, p. 8, §6.4), and none has been invented. Human-checkpoint gates from verified/poland.md are treated as approved by the user's explicit Stage-3 implementation command (house precedent bylot-island-tundra and azerbaijan-tetrapod-mosaic): (a) an honestly labelled 2-level vertebrate predator–prey subweb (precedent culbin-sands-lagoon) and (b) post-sweep terrestrial-forest saturation exception (5 live terrestrial-forest webs before this one vs ≤3 heuristic in ECOSYSTEMS.md §5; none of the 5 is a vertebrate predator–prey web, and Poland had 0 live webs). SINGLE SEASON (SUMMER): Summer and winter are NEVER unioned, per Stage-2 gate 2. Summer has 168 presence days for 20 predators and 124 for hobby (Table5-1.csv); winter lacks badger's diet (IntakePrey_W = 0 despite 75 winter days) and 3 migratory raptors (Aquila pomarina, Falco subbuteo, Pernis apivorus, NdayPresent_W = NA). Counts reconciled from bytes: PredPref.csv has 501 rows = 498 active rows (>0 share in ≥1 season) + 3 all-zero rows (Muscicapa_striata→Martes_martes and Porzana_porzana→Mustela_vison, prey with 0 share from every predator and absent from the 145-node active table; plus Turdus_philomelos→Nyctereutes_procyonoides, prey still active via 11 other predators). The 145 active nodes = 21 predators + 124 active prey; 115 of the 124 prey have summer share (441 active summer links across 115 prey + 21 predators = 136 summer species), and 9 are winter-only with 0% summer share (Bison bonasus, Apodemus agrarius, Cygnus sp., Rana esculenta and 5 fish: Abramis brama, Leuciscus idus, Misgurnus fossilis, Scardinius erythrophthalmus, Tinca tinca — all 9 retained as named guild members but contributing 0 summer edges). PredPref.csv FracBioInDiet_S values are 0–100 percentages summing to 100.0 per active predator-season (NOT 0–1 fractions as the archive README implies). IntListSubsets.csv was NOT used as topology: its SeasonS/SeasonW flags are ≥1-individual-killed thresholds marking 119 real links FALSE in both seasons. MODEL REDISTRIBUTION & FILTERS (ConvertRawDietPref.R) — weights are the authors' modeled, renormalized diet shares, not raw monograph columns: the script (1) intersects with Saavedra's web and drops 15 plant/invertebrate/domestic/buffering prey (Arachnida_sp., Bulbs, Canis_familiaris, Coleoptera, Felis_catus, Fleshy_fruits, Gallus_gallus, Gastropoda_sp., Grasses, Heteroptera, Lepidoptera, Mushrooms, Odonata, Tree_seeds, Trichoptera), removing 68 raw links and giving 498 active links; (2) maps '+' to 0.01 percentage points and spreads genus-level (_sp.) and undetermined (Undet._...) shares equally across listed congeneric/specified model prey (undet. deer→Capreolus+Cervus, undet. shrews→Sorex/Neomys, undet. fish→14 fish, hobby's Other_and_Undet._insects split across Heteroptera/Hymenoptera/Lepidoptera, otter Cyprinidae/Cobitidae/Ide-or-gudgeon mappings, honey buzzard p.268 undet. birds split over 4 named birds and undet. small mammals over Sorex araneus+Talpa europaea, wolf Undet._reptile→Natrix natrix); (3) drops constant-resource links (Carcass, Hymenoptera, Lumbricidae_sp. — CstRes = Clade 'Other') below 10% in BOTH seasons and renormalizes columns to 100%. Effects on our drawn links: badger earthworms 70.0% raw → 77.14% modeled (raccoon dog's 7.9% raw earthworms dropped); carrion survives only for raccoon dog (28.6% raw → 37.19%) and fox (23.1% raw → 24.15%), dropping raw summer carrion of buzzard (3.0%), hobby (2.1%), lesser spotted eagle (1.7%), marten (1.3%), badger (0.31%); Hymenoptera survives only for honey buzzard (94.8% raw; marten 0.6%, badger 0.2%, raccoon dog 0.11% dropped). Copying of summer diets into missing winter diets (lines 317–319) affects winter only and never our summer weights. Paper Fig. 1 / ODE simulations dropped Carcass, Hymenoptera, Lumbricidae_sp. and Astacus_sp. (SeasonalFoodweb.R:19–20) for lacking growth rates; we KEEP their documented diet shares (3 standalone guilds + Astacus sp. inside Fish and crayfish) so badger's earthworm specialization, wasp-nest predation and carrion scavenging are not erased. WEIGHTS & MATRIX PROVENANCE: Matrix files used are Data/ProcessedData/PredPref.csv, Data/ProcessedData/PerCapitaIntakePreyBiomass.csv (IntakePrey_S in g/individual/season = DailyFoodIntake × FracBioInDiet_S/100 × NdayPresent_S, rounded to 4 d.p.; positive IntakePrey_S matches positive FracBioInDiet_S 441/441 with zero NA summer values) and Data/BPF_Data/PredPostBreedingBiomass.csv (PostBreedingDensity_N10km2/1000 = N/ha, Table 3.3 p. 164 partial extraction). Harvest H(g,P) = Σ_{j∈g,u∈P} IntakePrey_S(j,u) × density_Nha(u) is the authors' own §2.2 / Fig. 1 formula (MatSummerFW in SeasonalFoodweb.R). Pooled weight w(g,P) = H(g,P)/Σ_g' H(g',P), rounded to 6 decimals and not renormalized (column sums 0.999999–1.000001). Every drawn edge has H>0 (≥1 real summer source link → zero novel inter-group links), all 69 weights are strictly >0 (minimum 0.000038, so no positive link rounds to 0.000000), and for the 6 unmerged predators weights equal summed FracBioInDiet_S/100 (max difference <2e-9 before rounding). Because prey and predator sets are disjoint and strictly bipartite, aggregation creates ZERO self-loops and ZERO within-pool links. All 441 summer source links map into 69 unique inter-group edges; 100% weighted, 0 qualitative edges because every retained link has a documented modeled diet share. Stage-2 cross-check: on these exact pools the annual summer∪winter union has 82 edges (and 78 on the 22-node subset omitting carrion/earthworms/Hymenoptera), matching verified/poland.md's 82/78 union figures; our summer-only slice is 69 (22-node summer would be 65). All Stage-2 diet benchmarks reproduce exactly (wolf 96.66%, lynx 97.51% ungulates, fox 57.32/24.15/15.37%, small mustelids 88.38%, owls 53.22% summer, badger 77.14% earthworms). Archive integrity: GitHub tag v1.1 zipball MD5 122a7d78e9e20d1a18469cecc0a1b552 matches the Zenodo-listed SeasonalFoodWeb-v1.1.zip MD5 exactly (HTTP 200 download). AGGREGATION: 21 predators + 124 active prey = 145 active nodes → 10 predator nodes + 15 prey guilds = 25 nodes (7 kind='species': 6 single-species predators + European hare; 18 kind='functional-group' with explicit what-and-why aggregation statements and full member lists in descriptions). Raccoon dog is classified as Canidae/species (correcting Table5-1.csv's Mustelidae filing label in our taxonomy only, data untouched). Partition is exact and exhaustive over all 124 active prey and all 21 predators (only 0-share Muscicapa striata and Porzana porzana outside the 145-node table are excluded). Aggregation cost is high (score 1): species resolution is lost in large pools and several guilds mix distinct feeding niches (medium mustelids blend rodent-eating marten with frog/fish-eating polecat/mink; other birds mix waterfowl/gamebirds with waders; fish+crayfish mix cyprinids with piscivorous pike/perch/burbot; passerines pool 46 Passerine taxa plus Undet._birds which also absorbs bird eggs). Keeping all 25 pools (rather than the 22-node Fig. 1-style variant) is a deliberate curator choice to retain documented earthworm, wasp and carrion diets. TROPHIC LEVELS, ROLES & LAYOUT: Source prints no trophic levels and models living prey as exogenous growth compartments (HypAverageIntrinsicGR.csv), so prey diets/TLs are unmeasured. Prey trophicLevels are curator baselines assigned by broad feeding ecology: carrion (non-living detritus) = 1.0; strict herbivores ungulates and hare = 2.0; detritivore earthworms = 2.0 (consumer of level-1 detritus); squirrels/dormice/beaver = 2.1 (herbivore-granivore); voles/mice = 2.3 (seed/grass base with minor invertebrate omnivory); Hymenoptera = 2.4 (nectar and insect-predator order mix); passerines/unidentified birds = 2.5 and woodpeckers = 2.5 (mixed granivore/insectivore songbird and wood-foraging bird guilds); other birds = 2.6 and fish/crayfish = 2.6 (mixed herbivore+invertivore bird orders and cyprinid+piscivore fish guild); bats = 2.8 (insectivorous mammals); amphibians = 3.0 and shrews/moles/hedgehogs = 3.0 (insectivores eating level-2 insects); reptiles = 3.1 (insectivorous lizards/slow worms plus frog-eating grass snake, whose natural diet raises the guild mean above 3.0). Predator trophicLevels are computed by the atlas's standard PREY-AVERAGED recursion for guild webs TL_p = round(1 + mean(TL_j over distinct incoming prey guilds j), 2) — unweighted across linked guild compartments, the exact formula used in hainich-beech-soil, scotch-broom-silwood and azerbaijan-tetrapod-mosaic (not intake-weighted: unweighted averaging reflects menu breadth across linked guilds rather than diet shares, so lynx's narrow 4-guild diet averages to 3.2 while wolf's 7-guild diet averages to 3.43 even though both are ungulate specialists — disclosed on node descriptions). simulateRemoval uses edge weights only and is completely unaffected by trophicLevel. Resulting band distribution is [1, 8, 7, 9, 0] (band 5 'Apex predators' empty as in ~40 other atlas webs), with ZERO trophic-level inversions and ZERO same-band edges (every one of the 69 links flows from a strictly lower lane to a strictly higher lane; max lane occupancy 9 nodes so labels never collide). Prey lanes sit in bands 1–3 and all predators sit in bands 3–4 above their own prey. functionalRole is curator-assigned independently of lane labels per ecological role (Serengeti top-consumer precedent at TL ~3.2–3.7): carcass = detritus; herbivore/detritivore guilds (ungulates, hare, earthworms, squirrels/dormice/beaver, voles/mice) = primary-consumer; mixed/insectivore prey guilds = intermediate-consumer; wolf, lynx, otter, diurnal raptors, owls = top-consumer; fox, raccoon dog, small/medium mustelids, badger = intermediate-consumer. Layout hints: layout.x is a hand-curated 0–100 seed (renderer computeLayout refines deterministically with 24 barycenter sweeps per band); layout.y = round(4 + (TL − 1) × 20, 2), non-decreasing with trophicLevel. metrics omitted throughout because SpeciesPanel hardcodes 'Biomass (t/km² wet weight)' whereas source Table 3.3 biomass is g/ha (= kg/10 km², juvenile-adjusted) and prey densities are seasonal N/ha with NAs for non-living pools; reported predator densities/biomasses are quoted verbatim in descriptions instead (Bylot/Azerbaijan precedent). CASCADE SANITY & LIMITS: All cascade statements in descriptions were generated directly from the production simulateRemoval engine on these 25 nodes and 69 weights (thresholds <30% stressed, 30–70% severe, >70% collapsed; all edges weighted so diet shares sum to ~1 and normalize to 1). Removing Ungulates collapses wolf and lynx in wave 1 and releases 6 other prey guilds in wave 2; removing Voles and mice collapses small mustelids in wave 1, severely stresses red fox/owls/medium mustelids, and releases 3 prey guilds in wave 2; removing Earthworms collapses badger in wave 1 and releases 5 prey guilds in wave 2. Because predator→predator links are absent, removing any predator releases its prey in wave 1 without further loss cascades. 'Collapse' means >70% modeled food loss under zero prey switching — a structural dependency metric (CASCADE_DISCLAIMER applies), never a field extinction forecast, especially for badger given upstream exclusion of plant foods. LICENSES & ATTRIBUTION: GitHub tag v1.1 LICENSE is GPL-3.0 (repository code); Zenodo record metadata lists 'other-open'. Archive Data/BPF_Data/README.md asks users to cite Jędrzejewska & Jędrzejewski (1998) when using its extracted tables. Diet facts and numbers here are attributed in full to Jędrzejewska & Jędrzejewski (1998, Springer, DOI 10.1007/978-3-662-35364-6), Saavedra et al. (2016, DOI 10.1890/15-1013.1) and Sauve & Barraquand (2020, DOI 10.1111/1365-2656.13227) plus archive DOI 10.5281/zenodo.3720260. Only aggregated factual diet shares, taxon names and cited summary values are expressed in this JSON — no source code or raw file redistribution. Reuse requires citing the primary sources above.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "wolf",
+      "displayName": "Grey wolf",
+      "kind": "species",
+      "trophicLevel": 3.43,
+      "functionalRole": "top-consumer",
+      "description": "Apex canid predator of the Polish part of Białowieża Primeval Forest (Podlaskie, Poland). Single species (Canis lupus) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Summer modeled diet is dominated by ungulates (96.66% across 3 raw summer links: red deer, roe deer and wild boar); other shares are squirrels/dormice/beaver, hare and minor passerine/vole/amphibian/reptile items. Cascade simulation: wave 1: releases Amphibians, European hare, Passerines & unidentified birds, Reptiles, Squirrels, dormice & beaver, Ungulates and Voles and mice from predation. Conversely, Ungulates are this predator's bottleneck: removing Ungulates collapses the wolf because it loses 96.7% of its modeled food. Wolf has 0% summer carrion share in the monograph's raw Table 4.8 (1.2% in winter), so no carrion edge is drawn. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.8 (Table4-8.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 0.27 individuals/10 km² and biomass 8 g/ha (= 8 kg per 10 km², juveniles counted at half adult mass). Prey-averaged trophic level 3.43 (= 1 + unweighted mean of the baseline trophic levels of its 7 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL). Predator→predator links were excluded by the source studies, so nothing in this subweb eats wolves.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Gray_wolf"
+      },
+      "alsoKnownAs": [
+        "Canis lupus"
+      ],
+      "layout": {
+        "x": 14,
+        "y": 52.6
+      }
+    },
+    {
+      "id": "lynx",
+      "displayName": "Eurasian lynx",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "Solitary forest felid and flagship single-species predator. Single species (Lynx lynx) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Summer modeled diet is almost purely ungulates (97.51% across 2 raw summer links: Capreolus capreolus, Cervus elaphus), with small bird, hare and vole shares (passerines/unidentified birds, hare and voles/mice each under 1.5% of its modeled summer diet). Cascade simulation: wave 1: releases European hare, Passerines & unidentified birds, Ungulates and Voles and mice from predation. Removing Ungulates collapses lynx alongside wolf because lynx loses 97.5% of its modeled diet (well above the >70% collapse threshold). Note on layout tier: lynx's narrow summer menu here is dominated by four low-baseline guilds (ungulates, hare, passerines/unidentified birds, voles/mice), so its unweighted guild-averaged TL (3.2) places it one band below wolf (which also links several higher-baseline minor prey guilds) even though both are apex carnivores of equal ecological standing (functionalRole top-consumer). Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.3 (Table4-3.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 0.5 individuals/10 km² and biomass 8.46 g/ha (= 8.46 kg per 10 km², juveniles counted at half adult mass). Prey-averaged trophic level 3.2 (= 1 + unweighted mean of the baseline trophic levels of its 4 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL). Predator→predator links (including wolf predation on lynx outside this matrix) are absent by source design.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_lynx"
+      },
+      "alsoKnownAs": [
+        "Lynx lynx"
+      ],
+      "layout": {
+        "x": 30,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "red-fox",
+      "displayName": "Red fox",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous canid mesopredator linking small-rodent predation and carrion scavenging. Single species (Vulpes vulpes) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Summer modeled diet spans 9 prey guilds led by voles/mice (57.32%), carrion (24.15%) and hare (15.37%). Cascade simulation: wave 1: releases Amphibians, Carrion (carcasses), European hare, Other birds, Passerines & unidentified birds, Reptiles, Shrews, moles & hedgehogs, Squirrels, dormice & beaver and Voles and mice from predation. Removing Carrion costs it 24.2% of its modeled food (stressed, under 30%) and removing Voles and mice causes severe stress. Plant foods and prey items outside the modeled matrix were excluded upstream and remaining shares renormalized by the source. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.11 (Table4-11.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 2.14 individuals/10 km² and biomass 9.49 g/ha (= 9.49 kg per 10 km², juveniles counted at half adult mass). Prey-averaged trophic level 3.4 (= 1 + unweighted mean of the baseline trophic levels of its 9 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Red_fox"
+      },
+      "alsoKnownAs": [
+        "Vulpes vulpes"
+      ],
+      "layout": {
+        "x": 22,
+        "y": 52.0
+      }
+    },
+    {
+      "id": "raccoon-dog",
+      "displayName": "Raccoon dog",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-native canid generalist and the forest's most carrion-dependent consumer in this matrix. Single species (Nyctereutes procyonoides) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Taxonomy note: Table5-1.csv misfiles raccoon dog under 'Mustelidae'; it is a canid (Canidae), kept here as its own single-species node exactly as the verified spec directs without changing any diet number. Summer modeled diet spans 6 guilds: carrion leads at 37.19%, ahead of amphibians and birds. Raw summer carrion in Table 4.14 was 28.6% of diet biomass, renormalized to 37.19% after the authors' filters. Cascade simulation: wave 1: releases Amphibians, Carrion (carcasses), Other birds, Passerines & unidentified birds, Shrews, moles & hedgehogs and Voles and mice from predation. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.14 (Table4-14.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 6.81 individuals/10 km² and biomass 25.13 g/ha (= 25.13 kg per 10 km², juveniles counted at half adult mass). Prey-averaged trophic level 3.4 (= 1 + unweighted mean of the baseline trophic levels of its 6 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Raccoon_dog"
+      },
+      "alsoKnownAs": [
+        "Nyctereutes procyonoides"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 52.0
+      }
+    },
+    {
+      "id": "small-mustelids",
+      "displayName": "Stoats & weasels",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small rodent-specialist mustelids. Functional group pooling 2 source predator compartments — stoat (Mustela erminea) and least weasel (Mustela nivalis) — because both are small mustelids whose summer diets are dominated by small rodents and merging them along family guild lines keeps the 21 source predators within 10 predator nodes. Resolution statement: stoat and weasel diets WERE measured separately in the monograph, so pooling blends two measured diets rather than resolving one; the merge is consumption-weighted, giving stoat (83.4% voles/mice, 16.6% amphibians) and weasel (88.9% voles/mice) representation proportional to their population food intake. Pooled summer diet is led by Voles and mice (88.4%), with smaller shares of shrews/moles/hedgehogs, amphibians and birds. Cascade simulation: wave 1: releases Amphibians, Passerines & unidentified birds, Shrews, moles & hedgehogs and Voles and mice from predation. Removing Voles and mice therefore collapses this guild in wave 1. Monograph diet sources: Tables 4.19 (stoat, Table4-19.csv) and 4.21 (weasel, Table4-21.csv) (Jędrzejewska & Jędrzejewski 1998). Summing monograph Table 3.3 values (PredPostBreedingBiomass.csv) across its 2 species gives post-breeding density 55.38 individuals/10 km² and biomass 4.48 g/ha (= kg per 10 km², juveniles at half adult mass; sums are curator additions of reported species values). Prey-averaged trophic level 3.7 (= 1 + unweighted mean of the baseline trophic levels of its 4 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mustelidae"
+      },
+      "layout": {
+        "x": 38,
+        "y": 58.0
+      }
+    },
+    {
+      "id": "medium-mustelids",
+      "displayName": "Medium mustelids",
+      "kind": "functional-group",
+      "trophicLevel": 3.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mid-sized mustelid carnivores with contrasting terrestrial and aquatic diets. Functional group pooling 3 source predator compartments — pine marten (Martes martes), European polecat (Mustela putorius) and American mink (Mustela vison, non-native in Białowieża; source name kept verbatim) — grouped by mustelid family/size guild because 21 source predators must fit into 10 predator nodes without merging mustelids with canids or felids. Pooling cost is explicit: unmerged modeled summer diets differ sharply (marten 79.7% voles/mice and 13.3% passerines/unidentified birds; polecat 62.3% amphibians and 19.0% voles/mice; mink 45.8% fish/crayfish and 36.5% amphibians), so the merged guild is a blended diet, not a real single-species niche. Harvest weighting by each species' summer population food intake weights common marten and polecat more than scarce mink. Pooled summer diet: Voles and mice 47.5%, Amphibians 32.0%, Shrews, moles & hedgehogs 7.9%, Passerines & unidentified birds 7.1%. Cascade simulation: wave 1: releases Amphibians, Bats (unidentified), Fish and crayfish, Other birds, Passerines & unidentified birds, Reptiles, Shrews, moles & hedgehogs, Squirrels, dormice & beaver, Voles and mice and Woodpeckers from predation. Monograph diet sources: Tables 4.17 (pine marten, Table4-17.csv), 4.23 (polecat, Table4-23.csv) and 4.27 (American mink, Table4-27.csv) (Jędrzejewska & Jędrzejewski 1998). Summing monograph Table 3.3 values (PredPostBreedingBiomass.csv) across its 3 species gives post-breeding density 27.21 individuals/10 km² and biomass 23.91 g/ha (= kg per 10 km², juveniles at half adult mass; sums are curator additions of reported species values). Prey-averaged trophic level 3.65 (= 1 + unweighted mean of the baseline trophic levels of its 10 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mustelidae"
+      },
+      "layout": {
+        "x": 62,
+        "y": 57.0
+      }
+    },
+    {
+      "id": "otter",
+      "displayName": "Eurasian otter",
+      "kind": "species",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Semi-aquatic apex predator of forest rivers and wetlands. Single species (Lutra lutra) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Summer modeled diet is dominated by two aquatic/wetland guilds — fish and crayfish (57.30%) and amphibians (38.62%) — which together supply 95.92% of modeled intake, reflecting Białowieża otters' reliance on frogs alongside fish; small bird shares make up the remainder. Cascade simulation: wave 1: releases Amphibians, Fish and crayfish, Other birds and Passerines & unidentified birds from predation. Removing Fish and crayfish (57.3% loss) or Amphibians (38.6% loss) severely stresses otter, but no single-prey removal exceeds the >70% collapse threshold. Otter is placed with the other upper predators in the 'Upper-level consumers' band (trophic level 3.67). Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.25 (Table4-25.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 0.31 individuals/10 km² and biomass 1.47 g/ha (= 1.47 kg per 10 km², juveniles counted at half adult mass).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_otter"
+      },
+      "alsoKnownAs": [
+        "Lutra lutra",
+        "European otter"
+      ],
+      "layout": {
+        "x": 86,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "badger",
+      "displayName": "European badger",
+      "kind": "species",
+      "trophicLevel": 3.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fossorial omnivore with a striking summer earthworm specialization. Single species (Meles meles) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). In the modeled summer diet, earthworms are 77.14% of intake and amphibians 16.75%, with shrews/moles/hedgehogs and trace small mammals/birds making up the rest. In raw monograph Table 4.15, earthworms were 70.0% of summer diet biomass (90.8% occurrence); plant litter, fruits, beetles and tree seeds plus sub-10% carrion (0.31% raw) and other non-modeled items were excluded upstream and the remainder renormalized to 100% by ConvertRawDietPref.R. Cascade simulation: wave 1: releases Amphibians, Earthworms, Passerines & unidentified birds, Reptiles, Shrews, moles & hedgehogs and Voles and mice from predation. Removing Earthworms therefore makes badger lose 77.1% of its modeled food and 'collapse' in wave 1, releasing 5 other prey guilds in wave 2 — a structural upper bound on this modeled slice, not a claim that real badgers with access to unmodeled plant foods die. Badger's winter intake is 0/NA in the source, another reason we ship summer only. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Table 4.15 (Table4-15.csv). Monograph Table 3.3 (PredPostBreedingBiomass.csv) reports post-breeding density 0.5 individuals/10 km² and biomass 5.68 g/ha (= 5.68 kg per 10 km², juveniles counted at half adult mass). Prey-averaged trophic level 3.65 (= 1 + unweighted mean of the baseline trophic levels of its 6 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_badger"
+      },
+      "alsoKnownAs": [
+        "Meles meles"
+      ],
+      "layout": {
+        "x": 52,
+        "y": 57.0
+      }
+    },
+    {
+      "id": "diurnal-raptors",
+      "displayName": "Diurnal raptors",
+      "kind": "functional-group",
+      "trophicLevel": 3.57,
+      "functionalRole": "top-consumer",
+      "description": "Six diurnal birds of prey merged along raptor guild lines. Functional group pooling 6 source predator compartments — Eurasian goshawk (Accipiter gentilis), Eurasian sparrowhawk (Accipiter nisus), common buzzard (Buteo buteo), lesser spotted eagle (Aquila pomarina), Eurasian hobby (Falco subbuteo) and European honey buzzard (Pernis apivorus) — grouped because six separate diurnal raptor nodes plus all other predators would crowd out mammal flagship predators under the 25-node ceiling. Pooling blends contrasting niches, disclosed per species (unmerged modeled summer shares): goshawk 65.0% passerines/unidentified birds, sparrowhawk 84.3% passerines, hobby 96.6% birds by biomass (beetles are 41.7% of hobby occurrences but only ~1.0% of biomass in Table4-40.csv), buzzard 39.4% shrews/moles/hedgehogs (raw mole alone 32.4% in Table 4.32), and honey buzzard 94.8% Hymenoptera wasp nests (diluted in the merged pool, see Hymenoptera node). Harvest weighting uses each species' post-breeding density and summer days present (hobby 124 days vs 168 for the other five, Table 5.1, already reflected in IntakePrey_S). Pooled summer diet is led by passerines/unidentified birds (41.0%), shrews/moles/hedgehogs (21.1%), voles/mice (12.9%) and Hymenoptera (9.7%), across 12 prey guilds in total. Cascade simulation: wave 1: releases Amphibians, Bats (unidentified), Fish and crayfish, European hare, Hymenoptera, Other birds, Passerines & unidentified birds, Reptiles, Shrews, moles & hedgehogs, Squirrels, dormice & beaver, Voles and mice and Woodpeckers from predation. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Tables 4.30 (goshawk), 4.31 (sparrowhawk), 4.32 (buzzard), 4.35 (lesser spotted eagle), 4.40 (hobby) and p. 268 (honey buzzard, p268.csv). Summing monograph Table 3.3 values (PredPostBreedingBiomass.csv) across its 6 species gives post-breeding density 33.71 individuals/10 km² and biomass 25.47 g/ha (= kg per 10 km², juveniles at half adult mass; sums are curator additions of reported species values). Prey-averaged trophic level 3.57 (= 1 + unweighted mean of the baseline trophic levels of its 12 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bird_of_prey"
+      },
+      "layout": {
+        "x": 72,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "owls",
+      "displayName": "Owls",
+      "kind": "functional-group",
+      "trophicLevel": 3.49,
+      "functionalRole": "top-consumer",
+      "description": "Nocturnal avian predators dominated by vole and mouse predation. Functional group pooling 4 source predator compartments of the Raptor clade that hunt by night — tawny owl (Strix aluco), pygmy owl (Glaucidium passerinum), Tengmalm's owl (Aegolius funereus) and long-eared owl (Asio otus) — combined by taxon and nocturnal raptor guild because four separate owl nodes would exceed the 10-predator / 25-node budget. Unmerged modeled summer diets vary: long-eared owl 98.8% voles/mice, Tengmalm's owl 77.7%, tawny owl 51.2%, pygmy owl 41.7% voles/mice plus 57.4% passerines/unidentified birds. Tawny owl's larger population harvest (29.9 N/10 km² post-breeding density) carries most weight. Pooled summer diet is Voles and mice 53.2%, Passerines & unidentified birds 16.9%, Shrews, moles & hedgehogs 15.1%, Amphibians 12.6% (7 prey guilds in all). Cascade simulation: wave 1: releases Amphibians, European hare, Passerines & unidentified birds, Shrews, moles & hedgehogs, Squirrels, dormice & beaver, Voles and mice and Woodpeckers from predation. Removing Voles and mice severely stresses owls rather than collapsing them. Monograph diet source (Jędrzejewska & Jędrzejewski 1998): Tables 4.42 (tawny owl), 4.45 (pygmy owl; source header spells Comon_name), 4.46 (Tengmalm's owl) and 4.47 (long-eared owl). Summing monograph Table 3.3 values (PredPostBreedingBiomass.csv) across its 4 species gives post-breeding density 34.75 individuals/10 km² and biomass 15.34 g/ha (= kg per 10 km², juveniles at half adult mass; sums are curator additions of reported species values). Prey-averaged trophic level 3.49 (= 1 + unweighted mean of the baseline trophic levels of its 7 linked prey guilds, curator-computed to 2 decimals per atlas guild-web convention; diet weights drive edge loss, not this TL).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Owl"
+      },
+      "layout": {
+        "x": 46,
+        "y": 53.8
+      }
+    },
+    {
+      "id": "ungulates",
+      "displayName": "Ungulates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Large hoofed mammals forming the foundation of the wolf–lynx guild. Functional group pooling all 4 source 'Ungulate' clade compartments — European bison (Bison bonasus), red deer (Cervus elaphus), roe deer (Capreolus capreolus) and wild boar (Sus scrofa) — by the monograph's own Ungulate prey category because these four species share the large-herbivore ungulate niche and must occupy one guild under the 25-node ceiling. 2 predator nodes consume this guild in summer; largest shares of consumer diets are Eurasian lynx (97.51%), Grey wolf (96.66%). Cascade simulation: wave 1: collapses Eurasian lynx (97.5% diet lost), Grey wolf (96.7% diet lost) → wave 2: releases Amphibians, European hare, Passerines & unidentified birds, Reptiles, Squirrels, dormice & beaver and Voles and mice from predation. Bison disclosure: in the monograph's own wolf summer table (Table4-8.csv), European bison has 0% summer occurrence and 0% summer biomass share (1.8% in winter), so bison contributes NO summer edge; summer ungulate links come from red deer, roe deer and wild boar (bison's wolf link is winter-only and this web never unions winter with summer). Undetermined deer/cervid fractions were distributed across roe and red deer by ConvertRawDietPref.R. Curator trophic level 2.0 (herbivore baseline; plant foods unmeasured); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ungulate"
+      },
+      "layout": {
+        "x": 6,
+        "y": 24.0
+      }
+    },
+    {
+      "id": "hare",
+      "displayName": "European hare",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The forest's hare and its only lagomorph compartment. Single species (Lepus europaeus) measured as its own compartment in the monograph diet tables — kept at source resolution (kind = species). Source labels are Lepus_europaeus and Brown_hare (brown hare is a common name of European hare). All documented summer consumers with exact diet shares: 5 predator nodes consume this guild in summer; largest shares of consumer diets are Red fox (15.37%), Eurasian lynx (1.04%), Grey wolf (0.90%). Cascade simulation: wave 1: stresses Diurnal raptors, Eurasian lynx, Owls, Red fox and Grey wolf. Removing hare stresses its consumers only moderately because every consumer retains alternative food. No plant→hare links exist because herbivore diets were outside the source model. Curator trophic level 2.0 (strict herbivore eating level-1 plants; plants themselves are not nodes here).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/European_hare"
+      },
+      "alsoKnownAs": [
+        "Lepus europaeus",
+        "Brown hare"
+      ],
+      "layout": {
+        "x": 12,
+        "y": 24.0
+      }
+    },
+    {
+      "id": "voles-and-mice",
+      "displayName": "Voles and mice",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Small ground-dwelling rodents — the central prey bottleneck of Białowieża's summer predators, eaten by 9 of our 10 predator nodes (every one except otter). Functional group pooling 13 source 'Rodent' clade compartments — voles, mice, rats, water vole and birch mouse — separated from the 4 woody/arboreal rodent compartments (squirrel, two dormice, beaver) into their own guild because ground voles and mice share small herbivorous/granivorous rodent niches and are hunted together, whereas 13 separate small-rodent nodes would exceed the 25-node budget. Source members (13): Apodemus agrarius, Apodemus flavicollis, Apodemus sylvaticus, Arvicola terrestris, Clethrionomys glareolus, Micromys minutus, Microtus agrestis, Microtus arvalis, Microtus oeconomus, Mus musculus, Pitymys subterraneus, Rattus norvegicus, Sicista betulina. Genus-level Microtus_sp., Apodemus_sp. and undetermined vole/mouse/rodent diet fractions were distributed across listed congeners/model taxa by ConvertRawDietPref.R before renormalization. 9 predator nodes consume this guild in summer; largest shares of consumer diets are Stoats & weasels (88.38%), Red fox (57.32%), Owls (53.22%). Cascade simulation: wave 1: collapses Stoats & weasels (88.4% diet lost); severely stresses Medium mustelids (47.5%), Owls (53.2%), Red fox (57.3%); stresses European badger, Diurnal raptors, Eurasian lynx, Raccoon dog and Grey wolf → wave 2: releases Amphibians, Passerines & unidentified birds and Shrews, moles & hedgehogs from predation. This is the web's richest multi-wave cascade. Summer membership: 12 of 13 compartments have summer diet share; Apodemus agrarius has 0% summer share and adds no summer edge. Curator trophic level 2.3 (mostly herbivorous/granivorous rodents with minor omnivory); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rodent"
+      },
+      "layout": {
+        "x": 24,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "squirrels-dormice-beaver",
+      "displayName": "Squirrels, dormice & beaver",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Arboreal and woody-plant rodents — tree squirrel, two dormice and beaver. Functional group pooling 4 source 'Rodent' clade compartments — Eurasian red squirrel (Sciurus vulgaris), edible dormouse (Glis glis), forest dormouse (Dryomys nitedula) and Eurasian beaver (Castor fiber) — separated from voles/mice because all four rely on tree seeds, nuts, fruits, buds or bark/wood rather than ground grass/sedge vole niches, and grouping 4 species into one woody-rodent guild fits the node budget while preserving wolf's beaver predation. Source members: Castor fiber, Dryomys nitedula, Glis glis, Sciurus vulgaris. All 4 compartments have documented summer diet share. Wolf's link to this guild comes from a single raw species link (beaver, 2.30% of wolf's modeled summer diet). 5 predator nodes consume this guild in summer; largest shares of consumer diets are Diurnal raptors (2.34%), Grey wolf (2.30%), Owls (1.58%). Cascade simulation: wave 1: stresses Diurnal raptors, Medium mustelids, Owls, Red fox and Grey wolf. Curator trophic level 2.1 (herbivore/granivore baseline; plant diets unmeasured); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rodent"
+      },
+      "layout": {
+        "x": 18,
+        "y": 26.0
+      }
+    },
+    {
+      "id": "shrews-moles-hedgehog",
+      "displayName": "Shrews, moles & hedgehogs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small insectivorous mammals of soil and leaf litter — plus the hedgehog the source groups with them. Functional group pooling all 7 compartments of the source's 'Shrew/Mole' clade verbatim: Erinaceus concolor, Neomys anomalus, Neomys fodiens, Sorex araneus, Sorex caecutiens, Sorex minutus, Talpa europaea. We keep them together because they are all small invertebrate-hunting mammals that the source itself grouped in one clade — and we explicitly disclose that hedgehog (Erinaceus concolor, source name; family Erinaceidae) is taxonomically neither shrew nor mole but was placed in this clade by the authors. All 7 compartments are summer-active. 7 predator nodes consume this guild in summer; largest shares of consumer diets are Diurnal raptors (21.07%), Owls (15.05%), Raccoon dog (8.84%). Common buzzard is a heavy mole predator in this dataset (raw Table 4.32 mole 32.4% of summer biomass diet; modeled buzzard share 39.4% for the whole shrew/mole/hedgehog guild from 34.31% modeled mole), giving this guild a large 21.1% share of pooled Diurnal raptors' food. Cascade simulation: wave 1: stresses European badger, Diurnal raptors, Medium mustelids, Owls, Raccoon dog, Red fox and Stoats & weasels. Curator trophic level 3.0 (insectivore guild baseline; invertebrate prey not modeled); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eulipotyphla"
+      },
+      "layout": {
+        "x": 60,
+        "y": 44.0
+      }
+    },
+    {
+      "id": "bats",
+      "displayName": "Bats (unidentified)",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Unidentified bat prey recorded without species resolution. Functional group representing the source's single 'Undet._bats' compartment (Clade 'Bat') — it pools undetermined bats because predator tables recorded bat remains only as 'undetermined bats' rather than species, so it is not a single species and is never split. Source body mass for this compartment is 14 g in SpDensBiomass.csv (InitDensity_Nha 0.02 N/ha). Only 2 trace summer links are drawn from this node: weights 5.2e-05 to Medium mustelids and 4.2e-05 to Diurnal raptors (both under 0.01% of the consumer's diet, displayed as 'less than 1%' in cascade summaries). Cascade simulation: wave 1: stresses Diurnal raptors and Medium mustelids. Curator trophic level 2.8 (insectivorous-mammal baseline convention); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Chiroptera"
+      },
+      "layout": {
+        "x": 66,
+        "y": 40.0
+      }
+    },
+    {
+      "id": "passerines-and-unidentified-birds",
+      "displayName": "Passerines & unidentified birds",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Songbirds plus the source's unresolved bird/egg compartment — top food of the diurnal raptor guild and the web's largest pool. Functional group pooling 46 source 'Passerine' compartments together with the 1 'Undet._birds' compartment (47 in total) because 47 individual small-bird compartments would make a legible 25-node web impossible. Pooled source compartments (47): Acrocephalus sp., Aegithalos caudatus, Alauda arvensis, Anthus sp., Carduelis cannabina, Carduelis carduelis, Carduelis chloris, Carduelis spinus, Certhia familiaris, Coccothraustes coccothraustes, Corvus corone, Corvus frugilegus, Emberiza citrinella, Emberiza schoeniclus, Erithacus rubecula, Ficedula albicollis, Ficedula hypoleuca, Fringilla coelebs, Garrulus glandarius, Hippolais icterina, Hirundo rustica, Lanius collurio, Motacilla alba, Motacilla flava, Nucifraga caryocatactes, Oriolus oriolus, Parus caeruleus, Parus major, Phoenicurus phoenicurus, Phylloscopus collybita, Phylloscopus sibilatrix, Prunella modularis, Pyrrhula pyrrhula, Regulus regulus, Riparia riparia, Saxicola rubetra, Serinus serinus, Sitta europaea, Sturnus vulgaris, Sylvia atricapilla, Sylvia communis, Sylvia sp., Troglodytes troglodytes, Turdus iliacus, Turdus merula, Turdus philomelos, Undet. birds. Upstream resolution caveats from ConvertRawDietPref.R, disclosed: (1) 'Undet._birds' absorbs undetermined small/medium bird labels AND bird-egg entries (e.g. 'Bird_egg' in badger Table 4.15 mapped to Comment='Undet._birds'), so this pool includes bird eggs as well as birds; (2) genus-level shares (Turdus sp., Carduelis sp. etc.) were split equally across listed congeners; (3) honey buzzard's p. 268 'Undet._birds' share was placed equally on 4 bird species (Columba palumbus, Erithacus rubecula, Turdus merula, Turdus philomelos) by the authors' script. Muscicapa striata (spotted flycatcher) is NOT among these 47: its PredPref share is 0 from every predator and it is absent from the source's 145-node active table. All 47 compartments have summer diet share. 10 predator nodes consume this guild in summer; largest shares of consumer diets are Diurnal raptors (40.97%), Owls (16.86%), Raccoon dog (14.56%). Unmerged, birds are 96.6% of hobby's and 84.3% of sparrowhawk's modeled summer diet. Cascade simulation: wave 1: severely stresses Diurnal raptors (41.0%); stresses European badger, Eurasian lynx, Medium mustelids, Eurasian otter, Owls, Raccoon dog, Red fox, Stoats & weasels and Grey wolf. Curator trophic level 2.5 (mixed granivore/insectivore/omnivore songbird guild baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Passerine"
+      },
+      "layout": {
+        "x": 30,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "woodpeckers",
+      "displayName": "Woodpeckers",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Woodpeckers and wryneck (Piciformes) of forest trunks and dead wood. Functional group pooling all 8 source 'Piciforme' clade compartments — Dendrocopos leucotos, Dendrocopos major, Dendrocopos medius, Dendrocopos minor, Dryocopus martius, Jynx torquilla, Picoides tridactylus, Picus viridis — kept as one guild by the source's own Piciforme taxonomic order because they share wood-associated insect/ants foraging and only 8 taxa were recorded; genus-level Dendrocopos sp. diet shares were distributed across listed Dendrocopos species by the source. All 8 compartments have summer diet share. 3 predator nodes consume this guild in summer; largest shares of consumer diets are Diurnal raptors (6.02%), Medium mustelids (0.41%), Owls (0.04%). Cascade simulation: wave 1: stresses Diurnal raptors, Medium mustelids and Owls. Curator trophic level 2.5 (insectivorous bird baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Woodpecker"
+      },
+      "layout": {
+        "x": 36,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "other-birds",
+      "displayName": "Other birds",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Remaining non-passerine, non-woodpecker birds — ducks, swans, waders, gull, grouse, partridge, pigeons, cuckoo and hoopoe. Functional group pooling 12 source bird compartments spanning 6 source orders (2 Anseriforme, 4 Charadriiforme, 2 Galliforme, 2 Columbiforme, 1 Cuculiforme, 1 Bucerotiforme — waterfowl, waders/gulls, gamebirds, pigeons, cuckoo and hoopoe named in Stage-2's grouping plan) into one residual avian guild because passerines (46) and woodpeckers (8) already occupy two separate bird guilds and 12 additional bird compartments cannot each be nodes under the 25-node ceiling. Explicit members: Anas sp., Bonasa bonasia, Columba livia, Columba palumbus, Cuculus canorus, Cygnus sp., Larus ridibundus, Perdix perdix, Scolopax rusticola, Tringa ochropus, Upupa epops, Vanellus vanellus. This is admittedly a taxonomically mixed residual guild (herbivorous/granivorous waterfowl, gamebirds and pigeons alongside invertivorous waders, gulls, cuckoo and hoopoe) — aggregation cost stated plainly. Summer membership: 11 of 12 contribute summer links; Cygnus sp. swans have 0% summer share (only a 2.34% guild total in raccoon dog's modeled summer diet comes from other members — swan itself is 0.67% modeled winter share in winter, excluded here). 5 predator nodes consume this guild in summer; largest shares of consumer diets are Eurasian otter (2.83%), Raccoon dog (2.34%), Diurnal raptors (2.04%). Cascade simulation: wave 1: stresses Diurnal raptors, Medium mustelids, Eurasian otter, Raccoon dog and Red fox. Curator trophic level 2.6 (mixed herbivorous/invertivorous bird baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bird"
+      },
+      "layout": {
+        "x": 56,
+        "y": 36.0
+      }
+    },
+    {
+      "id": "reptiles",
+      "displayName": "Reptiles",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "The three reptile prey compartments of Białowieża. Functional group pooling all 3 source 'Reptile' clade compartments — Anguis fragilis, Lacerta sp., Natrix natrix — because only three reptile taxa were modeled and pooling by reptile class preserves their combined predator links within the node budget. Lacerta sp. is kept at the source's genus-level resolution (never split into lizard species). Source preprocessing note: ConvertRawDietPref.R assigned wolf's raw 'Undet._reptile' percentage directly to Natrix natrix (grass snake), so snake's link from wolf includes that undetermined-reptile share. All 3 compartments have summer diet share. 5 predator nodes consume this guild in summer; largest shares of consumer diets are Diurnal raptors (2.15%), European badger (0.02%), Red fox (0.01%). Cascade simulation: wave 1: stresses European badger, Diurnal raptors, Medium mustelids, Red fox and Grey wolf. Curator trophic level 3.1 (insectivore/carnivore reptile baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Reptile"
+      },
+      "layout": {
+        "x": 74,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "amphibians",
+      "displayName": "Amphibians",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Frogs and toads — a major summer prey base for otters, mustelids and raccoon dog in Białowieża. Functional group pooling all 6 source 'Amphibian' clade compartments — Bufo sp., Pelobates fuscus, Rana arvalis, Rana esculenta, Rana temporaria, Undet. amphibians — grouped by the source's own Amphibian clade because anuran species share wet forest habitats and 6 separate frog/toad nodes would exceed the node ceiling alongside fish and birds. Undet._amphibians is the source's unidentified-amphibian pool, Bufo sp. is kept at genus level and also receives raw undetermined-toad entries, and the authors distributed undetermined-amphibian fractions across listed model amphibians before renormalizing. Summer membership: 5 of 6 compartments have summer diet share; Rana esculenta (edible frog, source species label kept verbatim) has 0% summer share in otter's table and contributes only winter links not drawn here. 9 predator nodes consume this guild in summer; largest shares of consumer diets are Eurasian otter (38.62%), Medium mustelids (32.03%), Raccoon dog (28.48%). Cascade simulation: wave 1: severely stresses Medium mustelids (32.0%), Eurasian otter (38.6%); stresses European badger, Diurnal raptors, Owls, Raccoon dog, Red fox, Stoats & weasels and Grey wolf. Curator trophic level 3.0 (insectivorous amphibian baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Amphibian"
+      },
+      "layout": {
+        "x": 76,
+        "y": 44.0
+      }
+    },
+    {
+      "id": "fish-and-crayfish",
+      "displayName": "Fish and crayfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Aquatic prey of streams and wetlands: 14 fish compartments plus one crayfish compartment. Functional group pooling all 14 source 'Fish' compartments and the single crustacean 'Astacus sp.' — fish members: Abramis brama, Blicca bjoerkna, Carassius carassius, Esox lucius, Gasterosteus aculeatus, Gobio gobio, Gymnocephalus cernuus, Leuciscus idus, Lota lota, Misgurnus fossilis, Perca fluviatilis, Rutilus rutilus, Scardinius erythrophthalmus, Tinca tinca; crustacean: Astacus sp. Why pooled: 15 aquatic species cannot each be a node and fish dominate aquatic vertebrate prey of otter and mink; Astacus sp. (crayfish, 32 g body mass in SpDensBiomass.csv) is folded into this aquatic guild rather than given a separate single-link node because its raw share of otter's summer diet is only 0.11% (it was also dropped from paper Fig. 1 by SeasonalFoodweb.R alongside the 'Other' resources). Composition caveat: fish members span omnivorous cyprinids/loaches and piscivorous northern pike (Esox lucius), perch (Perca fluviatilis) and burbot (Lota lota), so this is an aquatic habitat guild rather than a uniform trophic diet. Summer membership: 9 fish species plus Astacus sp. contribute summer links; 5 fish (Abramis brama, Leuciscus idus, Misgurnus fossilis, Scardinius erythrophthalmus, Tinca tinca) have 0% summer share (winter-only otter prey) and add no summer edges. 3 predator nodes consume this guild in summer; largest shares of consumer diets are Eurasian otter (57.30%), Medium mustelids (4.90%), Diurnal raptors (0.00%). Cascade simulation: wave 1: severely stresses Eurasian otter (57.3%); stresses Diurnal raptors and Medium mustelids. Curator trophic level 2.6 (mixed omnivore/carnivore aquatic prey baseline); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Fish"
+      },
+      "layout": {
+        "x": 86,
+        "y": 36.0
+      }
+    },
+    {
+      "id": "earthworms",
+      "displayName": "Earthworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Earthworms — badger's staple summer food and the driver of a striking single-link collapse cascade. Functional group representing the source's single 'Lumbricidae_sp.' compartment, which pools earthworms of family Lumbricidae because monograph diet tables (notably badger Table 4.15) listed 'Earthworm' at family level rather than by species — so it is not one species and cannot be split. Raw monograph shares: badger 70.0% of summer diet biomass (90.8% occurrence); raccoon dog 7.9%; marten and polecat '+' trace; fox 0% in summer. Crucial filter disclosure: ConvertRawDietPref.R removed constant-resource links below 10% in BOTH seasons (dropping raccoon dog's 7.9% earthworm link and traces) and renormalized remaining diets to 100%, so badger's earthworm share becomes 77.14% and Earthworms→Badger is the ONLY drawn summer edge from this node. Cascade simulation: wave 1: collapses European badger (77.1% diet lost) → wave 2: releases Amphibians, Passerines & unidentified birds, Reptiles, Shrews, moles & hedgehogs and Voles and mice from predation. Removing Earthworms collapses badger in wave 1 and releases badger's 5 other modeled summer prey guilds in wave 2 (with the caveat, stated on badger's node, that unmodeled plant foods are outside this matrix). Curator trophic level 2.0 (detritivore baseline — level-2 consumer of level-1 soil detritus; detritus itself is not drawn); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Earthworm"
+      },
+      "layout": {
+        "x": 40,
+        "y": 24.0
+      }
+    },
+    {
+      "id": "hymenoptera",
+      "displayName": "Hymenoptera",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hymenoptera (wasps, bees, ants) — social wasp nests above all — and the signature specialist food of the honey buzzard. Functional group representing the source's order-level 'Hymenoptera' compartment, which pools Hymenoptera prey because monograph diet tables recorded wasp/bee/bumblebee nests (Comment='Hymenoptera') jointly rather than by insect species biomass; for honey buzzard, p268.csv identifies the item explicitly as Wasps_nests / Vespula vulgaris (94.8% of summer diet biomass). Filter disclosure: Hymenoptera is a constant resource in the authors' script and links below 10% were dropped — small raw summer Hymenoptera shares for marten (0.6%), badger (0.2%) and raccoon dog (0.11%) were removed, leaving ONLY the honey buzzard link in PredPref.csv. After harvest-weighted merging of honey buzzard with five other raptors, Hymenoptera→Diurnal raptors carries weight 0.096545 (9.65% of pooled raptor food, not 94.8%) — an honest demonstration of how functional-group pooling dilutes a specialist's niche. SeasonalFoodweb.R dropped Hymenoptera from paper Fig. 1 for lack of a population growth rate; we keep it as a web node so wasp-nest predation is not erased from the diet web. Cascade simulation: wave 1: stresses Diurnal raptors. Curator trophic level 2.4 (mixed nectar/insect-larval diet baseline; insect diets unmeasured); the study measured predator diets of this prey but did not model the prey's own food, so this baseline is a disclosed curator convention rather than a published trophic level.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hymenoptera"
+      },
+      "layout": {
+        "x": 34,
+        "y": 32.0
+      }
+    },
+    {
+      "id": "carcass",
+      "displayName": "Carrion (carcasses)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Carrion — dead ungulate and livestock carcasses at the detritus base of the predator web. Functional group representing the source's 'Carcass' constant-resource category, which pools carcass items recorded under Comment='Carcass' across monograph diet tables (wild boar, roe deer, red deer and undetermined ungulate carcasses, plus cattle, sheep and horse carcasses in raw tables) because scavenged carrion was grouped as a non-living food pool rather than fresh-kill species biomass. It has no population growth rate and was dropped from paper Fig. 1; we include it because scavenging is a quantified part of fox and raccoon dog diets. Filter disclosure: ConvertRawDietPref.R kept Carcass links only when ≥10% of diet in summer OR winter, then renormalized — so raw summer carrion shares of raccoon dog (28.6%) and red fox (23.1%) survive (becoming 37.19% and 24.15% modeled summer diet shares), while smaller raw summer carrion shares for buzzard (3.0%), hobby (2.1%), lesser spotted eagle (1.7%), marten (1.3%), badger (0.31%) and wolf (0% summer raw, 1.2% winter) were removed upstream. Therefore ONLY two summer carrion edges are drawn (2 predator nodes consume this guild in summer; largest shares of consumer diets are Raccoon dog (37.19%), Red fox (24.15%)) — this is the source matrix's documented filter, not a claim that other predators never scavenge. Cascade simulation: wave 1: severely stresses Raccoon dog (37.2%); stresses Red fox. Trophic level 1.0 and functionalRole 'detritus' by standard carrion/detritus level-1 convention (producers and detritus are level 1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carrion"
+      },
+      "layout": {
+        "x": 24,
+        "y": 4.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amphibians",
+      "predator": "badger",
+      "weight": 0.167512
+    },
+    {
+      "prey": "amphibians",
+      "predator": "diurnal-raptors",
+      "weight": 0.02202
+    },
+    {
+      "prey": "amphibians",
+      "predator": "medium-mustelids",
+      "weight": 0.320302
+    },
+    {
+      "prey": "amphibians",
+      "predator": "otter",
+      "weight": 0.386183
+    },
+    {
+      "prey": "amphibians",
+      "predator": "owls",
+      "weight": 0.12604
+    },
+    {
+      "prey": "amphibians",
+      "predator": "raccoon-dog",
+      "weight": 0.284785
+    },
+    {
+      "prey": "amphibians",
+      "predator": "red-fox",
+      "weight": 0.002091
+    },
+    {
+      "prey": "amphibians",
+      "predator": "small-mustelids",
+      "weight": 0.035413
+    },
+    {
+      "prey": "amphibians",
+      "predator": "wolf",
+      "weight": 0.0001
+    },
+    {
+      "prey": "bats",
+      "predator": "diurnal-raptors",
+      "weight": 4.2e-05
+    },
+    {
+      "prey": "bats",
+      "predator": "medium-mustelids",
+      "weight": 5.2e-05
+    },
+    {
+      "prey": "carcass",
+      "predator": "raccoon-dog",
+      "weight": 0.371912
+    },
+    {
+      "prey": "carcass",
+      "predator": "red-fox",
+      "weight": 0.241531
+    },
+    {
+      "prey": "earthworms",
+      "predator": "badger",
+      "weight": 0.771435
+    },
+    {
+      "prey": "fish-and-crayfish",
+      "predator": "diurnal-raptors",
+      "weight": 3.8e-05
+    },
+    {
+      "prey": "fish-and-crayfish",
+      "predator": "medium-mustelids",
+      "weight": 0.048979
+    },
+    {
+      "prey": "fish-and-crayfish",
+      "predator": "otter",
+      "weight": 0.573046
+    },
+    {
+      "prey": "hare",
+      "predator": "diurnal-raptors",
+      "weight": 0.006033
+    },
+    {
+      "prey": "hare",
+      "predator": "lynx",
+      "weight": 0.010395
+    },
+    {
+      "prey": "hare",
+      "predator": "owls",
+      "weight": 0.006487
+    },
+    {
+      "prey": "hare",
+      "predator": "red-fox",
+      "weight": 0.153701
+    },
+    {
+      "prey": "hare",
+      "predator": "wolf",
+      "weight": 0.009005
+    },
+    {
+      "prey": "hymenoptera",
+      "predator": "diurnal-raptors",
+      "weight": 0.096545
+    },
+    {
+      "prey": "other-birds",
+      "predator": "diurnal-raptors",
+      "weight": 0.020381
+    },
+    {
+      "prey": "other-birds",
+      "predator": "medium-mustelids",
+      "weight": 0.00052
+    },
+    {
+      "prey": "other-birds",
+      "predator": "otter",
+      "weight": 0.028313
+    },
+    {
+      "prey": "other-birds",
+      "predator": "raccoon-dog",
+      "weight": 0.023407
+    },
+    {
+      "prey": "other-birds",
+      "predator": "red-fox",
+      "weight": 0.001046
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "badger",
+      "weight": 0.004629
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "diurnal-raptors",
+      "weight": 0.409683
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "lynx",
+      "weight": 0.013514
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "medium-mustelids",
+      "weight": 0.071289
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "otter",
+      "weight": 0.012458
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "owls",
+      "weight": 0.168647
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "raccoon-dog",
+      "weight": 0.145644
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "red-fox",
+      "weight": 0.016834
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "small-mustelids",
+      "weight": 0.015029
+    },
+    {
+      "prey": "passerines-and-unidentified-birds",
+      "predator": "wolf",
+      "weight": 0.001101
+    },
+    {
+      "prey": "reptiles",
+      "predator": "badger",
+      "weight": 0.00022
+    },
+    {
+      "prey": "reptiles",
+      "predator": "diurnal-raptors",
+      "weight": 0.021503
+    },
+    {
+      "prey": "reptiles",
+      "predator": "medium-mustelids",
+      "weight": 5.2e-05
+    },
+    {
+      "prey": "reptiles",
+      "predator": "red-fox",
+      "weight": 0.000105
+    },
+    {
+      "prey": "reptiles",
+      "predator": "wolf",
+      "weight": 0.0001
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "badger",
+      "weight": 0.041878
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "diurnal-raptors",
+      "weight": 0.210733
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "medium-mustelids",
+      "weight": 0.07886
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "owls",
+      "weight": 0.150544
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "raccoon-dog",
+      "weight": 0.088427
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "red-fox",
+      "weight": 0.00941
+    },
+    {
+      "prey": "shrews-moles-hedgehog",
+      "predator": "small-mustelids",
+      "weight": 0.065752
+    },
+    {
+      "prey": "squirrels-dormice-beaver",
+      "predator": "diurnal-raptors",
+      "weight": 0.02343
+    },
+    {
+      "prey": "squirrels-dormice-beaver",
+      "predator": "medium-mustelids",
+      "weight": 0.00052
+    },
+    {
+      "prey": "squirrels-dormice-beaver",
+      "predator": "owls",
+      "weight": 0.015755
+    },
+    {
+      "prey": "squirrels-dormice-beaver",
+      "predator": "red-fox",
+      "weight": 0.002091
+    },
+    {
+      "prey": "squirrels-dormice-beaver",
+      "predator": "wolf",
+      "weight": 0.023014
+    },
+    {
+      "prey": "ungulates",
+      "predator": "lynx",
+      "weight": 0.975052
+    },
+    {
+      "prey": "ungulates",
+      "predator": "wolf",
+      "weight": 0.96658
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "badger",
+      "weight": 0.014327
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "diurnal-raptors",
+      "weight": 0.129422
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "lynx",
+      "weight": 0.00104
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "medium-mustelids",
+      "weight": 0.475295
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "owls",
+      "weight": 0.532154
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "raccoon-dog",
+      "weight": 0.085826
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "red-fox",
+      "weight": 0.573191
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "small-mustelids",
+      "weight": 0.883806
+    },
+    {
+      "prey": "voles-and-mice",
+      "predator": "wolf",
+      "weight": 0.0001
+    },
+    {
+      "prey": "woodpeckers",
+      "predator": "diurnal-raptors",
+      "weight": 0.06017
+    },
+    {
+      "prey": "woodpeckers",
+      "predator": "medium-mustelids",
+      "weight": 0.00413
+    },
+    {
+      "prey": "woodpeckers",
+      "predator": "owls",
+      "weight": 0.000372
+    }
+  ]
+}
