@@ -1,0 +1,1423 @@
+{
+  "meta": {
+    "id": "azerbaijan-tetrapod-mosaic",
+    "name": "Azerbaijan Forest–Steppe Mosaic",
+    "location": "Azerbaijan — Greater & Lesser Caucasus and Kura steppe (868 grid cells)",
+    "biome": "grassland",
+    "lat": 40.2797,
+    "lng": 47.5376,
+    "provenance": "composite",
+    "tagline": "Leopards, vultures and wolves in a potential-link web of 868 grid cells — 431 tetrapods in 20 guilds",
+    "citations": [
+      "Maiorano, L., Montemaggiori, A., Ficetola, G.F., O'Connor, L. & Thuiller, W. (2020). TETRA-EU 1.0: A species-level trophic metaweb of European tetrapods. Global Ecology and Biogeography 29(9): 1452-1457. https://doi.org/10.1111/geb.13138 (TETRA-EU 1.0 database, Dryad https://doi.org/10.5061/dryad.jm63xsj7b, CC0 1.0; 11 basal food items in section 2.3; generic diet and species taxonomy tables cross-checked via CC0 mirror https://doi.org/10.5281/zenodo.3967895).",
+      "Galiana, N., Lurgi, M., Bastazini, V.A.G., Bosch, J., Cagnolo, L., Cazelles, K., Claramunt-Lopez, B., Emer, C., Fortin, M.-J., Grass, I., Hernandez-Castellano, C., Jauker, F., Leroux, S.J., McCann, K., McLeod, A.M., Montoya, D., Mulder, C., Osorio-Canadas, S., Reverte, S., Rodrigo, A., Steffan-Dewenter, I., Traveset, A., Valverde, S., Vazquez, D.P., Wood, S.A., Gravel, D., Roslin, T., Thuiller, W. & Montoya, J.M. (2022). Ecological network complexity scales with area. Nature Ecology & Evolution 6(3): 307-314. https://doi.org/10.1038/s41559-021-01644-4 (data archive data-empirical-nar.zip containing MASTER.bin10000_allhab_tresh0.Rdata, BARMdiet_binFUNDLINKS_50.RData, SppID.txt and GIS-map/mask10k: CC0 1.0 via Zenodo https://doi.org/10.5281/zenodo.5759911 and Dryad https://doi.org/10.5061/dryad.zcrjdfndg).",
+      "Mestre, F., Galiana, N., Bastazini, V.A.G., Gonzalez-del-Pliego, P. & Araujo, M.B. (2026). Contrasting Roles of Threatened and Non-Threatened Species in European Food Webs. Diversity and Distributions 32(2): e70133. https://doi.org/10.1111/ddi.70133 (figshare v5 https://doi.org/10.6084/m9.figshare.27969351.v5 explicitly extending study location to include Azerbaijan; workflow and local-web construction in FMestre1/red_listed_networks script 2.trophic_interaction_data.R).",
+      "Maiorano, L., Amori, G., Capula, M., Falcucci, A., Masi, M., Montemaggiori, A., Pottier, J., Psomas, A., Rondinini, C., Russo, D., Zimmermann, N.E., Boitani, L. & Guisan, A. (2013). Threats from Climate Change to Terrestrial Vertebrate Hotspots in Europe. PLoS ONE 8(9): e74989. https://doi.org/10.1371/journal.pone.0074989 (underlying 300 m habitat-conditioned tetrapod distribution maps that MASTER upscales to 10 x 10 km cells, per Galiana et al. 2021 Ecography 44:653-664, https://doi.org/10.1111/ecog.05229).",
+      "O'Connor, L.M.J., Pollock, L.J., Braga, J., Ficetola, G.F., Maiorano, L., Martinez-Almoyna, C., Montemaggiori, A., Ohlmann, M. & Thuiller, W. (2020). Unveiling the food webs of tetrapods across Europe through the prism of the Eltonian niche. Journal of Biogeography 47(1): 181-192. https://doi.org/10.1111/jbi.13773 (potential-link construction and co-occurrence realized-interaction regional web definition; open manuscript https://hal.science/hal-02462181).",
+      "Natural Earth (n.d.). 1:10m Cultural Vectors - Admin 0 Countries. https://www.naturalearthdata.com/ (public domain; used solely as national boundary polygon to select which source grid-cell centroids lie inside Azerbaijan, never as a species presence source)."
+    ],
+    "sourceUrl": "https://doi.org/10.5281/zenodo.5759911",
+    "licenseNote": "PROVENANCE & SCOPE: Curated potential-interaction web, NOT a field-observed local community matrix. Provenance is 'composite' (following atlas precedent for potential-link metawebs and model-assembled links) and every edge is qualitative because TETRA-EU supplies binary potential interactions, never diet percentages or energy flows. TETRA-EU links combine literature observations with morphological-similarity expansion, sister-species diets and taxonomic-family prey expansion (O'Connor et al. 2020 section 2.2; Maiorano et al. 2020), spanning eggs, larvae/young and adults of prey. Consequently the matrix is intentionally inclusive and contains generalist links that a short field study would not record; do not read a drawn link as proof of local feeding in a specific year. MATRIX & SPATIAL FILTER (VERIFIED STAGE-3): Species presence per 10 x 10 km cell comes from MASTER.bin10000_allhab_tresh0.Rdata ('master', 119,178 cells x 1,152 species codes; all-habitat threshold 0 layer of Maiorano et al. 2013 upscaled to 10 x 10 km) in Galiana et al. (2022)'s CC0 archive (Zenodo 10.5281/zenodo.5759911 / Dryad 10.5061/dryad.zcrjdfndg). Cell coordinates come from that archive's GIS-map/mask10k/reference_grid_10km.img (EPSG:3035, 10 km pixels) joined to PageName through reference_grid_10km.img.vat.dbf. Two independent cross-checks prove exact provenance: (1) all 118,292 cell centroids match the polygons of Mestre et al. (2026)'s sp_richness_15JUL shapefile to 0.00 m maximum distance; (2) subsetting BARMdiet_binFUNDLINKS_50.RData ('BARMdiet.binary', rows = consumer/predator, columns = prey/food item; orientation verified against known predator diets and TETRA-EU ID pairs) to master species codes per cell, removing diagonal self-loops and dropping zero-degree species reproduces Mestre's published per-cell species richness (spe_igraph) on 118,292 / 118,292 cells with zero error (100.00%). This establishes that we reconstructed Mestre's local-web machinery on the exact deposited master matrix without needing his un-deposited output-local-nets files. EXTENT: Selected all source local-web grid cells whose cell centroid lies inside Azerbaijan's Natural Earth 10m country polygon (all 868 such cells are present in Mestre's network layer; bbox of cell centroids 44.86-50.29 E, 38.43-41.83 N). These 868 cells span Greater Caucasus, Lesser Caucasus, Talysh and Kura steppe/lowland (using >25% cell-area overlap with the deposited EEA BiogeoRegions2016 polygons, a cell can overlap two regions: counts are 553 Steppic, 303 Alpine, 50 Anatolian, 15 Outside). The map pin (40.2797 N, 47.5376 E) is the arithmetic mean of the 868 cell centroids. Species pool of the extent = all species present in at least one selected cell (431 tetrapod codes shared by master and BARMdiet; 1,136 codes are shared overall after the 16 master codes absent from BARMdiet). LINK CONSTRUCTION: Between species in the pool, a tetrapod link (prey -> predator) is retained only if BARMdiet[predator, prey] == 1 (excluding the 30 diagonal cannibalism self-flags in BARM among pool species) AND at least one selected cell has BOTH species present in master (O'Connor's co-occurrence realized-interaction rule) — 11,377 species-level realized links among the 431 pool species. Aggregating to guilds never adds links: an inter-guild edge exists iff at least one member species pair has such a realized link (zero novel inter-group links; union rule). The 10,880 cross-guild species links collapse into 150 inter-guild edges; 497 within-guild species links are omitted as internal pool links (per-guild counts stated in node descriptions). Five basal food-item columns of BARMdiet are kept 1:1 at the source's measured category resolution (OtherPlantParts, SeedsNutsGrains, Fruits, Invertebrates, Fish), giving 69 resource-to-guild edges by the same member-union rule; 69 + 150 = 219 qualitative edges total, 0% weighted. The other six BARMdiet generic diet columns are omitted as nodes/edges to fit 25 nodes and avoid larval/trace-flag clutter: Algae (32 pool species across 6 guilds), Detritus (8 spp / 1 guild), DomesticAnimals (19 spp / 5 guilds — livestock/scavenging subsidy not drawn), MossesLichens (11 spp / 5 guilds), Mushrooms (17 spp / 6 guilds), Coprofagous (1 sp [Mauremys caspica] / 1 guild, coprophagia behavior). Omitting those columns removes documented minor links only; it never adds links. IMPORTANT DIET-FLAG CAVEAT: TETRA-EU food-item flags are species-level across all life stages ('all' sourceLifestageName in TetraEU_generic_diet.csv), so e.g. amphibian links to plant parts include tadpole herbivory, and raptor links to fruit/invertebrates reflect small member subsets (exact member fractions stated per node). WHY NOT THE 46 SBM GROUPS: Stage-2's suggested O'Connor SBM grouping (SBMgroups_spp.csv, Zenodo 4308658) was tested and rejected on trophic-layout and richness grounds: all 431 pool species map to SBM codes, but they occupy 45 of the 46 SBM groups (already >25 nodes before any merge), SBM blocks mix primary consumers with apex predators in this exact pool (SBM group 3 contains Accipiter brevipes, Falco naumanni, Nyctalus lasiopterus, Felis manul and Ursus arctos; group 1 contains Rana macrocnemis, Pelophylax ridibundus, Neophron percnopterus and Gyps fulvus), and 46-group union produces 693 group links among 45 groups (connectance 0.35). Guilds here instead partition all 431 pool species into 20 mutually exclusive, collectively exhaustive groups by class/taxon/family (plus vulture genera within Accipitridae and the 11 resource categories), so no species is dropped or cherry-picked. Node member lists reproduce TETRA-EU's taxonomy strings from species_codes_and_taxonomy.csv joined by Species ID code (synonym names differ from SppID.txt labels only in updated nomenclature; B286 Dendrocopos leucotos is absent from species_codes_and_taxonomy.csv and is named per SppID.txt/Spp_Id.txt and assigned Picidae/Piciformes from congeneric codes). Subspecies-rank codes present as separate master columns (e.g. Microtus daghestanicus and Microtus daghestanicus nasarovi) are kept as separate source columns, never merged or split by the curator. TROPHIC LEVELS & ROLES: TETRA-EU prints no local trophic levels. Trophic levels are computed here by prey-averaged recursion TL_j = 1 + mean(TL_i over incoming prey guilds i) on the final 25-node qualitative web (self-loops absent), converged to <1e-12 and rounded to 2 decimals, with fixed baselines plant-foliage/seeds-grains/fruits-berries = 1.0 and invertebrates/fish-prey = 2.0 (curator baselines). They are derivations, not published values, and drive the 5-band vertical layout. The 21 resulting trophic-level inversions (predator TL < prey TL) are omnivory/scavenging/intraguild loops inherent in TETRA-EU's potential matrix and are kept verbatim rather than editing biology to silence warnings; each touches the guilds noted in their descriptions. Inversions (prey -> predator): amphibians -> granivorous-songbirds, amphibians -> turtles-tortoises, cats-hyena -> canids-mustelids, cats-hyena -> diurnal-raptors, cats-hyena -> owls, diurnal-raptors -> canids-mustelids, gamebirds-ground -> large-omnivores, insectivorous-mammals -> insectivorous-songbirds, insectivorous-mammals -> lizards, insectivorous-mammals -> waterbirds-shorebirds, owls -> canids-mustelids, owls -> diurnal-raptors, snakes -> canids-mustelids, snakes -> corvids-shrikes, snakes -> gamebirds-ground, snakes -> herons-piscivores, snakes -> insectivorous-mammals, snakes -> insectivorous-songbirds, snakes -> large-omnivores, snakes -> waterbirds-shorebirds, snakes -> woodpeckers-insectivores. functionalRole is curator-assigned by trophic guild ecology (matching Serengeti convention where some 3.8-level snakes are intermediate consumers and 3.0-level lions top consumers); layout hints x seed barycenter order within bands and y increases monotonically with trophicLevel. No metrics fields are used because the source local webs report no biomass/flow values per node here. BIOME & LICENSES: Biome 'grassland' is used for the steppe-dominated forest–steppe mosaic (~60% of selected cells overlap Steppic bioregion most strongly), rather than pure closed forest; grassland biome count rises from 4 to 5 live webs with this addition, above the <=3-per-biome heuristic (post-sweep saturation exception flagged for human checkpoint per verified Stage-2 precondition 4). Data licenses: Galiana et al. 2022 archive (MASTER, BARMdiet, SppID, GIS-map) CC0 1.0 (Zenodo 5759911 / Dryad zcrjdfndg); TETRA-EU taxonomic/diet tables CC0 1.0 (Dryad jm63xsj7b / Zenodo 3967895); O'Connor companion CC0 1.0 (Zenodo 4308658); Natural Earth public domain. Mestre et al. 2026 figshare deposit has unset license field (attribution given; used to verify study extent and cross-check local-web reproduction; none of its unlicensed output rasters are redistributed in this JSON). Mestre's GitHub shapefile (license field unset) was used only for the 0.00 m coordinate cross-check. Reuse requires citing Maiorano et al. (2020), Galiana et al. (2022) and Mestre et al. (2026).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "plant-foliage",
+      "displayName": "Grasses, leaves & shoots",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Vegetation base of the Caucasus forest–steppe mosaic: leaves, shoots, grasses and other non-woody plant parts grazed or browsed by ungulates, rodents, gamebirds and other plant-eating vertebrates. Functional group representing TETRA-EU's generic 'OtherPlantParts' diet item (non-seed, non-fruit plant parts (leaves, shoots, stems and other vegetation)), pooled at exactly the category granularity the source measured (Maiorano et al. 2020, section 2.3: 11 trophic items used as basal food items in the network). TETRA-EU recorded only whether each tetrapod species eats this food category across all life stages — never which individual plant, invertebrate or fish species are eaten, and no diet percentages — so this node aggregates countless non-tetrapod species that the source never resolved. Trophic level 1.0 is set at the basal primary-production level because this node is plant food (foliage, seeds or fruit). Links out to 14 consumer guilds (Amphibians, Canids & mustelids, Crows, jays & shrikes, Gamebirds, pigeons & sandgrouse, Finches, sparrows, buntings & larks, Herons, gulls & fish-eating birds, Warblers, tits & other songbirds, Brown bear & wild boar, Lizards & blind snake, Rodents & hares, Turtles & tortoises, Wild ungulates, Ducks, rails & shorebirds, Woodpeckers, bee-eaters & swifts) are drawn wherever at least one member species of that guild carries TETRA-EU's documented flag for this food item (and occurs in the local pool). All links are qualitative and drawn from potential, range-filtered interactions, not field-observed feeding rates.",
+      "layout": {
+        "x": 8.0,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "seeds-grains",
+      "displayName": "Seeds, nuts & grains",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seeds, nuts and grain-bearing plant parts — the staple of finches, sparrows, larks, buntings, pigeons, gamebirds and seed-eating rodents across steppe and forest edge. Functional group representing TETRA-EU's generic 'SeedsNutsGrains' diet item (seeds, nuts and grains), pooled at exactly the category granularity the source measured (Maiorano et al. 2020, section 2.3: 11 trophic items used as basal food items in the network). TETRA-EU recorded only whether each tetrapod species eats this food category across all life stages — never which individual plant, invertebrate or fish species are eaten, and no diet percentages — so this node aggregates countless non-tetrapod species that the source never resolved. Trophic level 1.0 is set at the basal primary-production level because this node is plant food (foliage, seeds or fruit). Links out to 12 consumer guilds (Canids & mustelids, Crows, jays & shrikes, Gamebirds, pigeons & sandgrouse, Finches, sparrows, buntings & larks, Herons, gulls & fish-eating birds, Shrews, moles, hedgehogs & bats, Warblers, tits & other songbirds, Brown bear & wild boar, Rodents & hares, Turtles & tortoises, Ducks, rails & shorebirds, Woodpeckers, bee-eaters & swifts) are drawn wherever at least one member species of that guild carries TETRA-EU's documented flag for this food item (and occurs in the local pool). All links are qualitative and drawn from potential, range-filtered interactions, not field-observed feeding rates.",
+      "layout": {
+        "x": 50.0,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "fruits-berries",
+      "displayName": "Fruits & berries",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Fleshy fruits and berries of Caucasus shrubs, orchard trees and forest undergrowth, taken by songbirds, rodents, wild boar, brown bear and foxes. Functional group representing TETRA-EU's generic 'Fruits' diet item (fruits and berries), pooled at exactly the category granularity the source measured (Maiorano et al. 2020, section 2.3: 11 trophic items used as basal food items in the network). TETRA-EU recorded only whether each tetrapod species eats this food category across all life stages — never which individual plant, invertebrate or fish species are eaten, and no diet percentages — so this node aggregates countless non-tetrapod species that the source never resolved. Trophic level 1.0 is set at the basal primary-production level because this node is plant food (foliage, seeds or fruit). Links out to 14 consumer guilds (Canids & mustelids, Crows, jays & shrikes, Eagles, hawks & falcons, Gamebirds, pigeons & sandgrouse, Finches, sparrows, buntings & larks, Herons, gulls & fish-eating birds, Shrews, moles, hedgehogs & bats, Warblers, tits & other songbirds, Brown bear & wild boar, Lizards & blind snake, Rodents & hares, Turtles & tortoises, Ducks, rails & shorebirds, Woodpeckers, bee-eaters & swifts) are drawn wherever at least one member species of that guild carries TETRA-EU's documented flag for this food item (and occurs in the local pool). All links are qualitative and drawn from potential, range-filtered interactions, not field-observed feeding rates.",
+      "layout": {
+        "x": 92.0,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "invertebrates",
+      "displayName": "Invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The great invertebrate prey base — insects, spiders, beetles, snails and other non-tetrapod invertebrates that feed songbirds, bats, shrews, lizards, amphibians, shorebirds and omnivorous mammals. Functional group representing TETRA-EU's generic 'Invertebrates' diet item (invertebrates (insects, spiders, snails and other non-tetrapod invertebrates)), pooled at exactly the category granularity the source measured (Maiorano et al. 2020, section 2.3: 11 trophic items used as basal food items in the network). TETRA-EU recorded only whether each tetrapod species eats this food category across all life stages — never which individual plant, invertebrate or fish species are eaten, and no diet percentages — so this node aggregates countless non-tetrapod species that the source never resolved. Trophic level 2.0 and primary-consumer role are curator-set baselines for a pooled non-tetrapod prey category that spans herbivorous, detritivorous and predatory species in nature; the source prints no trophic levels. Links out to 17 consumer guilds (Amphibians, Canids & mustelids, Crows, jays & shrikes, Eagles, hawks & falcons, Gamebirds, pigeons & sandgrouse, Finches, sparrows, buntings & larks, Herons, gulls & fish-eating birds, Shrews, moles, hedgehogs & bats, Warblers, tits & other songbirds, Brown bear & wild boar, Lizards & blind snake, Owls, Rodents & hares, Snakes, Turtles & tortoises, Ducks, rails & shorebirds, Woodpeckers, bee-eaters & swifts) are drawn wherever at least one member species of that guild carries TETRA-EU's documented flag for this food item (and occurs in the local pool). All links are qualitative and drawn from potential, range-filtered interactions, not field-observed feeding rates.",
+      "layout": {
+        "x": 71.0,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "fish-prey",
+      "displayName": "Fish prey",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fish as a pooled food category — prey of herons, storks, pelicans, cormorants, grebes, kingfishers, gulls, otter, brown bear and other fish-eating vertebrates in rivers, reservoirs and wetlands. Functional group representing TETRA-EU's generic 'Fish' diet item (fish (non-tetrapod fish prey)), pooled at exactly the category granularity the source measured (Maiorano et al. 2020, section 2.3: 11 trophic items used as basal food items in the network). TETRA-EU recorded only whether each tetrapod species eats this food category across all life stages — never which individual plant, invertebrate or fish species are eaten, and no diet percentages — so this node aggregates countless non-tetrapod species that the source never resolved. Trophic level 2.0 and primary-consumer role are curator-set baselines for a pooled non-tetrapod prey category that spans herbivorous, detritivorous and predatory species in nature; the source prints no trophic levels. Links out to 12 consumer guilds (Amphibians, Canids & mustelids, Crows, jays & shrikes, Eagles, hawks & falcons, Herons, gulls & fish-eating birds, Shrews, moles, hedgehogs & bats, Warblers, tits & other songbirds, Brown bear & wild boar, Owls, Snakes, Turtles & tortoises, Ducks, rails & shorebirds) are drawn wherever at least one member species of that guild carries TETRA-EU's documented flag for this food item (and occurs in the local pool). All links are qualitative and drawn from potential, range-filtered interactions, not field-observed feeding rates.",
+      "layout": {
+        "x": 92.0,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "ungulates",
+      "displayName": "Wild ungulates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Hoofed herbivores of Caucasus forests and steppes: red deer, roe deer, chamois, East Caucasian tur, bezoar wild goat, mouflon and goitered gazelle. All seven eat only the 'other plant parts' food item in TETRA-EU and prey on no other tetrapod, making them the pure grazing/browsing base of the web. Functional group pooling 7 species (Capra caucasica cylindricornis, Capra hircus aegagrus, Capreolus capreolus, Cervus elaphus, Gazella subgutturosa, Ovis aries orientalis, Rupicapra rupicapra; source-family counts: Bovidae (5), Cervidae (2)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 1 guilds/food pools and is eaten by 6 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (7/7) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 2.00 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).",
+      "layout": {
+        "x": 8.0,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "rodents-hares",
+      "displayName": "Rodents & hares",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Small herbivorous and seed-eating mammals — voles, mice, gerbils, hamsters, jerboas, dormice, dormice-like species, ground squirrels, marmots' relatives, porcupine and the European hare. They turn seeds, foliage and fruits into prey for foxes, weasels, snakes, owls and eagles. Functional group pooling 36 species (Allactaga elater, Allactaga williamsi, Apodemus flavicollis, Apodemus hyrcanicus, Apodemus ponticus, Apodemus uralensis, Apodemus witherbyi, Arvicola amphibius, Calomyscus urartensis, Chionomys gud, Chionomys nivalis, Chionomys roberti, Cricetulus migratorius, Dryomys nitedula, Ellobius lutescens, Glis glis, Hystrix indica, Lepus europaeus, Meriones dahli, Meriones libycus, Meriones persicus, Meriones tristrami, Meriones vinogradovi, Mesocricetus brandti, Mesocricetus raddei, Micromys minutus, Microtus arvalis, Microtus daghestanicus, Microtus daghestanicus nasarovi, Microtus levis, Microtus majori, Microtus socialis, Mus macedonicus, Mus musculus, Myomimus setzeri, Sciurus anomalus; source-family counts: Cricetidae (14), Muridae (13), Gliridae (3), Dipodidae (2), Calomyscidae (1), Hystricidae (1), Leporidae (1), Sciuridae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 4 guilds/food pools and is eaten by 14 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (25/36), Seeds, nuts & grains (27/36), Fruits & berries (22/36), Invertebrates (23/36) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  19 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 2.25 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).",
+      "layout": {
+        "x": 29.0,
+        "y": 40.9
+      }
+    },
+    {
+      "id": "granivorous-songbirds",
+      "displayName": "Finches, sparrows, buntings & larks",
+      "kind": "functional-group",
+      "trophicLevel": 2.53,
+      "functionalRole": "primary-consumer",
+      "description": "Seed-eating passerines from four families: finches (Fringillidae), sparrows (Passeridae), buntings (Emberizidae) and larks (Alaudidae) — goldfinches, crossbills, bullfinches, house and Spanish sparrows, snowfinches, corn buntings and skylarks. Seeds, foliage and fruits anchor their diet, though TETRA-EU flags invertebrates for them too (insect food of nestlings). Functional group pooling 34 species (Alauda arvensis, Bucanetes mongolicus, Calandrella brachydactyla, Calandrella rufescens, Carduelis carduelis, Carpodacus erythrinus, Carpodacus rubicilla, Carpospiza brachydactyla, Chloris chloris, Coccothraustes coccothraustes, Emberiza buchanani, Emberiza calandra, Emberiza cia, Emberiza hortulana, Emberiza melanocephala, Emberiza schoeniclus, Eremophila alpestris, Fringilla coelebs, Galerida cristata, Linaria cannabina, Linaria flavirostris, Loxia curvirostra, Lullula arborea, Melanocorypha bimaculata, Melanocorypha calandra, Montifringilla nivalis, Passer domesticus, Passer hispaniolensis, Passer montanus, Petronia petronia, Pyrrhula pyrrhula, Rhodopechys sanguineus, Serinus pusillus, Spinus spinus; source-family counts: Fringillidae (14), Alaudidae (8), Emberizidae (6), Passeridae (6)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 5 guilds/food pools and is eaten by 9 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (34/34), Seeds, nuts & grains (34/34), Fruits & berries (25/34), Invertebrates (34/34) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 2.53 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (amphibians) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 50.0,
+        "y": 48.7
+      }
+    },
+    {
+      "id": "insectivorous-songbirds",
+      "displayName": "Warblers, tits & other songbirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "The diverse songbird middle of the food web — swallows and martins, wagtails and pipits, warblers and chiffchaffs, flycatchers, redstarts, chats and wheatears, thrushes, tits, nuthatches and wallcreeper, treecreeper, wren, accentors, dipper, bearded reedling, penduline tit, goldcrest, golden oriole and starlings. Invertebrates are flagged for all 76 species; fruits and seeds are also widely flagged, and TETRA-EU records vertebrate/egg links for a subset. Functional group pooling 76 species (Acrocephalus arundinaceus, Acrocephalus melanopogon, Acrocephalus palustris, Acrocephalus schoenobaenus, Acrocephalus scirpaceus, Aegithalos caudatus, Anthus campestris, Anthus pratensis, Anthus spinoletta, Anthus trivialis, Certhia familiaris, Cettia cetti, Cinclus cinclus, Cyanistes caeruleus, Delichon urbicum, Erithacus rubecula, Erythropygia galactotes, Ficedula parva, Ficedula semitorquata, Hippolais languida, Hirundo rustica, Iduna pallida, Irania gutturalis, Locustella naevia, Luscinia luscinia, Luscinia megarhynchos, Luscinia svecica, Monticola saxatilis, Monticola solitarius, Motacilla alba, Motacilla cinerea, Motacilla flava, Muscicapa striata, Oenanthe chrysopygia, Oenanthe finschii, Oenanthe hispanica, Oenanthe isabellina, Oenanthe oenanthe, Oenanthe pleschanka, Oriolus oriolus, Panurus biarmicus, Parus major, Pastor roseus, Periparus ater, Phoenicurus ochruros, Phoenicurus phoenicurus, Phylloscopus collybita, Phylloscopus sindianus lorenzii, Phylloscopus trochiloides, Poecile lugubris, Prunella collaris, Prunella modularis, Prunella ocularis, Ptyonoprogne rupestris, Regulus regulus, Remiz pendulinus, Riparia riparia, Saxicola rubetra, Saxicola torquatus, Sitta europaea, Sitta neumayer, Sitta tephronota, Sturnus vulgaris, Sylvia atricapilla, Sylvia borin, Sylvia communis, Sylvia curruca, Sylvia hortensis, Sylvia mystacea, Sylvia nisoria, Tichodroma muraria, Troglodytes troglodytes, Turdus merula, Turdus philomelos, Turdus torquatus, Turdus viscivorus; source-family counts: Muscicapidae (21), Sylviidae (19), Motacillidae (7), Hirundinidae (4), Paridae (4), Sittidae (4), Turdidae (4), Prunellidae (3), Sturnidae (2), Aegithalidae (1), Certhiidae (1), Cinclidae (1), Oriolidae (1), Reguliidae (1), Remizidae (1), Timaliidae (1), Troglodytidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 11 guilds/food pools and is eaten by 10 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (24/76), Seeds, nuts & grains (54/76), Fruits & berries (56/76), Invertebrates (76/76), Fish prey (8/76) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  15 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.24 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (insectivorous-mammals, snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 44.0,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "insectivorous-mammals",
+      "displayName": "Shrews, moles, hedgehogs & bats",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mammalian insectivores: ground-dwelling shrews, moles and hedgehogs together with aerial bats hunting insects over forest and steppe. Their dominant documented food is the invertebrate pool; TETRA-EU also records minor vertebrate or plant items for a few species. Functional group pooling 47 species (Barbastella barbastellus, Barbastella leucomelas, Crocidura armenica, Crocidura caspica, Crocidura leucodon, Crocidura serezkyensis, Crocidura suaveolens, Eptesicus bottae, Eptesicus serotinus, Erinaceus concolor, Erinaceus roumanicus, Hemiechinus auritus, Hypsugo savii, Miniopterus schreibersii, Miniopterus schreibersii fuliginosus, Myotis aurascens, Myotis bechsteinii, Myotis blythii, Myotis daubentonii, Myotis emarginatus, Myotis hajastanicus, Myotis mystacinus, Myotis nattereri, Myotis nipalensis, Myotis schaubi, Neomys teres, Nyctalus lasiopterus, Nyctalus leisleri, Nyctalus noctula, Pipistrellus kuhlii, Pipistrellus nathusii, Pipistrellus pipistrellus, Pipistrellus pygmaeus, Plecotus auritus, Plecotus macrobullaris, Rhinolophus blasii, Rhinolophus euryale, Rhinolophus ferrumequinum, Rhinolophus hipposideros, Rhinolophus mehelyi, Sorex raddei, Sorex satunini, Sorex volnuchini, Suncus etruscus, Tadarida teniotis, Talpa levantis, Vespertilio murinus; source-family counts: Vespertilionidae (27), Soricidae (10), Rhinolophidae (5), Erinaceidae (3), Molossidae (1), Talpidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 9 guilds/food pools and is eaten by 13 guilds. Source basal food-item flags among members: Seeds, nuts & grains (3/47), Fruits & berries (3/47), Invertebrates (47/47), Fish prey (2/47) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  26 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.34 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (snakes) give a slightly lower computed trophic level here than for those prey; outgoing link(s) to insectivorous-songbirds, lizards, waterbirds-shorebirds point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 68.0,
+        "y": 71.4
+      }
+    },
+    {
+      "id": "lizards",
+      "displayName": "Lizards & blind snake",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mostly insect-eating small reptiles: rock lizards of the genus Darevskia, green and sand lizards (Lacerta), Caucasian agamas, skinks, geckos, slow worm and glass lizard, racerunners (Eremias) — plus the blind snake Xerotyphlops vermicularis (Typhlopidae), which is placed here because its source diet is invertebrates rather than tetrapod prey. Invertebrates are flagged for all 38 species. Functional group pooling 38 species (Ablepharus bivittatus, Ablepharus chernovi, Ablepharus pannonicus, Anguis fragilis, Cyrtopodion caspium, Darevskia armeniaca, Darevskia caucasica, Darevskia chlorogaster, Darevskia daghestanica, Darevskia dahli, Darevskia derjugini, Darevskia portschinskii, Darevskia praticola, Darevskia raddei, Darevskia raddei nairensis, Darevskia rostombekovi, Darevskia rudis, Darevskia unisexualis, Darevskia valentini, Eremias arguta, Eremias persica, Eremias pleskei, Eremias strauchi, Eremias velox, Eumeces schneideri, Iranolacerta brandtii, Lacerta agilis, Lacerta media, Lacerta strigata, Ophisops elegans, Paralaudakia caucasia, Parvilacerta parva, Phrynocephalus mystaceus, Phrynocephalus persicus, Pseudopus apodus, Trachylepis septemtaeniata, Trapelus lessonae, Xerotyphlops vermicularis; source-family counts: Lacertidae (25), Scincidae (5), Agamidae (4), Anguidae (2), Gekkonidae (1), Typhlopidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 6 guilds/food pools and is eaten by 13 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (5/38), Fruits & berries (1/38), Invertebrates (38/38) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  221 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.04 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (insectivorous-mammals) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 32.0,
+        "y": 63.0
+      }
+    },
+    {
+      "id": "amphibians",
+      "displayName": "Amphibians",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ten frogs, toads and salamanders/newts: Caucasian brown frog, marsh and green frogs, tree frogs, toads, spadefoot toad, Caucasian parsley frog, plus two salamandrids (Triturus karelinii and Lissotriton vulgaris). Adult amphibians feed on invertebrates, but TETRA-EU's species-level food-item flags span all life stages, so tadpoles' plant-part links also register here. Functional group pooling 10 species (Bufo verrucosissimus, Bufotes variabilis, Hyla arborea, Hyla savignyi, Lissotriton vulgaris, Pelobates syriacus, Pelodytes caucasicus, Pelophylax ridibundus, Rana macrocnemis, Triturus karelinii; source-family counts: Bufonidae (2), Hylidae (2), Ranidae (2), Salamandridae (2), Pelobatidae (1), Pelodytidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 3 guilds/food pools and is eaten by 16 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (8/10), Invertebrates (10/10), Fish prey (1/10) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 2.67 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).outgoing link(s) to granivorous-songbirds, turtles-tortoises point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 8.0,
+        "y": 52.7
+      }
+    },
+    {
+      "id": "turtles-tortoises",
+      "displayName": "Turtles & tortoises",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Three shelled reptiles of ponds and dry hillsides: European pond turtle (Emys orbicularis), Caspian turtle (Mauremys caspica) and Greek/spur-thighed tortoise (Testudo graeca). All three carry plant-part and invertebrate flags, so they are omnivorous/herbivorous mid-level feeders rather than pure grazers. Functional group pooling 3 species (Emys orbicularis, Mauremys caspica, Testudo graeca; source-family counts: Emydidae (1), Geoemydidae (1), Testudinidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 6 guilds/food pools and is eaten by 9 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (3/3), Seeds, nuts & grains (1/3), Fruits & berries (2/3), Invertebrates (3/3), Fish prey (2/3) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 2.61 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (amphibians) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 20.0,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "waterbirds-shorebirds",
+      "displayName": "Ducks, rails & shorebirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Water-edge and wetland birds: mute swan, greylag goose, shelducks, ducks, rails and coots, lapwings, plovers, sandpipers, avocets, stilts, pratincoles and stone-curlew. They forage on invertebrates, seeds and plant parts along marshes, lake shores and wet meadows, with fish flagged for part of the group. Functional group pooling 31 species (Actitis hypoleucos, Anas clypeata, Anas platyrhynchos, Anas querquedula, Anas strepera, Anser anser, Aythya nyroca, Burhinus oedicnemus, Charadrius alexandrinus, Charadrius dubius, Charadrius leschenaultii, Crex crex, Cygnus olor, Fulica atra, Gallinula chloropus, Glareola nordmanni, Glareola pratincola, Himantopus himantopus, Marmaronetta angustirostris, Netta rufina, Porphyrio porphyrio, Porzana parva, Porzana porzana, Rallus aquaticus, Recurvirostra avosetta, Scolopax rusticola, Tadorna ferruginea, Tadorna tadorna, Tringa totanus, Vanellus leucurus, Vanellus vanellus; source-family counts: Anatidae (11), Rallidae (7), Charadriidae (5), Scolopacidae (3), Glareolidae (2), Recurvirostridae (2), Burhinidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 11 guilds/food pools and is eaten by 9 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (22/31), Seeds, nuts & grains (26/31), Fruits & berries (8/31), Invertebrates (30/31), Fish prey (18/31) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  8 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.25 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (insectivorous-mammals, snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 56.0,
+        "y": 68.9
+      }
+    },
+    {
+      "id": "gamebirds-ground",
+      "displayName": "Gamebirds, pigeons & sandgrouse",
+      "kind": "functional-group",
+      "trophicLevel": 3.43,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ground-foraging birds — chukar, grey partridge, quail, pheasant, Caucasian snowcocks, Caucasian black grouse, great bustard, sandgrouse, pigeons and doves. Seeds, foliage and fruits form their plant base, while TETRA-EU also records omnivorous small-prey links for several of them. Functional group pooling 16 species (Alectoris chukar, Columba livia, Columba oenas, Columba palumbus, Coturnix coturnix, Francolinus francolinus, Lyrurus mlokosiewiczi, Otis tarda, Perdix perdix, Phasianus colchicus, Pterocles orientalis, Streptopelia decaocto, Streptopelia senegalensis, Streptopelia turtur, Tetraogallus caspius, Tetraogallus caucasicus; source-family counts: Phasianidae (8), Columbidae (6), Otididae (1), Pteroclididae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 12 guilds/food pools and is eaten by 9 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (16/16), Seeds, nuts & grains (16/16), Fruits & berries (15/16), Invertebrates (14/16) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  1 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.43 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (snakes) give a slightly lower computed trophic level here than for those prey; outgoing link(s) to large-omnivores point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 8.0,
+        "y": 73.9
+      }
+    },
+    {
+      "id": "woodpeckers-insectivores",
+      "displayName": "Woodpeckers, bee-eaters & swifts",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Non-passerine insectivorous landbirds: seven woodpeckers plus wryneck (Picidae, including the white-backed woodpecker carried as source code B286), European bee-eater and blue-cheeked bee-eater, common and pallid swifts, European roller, hoopoe, common cuckoo and European nightjar. Invertebrates are flagged for all 16; seeds and fruits are also flagged for many woodpeckers and their relatives. Functional group pooling 16 species (Apus apus, Apus melba, Caprimulgus europaeus, Coracias garrulus, Cuculus canorus, Dendrocopos leucotos, Dendrocopos major, Dendrocopos medius, Dendrocopos minor, Dendrocopos syriacus, Dryocopus martius, Jynx torquilla, Merops apiaster, Merops superciliosus, Picus viridis, Upupa epops; source-family counts: Picidae (8), Apodidae (2), Meropidae (2), Caprimulgidae (1), Coraciidae (1), Cuculidae (1), Upupidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 10 guilds/food pools and is eaten by 4 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (2/16), Seeds, nuts & grains (10/16), Fruits & berries (11/16), Invertebrates (16/16) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 3.34 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 80.0,
+        "y": 71.4
+      }
+    },
+    {
+      "id": "large-omnivores",
+      "displayName": "Brown bear & wild boar",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two heavy, wide-ranging omnivores of Caucasus forests: brown bear and wild boar. Both consume all five retained basal food categories (foliage, seeds, fruits, invertebrates, fish) plus tetrapod prey, so neither behaves as a pure herbivore or a pure carnivore. Functional group pooling 2 species (Sus scrofa, Ursus arctos; source-family counts: Suidae (1), Ursidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 14 guilds/food pools and is eaten by 4 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (2/2), Seeds, nuts & grains (2/2), Fruits & berries (2/2), Invertebrates (2/2), Fish prey (2/2) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  1 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.39 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (gamebirds-ground, snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 92.0,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "herons-piscivores",
+      "displayName": "Herons, gulls & fish-eating birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "Aquatic fish-eating and wading birds: grey, purple, great and little egrets, night herons, squacco heron, little bittern, great bittern, black and white storks, glossy ibis, spoonbill, Dalmatian pelican, two cormorants, three grebes, common kingfisher, and gulls, terns and skimmers (gull/tern family Laridae). Fish is flagged for all 29 members; invertebrates and tetrapod prey links reflect amphibian and small-vertebrate feeding alongside fish. Functional group pooling 29 species (Alcedo atthis, Ardea alba, Ardea cinerea, Ardea purpurea, Ardeola ralloides, Botaurus stellaris, Bubulcus ibis, Chlidonias hybrida, Chlidonias leucopterus, Chtoicocephalus ridibundus, Ciconia ciconia, Ciconia nigra, Egretta garzetta, Gelochelidon nilotica, Ixobrychus minutus, Larus armenicus, Larus cachinnans, Nycticorax nycticorax, Pelecanus crispus, Phalacrocorax carbo, Phalacrocorax pygmaeus, Platalea leucorodia, Plegadis falcinellus, Podiceps cristatus, Podiceps nigricollis, Sterna hirundo, Sternula albifrons, Tachybaptus ruficollis, Thalasseus sandvicensis; source-family counts: Ardeidae (9), Laridae (9), Podicipedidae (3), Ciconiidae (2), Phalacrocoracidae (2), Threskiornithidae (2), Alcedinidae (1), Pelecanidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 15 guilds/food pools and is eaten by 4 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (10/29), Seeds, nuts & grains (10/29), Fruits & berries (8/29), Invertebrates (28/29), Fish prey (29/29) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  6 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.48 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 18.5,
+        "y": 75.3
+      }
+    },
+    {
+      "id": "corvids-shrikes",
+      "displayName": "Crows, jays & shrikes",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous and predatory songbirds: carrion crow, common raven, rook, jackdaw, magpie, Eurasian jay, alpine and red-billed choughs, plus red-backed, lesser grey and woodchat shrikes. Corvids and shrikes combine plant food and invertebrates with documented predation on small vertebrates, eggs and nestlings. Functional group pooling 11 species (Coloeus monedula, Corvus corax, Corvus corone, Corvus frugilegus, Garrulus glandarius, Lanius collurio, Lanius minor, Lanius senator, Pica pica, Pyrrhocorax graculus, Pyrrhocorax pyrrhocorax; source-family counts: Corvidae (8), Laniidae (3)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 16 guilds/food pools and is eaten by 5 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (8/11), Seeds, nuts & grains (8/11), Fruits & berries (10/11), Invertebrates (11/11), Fish prey (7/11) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  3 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.54 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 29.0,
+        "y": 77.0
+      }
+    },
+    {
+      "id": "canids-mustelids",
+      "displayName": "Canids & mustelids",
+      "kind": "functional-group",
+      "trophicLevel": 3.84,
+      "functionalRole": "intermediate-consumer",
+      "description": "Medium mammalian carnivores and omnivores: grey wolf, golden jackal and red fox alongside Eurasian otter, beech marten, pine marten, Eurasian badger, least weasel and marbled polecat. Foxes and martens are classic omnivorous mesopredators, otter is strongly fish-associated, and wolves hunt larger prey. Functional group pooling 9 species (Canis aureus, Canis lupus, Lutra lutra, Martes foina, Martes martes, Meles meles, Mustela nivalis, Vormela peregusna, Vulpes vulpes; source-family counts: Mustelidae (6), Canidae (3)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 23 guilds/food pools and is eaten by 4 guilds. Source basal food-item flags among members: Grasses, leaves & shoots (5/9), Seeds, nuts & grains (3/9), Fruits & berries (5/9), Invertebrates (6/9), Fish prey (6/9) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  19 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.84 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (cats-hyena, diurnal-raptors, owls, snakes) give a slightly lower computed trophic level here than for those prey — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 39.5,
+        "y": 85.3
+      }
+    },
+    {
+      "id": "snakes",
+      "displayName": "Snakes",
+      "kind": "functional-group",
+      "trophicLevel": 3.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "Twenty-eight snakes of forests, rocks and steppe: grass snakes and water snakes (Natrix), rat snakes and whipsnakes, Aesculapian and smooth snakes, cat snake, sand boa, vipers and adders (Macrovipera lebetina, Montivipera raddei, Vipera dinniki, Vipera renardi, Gloydius intermedius, Pseudocerastes persicus). Rodents, lizards, birds and amphibians are their prey; half also carry invertebrate flags. Functional group pooling 28 species (Coronella austriaca, Dolichophis caspius, Dolichophis schmidti, Eirenis medus, Eirenis modestus, Eirenis persicus, Eirenis punctatolineatus, Elaphe dione, Elaphe sauromates, Eryx jaculus, Gloydius intermedius, Hemorrhois nummifer, Hemorrhois ravergieri, Macrovipera lebetina, Malpolon monspessulanus, Montivipera raddei, Natrix natrix, Natrix tessellata, Platyceps collaris, Platyceps najadum, Pseudocerastes persicus, Rhynchocalamus melanocephalus, Telescopus fallax, Vipera dinniki, Vipera renardi, Zamenis hohenackeri, Zamenis longissimus, Zamenis persicus; source-family counts: Colubridae (21), Viperidae (6), Boidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 11 guilds/food pools and is eaten by 12 guilds. Source basal food-item flags among members: Invertebrates (15/28), Fish prey (2/28) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  146 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 3.85 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).outgoing link(s) to canids-mustelids, corvids-shrikes, gamebirds-ground, herons-piscivores, insectivorous-mammals, insectivorous-songbirds, large-omnivores, waterbirds-shorebirds, woodpeckers-insectivores point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 50.0,
+        "y": 85.6
+      }
+    },
+    {
+      "id": "diurnal-raptors",
+      "displayName": "Eagles, hawks & falcons",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Daytime birds of prey — golden eagle, eastern imperial eagle, lesser spotted eagle, steppe eagle relative booted eagle, white-tailed eagle, buzzards, sparrowhawks, goshawk, Levant sparrowhawk, harriers, short-toed snake eagle, honey buzzard, osprey and six falcons including peregrine, saker, lanner and kestrel. Fish and invertebrates appear in source flags for small fractions of the guild, and fruit is flagged for one member (honey buzzard); their core links are to tetrapod prey. Functional group pooling 21 species (Accipiter brevipes, Accipiter gentilis, Accipiter nisus, Aquila chrysaetos, Aquila heliaca, Aquila pomarina, Buteo buteo, Buteo rufinus, Circaetus gallicus, Circus aeruginosus, Falco biarmicus, Falco cherrug, Falco naumanni, Falco peregrinus, Falco subbuteo, Falco tinnunculus, Haliaeetus albicilla, Hieraaetus pennatus, Milvus migrans, Pandion haliaetus, Pernis apivorus; source-family counts: Accipitridae (15), Falconidae (6)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 21 guilds/food pools and is eaten by 2 guilds. Source basal food-item flags among members: Fruits & berries (1/21), Invertebrates (6/21), Fish prey (2/21) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  14 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 4.00 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (cats-hyena, owls) give a slightly lower computed trophic level here than for those prey; outgoing link(s) to canids-mustelids point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 71.0,
+        "y": 89.8
+      }
+    },
+    {
+      "id": "owls",
+      "displayName": "Owls",
+      "kind": "functional-group",
+      "trophicLevel": 4.14,
+      "functionalRole": "top-consumer",
+      "description": "Nocturnal and crepuscular birds of prey: Eurasian eagle-owl, tawny owl, long-eared owl, short-eared owl, little owl, Eurasian scops owl and boreal (Tengmalm's) owl. Small mammals, birds and reptiles dominate their tetrapod prey links; three of the seven also carry invertebrate flags (notably little and scops owls feeding on insects). Functional group pooling 7 species (Aegolius funereus, Asio flammeus, Asio otus, Athene noctua, Bubo bubo, Otus scops, Strix aluco; source-family counts: Strigidae (7)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 21 guilds/food pools and is eaten by 3 guilds. Source basal food-item flags among members: Invertebrates (3/7), Fish prey (1/7) (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  12 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 4.14 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source). Incoming link(s) from higher-level prey (cats-hyena) give a slightly lower computed trophic level here than for those prey; outgoing link(s) to canids-mustelids, diurnal-raptors point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 81.5,
+        "y": 93.7
+      }
+    },
+    {
+      "id": "vultures",
+      "displayName": "Vultures",
+      "kind": "functional-group",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "Four obligate or near-obligate scavengers of the Caucasus sky: bearded vulture (lammergeier), Egyptian vulture, griffon vulture and cinereous (black) vulture. TETRA-EU gives them no basal plant or invertebrate flags — their links come from carcasses of tetrapods, so they sit above the herbivore and carnivore guilds whose deaths feed them. Functional group pooling 4 species (Aegypius monachus, Gypaetus barbatus, Gyps fulvus, Neophron percnopterus; source-family counts: Accipitridae (4)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 4 guilds/food pools and is eaten by 1 guilds. Source basal food-item flags among members: none — all incoming links come from tetrapod prey (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  No documented species-level tetrapod links fall inside this guild. Trophic level 3.97 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).",
+      "layout": {
+        "x": 60.5,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "cats-hyena",
+      "displayName": "Wild cats & striped hyena",
+      "kind": "functional-group",
+      "trophicLevel": 4.15,
+      "functionalRole": "top-consumer",
+      "description": "Strict meat-eating predators of the Caucasus: Persian leopard, Eurasian lynx, European wildcat, jungle cat, Pallas's cat and striped hyena. None of these six species carries a flag for any of the eleven basal plant/detritus/invertebrate items in the TETRA-EU matrix — every link into this node comes from tetrapod prey. Functional group pooling 6 species (Felis chaus, Felis manul, Felis silvestris, Hyaena hyaena, Lynx lynx, Panthera pardus; source-family counts: Felidae (5), Hyaenidae (1)). They are pooled into one guild because the atlas's 25-node ceiling requires aggregating the source's species-level local food web, and these species share this guild's taxonomic and feeding niche; the source study itself measured links per species, not as this group. Every edge touching this node is qualitative (the source gives binary potential links, no diet shares) and follows a single union rule: a link to another guild exists iff at least one member species pair has a documented TETRA-EU link AND co-occurs in at least one of the 868 selected 10 x 10 km cells, and a link from a basal food category exists iff at least one member species carries that category's flag. It eats from 16 guilds/food pools and is eaten by 3 guilds. Source basal food-item flags among members: none — all incoming links come from tetrapod prey (member counts are given so trace flags on omnivores or larvae are visible rather than mistaken for staple diet).  6 additional documented species-level tetrapod links between members of this guild are condensed out as internal links (standard atlas pooling convention). Trophic level 4.15 is curator-computed by prey-averaged recursion on the aggregated web (not printed in the source).outgoing link(s) to canids-mustelids, diurnal-raptors, owls point to lower-level consumers — matrix-inherent omnivory/scavenging loops from TETRA-EU, kept verbatim and listed in the web's curation notes.",
+      "layout": {
+        "x": 92.0,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amphibians",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "granivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "amphibians",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "canids-mustelids",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "canids-mustelids",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "canids-mustelids",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "canids-mustelids",
+      "predator": "vultures",
+      "qualitative": true
+    },
+    {
+      "prey": "cats-hyena",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "cats-hyena",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "cats-hyena",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "corvids-shrikes",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "corvids-shrikes",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "corvids-shrikes",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "corvids-shrikes",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "corvids-shrikes",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "diurnal-raptors",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "diurnal-raptors",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "amphibians",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-prey",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "granivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "rodents-hares",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fruits-berries",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "gamebirds-ground",
+      "predator": "vultures",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "granivorous-songbirds",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "herons-piscivores",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "herons-piscivores",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "herons-piscivores",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "herons-piscivores",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-mammals",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "insectivorous-songbirds",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "amphibians",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "granivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "rodents-hares",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrates",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "large-omnivores",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "large-omnivores",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "large-omnivores",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "large-omnivores",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "lizards",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "owls",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "owls",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "owls",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "amphibians",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "granivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "rodents-hares",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "ungulates",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-foliage",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "lizards",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "rodents-hares",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "granivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "rodents-hares",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "turtles-tortoises",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "seeds-grains",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "insectivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "insectivorous-songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "snakes",
+      "predator": "woodpeckers-insectivores",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "vultures",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles-tortoises",
+      "predator": "waterbirds-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "ungulates",
+      "predator": "vultures",
+      "qualitative": true
+    },
+    {
+      "prey": "vultures",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "corvids-shrikes",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "gamebirds-ground",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "herons-piscivores",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "large-omnivores",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "owls",
+      "qualitative": true
+    },
+    {
+      "prey": "waterbirds-shorebirds",
+      "predator": "snakes",
+      "qualitative": true
+    },
+    {
+      "prey": "woodpeckers-insectivores",
+      "predator": "canids-mustelids",
+      "qualitative": true
+    },
+    {
+      "prey": "woodpeckers-insectivores",
+      "predator": "cats-hyena",
+      "qualitative": true
+    },
+    {
+      "prey": "woodpeckers-insectivores",
+      "predator": "diurnal-raptors",
+      "qualitative": true
+    },
+    {
+      "prey": "woodpeckers-insectivores",
+      "predator": "owls",
+      "qualitative": true
+    }
+  ]
+}

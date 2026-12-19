@@ -390,6 +390,16 @@ const webSources = [
     href: 'https://ri.conicet.gov.ar/server/api/core/bitstreams/b3fcfe62-1d44-46c0-81b4-71e36da6da3d/content',
     note: 'Saigo, Zilli, Marchese & Demonte 2015, Ecological Research 30:843-852 (open CONICET PDF; basal-resource isotopes from Marchese et al. 2014, Limnologica 46:22-30); 21 consumer taxa from Table 1 plus the 3 DIC-selected basal resources (benthic organic matter, seston, epiphyton; macrophytes excluded by the source), 67 qualitative edges (per-species IsoWeb weights unpublished; Fig. 2\'s 11-group weights not split).',
   },
+  {
+    name: 'Bylot Island Tundra',
+    href: 'https://doi.org/10.6084/m9.figshare.3553761.v1',
+    note: 'Legagneux et al. 2012, Ecology 93(7):1707-1716 (doi:10.1890/11-1973.1); Ecological Archives E093-148-A1 appendix-A.htm (CC0 via Wiley figshare), Table A2 Panel A lemming-peak diet matrix — 19 source functional groups 1:1 (no aggregation), 61 weighted diet-fraction edges (0.16 arthropod self-feed omitted; printed column sums 0.990-1.010 kept verbatim); marine subsidies in Detritus and 8-month fox residency disclosed.',
+  },
+  {
+    name: 'Azerbaijan Forest–Steppe Mosaic',
+    href: 'https://doi.org/10.1111/ddi.70133',
+    note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 potential links (Maiorano et al. 2020, doi:10.1111/geb.13138) and the CC0 species-presence and metaweb archive of Galiana et al. 2022 (doi:10.5281/zenodo.5759911). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
+  },
 ]
 
 function ArrowUpRightIcon() {

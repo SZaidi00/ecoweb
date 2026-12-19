@@ -1,0 +1,614 @@
+{
+  "meta": {
+    "id": "bylot-island-tundra",
+    "name": "Bylot Island Tundra",
+    "location": "Southwest plain of Bylot Island, Nunavut, Canada",
+    "biome": "tundra",
+    "lat": 73.0,
+    "lng": -80.0,
+    "provenance": "empirical",
+    "tagline": "Lemmings boom and crash, but predators — not plants — rule this High Arctic web",
+    "citations": [
+      "Legagneux, P., Gauthier, G., Berteaux, D., Bêty, J., Cadieux, M.-C., Bilodeau, F., Bolduc, E., McKinnon, L., Tarroux, A., Therrien, J.-F., Morissette, L. & Krebs, C.J. (2012). Disentangling trophic relationships in a High Arctic tundra ecosystem through food web modeling. Ecology 93(7): 1707–1716. https://doi.org/10.1890/11-1973.1",
+      "Legagneux, P., Gauthier, G., Berteaux, D., Bêty, J., Cadieux, M.-C., Bilodeau, F., Bolduc, E., McKinnon, L., Tarroux, A., Therrien, J.-F., Morissette, L. & Krebs, C.J. (2012). Appendix A: Biomass, diet, production and consumption data for ECOPATH modeling (Tables A1–A4). Ecological Archives E093-148-A1 (CC0 1.0 via Wiley figshare). https://doi.org/10.6084/m9.figshare.3553761.v1"
+    ],
+    "sourceUrl": "https://doi.org/10.6084/m9.figshare.3553761.v1",
+    "licenseNote": "Source and structure: Legagneux et al. (2012, Ecology 93(7):1707-1716, doi:10.1890/11-1973.1) Ecopath with Ecosim mass-balance model of the 520 km2 southwest plain of Bylot Island (73 N, 80 W), monitored 1993-2009. Nodes map 1:1 onto Table 1's 19 functional groups with no aggregation needed to meet the 25-node ceiling: the 11 single-taxon groups are kind=species and the 4 plant guilds, Arthropods, Shorebirds, Passerines and Detritus are kind=functional-group with explicit aggregation statements. Edges and weights are verbatim from Table A2 Panel A (lemming PEAK phase diet matrix, proportion of diet by biomass) in Ecological Archives E093-148-A1, appendix-A.htm (CC0 1.0, Wiley figshare doi:10.6084/m9.figshare.3553761.v1, 439,183 B, MD5 verified 647f8e9f7eb7e0f09a6b46e6802b3dd7). Panel A has 62 non-zero cells; the single diagonal self-feed (Arthropods->Arthropods 0.16) is omitted as a non-edge per house convention, leaving 61 weighted edges (0% qualitative). Weights are NOT renormalized: printed consumer column sums are 0.990-1.010 from 2-decimal rounding (Brown lemming 1.01, Arctic fox 1.01, Snowy Owl 0.995, Parasitic Jaeger 0.99, others 1.00), and small weights (0.001-0.008) are exact printed values. Cross-checked against Fig. 1 (p. 1711, 2008 peak-year schematic) and Appendix A methods text. Phase scope: peak years are 1993, 1996, 2000, 2004 and 2008 per Table A1; the source also prints a separate crash matrix (Panel B, 18 groups — Snowy Owl omitted because crash-year owl biomass is 0) and states only that intermediate-year diets are 'close to' the crash matrix (no separate intermediate matrix printed). This web is strictly the peak-phase snapshot. Required disclosures: (1) Detritus pools terrestrial dead organic matter PLUS marine subsidies (e.g. beached seals); flows into Detritus are non-predation mortality/imports, not feeding links. (2) Arctic fox diet and consumption cover only its 8 months/year residency on Bylot Island — its 4 winter months on sea ice eating seals are excluded. (3) Literature/modelled inputs: diets of lemmings (Batzli & Pitelka 1983; Rodgers & Lewis 1986 averaged via Batzli 1993), weasels (peak diet set to trapping proportions 80/20 assuming no selection; other years from Simms 1978), arthropods (family diets from literature with arbitrary 50/50 larva/imago weighting; biomass adds 852 mg/m2 soil fauna from Devon Island [Ryan 1977] to 341 mg/m2 Bylot emergence-trap biomass), passerines and shorebirds (summer literature diets across North American Arctic sites) and the two rare raptors Parasitic Jaeger and Peregrine Falcon (literature diet, allometric Q/B). Other avian diets are Bylot pellets/prey deliveries converted to biomass and averaged across years, with unidentified lemming fractions split by trapping densities (unidentified lemming share 37% in Long-tailed Jaeger pellets, 75% in Parasitic Jaeger; 0% in other raptors); fox lemming split likewise follows no-selection trapping proportions from spring-summer blood isotopes (2003-2009), and Long-tailed Jaeger arthropod share (26.3%) is isotope-estimated. Predator diets are recorded against whole-group prey rows, so bird eggs, chicks and adults pool into one prey row per group (e.g. fox's 19% Snow Goose share is mostly eggs — Appendix reports 18.5% goose eggs). P/B and Q/B inputs used allometric equations (Banse & Mosher 1980, Nagy 1987, Maurer 1998) where field data were missing (e.g. weasel P/B and Q/B, collared lemming Q/B, arthropod P/B); these balance the Ecopath budget but are never used as edge weights. Weasel biomass/density is literature-derived; collared lemming phase densities were set at 1/0.5/0.1 ind./ha; Shorebird density and moss/arthropod standing crops were held constant across years. Trophic levels: not printed in Legagneux et al. 2012; computed by the standard Ecopath recursion TL_c = 1 + sum_p(DC_cp * TL_p) solved to convergence on the full Panel A matrix INCLUDING the Arthropods self-loop (producers and Detritus fixed at TL 1.0), rounded to 2 decimals (matches exact fixed point to <1e-12). Brown lemming TL 2.01 reflects its printed column sum 1.01; Arctic fox (2.84) and Glaucous Gull (2.90) are pulled below 3 by detritus/carrion shares (22% and 10%) while Shorebirds (3.19) eat omnivorous Arthropods (TL 2.19 including self-feed). Seven resulting matrix-inherent trophic-level inversions are retained verbatim: Shorebirds (3.19) -> Arctic fox (2.84, w=0.01), Snowy Owl (3.01, 0.001), Glaucous Gull (2.90, 0.001), Parasitic Jaeger (3.08, 0.03); Passerines (2.95) -> Arctic fox (2.84, 0.01), Glaucous Gull (2.90, 0.001); Glaucous Gull (2.90) -> Arctic fox (2.84, 0.01). Biomass values are quoted in descriptions in Table A1 units (dry kg/km2, 2008 reference peak year as in Fig. 1, with peak-year ranges) rather than metrics.biomasss because they are dry mass per area and year-varying, not wet-weight t/km2; Detritus has no Table A1 row. Source name typos normalized in descriptions only: Lemnus->Lemmus trimucronatus, C. fusciollis->C. fuscicollis, Aranea->Araneae; display labels use sentence case and 'Sedges and grasses' renders the source's 'Sedges/Grasses' group. Paper is (c) 2012 Ecological Society of America (open author PDF at UBC); Ecological Archives E093-148-A1 is CC0 1.0. Reuse requires citing Legagneux et al. (2012).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-18"
+  },
+  "nodes": [
+    {
+      "id": "mosses",
+      "displayName": "Mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Mosses. Functional group pooling the tundra's moss layer (dominant taxa listed by the source: Polytrichum spp. and Meesia triquetra, with other mosses included in standing-crop cuts; Table 1 lists only dominant taxa), because the source modeled non-vascular vegetation as one primary-producer compartment. Mosses make up roughly 90% of plant biomass on Bylot Island's southwest plain and are almost untouched by grazers: they are just 1% of snow goose diet, 11% of brown lemming diet and 3% of collared lemming diet. Standing crop was held constant at 253,788 dry kg/km2 in every year 1993-2009 (estimated from 2004 wetland and 2009 mesic-tundra plots weighted by habitat cover, Appendix A).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polytrichum"
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "forbs",
+      "displayName": "Forbs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Forbs. Functional group pooling herbaceous broad-leaved plants (Table 1 dominants: Luzula spp., Saxifraga spp., Oxytropis maydelliana and Polygonum viviparum; only dominant taxa are listed by the source), pooled because the Ecopath model tracks one forb compartment across wetland and mesic tundra habitats. They contribute 8% of snow goose diet, 2% of brown lemming diet, 1% of collared lemming diet and 10% of passerine diet (plant material/seeds). Standing biomass in 2008 (reference peak year) is 986 dry kg/km2, within a peak-year range of 496-1,566 dry kg/km2 across 1993-2009 (Table A1). Like other vascular plants here, most annual production is not eaten by herbivores (paper: 10% or less of primary production consumed in most years).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Luzula"
+      },
+      "layout": {
+        "x": 33.3,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tundra-shrubs",
+      "displayName": "Tundra shrubs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Tundra shrubs. Functional group pooling low tundra shrubs (Table 1 dominants: Salix spp., Cassiope tetragona, Dryas integrifolia and Vaccinium uliginosum), grouped into one producer compartment by the source. Shrubs are the signature food of collared lemmings (86% of their peak-phase diet), also eaten by snow geese (18%), passerines (10%), brown lemmings (1%) and arthropods (4%). Standing biomass in 2008 (reference peak year) is 15,457 dry kg/km2, within a peak-year range of 8,492-21,683 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Salix"
+      },
+      "layout": {
+        "x": 66.7,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "sedges-grasses",
+      "displayName": "Sedges and grasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Sedges and grasses. Functional group pooling graminoids (Table 1 dominants: Carex aquatilis, Eriophorum scheuchzeri, Dupontia fisheri and Arctagrostis latifolia, printed 'Sedges/Grasses' in Table A2), combined by the source into a single producer compartment because wetland sedge meadows and mesic grass patches were modeled together. They supply 73% of snow goose diet and 87% of brown lemming diet (plus 10% for collared lemmings), making them the main energy channel into vertebrate herbivores. Standing biomass in 2008 (reference peak year) is 14,229 dry kg/km2, within a peak-year range of 8,462-21,308 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Carex_aquatilis"
+      },
+      "layout": {
+        "x": 83.3,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "snow-goose",
+      "displayName": "Snow goose",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snow goose (Chen caerulescens atlantica, Greater/Atlantic snow goose), the source's single-species group 5 (more than 10,000 breeding pairs on the southwest plain). Snow Geese are the dominant herbivores of Bylot Island: their diet is 73% sedges/grasses, 18% shrubs, 8% forbs and 1% mosses, weighted for 75% wetland and 25% mesic habitat use (oesophagus samples of adult females and gosling feeding observations). Diet and biomass represent a ~100-day summer stay on the island, and one pooled compartment covers the population (predators mainly take eggs and young, which share this prey row). Six predators eat it in this model, led by Glaucous gull (59% of gull diet) and Parasitic jaeger (49%); Arctic fox take 19% (mostly eggs). Standing biomass in 2008 (reference peak year) is 14.4 dry kg/km2, within a peak-year range of 10.6-27.4 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Snow_goose"
+      },
+      "layout": {
+        "x": 40,
+        "y": 29.0
+      }
+    },
+    {
+      "id": "brown-lemming",
+      "displayName": "Brown lemming",
+      "kind": "species",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Brown lemming (Lemmus trimucronatus, source group 6), a single-species compartment and the web's most connected prey: eight of the 14 consumer groups eat it. Its boom-and-bust 3-4 year cycle drives the whole community — standing biomass swings from 0.1 to 10.4 dry kg/km2 across 1993-2009 (Table A1; roughly 40-fold crash-to-peak fluctuations reported in the paper). Peak-phase diet (averaged from published Canadian Arctic studies, Batzli & Pitelka 1983 and Rodgers & Lewis 1986 via Batzli 1993) is 87% sedges/grasses, 11% mosses, 2% forbs and 1% shrubs (printed column sum 1.01). It accounts for 80% of weasel diet, 54% of rough-legged hawk diet, 47% of arctic fox diet, 43% of long-tailed jaeger diet and 38% of snowy owl diet. Standing biomass in 2008 (reference peak year) is 1.95 dry kg/km2, within a peak-year range of 1.95-10.4 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Brown_lemming"
+      },
+      "layout": {
+        "x": 60,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "collared-lemming",
+      "displayName": "Collared lemming",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Collared lemming (Dicrostonyx groenlandicus, source group 7), a single-species compartment that contrasts sharply with the brown lemming: on Bylot it stays comparatively scarce and weakly cyclic (4- to 7-fold peak-crash spread; phase densities were set at 1, 0.5 and 0.1 ind./ha for peak, intermediate and crash phases in the model). Diet from literature is 86% shrubs, 10% sedges/grasses, 3% mosses and 1% forbs. Predators favor it — snowy owls eat 45% collared vs 38% brown lemming in peak years despite far fewer collared lemmings. Its modeled predation rate exceeds production in most years (mean EE ~1.04), which the authors propose keeps it at low density. Standing biomass in 2008 (reference peak year) is 0.58 dry kg/km2, within a peak-year range of 0.58-1.32 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Collared_lemming"
+      },
+      "layout": {
+        "x": 20,
+        "y": 29.0
+      }
+    },
+    {
+      "id": "arthropods",
+      "displayName": "Arthropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Arthropods. Functional group pooling the insect and spider community — Table 1 lists Chironomidae, Muscidae, Araneae (spiders), Lepidoptera, Ichneumonidae and Carabidae as dominant taxa, spanning herbivores, detritivores and carnivores and both larvae and adults — because the source monitored them jointly by family in traps and modeled them as one compartment. Literature diet assumes 50/50 larva-to-adult life-stage weighting and pools soil detritivores: 80% detritus, 16% other arthropods (within-group predation, omitted from drawn edges) and 4% shrubs, so drawn weights sum to 0.84. Biomass is fixed at 1,193 dry kg/km2 every year: 341 kg/km2 measured by emergence traps in 2009 plus 852 kg/km2 of soil fauna borrowed from Devon Island (Ryan 1977, 300 km away). They are the essential prey bridge to birds: 100% of shorebird diet, 80% of passerine diet, 26% of long-tailed jaeger diet and 0.8% of glaucous gull diet.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arthropod"
+      },
+      "layout": {
+        "x": 80,
+        "y": 33.0
+      }
+    },
+    {
+      "id": "shorebirds",
+      "displayName": "Shorebirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shorebirds. Functional group pooling six shorebird species listed in Table 1 — Calidris bairdii (Baird's sandpiper), C. fuscicollis (white-rumped sandpiper, printed 'fusciollis'), C. melanotos (pectoral sandpiper), Pluvialis dominica (American golden plover), P. squatarola (grey/black-bellied plover) and Phalaropus fulicarius (red phalarope) — pooled because nest densities were surveyed jointly over 800 ha (2005-2009, held constant) and the model treats them as one compartment (production parameters from Baird's and white-rumped sandpipers). Their modeled summer diet is 100% arthropods from North American Arctic literature. They feed higher predators especially in lemming crashes: peregrine falcon takes 30% of its diet from shorebirds, parasitic jaeger 3%, arctic fox 1%, snowy owl 0.1% and glaucous gull 0.1%. Standing biomass in 2008 (reference peak year) is 0.07 dry kg/km2, within a peak-year range of 0.07-0.15 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shorebird"
+      },
+      "layout": {
+        "x": 40,
+        "y": 54.0
+      }
+    },
+    {
+      "id": "passerines",
+      "displayName": "Passerines",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "Passerines. Functional group pooling four small songbirds listed in Table 1 — Calcarius lapponicus (Lapland longspur, by far the most abundant), Plectrophenax nivalis (snow bunting), Eremophila alpestris (horned lark) and Anthus rubescens (American pipit) — pooled because abundance monitoring counted Lapland longspur nests (12.3 nests/km2, inflated by 10% for the other species) and diet was modeled from literature on Lapland longspur summer food across Arctic sites. Diet is 80% arthropods and 20% plant material (10% forbs, 10% shrubs). Eaten mainly by peregrine falcon (30% of its diet), parasitic jaeger (7%), rough-legged hawk (6%) and long-tailed jaeger (1%), with small shares to fox, owl and gull. Standing biomass is 0.23 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Passerine"
+      },
+      "layout": {
+        "x": 50,
+        "y": 49.0
+      }
+    },
+    {
+      "id": "weasel",
+      "displayName": "Weasel",
+      "kind": "species",
+      "trophicLevel": 3.01,
+      "functionalRole": "top-consumer",
+      "description": "Weasel (Mustela erminea, ermine/stoat, source group 11), a single-species specialist rodent predator. Weasel densities on Bylot were not trapped systematically and were set from literature and local home-range observations (0.4 ind./km2 in peak years, 0.1 intermediate, 0.02 crash). In this peak-phase matrix its diet is modeled as exclusively lemmings — 80% brown and 20% collared, matching their trapping proportions on the assumption of no selection (in non-peak years the model used Simms 1978's literature diet including birds and insects). Its own predators here are rough-legged hawk (9% of hawk diet) and snowy owl (0.3%). Standing biomass is 0.09 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Stoat"
+      },
+      "layout": {
+        "x": 10,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "arctic-fox",
+      "displayName": "Arctic fox",
+      "kind": "species",
+      "trophicLevel": 2.84,
+      "functionalRole": "top-consumer",
+      "description": "Arctic fox (Vulpes lagopus, source group 12), the top mammalian predator on Bylot (wolves, bears and large herbivores are absent). Its modeled diet is brown lemming 47%, detritus/carrion 22% (including marine subsidies), snow goose 19% (mostly eggs), collared lemming 10%, shorebirds 1%, passerines 1% and glaucous gull 1% (printed sum 1.01), from 2003-2009 blood stable-isotope analysis plus phase modeling. Crucial scope limits: diet and consumption cover only the 8 months per year foxes spend on the island — the 4 winter months on sea ice eating seals are excluded — and isotopes could not separate lemming species, so lemming shares follow trapping proportions (no selection assumed). Its only predator in the model is the snowy owl (0.4% of owl diet). Standing biomass is 0.08 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arctic_fox"
+      },
+      "layout": {
+        "x": 30,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "snowy-owl",
+      "displayName": "Snowy owl",
+      "kind": "species",
+      "trophicLevel": 3.01,
+      "functionalRole": "top-consumer",
+      "description": "Snowy owl (Bubo scandiaca as printed in Table 1, source group 13), the iconic arctic raptor that nests on Bylot only in lemming peak years (so it has zero biomass and is omitted entirely from the source's crash matrix). Lemmings make up 83% of its peak diet — 45% collared and 38% brown — with snow goose 15%, glaucous gull 0.5%, arctic fox 0.4%, weasel 0.3%, passerines 0.2% and shorebirds 0.1% (column sum 0.995 from rounding). Diet was reconstructed from regurgitation pellets (collected systematically since 2004 for owls) and nest prey-delivery observations converted to biomass using prey body masses. Unpreyed-upon in this web. Standing biomass in 2008 (reference peak year) is 0.089 dry kg/km2, within a peak-year range of 0.08-0.38 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Snowy_owl"
+      },
+      "layout": {
+        "x": 60,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "rough-legged-hawk",
+      "displayName": "Rough-legged hawk",
+      "kind": "species",
+      "trophicLevel": 3.15,
+      "functionalRole": "top-consumer",
+      "description": "Rough-legged hawk (Buteo lagopus, also called rough-legged buzzard, source group 14), a narrow lemming specialist among the avian predators. Its peak diet is 85% lemmings — 54% brown lemming and 31% collared lemming — plus weasel 9% and passerines 6%, derived from regurgitation pellets and prey deliveries at nests recorded 2007-2009. With 85% of its diet in just two lemming species (the highest lemming share of any bird here, slightly above Snowy owl's 83%) and no detritus/carrion buffer, it is tightly tied to lemming booms. Unpreyed-upon in this web. Standing biomass is 0.04 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rough-legged_buzzard"
+      },
+      "layout": {
+        "x": 70,
+        "y": 53.1
+      }
+    },
+    {
+      "id": "glaucous-gull",
+      "displayName": "Glaucous gull",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "top-consumer",
+      "description": "Glaucous gull (Larus hyperboreus, source group 15), an opportunistic predator and scavenger subsidized by marine carrion. Peak diet is snow goose 59% (largely eggs and young pooled in the goose prey row), collared lemming 20%, brown lemming 10%, detritus 10% (carrion/marine subsidy pool), arthropods 0.8%, shorebirds 0.1% and passerines 0.1%. Diet comes from pellets and nest observations (2004-2009); its nest density stayed fairly constant across lemming phases unlike specialist raptors. It eats and is eaten within the web: arctic fox take 1% of their diet from it and snowy owls 0.5%. Standing biomass in 2008 (reference peak year) is 0.12 dry kg/km2, within a peak-year range of 0.11-0.12 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Glaucous_gull"
+      },
+      "layout": {
+        "x": 20,
+        "y": 47.9
+      }
+    },
+    {
+      "id": "long-tailed-jaeger",
+      "displayName": "Long-tailed jaeger",
+      "kind": "species",
+      "trophicLevel": 3.06,
+      "functionalRole": "top-consumer",
+      "description": "Long-tailed jaeger (Stercorarius longicaudus, source group 16; also called long-tailed skua), a lemming- and insect-eating seabird of the tundra plain. Peak diet is brown lemming 43%, collared lemming 22%, arthropods 26% and snow goose 8%, passerines 1%. Because soft-bodied insects vanish from pellets, the arthropod share was measured by carbon and nitrogen stable-isotope analysis of blood (26.3% +/- 1.4% in 2008); 37% of pellet lemming items could not be told apart by species and were split by trapping densities. Authors report much higher prey-capture rates than energetic models predict (food wastage from eviscerating lemmings) and note these jaegers may skip breeding and leave the island in lemming crashes. Unpreyed-upon in this web. Standing biomass in 2008 (reference peak year) is 0.18 dry kg/km2, within a peak-year range of 0.17-0.18 dry kg/km2 across 1993-2009 (Table A1).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Long-tailed_jaeger"
+      },
+      "layout": {
+        "x": 80,
+        "y": 51.3
+      }
+    },
+    {
+      "id": "parasitic-jaeger",
+      "displayName": "Parasitic jaeger",
+      "kind": "species",
+      "trophicLevel": 3.08,
+      "functionalRole": "top-consumer",
+      "description": "Parasitic jaeger (Stercorarius parasiticus, source group 17), a rare kleptoparasitic and predatory skua on Bylot whose modeled nest density was held constant (0.02 nests/km2 from 2008-2009 surveys). Unlike the other common avian predators, its diet was taken from the literature (Court et al. 1988, Haven & Lee 1999, as cited in Appendix A) rather than local pellet series, and its consumption rate is allometric. Peak diet is snow goose 49%, brown lemming 20%, collared lemming 20%, passerines 7% and shorebirds 3% (printed column sum 0.99). Unpreyed-upon in this web. Standing biomass is 0.007 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Parasitic_jaeger"
+      },
+      "layout": {
+        "x": 90,
+        "y": 51.7
+      }
+    },
+    {
+      "id": "peregrine-falcon",
+      "displayName": "Peregrine falcon",
+      "kind": "species",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "Peregrine falcon (Falco peregrinus, source group 18), the rarest avian predator in the model (nest density held constant at 0.01 nests/km2 from 2008-2009) and the highest trophic level in this web (3.64). That top position comes from eating other insectivorous birds: 30% passerines and 30% shorebirds, alongside brown lemming 20%, snow goose 10% and collared lemming 10%. Diet is literature-derived (Court et al. 1988, Haven & Lee 1999, per Appendix A) and consumption rate allometric because its numbers were too low for local diet and energy-budget measurement. Unpreyed-upon in this web. Standing biomass is 0.005 dry kg/km2 in 2008 and stays the same across all five peak years (Table A1, 1993-2009).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+      },
+      "layout": {
+        "x": 50,
+        "y": 63.4
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Functional group pooling dead plant and animal material produced on Bylot together with allochthonous marine subsidies (Table 1 explicitly gives beached marine seals as an example), combined into one non-living compartment (group 19) because terrestrial carrion/litter and sea-imported carcasses jointly feed the detritus pathway. This pool is central to the paper's top-down story: detritus supplies 80% of arthropod diet, 22% of arctic fox diet and 10% of glaucous gull diet, subsidizing predators independently of live lemming abundance. No biomass is printed for it in Table A1, and it has no incoming diet-matrix arrows because flows INTO detritus are non-consumption mortality and external marine imports rather than feeding links. Trophic level fixed at 1.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      },
+      "layout": {
+        "x": 16.7,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "mosses",
+      "predator": "snow-goose",
+      "weight": 0.01
+    },
+    {
+      "prey": "mosses",
+      "predator": "brown-lemming",
+      "weight": 0.11
+    },
+    {
+      "prey": "mosses",
+      "predator": "collared-lemming",
+      "weight": 0.03
+    },
+    {
+      "prey": "forbs",
+      "predator": "snow-goose",
+      "weight": 0.08
+    },
+    {
+      "prey": "forbs",
+      "predator": "brown-lemming",
+      "weight": 0.02
+    },
+    {
+      "prey": "forbs",
+      "predator": "collared-lemming",
+      "weight": 0.01
+    },
+    {
+      "prey": "forbs",
+      "predator": "passerines",
+      "weight": 0.1
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "snow-goose",
+      "weight": 0.18
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "brown-lemming",
+      "weight": 0.01
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "collared-lemming",
+      "weight": 0.86
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "arthropods",
+      "weight": 0.04
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "passerines",
+      "weight": 0.1
+    },
+    {
+      "prey": "sedges-grasses",
+      "predator": "snow-goose",
+      "weight": 0.73
+    },
+    {
+      "prey": "sedges-grasses",
+      "predator": "brown-lemming",
+      "weight": 0.87
+    },
+    {
+      "prey": "sedges-grasses",
+      "predator": "collared-lemming",
+      "weight": 0.1
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "arctic-fox",
+      "weight": 0.19
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "snowy-owl",
+      "weight": 0.15
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "glaucous-gull",
+      "weight": 0.59
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "long-tailed-jaeger",
+      "weight": 0.08
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "parasitic-jaeger",
+      "weight": 0.49
+    },
+    {
+      "prey": "snow-goose",
+      "predator": "peregrine-falcon",
+      "weight": 0.1
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "weasel",
+      "weight": 0.8
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "arctic-fox",
+      "weight": 0.47
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "snowy-owl",
+      "weight": 0.38
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "rough-legged-hawk",
+      "weight": 0.54
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "glaucous-gull",
+      "weight": 0.1
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "long-tailed-jaeger",
+      "weight": 0.43
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "parasitic-jaeger",
+      "weight": 0.2
+    },
+    {
+      "prey": "brown-lemming",
+      "predator": "peregrine-falcon",
+      "weight": 0.2
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "weasel",
+      "weight": 0.2
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "arctic-fox",
+      "weight": 0.1
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "snowy-owl",
+      "weight": 0.45
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "rough-legged-hawk",
+      "weight": 0.31
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "glaucous-gull",
+      "weight": 0.2
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "long-tailed-jaeger",
+      "weight": 0.22
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "parasitic-jaeger",
+      "weight": 0.2
+    },
+    {
+      "prey": "collared-lemming",
+      "predator": "peregrine-falcon",
+      "weight": 0.1
+    },
+    {
+      "prey": "arthropods",
+      "predator": "shorebirds",
+      "weight": 1.0
+    },
+    {
+      "prey": "arthropods",
+      "predator": "passerines",
+      "weight": 0.8
+    },
+    {
+      "prey": "arthropods",
+      "predator": "glaucous-gull",
+      "weight": 0.008
+    },
+    {
+      "prey": "arthropods",
+      "predator": "long-tailed-jaeger",
+      "weight": 0.26
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "arctic-fox",
+      "weight": 0.01
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "snowy-owl",
+      "weight": 0.001
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "glaucous-gull",
+      "weight": 0.001
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "parasitic-jaeger",
+      "weight": 0.03
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "peregrine-falcon",
+      "weight": 0.3
+    },
+    {
+      "prey": "passerines",
+      "predator": "arctic-fox",
+      "weight": 0.01
+    },
+    {
+      "prey": "passerines",
+      "predator": "snowy-owl",
+      "weight": 0.002
+    },
+    {
+      "prey": "passerines",
+      "predator": "rough-legged-hawk",
+      "weight": 0.06
+    },
+    {
+      "prey": "passerines",
+      "predator": "glaucous-gull",
+      "weight": 0.001
+    },
+    {
+      "prey": "passerines",
+      "predator": "long-tailed-jaeger",
+      "weight": 0.01
+    },
+    {
+      "prey": "passerines",
+      "predator": "parasitic-jaeger",
+      "weight": 0.07
+    },
+    {
+      "prey": "passerines",
+      "predator": "peregrine-falcon",
+      "weight": 0.3
+    },
+    {
+      "prey": "weasel",
+      "predator": "snowy-owl",
+      "weight": 0.003
+    },
+    {
+      "prey": "weasel",
+      "predator": "rough-legged-hawk",
+      "weight": 0.09
+    },
+    {
+      "prey": "arctic-fox",
+      "predator": "snowy-owl",
+      "weight": 0.004
+    },
+    {
+      "prey": "glaucous-gull",
+      "predator": "arctic-fox",
+      "weight": 0.01
+    },
+    {
+      "prey": "glaucous-gull",
+      "predator": "snowy-owl",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "arthropods",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "arctic-fox",
+      "weight": 0.22
+    },
+    {
+      "prey": "detritus",
+      "predator": "glaucous-gull",
+      "weight": 0.1
+    }
+  ]
+}
