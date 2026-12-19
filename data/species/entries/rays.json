@@ -2,12 +2,24 @@
   "slug": "rays",
   "name": "Rays",
   "kind": "functional-group",
-  "description": "Stingrays and whiprays skimming the soft bottoms off Chabahar. Functional group pooling the source's ray compartment, parameterised from the family Dasyatidae (diet data after Rastgoo 2015, Oman Sea). Feeds on crustaceans (40%), small demersal fishes (24%), benthos (14%), penaeid shrimps (12%) and detritus (7%); only lightly preyed on (a 0.003 trace in cephalopod diets). Reported biomass (metrics.biomass) is the Table 1 standing stock in t/km2. Printed trophic level 4.10 is not derivable from the paper's own diet matrix; value recomputed by the Ecopath recursion (web notes).",
-  "sourceWeb": "northern-oman-sea",
+  "description": "Source compartment 2 (\"Rays\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shellfish, worms & sponges 70.8%, Shrimps, lobsters & other crustaceans 23.1%, Hard & soft corals 3.9%, Crabs 2.1% (6 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.19 t/km\u00b2 wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.748. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.080 t/km\u00b2/yr. Blast and compressor-spear fishing together take 0.023 t/km\u00b2/yr from this pool.",
+  "sourceWeb": "danajon-reef",
   "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
+    "wikipedia": "https://en.wikipedia.org/wiki/Batomorphi"
   },
   "occurrences": [
+    {
+      "web": "danajon-reef",
+      "webName": "Danajon Bank Reef",
+      "biome": "marine",
+      "node": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Batomorphi"
+      }
+    },
     {
       "web": "gulf-of-thailand",
       "webName": "Gulf of Thailand (1980)",
@@ -18,6 +30,18 @@
       "trophicLevel": 3.39,
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Batoidea"
+      }
+    },
+    {
+      "web": "mae-klong-estuary",
+      "webName": "Mae Klong Estuary (2005\u20132006)",
+      "biome": "estuary",
+      "node": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
       }
     },
     {

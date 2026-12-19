@@ -1,0 +1,1225 @@
+{
+  "meta": {
+    "id": "west-hawaii-reefs",
+    "name": "Puakō Reef (West Hawaiʻi)",
+    "location": "Puakō fringing reef, West Hawaiʻi, Hawaiʻi Island, USA",
+    "biome": "marine",
+    "lat": 19.97,
+    "lng": -155.89,
+    "provenance": "empirical",
+    "tagline": "Baitfish draw 78% of their food from outside this Hawaiian reef — and sharks top its food web",
+    "citations": [
+      "Weijerman, M., Gove, J.M., Williams, I.D., Walsh, W.J., Minton, D. & Polovina, J.J. (2018). Evaluating management strategies to optimise coral reef ecosystem services. Journal of Applied Ecology 55(4): 1823–1833. https://doi.org/10.1111/1365-2664.13105 (open access, CC BY 4.0; diet weights from Table S2.2 Ecopath diet matrix, trophic levels and vital rates from Table S2.1 in Appendix S2, publisher supplement jpe13105-sup-0001-AppendixS1-S5.docx; group compositions from Appendix S1).",
+      "Weijerman, M., Fulton, E.A. & Parrish, F.A. (2013). Comparison of coral reef ecosystems along a fishing pressure gradient. PLOS ONE 8(5): e63797. https://doi.org/10.1371/journal.pone.0063797 (named in Appendix S2 as a source of fish and invertebrate vital rates and diet compositions, together with FishBase; Appendix S1 wet-weight biomass conversions documented in its Supporting Information).",
+      "Wabnitz, C.C.C., Balazs, G., Beavers, S., Bjorndal, K.A., Bolten, A.B., Christensen, V., Hargrove, S. & Pauly, D. (2010). Ecosystem structure and processes at Kaloko Honokohau, focusing on the role of herbivores, including the green sea turtle Chelonia mydas, in reef resilience. Marine Ecology Progress Series 420: 27–44. https://doi.org/10.3354/meps08846 (cited in Appendix S2 for sea turtle and plankton input/diet values; Crossref-verified).",
+      "Weijerman, M., Gove, J.M., Williams, I.D., Walsh, W.J., Minton, D. & Polovina, J.J. (2018). Ecopath Input Data and Output Data Set [Data set]. Dryad. https://doi.org/10.5061/dryad.4sh45 (companion machine-readable model deposit named in the verified ledger; Dryad now requires account login for downloads, so inputs were transcribed from the identical publisher Appendix S2 tables)."
+    ],
+    "sourceUrl": "https://besjournals.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2F1365-2664.13105&file=jpe13105-sup-0001-AppendixS1-S5.docx",
+    "licenseNote": "Licence and source: Weijerman et al. (2018), Journal of Applied Ecology 55(4):1823–1833, open access under Creative Commons Attribution License (CC BY 4.0; first page also notes US Government employees' contribution in the public domain in the USA). Verified-location / matrix-access note (Stage 3, 2026-12-19): the verified spec named Dryad 10.5061/dryad.4sh45 (EcopathInputData.xlsx, Table 2 diet matrix). Dryad now requires an account login for ALL file downloads: API file and version-ZIP endpoints return HTTP 401 {'error':'Unauthorized, must have current bearer token'}, and clicking file links in a real Chrome browser redirects to /sessions/choose_login ('You must be logged in to download files'). Instead of bypassing login or reconstructing links, we obtained the exact model diet matrix from the publisher's own open Supporting Information on Wiley: file jpe13105-sup-0001-AppendixS1-S5.docx, Appendix S2 ('Input values and diet matrix for Ecopath'), Table S2.2 ('Ecopath diet matrix') and Table S2.1 ('Input values for Ecopath'). Table S2.2 has 27 prey rows plus Import and Sum checksum rows, and 22 consumer columns headed 1..21 and 25 (groups 1–21 and group 25 Zooplankton are the model's 22 consumers; Q:B = 0 for producers 22–24, 26 and detritus 27). The final header '25' is group 25, NOT a misprint of 22 — confirmed by that column's diet (80% phytoplankton, 10% detritus, 5% zooplankton, 5% import), its consumer-set alignment and its Sum = 1.0. Table S4.3 (Ecosim vulnerability matrix) and Appendix S2.1's EE/P/Q columns were never used as edges. Edge weights and house omissions: all weights are Table S2.2 diet proportions (share of predator's diet). Unmerged predators' weights are exact printed decimals (kept verbatim without renormalisation; non-Import column sums are 0.9977–1.0000 from printed rounding). Seven diagonal self-loops are omitted as non-edges per house convention (Reef sharks 0.0199, Target piscivores 0.0125, Piscivorous reef fish 0.005, Target invertivores 0.0009, Benthic mobile invertebrates 0.02, Heterotrophic benthos 0.25, Zooplankton 0.05). The Import row is omitted as non-edges per house convention (Baitfish (mackerel scad) 0.78, Corals 0.05, Zooplankton 0.05). Thus in-web diet shares sum to 0.23 for Baitfish (external Import 0.78), 0.75 for Heterotrophic Benthos (self-loop 0.25), 0.95 for Corals (Import 0.05) and Zooplankton (Import 0.05 + self 0.05), ~0.978–0.999 for five other predators, and 1.00 for the rest. Aggregation (27 -> 25 groups): two merges only. (1) Groups 23 Macroalgae and 24 Turf algae -> 'Macroalgae & turf algae' (producer pool, TL 1.0; B summed 35.0+95.0 = 130.0 t/km²; consumers' diet weights on this pool are exact sums w_23+w_24; consumer-set Jaccard 0.846). (2) Groups 12 Grazers and 13 Yellow Tang -> 'Grazers & yellow tang' (non-target grazers, diet cosine 0.9979; merged consumer's diet weights = Q-weighted mean sum(Q_g*DC_gi)/sum(Q_g) with consumption Q = B*Q/B from Table S2.1 [Q_12 = 6.4*29.3 = 187.52, Q_13 = 5.0*27.5 = 137.5 t/km²/yr], rounded to 6 decimals; other predators' weights on the merged pool are exact sums w_12+w_13). No links were invented and no weights were renormalised; within-pool flows involving merged pools are omitted as self-loops (pool 12+13 in-web weights sum to 1.0000 after its self-loop omission). Total edges: 159 weighted, 0 qualitative; 0 isolated nodes. Trophic levels: Table S2.1 published Ecopath TLs verbatim for all 23 unmerged nodes; merged consumer pool TL 2.13 = Q-weighted mean of published 2.11 and 2.16; merged producer pool TL = 1.0. Independent cross-check: Ecopath TL recursion on the raw printed matrix (self-loops included, Import at TL 1) converges to values within 0.033 of published TLs for 19/22 consumers; larger gaps occur only at high-import Baitfish (2.22 vs 2.93 printed, driven by 0.78 Import food not at TL 1) and modest 0.15–0.22 gaps at Roi and Piscivores. Using published TLs keeps Ecopath's own balanced TLs and produces 26 trophic-level inversion warnings on displayed edges (largest weight 0.1190, e.g. sharks TL 3.89 eating piscivorous fish TL 3.98 at 0.0699 and target piscivores TL 3.77 eating target invertivores TL 3.82 at 0.119 — genuine source omnivory and close-TL predation, verified in Table S2.2). Biomass and functional-group conventions: metrics.biomass values are wet-weight standing biomass in t/km² from Table S2.1 (wet-weight basis confirmed by the authors' Supporting Information conversions to wet weight t/km², Weijerman et al. 2013 Text S1; UI label reads t/km² wet weight). Sharks' printed B = 0.0 t/km² is rounded and omitted from metrics (explained in node text). kind = 'species' only for group 4 Roi (Cephalopholis argus, single-species group named after it); all other 24 nodes are functional-group with explicit aggregation statements. Appendix S1 lists only species >5% of group biomass, so named species are dominant listed members, not exhaustive lists (minor non-listed species below 5% may occur inside source groups — explicitly disclosed so node granularity never exceeds what the source measured). Group numbers (1–27) match S2.1 and S2.2 exactly; S1 label variants (e.g. group 3 'Benthic Piscivores' vs S2.1 'Piscivores') are mapped by group number. Corals (group 21) are mixotrophic heterotrophs in this model (TL 2.77, diet 70% zooplankton + 15% phytoplankton + 10% detritus + 5% Import; labelled functional-group intermediate-consumer). Model context from the open article (full text read): Puakō is a fringing coral reef (0–30 m depth, ~6 km shoreline) on the west coast of Hawaiʻi Island; Ecopath start year 1980 in EwE 6.4.4, Ecosim fitted to 1980–2007/2016 survey and creel series (Appendix S4.1 creel-survey catch table total 8.077 t/km²/yr = line 1.457 + net 6.046 + spear 0.574). Per main text §2.2 and Appendix S2, fish vital rates and diets are biomass-weighted species means from FishBase and Weijerman et al. (2013); sea turtle and plankton values from Wabnitz et al. (2010); octopus, urchin, benthic mobile invertebrate, heterotrophic benthos, coral and algal inputs from Weijerman et al. (2013) or recalculated from references therein (Appendix S2 paragraph). Provenance 'empirical' denotes a single published model of one place (house Ecopath convention). Story figures quoted in nodes come from the paper's abstract/main text: coral cover declined 35% and reef fish biomass 50% between 1980 and 2007 while fishing effort tripled and fish landings fell ~20%; 2015 marine heatwave caused ~50% coral mortality around Hawaiʻi Island; current management simulations project algal-dominated reefs and declining target fish, whereas banning all gears except line fishing or prohibiting take of herbivorous fishes best improved reef resilience, tourism and fishery indicators. Map pin (19.97, -155.89) is on the Puakō fringing reef offshore of Puakō town (Wikipedia Puakō 19.9675, -155.8467) matching the Figure 1 model domain inset. Reuse requires citing Weijerman et al. (2018).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "sharks",
+      "displayName": "Reef sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "top-consumer",
+      "description": "Functional group \"Sharks\" (source group 1) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Gray reef shark (Carcharhinus amblyrhynchos); White tip reef shark (Triaenodon obesus)), never split into species the source pooled. Main foods from Table S2.2: Grazers & yellow tang 14%, Target browsers 13%, Target grazers 13%, Target invertivores 10.9% (across 13 in-web food groups; in-web shares sum to 0.978). Omitted from edges: cannibalism/within-pool share of 2% omitted as a self-loop. Table S2.1 prints standing biomass as 0.0 t/km² after rounding to one decimal place (omitted from metrics rather than shown as zero); the paper notes sharks were modelled at low biomass because they avoid divers and are undercounted on survey transects. Ecotrophic efficiency (EE) is 0.21.",
+      "layout": {
+        "x": 8.0,
+        "y": 93.2
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grey_reef_shark"
+      }
+    },
+    {
+      "id": "target-piscivores",
+      "displayName": "Target piscivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "Functional group \"Target Piscivores\" (source group 2) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Small-tooth Jobfish (Aphareus furca); Green Jobfish (Aprion virescens); Ringtail Wrasse (Oxycheilinus unifasciatus); Blue Goatfish (Parupeneus cyclostomus); Heller's barracuda (Sphyraena helleri); Great Barracuda (Sphyraena barracuda)), never split into species the source pooled. Main foods from Table S2.2: Target planktivores 16%, Target invertivores 11.9%, Target grazers 11.6%, Benthic mobile invertebrates 11% (across 15 in-web food groups; in-web shares sum to 0.987). Omitted from edges: cannibalism/within-pool share of 1.2% omitted as a self-loop. Model standing biomass is 1.2 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.53.",
+      "layout": {
+        "x": 20.0,
+        "y": 89.5
+      },
+      "metrics": {
+        "biomass": 1.2
+      }
+    },
+    {
+      "id": "piscivores",
+      "displayName": "Piscivorous reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Functional group \"Piscivores\" (source group 3) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Trumpetfish (Aulostomus chinensis); Cornetfish (Fistularia commersonii); Yellow-margin Moray (Gymnothorax flavimarginatus); Steindachner’s Moray (Gymnothorax steindachneri); White-mouth Moray (Gymnothorax meleagris); Moray eel (Gymnothorax sp.); Blackside Hawkfish (Paracirrhites forsteri)), never split into species the source pooled. Main foods from Table S2.2: Target grazers 19.3%, Grazers & yellow tang 16.8%, Target invertivores 15.1%, Invertivores 12.8% (across 15 in-web food groups; in-web shares sum to 0.995). Omitted from edges: cannibalism/within-pool share of 0.5% omitted as a self-loop. Model standing biomass is 1.1 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.07.",
+      "layout": {
+        "x": 32.0,
+        "y": 96.0
+      },
+      "metrics": {
+        "biomass": 1.1
+      }
+    },
+    {
+      "id": "roi",
+      "displayName": "Peacock grouper (roi)",
+      "kind": "species",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "The roi, or peacock grouper (Cephalopholis argus), is a solitary reef predator on Puakō reef. Source compartment 4 (\"Roi\") is named after this species, and Appendix S1 lists Cephalopholis argus as its sole species above 5% of group biomass, so this compartment is kept as a single-species node. Main foods from Table S2.2: Target grazers 25%, Grazers & yellow tang 22%, Target browsers 11.5%, Target invertivores 11% (across 10 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 0.1 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.02.",
+      "layout": {
+        "x": 44.0,
+        "y": 89.5
+      },
+      "metrics": {
+        "biomass": 0.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cephalopholis_argus"
+      },
+      "alsoKnownAs": [
+        "Peacock grouper",
+        "Cephalopholis argus",
+        "Roi"
+      ]
+    },
+    {
+      "id": "target-invertivores",
+      "displayName": "Target invertivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Target Invertivores\" (source group 5) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Yellowstripe Goatfish (Mulloidichthys flavolineatus); Manybar Goatfish (Parupeneus multifasciatus); Saddle Wrasse (Thalassoma duperrey)), never split into species the source pooled. Main foods from Table S2.2: Benthic mobile invertebrates 47.2%, Heterotrophic benthos 43.5%, Sea urchins 2.5%, Invertivores 0.99% (across 12 in-web food groups; in-web shares sum to 0.998). Omitted from edges: cannibalism/within-pool share of 0.09% omitted as a self-loop. Model standing biomass is 12.2 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.21.",
+      "layout": {
+        "x": 56.0,
+        "y": 91.1
+      },
+      "metrics": {
+        "biomass": 12.2
+      }
+    },
+    {
+      "id": "invertivores",
+      "displayName": "Invertivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.84,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Invertivores\" (source group 6) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Forcepsfish (Forcipiger flavissimus); Bird Wrasse (Gomphosus varius); Morays (Gymnomuraena sp.); Arc-Eye Hawkfish (Paracirrhites arcatus); Reef Triggerfish (Rhinecanthus rectangulus); Lei Triggerfish (Sufflamen bursa); Bridled Triggerfish (Sufflamen fraenatus); Moorish Idol (Zanclus cornutus)), never split into species the source pooled. Main foods from Table S2.2: Benthic mobile invertebrates 50%, Heterotrophic benthos 35%, Octopus & squid 6.8%, Sea urchins 5% (across 13 in-web food groups; in-web shares sum to 0.999). Model standing biomass is 4.6 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.64.",
+      "layout": {
+        "x": 68.0,
+        "y": 91.7
+      },
+      "metrics": {
+        "biomass": 4.6
+      }
+    },
+    {
+      "id": "corallivores",
+      "displayName": "Corallivorous butterflyfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Corallivores\" (source group 7) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Pebbled Butterflyfish (Chaetodon multicinctus); Ornate Butterflyfish (Chaetodon ornatissimus); Fourspot Butterflyfish (Chaetodon quadrimaculatus); Teardrop Butterflyfish (Chaetodon unimaculatus)), never split into species the source pooled. Main foods from Table S2.2: Corals 80%, Heterotrophic benthos 18.4%, Macroalgae & turf algae 1%, Zooplankton 0.3% (across 6 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 2 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.42.",
+      "layout": {
+        "x": 80.0,
+        "y": 88.6
+      },
+      "metrics": {
+        "biomass": 2.0
+      }
+    },
+    {
+      "id": "target-planktivores",
+      "displayName": "Target planktivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Target Planktivores\" (source group 8) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Hawaiian Sergeant (Abudefduf abdominalis); Soldierfish (Myripristis sp.); Paletail Unicornfish (Naso brevirostris); Sleek Unicornfish (Naso hexacanthus)), never split into species the source pooled. Main foods from Table S2.2: Zooplankton 70%, Macroalgae & turf algae 10%, Phytoplankton 10%, Heterotrophic benthos 5% (across 5 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 4 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.86.",
+      "layout": {
+        "x": 8.0,
+        "y": 60.2
+      },
+      "metrics": {
+        "biomass": 4.0
+      }
+    },
+    {
+      "id": "planktivores",
+      "displayName": "Planktivorous reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Planktivores\" (source group 9) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Agile Chromis (Chromis agilis); Chocolate-Dip Chromis (Chromis hanui); Three-spot Chromis (Chromis verater); Hawai‘ian Dascyllus (Dascyllus albisella); Gilded Triggerfish (Xanthichthys auromarginatus)), never split into species the source pooled. Main foods from Table S2.2: Zooplankton 68%, Macroalgae & turf algae 12%, Phytoplankton 10%, Heterotrophic benthos 5.1% (across 6 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 1.7 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.86.",
+      "layout": {
+        "x": 24.8,
+        "y": 59.6
+      },
+      "metrics": {
+        "biomass": 1.7
+      }
+    },
+    {
+      "id": "target-browsers",
+      "displayName": "Target browsers",
+      "kind": "functional-group",
+      "trophicLevel": 2.08,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Target Browsers\" (source group 10) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Orangespine Unicornfish (Naso lituratus); Bluespine Unicornfish (Naso unicornis)), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 77.4%, Crustose coralline algae 17%, Heterotrophic benthos 3.5%, Zooplankton 2% (across 5 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 10.1 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.36.",
+      "layout": {
+        "x": 8.0,
+        "y": 37.3
+      },
+      "metrics": {
+        "biomass": 10.1
+      }
+    },
+    {
+      "id": "target-grazers",
+      "displayName": "Target grazers",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Target Grazers\" (source group 11) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Whitebar Surgeonfish (Acanthurus leucopareius); Brown Surgeonfish (Acanthurus nigrofuscus); Orangeband Surgeonfish (Acanthurus olivaceus); Convict Tang (Acanthurus triostegus); Goldring Surgeonfish (Ctenochaetus strigosus)), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 75%, Detritus 15%, Heterotrophic benthos 5%, Crustose coralline algae 5% (across 4 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 26.1 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.17.",
+      "layout": {
+        "x": 22.0,
+        "y": 37.7
+      },
+      "metrics": {
+        "biomass": 26.1
+      }
+    },
+    {
+      "id": "grazers-yellow-tang",
+      "displayName": "Grazers & yellow tang",
+      "kind": "functional-group",
+      "trophicLevel": 2.13,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source group 12 \"Grazers\" (dominant species in S1: Centropyge potteri, Melichthys niger, Melichthys vidua, Stegastes marginatus) and source group 13 \"Yellow Tang\" (dominant species in S1: Zebrasoma flavescens) — the only compartments combined to bring the model's 27 groups to 25 nodes. Why pooled: both are non-targeted herbivorous grazing compartments whose diets are virtually identical (diet cosine similarity 0.998). All other source groups keep their original boundaries. Main foods from Table S2.2: Macroalgae & turf algae 72.9%, Crustose coralline algae 10.4%, Detritus 9.2%, Heterotrophic benthos 5% (across 10 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 11.4 t/km² wet weight (metrics.biomass, summed over merged groups). Merged EE range across constituents: 0.26 (group 12 Grazers) to 0.01 (group 13 Yellow Tang).",
+      "layout": {
+        "x": 36.0,
+        "y": 38.9
+      },
+      "metrics": {
+        "biomass": 11.4
+      }
+    },
+    {
+      "id": "parrotfish",
+      "displayName": "Parrotfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Parrotfish\" (source group 14) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Spectacled Parrotfish (Chlorurus perspicillatus); Bullethead Parrotfish (Chlorurus spilurus); Redlip Parrotfish (Scarus rubroviolaceus); Scarus sp.; Regal Parrotfish (Scarus dubius)), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 63%, Crustose coralline algae 31%, Corals 5%, Heterotrophic benthos 1% (across 4 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 2.4 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.88.",
+      "layout": {
+        "x": 50.0,
+        "y": 38.3
+      },
+      "metrics": {
+        "biomass": 2.4
+      }
+    },
+    {
+      "id": "baitfish",
+      "displayName": "Baitfish (mackerel scad)",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Baitfish\" (source group 15) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Mackerel Scad (Decapterus macarellus)), never split into species the source pooled. Main foods from Table S2.2: Zooplankton 20%, Phytoplankton 3% (across 2 in-web food groups; in-web shares sum to 0.230). Omitted from edges: external Import share of 78% omitted as food from outside the model area. Because 78% of its diet is external Import from outside Puakō, its trophic position and productivity depend heavily on oceanic subsidy rather than local reef production. Model standing biomass is 0.1 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.80.",
+      "layout": {
+        "x": 41.6,
+        "y": 63.6
+      },
+      "metrics": {
+        "biomass": 0.1
+      }
+    },
+    {
+      "id": "sea-turtles",
+      "displayName": "Sea turtles",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Sea Turtles\" (source group 16) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Green turtle (Chelonia mydas)), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 79.9%, Crustose coralline algae 14%, Heterotrophic benthos 5%, Benthic mobile invertebrates 1% (across 5 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 0.9 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.00.",
+      "layout": {
+        "x": 64.0,
+        "y": 38.3
+      },
+      "metrics": {
+        "biomass": 0.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_turtle"
+      }
+    },
+    {
+      "id": "octopus-squid",
+      "displayName": "Octopus & squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Octopus\" (source group 17) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 composition note: Octopus and squid), never split into species the source pooled. Main foods from Table S2.2: Benthic mobile invertebrates 80%, Heterotrophic benthos 17.9%, Sea urchins 2%, Target invertivores 0.01% (across 9 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 0.7 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.95.",
+      "layout": {
+        "x": 92.0,
+        "y": 93.2
+      },
+      "metrics": {
+        "biomass": 0.7
+      }
+    },
+    {
+      "id": "urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Urchins\" (source group 18) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 dominant members (>5% of group biomass): Diadema (Echonithrix spp); Collectors urchin (Tripneustes spp); Boring urchin (Echinostrephus sp); Boring urchin (Echonometra spp); Pencil urchin (Heterocentrotus spp)), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 92.6%, Crustose coralline algae 5%, Detritus 2%, Heterotrophic benthos 0.2% (across 6 in-web food groups; in-web shares sum to 1.000). Model standing biomass is 29 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.41.",
+      "layout": {
+        "x": 78.0,
+        "y": 35.2
+      },
+      "metrics": {
+        "biomass": 29.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_urchin"
+      }
+    },
+    {
+      "id": "benthic-mobile-inverts",
+      "displayName": "Benthic mobile invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Benthic Mobile Invertebrates\" (source group 19) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 composition note: Crabs, lobster, mollusks, sea cucumber, sea stars), never split into species the source pooled. Main foods from Table S2.2: Heterotrophic benthos 51.5%, Macroalgae & turf algae 22%, Detritus 20%, Zooplankton 2% (across 7 in-web food groups; in-web shares sum to 0.980). Omitted from edges: cannibalism/within-pool share of 2% omitted as a self-loop. Model standing biomass is 46.4 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.95.",
+      "layout": {
+        "x": 58.4,
+        "y": 64.2
+      },
+      "metrics": {
+        "biomass": 46.4
+      }
+    },
+    {
+      "id": "heterotrophic-benthos",
+      "displayName": "Heterotrophic benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Heterotrophic Benthos\" (source group 20) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (Appendix S1 composition note: Small crustaceans, polychaetes, mollusks), never split into species the source pooled. Main foods from Table S2.2: Macroalgae & turf algae 23%, Detritus 20%, Zooplankton 13.4%, Phytoplankton 10% (across 7 in-web food groups; in-web shares sum to 0.750). Omitted from edges: cannibalism/within-pool share of 25% omitted as a self-loop. Model standing biomass is 62.9 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.95.",
+      "layout": {
+        "x": 75.2,
+        "y": 57.1
+      },
+      "metrics": {
+        "biomass": 62.9
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Corals",
+      "kind": "functional-group",
+      "trophicLevel": 2.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group \"Corals\" (source group 21) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Main foods from Table S2.2: Zooplankton 70%, Phytoplankton 15%, Detritus 10% (across 3 in-web food groups; in-web shares sum to 0.950). Omitted from edges: external Import share of 5% omitted as food from outside the model area. Corals sit at trophic level 2.77 because this model weights their heterotrophic feeding (zooplankton and other particles) rather than treating them as pure algae; zooxanthellae are not a separate group. Model standing biomass is 405 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.58.",
+      "layout": {
+        "x": 92.0,
+        "y": 58.6
+      },
+      "metrics": {
+        "biomass": 405.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Coral"
+      }
+    },
+    {
+      "id": "cca",
+      "displayName": "Crustose coralline algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group \"Crustose Coralline Algae\" (source group 22) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Trophic level 1 at the base of the web, eaten by 9 consumer groups. Model standing biomass is 42.5 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.49.",
+      "layout": {
+        "x": 8.0,
+        "y": 4.0
+      },
+      "metrics": {
+        "biomass": 42.5
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Coralline_algae"
+      }
+    },
+    {
+      "id": "macroalgae-turf-algae",
+      "displayName": "Macroalgae & turf algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling source group 23 \"Macroalgae\" and source group 24 \"Turf algae\" — the only compartments combined to bring the model's 27 groups to 25 nodes. Why pooled: both are non-calcified fleshy benthic algal producers grazed by nearly the same consumer guilds (eater-set overlap Jaccard 0.85). All other source groups keep their original boundaries. Trophic level 1 at the base of the web, eaten by 12 consumer groups. Model standing biomass is 130 t/km² wet weight (metrics.biomass, summed over merged groups).",
+      "layout": {
+        "x": 36.0,
+        "y": 4.0
+      },
+      "metrics": {
+        "biomass": 130.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group \"Zooplankton\" (source group 25) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Main foods from Table S2.2: Phytoplankton 80%, Detritus 10% (across 2 in-web food groups; in-web shares sum to 0.900). Omitted from edges: cannibalism/within-pool share of 5% omitted as a self-loop and external Import share of 5% omitted as food from outside the model area. Model standing biomass is 4.9 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.99.",
+      "layout": {
+        "x": 92.0,
+        "y": 36.4
+      },
+      "metrics": {
+        "biomass": 4.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group \"Phytoplankton\" (source group 26) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Trophic level 1 at the base of the web, eaten by 9 consumer groups. Model standing biomass is 8.9 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.99.",
+      "layout": {
+        "x": 64.0,
+        "y": 4.0
+      },
+      "metrics": {
+        "biomass": 8.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group \"Detritus\" (source group 27) from Weijerman et al.'s Puakō Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Detritus pool at trophic level 1, consumed by 10 consumer groups (including corals, zooplankton, sea urchins, sea turtles and benthic invertebrates). Model standing biomass is 1144 t/km² wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.33.",
+      "layout": {
+        "x": 92.0,
+        "y": 4.0
+      },
+      "metrics": {
+        "biomass": 1144.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "target-piscivores",
+      "predator": "sharks",
+      "weight": 0.0699
+    },
+    {
+      "prey": "piscivores",
+      "predator": "sharks",
+      "weight": 0.0699
+    },
+    {
+      "prey": "target-invertivores",
+      "predator": "sharks",
+      "weight": 0.1089
+    },
+    {
+      "prey": "invertivores",
+      "predator": "sharks",
+      "weight": 0.0999
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "sharks",
+      "weight": 0.0799
+    },
+    {
+      "prey": "planktivores",
+      "predator": "sharks",
+      "weight": 0.0799
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "sharks",
+      "weight": 0.1299
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "sharks",
+      "weight": 0.1299
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "sharks",
+      "weight": 0.1399
+    },
+    {
+      "prey": "parrotfish",
+      "predator": "sharks",
+      "weight": 0.0499
+    },
+    {
+      "prey": "sea-turtles",
+      "predator": "sharks",
+      "weight": 0.0009
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "sharks",
+      "weight": 0.0099
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "sharks",
+      "weight": 0.009
+    },
+    {
+      "prey": "piscivores",
+      "predator": "target-piscivores",
+      "weight": 0.0003
+    },
+    {
+      "prey": "roi",
+      "predator": "target-piscivores",
+      "weight": 0.0001
+    },
+    {
+      "prey": "target-invertivores",
+      "predator": "target-piscivores",
+      "weight": 0.119
+    },
+    {
+      "prey": "invertivores",
+      "predator": "target-piscivores",
+      "weight": 0.07
+    },
+    {
+      "prey": "corallivores",
+      "predator": "target-piscivores",
+      "weight": 1e-05
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "target-piscivores",
+      "weight": 0.16
+    },
+    {
+      "prey": "planktivores",
+      "predator": "target-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "target-piscivores",
+      "weight": 0.107
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "target-piscivores",
+      "weight": 0.116
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "target-piscivores",
+      "weight": 0.091
+    },
+    {
+      "prey": "parrotfish",
+      "predator": "target-piscivores",
+      "weight": 0.059
+    },
+    {
+      "prey": "baitfish",
+      "predator": "target-piscivores",
+      "weight": 0.004
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "target-piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "target-piscivores",
+      "weight": 0.11
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "target-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "target-piscivores",
+      "predator": "piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "target-invertivores",
+      "predator": "piscivores",
+      "weight": 0.151
+    },
+    {
+      "prey": "invertivores",
+      "predator": "piscivores",
+      "weight": 0.12802
+    },
+    {
+      "prey": "corallivores",
+      "predator": "piscivores",
+      "weight": 3e-05
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "planktivores",
+      "predator": "piscivores",
+      "weight": 0.08
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "piscivores",
+      "weight": 0.193
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "piscivores",
+      "weight": 0.1675
+    },
+    {
+      "prey": "parrotfish",
+      "predator": "piscivores",
+      "weight": 0.03
+    },
+    {
+      "prey": "baitfish",
+      "predator": "piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "urchins",
+      "predator": "piscivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "piscivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "target-invertivores",
+      "predator": "roi",
+      "weight": 0.11
+    },
+    {
+      "prey": "invertivores",
+      "predator": "roi",
+      "weight": 0.1
+    },
+    {
+      "prey": "corallivores",
+      "predator": "roi",
+      "weight": 0.01
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "roi",
+      "weight": 0.07
+    },
+    {
+      "prey": "planktivores",
+      "predator": "roi",
+      "weight": 0.01
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "roi",
+      "weight": 0.115
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "roi",
+      "weight": 0.25
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "roi",
+      "weight": 0.22
+    },
+    {
+      "prey": "parrotfish",
+      "predator": "roi",
+      "weight": 0.015
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "roi",
+      "weight": 0.1
+    },
+    {
+      "prey": "invertivores",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "corallivores",
+      "predator": "target-invertivores",
+      "weight": 0.0001
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "planktivores",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "target-invertivores",
+      "weight": 0.0099
+    },
+    {
+      "prey": "parrotfish",
+      "predator": "target-invertivores",
+      "weight": 0.0009
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "target-invertivores",
+      "weight": 0.0059
+    },
+    {
+      "prey": "urchins",
+      "predator": "target-invertivores",
+      "weight": 0.0249
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "target-invertivores",
+      "weight": 0.4718
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "target-invertivores",
+      "weight": 0.4349
+    },
+    {
+      "prey": "corallivores",
+      "predator": "invertivores",
+      "weight": 0.0009
+    },
+    {
+      "prey": "target-planktivores",
+      "predator": "invertivores",
+      "weight": 0.0009
+    },
+    {
+      "prey": "planktivores",
+      "predator": "invertivores",
+      "weight": 0.0009
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "invertivores",
+      "weight": 0.0009
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "invertivores",
+      "weight": 0.0019
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "invertivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "invertivores",
+      "weight": 0.0679
+    },
+    {
+      "prey": "urchins",
+      "predator": "invertivores",
+      "weight": 0.0499
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "invertivores",
+      "weight": 0.4999
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "invertivores",
+      "weight": 0.3499
+    },
+    {
+      "prey": "corals",
+      "predator": "invertivores",
+      "weight": 0.0001
+    },
+    {
+      "prey": "cca",
+      "predator": "invertivores",
+      "weight": 0.011
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "invertivores",
+      "weight": 0.0138
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "corallivores",
+      "weight": 0.184
+    },
+    {
+      "prey": "corals",
+      "predator": "corallivores",
+      "weight": 0.8
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "corallivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corallivores",
+      "weight": 0.003
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corallivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "corallivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "target-planktivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "target-planktivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "target-planktivores",
+      "weight": 0.7
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "target-planktivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "target-planktivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "planktivores",
+      "weight": 0.051
+    },
+    {
+      "prey": "cca",
+      "predator": "planktivores",
+      "weight": 0.001
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "planktivores",
+      "weight": 0.12
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "planktivores",
+      "weight": 0.68
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "planktivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "planktivores",
+      "weight": 0.048
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "target-browsers",
+      "weight": 0.001
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "target-browsers",
+      "weight": 0.035
+    },
+    {
+      "prey": "cca",
+      "predator": "target-browsers",
+      "weight": 0.17
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "target-browsers",
+      "weight": 0.774
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "target-browsers",
+      "weight": 0.02
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "target-grazers",
+      "weight": 0.05
+    },
+    {
+      "prey": "cca",
+      "predator": "target-grazers",
+      "weight": 0.05
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "target-grazers",
+      "weight": 0.75
+    },
+    {
+      "prey": "detritus",
+      "predator": "target-grazers",
+      "weight": 0.15
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "grazers-yellow-tang",
+      "weight": 5.8e-05
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.008689
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.05
+    },
+    {
+      "prey": "corals",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.016115
+    },
+    {
+      "prey": "cca",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.103596
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.72879
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.0001
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.092442
+    },
+    {
+      "prey": "urchins",
+      "predator": "grazers-yellow-tang",
+      "weight": 4.2e-05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "grazers-yellow-tang",
+      "weight": 0.000169
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "parrotfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "corals",
+      "predator": "parrotfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "cca",
+      "predator": "parrotfish",
+      "weight": 0.31
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "parrotfish",
+      "weight": 0.63
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "baitfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "baitfish",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "sea-turtles",
+      "weight": 0.01
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "sea-turtles",
+      "weight": 0.05
+    },
+    {
+      "prey": "cca",
+      "predator": "sea-turtles",
+      "weight": 0.14
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "sea-turtles",
+      "weight": 0.799
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-turtles",
+      "weight": 0.001
+    },
+    {
+      "prey": "target-invertivores",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "invertivores",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "corallivores",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "target-browsers",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "target-grazers",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "grazers-yellow-tang",
+      "predator": "octopus-squid",
+      "weight": 0.0001
+    },
+    {
+      "prey": "urchins",
+      "predator": "octopus-squid",
+      "weight": 0.02
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "octopus-squid",
+      "weight": 0.8003
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "octopus-squid",
+      "weight": 0.1791
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "urchins",
+      "weight": 0.002
+    },
+    {
+      "prey": "corals",
+      "predator": "urchins",
+      "weight": 0.001
+    },
+    {
+      "prey": "cca",
+      "predator": "urchins",
+      "weight": 0.05
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "urchins",
+      "weight": 0.926
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "urchins",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "urchins",
+      "weight": 0.02
+    },
+    {
+      "prey": "urchins",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.0001
+    },
+    {
+      "prey": "heterotrophic-benthos",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.5147
+    },
+    {
+      "prey": "cca",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.005
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.2201
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-mobile-inverts",
+      "weight": 0.2001
+    },
+    {
+      "prey": "urchins",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-mobile-inverts",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.005
+    },
+    {
+      "prey": "corals",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.08
+    },
+    {
+      "prey": "macroalgae-turf-algae",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.23
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.134
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "heterotrophic-benthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals",
+      "weight": 0.7
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corals",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.1
+    }
+  ]
+}

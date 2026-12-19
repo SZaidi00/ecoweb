@@ -450,6 +450,21 @@ const webSources = [
     href: 'https://www.epa.govt.nz/assets/FileAPI/proposal/EEZ000006/Applicants-proposal-documents/bd7633238b/EEZ000006-Appendix22-Pinkerton-Trophic-model.pdf',
     note: 'Pinkerton 2013, NIWA Client Report WLG2013-17 (grey-literature agency client report, non-peer-reviewed; open statutory Appendix 22 in EPA NZ record EEZ000006, all rights reserved — facts transcribed with attribution); balanced Tables 7a/7b diet matrix and Tables 6 & 8 parameters for the 37-group model (Oct 2002-Dec 2007 budget), pooled to 25 nodes with 108 weighted edges plus 10 qualitative "0.00" (<0.5%) trace links.',
   },
+  {
+    name: 'Mae Klong Estuary (2005–2006)',
+    href: 'https://repository.library.noaa.gov/view/noaa/40650',
+    note: 'Premcharoen 2012, in Global Progress in Ecosystem-Based Fisheries Management, Alaska Sea Grant, pp. 1–27 (DOI 10.4027/gpebfm.2012.01; open proceedings PDF via NOAA IR); 2005–2006 Ecopath diet matrix Table 4 and parameters Table 3, 21 groups kept 1:1 with 77 weighted diet-share edges; zero piscivory and zero fishery harvest (Y=0), no mangrove node, six consumer diets from Vibunpant et al. 2003, benthic-invertebrate self-loop omitted.',
+  },
+  {
+    name: 'Puakō Reef (West Hawaiʻi)',
+    href: 'https://doi.org/10.1111/1365-2664.13105',
+    note: 'Weijerman et al. 2018, Journal of Applied Ecology 55(4):1823–1833 (open access, CC BY 4.0); Table S2.2 Ecopath diet matrix and Table S2.1 vital rates/trophic levels from publisher Supplementary Appendix S2 (jpe13105-sup-0001-AppendixS1-S5.docx), 27 groups pooled to 25 nodes (fleshy macroalgae + turf algae, and grazers + yellow tang) with 159 weighted diet-share edges; 7 cannibalism self-loops and external Import omitted (baitfish import share 0.78 disclosed). Companion Dryad deposit 10.5061/dryad.4sh45 now login-gated.',
+  },
+  {
+    name: 'Danajon Bank Reef',
+    href: 'https://doi.org/10.1016/j.jmarsys.2014.05.014',
+    note: 'Bacalso & Wolff 2014, Journal of Marine Systems 139:103–118; 2010 Ecopath model from official open EcoBase #711 XML web service (dissemination_allow=true, model_year 2010), 37 groups pooled to 25 nodes with 208 weighted diet-share edges (37 -> 25 guild aggregation, Q=B×Q/B-weighted for merged consumers); 19 diagonal and 8 within-pool self-loops omitted, no Import row; balanced TLs from EcoBase output XML. Landings-weighted fishery mean TL 2.947 matches published 2.95, and six named illegal fleets land 23.3% of model catch.',
+  },
 ]
 
 function ArrowUpRightIcon() {

@@ -1,0 +1,1503 @@
+{
+  "meta": {
+    "id": "danajon-reef",
+    "name": "Danajon Bank Reef",
+    "location": "Danajon Bank (double barrier reef), Bohol / Central Visayas, Philippines",
+    "biome": "marine",
+    "lat": 10.17,
+    "lng": 124.48,
+    "provenance": "empirical",
+    "tagline": "Illegal gears land nearly a quarter of this reef's catch; the fishery averages trophic level 2.95",
+    "citations": [
+      "Bacalso, R.T.M. & Wolff, M. (2014). Trophic flow structure of the Danajon ecosystem (Central Philippines) and impacts of illegal and destructive fishing practices. Journal of Marine Systems 139: 103–118. https://doi.org/10.1016/j.jmarsys.2014.05.014 (Ecopath model of 37 functional groups and 17 fishing fleets; mean fishery trophic level 2.95; illegal harvest nearly a quarter of municipal catch).",
+      "EcoBase model #711 (\"Danajon Bank\", depositor author Regina Bacalso, FISH Project Philippines; model_year 2010; area 1227 km²; ecosystem_type coral reef; dissemination_allow = true). Official open machine-readable diet matrix and input parameters: https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=711 ; official balanced output parameters (including balanced TLs): https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client_output.php?no_model=711 (cited reference string matches Bacalso & Wolff 2014 verbatim).",
+      "Bacalso, R.T.M., Wolff, M., Rosales, R.M. & Armada, N.B. (2016). Effort reallocation of illegal fishing operations: A profitable scenario for the municipal fisheries of Danajon Bank, Central Philippines. Ecological Modelling 331: 5–16. https://doi.org/10.1016/j.ecolmodel.2016.01.015 (companion paper built on the same Bacalso & Wolff 2014 base model; names the six illegal gear types and lists fleet fixed costs in Appendix Table A.1 used to verify XML fleet-name mapping; open PDF mirror: https://fenix.ciencias.ulisboa.pt/downloadFile/2251937252641209/Effort-reallocation-of-illegal-fishing-operations--A-profitabl_2016_Ecologic.pdf)."
+    ],
+    "sourceUrl": "https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=711",
+    "licenseNote": "Matrix provenance and access (Stage-3 finding, 2026-12-19): the verified ledger noted the matrix was unopened (paywalled J. Mar. Syst. paper DOI 10.1016/j.jmarsys.2014.05.014 — OpenAlex confirms closed, and EcoBase model 711 unopened). Stage 3 obtained the complete model directly from EcoBase's official public XML web services without registration: input matrix/inputs via https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=711 (188,415 bytes XML; dissemination_allow = true, currency_units = WetWeight, 37 <group> entries under group_descr with group_seq 1–37, diet_descr rows carrying prey_seq and proportion, fleet_descr carrying 17 fleets with catch_descr rows of catch_type 'total landings' and 'prop mort') and balanced output via soap-client_output.php?no_model=711 (37 groups with balanced tl, biomass, pb, qb, ee). The XML reference string is verbatim 'Bacalso R.T.M.,Wolff M.(2014). Trophic flow structure of the Danajon ecosystem (Central Philippines) and impacts of illegal and destructive fishing practices Journal of Marine Systems 139: 103-118.'; model_name = 'Danajon Bank', area = 1227 km², ecosystem_type = 'coral reef', model_year = 2010, model_period = 0, ecosim = false, geographic_extent = BOX(124.240299 10.004284, 124.722756 10.337984) (map pin 10.17, 124.48 is the centre of that exact box). Model identity & mass-balance verification: (a) all 34 consumer diet columns (groups 1–34) have positive Q/B and diet sums 1.000000 to 1.000400 (printed rounding traces like group 4 sum 1.0004 kept verbatim without renormalisation); groups 35 Phytoplankton, 36 Benthic algae and 37 Detritus are the three non-consumer basal groups (Q:B = 0); (b) balanced biomass in output XML equals input XML biomass for every group; (c) Ecopath TL recursion TL_i = 1 + sum(DC_ij * TL_j) over raw input proportions (self-loops included, basal groups 35–37 at TL 1) converges to EcoBase's official balanced output TLs with maximum absolute difference 0.00114; (d) summing 'total landings' across all 17 XML fleets gives 11.48206 t/km²/yr (14,088 t/yr over 1,227 km²) and landings-weighted mean TL = 2.9470 using EcoBase balanced TLs, matching the published abstract's mean fishery trophic level of 2.95 to two decimals; (e) all groups have diet_imp = 0 (no external diet Import row in this model). House conventions and edge weights: EwE detritus rows (prey_seq = 37 carrying detritus_fate = 1 in XML) with proportion > 0 are genuine detritivory links and are kept with their weights (gulf-of-thailand house convention; zero-proportion producer self/loop placeholder entries with proportion 0 are not edges). Self-loops are omitted per house convention: 19 source diagonal cannibalism cells plus all within-pool cross-links created by pooling. Exact link checksum: raw non-zero diet cells = 379 = 19 diagonal self-loops + 8 off-diagonal within-pool cells omitted after merging + 352 cross-pool source link instances, which collapse to 208 unique displayed weighted edges (0 qualitative, 0 isolated nodes). After omissions, displayed in-web diet shares per consumer sum between 0.904 and 1.000 (un-omitted weights are never rescaled to 1). Unmerged consumers' weights are the exact XML proportion numbers unrounded; merged consumer pools' own diet weights are consumption-weighted averages sum(Q_g * DC_gi)/sum(Q_g) with Q_g = B_g * (Q/B)_g from the XML (wet-weight consumption t/km²/yr) rounded to 6 decimals; external predators' diet shares on merged prey pools are Q-weighted sums of the source predator's raw shares on member prey groups, also rounded to 6 decimals. Per-node omitted self-loop shares (fraction of diet): Small & juvenile sharks 0.0050, Tunas & tuna-like fish 0.0050, Barracudas & needlefishes 0.0436, Piscivorous fish & moray eels 0.0965, Anchovies & sardines 0.0081, Jacks & trevallies 0.0104, Groupers 0.0020, Emperors & reef bottom feeders 0.0072, Non-reef bottom-feeding fish 0.0141, Crabs 0.0942, Shrimps, lobsters & other crustaceans 0.0918, Squids, cuttlefishes & octopus 0.0098, Sea cucumbers & other echinoderms 0.0648, Shellfish, worms & sponges 0.0491, Zooplankton 0.0100. Aggregation (37 -> 25 groups, all functional-group): 34 consumer groups pooled to 22 consumer nodes (15 fish pools from the 21 fish groups 1–21 and 7 invertebrate/zooplankton pools from groups 22–34), plus the 3 basal pools 35 Phytoplankton, 36 Benthic algae and 37 Detritus kept separate. 12 consumer compartments are unmerged 1:1 (sharks group 1, rays 2, non-reef bottom feeders 5, tunas 6, mackerels/scads 12, jacks/trevallies 13, groupers 15, snappers 17, herbivorous reef fish 19, crabs 22, hard & soft corals 32 [hard and soft corals already pooled as one polyp group by the source], zooplankton 34); 10 merged consumer pools combine ecologically and taxonomically close guilds (exact member group numbers and reasons stated in each node's description). No species lists per compartment were in EcoBase's XML (taxon_descr fields empty) and the 2014 paper is paywalled, so descriptions deliberately name compartments by the source's own group names and never invent constituent species lists. Trophic levels: unmerged consumers use EcoBase's official balanced TLs (soap-client_output.php tl) rounded to 2 decimals; merged consumers use the Q-weighted mean of their components' official balanced TLs (Q = B*Q/B) rounded to 2 decimals (baltic-sea / baffin-bay / gulf-of-thailand convention); basal producers and detritus TL = 1.00. Because omitted self-loops and Import are excluded from displayed edges, re-running recursion on the displayed 25-node graph with stored weights gives TLs -0.56 to -0.00 relative to stored node TLs. 24 displayed edges have predator TL < prey TL (largest weight 0.040) — source matrix omnivory/intraguild predation and pooled-guild TL averaging, all documented warnings only. Fishery and fleet cross-checks: XML <catch> rows carry catch_type = 'total landings' (landed weight t/km²/yr wet weight) and 'prop mort' (proportion of mortality, never summed as landings). Landings quoted in descriptions are sums of 'total landings' over the 17 fleets per source group (and for merged pools the sum of member group landings); blast + compressor-spear landings per pool sum those two fleets' landings only. Fleet identities were verified 1:1 against the 17 fleet names in Appendix Table A.1 of Bacalso et al. (2016, Ecological Modelling 331:5–16, companion model built on the same 2014 base model) by exact fixed_cost key match across all 17 rows (e.g. XML RHL fixed_cost 16.3 = Table A.1 'Round haul seines' 16.3; XML HL 12.9 = 'Hook and lines' 12.9), yielding clean fleet names: Barriers, corrals, Beach seines, Blast fishing, Bottom trawls, Cephalopod jigs, lures, Crab fishing gears, Danish seines, Diving for crabs, shells, etc., Fish pots, Hook and lines, Round haul seines, Scoopnets with light, Set gillnets, trammel nets, Spear, no compressor, Spear, with compressor, Stationary liftnets, Surface, midwater gillnets. The six illegal gear types named in Bacalso et al. (2016) section 1 (Blast fishing, Bottom trawls, Danish seines, Beach seines, Round haul seines, Spear with compressor) have combined XML 'total landings' = 2.6722 t/km²/yr = 23.27% of the 11.482 t/km²/yr total — independently matching the paper abstract's 'nearly a quarter' and companion paper's 'nearly one-fourth'. Story context in descriptions and licenseNote from 2014 abstract (read verbatim via NASA ADS abstract mirror): 37 functional groups and 17 fishing fleet types; catch dominated by lower trophic level fish and invertebrates (mean TL 2.95); low biomass and high exploitation of many upper trophic level groups with little evidence for strong natural physical disturbances imply top-down fishery as main driver; MTI analysis highlights illegal/destructive fishing roles. Biomass metrics are EcoBase standing biomass in t/km² wet weight (currency_units = WetWeight), summed across merged groups. Provenance 'empirical' = single published Ecopath model of one place via its author-deposited EcoBase XML. Reuse requires citing Bacalso & Wolff (2014) and EcoBase model #711.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "sharks",
+      "displayName": "Small & juvenile sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 1 (\"Shark (small, juv.)\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Squids, cuttlefishes & octopus 20%, Shrimps, lobsters & other crustaceans 15.5%, Shellfish, worms & sponges 11%, Non-reef bottom-feeding fish 9.5% (17 in-web food groups). A source diagonal cannibalism/self-feeding share of 0.5% is omitted as a self-loop, leaving displayed diet shares summing to 0.995. Standing biomass is 0.00 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.600. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.004 t/km²/yr.",
+      "metrics": {
+        "biomass": 0.0045
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 93.2
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shark"
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 2 (\"Rays\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shellfish, worms & sponges 70.8%, Shrimps, lobsters & other crustaceans 23.1%, Hard & soft corals 3.9%, Crabs 2.1% (6 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.19 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.748. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.080 t/km²/yr. Blast and compressor-spear fishing together take 0.023 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.186
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 71.8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Batomorphi"
+      }
+    },
+    {
+      "id": "tunas",
+      "displayName": "Tunas & tuna-like fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 6 (\"Pelagic fish, Tunas, tuna-like\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Mackerels & scads 66.8%, Anchovies & sardines 21.8%, Barracudas & needlefishes 7%, Squids, cuttlefishes & octopus 1.5% (9 in-web food groups). A source diagonal cannibalism/self-feeding share of 0.5% is omitted as a self-loop, leaving displayed diet shares summing to 0.995. Standing biomass is 0.03 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.700. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.032 t/km²/yr.",
+      "metrics": {
+        "biomass": 0.0343
+      },
+      "layout": {
+        "x": 20.0,
+        "y": 96.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Tuna"
+      }
+    },
+    {
+      "id": "barracudas-needlefishes",
+      "displayName": "Barracudas & needlefishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling source group 7 \"Pelagic fish, Belonidae\"; source group 8 \"Pelagic fish, Barracudas & other piscivores\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are fast-swimming pelagic fish-eating compartments whose diets centre on small schooling fish (group 7 eats ~98% anchovies and sardines; group 8 leads with anchovies, sardines and mackerels). All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Anchovies & sardines 65.9%, Mackerels & scads 7.5%, Non-reef bottom-feeding fish 5.4%, Herbivorous reef fish 4.3% (17 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 4.4% is omitted as a self-loop, leaving displayed diet shares summing to 0.956. Standing biomass is 0.55 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.65–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.504 t/km²/yr. Blast and compressor-spear fishing together take 0.070 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.546
+      },
+      "layout": {
+        "x": 32.0,
+        "y": 88.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Barracuda"
+      }
+    },
+    {
+      "id": "non-reef-piscivores-morays",
+      "displayName": "Piscivorous fish & moray eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.93,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling source group 4 \"Non-reef fish, Piscivorous\"; source group 14 \"Reef fish, Congers, morrays\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are high-trophic-level coastal carnivorous fish compartments preying heavily on other fishes (source groups 4 \"Non-reef fish, Piscivorous\" and 14 \"Reef fish, Congers, morrays\", TL 3.94 and 3.73) and need to be pooled along with lower-risk fish guilds rather than splitting keystone groupers or snappers. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Non-reef bottom-feeding fish 47.2%, Shrimps, lobsters & other crustaceans 17.2%, Herbivorous reef fish 6.9%, Shellfish, worms & sponges 5.8% (17 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 9.6% is omitted as a self-loop, leaving displayed diet shares summing to 0.904. Standing biomass is 0.39 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.61–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.118 t/km²/yr. Blast and compressor-spear fishing together take 0.015 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.3862
+      },
+      "layout": {
+        "x": 44.0,
+        "y": 93.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Moray_eel"
+      }
+    },
+    {
+      "id": "mullets-halfbeaks",
+      "displayName": "Mullets, milkfish & halfbeaks",
+      "kind": "functional-group",
+      "trophicLevel": 2.21,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source group 3 \"Non-reef fish, Mullets, milkfish\"; source group 11 \"Pelagic fish, Halfbeaks, flyingfishes\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are herbivorous-omnivorous nearshore surface fish feeding on benthic algae, phytoplankton, zooplankton and detritus (group 3 ~53% benthic algae + 41% detritus; group 11 ~38% benthic algae + 33% zooplankton + 29% phytoplankton). All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Benthic algae 44.2%, Zooplankton 18.7%, Detritus 18.1%, Phytoplankton 17.5% (7 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.25 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.65–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.185 t/km²/yr.",
+      "metrics": {
+        "biomass": 0.2473
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 41.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mullet_(fish)"
+      }
+    },
+    {
+      "id": "anchovies-sardines",
+      "displayName": "Anchovies & sardines",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source group 9 \"Pelagic fish, Anchovies, sprats & silversides\"; source group 10 \"Pelagic fish, Sardines\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are small planktivorous pelagic forage fish eating phytoplankton and zooplankton (group 9 ~41% zooplankton + 33% phytoplankton; group 10 ~62% phytoplankton + 38% zooplankton) that form a shared forage base for larger fish. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Zooplankton 40.3%, Phytoplankton 39.2%, Shrimps, lobsters & other crustaceans 18.4%, Shellfish, worms & sponges 1.1% (6 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 0.81% is omitted as a self-loop, leaving displayed diet shares summing to 0.992. Standing biomass is 3.42 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.80–0.85. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 2.236 t/km²/yr. Blast and compressor-spear fishing together take 0.690 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 3.4225
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 55.2
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sardine"
+      }
+    },
+    {
+      "id": "mackerels-scads",
+      "displayName": "Mackerels & scads",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 12 (\"Pelagic fish, Mackerels, scads\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Zooplankton 30%, Shellfish, worms & sponges 23.2%, Anchovies & sardines 20.1%, Phytoplankton 15.9% (8 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 1.30 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.630. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 1.271 t/km²/yr. Blast and compressor-spear fishing together take 0.038 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 1.302
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 66.6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mackerel"
+      }
+    },
+    {
+      "id": "jacks-trevallies",
+      "displayName": "Jacks & trevallies",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 13 (\"Carangids (Jacks, trevallies)\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shrimps, lobsters & other crustaceans 26.3%, Squids, cuttlefishes & octopus 17.9%, Anchovies & sardines 13.6%, Crabs 11% (14 in-web food groups). A source diagonal cannibalism/self-feeding share of 1% is omitted as a self-loop, leaving displayed diet shares summing to 0.990. Standing biomass is 0.51 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.600. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.487 t/km²/yr. Blast and compressor-spear fishing together take 0.071 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.5055
+      },
+      "layout": {
+        "x": 56.0,
+        "y": 89.6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Jack"
+      }
+    },
+    {
+      "id": "groupers",
+      "displayName": "Groupers",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 15 (\"Reef fish, Groupers & other pisc.fish\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Emperors & reef bottom feeders 28.9%, Herbivorous reef fish 19.5%, Shrimps, lobsters & other crustaceans 17.3%, Crabs 13.9% (13 in-web food groups). A source diagonal cannibalism/self-feeding share of 0.2% is omitted as a self-loop, leaving displayed diet shares summing to 0.998. Standing biomass is 0.11 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.935. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.205 t/km²/yr. Blast and compressor-spear fishing together take 0.073 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.1069
+      },
+      "layout": {
+        "x": 68.0,
+        "y": 88.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grouper"
+      }
+    },
+    {
+      "id": "snappers",
+      "displayName": "Snappers",
+      "kind": "functional-group",
+      "trophicLevel": 3.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 17 (\"Reef fish, Snappers\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shrimps, lobsters & other crustaceans 25.3%, Crabs 24.2%, Anchovies & sardines 13%, Emperors & reef bottom feeders 12.5% (11 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.14 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.918. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.158 t/km²/yr. Blast and compressor-spear fishing together take 0.033 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.1357
+      },
+      "layout": {
+        "x": 80.0,
+        "y": 84.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae"
+      }
+    },
+    {
+      "id": "reef-invertivores",
+      "displayName": "Emperors & reef bottom feeders",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source group 16 \"Reef fish, Emperors\"; source group 18 \"Reef fish, Zoobenthos feeders\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are benthic-invertebrate-feeding reef fish guilds whose leading foods are crabs, shells, shrimps and other bottom crustaceans (source groups 16 Emperors and 18 Reef fish, Zoobenthos feeders). All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Shrimps, lobsters & other crustaceans 29.3%, Shellfish, worms & sponges 24%, Crabs 20%, Sea cucumbers & other echinoderms 8.7% (14 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 0.72% is omitted as a self-loop, leaving displayed diet shares summing to 0.993. Standing biomass is 1.05 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.80–0.96. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 1.795 t/km²/yr. Blast and compressor-spear fishing together take 0.298 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 1.05
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 77.0
+      }
+    },
+    {
+      "id": "herbivorous-reef-fish",
+      "displayName": "Herbivorous reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Source compartment 19 (\"Reef fish, Herbivores, benth.grazers\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Benthic algae 99.1%, Detritus 0.35%, Zooplankton 0.21%, Hard & soft corals 0.18% (6 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.59 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.899. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.878 t/km²/yr. Blast and compressor-spear fishing together take 0.377 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.593
+      },
+      "layout": {
+        "x": 20.0,
+        "y": 35.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Herbivore"
+      }
+    },
+    {
+      "id": "omnivorous-planktivores",
+      "displayName": "Omnivorous & planktivorous reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source group 20 \"Reef fish, Omnivores\"; source group 21 \"Reef fish, Planktivores\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: both are small omnivorous reef fish compartments combining plant/algal and planktonic foods (group 20 ~59% benthic algae + 18% zooplankton; group 21 ~76% zooplankton + 20% phytoplankton). All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Zooplankton 52.9%, Benthic algae 25.7%, Phytoplankton 12%, Shrimps, lobsters & other crustaceans 6.3% (7 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.52 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.91–0.91. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.076 t/km²/yr. Blast and compressor-spear fishing together take 0.026 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.5242
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 54.9
+      }
+    },
+    {
+      "id": "non-reef-bottom-feeders",
+      "displayName": "Non-reef bottom-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 5 (\"Non-reef fish, zoobenthos feeders\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shellfish, worms & sponges 42.5%, Shrimps, lobsters & other crustaceans 28.2%, Crabs 13%, Zooplankton 5.8% (12 in-web food groups). A source diagonal cannibalism/self-feeding share of 1.4% is omitted as a self-loop, leaving displayed diet shares summing to 0.986. Standing biomass is 1.42 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.733. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 1.163 t/km²/yr. Blast and compressor-spear fishing together take 0.043 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 1.418
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 70.2
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.51,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 22 (\"Inverts. Crabs\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Detritus 54.1%, Shellfish, worms & sponges 28.8%, Shrimps, lobsters & other crustaceans 3.6%, Benthic algae 3.3% (7 in-web food groups). A source diagonal cannibalism/self-feeding share of 9.4% is omitted as a self-loop, leaving displayed diet shares summing to 0.906. Standing biomass is 3.53 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.900. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 1.378 t/km²/yr.",
+      "metrics": {
+        "biomass": 3.5278
+      },
+      "layout": {
+        "x": 32.0,
+        "y": 50.3
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crab"
+      }
+    },
+    {
+      "id": "non-crab-crustaceans",
+      "displayName": "Shrimps, lobsters & other crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source group 23 \"Inverts. Shrimps\"; source group 24 \"Inverts. Lobsters, mantis shrimps\"; source group 25 \"Inverts. Other benthic crustaceans\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: these three are the source's non-crab benthic crustacean compartments (shrimps, lobsters/mantis shrimps and the residual \"Other benthic crustaceans\" group), pooled along crustacean taxonomy while keeping crabs (group 22) separate as their own major fishery target. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Benthic algae 51%, Detritus 15%, Shellfish, worms & sponges 8.3%, Phytoplankton 6.5% (7 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 9.2% is omitted as a self-loop, leaving displayed diet shares summing to 0.908. Standing biomass is 13.28 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.65–0.80. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.117 t/km²/yr.",
+      "metrics": {
+        "biomass": 13.2826
+      },
+      "layout": {
+        "x": 44.0,
+        "y": 44.2
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shrimp"
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Squids, cuttlefishes & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source group 26 \"Inverts. Squids, cuttlefishes\"; source group 27 \"Inverts. Octopus\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: these are the model's two coleoid cephalopod compartments (squids/cuttlefishes and octopus), both predatory molluscs feeding on shrimps, crustaceans, molluscs/shells and small fish — pooled along cephalopod taxonomy. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Shrimps, lobsters & other crustaceans 44.3%, Anchovies & sardines 22.2%, Zooplankton 19.3%, Crabs 5.5% (10 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 0.98% is omitted as a self-loop, leaving displayed diet shares summing to 0.990. Standing biomass is 0.93 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.65–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.416 t/km²/yr. Blast and compressor-spear fishing together take 0.029 t/km²/yr from this pool.",
+      "metrics": {
+        "biomass": 0.9275
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 79.4
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Sea cucumbers & other echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source group 29 \"Inverts. Sea cucumbers\"; source group 30 \"Inverts. Other echinoderms\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: this recombines the source's own taxonomic split of echinoderms into two compartments (\"Sea cucumbers\" and \"Other echinoderms\"), which share seafloor detritus and benthic algal feeding. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Benthic algae 39.9%, Detritus 30.5%, Shellfish, worms & sponges 15.8%, Shrimps, lobsters & other crustaceans 3.1% (8 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 6.5% is omitted as a self-loop, leaving displayed diet shares summing to 0.935. Standing biomass is 9.51 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.70–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.024 t/km²/yr.",
+      "metrics": {
+        "biomass": 9.5112
+      },
+      "layout": {
+        "x": 56.0,
+        "y": 44.8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Echinoderm"
+      }
+    },
+    {
+      "id": "benthic-filter-deposit-inverts",
+      "displayName": "Shellfish, worms & sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source group 28 \"Inverts. Shells\"; source group 31 \"Inverts. Worms\"; source group 33 \"Inverts. Sponges\" — aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: these are sedentary or slow benthic suspension- and deposit-feeding invertebrate compartments (mollusc shells, worms, and sponges) whose diets are dominated by detritus, phytoplankton and benthic algae and which receive little fishing harvest compared with fish and crabs. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Detritus 52%, Benthic algae 21.7%, Phytoplankton 20.5%, Shrimps, lobsters & other crustaceans 0.55% (6 in-web food groups). A within-pool feeding share (including cannibalism inside merged groups) of 4.9% is omitted as a self-loop, leaving displayed diet shares summing to 0.951. Standing biomass is 44.29 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.60–0.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.353 t/km²/yr.",
+      "metrics": {
+        "biomass": 44.2913
+      },
+      "layout": {
+        "x": 68.0,
+        "y": 36.5
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Hard & soft corals",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "Source compartment 32 (\"Inverts. Polyps-hard,soft corals\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Detritus 45%, Benthic algae 35%, Zooplankton 15%, Phytoplankton 5% (4 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 11.68 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.600. Not landed by any of the 17 modelled fishing fleets (zero total landings in XML).",
+      "metrics": {
+        "biomass": 11.6822
+      },
+      "layout": {
+        "x": 80.0,
+        "y": 39.3
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Coral_reef"
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Source compartment 34 (\"Zooplankton\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Phytoplankton 70%, Detritus 29% (2 in-web food groups). A source diagonal cannibalism/self-feeding share of 1% is omitted as a self-loop, leaving displayed diet shares summing to 0.990. Standing biomass is 2.25 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.950. Not landed by any of the 17 modelled fishing fleets (zero total landings in XML).",
+      "metrics": {
+        "biomass": 2.2487
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 35.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Source compartment 35 (\"Phytoplankton\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Basal trophic level 1 resource consumed by 10 consumer groups. Grazed especially by zooplankton (~70% of its diet), sardines and anchovies. Standing biomass is 2.55 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.845. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.000 t/km²/yr.",
+      "metrics": {
+        "biomass": 2.55
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 4.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      }
+    },
+    {
+      "id": "benthic-algae",
+      "displayName": "Benthic algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Source compartment 36 (\"Benthic algae\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Basal trophic level 1 resource consumed by 11 consumer groups. Staple food of herbivorous reef fish (~99% benthic algae in raw source column 19) and mullets/milkfish. Standing biomass is 52.91 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.500. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.000 t/km²/yr.",
+      "metrics": {
+        "biomass": 52.9105
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 4.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Algae"
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Source compartment 37 (\"Detritus\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Basal trophic level 1 resource consumed by 15 consumer groups. Supports the detrital food chain through crabs, echinoderms, worms, sponges, corals and zooplankton. Standing biomass is 100.00 t/km² wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.593. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.000 t/km²/yr.",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 4.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "jacks-trevallies",
+      "predator": "sharks",
+      "weight": 0.025
+    },
+    {
+      "prey": "crabs",
+      "predator": "sharks",
+      "weight": 0.085
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "sharks",
+      "weight": 0.155
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks",
+      "weight": 0.2
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "sharks",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "sharks",
+      "weight": 0.11
+    },
+    {
+      "prey": "mullets-halfbeaks",
+      "predator": "sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "sharks",
+      "weight": 0.095
+    },
+    {
+      "prey": "barracudas-needlefishes",
+      "predator": "sharks",
+      "weight": 0.015
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "sharks",
+      "weight": 0.015
+    },
+    {
+      "prey": "rays",
+      "predator": "sharks",
+      "weight": 0.005
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "groupers",
+      "predator": "sharks",
+      "weight": 0.055
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "sharks",
+      "weight": 0.075
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "snappers",
+      "predator": "sharks",
+      "weight": 0.015
+    },
+    {
+      "prey": "crabs",
+      "predator": "rays",
+      "weight": 0.0213434771
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "rays",
+      "weight": 0.230818108
+    },
+    {
+      "prey": "corals",
+      "predator": "rays",
+      "weight": 0.0394500047
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "rays",
+      "weight": 0.70760042
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "rays",
+      "weight": 0.000240047
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "rays",
+      "weight": 0.000547934
+    },
+    {
+      "prey": "jacks-trevallies",
+      "predator": "tunas",
+      "weight": 0.005216872
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "tunas",
+      "weight": 0.000260246
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "tunas",
+      "weight": 0.01465685
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "tunas",
+      "weight": 0.21822701
+    },
+    {
+      "prey": "barracudas-needlefishes",
+      "predator": "tunas",
+      "weight": 0.069501932
+    },
+    {
+      "prey": "mullets-halfbeaks",
+      "predator": "tunas",
+      "weight": 0.005374747
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "tunas",
+      "weight": 0.6676261
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "tunas",
+      "weight": 0.000216872
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "tunas",
+      "weight": 0.01391938
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.010065
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.658794
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.000492
+    },
+    {
+      "prey": "jacks-trevallies",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.010223
+    },
+    {
+      "prey": "crabs",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.003533
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.01656
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "barracudas-needlefishes",
+      "weight": 4.5e-05
+    },
+    {
+      "prey": "mullets-halfbeaks",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.010437
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.004359
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.054307
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.074841
+    },
+    {
+      "prey": "tunas",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.000464
+    },
+    {
+      "prey": "rays",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.000501
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.04271
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.043387
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.015479
+    },
+    {
+      "prey": "snappers",
+      "predator": "barracudas-needlefishes",
+      "weight": 0.010223
+    },
+    {
+      "prey": "jacks-trevallies",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.000468
+    },
+    {
+      "prey": "detritus",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.000936
+    },
+    {
+      "prey": "crabs",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.029615
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.171736
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.019786
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.00096
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.058134
+    },
+    {
+      "prey": "mullets-halfbeaks",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.01088
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.471813
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.026187
+    },
+    {
+      "prey": "barracudas-needlefishes",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.001203
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.006016
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.028983
+    },
+    {
+      "prey": "groupers",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.001638
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.069204
+    },
+    {
+      "prey": "snappers",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.005813
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "non-reef-piscivores-morays",
+      "weight": 0.000522
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.442206
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.180831
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.004237
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.011337
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.174568
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.18661
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "mullets-halfbeaks",
+      "weight": 0.00021
+    },
+    {
+      "prey": "detritus",
+      "predator": "anchovies-sardines",
+      "weight": 0.001658
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "anchovies-sardines",
+      "weight": 0.183802
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "anchovies-sardines",
+      "weight": 0.011018
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "anchovies-sardines",
+      "weight": 0.39242
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anchovies-sardines",
+      "weight": 0.402954
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "anchovies-sardines",
+      "weight": 8e-06
+    },
+    {
+      "prey": "detritus",
+      "predator": "mackerels-scads",
+      "weight": 0.000498108
+    },
+    {
+      "prey": "crabs",
+      "predator": "mackerels-scads",
+      "weight": 0.000124808
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "mackerels-scads",
+      "weight": 0.10698205
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "mackerels-scads",
+      "weight": 0.231539308
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "mackerels-scads",
+      "weight": 0.00049823
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "mackerels-scads",
+      "weight": 0.200871132
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mackerels-scads",
+      "weight": 0.159474075
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mackerels-scads",
+      "weight": 0.3000123
+    },
+    {
+      "prey": "detritus",
+      "predator": "jacks-trevallies",
+      "weight": 0.00236393
+    },
+    {
+      "prey": "crabs",
+      "predator": "jacks-trevallies",
+      "weight": 0.1098104
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "jacks-trevallies",
+      "weight": 0.263035992
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "jacks-trevallies",
+      "weight": 0.179016553
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "jacks-trevallies",
+      "weight": 0.001298083
+    },
+    {
+      "prey": "mullets-halfbeaks",
+      "predator": "jacks-trevallies",
+      "weight": 0.0151846847
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "jacks-trevallies",
+      "weight": 0.005352738
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "jacks-trevallies",
+      "weight": 0.03328927
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "jacks-trevallies",
+      "weight": 0.1364385
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "jacks-trevallies",
+      "weight": 0.01968674
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "jacks-trevallies",
+      "weight": 0.107976362
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "jacks-trevallies",
+      "weight": 0.0404202
+    },
+    {
+      "prey": "snappers",
+      "predator": "jacks-trevallies",
+      "weight": 0.005
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "jacks-trevallies",
+      "weight": 0.0707156
+    },
+    {
+      "prey": "jacks-trevallies",
+      "predator": "groupers",
+      "weight": 0.001
+    },
+    {
+      "prey": "crabs",
+      "predator": "groupers",
+      "weight": 0.1391686
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "groupers",
+      "weight": 0.1726408547
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "groupers",
+      "weight": 0.0197041926
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "groupers",
+      "weight": 0.013324922
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "groupers",
+      "weight": 0.008622983
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "groupers",
+      "weight": 0.008967418
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "groupers",
+      "weight": 0.02347743
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "groupers",
+      "weight": 0.01032991
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "groupers",
+      "weight": 0.2885203
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "groupers",
+      "weight": 0.1945188
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "groupers",
+      "weight": 0.06272457
+    },
+    {
+      "prey": "snappers",
+      "predator": "groupers",
+      "weight": 0.055
+    },
+    {
+      "prey": "crabs",
+      "predator": "snappers",
+      "weight": 0.2417789
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "snappers",
+      "weight": 0.25298156
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "snappers",
+      "weight": 0.006078852
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "snappers",
+      "weight": 0.0145213582
+    },
+    {
+      "prey": "corals",
+      "predator": "snappers",
+      "weight": 0.005745131
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "snappers",
+      "weight": 0.06336738
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "snappers",
+      "weight": 0.03210427
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "snappers",
+      "weight": 0.130498424
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "snappers",
+      "weight": 0.0517714
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "snappers",
+      "weight": 0.07579228
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "snappers",
+      "weight": 0.1253604
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "reef-invertivores",
+      "weight": 0.007918
+    },
+    {
+      "prey": "crabs",
+      "predator": "reef-invertivores",
+      "weight": 0.199534
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "reef-invertivores",
+      "weight": 0.292711
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "reef-invertivores",
+      "weight": 0.08739
+    },
+    {
+      "prey": "corals",
+      "predator": "reef-invertivores",
+      "weight": 0.004732
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "reef-invertivores",
+      "weight": 0.240274
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "reef-invertivores",
+      "weight": 0.037528
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "reef-invertivores",
+      "weight": 6.6e-05
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "reef-invertivores",
+      "weight": 0.000271
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "reef-invertivores",
+      "weight": 0.012245
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "reef-invertivores",
+      "weight": 0.017698
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "reef-invertivores",
+      "weight": 0.075118
+    },
+    {
+      "prey": "detritus",
+      "predator": "reef-invertivores",
+      "weight": 0.004074
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "reef-invertivores",
+      "weight": 0.013267
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.9907543
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.003499578
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.000872606
+    },
+    {
+      "prey": "corals",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.001825297
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.0009034692
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "herbivorous-reef-fish",
+      "weight": 0.002144726
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.257456
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.063041
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.000575
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.027356
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.00288
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.529006
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-planktivores",
+      "weight": 0.119687
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.03986738
+    },
+    {
+      "prey": "detritus",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.02561679
+    },
+    {
+      "prey": "crabs",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.1296578
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.282225543
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.008274322
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.001016955
+    },
+    {
+      "prey": "corals",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.001284949
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.425113205
+    },
+    {
+      "prey": "non-reef-piscivores-morays",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.000123855
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.007100934
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.007203368
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "non-reef-bottom-feeders",
+      "weight": 0.05838521
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "crabs",
+      "weight": 0.0331
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.541
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "crabs",
+      "weight": 0.0361
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crabs",
+      "weight": 0.004
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "crabs",
+      "weight": 0.2881
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "crabs",
+      "weight": 0.0025
+    },
+    {
+      "prey": "herbivorous-reef-fish",
+      "predator": "crabs",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.510264
+    },
+    {
+      "prey": "detritus",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.149665
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.083492
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.065478
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.05792
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.008777
+    },
+    {
+      "prey": "corals",
+      "predator": "non-crab-crustaceans",
+      "weight": 0.032648
+    },
+    {
+      "prey": "detritus",
+      "predator": "cephalopods",
+      "weight": 0.009656
+    },
+    {
+      "prey": "crabs",
+      "predator": "cephalopods",
+      "weight": 0.055153
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.443111
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "cephalopods",
+      "weight": 0.018569
+    },
+    {
+      "prey": "non-reef-bottom-feeders",
+      "predator": "cephalopods",
+      "weight": 0.004828
+    },
+    {
+      "prey": "anchovies-sardines",
+      "predator": "cephalopods",
+      "weight": 0.222099
+    },
+    {
+      "prey": "mackerels-scads",
+      "predator": "cephalopods",
+      "weight": 0.028969
+    },
+    {
+      "prey": "omnivorous-planktivores",
+      "predator": "cephalopods",
+      "weight": 0.009656
+    },
+    {
+      "prey": "reef-invertivores",
+      "predator": "cephalopods",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.193129
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "echinoderms",
+      "weight": 0.399118
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.30548
+    },
+    {
+      "prey": "crabs",
+      "predator": "echinoderms",
+      "weight": 0.003275
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "echinoderms",
+      "weight": 0.031112
+    },
+    {
+      "prey": "corals",
+      "predator": "echinoderms",
+      "weight": 0.02358
+    },
+    {
+      "prey": "benthic-filter-deposit-inverts",
+      "predator": "echinoderms",
+      "weight": 0.157853
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "echinoderms",
+      "weight": 0.008187
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "echinoderms",
+      "weight": 0.00655
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.217051
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.52039
+    },
+    {
+      "prey": "non-crab-crustaceans",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.005457
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.204995
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.002704
+    },
+    {
+      "prey": "corals",
+      "predator": "benthic-filter-deposit-inverts",
+      "weight": 0.000268
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "corals",
+      "weight": 0.35
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals",
+      "weight": 0.45
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corals",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.29
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.7
+    }
+  ]
+}

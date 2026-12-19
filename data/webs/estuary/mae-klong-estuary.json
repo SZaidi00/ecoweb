@@ -1,0 +1,801 @@
+{
+ "meta": {
+  "id": "mae-klong-estuary",
+  "name": "Mae Klong Estuary (2005–2006)",
+  "location": "Mae Klong Estuary, Samut Songkhram Province, Inner Gulf of Thailand, Thailand",
+  "biome": "estuary",
+  "lat": 13.4,
+  "lng": 100.0,
+  "provenance": "empirical",
+  "tagline": "Detritus and Acetes shrimp power this Thai mangrove estuary — a bottom-up web with zero piscivory",
+  "citations": [
+   "Premcharoen, S. (2012). Ecopath Model of the Mae Klong Estuary, Inner Gulf of Thailand. In G.H. Kruse, H.I. Browman, K.L. Cochrane, D. Evans, G.S. Jamieson, P.A. Livingston, D. Woodby & C.I. Zhang (eds), Global Progress in Ecosystem-Based Fisheries Management, Alaska Sea Grant, University of Alaska Fairbanks, pp. 1–27. https://doi.org/10.4027/gpebfm.2012.01 (open proceedings PDF via NOAA Institutional Repository: https://repository.library.noaa.gov/view/noaa/40650/noaa_40650_DS1.pdf; 2005–2006 Ecopath model: group taxa in Table 2, parameters and trophic levels in Table 3, diet composition matrix in Table 4, per-group input sources in Table 1; six invertebrate/plankton diets and basal parameters from Vibunpant et al. 2003, WorldFish Center Conference Proceedings 67:365–386)."
+  ],
+  "sourceUrl": "https://repository.library.noaa.gov/view/noaa/40650",
+  "licenseNote": "Structure, trophic levels, biomasses and diet composition are from Premcharoen, S. (2012), 'Ecopath Model of the Mae Klong Estuary, Inner Gulf of Thailand', in Kruse et al. (eds), Global Progress in Ecosystem-Based Fisheries Management, Alaska Sea Grant, University of Alaska Fairbanks, pp. 1–27, DOI 10.4027/gpebfm.2012.01 (chapter p. 1; Crossref misprints the surname as 'Premchaeron' and pages as 1–26). Open 400-page proceedings PDF (noaa_40650_DS1.pdf) via NOAA Institutional Repository (https://repository.library.noaa.gov/view/noaa/40650), SHA256 dd4c297412c894e4da408b16a05f9b6d0972abaf321f02baa5053132dc075984; plain curl receives an Akamai 403, while a browser session loads the PDF (HTTP 200). Copyright © Alaska Sea Grant, University of Alaska Fairbanks; factual model data transcribed with attribution — reuse requires citing Premcharoen (2012). Curation and verification notes: (1) Granularity (21 → 21 nodes, no aggregation added): every node maps 1:1 to a Table 2/3 compartment representing 63 exploited fish and commercial invertebrate species plus plankton, benthos and detritus. Group memberships are quoted from Table 2 (p. 8), keeping printed spellings ('Chrysochir aureus', 'Secutor insidator', 'S. tol', 'Chelon tade', and 'Perchets' in Tables 3–4 vs 'Perchlets' in Tables 1–2). Only Threadfin (Eleuthronema tetradactylum) and Spotted scat (Scatophagus argus) are single-species compartments; 'Nekton' (Table 2: juvenile fishes) is encoded as a life-stage-group and displayed as 'Juvenile fishes (nekton)' so it is not conflated with multi-taxa >5 mm nekton pools in other webs; 'Crabs' (Table 2: Portunidae, Scyllaridae, Ocypodidae) is displayed as 'Crabs & slipper lobsters' to avoid the over-broad exact-name Crabs/Shrimps bucket created by Lough Hyne's decapods aliases. (2) Matrix transcription and checks: Table 4 (p. 11) lacks a text map for rows 1–12, so all cells were extracted from the PDF's raw glyph stream calibrated to the exact vector gridlines and cross-checked against a 400-dpi render. All 78 non-zero cells were recovered: 77 off-diagonal weighted edges plus 1 diagonal self-loop (Benthic invertebrates 0.10), which is omitted per atlas convention (off-diagonal diet sum for Benthic invertebrates is therefore 0.90). The Import row is empty. All 19 predator columns sum to 1.000 except column 12 (Benthopelagics) at 1.001 from 3-decimal source rounding (printed Sum row shows 1.000 for all 19); weights are kept verbatim without renormalization. (3) Trophic levels: Table 3 printed TLs are used verbatim. The standard Ecopath recursion (TL_consumer = 1 + Σ DC×TL_prey, producers and detritus = 1, self-loop included in the check) reproduces 18/19 printed TLs within ±0.0034; the sole exception is Pelagics, whose matrix implies 3.19 vs 3.24 printed in Table 3 (and an upper bound of '3.34' in p. 9 prose). Three genuine source-inherent TL inversions are retained: Mullets (2.21) eating Benthic invertebrates (2.22, 0.141), and Benthics (2.44) eating Nekton (2.50, 0.056) and Crabs (2.61, 0.029). (4) Structural disclosures required to interpret this web: (a) Zero piscivory — rows 1–12 (all twelve fish groups, including their shaded diagonal cells) are completely empty in Table 4, so no fish eats any fish and cascades propagate bottom-up through invertebrates, plankton and detritus only. (b) Zero fishery harvest — Y was set to 0 for every group (p. 7) because size-specific harvest rates were unreported; unconsumed production (1 − EE) leaves via other mortality or water-flux export. (c) No mangrove node — 'None of the species within the models feed directly on mangrove biomass' (p. 9); mangrove leaf litter enters via Detritus, and Table 2's group 20 is 'Phytoplankton and benthic producers' (labelled 'Phytoplankton' on the Table 4 row). (5) Data provenance (Table 1, p. 6): the 13 fish groups have local 2005–2006 swept-area trawl biomass (15.9 km² study area, 0.11112 km² swept area, X1 = X2 = 0.5, p. 5) and local stomach-content diets, with P/B (and Q/B for 7 groups) from Garces et al. (2003) or Vibunpant et al. (2003). Nekton, Sergestid shrimps, Shrimps, Crabs, Benthic invertebrates and Zooplankton take their diets from the Gulf of Thailand shelf model of Vibunpant et al. (2003) rather than local stomachs; phytoplankton and detritus parameters also come from Vibunpant et al. (2003). Parenthesized biomasses in Table 3 (nekton 0.312, shrimps 0.520, sergestid shrimps 1.956, crabs 1.129, benthic invertebrates 14.751, zooplankton 5.543, phytoplankton 18.286 t/km²) were estimated by Ecopath during balancing; detritus biomass (10,000 t/km²) is a nominal large value per Ecopath convention (p. 5). The paper's 'healthy/mature' ecosystem characterization is model output, not an independent field observation. (6) Layout x/y hints are curator-seeded: grazing/pelagic chain on the left, detrital/benthic chain on the right, with y monotonic in trophic level.",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-19"
+ },
+ "nodes": [
+  {
+   "id": "pelagics",
+   "displayName": "Pelagics",
+   "kind": "functional-group",
+   "trophicLevel": 3.24,
+   "functionalRole": "top-consumer",
+   "description": "Pelagics — four small coastal pelagic fishes of the inner Gulf: the silverside Hypoatherina valenciennei (Atherinidae), the longtom needlefish Strongylura strongylura (Belonidae), and two halfbeaks, Hyporhamphus (Hyporhamphus) limbatus and Rhynchorhamphus naga (Hemiramphidae). Functional group pooling these four species because the source model grouped surface-dwelling coastal fishes into one pelagic compartment. At trophic level 3.24 (printed Table 3 value; the diet matrix implies 3.19 — see curation notes), it shares the top of the web with rays. Nekton (juvenile fishes, 39.6%) and sergestid shrimps (25.9%) dominate its diet, alongside benthic fishes (10.3%), shrimps (8.2%), zooplankton (7.7%), detritus (6.1%), benthic invertebrates (2.0%) and crabs (0.2%). It is the only predator of the bottom-fish (Benthics) compartment in the model. Local 2005–2006 biomass and diet (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 24,
+    "y": 94
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Hemiramphidae"
+   },
+   "metrics": {
+    "biomass": 0.769
+   }
+  },
+  {
+   "id": "rays",
+   "displayName": "Rays",
+   "kind": "functional-group",
+   "trophicLevel": 3.17,
+   "functionalRole": "top-consumer",
+   "description": "Rays (family Dasyatidae: Dasyatis fluviorum, the estuary stingray, and Himantura imbricata, the scaly whipray). Functional group pooling the two stingray species of the estuary because the source model measured them as one bottom-predator compartment. The paper's designated top predators (TL 3.17), yet they eat no fish at all in this model (all twelve fish prey rows are empty): sergestid shrimps (43.5%), crabs (28.5%), zooplankton (23.0%) and shrimps (5.0%) make up their entire diet. Local 2005–2006 biomass and diet, with P/B from Vibunpant et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 88,
+    "y": 91.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
+   },
+   "metrics": {
+    "biomass": 0.221
+   }
+  },
+  {
+   "id": "catfishes",
+   "displayName": "Catfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.09,
+   "functionalRole": "intermediate-consumer",
+   "description": "Catfishes — six sea-catfish species: Arius macronotacanthus, A. sagor, Cryptarius truncatus, Ketengus typus and Osteogeneiosus militaris (Ariidae), plus the eel catfish Plotosus canius (Plotosidae). Functional group pooling the estuary's catfishes because they share a bottom-foraging niche and were sampled together. Shrimps are their staple (48.3%), with crabs (16.9%), benthic invertebrates (12.9%), zooplankton (12.2%), detritus (5.9%) and juvenile fishes/nekton (3.8%). At 1.357 t/km² they hold the largest fish biomass in the model, though ecotrophic efficiency is low (EE 0.69) and no other group preys on them. Local 2005–2006 biomass and diet, with P/B from Vibunpant et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 82,
+    "y": 88.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sea_catfish"
+   },
+   "metrics": {
+    "biomass": 1.357
+   }
+  },
+  {
+   "id": "croakers",
+   "displayName": "Croakers",
+   "kind": "functional-group",
+   "trophicLevel": 3.12,
+   "functionalRole": "intermediate-consumer",
+   "description": "Croakers (family Sciaenidae: Aspericorvina jubata, Chrysochir aureus [as printed], Dendrophysa russelli, Nibea albiflora and Panna microdon). Functional group pooling the five croaker/drum species of the estuary into one compartment. Broad omnivorous carnivores taking sergestid shrimps (30.3%), shrimps (29.5%), crabs (16.4%), zooplankton (13.0%), benthic invertebrates (8.4%), juvenile fishes/nekton (1.7%) and phytoplankton/benthic producers (0.7%). Local 2005–2006 biomass and diet, with P/B from Vibunpant et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 70,
+    "y": 86.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sciaenidae"
+   },
+   "metrics": {
+    "biomass": 0.552
+   }
+  },
+  {
+   "id": "benthopelagics",
+   "displayName": "Benthopelagics",
+   "kind": "functional-group",
+   "trophicLevel": 3.14,
+   "functionalRole": "intermediate-consumer",
+   "description": "Benthopelagics — nine fishes living just above the seabed: Elops machnata (Elopidae), Sillago sihama (Sillaginidae), the carangids Alepes djedaba, Scomberoides commersonnianus, S. tol [as printed] and Selaroides leptolepis (Carangidae), Gerres erythrourus (Gerreidae), Drepane punctata (Drepanidae) and Terapon theraps (Teraponidae). Functional group pooling these nine species by their bottom-associated pelagic habitat. They eat zooplankton (34.6%), benthic invertebrates (25.4%), sergestid shrimps (21.2%), juvenile fishes/nekton (16.0%) and shrimps (2.9%) — printed shares sum to 1.001 from 3-decimal rounding. Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 44,
+    "y": 83.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthopelagic"
+   },
+   "metrics": {
+    "biomass": 0.076
+   }
+  },
+  {
+   "id": "ponyfishes",
+   "displayName": "Ponyfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.06,
+   "functionalRole": "intermediate-consumer",
+   "description": "Ponyfishes (family Leiognathidae: Leiognathus decorus, Secutor insidator [as printed for S. insidiator] and S. ruconius). Functional group pooling the three small, deep-bodied ponyfish species of the estuary. Zooplankton dominates their diet (66.7%), followed by benthic invertebrates (27.3%) and shrimps (6.0%). Ecotrophic efficiency is high (EE 0.94), yet no fish or invertebrate compartment in the model eats them because piscivory is absent from the source matrix. Local 2005–2006 biomass and diet, with P/B from Vibunpant et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 30,
+    "y": 81.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathidae"
+   },
+   "metrics": {
+    "biomass": 0.07
+   }
+  },
+  {
+   "id": "anchovies",
+   "displayName": "Anchovies",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Anchovies (family Engraulidae: Setipinna taty, Stolephorus commersonii, Thryssa hamiltoni and T. setrirostris). Functional group pooling the four small schooling anchovy species of the estuary. Sergestid shrimps (Acetes spp.) supply 87.6% of their diet, with zooplankton (8.2%), shrimps (2.3%), benthic invertebrates (1.7%), juvenile fishes/nekton (0.1%) and detritus (0.1%). Removing sergestid shrimps collapses anchovies in the structural dependency simulation. Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 10,
+    "y": 78.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Engraulidae"
+   },
+   "metrics": {
+    "biomass": 0.143
+   }
+  },
+  {
+   "id": "spotted-scat",
+   "displayName": "Spotted scat",
+   "kind": "species",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Scatophagus argus — the spotted scat, a deep-bodied, green-and-black-spotted estuarine fish common around mangroves and mudflats. Single-species compartment as measured in Tables 2–3. In the balanced model its diet is 100% shrimps (Table 4, column 10), making it the only consumer that collapses immediately if shrimps are removed; no other compartment preys on it. Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 94,
+    "y": 76.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Scatophagus_argus"
+   },
+   "alsoKnownAs": [
+    "Scatophagus argus"
+   ],
+   "metrics": {
+    "biomass": 0.035
+   }
+  },
+  {
+   "id": "threadfin",
+   "displayName": "Threadfin",
+   "kind": "species",
+   "trophicLevel": 2.98,
+   "functionalRole": "intermediate-consumer",
+   "description": "Eleuthronema tetradactylum — the fourfinger threadfin, a commercially important coastal and estuarine fish named for the four free filamentous rays below its pectoral fin. Single-species compartment as measured in Tables 2–3 (kept separate because of its economic importance). Sergestid shrimps (77.6%) and shrimps (16.0%) dominate its diet, with zooplankton (3.2%), detritus (2.5%) and benthic invertebrates (0.7%); removing sergestid shrimps collapses it in the structural dependency simulation. Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 62,
+    "y": 73.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Eleuthronema_tetradactylum"
+   },
+   "alsoKnownAs": [
+    "Eleuthronema tetradactylum",
+    "Fourfinger threadfin"
+   ],
+   "metrics": {
+    "biomass": 0.239
+   }
+  },
+  {
+   "id": "sardines",
+   "displayName": "Sardines",
+   "kind": "functional-group",
+   "trophicLevel": 2.93,
+   "functionalRole": "intermediate-consumer",
+   "description": "Sardines (family Clupeidae: Anodontostoma chacunda, Escualosa elongata, E. thoracata, Herklotsichthys dispilonotus [hyphenated \"Herk-lotsichthys\" across a line break in Table 2], Hilsa kelee, Sardinella albella, S. fimbriata, S. gibbosa and S. lemuru). Functional group pooling the nine small clupeid fishes of the estuary. Plankton- and detritus-feeding: zooplankton (48.6%), shrimps (28.9%), benthic invertebrates (12.5%), phytoplankton/benthic producers (5.0%) and detritus (5.0%). Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 16,
+    "y": 71.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupeidae"
+   },
+   "metrics": {
+    "biomass": 0.036
+   }
+  },
+  {
+   "id": "perchlets",
+   "displayName": "Perchlets",
+   "kind": "functional-group",
+   "trophicLevel": 2.73,
+   "functionalRole": "intermediate-consumer",
+   "description": "Perchlets (family Ambassidae: Ambassis gymnocephalus and A. nalua; printed \"Perchets\" in Tables 3–4). Functional group pooling the two small glass-perchlet species of the estuary. They take zooplankton (35.6%), detritus (26.8%), shrimps (25.0%), sergestid shrimps (12.2%) and benthic invertebrates (0.4%). Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 36,
+    "y": 68.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Ambassidae"
+   },
+   "metrics": {
+    "biomass": 0.041
+   }
+  },
+  {
+   "id": "crabs",
+   "displayName": "Crabs & slipper lobsters",
+   "kind": "functional-group",
+   "trophicLevel": 2.61,
+   "functionalRole": "intermediate-consumer",
+   "description": "Crabs & slipper lobsters (labelled \"Crabs\" in Tables 1–4) — three families pooled: Portunidae (swimming crabs), Scyllaridae (slipper lobsters) and Ocypodidae (fiddler and ghost crabs of the intertidal mudflats). Functional group pooling these crustaceans because the source model treated them as one benthic scavenger/predator compartment. Their diet is an even split of benthic invertebrates (50.0%) and detritus (50.0%). Eaten by rays (28.5%), catfishes (16.9%), croakers (16.4%), bottom fishes (2.9%) and pelagics (0.2%). Biomass and diet are literature inputs from the Gulf of Thailand shelf model of Vibunpant et al. (2003), not local stomach samples (Table 1); biomass in brackets in Table 3 was estimated during balancing. Reported biomass (metrics.biomass) is that estimated Table 3 value in t/km².",
+   "layout": {
+    "x": 84,
+    "y": 66.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Portunoidea"
+   },
+   "alsoKnownAs": [
+    "Portunidae",
+    "Ocypodidae"
+   ],
+   "metrics": {
+    "biomass": 1.129
+   }
+  },
+  {
+   "id": "juvenile-fishes-nekton",
+   "displayName": "Juvenile fishes (nekton)",
+   "kind": "life-stage-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "intermediate-consumer",
+   "description": "Juvenile fishes (labelled \"Nekton\" in Tables 1–4). Life-stage functional group pooling the estuary's juvenile fishes, which the authors separated from zooplankton and adult fish compartments as a discrete plankton-feeding nursery stage (species not itemized in Table 2). Their modelled diet is an even split of zooplankton (50.0%) and phytoplankton/benthic producers (50.0%). They are a key nursery link to larger fishes: pelagics take 39.6% of their diet from nekton, benthopelagics 16.0%, bottom fishes 5.6%, catfishes 3.8%, croakers 1.7% and anchovies 0.1%. Parameters and diet come from Vibunpant et al. (2003), not local samples (Table 1), and its biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3). Removing phytoplankton/benthic producers collapses zooplankton in wave 1 and then this juvenile-fish pool in wave 2.",
+   "layout": {
+    "x": 26,
+    "y": 63.5
+   },
+   "metrics": {
+    "biomass": 0.312
+   }
+  },
+  {
+   "id": "benthics",
+   "displayName": "Benthics",
+   "kind": "functional-group",
+   "trophicLevel": 2.44,
+   "functionalRole": "intermediate-consumer",
+   "description": "Benthics — fourteen bottom-dwelling fish species: the snake eel Pisodonophis boro (Ophichthidae); Butis butis and Ophiocara porocephala (Eleotridae); six gobies — Acentrogobius caninus, A. chlorostigmatoides, Aulopareia cyanomos, Bathygobius fuscus, Favonigobius aliciae and Pseudapocryptes lanceolatus (Gobiidae); the tonguesoles Cynoglossus lingua and C. puncticeps (Cynoglossidae); Triacanthus biaculeatus (Triacanthidae); Lagocephalus lunaris (Tetraodontidae); and Uranoscopus bicinctus (Uranoscopidae). Functional group pooling these bottom fishes by habitat (distinct from the invertebrate Benthic invertebrates compartment). Detritus supplies 60.6% of their diet, with shrimps (14.1%), sergestid shrimps (11.3%), juvenile fishes/nekton (5.6%), zooplankton (4.6%), crabs (2.9%) and benthic invertebrates (0.9%). Eating nekton (TL 2.50) and crabs (TL 2.61) creates two genuine trophic-level inversions. Pelagics are their only predator (10.3% of diet). Local 2005–2006 biomass and diet, with P/B from Vibunpant et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 58,
+    "y": 60.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthic_zone"
+   },
+   "metrics": {
+    "biomass": 0.245
+   }
+  },
+  {
+   "id": "benthic-invertebrates",
+   "displayName": "Benthic invertebrates",
+   "kind": "functional-group",
+   "trophicLevel": 2.22,
+   "functionalRole": "primary-consumer",
+   "description": "Benthic invertebrates — ten bottom-dwelling invertebrate groups: polychaetes, bivalves (including the mudflat razor clam Solen regularis harvested locally), gastropods, barnacles, sipunculids, eunicids, bryozoans, nematodes, trematodes and nemerteans. Functional group pooling the estuary's benthic infauna and epifauna into one compartment. Detritus (60.0%) and phytoplankton/benthic producers (20.0%) dominate their diet, with zooplankton (10.0%) and within-group predation (10.0%, diagonal self-loop omitted per atlas convention). They are the central detritus-to-carnivore conveyor: eaten by crabs (50%), ponyfishes (27.3%), benthopelagics (25.4%), catfishes (12.9%), sardines (12.5%), croakers (8.4%), mullets (14.1%), threadfin (0.7%), perchlets (0.4%), anchovies (1.7%) and pelagics (2.0%), plus rays indirectly. Parameters and diet are literature inputs from Vibunpant et al. (2003) (Table 1); biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3).",
+   "layout": {
+    "x": 78,
+    "y": 57.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+   },
+   "metrics": {
+    "biomass": 14.751
+   }
+  },
+  {
+   "id": "mullets",
+   "displayName": "Mullets",
+   "kind": "functional-group",
+   "trophicLevel": 2.21,
+   "functionalRole": "primary-consumer",
+   "description": "Mullets (family Mugillidae: Chelon tade, Liza subviridis and Moolgarda seheli, names as printed in Table 2). Functional group pooling the three estuarine mullet species, which graze biofilm and detritus off mudflats. Phytoplankton/benthic producers (53.9%) and detritus (28.3%) make up 82.2% of their diet, alongside benthic invertebrates (14.1%), zooplankton (3.0%) and sergestid shrimps (0.7%). Their predation on benthic invertebrates (TL 2.22) is a slight trophic-level inversion (TL 2.21). At 1.060 t/km² they have the second-largest fish biomass in the model, with very low P/Q (0.04). Local 2005–2006 biomass and diet, with P/B and Q/B from Garces et al. (2003) (Table 1). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 12,
+    "y": 54.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Mugilidae"
+   },
+   "metrics": {
+    "biomass": 1.06
+   }
+  },
+  {
+   "id": "shrimps",
+   "displayName": "Shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Shrimps — all juvenile and adult shrimp of Alpheus spp. (snapping shrimp), Penaeus spp. and Metapenaeus spp. Functional group pooling these commercially harvested shrimps across both juvenile and adult stages because the source measured them together. They feed 100% on detritus in the model and are the single most widely eaten animal prey: twelve consumer groups depend on them, led by spotted scat (100%), catfishes (48.3%), sardines (28.9%), croakers (29.5%), perchlets (25.0%), threadfin (16.0%) and bottom fishes (14.1%). Removing shrimps collapses spotted scat immediately. Diet and P/B are literature inputs from Vibunpant et al. (2003) (Table 1); biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3).",
+   "layout": {
+    "x": 90,
+    "y": 50.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   },
+   "alsoKnownAs": [
+    "Penaeus spp.",
+    "Metapenaeus spp."
+   ],
+   "metrics": {
+    "biomass": 0.52
+   }
+  },
+  {
+   "id": "sergestid-shrimps",
+   "displayName": "Sergestid shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Sergestid shrimps (family Sergestidae: Acetes spp.) — tiny planktonic shrimp harvested around the Inner Gulf for shrimp paste and dried seafood. Functional group pooling the estuary's Acetes sergestids as a discrete compartment separate from zooplankton. They feed 100% on detritus in the model and act as the main detritus-to-pelagic-fish bridge: nine predators eat them, above all anchovies (87.6%), threadfin (77.6%), rays (43.5%), croakers (30.3%), pelagics (25.9%), benthopelagics (21.2%), perchlets (12.2%), bottom fishes (11.3%) and mullets (0.7%). Removing sergestid shrimps collapses both anchovies and threadfin in wave 1 of the structural dependency simulation. Diet and P/B come from Vibunpant et al. (2003) (Table 1); biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3).",
+   "layout": {
+    "x": 62,
+    "y": 47.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Acetes"
+   },
+   "alsoKnownAs": [
+    "Acetes spp."
+   ],
+   "metrics": {
+    "biomass": 1.956
+   }
+  },
+  {
+   "id": "zooplankton",
+   "displayName": "Zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Zooplankton — seventeen planktonic animal categories: crab zoea and megalopa, mysids, amphipods, copepods, isopods, ostracods, cladocerans (Daphnia), cumaceans, euphausids, tintinnids, Lucifer larvae, bivalve and cirripede larvae, stomatopod larvae, planktonic foraminiferans and fish eggs. Functional group pooling these drifting animals into one grazing compartment. They feed 100% on phytoplankton/benthic producers and are the main grazing pathway into the web, eaten by 14 consumers — ponyfishes (66.7%), juvenile fishes/nekton (50%), sardines (48.6%), perchlets (35.6%), benthopelagics (34.6%), rays (23.0%), croakers (13.0%), catfishes (12.2%), benthic invertebrates (10%), anchovies (8.2%), pelagics (7.7%), bottom fishes (4.6%), threadfin (3.2%) and mullets (3.0%). Ecotrophic efficiency is only 0.20, so most production goes to other mortality or export. Parameters and diet come from Vibunpant et al. (2003) (Table 1); biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3).",
+   "layout": {
+    "x": 22,
+    "y": 43.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   },
+   "metrics": {
+    "biomass": 5.543
+   }
+  },
+  {
+   "id": "phytoplankton-benthic-producers",
+   "displayName": "Phytoplankton & benthic producers",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Phytoplankton & benthic producers — the model's primary producers (TL 1.00), dominated by diatoms (41 genera listed in Table 2, including Actinocyclus, Amphora, Asterionella, Bacillaria, Ceratium, Coscinodiscus, Cyclotella, Ditylum, Fragilaria, Gyrosigma, Lauderia, Navicula, Nitzschia, Odontella, Oscillatoria, Pleurosigma, Pseudonitzschia, Rhizosolenia, Skeletonema, Surirella, Thalassiosira, Thalassiothrix and Thalassionema), dinoflagellates (Dinophysis) and marine algae. Functional group pooling planktonic and benthic primary producers because the source combined them into one basal compartment (note: mangroves are not a separate node and no species eats mangrove biomass directly). Eaten by zooplankton (100%), juvenile fishes/nekton (50%), mullets (53.9%), benthic invertebrates (20%), sardines (5%) and croakers (0.7%). Removing it collapses zooplankton in wave 1 and juvenile fishes (nekton) in wave 2, while severely stressing seven consumers across three waves. Parameters come from Vibunpant et al. (2003) (Table 1); biomass (metrics.biomass, in t/km²) is an Ecopath estimate (in brackets in Table 3).",
+   "layout": {
+    "x": 28,
+    "y": 6.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+   },
+   "metrics": {
+    "biomass": 18.286
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Detritus — particulate and dissolved organic matter (TL 1.00). Functional group representing dead organic material and recycling detrital carbon; mangrove leaf litter incorporated into the sediment enters the food web through this pool, since no species feeds directly on mangrove biomass (p. 9). It anchors the entire bottom-up web: shrimps and sergestid shrimps eat 100% detritus, benthic invertebrates 60%, crabs 50%, mullets 28.3%, perchlets 26.8%, pelagics 6.1%, catfishes 5.9%, sardines 5.0%, threadfin 2.5% and anchovies 0.1%, while bottom fishes take 60.6%. Removing detritus collapses six nodes (shrimps, sergestid shrimps, spotted scat, anchovies, threadfin and bottom fishes) and severely stresses eight more in the structural dependency simulation. Standing stock is a nominal 10,000 t/km² (metrics.biomass), set high per usual Ecopath practice because true detritus biomass is unknown (p. 5); parameters come from Vibunpant et al. (2003).",
+   "layout": {
+    "x": 72,
+    "y": 6.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+   },
+   "metrics": {
+    "biomass": 10000.0
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "shrimps",
+   "predator": "rays",
+   "weight": 0.05
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "rays",
+   "weight": 0.435
+  },
+  {
+   "prey": "crabs",
+   "predator": "rays",
+   "weight": 0.285
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "rays",
+   "weight": 0.23
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "anchovies",
+   "weight": 0.001
+  },
+  {
+   "prey": "shrimps",
+   "predator": "anchovies",
+   "weight": 0.023
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "anchovies",
+   "weight": 0.876
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "anchovies",
+   "weight": 0.017
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "anchovies",
+   "weight": 0.082
+  },
+  {
+   "prey": "detritus",
+   "predator": "anchovies",
+   "weight": 0.001
+  },
+  {
+   "prey": "shrimps",
+   "predator": "sardines",
+   "weight": 0.289
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "sardines",
+   "weight": 0.125
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "sardines",
+   "weight": 0.486
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "sardines",
+   "weight": 0.05
+  },
+  {
+   "prey": "detritus",
+   "predator": "sardines",
+   "weight": 0.05
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "catfishes",
+   "weight": 0.038
+  },
+  {
+   "prey": "shrimps",
+   "predator": "catfishes",
+   "weight": 0.483
+  },
+  {
+   "prey": "crabs",
+   "predator": "catfishes",
+   "weight": 0.169
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "catfishes",
+   "weight": 0.129
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "catfishes",
+   "weight": 0.122
+  },
+  {
+   "prey": "detritus",
+   "predator": "catfishes",
+   "weight": 0.059
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "mullets",
+   "weight": 0.007
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "mullets",
+   "weight": 0.141
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "mullets",
+   "weight": 0.03
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "mullets",
+   "weight": 0.539
+  },
+  {
+   "prey": "detritus",
+   "predator": "mullets",
+   "weight": 0.283
+  },
+  {
+   "prey": "shrimps",
+   "predator": "perchlets",
+   "weight": 0.25
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "perchlets",
+   "weight": 0.122
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "perchlets",
+   "weight": 0.004
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "perchlets",
+   "weight": 0.356
+  },
+  {
+   "prey": "detritus",
+   "predator": "perchlets",
+   "weight": 0.268
+  },
+  {
+   "prey": "shrimps",
+   "predator": "ponyfishes",
+   "weight": 0.06
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "ponyfishes",
+   "weight": 0.273
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "ponyfishes",
+   "weight": 0.667
+  },
+  {
+   "prey": "shrimps",
+   "predator": "threadfin",
+   "weight": 0.16
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "threadfin",
+   "weight": 0.776
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "threadfin",
+   "weight": 0.007
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "threadfin",
+   "weight": 0.032
+  },
+  {
+   "prey": "detritus",
+   "predator": "threadfin",
+   "weight": 0.025
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "croakers",
+   "weight": 0.017
+  },
+  {
+   "prey": "shrimps",
+   "predator": "croakers",
+   "weight": 0.295
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "croakers",
+   "weight": 0.303
+  },
+  {
+   "prey": "crabs",
+   "predator": "croakers",
+   "weight": 0.164
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "croakers",
+   "weight": 0.084
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "croakers",
+   "weight": 0.13
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "croakers",
+   "weight": 0.007
+  },
+  {
+   "prey": "shrimps",
+   "predator": "spotted-scat",
+   "weight": 1.0
+  },
+  {
+   "prey": "benthics",
+   "predator": "pelagics",
+   "weight": 0.103
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "pelagics",
+   "weight": 0.396
+  },
+  {
+   "prey": "shrimps",
+   "predator": "pelagics",
+   "weight": 0.082
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "pelagics",
+   "weight": 0.259
+  },
+  {
+   "prey": "crabs",
+   "predator": "pelagics",
+   "weight": 0.002
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "pelagics",
+   "weight": 0.02
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "pelagics",
+   "weight": 0.077
+  },
+  {
+   "prey": "detritus",
+   "predator": "pelagics",
+   "weight": 0.061
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "benthopelagics",
+   "weight": 0.16
+  },
+  {
+   "prey": "shrimps",
+   "predator": "benthopelagics",
+   "weight": 0.029
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "benthopelagics",
+   "weight": 0.212
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "benthopelagics",
+   "weight": 0.254
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthopelagics",
+   "weight": 0.346
+  },
+  {
+   "prey": "juvenile-fishes-nekton",
+   "predator": "benthics",
+   "weight": 0.056
+  },
+  {
+   "prey": "shrimps",
+   "predator": "benthics",
+   "weight": 0.141
+  },
+  {
+   "prey": "sergestid-shrimps",
+   "predator": "benthics",
+   "weight": 0.113
+  },
+  {
+   "prey": "crabs",
+   "predator": "benthics",
+   "weight": 0.029
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "benthics",
+   "weight": 0.009
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthics",
+   "weight": 0.046
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthics",
+   "weight": 0.606
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "juvenile-fishes-nekton",
+   "weight": 0.5
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "juvenile-fishes-nekton",
+   "weight": 0.5
+  },
+  {
+   "prey": "detritus",
+   "predator": "shrimps",
+   "weight": 1.0
+  },
+  {
+   "prey": "detritus",
+   "predator": "sergestid-shrimps",
+   "weight": 1.0
+  },
+  {
+   "prey": "benthic-invertebrates",
+   "predator": "crabs",
+   "weight": 0.5
+  },
+  {
+   "prey": "detritus",
+   "predator": "crabs",
+   "weight": 0.5
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthic-invertebrates",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "benthic-invertebrates",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthic-invertebrates",
+   "weight": 0.6
+  },
+  {
+   "prey": "phytoplankton-benthic-producers",
+   "predator": "zooplankton",
+   "weight": 1.0
+  }
+ ]
+}

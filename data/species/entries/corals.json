@@ -2,8 +2,11 @@
   "slug": "corals",
   "name": "Corals",
   "kind": "functional-group",
-  "description": "Corals - the reef-builders Acropora and Porites. As predators they catch zooplankton (55% of their diet) and trap detritus and phytoplankton; 1% of their food is imported from outside the bay, so this node's weights sum to 0.990. They are also eaten - by benthic invertebrates, herbivorous fish and urchins. Functional group pooling the source's 'Corals' compartment. Reported biomass (metrics.biomass) is in t/km2 from the source's balanced model.",
-  "sourceWeb": "gazi-bay",
+  "description": "Functional group \"Corals\" (source group 21) from Weijerman et al.'s Puak\u014d Ecopath model. Functional group kept at the source's own measured compartment boundaries (no species breakdown is printed in Appendix S1 for this compartment, so its contents are stated exactly at the model group level), never split into species the source pooled. Main foods from Table S2.2: Zooplankton 70%, Phytoplankton 15%, Detritus 10% (across 3 in-web food groups; in-web shares sum to 0.950). Omitted from edges: external Import share of 5% omitted as food from outside the model area. Corals sit at trophic level 2.77 because this model weights their heterotrophic feeding (zooplankton and other particles) rather than treating them as pure algae; zooxanthellae are not a separate group. Model standing biomass is 405 t/km\u00b2 wet weight (metrics.biomass). Ecotrophic efficiency (EE) in Table S2.1 is 0.58.",
+  "sourceWeb": "west-hawaii-reefs",
+  "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Coral"
+  },
   "occurrences": [
     {
       "web": "gazi-bay",
@@ -13,6 +16,18 @@
       "displayName": "Corals",
       "kind": "functional-group",
       "trophicLevel": 2.59
+    },
+    {
+      "web": "west-hawaii-reefs",
+      "webName": "Puak\u014d Reef (West Hawai\u02bbi)",
+      "biome": "marine",
+      "node": "corals",
+      "displayName": "Corals",
+      "kind": "functional-group",
+      "trophicLevel": 2.77,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Coral"
+      }
     }
   ]
 }
