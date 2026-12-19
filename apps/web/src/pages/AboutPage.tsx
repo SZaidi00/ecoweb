@@ -470,6 +470,11 @@ const webSources = [
     href: 'https://doi.org/10.5281/zenodo.3720260',
     note: 'Sauve & Barraquand 2020, Journal of Animal Ecology 89(7):1628–1644 (doi:10.1111/1365-2656.13227), after Saavedra et al. 2016, Ecology 97(4):865–873 and Jędrzejewska & Jędrzejewski 1998, Predation in Vertebrate Communities (Springer); SeasonalFoodWeb v1.1 archive (GitHub tag identical to Zenodo, MD5-verified; repository code GPL-3.0, Zenodo metadata other-open). Curated composite summer-only vertebrate predator–prey subweb (no producers or plant/predator-to-predator links in source): 21 predators and 124 active prey pooled to 10 predator nodes and 15 prey guilds (25 nodes, 69 weighted diet-share edges, 0% qualitative) using the authors\' summer population-harvest weights (IntakePrey_S × post-breeding density, normalized per pool). Upstream renormalization, redistribution of genus/undetermined shares, and the authors\' ≥10% constant-resource filter on carrion/earthworms/Hymenoptera are fully disclosed.',
   },
+  {
+    name: 'Santa Barbara Channel Kelp Forest',
+    href: 'https://doi.org/10.1038/s41597-021-00880-4',
+    note: 'Morton et al. 2021, Scientific Data 8:99 (CC BY 4.0), with companion analysis in Morton & Lafferty 2022, Ecological Monographs 92(2):e1506; topological metaweb from the CC0 1.0 Dryad deposit 10.25349/D9JG70 (v9; 1_Nodes.csv and 2_Links.csv obtained via the byte-identical public mirror Anna-Nirvana/kelp-web after Dryad\'s 2026 login gate). 492 free-living species (549 life-stage nodes) pooled to 25 guild nodes with 196 qualitative edges; 549 parasite life-stage nodes and predator-parasite links excluded per the source\'s energy-transfer guidance; locally extirpated/historical sea otter, sunflower star, California halibut and four abalones retained and flagged.',
+  },
 ]
 
 function ArrowUpRightIcon() {

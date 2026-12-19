@@ -203,7 +203,32 @@ describe('buildDependencyChains', () => {
   it('collapses further rather than exceeding the budget', () => {
     const chain = buildDependencyChains(fixture(), 'eagle', 4)
     expect(chain.nodeCount).toBeLessThanOrEqual(4)
+    expect(chain.pathsCapped).toBe(false)
     // Every rendered path still reaches a producer.
+    for (const path of chain.paths) {
+      const last = path.segments[path.segments.length - 1]
+      expect(last.type).toBe('node')
+    }
+  })
+
+  it('caps simple-path enumeration on dense cyclic webs without exceeding the budget', () => {
+    // 12 omnivorous nodes all eating each other and two producers: millions of
+    // simple paths from top down to base1/base2, with cycles throughout.
+    const nodes = [node('base1', 1), node('base2', 1)]
+    const edges = []
+    for (let i = 0; i < 10; i++) nodes.push(node(`omni${i}`, 2 + (i % 4)))
+    nodes.push(node('top', 5))
+    for (const consumer of [...nodes.slice(2).map((n) => n.id), 'top']) {
+      edges.push({ prey: 'base1', predator: consumer, qualitative: true })
+      edges.push({ prey: 'base2', predator: consumer, qualitative: true })
+      for (const prey of nodes.slice(2).map((n) => n.id)) {
+        if (prey !== consumer) edges.push({ prey, predator: consumer, qualitative: true })
+      }
+    }
+    const chain = buildDependencyChains({ ...fixture(), nodes, edges }, 'top')
+    expect(chain.pathsCapped).toBe(true)
+    expect(chain.nodeCount).toBeLessThanOrEqual(CHAIN_NODE_BUDGET)
+    expect(chain.paths.length).toBeGreaterThan(0)
     for (const path of chain.paths) {
       const last = path.segments[path.segments.length - 1]
       expect(last.type).toBe('node')

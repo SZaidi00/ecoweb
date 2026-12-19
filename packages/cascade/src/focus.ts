@@ -93,8 +93,10 @@ export interface DependencyChain {
   paths: ChainPath[]
   /** Distinct nodes rendered across all paths — never exceeds the budget. */
   nodeCount: number
-  /** Paths left out to stay within the node budget. */
+  /** Paths left out to stay within the node budget (a lower bound when `pathsCapped`). */
   omittedPaths: number
+  /** True when simple-path enumeration hit `CHAIN_PATH_ENUMERATION_CAP`. */
+  pathsCapped: boolean
 }
 
 /**
@@ -103,8 +105,19 @@ export interface DependencyChain {
  */
 export const CHAIN_NODE_BUDGET = 10
 
-/** Enumerate every downward path from `id` to a node with no prey. Cycle-safe. */
-function rawPaths(web: EcosystemWeb, id: string): string[][] {
+/**
+ * Cap on enumerated simple paths. Dense webs can have millions of distinct
+ * downward paths; the heaviest-first walk only needs enough to fill the node
+ * budget plus a representative remainder count to stay interactive.
+ */
+export const CHAIN_PATH_ENUMERATION_CAP = 2000
+
+/** Enumerate downward paths from `id` to a node with no prey, cycle-safe and capped. */
+function rawPaths(
+  web: EcosystemWeb,
+  id: string,
+  maxPaths: number = CHAIN_PATH_ENUMERATION_CAP,
+): { paths: string[][]; capped: boolean } {
   const preyOf = new Map<string, Neighbor[]>()
   for (const node of web.nodes) preyOf.set(node.id, [])
   for (const edge of web.edges) {
@@ -113,7 +126,12 @@ function rawPaths(web: EcosystemWeb, id: string): string[][] {
   for (const list of preyOf.values()) list.sort(byWeightDescThenId)
 
   const paths: string[][] = []
+  let capped = false
   const walk = (current: string, trail: string[], onPath: Set<string>): void => {
+    if (paths.length >= maxPaths) {
+      capped = true
+      return
+    }
     const next = (preyOf.get(current) ?? []).filter((n) => !onPath.has(n.id))
     if (next.length === 0) {
       // Terminal: a producer/detritus node, or a dead end created by a cycle.
@@ -121,13 +139,17 @@ function rawPaths(web: EcosystemWeb, id: string): string[][] {
       return
     }
     for (const n of next) {
+      if (paths.length >= maxPaths) {
+        capped = true
+        break
+      }
       onPath.add(n.id)
       walk(n.id, [...trail, n.id], onPath)
       onPath.delete(n.id)
     }
   }
   walk(id, [id], new Set([id]))
-  return paths
+  return { paths, capped }
 }
 
 /**
@@ -172,8 +194,9 @@ export function buildDependencyChains(
   const used = new Set<string>([id])
   const paths: ChainPath[] = []
   let omittedPaths = 0
+  const { paths: raws, capped } = rawPaths(web, id)
 
-  for (const raw of rawPaths(web, id)) {
+  for (const raw of raws) {
     const segments = collapsePath(raw)
     if (used.size + newNodeIds(segments, used).length <= maxNodes) {
       paths.push({ segments })
@@ -199,5 +222,5 @@ export function buildDependencyChains(
     }
   }
 
-  return { focusId: id, paths, nodeCount: used.size, omittedPaths }
+  return { focusId: id, paths, nodeCount: used.size, omittedPaths, pathsCapped: capped }
 }

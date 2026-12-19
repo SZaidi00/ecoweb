@@ -98,8 +98,10 @@ export function ChainOverlay({ model, focusId, onFocus, onClose }: ChainOverlayP
 
       {chain.omittedPaths > 0 && (
         <p className="border-t border-hairline px-4 py-2 text-xs italic text-muted">
-          …and {chain.omittedPaths} more {chain.omittedPaths === 1 ? 'path' : 'paths'}, collapsed
-          to keep the chain readable.
+          …and {chain.omittedPaths.toLocaleString()}
+          {chain.pathsCapped ? '+' : ''} more{' '}
+          {chain.omittedPaths === 1 && !chain.pathsCapped ? 'path' : 'paths'}, collapsed to keep the
+          chain readable.
         </p>
       )}
     </div>
