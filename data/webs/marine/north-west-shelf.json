@@ -1,0 +1,1308 @@
+{
+  "meta": {
+    "id": "north-west-shelf",
+    "name": "North West Shelf (late 1980s)",
+    "location": "North West Shelf, Western Australia (Pilbara offshore/southern NWS bioregion, 18–21°S, depth ~20–200 m)",
+    "biome": "marine",
+    "lat": -20.5,
+    "lng": 115.5,
+    "provenance": "empirical",
+    "tagline": "Trawl-exploited tropical shelf — losing small pelagic fish or prawns collapses fish nodes in wave 1",
+    "citations": [
+      "Bulman, C. (2006). Trophic webs and modelling of Australia's North West Shelf. North West Shelf Joint Environmental Management Study (NWSJEMS) Technical Report No. 9, CSIRO Marine and Atmospheric Research, June 2006, 85 p (+ appendices). ISBN 1 921061 59 6 (pbk), 1 921061 61 8 (pdf). Open PDF via WA DBCA library: https://library.dbca.wa.gov.au/FullTextFiles/064833.pdf (Table 4.4.1 representative species, PDF pp. 19–20; Table 4.5.1 final dietary matrix after Ecopath balancing, PDF pp. 22–25; Table 7.2.1 Ecopath balanced model parameters and TLs, PDF p. 39)."
+    ],
+    "sourceUrl": "https://library.dbca.wa.gov.au/FullTextFiles/064833.pdf",
+    "licenseNote": "Source and license: Bulman, C. (2006) 'Trophic webs and modelling of Australia's North West Shelf', NWSJEMS Technical Report No. 9, CSIRO Marine and Atmospheric Research (ISBN 1 921061 59 6 pbk / ISBN 1 921061 61 8 pdf). Open report PDF downloaded from WA Department of Biodiversity, Conservation and Attractions library (https://library.dbca.wa.gov.au/FullTextFiles/064833.pdf); original copyright/attribution retained by source agency/authors — data facts transcribed with full citation. Stage-2 gate resolved at Stage 3: verified/australia-oceania.md noted Table 7.2.1 unopened and directed Stage 3 to pull full TR9 PDF from WA DBCA library. We obtained the complete 93-page PDF directly from DBCA FullTextFiles (ID 064833, cross-checked against DBCA NWSJEMS TR list 064827.pdf) and parsed BOTH Table 4.5.1 ('Final dietary matrix in terms of proportions by weight after Ecopath balancing') and Table 7.2.1 ('Ecopath balanced model parameters') directly from the report. Model represents the late-1980s shelf: report §5.1 states survey abundances averaged over 1986–1991 were entered to represent the late 1980s (labelled '1987' reference values in Table 5.1.1, with 1987 landings used for fishery initialization). Model area: §2.1 states ~70,000 km² between 18°S and 21°S and depth ~20–200 m; §§4–5 specify study/model area 68,490 km² (rounded 68,500 km² in §4). Pin (-20.5, 115.5) is an approximate representative point within 18–21°S.\n\nCuration & node granularity: 37 source groups mapped exhaustively to 25 nodes (every source group assigned to exactly one node; no species splits; zero inter-group links invented). Node membership: sharks-rays [Sharks & rays] <- source groups: 1 (Coastal sharks), 2 (Rays); small-tunas [Small tunas & billfishes] <- source groups: 3 (Small tunas); shallow-lethrinids [Shallow lethrinids] <- source groups: 4 (Shallow lethrinids); red-emperor [Red emperor] <- source groups: 5 (Red emperor); shallow-lutjanids [Shallow lutjanids] <- source groups: 6 (Shallow lutjanids); nemipterids [Nemipterids (threadfin breams)] <- source groups: 7 (Shallow nemipterids), 8 (Deep nemipterids); shallow-serranids [Shallow serranids] <- source groups: 9 (Shallow serranids); frypan-bream [Frypan bream] <- source groups: 10 (Frypan bream); carangids [Carangids (jacks & trevallies)] <- source groups: 11 (Juvenile carangids), 12 (Adult carangids); small-pelagic-fish [Small pelagic fishes] <- source groups: 13 (Small pelagic fish); lizardfish [Lizardfishes] <- source groups: 14 (Shallow lizardfish), 15 (Deep lizardfish); mullids [Mullids (goatfishes)] <- source groups: 16 (Shallow mullids), 17 (Deep mullids); triggerfish [Triggerfish] <- source groups: 18 (Trigger fish); sweetlips [Sweetlips] <- source groups: 19 (Sweetlips); ponyfish [Ponyfishes] <- source groups: 20 (Pony fish); small-fish-guild [Small fish guild] <- source groups: 21 (Shallow small fish), 22 (Deep small fish); medium-fish-guild [Medium fish guild] <- source groups: 23 (Shallow medium fish), 24 (Deep medium fish); large-fish-guild [Large fish guild] <- source groups: 25 (Shallow large fish), 26 (Deep large fish); commercial-prawns [Commercial prawns] <- source groups: 30 (Commercial prawns); squid [Squid] <- source groups: 31 (Squid); benthic-invertebrates [Benthic invertebrates] <- source groups: 27 (Sessile epibenthos), 28 (Megabenthos), 29 (Macrofauna); zooplankton [Zooplankton] <- source groups: 32 (Large zooplankton), 33 (Small zooplankton); phytoplankton [Pelagic phytoplankton] <- source groups: 34 (Pelagic phytoplankton); benthic-producers [Benthic primary producers] <- source groups: 35 (Benthic phytoplankton), 36 (Microphytobenthos); detritus [Detritus] <- source groups: 37 (Detritus).\n\nAggregation follows source guild names, depth/size splits and the research plan: 37 source trophic groups -> 25 nodes. Depth-only pairs of the same guild are merged (nemipterids 7+8, lizardfish 14+15, mullids 16+17, and the source's <30 / 30–50 / >50 cm small, medium and large fish size guilds 21+22, 23+24, 25+26). Juvenile and adult carangid stanzas 11+12 are pooled into a life-stage-group (Table 4.4.1 and stanza metadata show the same core species list across 11 and 12). Sharks and rays (1+2) are pooled as elasmobranchs, large and small zooplankton (32+33) as zooplankton, benthic guilds (27, 28, 29) into one benthic invertebrate guild, and benthic phytoplankton (35) with microphytobenthos (36) as benthic producers. Red emperor, lethrinids, lutjanids, serranids, frypan bream, triggerfish, sweetlips, ponyfish, small tunas, small pelagics, commercial prawns and squid remain at their individual source-group resolution. Species lists quoted from Table 4.4.1 are the report's 'Representative species' (source terminology), not necessarily exhaustive census lists; Table 4.4.1 prints 'Lutjanus vittus' and 'Epinephalus multinotatus' spellings which are noted rather than silently altered.\n\nEdges: 182 total (182 weighted diet-share edges = 100.0%, 0 qualitative edges = 0.0%; weights rounded to 6 decimals, none dropped to zero). Weights are taken ONLY from TR9 report Table 4.5.1 (final dietary matrix after Ecopath balancing, proportions by weight; rows = prey 1–37, columns = predators 1–33). Numeric tokens were matched by exact right-edge x1 coordinate (within-column x1 spread 0.00–0.08 pt), rows 1–37 per page across PDF pages 22–25; non-consumer producers (34–36) and detritus (37) have no predator columns, matching Table 7.2.1 (only 1–33 have Q/B). For pooled prey groups, printed Table 4.5.1 weights are summed; for pooled predator groups, component diets are averaged weighted by Q = B x (Q/B) from Table 7.2.1 (biomass t km⁻² x Q/B y⁻¹). No renormalization to 1 is applied: in printed Table 4.5.1, 32 of 33 predator columns sum to 0.983–1.001 (all within ±0.001 except column 14 Shallow lizardfish at 0.983 — exact shortfall 0.017). Table 4.5.1's caption mentions an Import row and column totals, but NO Import or Total row is printed below row 37 on PDF pages 23 or 25. Cross-check with EcoBase #405 XML (open official EcoBase web service soap-client.php?no_model=405, url field pointing to this exact TR9 PDF): XML is a slightly different rebalanced deposit ('same as 51 with some changes to time series...'), NOT identical to report Table 4.5.1 — 313 of 331 shared non-zero cells agree within 0.002 after 3-dp print rounding, but 18 cells differ by >=0.002 and 5 presence-only differences occur (pdf_only (10,25),(14,26); xml_only (9,25),(15,26),(22,26)), and XML diet columns sum to 1.000 (incl. col 14) vs PDF col 14 sum 0.983. To respect the verified spec's primary report location, we used the published TR9 PDF Table 4.5.1 weights verbatim (never mixing XML weights) and disclose col 14's printed 0.983 sum and resulting TL recursion gap (computed 4.16 vs printed 4.23; all other columns' recursion differs from printed Table 7.2.1 TLs by <=0.02). Omitted self-loops include source cannibalism (e.g. small pelagics self 0.04, ponyfish/prawn etc. exact per-node omitted weights below).\n\nWithin-node self-loop flows omitted per house convention (summed/weighted source diet fraction omitted per node id): {\"benthic-invertebrates\": 0.1002, \"carangids\": 0.0062, \"commercial-prawns\": 0.017, \"large-fish-guild\": 0.002, \"lizardfish\": 0.027, \"medium-fish-guild\": 0.0001, \"nemipterids\": 0.0205, \"shallow-serranids\": 0.007, \"small-fish-guild\": 0.0097, \"small-pelagic-fish\": 0.04, \"squid\": 0.01, \"zooplankton\": 0.1}.\n\nTrophic levels:  Layout hints and rendered layout: node.layout records curated seed coordinates in normalized 0-100 space (layout.x seeds the initial within-band node order before the app runs its 24 deterministic barycenter sweeps; layout.y records band hints 5/27/50/73/95). Final on-screen positions are computed deterministically by the app's computeLayout: five trophic bands quantized from trophicLevel (band 1 Producers & detritus: 1 <= TL < 1.8; band 2 Primary consumers: 1.8 <= TL < 2.6; band 3 Mid-level consumers: 2.6 <= TL < 3.4; band 4 Upper-level consumers: 3.4 <= TL < 4.2; band 5 Apex predators: TL >= 4.2), with evenly spaced x positions within each band on one shared band-center y. Trophic-level inversions in drawn edges (27, source/pooling-inherent, kept for trophic honesty): Large fish guild (TL 3.89) -> Sharks & rays (TL 3.26); Shallow lethrinids (TL 4.03) -> Sharks & rays (TL 3.26); Small tunas & billfishes (TL 3.92) -> Sharks & rays (TL 3.26); Squid (TL 3.42) -> Sharks & rays (TL 3.26); Lizardfishes (TL 4.22) -> Small tunas & billfishes (TL 3.92); Lizardfishes (TL 4.22) -> Shallow lutjanids (TL 3.96); Shallow serranids (TL 4.23) -> Shallow lutjanids (TL 3.96); Carangids (jacks & trevallies) (TL 3.89) -> Nemipterids (threadfin breams) (TL 3.42); Mullids (goatfishes) (TL 3.58) -> Nemipterids (threadfin breams) (TL 3.42); Frypan bream (TL 4.34) -> Shallow serranids (TL 4.23); Shallow lethrinids (TL 4.03) -> Carangids (jacks & trevallies) (TL 3.89); Small fish guild (TL 3.14) -> Small pelagic fishes (TL 2.9); Small fish guild (TL 3.14) -> Triggerfish (TL 3.13); Small fish guild (TL 3.14) -> Ponyfishes (TL 2.51); Carangids (jacks & trevallies) (TL 3.89) -> Small fish guild (TL 3.14); Mullids (goatfishes) (TL 3.58) -> Small fish guild (TL 3.14); Nemipterids (threadfin breams) (TL 3.42) -> Small fish guild (TL 3.14); Squid (TL 3.42) -> Small fish guild (TL 3.14); Carangids (jacks & trevallies) (TL 3.89) -> Medium fish guild (TL 3.51); Lizardfishes (TL 4.22) -> Medium fish guild (TL 3.51); Mullids (goatfishes) (TL 3.58) -> Medium fish guild (TL 3.51); Frypan bream (TL 4.34) -> Large fish guild (TL 3.89); Lizardfishes (TL 4.22) -> Large fish guild (TL 3.89); Shallow lethrinids (TL 4.03) -> Large fish guild (TL 3.89); Shallow lutjanids (TL 3.96) -> Large fish guild (TL 3.89); Small fish guild (TL 3.14) -> Commercial prawns (TL 2.61); Small fish guild (TL 3.14) -> Benthic invertebrates (TL 2.18).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Coastal sharks (Table 4.4.1 lists Sphyrna mokarran, Galeocerdo cuvieri, Carcharhinus plumbeus, C. sorrah and other carcharhinid/greyhound sharks) and rays/skates (Dasyatidae, Rhynchobatidae such as Dasyatis thetidis and Rhynchobatus djiddensis). Aggregation statement: Pools source groups 1 (Coastal sharks) and 2 (Rays) as an elasmobranch predator guild (both fish-eating and benthic-invertebrate-eating elasmobranchs) to fit 37 groups into 25 nodes; species lists are the source's Table 4.4.1 representative species. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (79.2%), Commercial prawns (16.2%), Small fish guild (1.5%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.1202 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 0.1202
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "small-tunas",
+      "displayName": "Small tunas & billfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Small tunas and mackerel tuna guild (Table 4.4.1 lists Thunnus obesus, Scomberomorus commerson, Euthynnus affinis, Katsuwonus pelamis, Thunnus albacares and S. queenslandicus — Table 4.4.1/7.2.1 label 'Small tunas'). Aggregation statement: Matches source group 3 (Small tunas) one-to-one as a functional group; Table 4.4.1 lists six representative tuna/mackerel species. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Small pelagic fishes (94.0%), Commercial prawns (1.9%), Squid (1.6%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Sharks & rays). Reported biomass (metrics.biomass) = 0.097 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.92), kept verbatim.",
+      "metrics": {
+        "biomass": 0.097
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "shallow-lethrinids",
+      "displayName": "Shallow lethrinids",
+      "kind": "functional-group",
+      "trophicLevel": 4.03,
+      "functionalRole": "top-consumer",
+      "description": "Shallow emperors/bream of the family Lethrinidae on the tropical shelf (Table 4.4.1 lists Lethrinus sp. and Lethrinus nebulosus). Aggregation statement: Matches source group 4 (Shallow Lethrinids / Shallow lethrinids) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Squid (40.0%), Benthic invertebrates (23.9%), Small fish guild (21.2%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 5 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 0.139 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (4.03), kept verbatim.",
+      "metrics": {
+        "biomass": 0.139
+      },
+      "layout": {
+        "x": 16.4,
+        "y": 73
+      }
+    },
+    {
+      "id": "red-emperor",
+      "displayName": "Red emperor",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Red emperor (Lutjanus sebae), a high-value shallow reef lutjanid singled out by the source model (Table 4.4.1 lists only Lutjanus sebae for group 5; the source notes its biomass was the benchmark for survey catchability scaling). Aggregation statement: Matches source group 5 (Red emperor) one-to-one; kept as functional-group matching the model's 'trophic group' terminology while noting Table 4.4.1 gives the single species Lutjanus sebae. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Ponyfishes (69.0%), Benthic invertebrates (25.8%), Small fish guild (4.9%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Large fish guild, Shallow serranids). Reported biomass (metrics.biomass) = 0.119 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.45), kept verbatim.",
+      "metrics": {
+        "biomass": 0.119
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 73
+      }
+    },
+    {
+      "id": "shallow-lutjanids",
+      "displayName": "Shallow lutjanids",
+      "kind": "functional-group",
+      "trophicLevel": 3.96,
+      "functionalRole": "top-consumer",
+      "description": "Shallow tropical snappers of Lutjanidae (Table 4.4.1 lists Lutjanus malabaricus, L. vittus [spelling as printed], L. erythropterus and Pristipomoides multidens / P. typus). Aggregation statement: Matches source group 6 (Shallow lutjanids) one-to-one as a multi-species functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Small fish guild (20.9%), Benthic invertebrates (18.6%), Nemipterids (threadfin breams) (12.4%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 3 drawn consumer node(s) (for example Large fish guild, Lizardfishes, Shallow serranids). Reported biomass (metrics.biomass) = 0.265 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.96), kept verbatim.",
+      "metrics": {
+        "biomass": 0.265
+      },
+      "layout": {
+        "x": 33.2,
+        "y": 73
+      }
+    },
+    {
+      "id": "nemipterids",
+      "displayName": "Nemipterids (threadfin breams)",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Threadfin breams (Nemipteridae) across shallow and deeper shelf strata — Table 4.4.1 lists Nemipterus furcosus, N. celebicus and Scolopsis monogramma (shallow group 7) and N. bathybius and N. virgatus (deep group 8). Aggregation statement: Pools source groups 7 (Shallow nemipterids) and 8 (Deep nemipterids) — the same family/guild split by depth preference — into one nemipterid functional group, combining diets by Q = B x (Q/B) consumption weighting. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (64.4%), Small fish guild (8.3%), Commercial prawns (7.5%) (summed drawn in-web weights = 0.979; omitted within-node self-loop/cannibalism share = 0.0205). It is consumed by 9 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 3.407 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 3.407
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 73
+      }
+    },
+    {
+      "id": "shallow-serranids",
+      "displayName": "Shallow serranids",
+      "kind": "functional-group",
+      "trophicLevel": 4.23,
+      "functionalRole": "top-consumer",
+      "description": "Shallow groupers/rockcods (Serranidae); Table 4.4.1 lists Epinephelus multinotatus (printed 'Epinephalus multinotatus') as representative species for this group. Aggregation statement: Matches source group 9 (Shallow serranids) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (23.0%), Small fish guild (17.1%), Nemipterids (threadfin breams) (9.6%) (summed drawn in-web weights = 0.994; omitted within-node self-loop/cannibalism share = 0.0070). It is consumed by 1 drawn consumer node(s) (for example Shallow lutjanids). Reported biomass (metrics.biomass) = 0.029 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (4.23), kept verbatim.",
+      "metrics": {
+        "biomass": 0.029
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "frypan-bream",
+      "displayName": "Frypan bream",
+      "kind": "functional-group",
+      "trophicLevel": 4.34,
+      "functionalRole": "top-consumer",
+      "description": "Frypan bream (Argyrops spinifer, Sparidae), listed as the representative species of group 10 in Table 4.4.1. Aggregation statement: Matches source group 10 (Frypan bream) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Nemipterids (threadfin breams) (88.8%), Benthic invertebrates (4.9%), Small fish guild (2.4%) (summed drawn in-web weights = 0.999; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Large fish guild, Shallow serranids). Reported biomass (metrics.biomass) = 0.049 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (4.34), kept verbatim.",
+      "metrics": {
+        "biomass": 0.049
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "carangids",
+      "displayName": "Carangids (jacks & trevallies)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "top-consumer",
+      "description": "Carangid fishes (Carangidae — trevallies/jacks) represented in the source by juvenile and adult stanzas: Table 4.4.1 lists Carangoides caeruleopinnatus, C. chrysophrys, C. gymnostethus, Seriolina nigrofasciata and C. malabaricus for both, plus C. equula in group 12 (EcoBase stanza metadata also name this stanza pair 'carangids'). Aggregation statement: life-stage-group pooling the source's juvenile carangid compartment (#11; Table 4.4.1 'Shallow carangidae (juvenile)', Table 7.2.1 'Juvenile carangids') and adult carangid compartment (#12; 'Deep carangidae (adult)' / 'Adult carangids') into one carangid life-stage pool; component diets averaged weighted by consumption Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Small pelagic fishes (41.0%), Small fish guild (17.0%), Zooplankton (8.8%) (summed drawn in-web weights = 0.993; omitted within-node self-loop/cannibalism share = 0.0062). It is consumed by 9 drawn consumer node(s) (for example Large fish guild, Lizardfishes, Medium fish guild). Reported biomass (metrics.biomass) = 1.689 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 1.689
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "small-pelagic-fish",
+      "displayName": "Small pelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling pelagic fishes (Table 4.4.1 lists Sardinella albella, Herklotsichthys koningsbergeri, Decapterus russelli and Auxis thazard — sardines, scads and mackerel tuna forage). Aggregation statement: Matches source group 13 (Small pelagic fishes / Small pelagic fish) one-to-one as a multi-species forage functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Zooplankton (58.9%), Benthic invertebrates (13.6%), Detritus (11.1%) (summed drawn in-web weights = 0.961; omitted within-node self-loop/cannibalism share = 0.0400). It is consumed by 12 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 11.341 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (2.9), kept verbatim.",
+      "metrics": {
+        "biomass": 11.341
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "lizardfish",
+      "displayName": "Lizardfishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "top-consumer",
+      "description": "Lizardfishes of the genus Saurida (Synodontidae) on shallow and deeper shelf bottoms (Table 4.4.1: Saurida undosquamis for shallow group 14, S. filamentosa for deep group 15). Aggregation statement: Pools source groups 14 (Shallow lizardfish) and 15 (Deep lizardfish) — two congeneric species split by depth in the source — into one lizardfish functional group to fit the node ceiling. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Small pelagic fishes (27.0%), Small fish guild (18.9%), Nemipterids (threadfin breams) (13.7%) (summed drawn in-web weights = 0.960; omitted within-node self-loop/cannibalism share = 0.0270). It is consumed by 6 drawn consumer node(s) (for example Frypan bream, Large fish guild, Medium fish guild). Reported biomass (metrics.biomass) = 0.471 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 0.471
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "mullids",
+      "displayName": "Mullids (goatfishes)",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "Goatfishes (Mullidae) on shallow and deeper shelf bottoms (Table 4.4.1 lists Parupeneus heptacanthus for group 16 and Upeneus moluccensis for group 17). Aggregation statement: Pools source groups 16 (Shallow mullids/mullidae) and 17 (Deep mullids/mullidae) into one goatfish functional group across depth strata, combining diets weighted by Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Commercial prawns (82.4%), Benthic invertebrates (12.2%), Small fish guild (4.6%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 10 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 5.14 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 5.14
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 73
+      }
+    },
+    {
+      "id": "triggerfish",
+      "displayName": "Triggerfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Triggerfish (Balistidae; Table 4.4.1 lists Abalistes stellaris as representative species). Aggregation statement: Matches source group 18 (Shallow Triggerfish / Trigger fish) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (82.4%), Zooplankton (7.9%), Benthic primary producers (6.2%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 6 drawn consumer node(s) (for example Carangids (jacks & trevallies), Large fish guild, Shallow lutjanids). Reported biomass (metrics.biomass) = 0.175 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.13), kept verbatim.",
+      "metrics": {
+        "biomass": 0.175
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "sweetlips",
+      "displayName": "Sweetlips",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sweetlips (Haemulidae; Table 4.4.1 lists Diagramma labiosum as representative species). Aggregation statement: Matches source group 19 (Shallow Sweetlip / Sweetlips) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (46.6%), Ponyfishes (30.3%), Small fish guild (19.2%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Large fish guild, Shallow serranids). Reported biomass (metrics.biomass) = 0.111 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.54), kept verbatim.",
+      "metrics": {
+        "biomass": 0.111
+      },
+      "layout": {
+        "x": 66.8,
+        "y": 73
+      }
+    },
+    {
+      "id": "ponyfish",
+      "displayName": "Ponyfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.51,
+      "functionalRole": "primary-consumer",
+      "description": "Ponyfish (Leiognathidae; Table 4.4.1 lists Leiognathus bindus for group 20 — a small planktivorous/zoobenthivorous fish with low trophic level 2.51 in Table 7.2.1). Aggregation statement: Matches source group 20 (Deep Ponyfish / Pony fish) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (51.8%), Benthic invertebrates (40.4%), Pelagic phytoplankton (5.7%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 12 drawn consumer node(s) (for example Carangids (jacks & trevallies), Large fish guild, Lizardfishes). Reported biomass (metrics.biomass) = 0.92 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (2.51), kept verbatim.",
+      "metrics": {
+        "biomass": 0.92
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "small-fish-guild",
+      "displayName": "Small fish guild",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Size-structured small fish guilds (<30 cm adult size class per Table 4.4.1 'small fish (<30 cm)') from shallow and deeper shelf zones — multi-species catch-all size guilds in the source. Aggregation statement: Pools source groups 21 (Shallow small fish) and 22 (Deep small fish) — the source's own <30 cm size guild divided only by depth — into one small-fish size-guild node. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (49.5%), Zooplankton (37.8%), Benthic primary producers (5.9%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0097). It is consumed by 19 drawn consumer node(s) (for example Benthic invertebrates, Carangids (jacks & trevallies), Commercial prawns). Reported biomass (metrics.biomass) = 8.475 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 8.475
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "medium-fish-guild",
+      "displayName": "Medium fish guild",
+      "kind": "functional-group",
+      "trophicLevel": 3.51,
+      "functionalRole": "intermediate-consumer",
+      "description": "Size-structured medium fish guilds (30–50 cm adult size class per Table 4.4.1 'medium fish (30-50 cm)') from shallow and deeper shelf zones. Aggregation statement: Pools source groups 23 (Shallow medium fish) and 24 (Deep medium fish) — the source's own 30–50 cm size guild split by depth — into one medium-fish guild node. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (43.1%), Commercial prawns (18.4%), Zooplankton (13.7%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0001). It is consumed by 8 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 0.416 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 0.416
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 73
+      }
+    },
+    {
+      "id": "large-fish-guild",
+      "displayName": "Large fish guild",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "top-consumer",
+      "description": "Size-structured large fish guilds (>50 cm adult size class per Table 4.4.1 'large fish (>50 cm)') from shallow and deeper shelf zones. Aggregation statement: Pools source groups 25 (Shallow large fish) and 26 (Deep large fish) — the source's own >50 cm size guild split by depth — into one large-fish guild node. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic invertebrates (38.0%), Small fish guild (15.7%), Small pelagic fishes (14.5%) (summed drawn in-web weights = 0.999; omitted within-node self-loop/cannibalism share = 0.0020). It is consumed by 2 drawn consumer node(s) (for example Shallow lutjanids, Sharks & rays). Reported biomass (metrics.biomass) = 0.245 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 0.245
+      },
+      "layout": {
+        "x": 83.6,
+        "y": 73
+      }
+    },
+    {
+      "id": "commercial-prawns",
+      "displayName": "Commercial prawns",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "primary-consumer",
+      "description": "Commercial penaeid/prawn trawl targets (Table 4.4.1 'Prawns commercial'; research notes a history of foreign trawling phased out in the late 1980s followed by domestic prawn trawling) — a mid-low trophic benthic feeder targeted by trawlers. Aggregation statement: Matches source group 30 (Commercial prawns) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (34.3%), Benthic invertebrates (27.2%), Zooplankton (23.2%) (summed drawn in-web weights = 0.983; omitted within-node self-loop/cannibalism share = 0.0170). It is consumed by 14 drawn consumer node(s) (for example Carangids (jacks & trevallies), Large fish guild, Lizardfishes). Reported biomass (metrics.biomass) = 7.61 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (2.61), kept verbatim.",
+      "metrics": {
+        "biomass": 7.61
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squids and cephalopods — Table 4.4.1 labels group 31 'Cephalopods' with representative group 'squids' (Table 7.2.1 calls it Squid); important predator on small fish and crustaceans and prey for larger fish. Aggregation statement: Matches source group 31 (Cephalopods in Table 4.4.1, Squid in Table 4.5.1/7.2.1) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Zooplankton (50.0%), Small pelagic fishes (36.0%), Benthic invertebrates (13.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0100). It is consumed by 13 drawn consumer node(s) (for example Carangids (jacks & trevallies), Frypan bream, Large fish guild). Reported biomass (metrics.biomass) = 1.603 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 balanced trophic level (3.42), kept verbatim.",
+      "metrics": {
+        "biomass": 1.603
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "benthic-invertebrates",
+      "displayName": "Benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom-dwelling invertebrates combining sessile epibenthos (group 27, suspension/epibenthic filterers), megabenthos (group 28, which Table 4.4.1 describes as 'bivalves') and macrofauna (group 29, 'small infauna'). Aggregation statement: Pools the source's three benthic invertebrate guilds 27 (Sessile epibenthos), 28 (Megabenthos; bivalves per Table 4.4.1) and 29 (Macrofauna; small infauna) into one benthic invertebrate node per the research aggregation plan ('merge zooplankton and benthic guilds'); diets combined weighted by Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic primary producers (40.6%), Detritus (23.4%), Pelagic phytoplankton (20.4%) (summed drawn in-web weights = 0.900; omitted within-node self-loop/cannibalism share = 0.1002). It is consumed by 19 drawn consumer node(s) (for example Carangids (jacks & trevallies), Commercial prawns, Frypan bream). Reported biomass (metrics.biomass) = 184.712 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 184.712
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton grazers and predators — Table 4.4.1 describes group 32 as 'Zooplankton >20 mm, carnivorous jellies, ichthyoplankton' and group 33 as 'zooplankton <20 mm including pelagic copepods' (note group 32 includes larger carnivorous gelatinous and larval fish items, not just copepods). Aggregation statement: Pools source groups 32 (Large zooplankton) and 33 (Small zooplankton) into one zooplankton functional group per the research aggregation plan; Table 4.4.1 size descriptions (>20 mm and <20 mm as printed in source) and composition are stated verbatim here for transparency. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Pelagic phytoplankton (67.3%), Detritus (14.0%), Benthic primary producers (8.7%) (summed drawn in-web weights = 0.900; omitted within-node self-loop/cannibalism share = 0.1000). It is consumed by 10 drawn consumer node(s) (for example Benthic invertebrates, Carangids (jacks & trevallies), Commercial prawns). Reported biomass (metrics.biomass) = 39.176 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 7.2.1 trophic levels, rounded to 2 decimals (for unmerged prey/consumer balance, see licenseNote).",
+      "metrics": {
+        "biomass": 39.176
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Pelagic phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pelagic phytoplankton — primary producers of the open shelf water column (Table 4.4.1 group 34; Table 7.2.1 B = 35 t km⁻², P/B = 240 y⁻¹, TL 1.00). Aggregation statement: Matches source group 34 (Pelagic phytoplankton) one-to-one as a functional group; kept separate from benthic producers because the source models water-column vs bottom primary production separately. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 4 drawn consumer node(s) (for example Benthic invertebrates, Ponyfishes, Small pelagic fishes). Reported biomass (metrics.biomass) = 35 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 trophic level (1.00 for producers and detritus).",
+      "metrics": {
+        "biomass": 35.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "benthic-producers",
+      "displayName": "Benthic primary producers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Bottom-dwelling primary producers — group 35 (Benthic phytoplankton in Table 7.2.1, 'Benthic producers' row label in Table 4.5.1) and group 36 (Microphytobenthos), both benthic microalgal producers at TL 1.00 (Table 7.2.1). Aggregation statement: Pools source groups 35 (Benthic phytoplankton / Benthic producers) and 36 (Microphytobenthos) — two benthic microalgal primary producer compartments — into one benthic producer node; biomass metric sums their reported B (40 + 24 = 64 t km⁻²). Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 7 drawn consumer node(s) (for example Benthic invertebrates, Commercial prawns, Medium fish guild). Reported biomass (metrics.biomass) = 64 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — summed across pooled source groups). Trophic level: published Table 7.2.1 trophic level (1.00 for producers and detritus).",
+      "metrics": {
+        "biomass": 64.0
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic detritus on the shelf floor — recycled organic matter consumed by benthic feeders and prawns (Table 4.5.1; Table 7.2.1 B = 100 t km⁻², TL 1.00). Aggregation statement: Matches source group 37 (Detritus) one-to-one as a non-living detritus functional group. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 6 drawn consumer node(s) (for example Benthic invertebrates, Commercial prawns, Ponyfishes). Reported biomass (metrics.biomass) = 100 t km⁻² (wet weight biomass) (Bulman (2006) NWSJEMS TR No. 9 Table 7.2.1, B column — source group value). Trophic level: published Table 7.2.1 trophic level (1.00 for producers and detritus).",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "sharks-rays",
+      "weight": 0.791942
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "sharks-rays",
+      "weight": 0.162447
+    },
+    {
+      "prey": "large-fish-guild",
+      "predator": "sharks-rays",
+      "weight": 0.000341
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "sharks-rays",
+      "weight": 0.004611
+    },
+    {
+      "prey": "shallow-lethrinids",
+      "predator": "sharks-rays",
+      "weight": 0.005801
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "sharks-rays",
+      "weight": 0.014882
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "sharks-rays",
+      "weight": 0.012588
+    },
+    {
+      "prey": "small-tunas",
+      "predator": "sharks-rays",
+      "weight": 0.003412
+    },
+    {
+      "prey": "squid",
+      "predator": "sharks-rays",
+      "weight": 0.003635
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "sharks-rays",
+      "weight": 0.000341
+    },
+    {
+      "prey": "carangids",
+      "predator": "small-tunas",
+      "weight": 0.005
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "small-tunas",
+      "weight": 0.019
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "small-tunas",
+      "weight": 0.005
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "small-tunas",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "small-tunas",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "small-tunas",
+      "weight": 0.94
+    },
+    {
+      "prey": "squid",
+      "predator": "small-tunas",
+      "weight": 0.016
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "small-tunas",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "shallow-lethrinids",
+      "weight": 0.239
+    },
+    {
+      "prey": "carangids",
+      "predator": "shallow-lethrinids",
+      "weight": 0.016
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "shallow-lethrinids",
+      "weight": 0.019
+    },
+    {
+      "prey": "mullids",
+      "predator": "shallow-lethrinids",
+      "weight": 0.014
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "shallow-lethrinids",
+      "weight": 0.077
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "shallow-lethrinids",
+      "weight": 0.019
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "shallow-lethrinids",
+      "weight": 0.212
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "shallow-lethrinids",
+      "weight": 0.004
+    },
+    {
+      "prey": "squid",
+      "predator": "shallow-lethrinids",
+      "weight": 0.4
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "red-emperor",
+      "weight": 0.258
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "red-emperor",
+      "weight": 0.003
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "red-emperor",
+      "weight": 0.69
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "red-emperor",
+      "weight": 0.049
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "shallow-lutjanids",
+      "weight": 0.186
+    },
+    {
+      "prey": "carangids",
+      "predator": "shallow-lutjanids",
+      "weight": 0.014
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "shallow-lutjanids",
+      "weight": 0.045
+    },
+    {
+      "prey": "large-fish-guild",
+      "predator": "shallow-lutjanids",
+      "weight": 0.001
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "shallow-lutjanids",
+      "weight": 0.003
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "shallow-lutjanids",
+      "weight": 0.011
+    },
+    {
+      "prey": "mullids",
+      "predator": "shallow-lutjanids",
+      "weight": 0.124
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "shallow-lutjanids",
+      "weight": 0.124
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "shallow-lutjanids",
+      "weight": 0.118
+    },
+    {
+      "prey": "shallow-serranids",
+      "predator": "shallow-lutjanids",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "shallow-lutjanids",
+      "weight": 0.209
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "shallow-lutjanids",
+      "weight": 0.107
+    },
+    {
+      "prey": "squid",
+      "predator": "shallow-lutjanids",
+      "weight": 0.026
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "shallow-lutjanids",
+      "weight": 0.027
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "nemipterids",
+      "weight": 0.643704
+    },
+    {
+      "prey": "carangids",
+      "predator": "nemipterids",
+      "weight": 0.001611
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "nemipterids",
+      "weight": 0.074852
+    },
+    {
+      "prey": "mullids",
+      "predator": "nemipterids",
+      "weight": 0.042732
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "nemipterids",
+      "weight": 0.009
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "nemipterids",
+      "weight": 0.083175
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "nemipterids",
+      "weight": 0.023704
+    },
+    {
+      "prey": "squid",
+      "predator": "nemipterids",
+      "weight": 0.026342
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nemipterids",
+      "weight": 0.074121
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "shallow-serranids",
+      "weight": 0.23
+    },
+    {
+      "prey": "carangids",
+      "predator": "shallow-serranids",
+      "weight": 0.047
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "shallow-serranids",
+      "weight": 0.02
+    },
+    {
+      "prey": "frypan-bream",
+      "predator": "shallow-serranids",
+      "weight": 0.011
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "shallow-serranids",
+      "weight": 0.082
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "shallow-serranids",
+      "weight": 0.086
+    },
+    {
+      "prey": "mullids",
+      "predator": "shallow-serranids",
+      "weight": 0.041
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "shallow-serranids",
+      "weight": 0.096
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "shallow-serranids",
+      "weight": 0.008
+    },
+    {
+      "prey": "red-emperor",
+      "predator": "shallow-serranids",
+      "weight": 0.027
+    },
+    {
+      "prey": "shallow-lethrinids",
+      "predator": "shallow-serranids",
+      "weight": 0.064
+    },
+    {
+      "prey": "shallow-lutjanids",
+      "predator": "shallow-serranids",
+      "weight": 0.045
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "shallow-serranids",
+      "weight": 0.171
+    },
+    {
+      "prey": "sweetlips",
+      "predator": "shallow-serranids",
+      "weight": 0.026
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "shallow-serranids",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "frypan-bream",
+      "weight": 0.049
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "frypan-bream",
+      "weight": 0.004
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "frypan-bream",
+      "weight": 0.002
+    },
+    {
+      "prey": "mullids",
+      "predator": "frypan-bream",
+      "weight": 0.011
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "frypan-bream",
+      "weight": 0.888
+    },
+    {
+      "prey": "shallow-lethrinids",
+      "predator": "frypan-bream",
+      "weight": 0.002
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "frypan-bream",
+      "weight": 0.024
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "frypan-bream",
+      "weight": 0.01
+    },
+    {
+      "prey": "squid",
+      "predator": "frypan-bream",
+      "weight": 0.009
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "carangids",
+      "weight": 0.069633
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "carangids",
+      "weight": 0.020271
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "carangids",
+      "weight": 0.013509
+    },
+    {
+      "prey": "mullids",
+      "predator": "carangids",
+      "weight": 0.050362
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "carangids",
+      "weight": 0.057635
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "carangids",
+      "weight": 0.073369
+    },
+    {
+      "prey": "shallow-lethrinids",
+      "predator": "carangids",
+      "weight": 0.004127
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "carangids",
+      "weight": 0.169741
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "carangids",
+      "weight": 0.409631
+    },
+    {
+      "prey": "squid",
+      "predator": "carangids",
+      "weight": 0.032304
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "carangids",
+      "weight": 0.004539
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "carangids",
+      "weight": 0.088101
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "small-pelagic-fish",
+      "weight": 0.136
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "small-pelagic-fish",
+      "weight": 0.092
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-pelagic-fish",
+      "weight": 0.111
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.029
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "small-pelagic-fish",
+      "weight": 0.004
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.589
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "lizardfish",
+      "weight": 0.035035
+    },
+    {
+      "prey": "carangids",
+      "predator": "lizardfish",
+      "weight": 0.050251
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "lizardfish",
+      "weight": 0.003743
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "lizardfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "mullids",
+      "predator": "lizardfish",
+      "weight": 0.106982
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "lizardfish",
+      "weight": 0.136754
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "lizardfish",
+      "weight": 0.050766
+    },
+    {
+      "prey": "shallow-lutjanids",
+      "predator": "lizardfish",
+      "weight": 0.019257
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "lizardfish",
+      "weight": 0.188994
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "lizardfish",
+      "weight": 0.269814
+    },
+    {
+      "prey": "squid",
+      "predator": "lizardfish",
+      "weight": 0.058385
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "mullids",
+      "weight": 0.121967
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "mullids",
+      "weight": 0.823989
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "mullids",
+      "weight": 0.045604
+    },
+    {
+      "prey": "squid",
+      "predator": "mullids",
+      "weight": 0.00844
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "triggerfish",
+      "weight": 0.824
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "triggerfish",
+      "weight": 0.062
+    },
+    {
+      "prey": "detritus",
+      "predator": "triggerfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "triggerfish",
+      "weight": 0.025
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "triggerfish",
+      "weight": 0.079
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "sweetlips",
+      "weight": 0.466
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "sweetlips",
+      "weight": 0.02
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "sweetlips",
+      "weight": 0.01
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "sweetlips",
+      "weight": 0.303
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "sweetlips",
+      "weight": 0.192
+    },
+    {
+      "prey": "squid",
+      "predator": "sweetlips",
+      "weight": 0.009
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "ponyfish",
+      "weight": 0.404
+    },
+    {
+      "prey": "detritus",
+      "predator": "ponyfish",
+      "weight": 0.518
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ponyfish",
+      "weight": 0.057
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "ponyfish",
+      "weight": 0.015
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ponyfish",
+      "weight": 0.006
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "small-fish-guild",
+      "weight": 0.494605
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "small-fish-guild",
+      "weight": 0.059258
+    },
+    {
+      "prey": "carangids",
+      "predator": "small-fish-guild",
+      "weight": 0.000471
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "small-fish-guild",
+      "weight": 0.000673
+    },
+    {
+      "prey": "mullids",
+      "predator": "small-fish-guild",
+      "weight": 0.003919
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "small-fish-guild",
+      "weight": 0.001306
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "small-fish-guild",
+      "weight": 0.00098
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "small-fish-guild",
+      "weight": 0.020875
+    },
+    {
+      "prey": "squid",
+      "predator": "small-fish-guild",
+      "weight": 0.030302
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-fish-guild",
+      "weight": 0.37806
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "medium-fish-guild",
+      "weight": 0.431187
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "medium-fish-guild",
+      "weight": 0.004414
+    },
+    {
+      "prey": "carangids",
+      "predator": "medium-fish-guild",
+      "weight": 0.012179
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "medium-fish-guild",
+      "weight": 0.184313
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "medium-fish-guild",
+      "weight": 0.001289
+    },
+    {
+      "prey": "mullids",
+      "predator": "medium-fish-guild",
+      "weight": 0.0174
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "medium-fish-guild",
+      "weight": 0.089029
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "medium-fish-guild",
+      "weight": 0.002579
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "medium-fish-guild",
+      "weight": 0.106091
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "medium-fish-guild",
+      "weight": 0.001524
+    },
+    {
+      "prey": "squid",
+      "predator": "medium-fish-guild",
+      "weight": 0.013048
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "medium-fish-guild",
+      "weight": 0.13683
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "large-fish-guild",
+      "weight": 0.380232
+    },
+    {
+      "prey": "carangids",
+      "predator": "large-fish-guild",
+      "weight": 0.000995
+    },
+    {
+      "prey": "commercial-prawns",
+      "predator": "large-fish-guild",
+      "weight": 0.020426
+    },
+    {
+      "prey": "frypan-bream",
+      "predator": "large-fish-guild",
+      "weight": 0.006038
+    },
+    {
+      "prey": "lizardfish",
+      "predator": "large-fish-guild",
+      "weight": 0.09516
+    },
+    {
+      "prey": "medium-fish-guild",
+      "predator": "large-fish-guild",
+      "weight": 0.010133
+    },
+    {
+      "prey": "mullids",
+      "predator": "large-fish-guild",
+      "weight": 0.022863
+    },
+    {
+      "prey": "nemipterids",
+      "predator": "large-fish-guild",
+      "weight": 0.022133
+    },
+    {
+      "prey": "ponyfish",
+      "predator": "large-fish-guild",
+      "weight": 0.018899
+    },
+    {
+      "prey": "red-emperor",
+      "predator": "large-fish-guild",
+      "weight": 0.000995
+    },
+    {
+      "prey": "shallow-lethrinids",
+      "predator": "large-fish-guild",
+      "weight": 0.001989
+    },
+    {
+      "prey": "shallow-lutjanids",
+      "predator": "large-fish-guild",
+      "weight": 0.001989
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "large-fish-guild",
+      "weight": 0.156798
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "large-fish-guild",
+      "weight": 0.145223
+    },
+    {
+      "prey": "squid",
+      "predator": "large-fish-guild",
+      "weight": 0.112931
+    },
+    {
+      "prey": "sweetlips",
+      "predator": "large-fish-guild",
+      "weight": 0.001213
+    },
+    {
+      "prey": "triggerfish",
+      "predator": "large-fish-guild",
+      "weight": 0.000995
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "commercial-prawns",
+      "weight": 0.272
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "commercial-prawns",
+      "weight": 0.134
+    },
+    {
+      "prey": "detritus",
+      "predator": "commercial-prawns",
+      "weight": 0.343
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "commercial-prawns",
+      "weight": 0.002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "commercial-prawns",
+      "weight": 0.232
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "squid",
+      "weight": 0.13
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "squid",
+      "weight": 0.36
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "squid",
+      "weight": 0.5
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "benthic-invertebrates",
+      "weight": 0.405859
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrates",
+      "weight": 0.234207
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.203666
+    },
+    {
+      "prey": "small-fish-guild",
+      "predator": "benthic-invertebrates",
+      "weight": 8.3e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.055972
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "zooplankton",
+      "weight": 0.086735
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.139794
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.673471
+    }
+  ]
+}

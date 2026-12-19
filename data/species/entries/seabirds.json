@@ -2,11 +2,8 @@
   "slug": "seabirds",
   "name": "Seabirds",
   "kind": "functional-group",
-  "description": "Seabirds and shorebirds - the web's most connected consumer, eating 10 prey groups: fiddler crabs (30% of diet), shrimps and benthic crustaceans (20%), zooplanktivore fish (15%), mollusks (11.5%), Pacific thread herring (7%), mangrove crabs (5%), Ucides occidentalis (5%), piscivore fish (2.5%), zoobenthivore fish (2%) and detritivore fish (2%). Nothing in the model eats them. Functional group pooling the nine bird species listed in Table 1 - little blue heron (Egretta caerulea), whimbrel (Numenius phaeopus), striated heron (Butorides striatus), yellow-crowned night heron (Nyctanassa violacea), spotted sandpiper (Actitis macularius), willet (Tringa semipalmata), western sandpiper (Calidris mauri), great egret (Ardea alba) and semipalmated plover (Charadrius semipalmatus) - measured together as the model's 'Seabirds' compartment. Reported biomass (metrics.biomass) is in t/km2 wet weight from Table 2.",
-  "sourceWeb": "bahia-malaga",
-  "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Egretta_caerulea"
-  },
+  "description": "Single Hauraki Gulf seabird assemblage of 37 species considered in the model (26 breeding in the gulf and non-breeding visitors), combining species-level biomass, diet and energetics. Aggregation statement: Matches the source model's own single Birds functional group (#1), which already pools 37 seabird species because the model combines species-level parameters into one avian predator compartment (\u00a72.4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Macrozooplankton (32.0%), Jack mackerels (18.0%), Blue mackerel (15.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 2 documented trace prey node(s) drawn as qualitative dashed edges: Other demersal & reef fishes, Squids & octopuses. Reported biomass (metrics.biomass) = 0.00139 gC m\u207b\u00b2 (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column \u2014 source group value). Trophic level: structural matrix-inversion TL 4.20 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals \u2014 Appendix 5 does not print a model TL column.",
+  "sourceWeb": "hauraki-gulf",
   "occurrences": [
     {
       "web": "baffin-bay",
@@ -48,6 +45,15 @@
       "trophicLevel": 4.05
     },
     {
+      "web": "chatham-rise",
+      "webName": "Chatham Rise",
+      "biome": "marine",
+      "node": "birds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.9
+    },
+    {
       "web": "eastern-bering-sea",
       "webName": "Eastern Bering Sea",
       "biome": "marine",
@@ -73,6 +79,15 @@
       "displayName": "Seabirds",
       "kind": "functional-group",
       "trophicLevel": 4.1
+    },
+    {
+      "web": "hauraki-gulf",
+      "webName": "Hauraki Gulf (baseline model)",
+      "biome": "marine",
+      "node": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.2
     },
     {
       "web": "hudson-bay",

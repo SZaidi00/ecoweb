@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "id": "kerguelen-plateau",
+    "name": "Kerguelen Plateau",
+    "location": "Northern Kerguelen Plateau & surrounding sub-Antarctic EEZs (model domain 60–80°E, 45–56°S; Australia/France)",
+    "biome": "marine",
+    "lat": -53.0,
+    "lng": 73.5,
+    "provenance": "empirical",
+    "tagline": "Krill and myctophid pathways around Kerguelen — cephalopod loss collapses the sperm whale node in simulation",
+    "citations": [
+      "Subramaniam, R.C., Melbourne-Thomas, J., Corney, S.P., Alexander, K., Péron, C., Ziegler, P. & Swadling, K.M. (2020). Time-Dynamic Food Web Modeling to Explore Environmental Drivers of Ecosystem Change on the Kerguelen Plateau. Frontiers in Marine Science 7: 641. https://doi.org/10.3389/fmars.2020.00641 (open access, CC BY 4.0). Balanced Ecopath model parameters Table A1 and balanced model diet Table A2 in online Appendix 'Data Sheet 1.pdf' (https://public-pages-files-2025.frontiersin.org/articles/559992/file/Data_Sheet_1.pdf/559992_supplementary-materials_datasheets_1_pdf/1), which states these are 'the balanced parameters of the Ecopath model (from Subramaniam et al. 2020)'.",
+      "Subramaniam, R.C., Pinkerton, M.H., Melbourne-Thomas, J., Corney, S.P., Swadling, K.M., Pruvost, P. et al. (2020). Exploring ecosystem structure and function of the northern Kerguelen Plateau using a mass-balanced food web model. Deep-Sea Research II 174: 104787. https://doi.org/10.1016/j.dsr2.2020.104787 (base Ecopath model; open Supplementary Appendix A / mmc1 PDF https://ars.els-cdn.com/content/image/1-s2.0-S0967064519302437-mmc1.pdf used ONLY for group species definitions and taxonomic descriptions — domain 60–80°E, 45–56°S, area 1,720,348 km²)."
+    ],
+    "sourceUrl": "https://doi.org/10.3389/fmars.2020.00641",
+    "licenseNote": "Source and license: balanced Ecopath parameters and diet matrix are from Table A1 and Table A2 of Data Sheet 1.pdf (online Appendix) of Subramaniam et al. (2020), Frontiers in Marine Science 7:641 — open access under the Creative Commons Attribution License (CC BY); copyright notice in article: 'Copyright © 2020 Subramaniam, Melbourne-Thomas, Corney, Alexander, Péron, Ziegler and Swadling... Creative Commons Attribution License (CC BY)'. Stage-2 verified location followed exactly: verified/australia-oceania.md specifies Tables A1/A2 of Front. Mar. Sci. 7:641; the 17-page article PDF refers appendix tables online, and the publisher's official supplemental-data API (https://www.frontiersin.org/api/v4/articles/559992/supplemental-data) supplies Data Sheet 1.pdf containing Tables A1 and A2 on pages 1–2. Taxonomic group descriptions draw on the open base-model Supplementary Appendix A (Subramaniam et al. 2020, DSR II 174:104787, mmc1.pdf from Elsevier CDN; copyright Elsevier/authors — facts cited with attribution). Cross-checks at Stage 3: Table A2 parsed by exact word x-coordinates (28 prey rows x 24 predator columns, with columns corresponding to consumer groups 1–24 of Table A1; groups 25–28 have no predator columns because phytoplankton, macroalgae, carcass and detritus are non-consumers). Column sums of Table A2 are 1.000 for 20 of 24 consumers and 1.001–1.012 for four (rounding at printed precision); matrix-inversion TLs from Table A2 with producers/carcass/detritus fixed at TL 1 match all 24 published Table A1 trophic levels within max 0.058 (consistent with 1-dp TL printing), confirming orientation (rows = prey, columns = predators) and cell mapping.\n\nCuration & node granularity: 28 source groups mapped exhaustively to 25 nodes (every source group assigned to exactly one node; no species splits; zero inter-group links invented). Node membership: baleen-whales [Baleen whales] <- source groups: 1 (Baleenwhales); killer-whales [Killer whales] <- source groups: 2 (Killerwhales); toothed-whales-dolphins [Toothed whales & dolphins] <- source groups: 3 (Toothedwhalesanddolphins); sperm-whale [Sperm whale] <- source groups: 4 (Spermwhale); antarctic-fur-seal [Antarctic fur seal] <- source groups: 5 (Antarcticfurseal); southern-elephant-seal [Southern elephant seal] <- source groups: 6 (Southernelephantseal); penguins [Penguins] <- source groups: 7 (Penguins); albatrosses [Albatrosses] <- source groups: 8 (Albatrosses); other-seabirds [Other seabirds] <- source groups: 9 (Otherseabirds); cephalopods [Cephalopods] <- source groups: 10 (Cephalopods); patagonian-toothfish [Patagonian toothfish] <- source groups: 11 (JuvenilePatagoniantoothfish), 12 (AdultPatagoniantoothfish); mackerel-icefish [Mackerel icefish] <- source groups: 13 (Mackerelicefish); myctophids [Myctophids] <- source groups: 14 (Myctophids); mesopelagic-fish [Other mesopelagic fishes] <- source groups: 15 (Smallmesopelagicfish), 16 (Largemesopelagicfish); other-demersal-fish [Other demersal fishes] <- source groups: 17 (Otherdemersalfish); deep-sea-demersal-fish [Large deep-sea demersal fishes] <- source groups: 18 (Largedeep-seademersalfish); krill [Krill] <- source groups: 19 (Krill); other-macrozooplankton [Other macrozooplankton] <- source groups: 20 (Othermacrozooplankton); mesozooplankton [Mesozooplankton] <- source groups: 21 (Mesozooplankton); microzooplankton [Microzooplankton] <- source groups: 22 (Microzooplankton); zoobenthos [Zoobenthos] <- source groups: 23 (Zoobenthos); bacteria [Bacteria] <- source groups: 24 (Bacteria); phytoplankton [Phytoplankton] <- source groups: 25 (Phytoplankton); macroalgae [Macroalgae] <- source groups: 26 (Macroalgae); detritus [Detritus & carcasses] <- source groups: 27 (Carcass), 28 (Detritus).\n\nProvenance is 'empirical' because Tables A1/A2 and the DSR II base model describe ONE and the same balanced 28-group Ecopath model (Data Sheet 1 explicitly states it initialises the Ecosim model 'from Subramaniam et al. 2020'), not multiple independent datasets. The 28 source functional groups are mapped to 25 nodes using only three clean merges: juvenile (#11) + adult (#12) Patagonian toothfish stanzas -> life-stage-group (#11+12); Small (#15) + Large (#16) non-myctophid mesopelagic fish -> Other mesopelagic fishes; Carcass (#27) + Detritus (#28) -> Detritus & carcasses (both TL 1 non-living pools). All other 22 groups map 1:1 to their source compartments. DSR II body text intentionally uses common names for fish/mammal groups and cross-references Pruvost et al. (2005) for full species lists — Latin binomials are only stated where printed in the source tables we read (Balaenoptera physalus, Eubalaena australis, and Table 16 albatross binomials); none were guessed.\n\nEdges: 134 total (134 weighted diet-share edges = 100.0%, 0 qualitative edges = 0.0%; weights rounded to 6 decimals, none dropped to zero). Every weight is a positive number printed in Table A2 ('Diet from the balanced Ecopath model') — predators are columns (1–24) and prey are rows (1–28). Unmerged predator/prey pairs carry the exact printed fraction. For merged predator groups (toothfish stanzas 11+12, mesopelagic fish 15+16) component diets are averaged weighted by consumption Q = B x (Q/B) from Table A1; for merged prey groups weights on member prey are summed. No Import column/row is printed in Table A2. Five source diagonal cannibalism self-loops are omitted per house convention: Cephalopods (0.13), Other macrozooplankton (0.072), Mesozooplankton (0.02), Microzooplankton (0.2) and Zoobenthos (0.2); all other consumers' drawn weights sum to ~1.000–1.012 (exact sums stated per node in descriptions). No edge was left weightless.\n\nWithin-node self-loop flows omitted per house convention (summed/weighted source diet fraction omitted per node id): {\"cephalopods\": 0.13, \"mesopelagic-fish\": 0.0152, \"mesozooplankton\": 0.02, \"microzooplankton\": 0.2, \"other-macrozooplankton\": 0.072, \"zoobenthos\": 0.2}.\n\nTrophic levels:  Layout hints and rendered layout: node.layout records curated seed coordinates in normalized 0-100 space (layout.x seeds the initial within-band node order before the app runs its 24 deterministic barycenter sweeps; layout.y records band hints 5/27/50/73/95). Final on-screen positions are computed deterministically by the app's computeLayout: five trophic bands quantized from trophicLevel (band 1 Producers & detritus: 1 <= TL < 1.8; band 2 Primary consumers: 1.8 <= TL < 2.6; band 3 Mid-level consumers: 2.6 <= TL < 3.4; band 4 Upper-level consumers: 3.4 <= TL < 4.2; band 5 Apex predators: TL >= 4.2), with evenly spaced x positions within each band on one shared band-center y. Trophic-level inversions in drawn edges (8, source/pooling-inherent, kept for trophic honesty): Southern elephant seal (TL 5.4) -> Killer whales (TL 5.3); Patagonian toothfish (TL 5.01) -> Antarctic fur seal (TL 4.8); Cephalopods (TL 4.8) -> Penguins (TL 4.5); Cephalopods (TL 4.8) -> Other seabirds (TL 4.2); Patagonian toothfish (TL 5.01) -> Cephalopods (TL 4.8); Cephalopods (TL 4.8) -> Other mesopelagic fishes (TL 3.93); Cephalopods (TL 4.8) -> Large deep-sea demersal fishes (TL 4.3); Mesozooplankton (TL 2.9) -> Other macrozooplankton (TL 2.4).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Baleen whales foraging on the northern Kerguelen Plateau. Base-model Appendix A.1 states the group includes fin whales (Balaenoptera physalus) and southern right whales (Eubalaena australis) — both scientific names printed in its Table 1 — while excluding sei whales (biomass unreliable) and humpback whales (only one tracked individual). Aggregation statement: Matches the model's single Baleen whales functional group (#1), which combines fin and southern right whales (Table A1 / Data Sheet 1; DSR II App. A.1). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (50.0%), Krill (30.0%), Other macrozooplankton (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.027 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (3.8 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.027
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "killer-whales",
+      "displayName": "Killer whales",
+      "kind": "functional-group",
+      "trophicLevel": 5.3,
+      "functionalRole": "top-consumer",
+      "description": "Killer whales — apex predators modelled as a small standing stock preying on seals, birds, squid and fishes (base-model Appendix A.2 and Table 4 diet derivation). Aggregation statement: Matches the model's single Killer whales functional group (#2) at source resolution (Table A1/A2). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Penguins (25.0%), Other mesopelagic fishes (23.0%), Large deep-sea demersal fishes (23.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 9e-06 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (5.3 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 9e-06
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "toothed-whales-dolphins",
+      "displayName": "Toothed whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 5.3,
+      "functionalRole": "top-consumer",
+      "description": "Toothed whales and dolphins foraging on the plateau — Appendix A.3 describes a group of beaked whale and dolphin species with southern bottlenose whales comprising the majority of beaked-whale biomass in the pool. Aggregation statement: Matches the model's single Toothed whales and dolphins functional group (#3), which pools several beaked whale and dolphin species by biomass (Table A1; DSR II App. A.3). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (55.0%), Other mesopelagic fishes (15.0%), Other demersal fishes (10.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.0011 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (5.3 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0011
+      },
+      "layout": {
+        "x": 16.4,
+        "y": 95
+      }
+    },
+    {
+      "id": "sperm-whale",
+      "displayName": "Sperm whale",
+      "kind": "functional-group",
+      "trophicLevel": 5.7,
+      "functionalRole": "top-consumer",
+      "description": "Sperm whales on the Kerguelen Plateau (Appendix A.4 notes only males occur south of 40°S and models this male segment; cephalopod-dominated diet in base-model Table 8). Aggregation statement: Matches the model's single Sperm whale functional group (#4) at source resolution (Table A1; DSR II App. A.4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (75.0%), Patagonian toothfish (10.0%), Other demersal fishes (5.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.0017 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (5.7 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0017
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 95
+      }
+    },
+    {
+      "id": "antarctic-fur-seal",
+      "displayName": "Antarctic fur seal",
+      "kind": "functional-group",
+      "trophicLevel": 4.8,
+      "functionalRole": "top-consumer",
+      "description": "Antarctic fur seals breeding/foraging at Kerguelen and Heard & McDonald Islands — piscivorous predators taking myctophids and other fish (base-model App. A.6). Aggregation statement: Matches the model's Antarctic fur seal functional group (#5) at source resolution; kept separate from elephant seals and from sub-Antarctic fur seals, which the source excluded due to a very small breeding population (App. A.5). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Myctophids (92.0%), Other mesopelagic fishes (2.7%), Cephalopods (2.5%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Killer whales). Reported biomass (metrics.biomass) = 0.00034 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.8 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.00034
+      },
+      "layout": {
+        "x": 33.2,
+        "y": 95
+      }
+    },
+    {
+      "id": "southern-elephant-seal",
+      "displayName": "Southern elephant seal",
+      "kind": "functional-group",
+      "trophicLevel": 5.4,
+      "functionalRole": "top-consumer",
+      "description": "Southern elephant seals — large deep-diving predators taking myctophids, other fish and cephalopods (base-model App. A.7). Aggregation statement: Matches the model's Southern elephant seal functional group (#6) at source resolution (Table A1/A2). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (54.7%), Myctophids (17.9%), Other demersal fishes (9.0%) (summed drawn in-web weights = 1.001; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Killer whales). Reported biomass (metrics.biomass) = 0.011 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (5.4 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.011
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 95
+      }
+    },
+    {
+      "id": "penguins",
+      "displayName": "Penguins",
+      "kind": "functional-group",
+      "trophicLevel": 4.5,
+      "functionalRole": "top-consumer",
+      "description": "Penguins of the Kerguelen Plateau — Appendix A.8 states four species live and breed on the plateau: gentoo, king, macaroni and southern rockhopper penguins, with model diet weighted toward macaroni penguins as the largest biomass contributor. Aggregation statement: Matches the model's single Penguins functional group (#7), which pools four penguin species by biomass (DSR II App. A.8). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Krill (47.0%), Myctophids (24.0%), Cephalopods (8.0%) (summed drawn in-web weights = 1.012; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Killer whales). Reported biomass (metrics.biomass) = 0.017 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.5 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.017
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "albatrosses",
+      "displayName": "Albatrosses",
+      "kind": "functional-group",
+      "trophicLevel": 5.1,
+      "functionalRole": "top-consumer",
+      "description": "Albatrosses foraging over the plateau — Appendix A.9 and base-model Table 16 list six species: black-browed (Thalassarche melanophris), grey-headed (T. chrysostoma), Indian yellow-nosed (T. carteri), light-mantled (Phoebetria palpebrata), sooty (P. fusca) and wandering albatross (Diomedea exulans). Aggregation statement: Matches the model's single Albatrosses functional group (#8), combining six albatross species across the whole plateau because they forage widely (DSR II App. A.9, Table 16). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (48.0%), Other mesopelagic fishes (17.0%), Detritus & carcasses (12.0%) (summed drawn in-web weights = 1.002; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Killer whales). Reported biomass (metrics.biomass) = 3.4e-05 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (5.1 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 3.4e-05
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 95
+      }
+    },
+    {
+      "id": "other-seabirds",
+      "displayName": "Other seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Other seabirds — Appendix A.10 states petrels, prions, fulmars and skuas were placed in this group; parameter tables list species such as southern fulmar, Antarctic prion, common diving-petrel, South Georgia diving-petrel, white-chinned petrel and giant petrel spp. Aggregation statement: Matches the model's single Other seabirds functional group (#9), pooling petrels, prions, fulmars and skuas (DSR II App. A.10, Table 19). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Krill (40.0%), Other macrozooplankton (33.0%), Cephalopods (13.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Killer whales). Reported biomass (metrics.biomass) = 0.00085 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.2 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.00085
+      },
+      "layout": {
+        "x": 66.8,
+        "y": 95
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 4.8,
+      "functionalRole": "top-consumer",
+      "description": "Squids and cephalopods as a single functional compartment — one of the highest-consumption mid/upper trophic groups (Table A1 Q/B = 17.18 y⁻¹) and key prey for sperm whales and other predators (DSR II App. A.11). Aggregation statement: Matches the model's single Cephalopods functional group (#10), kept at source guild resolution (species not itemized in App. A.11). Source cannibalism self-loop share (0.13) is omitted as a self-loop. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Myctophids (37.9%), Krill (15.0%), Other demersal fishes (9.5%) (summed drawn in-web weights = 0.872; omitted within-node self-loop/cannibalism share = 0.1300). It is consumed by 11 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Killer whales). Reported biomass (metrics.biomass) = 0.28 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.8 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.28
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 95
+      }
+    },
+    {
+      "id": "patagonian-toothfish",
+      "displayName": "Patagonian toothfish",
+      "kind": "life-stage-group",
+      "trophicLevel": 5.01,
+      "functionalRole": "top-consumer",
+      "description": "Patagonian toothfish — the commercially targeted demersal finfish of the plateau, modelled by the source as juvenile (under 75 cm per App. A.12.1) and adult multistanza life stages with different diets (DSR II App. A.12.1). Aggregation statement: life-stage-group pooling the source's two ontogenetic stanzas Juvenile Patagonian toothfish (#11, <75 cm) and Adult Patagonian toothfish (#12) into one species-level node to reach 25 nodes. Component diets are combined weighted by consumption Q = B x (Q/B); summed standing biomass B = 0.61 + 0.195 = 0.805 t km⁻². Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Other mesopelagic fishes (33.4%), Cephalopods (30.0%), Zoobenthos (10.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 7 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Cephalopods). Reported biomass (metrics.biomass) = 0.805 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of published Table A1 trophic levels (component TLs listed in Data Sheet 1), rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.805
+      },
+      "layout": {
+        "x": 83.6,
+        "y": 95
+      }
+    },
+    {
+      "id": "mackerel-icefish",
+      "displayName": "Mackerel icefish",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Mackerel icefish — a fishery-targeted notothenioid icefish kept as its own compartment alongside toothfish (DSR II App. A.12.2). Aggregation statement: Matches the model's Mackerel icefish functional group (#13) at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Krill (70.0%), Other mesopelagic fishes (14.0%), Other macrozooplankton (10.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 9 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Cephalopods). Reported biomass (metrics.biomass) = 1.15 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.1 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 1.15
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "myctophids",
+      "displayName": "Myctophids",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Myctophids (lanternfishes) — Appendix A.12.3 states this group comprises all lanternfish species occurring on the Kerguelen Plateau; a central mesopelagic forage guild with model standing biomass of 4.4 t km⁻² (Table A1). Aggregation statement: Matches the model's single Myctophids functional group (#14), which pools all lanternfish species on the plateau (DSR II App. A.12.3). Kept distinct from the other mesopelagic fish groups because the source modelled myctophids separately. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Krill (35.0%), Mesozooplankton (35.0%), Other macrozooplankton (30.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 12 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Cephalopods). Reported biomass (metrics.biomass) = 4.4 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (3.8 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 4.4
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "mesopelagic-fish",
+      "displayName": "Other mesopelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.93,
+      "functionalRole": "top-consumer",
+      "description": "Mesopelagic fishes other than the myctophid compartment — Appendix A.12 defines mesopelagic fishes by depth (0–1000 m) and splits non-myctophid mesopelagics into under/over 50 cm length classes. Aggregation statement: Pools source groups 15 (Small mesopelagic fish, <50 cm) and 16 (Large mesopelagic fish, >50 cm) into one non-myctophid mesopelagic fish group to reach the 25-node ceiling, combining their diets weighted by Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (45.7%), Krill (21.6%), Myctophids (8.7%) (summed drawn in-web weights = 0.985; omitted within-node self-loop/cannibalism share = 0.0152). It is consumed by 12 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Cephalopods). Reported biomass (metrics.biomass) = 4.4 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of published Table A1 trophic levels (component TLs listed in Data Sheet 1), rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 4.4
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "other-demersal-fish",
+      "displayName": "Other demersal fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Other demersal fishes — Appendix A.12.6 lists Antarctic armless flounder, grey rockcod, marbled rockcod, unicorn icefish, Murray's skate, Eaton's skate and slender escolar as the species used to estimate this group's biomass. Aggregation statement: Matches the model's Other demersal fish functional group (#17), pooling the seven demersal species listed in DSR II App. A.12.6. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (30.0%), Other macrozooplankton (25.0%), Zoobenthos (24.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 10 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Cephalopods). Reported biomass (metrics.biomass) = 1.298 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (3.6 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 1.298
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "deep-sea-demersal-fish",
+      "displayName": "Large deep-sea demersal fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Large deep-sea demersal fishes — Appendix A.12.7 lists antipodean slickhead, blue antimora, Kerguelen sandpaper skate and ridge-scaled rattail as the four species in this group (large/deep demersal fish >1000 m depth stratum, >50 cm). Aggregation statement: Matches the model's Large deep-sea demersal fish functional group (#18), pooling the four species listed in DSR II App. A.12.7. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Myctophids (22.0%), Cephalopods (19.0%), Krill (15.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 7 drawn consumer node(s) (for example Albatrosses, Antarctic fur seal, Killer whales). Reported biomass (metrics.biomass) = 0.29 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (4.3 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.29
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Krill — large (>20 mm) euphausiid macrozooplankton split out from other macrozooplankton based on Hunt et al. (2011); Appendix A.13 names Euphausia vallentini, Euphausia triacantha and Thysanoessa spp. as euphausiid species in the study. Model standing biomass 14 t km⁻² (Table A1). Aggregation statement: Matches the model's Krill functional group (#19) at source resolution (kept separate from Other macrozooplankton because the source split them). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (45.0%), Phytoplankton (40.0%), Microzooplankton (15.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 13 drawn consumer node(s) (for example Albatrosses, Baleen whales, Cephalopods). Reported biomass (metrics.biomass) = 14 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (3.1 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 14.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "other-macrozooplankton",
+      "displayName": "Other macrozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Other macrozooplankton — Appendix A.14 states this group consists of amphipods, chaetognaths, pteropods and salps (non-euphausiid macrozooplankton). Aggregation statement: Matches the model's Other macrozooplankton functional group (#20) at source resolution; source cannibalism self-loop share (0.072) omitted. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (59.2%), Detritus & carcasses (19.2%), Mesozooplankton (14.4%) (summed drawn in-web weights = 0.928; omitted within-node self-loop/cannibalism share = 0.0720). It is consumed by 13 drawn consumer node(s) (for example Albatrosses, Baleen whales, Cephalopods). Reported biomass (metrics.biomass) = 11 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (2.4 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 11.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mesozooplankton — medium-sized zooplankton grazers linking phytoplankton production to myctophids, macrozooplankton and larger consumers (Table A1). Aggregation statement: Matches the model's Mesozooplankton functional group (#21) at source resolution; source self-loop share (0.02) omitted. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (50.0%), Microzooplankton (48.0%) (summed drawn in-web weights = 0.980; omitted within-node self-loop/cannibalism share = 0.0200). It is consumed by 11 drawn consumer node(s) (for example Albatrosses, Baleen whales, Cephalopods). Reported biomass (metrics.biomass) = 22 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (2.9 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 22.0
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Microzooplankton — small zooplankton/protozoan consumers grazing bacteria and phytoplankton in the microbial loop (DSR II App. A.16, Table 30). Aggregation statement: Matches the model's Microzooplankton functional group (#22) at source resolution; source self-loop share (0.2) omitted. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Bacteria (40.0%), Phytoplankton (40.0%) (summed drawn in-web weights = 0.800; omitted within-node self-loop/cannibalism share = 0.2000). It is consumed by 3 drawn consumer node(s) (for example Krill, Mesozooplankton, Zoobenthos). Reported biomass (metrics.biomass) = 26 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (2.8 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 26.0
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "zoobenthos",
+      "displayName": "Zoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Zoobenthos — bottom-dwelling animal consumers on the Kerguelen shelf/plateau; the balanced Tables A1/A2 include Zoobenthos as group 23 (model biomass 32 t km⁻², Table A1). Aggregation statement: Matches the model's Zoobenthos functional group (#23) at source resolution. Honesty note on aggregation: the open appendix Tables A1/A2 label this compartment 'Zoobenthos' without listing constituent species in a dedicated subsection (group definitions are cross-referenced to Pruvost et al. 2005 / survey reports), so no species list is invented here. Source self-loop share (0.2) omitted. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (25.0%), Bacteria (20.0%), Mesozooplankton (10.0%) (summed drawn in-web weights = 0.800; omitted within-node self-loop/cannibalism share = 0.2000). It is consumed by 4 drawn consumer node(s) (for example Large deep-sea demersal fishes, Other demersal fishes, Other mesopelagic fishes). Reported biomass (metrics.biomass) = 32 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (3.1 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 32.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria — heterotrophic bacterial production in the water column fuelling microzooplankton and detrital pathways; Table A1 gives TL 2.0 and model biomass 19 t km⁻² (DSR II App. A.17). Aggregation statement: Matches the model's Bacteria functional group (#24) at source resolution (living bacterial compartment, distinct from non-living detritus). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus & carcasses (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Microzooplankton, Zoobenthos). Reported biomass (metrics.biomass) = 19 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: published Table A1 Trophic level (2.0 in Data Sheet 1), kept verbatim.",
+      "metrics": {
+        "biomass": 19.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton — primary producers supporting the plateau's pelagic food web; Table A1 gives standing biomass 33 t km⁻² and P/B 140 y⁻¹. Aggregation statement: Matches the model's Phytoplankton functional group (#25) at source resolution (single producer compartment alongside Macroalgae). Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 5 drawn consumer node(s) (for example Krill, Mesozooplankton, Microzooplankton). Reported biomass (metrics.biomass) = 33 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: Table A1 prints TL 1.0 for these basal/detrital groups; merged detritus/carcass pool kept at TL 1.0.",
+      "metrics": {
+        "biomass": 33.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic macroalgae — kelp/shallow benthic primary producers along island and plateau margins (Table A1, DSR II App. A.19); grazed by zoobenthos per Table A2. Aggregation statement: Matches the model's Macroalgae functional group (#26) at source resolution. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 3 drawn consumer node(s) (for example Large deep-sea demersal fishes, Other demersal fishes, Other mesopelagic fishes). Reported biomass (metrics.biomass) = 0.7 t km⁻² (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column — source group value). Trophic level: Table A1 prints TL 1.0 for these basal/detrital groups; merged detritus/carcass pool kept at TL 1.0.",
+      "metrics": {
+        "biomass": 0.7
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus & carcasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic detritus and carcasses — detrital material recycling into bacteria, zoobenthos and scavengers (Table A2). Aggregation statement: Pools the source's two non-living TL 1 compartments 27 (Carcass) and 28 (Detritus) into one detrital node to reach 25 nodes. Table A1 prints Detritus biomass B = 197.61 t km⁻² but leaves Carcass B blank, so metrics.biomass is omitted on this merged node rather than implying a complete standing stock. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 7 drawn consumer node(s) (for example Albatrosses, Bacteria, Large deep-sea demersal fishes). Trophic level: Table A1 prints TL 1.0 for these basal/detrital groups; merged detritus/carcass pool kept at TL 1.0.",
+      "layout": {
+        "x": 92.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "krill",
+      "predator": "baleen-whales",
+      "weight": 0.3
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.5
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.2
+    },
+    {
+      "prey": "albatrosses",
+      "predator": "killer-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "antarctic-fur-seal",
+      "predator": "killer-whales",
+      "weight": 0.015
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "killer-whales",
+      "weight": 0.1
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "killer-whales",
+      "weight": 0.23
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "killer-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "killer-whales",
+      "weight": 0.23
+    },
+    {
+      "prey": "myctophids",
+      "predator": "killer-whales",
+      "weight": 0.03
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "killer-whales",
+      "weight": 0.07
+    },
+    {
+      "prey": "other-seabirds",
+      "predator": "killer-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "killer-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "penguins",
+      "predator": "killer-whales",
+      "weight": 0.25
+    },
+    {
+      "prey": "southern-elephant-seal",
+      "predator": "killer-whales",
+      "weight": 0.015
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.55
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.01
+    },
+    {
+      "prey": "krill",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.05
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.02
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.15
+    },
+    {
+      "prey": "myctophids",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.05
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "toothed-whales-dolphins",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sperm-whale",
+      "weight": 0.75
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "sperm-whale",
+      "weight": 0.05
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "sperm-whale",
+      "weight": 0.02
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "sperm-whale",
+      "weight": 0.02
+    },
+    {
+      "prey": "myctophids",
+      "predator": "sperm-whale",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "sperm-whale",
+      "weight": 0.05
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "sperm-whale",
+      "weight": 0.1
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.025
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.005
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.001
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.027
+    },
+    {
+      "prey": "myctophids",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.92
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.002
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "southern-elephant-seal",
+      "weight": 0.547
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.09
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.005
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.06
+    },
+    {
+      "prey": "myctophids",
+      "predator": "southern-elephant-seal",
+      "weight": 0.179
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.09
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.03
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "penguins",
+      "weight": 0.08
+    },
+    {
+      "prey": "krill",
+      "predator": "penguins",
+      "weight": 0.47
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "penguins",
+      "weight": 0.08
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "penguins",
+      "weight": 0.072
+    },
+    {
+      "prey": "myctophids",
+      "predator": "penguins",
+      "weight": 0.24
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "penguins",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "penguins",
+      "weight": 0.06
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "albatrosses",
+      "weight": 0.48
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "albatrosses",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "albatrosses",
+      "weight": 0.12
+    },
+    {
+      "prey": "krill",
+      "predator": "albatrosses",
+      "weight": 0.02
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "albatrosses",
+      "weight": 0.02
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "albatrosses",
+      "weight": 0.17
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "albatrosses",
+      "weight": 0.00022
+    },
+    {
+      "prey": "myctophids",
+      "predator": "albatrosses",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "albatrosses",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "albatrosses",
+      "weight": 0.0018
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "albatrosses",
+      "weight": 0.09
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-seabirds",
+      "weight": 0.13
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "krill",
+      "predator": "other-seabirds",
+      "weight": 0.4
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "other-seabirds",
+      "weight": 0.06
+    },
+    {
+      "prey": "myctophids",
+      "predator": "other-seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "other-seabirds",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "other-seabirds",
+      "weight": 0.33
+    },
+    {
+      "prey": "krill",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "cephalopods",
+      "weight": 0.068
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.089
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "cephalopods",
+      "weight": 0.042
+    },
+    {
+      "prey": "myctophids",
+      "predator": "cephalopods",
+      "weight": 0.379
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.095
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "cephalopods",
+      "weight": 0.031
+    },
+    {
+      "prey": "patagonian-toothfish",
+      "predator": "cephalopods",
+      "weight": 0.018
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "patagonian-toothfish",
+      "weight": 0.3
+    },
+    {
+      "prey": "deep-sea-demersal-fish",
+      "predator": "patagonian-toothfish",
+      "weight": 0.016821
+    },
+    {
+      "prey": "krill",
+      "predator": "patagonian-toothfish",
+      "weight": 0.068786
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "patagonian-toothfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "patagonian-toothfish",
+      "weight": 0.333553
+    },
+    {
+      "prey": "myctophids",
+      "predator": "patagonian-toothfish",
+      "weight": 0.065607
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "patagonian-toothfish",
+      "weight": 0.058036
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "patagonian-toothfish",
+      "weight": 0.017196
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "patagonian-toothfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "krill",
+      "predator": "mackerel-icefish",
+      "weight": 0.7
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "mackerel-icefish",
+      "weight": 0.14
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "mackerel-icefish",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "mackerel-icefish",
+      "weight": 0.1
+    },
+    {
+      "prey": "krill",
+      "predator": "myctophids",
+      "weight": 0.35
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "myctophids",
+      "weight": 0.35
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "myctophids",
+      "weight": 0.3
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "mesopelagic-fish",
+      "weight": 0.016851
+    },
+    {
+      "prey": "krill",
+      "predator": "mesopelagic-fish",
+      "weight": 0.216409
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "mesopelagic-fish",
+      "weight": 0.050221
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "mesopelagic-fish",
+      "weight": 0.457431
+    },
+    {
+      "prey": "myctophids",
+      "predator": "mesopelagic-fish",
+      "weight": 0.087072
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "mesopelagic-fish",
+      "weight": 0.075055
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "mesopelagic-fish",
+      "weight": 0.081796
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-demersal-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "krill",
+      "predator": "other-demersal-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "other-demersal-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-demersal-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "other-demersal-fish",
+      "weight": 0.25
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "other-demersal-fish",
+      "weight": 0.24
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.19
+    },
+    {
+      "prey": "detritus",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "krill",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.13
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.07
+    },
+    {
+      "prey": "myctophids",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.22
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "deep-sea-demersal-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "krill",
+      "weight": 0.45
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "krill",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "krill",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-macrozooplankton",
+      "weight": 0.192
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-macrozooplankton",
+      "weight": 0.144
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-macrozooplankton",
+      "weight": 0.592
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.48
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microzooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "bacteria",
+      "predator": "zoobenthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "zoobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "krill",
+      "predator": "zoobenthos",
+      "weight": 0.02
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "zoobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "zoobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-macrozooplankton",
+      "predator": "zoobenthos",
+      "weight": 0.08
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zoobenthos",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 1.0
+    }
+  ]
+}

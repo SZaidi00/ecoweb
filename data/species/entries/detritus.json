@@ -2,11 +2,8 @@
   "slug": "detritus",
   "name": "Detritus",
   "kind": "functional-group",
-  "description": "Bacteria - decomposer bacteria growing on dead organic matter (trophic level 2.00 in Ecopath because they consume detritus at level 1), the microbial engine of this unusually pelagic system. They ingest about 280 g/m2/yr of detritus (85% of their diet; the model also imports 15% external detritus for them - the Import row of Table 3, not a feeding link within the web), of which roughly 15% is mangrove litter, and they process about 80% of the detritus pool. Rather than being a dead end, bacterial production is eaten by small benthos (46% of diet), portunid crabs (43%), epibenthos (27%), shrimps (25%) and zooplankton (13%) - the authors note that 'other potential detritivores are considered to mainly feed on bacteria growing on detritus'. Functional group pooling the decomposer bacteria the source measured together as one 'Bacteria' compartment (Wolff, Hartmann & Koch 1996, Table 1). Reported biomass (metrics.biomass) is in t/km2 wet weight (= g/m2) from Table 2.",
-  "sourceWeb": "golfo-dulce",
-  "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Decomposer"
-  },
+  "description": "Water-column and benthic bacteria breaking down dissolved and particulate organic matter in the microbial loop (\u00a72.2) and consumed by protozoan and filter-feeding consumers. Aggregation statement: Pools source groups 44 (Bacteria_water) and 45 (Bacteria_benthic) into one microbial decomposer functional group to keep within 25 nodes while preserving water/benthic detritus links (within-pool detritus flows summed into this consumer's diet). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Carcasses. It is consumed by 6 drawn consumer node(s) (for example Benthic grazers, Bivalves & sessile invertebrates, Gelatinous zooplankton). Reported biomass (metrics.biomass) = 1.85 gC m\u207b\u00b2 (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column \u2014 summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals \u2014 Appendix 5 does not print model TLs.",
+  "sourceWeb": "hauraki-gulf",
   "occurrences": [
     {
       "web": "baffin-bay",
@@ -43,6 +40,18 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
+    },
+    {
+      "web": "bandon-bay",
+      "webName": "Bandon Bay (2016)",
+      "biome": "estuary",
+      "node": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
     },
     {
       "web": "barents-sea",
@@ -109,6 +118,24 @@
       "displayName": "Bacteria",
       "kind": "functional-group",
       "trophicLevel": 2.0
+    },
+    {
+      "web": "east-bass-strait",
+      "webName": "East Bass Strait (1994 model)",
+      "biome": "marine",
+      "node": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
+    },
+    {
+      "web": "east-bass-strait",
+      "webName": "East Bass Strait (1994 model)",
+      "biome": "marine",
+      "node": "discards",
+      "displayName": "Fishery discards",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
     },
     {
       "web": "eastern-bering-sea",
@@ -216,6 +243,24 @@
       }
     },
     {
+      "web": "hauraki-gulf",
+      "webName": "Hauraki Gulf (baseline model)",
+      "biome": "marine",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
+    {
+      "web": "hauraki-gulf",
+      "webName": "Hauraki Gulf (baseline model)",
+      "biome": "marine",
+      "node": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
+    },
+    {
       "web": "hudson-bay",
       "webName": "Hudson Bay",
       "biome": "marine",
@@ -253,6 +298,15 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
       }
+    },
+    {
+      "web": "kerguelen-plateau",
+      "webName": "Kerguelen Plateau",
+      "biome": "marine",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
     },
     {
       "web": "laramie-basin-saline-wetlands",
@@ -312,6 +366,15 @@
       "trophicLevel": 1.0
     },
     {
+      "web": "north-west-shelf",
+      "webName": "North West Shelf (late 1980s)",
+      "biome": "marine",
+      "node": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
+    },
+    {
       "web": "northern-benguela",
       "webName": "Northern Benguela",
       "biome": "marine",
@@ -331,6 +394,15 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
       }
+    },
+    {
+      "web": "otago-harbour-intertidal",
+      "webName": "Otago Harbour Intertidal Mudflats",
+      "biome": "estuary",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
     },
     {
       "web": "pearl-river-estuary",
@@ -453,6 +525,24 @@
       "web": "tapajos-river",
       "webName": "Tapaj\u00f3s River",
       "biome": "freshwater",
+      "node": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0
+    },
+    {
+      "web": "taputeranga-reef",
+      "webName": "Taputeranga Marine Reserve (pre-reserve 2008)",
+      "biome": "marine",
+      "node": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.22
+    },
+    {
+      "web": "taputeranga-reef",
+      "webName": "Taputeranga Marine Reserve (pre-reserve 2008)",
+      "biome": "marine",
       "node": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",

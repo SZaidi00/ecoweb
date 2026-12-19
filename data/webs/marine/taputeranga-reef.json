@@ -1,0 +1,744 @@
+{
+  "meta": {
+    "id": "taputeranga-reef",
+    "name": "Taputeranga Marine Reserve (pre-reserve 2008)",
+    "location": "Wellington south coast model area incl. Taputeranga Marine Reserve (41°20′S, 174°45′E; 54.28 km² model area), North Island, New Zealand",
+    "biome": "marine",
+    "lat": -41.3333,
+    "lng": 174.75,
+    "provenance": "empirical",
+    "tagline": "Pre-reserve rocky reef — lobster removal ripples through prey release without collapse, echoing Eddy's keystone test",
+    "citations": [
+      "Eddy, T.D., Pitcher, T.J., MacDiarmid, A.B., Byfield, T.T., Tam, J.C., Jones, T.T., Bell, J.J. & Gardner, J.P.A. (2014). Lobsters as keystone: Only in unfished ecosystems? Ecological Modelling 275: 48–72. https://doi.org/10.1016/j.ecolmodel.2013.12.006 (open PDF mirror: https://www.isimip.org/media/impact_model_attachments/710-Eddy_et_al._2014_Ecological_Modelling.pdf — Table 1 inputs, Table 2 pre-MR diet matrix, Table 4 model outputs/TLs, Appendix A Tables A1–A5 group compositions).",
+      "Pinkerton, M.H., Lundquist, C.J., Duffy, C.A.J. & Freeman, D.J. (2008). Trophic modelling of a New Zealand rocky reef ecosystem using simultaneous adjustment of diet, biomass and energetic parameters. Journal of Experimental Marine Biology and Ecology 367(2): 189–203. (Underlying 22-group coastal reef model lineage cited by Eddy et al. 2014 §2.4; Eddy et al. extended it with paua and kina to 24 groups — all weights, parameters and TLs in this JSON are taken from Eddy et al. 2014 directly, not from Pinkerton 2008.)"
+    ],
+    "sourceUrl": "https://www.isimip.org/media/impact_model_attachments/710-Eddy_et_al._2014_Ecological_Modelling.pdf",
+    "licenseNote": "Source and license: Eddy et al. (2014), Ecological Modelling 275:48–72, © 2013 Elsevier B.V. All rights reserved. Open author/institutional mirror PDF hosted on ISIMIP (https://www.isimip.org/media/impact_model_attachments/710-Eddy_et_al._2014_Ecological_Modelling.pdf, verified HTTP 200); DOI https://doi.org/10.1016/j.ecolmodel.2013.12.006. Factual diet fractions and parameters transcribed with full citation. Sibling-model / geographic scope disclosure (per verified spec's explicit instruction): ledger candidate is `te-tapuwae-reef` (Te Tapuwae o Rongokako MR, NE North Island). Research file §Tier 1 stated an explicit caveat: 'choose one parameterisation (Te Tapuwae original vs Taputeranga variant) and cite accordingly; the two are sibling models of the same 22-group structure', and Stage-2 verified/australia-oceania.md explicitly sanctioned 'Eddy tables are the open route' ('Pick one parameterisation per Stage 1's caveat'). We chose Eddy et al. (2014) Table 2 (pre-MR 2008 parameterisation), which is the balanced model for the Wellington south coast / Taputeranga MR area — NOT Te Tapuwae o Rongokako itself. Accordingly meta.id is `taputeranga-reef` (file data/webs/marine/taputeranga-reef.json), meta.name, location and lat/lng all honestly identify Taputeranga / Wellington south coast (41°20′S = −41.3333°, 174°45′E = 174.75°, verbatim from §2.1; MR coordinates printed in §2.1), rather than mislabelling Wellington data under Te Tapuwae's name or pin. Ledger row `te-tapuwae-reef` Implemented column links to this file with explanation. Why pre-MR (Table 2) rather than historical (Table 3): Stage-2 lists Table 2 (pre-MR 2008) first and pre-MR represents the 24-group reef immediately before Taputeranga MR establishment (designated August 2008, §2.1), with the lobster/kina/predator structure of the exploited modern baseline; Table 3 (1940s) is an alternative historical snapshot and was not mixed in. Source area: model area is 5428 ha (54.28 km²), of which Taputeranga MR is 854.79 ha (15.7%), per §2.2/§2.1 (report text 'The model area is 5428 ha in size, of which the Taputeranga MR comprises 15.7% (854.79 ha)'); maximum depth 30 m etc. left unquoted where partial.\n\nCuration & node granularity: 24 source groups mapped exhaustively to 24 nodes (every source group assigned to exactly one node; no species splits; zero inter-group links invented). Node membership: birds [Birds] <- source groups: 1 (Birds); lobster [Lobster] <- source groups: 2 (Lobster); mobile-invert-herbivores [Mobile invertebrate herbivores] <- source groups: 3 (Mob inverts herb); paua [Paua (abalone)] <- source groups: 4 (Paua); kina [Kina (sea urchin)] <- source groups: 5 (Kina); mobile-invert-carnivores [Mobile invertebrate carnivores] <- source groups: 6 (Mob invert carn); sea-cucumber [Sea cucumber] <- source groups: 7 (Sea cucumber); phytal-infaunal-inverts [Phytal & infaunal invertebrates] <- source groups: 8 (Phytal/infaunal inverts); sponges [Sponges] <- source groups: 9 (Sponges); sessile-invertebrates [Sessile invertebrates] <- source groups: 10 (Sessile inverts); cryptic-fishes [Cryptic reef fishes] <- source groups: 11 (Fish cryptic); invert-feeding-fish [Invertebrate-feeding fish] <- source groups: 12 (Fish inverts); piscivorous-fish [Piscivorous fish] <- source groups: 13 (Fish piscivores); planktivorous-fish [Planktivorous fish] <- source groups: 14 (Fish planktivores); herbivorous-fish [Herbivorous fish] <- source groups: 15 (Fish herbivores); microphytes [Microphytes] <- source groups: 16 (Microphytes); canopy-macroalgae [Canopy macroalgae] <- source groups: 17 (Macroalgae canopy); foliose-macroalgae [Foliose macroalgae] <- source groups: 18 (Macroalgae foliose); crustose-macroalgae [Crustose macroalgae] <- source groups: 19 (Macroalgae crustose); meso-macrozooplankton [Meso- & macrozooplankton] <- source groups: 20 (Meso/macrozooplankton); microzooplankton [Microzooplankton] <- source groups: 21 (Microzooplankton); phytoplankton [Phytoplankton] <- source groups: 22 (Phytoplankton); bacteria [Bacteria] <- source groups: 23 (Bacteria); detritus [Detritus] <- source groups: 24 (Detritus).\n\nNO AGGREGATION beyond source groups: all 24 source trophic groups map 1:1 to 24 nodes (within the 15–25 node ceiling; salmon rule kept strictly at source granularity). Node IDs and English display names translate only the source's abbreviations for readability (e.g. Mob invert carn -> Mobile invertebrate carnivores; Fish cryptic -> Cryptic reef fishes; source raw label listed in meta.licenseNote membership). Kind is 'functional-group' for all 24 following Eddy et al.'s 'trophic functional groups' terminology (even single-species compartments like kina are the model's functional groups; Paua explicitly pools Haliotis iris and Haliotis australis). Provenance 'empirical': one balanced model of one area from one peer-reviewed paper.\n\nEdges: 72 total (72 weighted diet-share edges = 100.0%, 0 qualitative edges = 0.0%; weights rounded to 6 decimals, none dropped to zero). Every weight is transcribed from Table 2 ('Diet matrix for the pre-MR ecosystem model. Diets are expressed as a proportion of total diet'). Table 2 has vector-outline glyphs rather than extractable text characters, so transcription was done from a 600-dpi render with cell positions located by connected x-projection of printed dash '-' cells (giving 18 exact consumer column centers for header columns 1–15, 20, 21, 23) and yellow cell rectangles (giving exact 21.0-pt row lattice) — non-dash cells (77 cells) assembled into labeled contact sheets and read individually, then verified mathematically: (1) exactly 77 non-zero cells total, matching §3.1 verbatim '24 trophic groups linked by 77 predator–prey interactions' (77 = 72 off-diagonal links + 5 cannibalism self-loops on diagonal); (2) column sums including self-loops are exactly 1.000000 for 13 columns, 1.000401 for col 6 (tiny printed 1*10^-6 and 4*10^-4 values on top of 2-dp weights), and 0.99 or 1.01 for cols 11, 13, 20 (2-dp rounding); (3) Ecopath matrix-inversion TL recursion on our transcription (producers 16–19, 22 and detritus 24 fixed TL 1) reproduces all 24 published Table 4 Pre-MR trophic levels within max 0.0332 (20 of 24 within 0.011). Five source cannibalism self-loops omitted per house convention: (6,6) Mob invert carn 0.14, (13,13) Fish piscivores 0.09, (20,20) Meso/macrozooplankton 0.06, (21,21) Microzooplankton 0.10 and (23,23) Bacteria 0.18. Resulting 72 weighted off-diagonal edges carry the exact printed values (incl. tiny printed 1e-6 birds -> col 6 and 4e-4 lobster -> col 6 links, kept at 6 decimals as 0.000001 and 0.0004). Zero qualitative edges — source provides numeric diet shares for all 77 non-zero cells. No Import row is printed.\n\nWithin-node self-loop flows omitted per house convention (summed/weighted source diet fraction omitted per node id): {\"bacteria\": 0.18, \"meso-macrozooplankton\": 0.06, \"microzooplankton\": 0.1, \"mobile-invert-carnivores\": 0.14, \"piscivorous-fish\": 0.09}.\n\nTrophic levels:  Layout hints and rendered layout: node.layout records curated seed coordinates in normalized 0-100 space (layout.x seeds the initial within-band node order before the app runs its 24 deterministic barycenter sweeps; layout.y records band hints 5/27/50/73/95). Final on-screen positions are computed deterministically by the app's computeLayout: five trophic bands quantized from trophicLevel (band 1 Producers & detritus: 1 <= TL < 1.8; band 2 Primary consumers: 1.8 <= TL < 2.6; band 3 Mid-level consumers: 2.6 <= TL < 3.4; band 4 Upper-level consumers: 3.4 <= TL < 4.2; band 5 Apex predators: TL >= 4.2), with evenly spaced x positions within each band on one shared band-center y. Trophic-level inversions in drawn edges (4, source/pooling-inherent, kept for trophic honesty): Mobile invertebrate carnivores (TL 3.75) -> Lobster (TL 3.06); Sessile invertebrates (TL 2.79) -> Paua (abalone) (TL 2.09); Sessile invertebrates (TL 2.79) -> Kina (sea urchin) (TL 2.09); Birds (TL 3.85) -> Mobile invertebrate carnivores (TL 3.75).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.85,
+      "functionalRole": "top-consumer",
+      "description": "Birds feeding in the Wellington south coast model area (Table 1 group 1, pre-MR TL 3.85 in Table 4). Source parameter references for birds are a New Zealand field guide and Lundquist & Pinkerton (2008) (Appendix B refs 1 and 2); bird species names are not itemized in the composition tables A1–A5, so none are invented here. Aggregation statement: Matches source group #1 (Birds) one-to-one — kept at source functional-group resolution with no invented species list. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytal & infaunal invertebrates (31.0%), Mobile invertebrate carnivores (29.0%), Mobile invertebrate herbivores (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Mobile invertebrate carnivores). Reported biomass (metrics.biomass) = 0.00022 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.85), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.00022
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "lobster",
+      "displayName": "Lobster",
+      "kind": "functional-group",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "Red rock lobster (Jasus edwardsii — Table A1 and §2.1 name this species) — the paper's focal species. In this pre-MR 2008 model its biomass was estimated at 0.41 gC m⁻² (Table 1 initial B; historically ~1.64 gC m⁻² in the 1940s model per Table 1 and abstract's fourfold reduction) and it was commercially harvested (Table 1 Lcom = 0.18). Crucially, Eddy et al. (2014) find that in the pre-MR model lobster is NO LONGER the keystone group (keystone index 1 = −0.427; §3.1 states mobile invertebrate carnivores were the only keystone group pre-reserve), whereas historically it had keystone status. Aggregation statement: Matches source group #2 (Lobster) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytal & infaunal invertebrates (32.0%), Mobile invertebrate herbivores (21.0%), Crustose macroalgae (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Mobile invertebrate carnivores). Reported biomass (metrics.biomass) = 0.41 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.06), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.41
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "mobile-invert-herbivores",
+      "displayName": "Mobile invertebrate herbivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Grazing mobile invertebrates — Table A1 lists chitons (Eudoxochiton nobilis, Chiton glaucus, Sypharochiton pelliserpentis), limpets (Scutus breviculus, Ischnochiton maorianus, Plaxiphora obtecta) and trochid/turbinid gastropods (Cantharidus opalus/purpureus, Trochus viridis, Cookia sulcata, Modelia granulosa, Turbo smaragdus); Table A2 adds intertidal littorinids and limpets. Aggregation statement: Matches source group #3 (Mob inverts herb) one-to-one at source functional-group resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Canopy macroalgae (35.0%), Microphytes (25.0%), Foliose macroalgae (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Birds, Invertebrate-feeding fish, Lobster). Reported biomass (metrics.biomass) = 0.97 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.97
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "paua",
+      "displayName": "Paua (abalone)",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Paua (New Zealand abalone) — NOT a single species: Table A1 and §2.1 explicitly include TWO species, Haliotis iris and Haliotis australis (Table A1 Haliotidae lists both). Recreationally harvested in the pre-MR model (Table 1 Lrec = 0.15). Aggregation statement: Matches source group #4 (Paua / Abalone (paua)) one-to-one as a functional group pooling Haliotis iris and Haliotis australis because the source combined them (§2.1). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Foliose macroalgae (35.0%), Crustose macroalgae (35.0%), Canopy macroalgae (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Birds, Invertebrate-feeding fish, Lobster). Reported biomass (metrics.biomass) = 0.23 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.09), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.23
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "kina",
+      "displayName": "Kina (sea urchin)",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Kina — New Zealand sea urchin (Table A1 lists Echinometridae species Evechinus chloroticus; §2.1 names Evechinus chloroticus). Table 4 pre-MR TL 2.09 and Table 1 initial biomass 0.06 gC m⁻². Aggregation statement: Matches source group #5 (Kina) one-to-one at source resolution; labelled functional-group following the paper's 'trophic functional groups' terminology while naming the single species listed in Table A1. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Canopy macroalgae (60.0%), Foliose macroalgae (15.0%), Crustose macroalgae (15.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Birds, Invertebrate-feeding fish, Lobster). Reported biomass (metrics.biomass) = 0.06 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.09), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "mobile-invert-carnivores",
+      "displayName": "Mobile invertebrate carnivores",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Predatory/scavenging mobile invertebrates — Table A1 lists sea stars (Astrostole scabra, Patiriella regularis, Stichaster australis etc.), predatory whelks/snails (Buccinulum, Cominella, Haustrum species), octopus (Octopus vulgaris) and other mobile carnivores. Source's keystone analysis finds this was the ONLY keystone group in the pre-MR model (§3.1: keystone index 1 = 0.00478 positive in pre-MR while lobster fell to −0.427). Note its Table 2 diet contains a 0.14 cannibalism self-loop omitted here. Aggregation statement: Matches source group #6 (Mob invert carn) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Sessile invertebrates (43.0%), Mobile invertebrate herbivores (15.0%), Phytal & infaunal invertebrates (10.0%) (summed drawn in-web weights = 0.860; omitted within-node self-loop/cannibalism share = 0.1400). It is consumed by 3 drawn consumer node(s) (for example Birds, Invertebrate-feeding fish, Lobster). Reported biomass (metrics.biomass) = 0.61 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.75), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.61
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "sea-cucumber",
+      "displayName": "Sea cucumber",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea cucumber — Table A1 lists Stichopodidae species Stichopus mollis; Table 2 diet in pre-MR model is 100% bacteria (row 23 -> column 7 = 1.00 in Table 2). Aggregation statement: Matches source group #7 (Sea cucumber) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Bacteria (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Mobile invertebrate carnivores). Reported biomass (metrics.biomass) = 0.35 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.22), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.35
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "phytal-infaunal-inverts",
+      "displayName": "Phytal & infaunal invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Phytal invertebrates (living on macroalgae) and infaunal invertebrates (sediment-dwelling) — Appendix A.6 states phytal invertebrate biomass was estimated as a proportion of macroalgal biomass and infaunal biomass from soft-sediment studies at nearby Fitzroy Bay. Source group combines both feeding habitats (Table A1/A.6). Aggregation statement: Matches source group #8 (Phytal/infaunal inverts) one-to-one — the source itself combines phytal and infaunal invertebrates into one compartment (§2.4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Microphytes (25.0%), Canopy macroalgae (25.0%), Phytoplankton (25.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 6 drawn consumer node(s) (for example Birds, Cryptic reef fishes, Invertebrate-feeding fish). Reported biomass (metrics.biomass) = 0.54 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.3), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.54
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "sponges",
+      "displayName": "Sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "primary-consumer",
+      "description": "Sponges — Porifera compartment (Table A1: Phylum Porifera); suspension feeders whose pre-MR diet per Table 2 draws on microzooplankton (0.30), phytoplankton (0.40) and bacteria (0.30). Aggregation statement: Matches source group #9 (Sponges) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (40.0%), Microzooplankton (30.0%), Bacteria (30.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Invertebrate-feeding fish, Mobile invertebrate carnivores). Reported biomass (metrics.biomass) = 1.59 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.79), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 1.59
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "sessile-invertebrates",
+      "displayName": "Sessile invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "primary-consumer",
+      "description": "Sessile invertebrates — Table A1 lists Class Hydrozoa, genus Ascidia (ascidians) and Phylum Bryozoa; Table A2 lists intertidal barnacles Chamaesipho brunnea and C. columna. Pre-MR diet per Table 2 combines microzooplankton (0.30), phytoplankton (0.40) and bacteria (0.30). Aggregation statement: Matches source group #10 (Sessile inverts) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (40.0%), Microzooplankton (30.0%), Bacteria (30.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 5 drawn consumer node(s) (for example Cryptic reef fishes, Invertebrate-feeding fish, Kina (sea urchin)). Reported biomass (metrics.biomass) = 1.56 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.79), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 1.56
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "cryptic-fishes",
+      "displayName": "Cryptic reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.57,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cryptic reef fishes — Appendix A.4 explains biomass was estimated from an intertidal rock-pool study conducted inside the model area (Willis & Roberts, 1996) and New Zealand fish data. Species composition is not itemized in Tables A1–A5, so none is invented; Table 4 pre-MR TL is 3.57. Aggregation statement: Matches source group #11 (Fish cryptic) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytal & infaunal invertebrates (58.0%), Sessile invertebrates (24.0%), Meso- & macrozooplankton (17.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Birds, Piscivorous fish). Reported biomass (metrics.biomass) = 0.04 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.57), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "invert-feeding-fish",
+      "displayName": "Invertebrate-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.88,
+      "functionalRole": "top-consumer",
+      "description": "Invertebrate-feeding fish guild — Table A3 (SCUBA reef surveys) lists weedfish (Cristiceps aurantiacus), parore (Girella fimbriata), banded/scarlet wrasse, spotty, blue/copper/red moki, tarakihi (Nemadactylus macropterus) and leatherjacket (Parika scaber); Table A.4 (trawl logbooks) adds Ray's bream, elephantfish, warehous, ghost shark, barracouta, bluenose, hoki, rattails, ling, skates, rig, school shark and gurnard among logbook contributors. Aggregation statement: Matches source group #12 (Fish inverts) one-to-one — a multi-species guild compiled by the source from survey and logbook species lists (Tables A3–A.4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Sessile invertebrates (33.0%), Mobile invertebrate carnivores (31.0%), Phytal & infaunal invertebrates (17.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Piscivorous fish). Reported biomass (metrics.biomass) = 0.09 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.88), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.09
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "piscivorous-fish",
+      "displayName": "Piscivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.77,
+      "functionalRole": "top-consumer",
+      "description": "Piscivorous (fish-eating) predatory fish guild — Table A3 lists kahawai (Arripis trutta), jack mackerel (Trachurus novaezelandiae) and blue cod (Parapercis colias); Table A.4/A.5 logbook/aerial lists add kingfish, conger eel, porcupinefish, red cod, john dory, bass and hāpuku etc. Pre-MR trophic level 4.77 (Table 4 — highest fish TL in model), with 0.09 cannibalism self-loop omitted here. Aggregation statement: Matches source group #13 (Fish piscivores) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Planktivorous fish (53.0%), Invertebrate-feeding fish (21.0%), Cryptic reef fishes (9.0%) (summed drawn in-web weights = 0.920; omitted within-node self-loop/cannibalism share = 0.0900). Reported biomass (metrics.biomass) = 0.01 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (4.77), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "planktivorous-fish",
+      "displayName": "Planktivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "top-consumer",
+      "description": "Planktivorous fish guild — Table A3 lists koheru (Decapterus koheru); Table A.4/A.5 aerial and logbook lists include trevally (Pseudocaranx dentex), kahawai (Arripis spp.), jack mackerel and blue mackerel (Scomber australasicus). Pre-MR diet per Table 2 is dominated by meso-/macrozooplankton (0.71 in Table 2). Aggregation statement: Matches source group #14 (Fish planktivores) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Meso- & macrozooplankton (71.0%), Bacteria (26.0%), Phytal & infaunal invertebrates (3.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Piscivorous fish). Reported biomass (metrics.biomass) = 0.15 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.89), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "herbivorous-fish",
+      "displayName": "Herbivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous fish guild — Table A3 lists two species: marblefish (Aplodactylus arctidens, Aplodactylidae) and butterfish (Odax pullus, Odacidae; §2.4 names butterfish Odax pullus as an important harvest species). Table 2 pre-MR diet comes from macroalgae and microphytes (macroalgae canopy 0.24, foliose 0.67, crustose 0.09 in Table 2). Aggregation statement: Matches source group #15 (Fish herbivores) one-to-one as a functional group (two fish species pooled in source Table A3). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Foliose macroalgae (67.0%), Canopy macroalgae (24.0%), Crustose macroalgae (9.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Piscivorous fish). Reported biomass (metrics.biomass) = 0.25 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "microphytes",
+      "displayName": "Microphytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microphytes — benthic microalgal primary producers (Table 1 group 16, B = 7.64 gC m⁻², P/B 21.00, TL 1.00; §3.1 notes microphytes accounted for ~10% of ecosystem biomass in historical model). Aggregation statement: Matches source group #16 (Microphytes) one-to-one as a producer functional group. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 4 drawn consumer node(s) (for example Kina (sea urchin), Mobile invertebrate herbivores, Paua (abalone)). Reported biomass (metrics.biomass) = 7.64 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 7.64
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "canopy-macroalgae",
+      "displayName": "Canopy macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Canopy macroalgae — kelp and brown-algal canopy group; Table A1 lists Ecklonia radiata, Macrocystis pyrifera, Undaria pinnatifida, Cystophora scalaris, Landsburgia quercifolia, Lessonia variegata, Carpophyllum flexuosum / maschalocarpum, Sargassum sinclairii, Marginariella sp. and Table A2 adds Durvillaea antarctica. Table 1 B = 37.66 gC m⁻². Aggregation statement: Matches source group #17 (Macroalgae canopy) one-to-one — a multi-species producer group in source Tables A1–A2. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 6 drawn consumer node(s) (for example Herbivorous fish, Kina (sea urchin), Lobster). Reported biomass (metrics.biomass) = 37.66 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 37.66
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 5
+      }
+    },
+    {
+      "id": "foliose-macroalgae",
+      "displayName": "Foliose macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Foliose (leafy red/green/brown) macroalgae — Tables A1/A2 list diverse species across Caulerpaceae, Champiaceae, Desmarestiaceae, Dictyotaceae, Fucaceae, Gigartinaceae, Plocamiaceae, Rhodomelaceae, Ulvaceae etc. (e.g. Caulerpa spp., Glossophora kunthii, Zonaria turneriana, Gigartina spp., Plocamium microcladioides, Ulva sp.). Table 1 B = 18.19 gC m⁻². Aggregation statement: Matches source group #18 (Macroalgae foliose) one-to-one at source functional-group resolution. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 4 drawn consumer node(s) (for example Herbivorous fish, Kina (sea urchin), Mobile invertebrate herbivores). Reported biomass (metrics.biomass) = 18.19 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 18.19
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 5
+      }
+    },
+    {
+      "id": "crustose-macroalgae",
+      "displayName": "Crustose macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Crustose macroalgae — encrusting coralline and non-coralline algae; Tables A1/A2 list Corallina officinalis, geniculate and crustose coralline algae (CCA from Corallinaceae, Hapalidiaceae, Sporolithaceae), Jania micrarthrodia, Gelidium pusillum and Hildenbrandia sp. Table 1 B = 1.36 gC m⁻². Aggregation statement: Matches source group #19 (Macroalgae crustose) one-to-one as a producer functional group. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 5 drawn consumer node(s) (for example Herbivorous fish, Kina (sea urchin), Lobster). Reported biomass (metrics.biomass) = 1.36 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 1.36
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 5
+      }
+    },
+    {
+      "id": "meso-macrozooplankton",
+      "displayName": "Meso- & macrozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "Meso- and macrozooplankton — zooplankton compartment (#20, Table 1 B = 0.17 gC m⁻², P/B 17.70, Q/B 51.50, Table 4 TL 3.17). Aggregation statement: Matches source group #20 (Meso/macrozooplankton) one-to-one as a zooplankton functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Microzooplankton (72.0%), Phytoplankton (21.0%) (summed drawn in-web weights = 0.930; omitted within-node self-loop/cannibalism share = 0.0600). It is consumed by 2 drawn consumer node(s) (for example Cryptic reef fishes, Planktivorous fish). Reported biomass (metrics.biomass) = 0.17 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (3.17), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.17
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "primary-consumer",
+      "description": "Microzooplankton — small planktonic consumers (#21, Table 1 B = 0.06 gC m⁻², P/B 220, Q/B 624, Table 4 TL 2.42); Table 2 diet combines microzooplankton self-loop (0.10, omitted) with phytoplankton (0.67 in column 21) and meso/macrozooplankton links. Aggregation statement: Matches source group #21 (Microzooplankton) one-to-one as a zooplankton functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (67.0%), Bacteria (23.0%) (summed drawn in-web weights = 0.900; omitted within-node self-loop/cannibalism share = 0.1000). It is consumed by 3 drawn consumer node(s) (for example Meso- & macrozooplankton, Sessile invertebrates, Sponges). Reported biomass (metrics.biomass) = 0.06 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.42), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton — pelagic primary producers estimated from SeaWiFS chlorophyll-a and vertically generalized production model (Appendix A.5; Table 1 B = 0.48 gC m⁻², P/B 324 y⁻¹, TL 1.00). Aggregation statement: Matches source group #22 (Phytoplankton) one-to-one as a producer functional group. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 5 drawn consumer node(s) (for example Meso- & macrozooplankton, Microzooplankton, Phytal & infaunal invertebrates). Reported biomass (metrics.biomass) = 0.48 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.48
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 5
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria — microbial decomposer compartment (Table 1 B = 0.60 gC m⁻², P/B 100, Q/B 400); Table 2 pre-MR diet draws on detritus (0.82) and self-cannibalism/bacterial turnover (0.18 self-loop omitted here), giving computed TL ~2.22 matching Table 4's published TL 2.22. Aggregation statement: Matches source group #23 (Bacteria) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (82.0%) (summed drawn in-web weights = 0.820; omitted within-node self-loop/cannibalism share = 0.1800). It is consumed by 6 drawn consumer node(s) (for example Microzooplankton, Phytal & infaunal invertebrates, Planktivorous fish). Reported biomass (metrics.biomass) = 0.6 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (2.22), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 0.6
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus — non-living organic detritus pool (Table 1 B = 1.00 gC m⁻², Table 4 TL 1.00; Appendix A.6 states detritus biomass was estimated by EwE from mass-balance requirements). In Table 2 its sole consumer among drawn compartments is bacteria (0.82 of bacterial diet). Aggregation statement: Matches source group #24 (Detritus) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 1 drawn consumer node(s) (for example Bacteria). Reported biomass (metrics.biomass) = 1 gC m⁻² (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (1.0), kept verbatim (1:1 with source group, no merging).",
+      "metrics": {
+        "biomass": 1.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cryptic-fishes",
+      "predator": "birds",
+      "weight": 0.16
+    },
+    {
+      "prey": "kina",
+      "predator": "birds",
+      "weight": 0.01
+    },
+    {
+      "prey": "mobile-invert-carnivores",
+      "predator": "birds",
+      "weight": 0.29
+    },
+    {
+      "prey": "mobile-invert-herbivores",
+      "predator": "birds",
+      "weight": 0.2
+    },
+    {
+      "prey": "paua",
+      "predator": "birds",
+      "weight": 0.03
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "birds",
+      "weight": 0.31
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "lobster",
+      "weight": 0.1
+    },
+    {
+      "prey": "crustose-macroalgae",
+      "predator": "lobster",
+      "weight": 0.2
+    },
+    {
+      "prey": "kina",
+      "predator": "lobster",
+      "weight": 0.01
+    },
+    {
+      "prey": "mobile-invert-carnivores",
+      "predator": "lobster",
+      "weight": 0.15
+    },
+    {
+      "prey": "mobile-invert-herbivores",
+      "predator": "lobster",
+      "weight": 0.21
+    },
+    {
+      "prey": "paua",
+      "predator": "lobster",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "lobster",
+      "weight": 0.32
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "mobile-invert-herbivores",
+      "weight": 0.35
+    },
+    {
+      "prey": "crustose-macroalgae",
+      "predator": "mobile-invert-herbivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "foliose-macroalgae",
+      "predator": "mobile-invert-herbivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "microphytes",
+      "predator": "mobile-invert-herbivores",
+      "weight": 0.25
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "paua",
+      "weight": 0.2
+    },
+    {
+      "prey": "crustose-macroalgae",
+      "predator": "paua",
+      "weight": 0.35
+    },
+    {
+      "prey": "foliose-macroalgae",
+      "predator": "paua",
+      "weight": 0.35
+    },
+    {
+      "prey": "microphytes",
+      "predator": "paua",
+      "weight": 0.05
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "paua",
+      "weight": 0.05
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "kina",
+      "weight": 0.6
+    },
+    {
+      "prey": "crustose-macroalgae",
+      "predator": "kina",
+      "weight": 0.15
+    },
+    {
+      "prey": "foliose-macroalgae",
+      "predator": "kina",
+      "weight": 0.15
+    },
+    {
+      "prey": "microphytes",
+      "predator": "kina",
+      "weight": 0.05
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "kina",
+      "weight": 0.05
+    },
+    {
+      "prey": "birds",
+      "predator": "mobile-invert-carnivores",
+      "weight": 1e-06
+    },
+    {
+      "prey": "kina",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "lobster",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.0004
+    },
+    {
+      "prey": "mobile-invert-herbivores",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "paua",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "sea-cucumber",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.06
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.43
+    },
+    {
+      "prey": "sponges",
+      "predator": "mobile-invert-carnivores",
+      "weight": 0.07
+    },
+    {
+      "prey": "bacteria",
+      "predator": "sea-cucumber",
+      "weight": 1.0
+    },
+    {
+      "prey": "bacteria",
+      "predator": "phytal-infaunal-inverts",
+      "weight": 0.25
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "phytal-infaunal-inverts",
+      "weight": 0.25
+    },
+    {
+      "prey": "microphytes",
+      "predator": "phytal-infaunal-inverts",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "phytal-infaunal-inverts",
+      "weight": 0.25
+    },
+    {
+      "prey": "bacteria",
+      "predator": "sponges",
+      "weight": 0.3
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "sponges",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sponges",
+      "weight": 0.4
+    },
+    {
+      "prey": "bacteria",
+      "predator": "sessile-invertebrates",
+      "weight": 0.3
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "sessile-invertebrates",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sessile-invertebrates",
+      "weight": 0.4
+    },
+    {
+      "prey": "meso-macrozooplankton",
+      "predator": "cryptic-fishes",
+      "weight": 0.17
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "cryptic-fishes",
+      "weight": 0.58
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "cryptic-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "kina",
+      "predator": "invert-feeding-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "mobile-invert-carnivores",
+      "predator": "invert-feeding-fish",
+      "weight": 0.31
+    },
+    {
+      "prey": "mobile-invert-herbivores",
+      "predator": "invert-feeding-fish",
+      "weight": 0.12
+    },
+    {
+      "prey": "paua",
+      "predator": "invert-feeding-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "invert-feeding-fish",
+      "weight": 0.17
+    },
+    {
+      "prey": "sessile-invertebrates",
+      "predator": "invert-feeding-fish",
+      "weight": 0.33
+    },
+    {
+      "prey": "sponges",
+      "predator": "invert-feeding-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "cryptic-fishes",
+      "predator": "piscivorous-fish",
+      "weight": 0.09
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "piscivorous-fish",
+      "weight": 0.09
+    },
+    {
+      "prey": "invert-feeding-fish",
+      "predator": "piscivorous-fish",
+      "weight": 0.21
+    },
+    {
+      "prey": "planktivorous-fish",
+      "predator": "piscivorous-fish",
+      "weight": 0.53
+    },
+    {
+      "prey": "bacteria",
+      "predator": "planktivorous-fish",
+      "weight": 0.26
+    },
+    {
+      "prey": "meso-macrozooplankton",
+      "predator": "planktivorous-fish",
+      "weight": 0.71
+    },
+    {
+      "prey": "phytal-infaunal-inverts",
+      "predator": "planktivorous-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "canopy-macroalgae",
+      "predator": "herbivorous-fish",
+      "weight": 0.24
+    },
+    {
+      "prey": "crustose-macroalgae",
+      "predator": "herbivorous-fish",
+      "weight": 0.09
+    },
+    {
+      "prey": "foliose-macroalgae",
+      "predator": "herbivorous-fish",
+      "weight": 0.67
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "meso-macrozooplankton",
+      "weight": 0.72
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "meso-macrozooplankton",
+      "weight": 0.21
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microzooplankton",
+      "weight": 0.23
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 0.67
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 0.82
+    }
+  ]
+}

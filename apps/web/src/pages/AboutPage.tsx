@@ -410,6 +410,46 @@ const webSources = [
     href: 'https://doi.org/10.1007/s10021-022-00768-3',
     note: 'Lovvorn 2023, Ecosystems 26:457-472 (Supplementary Appendix Table A1, open DOCX) — food-web model of the oligosaline Chara wetlands (lakes George & Nelson) in Wyoming\'s Laramie Basin, 16 groups with per-group diets traced to the literature; measured basal layer from Hart & Lovvorn 2003, Ecology 84:3317-3326 (open access) and field damselfly diets from Hart & Lovvorn 2005, Hydrobiologia 541:45-54; composite badge with model-balanced diet disclosure (vertebrate predators unresolvable: Wollheim & Lovvorn 1995 and Andrei et al. 2008 full texts closed).',
   },
+  {
+    name: 'Bandon Bay (2016)',
+    href: 'https://doi.org/10.21315/tlsr2023.34.2.6',
+    note: 'Sawusdee, Koolkalya, Thapanand & Jutagate 2023, Tropical Life Sciences Research 34(2):109-130 (open access, CC BY 4.0); 2016 post-stocking Ecopath model of ten years of blue swimming crab banks, diet composition matrix Table 5 and balanced parameters Table 3, 26 groups pooled to 25 nodes (scads and unidentified carangids merged); 12 within-group self-loops omitted.',
+  },
+  {
+    name: 'Hauraki Gulf (baseline model)',
+    href: 'https://webstatic.niwa.co.nz/library/NZAEBR-301.pdf',
+    note: 'Pinkerton, Moore & O\'Driscoll 2023, NZAEBR No. 301 (open NIWA report PDF, Crown copyright Fisheries New Zealand); Appendix 5 balanced diet matrix Table A10a-b and parameters Table A9 (48 groups, no printed TL column), pooled 48 -> 25 nodes along source guilds; 119 weighted diet-share edges plus 13 qualitative "0.00" (<0.5%) trace links; trophic levels computed structurally from the diet matrix (producers/detritus TL 1) and disclosed, self-loops omitted.',
+  },
+  {
+    name: 'Otago Harbour Intertidal Mudflats',
+    href: 'https://doi.org/10.6084/m9.figshare.3552063.v1',
+    note: 'Mouritsen, Poulin, McLaughlin & Thieltges 2011, Ecology 92:2006 / Ecological Archives E092-173 via official figshare archive (CC0 mirror; archive non-commercial scholarly-citation terms also stated); 180 stage nodes / 142 species and 1,924 links pooled to 25 nodes and 173 qualitative consumer-resource links (diet fractions 100% blank in source); 1 non-trophic commensalism row excluded and self-loops omitted; non-lethal parasitism/castration links disclosed.',
+  },
+  {
+    name: 'Kerguelen Plateau',
+    href: 'https://doi.org/10.3389/fmars.2020.00641',
+    note: 'Subramaniam et al. 2020, Frontiers in Marine Science 7:641 (open access, CC BY 4.0), Data Sheet 1 Tables A1 & A2 balanced Ecopath model (from Subramaniam et al. 2020, Deep-Sea Research II 174:104787); 28 groups pooled to 25 nodes (toothfish stanzas, non-myctophid mesopelagics, and carcass + detritus merged), 134 published diet-share edges, 5 cannibalism self-loops omitted; species descriptions cross-checked against open DSR II Appendix A.',
+  },
+  {
+    name: 'Taputeranga Marine Reserve (pre-reserve 2008)',
+    href: 'https://www.isimip.org/media/impact_model_attachments/710-Eddy_et_al._2014_Ecological_Modelling.pdf',
+    note: 'Eddy et al. 2014, Ecological Modelling 275:48-72 (open ISIMIP mirror PDF; DOI 10.1016/j.ecolmodel.2013.12.006); Table 2 pre-MR 2008 diet matrix, Table 1 initial biomass and Table 4 published TLs, all 24 functional groups kept 1:1 (72 off-diagonal weighted links, 5 self-loops omitted). Shipped as Wellington / Taputeranga sibling model for candidate te-tapuwae-reef per verified spec\'s explicit parameterisation caveat, not labelled Te Tapuwae.',
+  },
+  {
+    name: 'East Bass Strait (1994)',
+    href: 'https://www.frdc.com.au/sites/default/files/products/2002-028-DLD.pdf',
+    note: 'Bulman et al. 2006, FRDC Final Report 2002/028 (open report PDF, CSIRO/FRDC copyright 2005); Table 2 balanced diet matrix and Table 26 parameters for the 57-group 1994 eastern Bass Strait model (54 consumers; report group count, not the later 59-group EcoBase #406 revision), pooled to 25 nodes with 170 weighted edges; external Import row omitted per house convention (5 groups carry import shares disclosed per node) and self-loops omitted.',
+  },
+  {
+    name: 'North West Shelf (late 1980s)',
+    href: 'https://library.dbca.wa.gov.au/FullTextFiles/064833.pdf',
+    note: 'Bulman 2006, NWSJEMS Technical Report No. 9 (open WA DBCA library PDF); report Table 4.5.1 final balanced diet matrix and Table 7.2.1 balanced parameters/TLs for the late-1980s 37-group model (33 consumers), pooled to 25 nodes with 182 weighted edges; printed weights used verbatim (column 14 sums to 0.983 as printed), EcoBase #405 XML variant not mixed in, self-loops omitted.',
+  },
+  {
+    name: 'Chatham Rise',
+    href: 'https://www.epa.govt.nz/assets/FileAPI/proposal/EEZ000006/Applicants-proposal-documents/bd7633238b/EEZ000006-Appendix22-Pinkerton-Trophic-model.pdf',
+    note: 'Pinkerton 2013, NIWA Client Report WLG2013-17 (grey-literature agency client report, non-peer-reviewed; open statutory Appendix 22 in EPA NZ record EEZ000006, all rights reserved — facts transcribed with attribution); balanced Tables 7a/7b diet matrix and Tables 6 & 8 parameters for the 37-group model (Oct 2002-Dec 2007 budget), pooled to 25 nodes with 108 weighted edges plus 10 qualitative "0.00" (<0.5%) trace links.',
+  },
 ]
 
 function ArrowUpRightIcon() {

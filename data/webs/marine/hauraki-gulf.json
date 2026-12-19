@@ -1,0 +1,1062 @@
+{
+  "meta": {
+    "id": "hauraki-gulf",
+    "name": "Hauraki Gulf (baseline model)",
+    "location": "Hauraki Gulf, North Island, New Zealand",
+    "biome": "marine",
+    "lat": -36.6,
+    "lng": 175.1,
+    "provenance": "empirical",
+    "tagline": "Small pelagic fish and plankton pathways in a 48-group New Zealand coastal model — phytoplankton loss collapses 6 nodes",
+    "citations": [
+      "Pinkerton, M.H., Moore, B.R. & O'Driscoll, R.L. (2023). Role of low- and mid-trophic level fish in the Hauraki Gulf ecosystem. New Zealand Aquatic Environment and Biodiversity Report No. 301 (NZAEBR 301), Fisheries New Zealand, Wellington, 126 p. ISBN 978-1-99-106262-8. Open PDF: https://webstatic.niwa.co.nz/library/NZAEBR-301.pdf (Appendix 5: Table A9 baseline balanced model parameters; Tables A10a–b diet from the baseline balanced model).",
+      "Pinkerton, M.H. et al. (2015). Changes to the food-web of the Hauraki Gulf during the period of human occupation: a mass-balance model approach. New Zealand Aquatic Environment and Biodiversity Report No. 160 (AEBR 160), Ministry for Primary Industries / Fisheries New Zealand. Open PDF: https://fs.fish.govt.nz/Page.aspx?pk=113&dk=23958 (parent model family referenced by NZAEBR-301 for baseline structure and historical context; all diet weights and parameters in this JSON come from NZAEBR-301 Appendix 5)."
+    ],
+    "sourceUrl": "https://webstatic.niwa.co.nz/library/NZAEBR-301.pdf",
+    "licenseNote": "Source and license: Pinkerton, Moore & O'Driscoll (2023), NZAEBR No. 301, Appendix 5 'Baseline balanced model parameters' (open PDF https://webstatic.niwa.co.nz/library/NZAEBR-301.pdf). Copyright notice in report: '© Crown Copyright – Fisheries New Zealand' (ISSN 1179-6480 online, ISBN 978-1-99-106262-8 online). Data values are transcribed facts with full citation. Verified Stage-2 matrix location followed exactly: Appendix 5 of NZAEBR-301 (balanced parameters Table A9 for 48 groups; baseline diet matrices Table A10a predators 1–21 [PDF pp. 127–128] and Table A10b predators 22–39, 44–45 [PDF pp. 128–129]). Present-day baseline balanced model chosen (not the five-period historical AEBR 160 models); model balancing combined carbon flow constraints with 23 trophic-level constraints and stable-isotope/FishBase TL priors (§2.9, §3.5).\n\nCuration & node granularity: 48 source groups mapped exhaustively to 25 nodes (every source group assigned to exactly one node; no species splits; zero inter-group links invented). Node membership: seabirds [Seabirds] <- source groups: 1 (Birds); cetaceans [Cetaceans] <- source groups: 2 (Cetaceans); crayfish [Crayfish (red rock lobster)] <- source groups: 3 (Crayfish); crabs-and-predatory-benthos [Crabs & predatory benthos] <- source groups: 4 (Crabs), 5 (Seastars), 7 (Gastropods_carn); benthic-grazers [Benthic grazers] <- source groups: 6 (Urchins), 8 (Gastropods_graz); bivalves-and-sessile [Bivalves & sessile invertebrates] <- source groups: 10 (Bivalves), 11 (Sponges), 12 (Encrusting); small-benthos [Sea cucumbers & small benthos] <- source groups: 9 (Sea_cucumbers), 13 (Macrobenthos), 14 (Meiobenthos); squid-octopus [Squids & octopuses] <- source groups: 33 (Squid), 34 (Octopus); snapper [Snapper] <- source groups: 15 (Snapper); jack-mackerels [Jack mackerels] <- source groups: 16 (Jack_mackerels); blue-mackerel [Blue mackerel] <- source groups: 17 (Blue_mackerel); kahawai [Kahawai] <- source groups: 21 (Kahawai); sharks-rig [Sharks & rig] <- source groups: 22 (Rig), 30 (Sharks); other-pelagic-fish [Other pelagic fishes] <- source groups: 24 (Trevally), 25 (Barracouta), 26 (Skipjack), 31 (Pelagic_fish_large), 32 (Pelagic_fish_small); demersal-reef-fish [Other demersal & reef fishes] <- source groups: 18 (Gurnard), 19 (Leatherjacket), 20 (Tarakihi), 23 (Flatfish), 27 (Reef_fish_large), 28 (Reef_fish_small), 29 (Demersal_fish); gelatinous-zooplankton [Gelatinous zooplankton] <- source groups: 35 (Gelatinous); macrozooplankton [Macrozooplankton] <- source groups: 36 (Macrozoo); mesozooplankton [Mesozooplankton] <- source groups: 37 (Mesozoo); microzooplankton [Microzooplankton] <- source groups: 38 (Microzoo); nanozooplankton [Nanozooplankton] <- source groups: 39 (Nanozoo); phytoplankton [Phytoplankton] <- source groups: 40 (Phytoplankton); coastal-producers [Coastal macrophytes & microphytes] <- source groups: 41 (Macroalgae), 42 (Mangrove_seagrass), 43 (Microphtyes); bacteria [Bacteria] <- source groups: 44 (Bacteria_water), 45 (Bacteria_benthic); carcasses [Carcasses] <- source groups: 46 (Carcasses); detritus [Detritus] <- source groups: 47 (Detritus_water), 48 (Detritus_benthic).\n\nCurator pooling merges non-key fish size/reef guilds and benthic guilds to reach 25 nodes (research aggregation plan called for ~20–24 nodes keeping key fish/birds/cetaceans and merging benthic/zooplankton/bacteria-detritus guilds; we keep more plankton resolution and pool fish guilds accordingly). Granularity correction vs Stage 2: the report's 12 'key' fish groups (Table 1 / §2.9) include Jack mackerels (Trachurus declivis, T. novaezelandiae, T. murphyi per Table 1) and Flatfish (Pleuronectidae), which are multi-species pools — marked functional-group. Snapper (Chrysophrys auratus), Blue mackerel (Scomber australasicus) and Kahawai (Arripis trutta) kept here are single-species compartments and marked species; Rig (Mustelus lenticulatus, single species in Table 1) is pooled with the Sharks guild and labelled functional-group.\n\nEdges: 132 total (119 weighted diet-share edges = 90.2%, 13 qualitative edges = 9.8%; weights rounded to 6 decimals, none dropped to zero). Weights come only from positive numeric cells of Table A10 ('Diet from the baseline balanced model... proportions of prey by weight in diet of each predator'). For 1:1 predator groups mapped to a single-prey pool the printed fraction is kept verbatim; when prey groups are pooled their printed weights are summed, and when predator groups are pooled component diets are averaged weighted by annual consumption Q = B x (Q/B) from Table A9 (units gC m⁻² x y⁻¹ = gC m⁻² y⁻¹). Printed Table A10 numeric positive column sums (including diagonal self-loops, excluding '0.00' traces) range from 0.98 to 1.01; no renormalization was applied. Table A10 prints no Import row.\n\nTrace '0.00' cells (caption rule: '0.00' entries represent diet fractions >0% and <0.5% (Table A10 footnote)): exact cell/pair checksum — 73 source '0.00' cells = 17 within-pool cells (omitted with self-loops) + 56 cross-pool source cells; those cross-pool cells collapse to 34 unique node pairs, of which 13 are drawn as qualitative dashed links (no invented weight assigned to '0.00') and 21 coincide with an existing weighted link and are not duplicated.\n\nWithin-node self-loop flows omitted per house convention (summed/weighted source diet fraction omitted per node id): {\"demersal-reef-fish\": 0.0229, \"macrozooplankton\": 0.15, \"mesozooplankton\": 0.22, \"nanozooplankton\": 0.14, \"other-pelagic-fish\": 0.0184, \"small-benthos\": 0.0675, \"squid-octopus\": 0.0089}.\n\nTrophic levels:  Layout hints and rendered layout: node.layout records curated seed coordinates in normalized 0-100 space (layout.x seeds the initial within-band node order before the app runs its 24 deterministic barycenter sweeps; layout.y records band hints 5/27/50/73/95). Final on-screen positions are computed deterministically by the app's computeLayout: five trophic bands quantized from trophicLevel (band 1 Producers & detritus: 1 <= TL < 1.8; band 2 Primary consumers: 1.8 <= TL < 2.6; band 3 Mid-level consumers: 2.6 <= TL < 3.4; band 4 Upper-level consumers: 3.4 <= TL < 4.2; band 5 Apex predators: TL >= 4.2), with evenly spaced x positions within each band on one shared band-center y. Trophic-level inversions in drawn edges (10, source/pooling-inherent, kept for trophic honesty): Squids & octopuses (TL 3.75) -> Crabs & predatory benthos (TL 2.89); Bivalves & sessile invertebrates (TL 2.4) -> Benthic grazers (TL 2.15); Blue mackerel (TL 4.01) -> Sharks & rig (TL 4.0); Kahawai (TL 4.13) -> Sharks & rig (TL 4.0); Squids & octopuses (TL 3.75) -> Other pelagic fishes (TL 3.5); Blue mackerel (TL 4.01) -> Other demersal & reef fishes (TL 3.41); Jack mackerels (TL 3.68) -> Other demersal & reef fishes (TL 3.41); Snapper (TL 3.69) -> Other demersal & reef fishes (TL 3.41); Other pelagic fishes (TL 3.5) -> Other demersal & reef fishes (TL 3.41); Squids & octopuses (TL 3.75) -> Other demersal & reef fishes (TL 3.41).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Single Hauraki Gulf seabird assemblage of 37 species considered in the model (26 breeding in the gulf and non-breeding visitors), combining species-level biomass, diet and energetics. Aggregation statement: Matches the source model's own single Birds functional group (#1), which already pools 37 seabird species because the model combines species-level parameters into one avian predator compartment (§2.4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Macrozooplankton (32.0%), Jack mackerels (18.0%), Blue mackerel (15.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 2 documented trace prey node(s) drawn as qualitative dashed edges: Other demersal & reef fishes, Squids & octopuses. Reported biomass (metrics.biomass) = 0.00139 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 4.20 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.00139
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "cetaceans",
+      "displayName": "Cetaceans",
+      "kind": "functional-group",
+      "trophicLevel": 4.71,
+      "functionalRole": "top-consumer",
+      "description": "Marine mammal group covering the cetaceans occurring in Hauraki Gulf; the report states the Birds/Cetaceans compartments include 37 bird and 7 cetacean species, with biomass dominated by common dolphins (Delphinus sp.), bottlenose dolphins (Tursiops truncatus) and Bryde's whales (Balaenoptera edeni). Aggregation statement: Matches the source model's single Cetaceans functional group (#2), which pools the model's cetacean species into one compartment (§2.2, §2.5, p. 4). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Sharks & rig (22.0%), Other pelagic fishes (22.0%), Jack mackerels (16.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.00174 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 4.71 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.00174
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "crayfish",
+      "displayName": "Crayfish (red rock lobster)",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "Red rock lobster (crayfish) compartment of the rocky-reef benthic predator guild; the source tracks this compartment separately from true crabs. Aggregation statement: Matches the source model's single Crayfish functional group (#3), kept at source resolution (§2.2). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Crabs & predatory benthos (36.0%), Benthic grazers (20.0%), Bivalves & sessile invertebrates (19.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 1 drawn consumer node(s) (for example Squids & octopuses). Reported biomass (metrics.biomass) = 0.00654 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 3.62 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.00654
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "crabs-and-predatory-benthos",
+      "displayName": "Crabs & predatory benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mobile carnivorous bottom invertebrates — crabs, predatory sea stars and carnivorous gastropods/sea slugs — that hunt or scavenge on the seafloor. Aggregation statement: Pools source groups 4 (Crabs), 5 (Seastars) and 7 (Gastropods_carn: carnivorous gastropods and sea slugs) as mobile predatory benthic invertebrates to fit the 25-node ceiling while keeping grazers, filter feeders and fish guilds separate. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Sea cucumbers & small benthos (33.6%), Bivalves & sessile invertebrates (21.2%), Coastal macrophytes & microphytes (15.3%) (summed drawn in-web weights = 0.998; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 8 drawn consumer node(s) (for example Crayfish (red rock lobster), Kahawai, Other demersal & reef fishes). Reported biomass (metrics.biomass) = 0.914 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.914
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "benthic-grazers",
+      "displayName": "Benthic grazers",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous and detritivorous seafloor grazers — sea urchins, grazing gastropods and chitons (§2.2) — that scrape microalgae and macroalgal tissue from rock and sediment. Aggregation statement: Pools source groups 6 (Urchins) and 8 (Gastropods_graz, described in §2.2 as herbivorous/detritivorous gastropods and chiton) into one herbivorous/detritivorous grazer guild because both feed low on the benthic producer/detritus pathway. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (58.2%), Coastal macrophytes & microphytes (24.7%), Bacteria (15.8%) (summed drawn in-web weights = 0.991; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 8 drawn consumer node(s) (for example Crabs & predatory benthos, Crayfish (red rock lobster), Other demersal & reef fishes). Reported biomass (metrics.biomass) = 0.683 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.683
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "bivalves-and-sessile",
+      "displayName": "Bivalves & sessile invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Sessile and slow-moving filter/suspension feeders — bivalves, sponges and other encrusting invertebrates — drawing particles and plankton from the water column. Aggregation statement: Pools source groups 10 (Bivalves), 11 (Sponges) and 12 (Encrusting/other encrusting invertebrates) as suspension-feeding benthic invertebrates so benthic filter feeders remain represented without fragmenting the graph. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (58.8%), Bacteria (13.4%), Microzooplankton (10.4%) (summed drawn in-web weights = 1.009; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 10 drawn consumer node(s) (for example Benthic grazers, Crabs & predatory benthos, Crayfish (red rock lobster)). Reported biomass (metrics.biomass) = 2.468 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 2.468
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "small-benthos",
+      "displayName": "Sea cucumbers & small benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.68,
+      "functionalRole": "primary-consumer",
+      "description": "Deposit- and sediment-associated benthic fauna: sea cucumbers alongside benthic macrofauna and meiofauna (§2.2) that process organic matter in sediment. Aggregation statement: Pools source groups 9 (Sea_cucumbers), 13 (Macrobenthos/benthic macrofauna) and 14 (Meiobenthos/benthic meiofauna) as sediment-associated benthic invertebrates to condense three low-trophic benthic compartments into one node. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Bacteria (54.0%), Phytoplankton (22.7%), Coastal macrophytes & microphytes (10.3%) (summed drawn in-web weights = 0.939; omitted within-node self-loop/cannibalism share = 0.0675). It is consumed by 8 drawn consumer node(s) (for example Crabs & predatory benthos, Crayfish (red rock lobster), Jack mackerels). Reported biomass (metrics.biomass) = 1.425 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 1.425
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "squid-octopus",
+      "displayName": "Squids & octopuses",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Cephalopod consumers — squids and octopuses — important mid-to-upper level predators of crustaceans and small fishes and prey for larger fish and air-breathing predators. Aggregation statement: Pools the source's two cephalopod compartments 33 (Squid) and 34 (Octopus) into one cephalopod functional group (§2.2), conserving their shared trophic position while merging species/stage detail the source itself kept at guild level. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Crabs & predatory benthos (22.3%), Macrozooplankton (19.9%), Mesozooplankton (18.6%) (summed drawn in-web weights = 0.986; omitted within-node self-loop/cannibalism share = 0.0089). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Other demersal & reef fishes. It is consumed by 6 drawn consumer node(s) (for example Cetaceans, Crabs & predatory benthos, Other demersal & reef fishes). Reported biomass (metrics.biomass) = 0.0187 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.0187
+      },
+      "layout": {
+        "x": 18.5,
+        "y": 73
+      }
+    },
+    {
+      "id": "snapper",
+      "displayName": "Snapper",
+      "kind": "species",
+      "trophicLevel": 3.69,
+      "functionalRole": "top-consumer",
+      "description": "Australasian snapper (Chrysophrys auratus), an iconic Hauraki Gulf reef/demersal predatory fish and major target of the gulf's commercial, recreational and customary fisheries (Table 1, §2.6). In the drawn web its largest documented in-web diet shares are from Crabs & predatory benthos (58.0%), Bivalves & sessile invertebrates (15.0%), Benthic grazers (13.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Other pelagic fishes. It is consumed by 2 drawn consumer node(s) (for example Other demersal & reef fishes, Sharks & rig). Reported biomass (metrics.biomass) = 0.305 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 3.69 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.305
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 73
+      },
+      "alsoKnownAs": [
+        "Chrysophrys auratus"
+      ]
+    },
+    {
+      "id": "jack-mackerels",
+      "displayName": "Jack mackerels",
+      "kind": "functional-group",
+      "trophicLevel": 3.68,
+      "functionalRole": "top-consumer",
+      "description": "Jack mackerels (Trachurus spp. — Table 1 lists Trachurus declivis, T. novaezelandiae and T. murphyi) forming a mid-trophic forage bottleneck between zooplankton and larger fish and marine predators. Aggregation statement: Matches the source's Jack_mackerels compartment (#16): NOT a single species — Table 1 groups three Trachurus species (and genus Trachurus spp.), so kind is functional-group rather than species. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (49.0%), Gelatinous zooplankton (27.0%), Sea cucumbers & small benthos (23.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Other pelagic fishes. It is consumed by 4 drawn consumer node(s) (for example Cetaceans, Other demersal & reef fishes, Seabirds). Reported biomass (metrics.biomass) = 0.166 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 3.68 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.166
+      },
+      "layout": {
+        "x": 39.5,
+        "y": 73
+      }
+    },
+    {
+      "id": "blue-mackerel",
+      "displayName": "Blue mackerel",
+      "kind": "species",
+      "trophicLevel": 4.01,
+      "functionalRole": "top-consumer",
+      "description": "Blue (English) mackerel (Scomber australasicus), a small/mid-pelagic planktivorous fish linking zooplankton production to larger predators and fisheries. In the drawn web its largest documented in-web diet shares are from Macrozooplankton (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Mesozooplankton. It is consumed by 4 drawn consumer node(s) (for example Cetaceans, Other demersal & reef fishes, Seabirds). Reported biomass (metrics.biomass) = 0.153 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 4.01 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.153
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      },
+      "alsoKnownAs": [
+        "Scomber australasicus"
+      ]
+    },
+    {
+      "id": "kahawai",
+      "displayName": "Kahawai",
+      "kind": "species",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Kahawai (Arripis trutta), a fast-swimming coastal predatory fish feeding on smaller fishes and crustaceans. In the drawn web its largest documented in-web diet shares are from Other pelagic fishes (52.0%), Mesozooplankton (34.0%), Crabs & predatory benthos (11.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 2 documented trace prey node(s) drawn as qualitative dashed edges: Bivalves & sessile invertebrates, Sea cucumbers & small benthos. It is consumed by 1 drawn consumer node(s) (for example Sharks & rig). Reported biomass (metrics.biomass) = 0.0396 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 4.13 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.0396
+      },
+      "layout": {
+        "x": 60.5,
+        "y": 73
+      },
+      "alsoKnownAs": [
+        "Arripis trutta"
+      ]
+    },
+    {
+      "id": "sharks-rig",
+      "displayName": "Sharks & rig",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Sharks and rig (school shark, Mustelus lenticulatus) — mid-to-top demersal and coastal predatory fishes near the upper trophic levels of the gulf. Aggregation statement: Pools source group 22 (Rig, a single shark species Mustelus lenticulatus per Table 1) with group 30 (Sharks, a guild including bronze whaler, carpet shark, school shark and dogfish taxa) as a shark/elasmobranch predator guild to stay within 25 nodes. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Crabs & predatory benthos (38.6%), Sea cucumbers & small benthos (30.6%), Other demersal & reef fishes (17.3%) (summed drawn in-web weights = 0.996; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Benthic grazers. It is consumed by 1 drawn consumer node(s) (for example Cetaceans). Reported biomass (metrics.biomass) = 0.0362 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.0362
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "other-pelagic-fish",
+      "displayName": "Other pelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pelagic predatory and forage fishes beyond blue mackerel and jack mackerels: trevally, barracouta, skipjack tuna and the source's large and small pelagic/mesopelagic fish guilds. Aggregation statement: Pools source groups 24 (Trevally), 25 (Barracouta), 26 (Skipjack tuna) and 31–32 (Pelagic_fish_large and Pelagic_fish_small guilds) as other pelagic fishes to fit ≤25 nodes while retaining snapper, blue mackerel and jack mackerels at individual resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (73.7%), Coastal macrophytes & microphytes (7.4%), Sea cucumbers & small benthos (5.8%) (summed drawn in-web weights = 0.980; omitted within-node self-loop/cannibalism share = 0.0184). It is consumed by 8 drawn consumer node(s) (for example Cetaceans, Jack mackerels, Kahawai). Reported biomass (metrics.biomass) = 0.1556 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.1556
+      },
+      "layout": {
+        "x": 81.5,
+        "y": 73
+      }
+    },
+    {
+      "id": "demersal-reef-fish",
+      "displayName": "Other demersal & reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Demersal and rocky-reef fishes not kept separate: red gurnard, leatherjacket, tarakihi, flatfish (Pleuronectidae), the large and small reef fish guilds and the general demersal fish guild (Table 1, §2.2). Aggregation statement: Pools source groups 18 (Gurnard), 19 (Leatherjacket), 20 (Tarakihi), 23 (Flatfish, Pleuronectidae), 27 (Reef_fish_large), 28 (Reef_fish_small) and 29 (Demersal_fish) into one bottom/reef-associated fish guild; groups 19, 23, 27, 28, 29 are themselves multi-species guilds in Table 1. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Sea cucumbers & small benthos (31.1%), Crabs & predatory benthos (18.8%), Coastal macrophytes & microphytes (15.6%) (summed drawn in-web weights = 0.968; omitted within-node self-loop/cannibalism share = 0.0229). Also linked to 2 documented trace prey node(s) drawn as qualitative dashed edges: Other pelagic fishes, Squids & octopuses. It is consumed by 6 drawn consumer node(s) (for example Cetaceans, Crayfish (red rock lobster), Seabirds). Reported biomass (metrics.biomass) = 0.2551 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 0.2551
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "gelatinous-zooplankton",
+      "displayName": "Gelatinous zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gelatinous zooplankton including salps and jellyfish-like plankton (§2.2) that graze small plankton and channel energy toward specialized predators. Aggregation statement: Matches the source's single Gelatinous functional group (#35, described in §2.2 as gelatinous zooplankton including salps). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Microzooplankton (25.0%), Nanozooplankton (25.0%), Phytoplankton (20.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Jack mackerels, Other demersal & reef fishes, Other pelagic fishes). Reported biomass (metrics.biomass) = 0.0237 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 2.90 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.0237
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "macrozooplankton",
+      "displayName": "Macrozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larger zooplankton (macrozooplankton) grazing and preying in the water column and transferring plankton production to fish and larger invertebrates. Aggregation statement: Matches the source's Macrozoo compartment (#36) one-to-one (functional group kept at source granularity). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (35.0%), Phytoplankton (28.0%), Detritus (12.0%) (summed drawn in-web weights = 0.850; omitted within-node self-loop/cannibalism share = 0.1500). It is consumed by 8 drawn consumer node(s) (for example Blue mackerel, Cetaceans, Jack mackerels). Reported biomass (metrics.biomass) = 0.186 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 3.01 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.186
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.66,
+      "functionalRole": "primary-consumer",
+      "description": "Medium-sized mesozooplankton (largely copepod-type grazers) grazing phytoplankton and microplankton and feeding small pelagic fishes. Aggregation statement: Matches the source's Mesozoo compartment (#37) one-to-one (functional group kept at source granularity). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (47.0%), Nanozooplankton (17.0%), Microzooplankton (8.0%) (summed drawn in-web weights = 0.770; omitted within-node self-loop/cannibalism share = 0.2200). It is consumed by 10 drawn consumer node(s) (for example Blue mackerel, Gelatinous zooplankton, Jack mackerels). Reported biomass (metrics.biomass) = 0.405 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 2.66 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.405
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.37,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic microplankton — ciliates and similar microzooplankton (§2.2) — grazing nanoplankton and phytoplankton in the microbial loop. Aggregation statement: Matches the source's Microzoo compartment (#38, described in §2.2 as heterotrophic microplankton/ciliates) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (39.0%), Detritus (26.0%), Bacteria (21.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Bivalves & sessile invertebrates, Gelatinous zooplankton, Macrozooplankton). Reported biomass (metrics.biomass) = 0.121 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 2.37 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.121
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "nanozooplankton",
+      "displayName": "Nanozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.16,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic nanoplankton (flagellates, §2.2) linking bacteria and small particles to larger plankton consumers in the microbial food web. Aggregation statement: Matches the source's Nanozoo compartment (#39, described in §2.2 as heterotrophic nanoplankton/flagellates) one-to-one as a functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (86.0%) (summed drawn in-web weights = 0.860; omitted within-node self-loop/cannibalism share = 0.1400). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Bacteria. It is consumed by 5 drawn consumer node(s) (for example Bivalves & sessile invertebrates, Gelatinous zooplankton, Macrozooplankton). Reported biomass (metrics.biomass) = 0.189 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: structural matrix-inversion TL 2.16 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals — Appendix 5 does not print a model TL column.",
+      "metrics": {
+        "biomass": 0.189
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic phytoplankton — the dominant primary producer of Hauraki Gulf, supplying about 90% of the baseline model's net primary production of 201 gC m⁻² y⁻¹ (§3.5). Aggregation statement: Matches the source's single Phytoplankton compartment (#40), kept separate from macroalgae, microphytes and mangrove/seagrass producers because it dominates model primary production. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 7 drawn consumer node(s) (for example Bivalves & sessile invertebrates, Gelatinous zooplankton, Macrozooplankton). Reported biomass (metrics.biomass) = 1.024 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — source group value). Trophic level: TL 1.0 (basal producer/detrital pool; standard Lindeman baseline).",
+      "metrics": {
+        "biomass": 1.024
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "coastal-producers",
+      "displayName": "Coastal macrophytes & microphytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic and coastal primary producers — macroalgae, microphytes (benthic microalgae) and the mangrove/seagrass/saltmarsh group (§2.2, Table A9). Aggregation statement: Pools the three non-phytoplankton producer groups 41 (Macroalgae), 42 (Mangrove_seagrass, covering mangrove/seagrass/saltmarsh per §2.2) and 43 (Microphytes, printed 'Microphtyes' in Table A9) into one coastal/benthic producer guild to fit the 25-node ceiling; note the source spells group 43 'Microphtyes'. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 6 drawn consumer node(s) (for example Benthic grazers, Crabs & predatory benthos, Crayfish (red rock lobster)). Reported biomass (metrics.biomass) = 11.516 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: TL 1.0 (basal producer/detrital pool; standard Lindeman baseline).",
+      "metrics": {
+        "biomass": 11.516
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Water-column and benthic bacteria breaking down dissolved and particulate organic matter in the microbial loop (§2.2) and consumed by protozoan and filter-feeding consumers. Aggregation statement: Pools source groups 44 (Bacteria_water) and 45 (Bacteria_benthic) into one microbial decomposer functional group to keep within 25 nodes while preserving water/benthic detritus links (within-pool detritus flows summed into this consumer's diet). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Carcasses. It is consumed by 6 drawn consumer node(s) (for example Benthic grazers, Bivalves & sessile invertebrates, Gelatinous zooplankton). Reported biomass (metrics.biomass) = 1.85 gC m⁻² (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column — summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals — Appendix 5 does not print model TLs.",
+      "metrics": {
+        "biomass": 1.85
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "carcasses",
+      "displayName": "Carcasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Carcasses — dead animal bodies including fishing discards and offal (§3.5, §2.9) scavenged directly by consumers before full bacterial decomposition. Aggregation statement: Matches the source's single Carcasses detrital compartment (#46) one-to-one; the source notes carcasses are scavenged directly unlike microbially recycled detritus (§2.9). Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 4 drawn consumer node(s) (for example Bacteria, Crabs & predatory benthos, Crayfish (red rock lobster)). Trophic level: TL 1.0 (basal producer/detrital pool; standard Lindeman baseline).",
+      "layout": {
+        "x": 64.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic detritus in the water column and on the seabed — the recycled organic-matter pool fuelling bacteria and deposit feeders; the model routes most detrital input through small pelagic particles (§3.5). Aggregation statement: Pools the source's two non-living detrital compartments 47 (Detritus_water) and 48 (Detritus_benthic) into one Detritus node (both non-living, TL 1 baseline pools); non-living carcasses (#46) are kept separate because the source models direct scavenging of carcasses distinctly. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 11 drawn consumer node(s) (for example Bacteria, Benthic grazers, Bivalves & sessile invertebrates). Trophic level: TL 1.0 (basal producer/detrital pool; standard Lindeman baseline).",
+      "layout": {
+        "x": 92.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-grazers",
+      "predator": "seabirds",
+      "weight": 0.02
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "seabirds",
+      "weight": 0.03
+    },
+    {
+      "prey": "blue-mackerel",
+      "predator": "seabirds",
+      "weight": 0.15
+    },
+    {
+      "prey": "carcasses",
+      "predator": "seabirds",
+      "weight": 0.03
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "seabirds",
+      "weight": 0.02
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.03
+    },
+    {
+      "prey": "jack-mackerels",
+      "predator": "seabirds",
+      "weight": 0.18
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "seabirds",
+      "weight": 0.32
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.12
+    },
+    {
+      "prey": "blue-mackerel",
+      "predator": "cetaceans",
+      "weight": 0.13
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "cetaceans",
+      "weight": 0.11
+    },
+    {
+      "prey": "jack-mackerels",
+      "predator": "cetaceans",
+      "weight": 0.16
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "cetaceans",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "cetaceans",
+      "weight": 0.22
+    },
+    {
+      "prey": "sharks-rig",
+      "predator": "cetaceans",
+      "weight": 0.22
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "cetaceans",
+      "weight": 0.12
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "crayfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "crayfish",
+      "weight": 0.19
+    },
+    {
+      "prey": "carcasses",
+      "predator": "crayfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "crayfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "crayfish",
+      "weight": 0.36
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "crayfish",
+      "weight": 0.06
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "crayfish",
+      "weight": 0.16
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.068706
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.211577
+    },
+    {
+      "prey": "carcasses",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.124455
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.152635
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.097891
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.336176
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "crabs-and-predatory-benthos",
+      "weight": 0.006284
+    },
+    {
+      "prey": "bacteria",
+      "predator": "benthic-grazers",
+      "weight": 0.158307
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "benthic-grazers",
+      "weight": 0.003184
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "benthic-grazers",
+      "weight": 0.246816
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-grazers",
+      "weight": 0.582489
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bivalves-and-sessile",
+      "weight": 0.134364
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves-and-sessile",
+      "weight": 0.084186
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "bivalves-and-sessile",
+      "weight": 0.10436
+    },
+    {
+      "prey": "nanozooplankton",
+      "predator": "bivalves-and-sessile",
+      "weight": 0.098134
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves-and-sessile",
+      "weight": 0.58831
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-benthos",
+      "weight": 0.539638
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "small-benthos",
+      "weight": 0.103393
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-benthos",
+      "weight": 0.068929
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-benthos",
+      "weight": 0.227465
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "squid-octopus",
+      "weight": 0.144786
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "squid-octopus",
+      "weight": 0.167061
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "squid-octopus",
+      "weight": 0.222747
+    },
+    {
+      "prey": "crayfish",
+      "predator": "squid-octopus",
+      "weight": 0.016706
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "squid-octopus",
+      "weight": 0.199409
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "squid-octopus",
+      "weight": 0.186115
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "squid-octopus",
+      "weight": 0.048744
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "snapper",
+      "weight": 0.13
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "snapper",
+      "weight": 0.15
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "snapper",
+      "weight": 0.58
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "snapper",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "snapper",
+      "weight": 0.12
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "jack-mackerels",
+      "weight": 0.27
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "jack-mackerels",
+      "weight": 0.01
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "jack-mackerels",
+      "weight": 0.49
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "jack-mackerels",
+      "weight": 0.23
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "blue-mackerel",
+      "weight": 1.0
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "kahawai",
+      "weight": 0.11
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "kahawai",
+      "weight": 0.03
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "kahawai",
+      "weight": 0.34
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "kahawai",
+      "weight": 0.52
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "sharks-rig",
+      "weight": 0.010608
+    },
+    {
+      "prey": "blue-mackerel",
+      "predator": "sharks-rig",
+      "weight": 0.010608
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "sharks-rig",
+      "weight": 0.386133
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "sharks-rig",
+      "weight": 0.17326
+    },
+    {
+      "prey": "jack-mackerels",
+      "predator": "sharks-rig",
+      "weight": 0.010608
+    },
+    {
+      "prey": "kahawai",
+      "predator": "sharks-rig",
+      "weight": 0.06011
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "sharks-rig",
+      "weight": 0.007072
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "sharks-rig",
+      "weight": 0.003536
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "sharks-rig",
+      "weight": 0.306243
+    },
+    {
+      "prey": "snapper",
+      "predator": "sharks-rig",
+      "weight": 0.024751
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "sharks-rig",
+      "weight": 0.003536
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "other-pelagic-fish",
+      "weight": 0.005548
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "other-pelagic-fish",
+      "weight": 0.005658
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "other-pelagic-fish",
+      "weight": 0.074491
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "other-pelagic-fish",
+      "weight": 0.010337
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-pelagic-fish",
+      "weight": 0.03772
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "other-pelagic-fish",
+      "weight": 0.009789
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "other-pelagic-fish",
+      "weight": 0.027851
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-pelagic-fish",
+      "weight": 0.737313
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "other-pelagic-fish",
+      "weight": 0.058006
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "other-pelagic-fish",
+      "weight": 0.013115
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "demersal-reef-fish",
+      "weight": 0.015012
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "demersal-reef-fish",
+      "weight": 0.095279
+    },
+    {
+      "prey": "blue-mackerel",
+      "predator": "demersal-reef-fish",
+      "weight": 0.011224
+    },
+    {
+      "prey": "coastal-producers",
+      "predator": "demersal-reef-fish",
+      "weight": 0.156385
+    },
+    {
+      "prey": "crabs-and-predatory-benthos",
+      "predator": "demersal-reef-fish",
+      "weight": 0.187572
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-reef-fish",
+      "weight": 0.006925
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "demersal-reef-fish",
+      "weight": 0.011224
+    },
+    {
+      "prey": "jack-mackerels",
+      "predator": "demersal-reef-fish",
+      "weight": 0.016909
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "demersal-reef-fish",
+      "weight": 0.004299
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "demersal-reef-fish",
+      "weight": 0.103354
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "demersal-reef-fish",
+      "weight": 0.311223
+    },
+    {
+      "prey": "snapper",
+      "predator": "demersal-reef-fish",
+      "weight": 0.048245
+    },
+    {
+      "prey": "bacteria",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "nanozooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrozooplankton",
+      "weight": 0.12
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.35
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "nanozooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.28
+    },
+    {
+      "prey": "detritus",
+      "predator": "mesozooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.08
+    },
+    {
+      "prey": "nanozooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.17
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.47
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microzooplankton",
+      "weight": 0.21
+    },
+    {
+      "prey": "detritus",
+      "predator": "microzooplankton",
+      "weight": 0.26
+    },
+    {
+      "prey": "nanozooplankton",
+      "predator": "microzooplankton",
+      "weight": 0.14
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 0.39
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nanozooplankton",
+      "weight": 0.86
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 1.0
+    },
+    {
+      "prey": "bacteria",
+      "predator": "nanozooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-grazers",
+      "predator": "sharks-rig",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves-and-sessile",
+      "predator": "kahawai",
+      "qualitative": true
+    },
+    {
+      "prey": "carcasses",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "demersal-reef-fish",
+      "predator": "squid-octopus",
+      "qualitative": true
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "blue-mackerel",
+      "qualitative": true
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "demersal-reef-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "jack-mackerels",
+      "qualitative": true
+    },
+    {
+      "prey": "other-pelagic-fish",
+      "predator": "snapper",
+      "qualitative": true
+    },
+    {
+      "prey": "small-benthos",
+      "predator": "kahawai",
+      "qualitative": true
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "demersal-reef-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "seabirds",
+      "qualitative": true
+    }
+  ]
+}

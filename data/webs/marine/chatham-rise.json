@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "id": "chatham-rise",
+    "name": "Chatham Rise",
+    "location": "Chatham Rise shelf/slope (between 172°E–43°S 250–1250 m contour bounds; ~222,800 km², mean depth 620 m), New Zealand EEZ",
+    "biome": "marine",
+    "lat": -43.5,
+    "lng": 178.5,
+    "provenance": "empirical",
+    "tagline": "Subtropical Front plankton-to-hoki web — mesozooplankton removal collapses mesopelagic fish in wave 1",
+    "citations": [
+      "Pinkerton, M.H. (2013). Ecosystem Modelling of the Chatham Rise. NIWA Client Report No. WLG2013-17 (Project CRP12302), prepared for Chatham Rock Phosphate, April 2013, NIWA, Wellington (60-p report text + Appendices A–H; bound as 184-page PDF in statutory hearing record). Published openly as Appendix 22 of the Marine Consent Application & Environmental Impact Assessment for EEZ000006 (May 2014 Volume Two): https://www.epa.govt.nz/assets/FileAPI/proposal/EEZ000006/Applicants-proposal-documents/bd7633238b/EEZ000006-Appendix22-Pinkerton-Trophic-model.pdf (Table 6 balanced group parameters, PDF p. 26; Table 7a/7b balanced diet parameters, PDF pp. 27–28; Table 8 output parameters and trophic levels, PDF p. 32)."
+    ],
+    "sourceUrl": "https://www.epa.govt.nz/assets/FileAPI/proposal/EEZ000006/Applicants-proposal-documents/bd7633238b/EEZ000006-Appendix22-Pinkerton-Trophic-model.pdf",
+    "licenseNote": "Source and license: Pinkerton, M.H. (2013) 'Ecosystem Modelling of the Chatham Rise', NIWA Client Report No. WLG2013-17 (April 2013), prepared for Chatham Rock Phosphate Ltd, obtained from the open statutory Environmental Protection Authority of New Zealand (EPA NZ) marine-consent record EEZ000006 (Appendix 22 of EIA appendices volume; plain HTTP PDF download verified). Copyright: report front matter states '© All rights reserved. This publication may not be reproduced or copied in any form without the permission of the copyright owner(s)' (NIWA client-report copyright notice). Diet fractions, group names and parameters are factual data transcribed and aggregated with full scholarly attribution and citation. Grey-literature / publication-status disclosure (Stage-1 'preliminary' caveat and Stage-2 verification note): this model is a NIWA CLIENT REPORT, not a peer-reviewed journal paper. Pinkerton (2013) follows two earlier preliminary versions (Pinkerton 2008, 2011a) and represents an updated 37-group balanced model for a typical annual budget over October 2002–December 2007 (§2.2). It meets ECOSYSTEMS.md §5's 'agency report' citation route and the ledger's 'verified (spot check)' status, but its non-journal provenance is explicitly flagged for the Stage-3 human checkpoint. Group-count correction from reading the model PDF: ~49 groups in Stage 1 / 'unverified' in Stage 2 is superseded — the report states 'we use 37 trophic groups' (§2.2.1) and balanced Tables 6, 7a/7b and 8 all list exactly 37 groups. Exact matrix location per verified spec: balanced diet parameters = Tables 7a (predators 1–18) and 7b (predators 19–37, ruled grid cells read via pdfplumber rect-grid extraction) and balanced parameters/TLs = Table 6 and Table 8. Verified balanced group names come from Tables 6/7/8 (all three agree on all 37 names/rows — asserted with zero mismatches). Source table formatting discrepancies documented honestly: (1) Table 1 summary lists only 36 rows numbered 1–36, omitting a separate row for Small_demersal_fish (#14 in Tables 2, 6, 7, 8 and §2.2.1) and using initial row labels Stars_&_crabs, Echinoderms and Decapods where balanced Tables 6–8 use Seastars_&_brittlestars, Echinoids and Arthropods; we map descriptions by name/meaning and never by Table 1 row numbers after 13. (2) In Table 7b the printed header digits skip a label over the 12th data grid column (printed sequence ...27, 28, [blank grid slot], 29, 30, 31... with headers 29–36 shifted one grid slot right); mapping by true ruled-grid column position (index 2 -> group 19 ... index 20 -> group 37) aligns NA columns exactly with the 4 non-consumers (32 Phytoplankton, 35 Carcasses, 36 Detritus_water, 37 Detritus_benthic) and gives Bacteria_water <- Detritus_water 1.00 and Bacteria_sediment <- Detritus_benthic 1.00. Mathematical proof of alignment: published Table 8 trophic levels satisfy the matrix-inversion recursion on these mapped weights within ±0.11 across all 31 living consumers (gap explained by 2-dp rounding and omitted '0.00' trace cells) and §2.5 fixed-TL rules hold exactly for producers/bacteria/detritus.\n\nCuration & node granularity: 37 source groups mapped exhaustively to 25 nodes (every source group assigned to exactly one node; no species splits; zero inter-group links invented). Node membership: birds [Seabirds] <- source groups: 1 (Birds); toothed-whales [Toothed whales & dolphins] <- source groups: 2 (Toothed_whales); baleen-whales [Baleen whales] <- source groups: 3 (Baleen_whales); seals [Seals & sea lions] <- source groups: 4 (Seals); hoki [Hoki] <- source groups: 5 (Hoki); orange-roughy [Orange roughy] <- source groups: 6 (Orange_roughy); oreos-warehous [Oreos & warehous] <- source groups: 7 (Oreos), 8 (Warehous); javelinfish-guilds [Javelinfish guilds] <- source groups: 9 (Large_javelinfish_guild), 10 (Small_javelinfish_guild); hake-guild [Hake guild] <- source groups: 11 (Hake_guild); other-demersal-fish [Other demersal fishes] <- source groups: 12 (Rattails_&_ghost_sharks), 13 (Ling_guild), 14 (Small_demersal_fish); mesopelagic-fish [Mesopelagic fishes] <- source groups: 15 (Mesopelagic_fish); cephalopods [Cephalopods] <- source groups: 16 (Cephalopods); krill [Krill & macrozooplankton] <- source groups: 17 (Macrozoo_krill); gelatinous-zooplankton [Gelatinous macrozooplankton] <- source groups: 18 (Macrozoo_gelatinous); corals-encrusting [Corals & encrusting invertebrates] <- source groups: 19 (Corals), 20 (Encrusting_inverts); seastars-echinoids [Sea stars & echinoids] <- source groups: 21 (Seastars_&_brittlestars), 22 (Echinoids); holothurians [Sea cucumbers (holothurians)] <- source groups: 23 (Holothurians); arthropods-worms [Benthic arthropods & worms] <- source groups: 24 (Arthropods), 25 (Large_benthic_worms); benthic-infauna [Megabenthos, macrobenthos & meiobenthos] <- source groups: 26 (Shelled_megabenthos), 27 (Macrobenthos), 28 (Meiobenthos); mesozooplankton [Mesozooplankton] <- source groups: 29 (Mesozooplankton); microzooplankton [Ciliates & flagellates] <- source groups: 30 (Ciliates), 31 (Het_flagellates); phytoplankton [Phytoplankton] <- source groups: 32 (Phytoplankton); bacteria [Bacteria (water & sediment)] <- source groups: 33 (Bacteria_water), 34 (Bacteria_sediment); carcasses [Carcasses] <- source groups: 35 (Carcasses); detritus [Detritus (water & benthic)] <- source groups: 36 (Detritus_water), 37 (Detritus_benthic).\n\n37 balanced source groups -> 25 nodes, provenance 'empirical' (one balanced model study published in one agency report; no links or weights imported from other models). Pools merge along source guild/size labels: Oreos + Warehous (7+8), Large + Small javelinfish guilds (9+10), Rattails/ghost sharks + Ling + Small demersal fish (12+13+14), Corals + Encrusting inverts (19+20), Seastars/brittlestars + Echinoids (21+22), Arthropods + Large benthic worms (24+25), three size-class benthic pools Shelled megabenthos + Macrobenthos + Meiobenthos (26+27+28), and Ciliates + Het_flagellates (30+31), plus two microbial/basal merges: Bacteria_water + Bacteria_sediment (33+34, both published TL 1) and Detritus_water + Detritus_benthic (36+37, both published TL 1). Hoki, orange roughy, seabirds, toothed/baleen whales, seals, hake guild, mesopelagic fish, cephalopods, krill/hard macrozoo, gelatinous macrozoo, holothurians, mesozooplankton, phytoplankton, carcasses remain at their individual source-group resolution. All nodes use kind 'functional-group' following the source's explicit 'trophic/functional groups' granularity.\n\nEdges: 118 total (108 weighted diet-share edges = 91.5%, 10 qualitative edges = 8.5%; weights rounded to 6 decimals, none dropped to zero). Weights are positive numbers printed in balanced diet Tables 7a/7b ('proportions of prey by weight of organic carbon in diet of each predator'; predators are columns, prey are rows). Merged prey groups have their printed weights summed; merged predator groups have component diets averaged weighted by annual consumption Q = B x (Q/B) from Table 6 (B in gC m⁻², Q/B in y⁻¹ -> Q in gC m⁻² y⁻¹). Weights are not renormalized. Table 7a/7b print NO Import row (NA marks non-consumer diet cells; NA columns contain zero edges). Source diagonal self-loops (cannibalism shares such as Mesozooplankton 0.29, Cephalopods 0.05, Orange roughy 0.04, etc. — exact per-node omitted shares below) and within-pool cross-group flows are omitted as self-loops per house convention; because of those omissions and rounding, drawn incoming weights sum below 1 for some consumers (exact drawn sums in node descriptions). Printed '0.00' cells follow the source caption's explicit rule 'Entries of \"0.00\" imply that the diet fraction is >0% and <0.5%'. Rather than inventing a number inside (0, 0.005), cross-node trace links are drawn as 'qualitative: true' (dashed in UI); off-diagonal trace links that coincide with an existing weighted link are not duplicated, and within-pool trace cells are omitted as self-loops.\n\nTrace '0.00' cells (caption rule: '0.00' entries represent diet fractions >0% and <0.5% (Tables 7a/7b footnote)): exact cell/pair checksum — 25 source '0.00' cells = 1 within-pool cells (omitted with self-loops) + 24 cross-pool source cells; those cross-pool cells collapse to 22 unique node pairs, of which 10 are drawn as qualitative dashed links (no invented weight assigned to '0.00') and 12 coincide with an existing weighted link and are not duplicated.\n\nWithin-node self-loop flows omitted per house convention (summed/weighted source diet fraction omitted per node id): {\"benthic-infauna\": 0.0242, \"cephalopods\": 0.05, \"hake-guild\": 0.07, \"hoki\": 0.01, \"krill\": 0.02, \"mesopelagic-fish\": 0.01, \"mesozooplankton\": 0.29, \"microzooplankton\": 0.0747, \"orange-roughy\": 0.04, \"other-demersal-fish\": 0.021, \"toothed-whales\": 0.01}.\n\nTrophic levels:  Layout hints and rendered layout: node.layout records curated seed coordinates in normalized 0-100 space (layout.x seeds the initial within-band node order before the app runs its 24 deterministic barycenter sweeps; layout.y records band hints 5/27/50/73/95). Final on-screen positions are computed deterministically by the app's computeLayout: five trophic bands quantized from trophicLevel (band 1 Producers & detritus: 1 <= TL < 1.8; band 2 Primary consumers: 1.8 <= TL < 2.6; band 3 Mid-level consumers: 2.6 <= TL < 3.4; band 4 Upper-level consumers: 3.4 <= TL < 4.2; band 5 Apex predators: TL >= 4.2), with evenly spaced x positions within each band on one shared band-center y. Trophic-level inversions in drawn edges (15, source/pooling-inherent, kept for trophic honesty): Cephalopods (TL 4.5) -> Oreos & warehous (TL 4.13); Mesopelagic fishes (TL 4.1) -> Javelinfish guilds (TL 4.02); Cephalopods (TL 4.5) -> Other demersal fishes (TL 3.58); Hake guild (TL 5.1) -> Other demersal fishes (TL 3.58); Hoki (TL 4.6) -> Other demersal fishes (TL 3.58); Krill & macrozooplankton (TL 3.6) -> Other demersal fishes (TL 3.58); Oreos & warehous (TL 4.13) -> Other demersal fishes (TL 3.58); Krill & macrozooplankton (TL 3.6) -> Gelatinous macrozooplankton (TL 3.2); Carcasses (TL 3.3) -> Sea stars & echinoids (TL 2.5); Mesozooplankton (TL 3.0) -> Benthic arthropods & worms (TL 2.3); Benthic arthropods & worms (TL 2.3) -> Megabenthos, macrobenthos & meiobenthos (TL 2.03); Corals & encrusting invertebrates (TL 2.19) -> Megabenthos, macrobenthos & meiobenthos (TL 2.03); Ciliates & flagellates (TL 2.07) -> Megabenthos, macrobenthos & meiobenthos (TL 2.03); Sea stars & echinoids (TL 2.5) -> Megabenthos, macrobenthos & meiobenthos (TL 2.03); Cephalopods (TL 4.5) -> Mesopelagic fishes (TL 4.1).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "birds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.9,
+      "functionalRole": "top-consumer",
+      "description": "Seabirds feeding at sea on the Chatham Rise — §2.2.1 / Table 1 describes all birds that breed in or visit the study area and take some or all food from the sea; parameters estimated for 78 bird species and combined by biomass (Table 1). Aggregation statement: Matches the balanced model's single Birds functional group (#1, Tables 6–8), which already pools 78 bird species parameterised separately (Table 1 / §2.2.1). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesopelagic fishes (46.0%), Krill & macrozooplankton (37.0%), Cephalopods (10.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.00104 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.9), kept verbatim.",
+      "metrics": {
+        "biomass": 0.00104
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 5.3,
+      "functionalRole": "top-consumer",
+      "description": "Odontocete predators — Table 1 lists sperm whale, pilot whale, common dolphin, killer whale, dusky dolphin, bottlenose dolphin, false killer whale, beaked whales and southern bottlenose whale (12 species/groups parameterised separately and biomass-combined). Aggregation statement: Matches balanced group #2 (Toothed_whales), a source functional group pooling odontocete species by biomass. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (61.0%), Mesopelagic fishes (25.0%), Other demersal fishes (7.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0100). Also linked to 3 documented trace prey node(s) drawn as qualitative dashed edges: Hake guild, Javelinfish guilds, Orange roughy. Reported biomass (metrics.biomass) = 0.000645 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (5.3), kept verbatim.",
+      "metrics": {
+        "biomass": 0.000645
+      },
+      "layout": {
+        "x": 20.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "Mysticete whales — Table 1 lists right whale, minke whale, blue whale, sei whale and humpback whale feeding over the Chatham Rise (mainly macrozooplankton/krill link in Table 7a). Aggregation statement: Matches balanced group #3 (Baleen_whales), a source functional group pooling mysticete species. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Krill & macrozooplankton (67.0%), Mesopelagic fishes (16.0%), Mesozooplankton (10.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.000504 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.6), kept verbatim.",
+      "metrics": {
+        "biomass": 0.000504
+      },
+      "layout": {
+        "x": 32.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "seals",
+      "displayName": "Seals & sea lions",
+      "kind": "functional-group",
+      "trophicLevel": 5.4,
+      "functionalRole": "top-consumer",
+      "description": "Pinnipeds of the rise — Table 1 lists New Zealand fur seal and Hooker's sea lion, combined into one pinniped compartment by estimated biomass. Aggregation statement: Matches balanced group #4 (Seals), a source functional group pooling NZ fur seal and Hooker's sea lion. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (51.0%), Hoki (22.0%), Mesopelagic fishes (20.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.000183 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (5.4), kept verbatim.",
+      "metrics": {
+        "biomass": 0.000183
+      },
+      "layout": {
+        "x": 44.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "hoki",
+      "displayName": "Hoki",
+      "kind": "functional-group",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "Hoki (Macruronus novaezelandiae — Latin binomial printed in report Appendix D parameter table), New Zealand's largest demersal fishery species; Table 8 gives high trophic importance (TI1 0.57, rank 4; §3.1.4 calls hoki 3rd or 4th most important group). Aggregation statement: Matches balanced group #5 (Hoki) one-to-one at source resolution (source tracks hoki as a distinct trophic group; labelled functional-group following report's 'trophic group' terminology). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesopelagic fishes (34.0%), Other demersal fishes (31.0%), Benthic arthropods & worms (15.0%) (summed drawn in-web weights = 0.980; omitted within-node self-loop/cannibalism share = 0.0100). It is consumed by 4 drawn consumer node(s) (for example Hake guild, Other demersal fishes, Seals & sea lions). Reported biomass (metrics.biomass) = 0.085 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.6), kept verbatim.",
+      "metrics": {
+        "biomass": 0.085
+      },
+      "layout": {
+        "x": 56.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "orange-roughy",
+      "displayName": "Orange roughy",
+      "kind": "functional-group",
+      "trophicLevel": 4.7,
+      "functionalRole": "top-consumer",
+      "description": "Orange roughy — deepwater demersal fish targeted on the rise (§2.1 lists orange roughy among valuable deep-water fisheries; Table 8 trophic level 4.7). Aggregation statement: Matches balanced group #6 (Orange_roughy) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Other demersal fishes (30.0%), Mesopelagic fishes (23.0%), Cephalopods (22.0%) (summed drawn in-web weights = 0.950; omitted within-node self-loop/cannibalism share = 0.0400). It is consumed by 1 drawn consumer node(s) (for example Toothed whales & dolphins). Reported biomass (metrics.biomass) = 0.0351 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.7), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0351
+      },
+      "layout": {
+        "x": 68.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "oreos-warehous",
+      "displayName": "Oreos & warehous",
+      "kind": "functional-group",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Oreos and warehous — Table 1 lists black oreo, spiky oreo and smooth oreo for group 7 and silver warehou and white warehou for group 8; deepwater slope fishes harvested commercially. Aggregation statement: Pools source groups 7 (Oreos) and 8 (Warehous) into one deepwater demersal fish node to fit 37 groups into 25 nodes; diets combined weighted by consumption Q = B x (Q/B) from Table 6. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Gelatinous macrozooplankton (64.0%), Benthic arthropods & worms (15.2%), Other demersal fishes (12.5%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Hake guild, Other demersal fishes, Seals & sea lions). Reported biomass (metrics.biomass) = 0.0854 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.0854
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "javelinfish-guilds",
+      "displayName": "Javelinfish guilds",
+      "kind": "functional-group",
+      "trophicLevel": 4.02,
+      "functionalRole": "top-consumer",
+      "description": "Javelinfish guilds — source's large javelinfish guild (group 9, pelagic foragers: large javelinfish and alfonsino per Table 1) and small javelinfish guild (group 10, benthopelagic invertebrate feeders: small javelinfish, banded bellowsfish, Oliver's rattail, orange perch). Aggregation statement: Pools the source's two size-structured javelinfish guilds 9 (Large_javelinfish_guild) and 10 (Small_javelinfish_guild) into one javelinfish guild node; component diets averaged weighted by Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Benthic arthropods & worms (30.9%), Mesopelagic fishes (19.7%), Krill & macrozooplankton (14.3%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 4 drawn consumer node(s) (for example Hake guild, Hoki, Seals & sea lions). Reported biomass (metrics.biomass) = 0.02055 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.02055
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "hake-guild",
+      "displayName": "Hake guild",
+      "kind": "functional-group",
+      "trophicLevel": 5.1,
+      "functionalRole": "top-consumer",
+      "description": "Hake and benthopelagic predator guild — Table 1 lists hake, spiny dogfish, giant stargazer, barracouta and shovelnose spiny dogfish as benthopelagic predators. Hake itself is a major fishery species on the rise (Appendix D parameter table lists hake Merluccius australis). Aggregation statement: Matches balanced group #11 (Hake_guild) at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Cephalopods (25.0%), Other demersal fishes (21.0%), Hoki (13.0%) (summed drawn in-web weights = 0.920; omitted within-node self-loop/cannibalism share = 0.0700). It is consumed by 2 drawn consumer node(s) (for example Other demersal fishes, Toothed whales & dolphins). Reported biomass (metrics.biomass) = 0.0346 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (5.1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0346
+      },
+      "layout": {
+        "x": 80.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "other-demersal-fish",
+      "displayName": "Other demersal fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "Demersal fishes beyond hoki, orange roughy, oreos/warehous and hake guild: rattails and ghost sharks (Table 1 lists Bollons rattail, ghost shark, pale ghost shark, oblique banded rattail, long-nosed chimaera), ling guild (ling, lookdown dory, sea perch, smooth skate, red cod) and small cryptic demersal fishes (§2.2.1 'small (cryptic) demersal fishes'). Aggregation statement: Pools source groups 12 (Rattails_&_ghost_sharks), 13 (Ling_guild) and 14 (Small_demersal_fish) into one demersal fish guild node; note group 14 is explicitly listed in §2.2.1 and balanced Tables 2, 6, 7 and 8 although Table 1's summary omits its row. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Megabenthos, macrobenthos & meiobenthos (40.6%), Benthic arthropods & worms (23.4%), Mesozooplankton (14.8%) (summed drawn in-web weights = 0.972; omitted within-node self-loop/cannibalism share = 0.0210). It is consumed by 7 drawn consumer node(s) (for example Cephalopods, Hake guild, Hoki). Reported biomass (metrics.biomass) = 0.2412 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.2412
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "mesopelagic-fish",
+      "displayName": "Mesopelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Mesopelagic fishes — §2.2.1 states dominated by myctophids (Table 1: myctophids and other small midwater fishes including juvenile fishes). A central middle-trophic transfer group: report §3.1.2 notes four mesopelagic mid-trophic groups together supply 99% of prey for air-breathing predators. Aggregation statement: Matches balanced group #15 (Mesopelagic_fish), a source functional group pooling myctophids and small midwater fish. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (93.0%), Gelatinous macrozooplankton (5.0%) (summed drawn in-web weights = 0.980; omitted within-node self-loop/cannibalism share = 0.0100). Also linked to 4 documented trace prey node(s) drawn as qualitative dashed edges: Benthic arthropods & worms, Cephalopods, Krill & macrozooplankton, Megabenthos, macrobenthos & meiobenthos. It is consumed by 10 drawn consumer node(s) (for example Baleen whales, Cephalopods, Hake guild). Reported biomass (metrics.biomass) = 0.215 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.1), kept verbatim.",
+      "metrics": {
+        "biomass": 0.215
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 4.5,
+      "functionalRole": "top-consumer",
+      "description": "Cephalopods — Table 1 describes pelagic squids and benthic octopods (including arrow squid), kept as one cephalopod compartment in the source. Aggregation statement: Matches balanced group #16 (Cephalopods) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (41.0%), Mesopelagic fishes (22.0%), Krill & macrozooplankton (18.0%) (summed drawn in-web weights = 0.940; omitted within-node self-loop/cannibalism share = 0.0500). Also linked to 2 documented trace prey node(s) drawn as qualitative dashed edges: Benthic arthropods & worms, Other demersal fishes. It is consumed by 10 drawn consumer node(s) (for example Baleen whales, Hake guild, Hoki). Reported biomass (metrics.biomass) = 0.0183 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (4.5), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0183
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill & macrozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Hard-bodied macrozooplankton — §2.2.1 and Table 1 specify hard-bodied (mainly crustacean) macrozooplankton >20 mm, mainly krill. Aggregation statement: Matches balanced group #17 (Macrozoo_krill) one-to-one at source functional-group resolution (labelled to make clear source compartment is hard-bodied macrozooplankton, not krill alone). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Mesozooplankton (64.0%), Phytoplankton (22.0%), Gelatinous macrozooplankton (8.0%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0200). It is consumed by 11 drawn consumer node(s) (for example Baleen whales, Cephalopods, Gelatinous macrozooplankton). Reported biomass (metrics.biomass) = 0.0317 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (3.6), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0317
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "gelatinous-zooplankton",
+      "displayName": "Gelatinous macrozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gelatinous zooplankton — Table 1 lists jellyfish (medusa), salps, siphonophores and chaetognaths (§2.2.1 notes salps and jellyfishes). Aggregation statement: Matches balanced group #18 (Macrozoo_gelatinous) one-to-one as a source functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Ciliates & flagellates (33.0%), Mesozooplankton (32.0%), Phytoplankton (11.0%) (summed drawn in-web weights = 1.010; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 9 drawn consumer node(s) (for example Baleen whales, Cephalopods, Hoki). Reported biomass (metrics.biomass) = 0.0356 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (3.2), kept verbatim.",
+      "metrics": {
+        "biomass": 0.0356
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "corals-encrusting",
+      "displayName": "Corals & encrusting invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic habitat-forming and encrusting invertebrates: hard and soft corals including Pennatulacea (group 19) plus ascidians, crinoids, bryozoa, hydrozoans and sponges (group 20, Table 1). Aggregation statement: Pools source groups 19 (Corals) and 20 (Encrusting_inverts) into one sessile benthic invertebrate node to fit the node ceiling. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (water & benthic) (43.7%), Bacteria (water & sediment) (40.5%), Megabenthos, macrobenthos & meiobenthos (15.8%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 2 drawn consumer node(s) (for example Megabenthos, macrobenthos & meiobenthos, Sea stars & echinoids). Reported biomass (metrics.biomass) = 0.00346 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.00346
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "seastars-echinoids",
+      "displayName": "Sea stars & echinoids",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Echinoderm and asterinoid consumers labelled in balanced Tables 6–8 as Seastars_&_brittlestars (#21; §2.2.1: Asteroidea, Ophiuroidea, Pycnogonida) and Echinoids (#22; source bullets call this group 'echinoderms' distinct from holothurians). Aggregation statement: Pools balanced groups 21 (Seastars_&_brittlestars) and 22 (Echinoids) into one sea-star/echinoid benthic invertebrate node. Group labels follow balanced Tables 6–8 rather than Table 1's initial summary (which used different row labels 'Stars_&_crabs' and 'Echinoderms'). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Bacteria (water & sediment) (34.8%), Detritus (water & benthic) (34.8%), Carcasses (15.6%) (summed drawn in-web weights = 0.991; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Benthic arthropods & worms. It is consumed by 2 drawn consumer node(s) (for example Megabenthos, macrobenthos & meiobenthos, Other demersal fishes). Reported biomass (metrics.biomass) = 0.005143 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.005143
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "holothurians",
+      "displayName": "Sea cucumbers (holothurians)",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea cucumbers — Holothurians compartment (balanced group #23; Table 1 / §2.2.1: holothurians / sea cucumbers, Table 8 TL 2.8). Aggregation statement: Matches balanced group #23 (Holothurians) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Megabenthos, macrobenthos & meiobenthos (80.0%), Bacteria (water & sediment) (10.0%), Detritus (water & benthic) (10.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 0.000131 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (2.8), kept verbatim.",
+      "metrics": {
+        "biomass": 0.000131
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "arthropods-worms",
+      "displayName": "Benthic arthropods & worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Mobile bottom invertebrates combining benthic arthropods (balanced #24 Arthropods — corresponding to §2.2.1 decapods including crabs and Table 1 decapod crustaceans [shrimps, prawns, squat lobsters] and large isopods) and large benthic worms (balanced #25, polychaetes and hemichordates per Table 1). Aggregation statement: Pools balanced groups 24 (Arthropods; initial Table 1 label Decapods) and 25 (Large_benthic_worms) into one benthic macroinvertebrate node to fit the 25-node ceiling. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Bacteria (water & sediment) (40.9%), Detritus (water & benthic) (40.9%), Mesozooplankton (13.9%) (summed drawn in-web weights = 0.990; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 9 drawn consumer node(s) (for example Cephalopods, Hoki, Javelinfish guilds). Reported biomass (metrics.biomass) = 0.221556 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.221556
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "benthic-infauna",
+      "displayName": "Megabenthos, macrobenthos & meiobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic fauna by size/sampling class — shelled megabenthos (#26: bivalves, gastropods, giant forams, brachiopods), macrobenthos (#27: benthic epifauna and infauna 0.5–20 mm per Table 1) and meiobenthos (#28: infauna 63 µm–0.5 mm, mainly nematodes). Aggregation statement: Pools balanced groups 26 (Shelled_megabenthos), 27 (Macrobenthos) and 28 (Meiobenthos) — three source size/sampling-defined benthic guilds — into one benthic invertebrate pool, combining consumer diets by Q = B x (Q/B). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (water & benthic) (80.2%), Bacteria (water & sediment) (17.3%), Ciliates & flagellates (0.0%) (summed drawn in-web weights = 0.976; omitted within-node self-loop/cannibalism share = 0.0242). It is consumed by 10 drawn consumer node(s) (for example Benthic arthropods & worms, Corals & encrusting invertebrates, Hoki). Reported biomass (metrics.biomass) = 0.448347 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.448347
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mesozooplankton (0.2–20 mm, dominated by copepods per Table 1) — identified by the report's own trophic importance analysis as crucial to energy transfer: §3.1.4 states mesozooplankton has the highest TI1 (or 3rd highest TI2) importance and feeds the four mesopelagic mid-trophic groups (which draw 64% of their prey from mesozooplankton). Source self-cannibalism (0.29) omitted as a self-loop. Aggregation statement: Matches balanced group #29 (Mesozooplankton) one-to-one at source resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Ciliates & flagellates (40.0%), Phytoplankton (31.0%) (summed drawn in-web weights = 0.710; omitted within-node self-loop/cannibalism share = 0.2900). It is consumed by 8 drawn consumer node(s) (for example Baleen whales, Benthic arthropods & worms, Cephalopods). Reported biomass (metrics.biomass) = 1.28 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 balanced trophic level (3.0), kept verbatim.",
+      "metrics": {
+        "biomass": 1.28
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Ciliates & flagellates",
+      "kind": "functional-group",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic microzooplankton — ciliates (balanced #30, microzooplankton 20–200 µm primarily ciliates) and heterotrophic flagellates (#31, heterotrophic nanoplankton 2–20 µm primarily flagellates); §3.1.2 notes flagellates consume 30% of net primary production and graze water-column bacteria. Aggregation statement: Pools balanced groups 30 (Ciliates) and 31 (Het_flagellates) — the source's two heterotrophic microplankton guilds — into one microzooplankton functional group. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Phytoplankton (52.3%), Bacteria (water & sediment) (40.3%) (summed drawn in-web weights = 0.925; omitted within-node self-loop/cannibalism share = 0.0747). It is consumed by 4 drawn consumer node(s) (for example Gelatinous macrozooplankton, Krill & macrozooplankton, Megabenthos, macrobenthos & meiobenthos). Reported biomass (metrics.biomass) = 0.3628 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 8 trophic levels, rounded to 2 decimals (Table 6 B and Q/B).",
+      "metrics": {
+        "biomass": 0.3628
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton — primary producers of the Subtropical Front over the Chatham Rise; report §2.1 attributes elevated productivity to nitrate supply by the bathymetrically locked Subtropical Front, and §3.1.2 reports net primary production of 276 gC m⁻² y⁻¹ (46% grazed directly, ~53% entering water-column detritus). Aggregation statement: Matches balanced group #32 (Phytoplankton) one-to-one as a functional group (TL 1 per §2.5). Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 4 drawn consumer node(s) (for example Ciliates & flagellates, Gelatinous macrozooplankton, Krill & macrozooplankton). Reported biomass (metrics.biomass) = 2.86 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — source group value). Trophic level: published Table 8 trophic level (1.0/1 per report §2.5: primary producers, detritus and bacteria fixed at TL 1).",
+      "metrics": {
+        "biomass": 2.86
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria (water & sediment)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "primary-consumer",
+      "description": "Water-column and sediment bacteria — microbial decomposers consuming water and benthic detritus respectively (Table 7b: Bacteria_water eats Detritus_water at 1.00 and Bacteria_sediment eats Detritus_benthic at 1.00; Table 8 sets bacterial TL to 1 per §2.5). Aggregation statement: Pools balanced groups 33 (Bacteria_water) and 34 (Bacteria_sediment) into one bacterial decomposer functional group; both carry published Table 8 TL = 1 per report §2.5 ('primary producers, detritus and bacteria were defined as having a trophic level of 1'). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (water & benthic) (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). It is consumed by 7 drawn consumer node(s) (for example Benthic arthropods & worms, Ciliates & flagellates, Corals & encrusting invertebrates). Reported biomass (metrics.biomass) = 2.51 gC m⁻² (organic carbon biomass) (Pinkerton (2013) NIWA WLG2013-17 Table 6, B column — summed across pooled source groups). Trophic level: published Table 8 trophic level (1.0/1 per report §2.5: primary producers, detritus and bacteria fixed at TL 1).",
+      "metrics": {
+        "biomass": 2.51
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "carcasses",
+      "displayName": "Carcasses",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "detritus",
+      "description": "Carcasses — bodies of larger animals including fisheries discards (Table 1 definition for carcass pool), directly consumed by scavengers in Table 7 rather than only decomposed (Table 8 assigns this pool trophic level 3.3). Aggregation statement: Matches balanced group #35 (Carcasses) one-to-one at source resolution; classified as a non-living detrital pool by type while retaining the source's published Table 8 trophic level of 3.3 (explained in TL note and licenseNote). Table 6 B is printed as NA for this pool so metrics.biomass is omitted. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 3 drawn consumer node(s) (for example Hake guild, Other demersal fishes, Sea stars & echinoids). Trophic level: published Table 8 trophic level 3.3 for the source's Carcasses pool (non-living carcasses were not reset to TL 1 because they are consumed directly before microbial recycling; §2.5 fixes only primary producers, detritus and bacteria at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus (water & benthic)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living water-column and benthic organic detritus — recycled particulate and dissolved organic matter consumed by bacteria and benthic invertebrates (Table 7b; report §3.1.2 notes detritus fuels bacterial production of 70 gC m⁻² y⁻¹ in upper water). Aggregation statement: Pools balanced groups 36 (Detritus_water) and 37 (Detritus_benthic) — both non-living detrital pools with published Table 8 TL = 1 — into one detritus node. Table 6 B is NA for both pools, so metrics.biomass is omitted rather than invented. Full source-group membership for this node is listed in meta.licenseNote. It is consumed by 7 drawn consumer node(s) (for example Bacteria (water & sediment), Benthic arthropods & worms, Corals & encrusting invertebrates). Trophic level: published Table 8 trophic level (1.0/1 per report §2.5: primary producers, detritus and bacteria fixed at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cephalopods",
+      "predator": "birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "birds",
+      "weight": 0.06
+    },
+    {
+      "prey": "krill",
+      "predator": "birds",
+      "weight": 0.37
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "birds",
+      "weight": 0.46
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "toothed-whales",
+      "weight": 0.61
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "toothed-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "hoki",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "krill",
+      "predator": "toothed-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "toothed-whales",
+      "weight": 0.25
+    },
+    {
+      "prey": "oreos-warehous",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "toothed-whales",
+      "weight": 0.07
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "baleen-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.06
+    },
+    {
+      "prey": "krill",
+      "predator": "baleen-whales",
+      "weight": 0.67
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "baleen-whales",
+      "weight": 0.16
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.1
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seals",
+      "weight": 0.51
+    },
+    {
+      "prey": "hoki",
+      "predator": "seals",
+      "weight": 0.22
+    },
+    {
+      "prey": "javelinfish-guilds",
+      "predator": "seals",
+      "weight": 0.03
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "seals",
+      "weight": 0.2
+    },
+    {
+      "prey": "oreos-warehous",
+      "predator": "seals",
+      "weight": 0.03
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "hoki",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "hoki",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "hoki",
+      "weight": 0.08
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "hoki",
+      "weight": 0.02
+    },
+    {
+      "prey": "javelinfish-guilds",
+      "predator": "hoki",
+      "weight": 0.02
+    },
+    {
+      "prey": "krill",
+      "predator": "hoki",
+      "weight": 0.04
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "hoki",
+      "weight": 0.34
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "hoki",
+      "weight": 0.31
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "orange-roughy",
+      "weight": 0.19
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "orange-roughy",
+      "weight": 0.01
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "orange-roughy",
+      "weight": 0.22
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "orange-roughy",
+      "weight": 0.23
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "orange-roughy",
+      "weight": 0.3
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "oreos-warehous",
+      "weight": 0.152379
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "oreos-warehous",
+      "weight": 0.013853
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "oreos-warehous",
+      "weight": 0.020779
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "oreos-warehous",
+      "weight": 0.639832
+    },
+    {
+      "prey": "krill",
+      "predator": "oreos-warehous",
+      "weight": 0.034632
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "oreos-warehous",
+      "weight": 0.013853
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "oreos-warehous",
+      "weight": 0.124674
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "javelinfish-guilds",
+      "weight": 0.309044
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "javelinfish-guilds",
+      "weight": 0.12313
+    },
+    {
+      "prey": "krill",
+      "predator": "javelinfish-guilds",
+      "weight": 0.143217
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "javelinfish-guilds",
+      "weight": 0.196958
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "javelinfish-guilds",
+      "weight": 0.128608
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "javelinfish-guilds",
+      "weight": 0.099044
+    },
+    {
+      "prey": "carcasses",
+      "predator": "hake-guild",
+      "weight": 0.1
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "hake-guild",
+      "weight": 0.25
+    },
+    {
+      "prey": "hoki",
+      "predator": "hake-guild",
+      "weight": 0.13
+    },
+    {
+      "prey": "javelinfish-guilds",
+      "predator": "hake-guild",
+      "weight": 0.03
+    },
+    {
+      "prey": "krill",
+      "predator": "hake-guild",
+      "weight": 0.05
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "hake-guild",
+      "weight": 0.02
+    },
+    {
+      "prey": "oreos-warehous",
+      "predator": "hake-guild",
+      "weight": 0.13
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "hake-guild",
+      "weight": 0.21
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "other-demersal-fish",
+      "weight": 0.23399
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "other-demersal-fish",
+      "weight": 0.406063
+    },
+    {
+      "prey": "carcasses",
+      "predator": "other-demersal-fish",
+      "weight": 0.069493
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-demersal-fish",
+      "weight": 0.028638
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "other-demersal-fish",
+      "weight": 0.007089
+    },
+    {
+      "prey": "hake-guild",
+      "predator": "other-demersal-fish",
+      "weight": 0.001001
+    },
+    {
+      "prey": "hoki",
+      "predator": "other-demersal-fish",
+      "weight": 0.008011
+    },
+    {
+      "prey": "krill",
+      "predator": "other-demersal-fish",
+      "weight": 0.050507
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-demersal-fish",
+      "weight": 0.147799
+    },
+    {
+      "prey": "oreos-warehous",
+      "predator": "other-demersal-fish",
+      "weight": 0.016021
+    },
+    {
+      "prey": "seastars-echinoids",
+      "predator": "other-demersal-fish",
+      "weight": 0.003151
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "mesopelagic-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "mesopelagic-fish",
+      "weight": 0.93
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.13
+    },
+    {
+      "prey": "krill",
+      "predator": "cephalopods",
+      "weight": 0.18
+    },
+    {
+      "prey": "mesopelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.22
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "cephalopods",
+      "weight": 0.41
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "krill",
+      "weight": 0.08
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "krill",
+      "weight": 0.64
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "krill",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "krill",
+      "weight": 0.22
+    },
+    {
+      "prey": "bacteria",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.11
+    },
+    {
+      "prey": "krill",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.03
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.32
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.33
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.11
+    },
+    {
+      "prey": "bacteria",
+      "predator": "corals-encrusting",
+      "weight": 0.405301
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "corals-encrusting",
+      "weight": 0.157831
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals-encrusting",
+      "weight": 0.436867
+    },
+    {
+      "prey": "bacteria",
+      "predator": "seastars-echinoids",
+      "weight": 0.348153
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "seastars-echinoids",
+      "weight": 0.078153
+    },
+    {
+      "prey": "carcasses",
+      "predator": "seastars-echinoids",
+      "weight": 0.156307
+    },
+    {
+      "prey": "corals-encrusting",
+      "predator": "seastars-echinoids",
+      "weight": 0.060549
+    },
+    {
+      "prey": "detritus",
+      "predator": "seastars-echinoids",
+      "weight": 0.348153
+    },
+    {
+      "prey": "bacteria",
+      "predator": "holothurians",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "holothurians",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "holothurians",
+      "weight": 0.1
+    },
+    {
+      "prey": "bacteria",
+      "predator": "arthropods-worms",
+      "weight": 0.408668
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "arthropods-worms",
+      "weight": 0.033433
+    },
+    {
+      "prey": "detritus",
+      "predator": "arthropods-worms",
+      "weight": 0.408668
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "arthropods-worms",
+      "weight": 0.139283
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "benthic-infauna",
+      "weight": 5e-06
+    },
+    {
+      "prey": "bacteria",
+      "predator": "benthic-infauna",
+      "weight": 0.173392
+    },
+    {
+      "prey": "corals-encrusting",
+      "predator": "benthic-infauna",
+      "weight": 1.5e-05
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-infauna",
+      "weight": 0.802365
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "benthic-infauna",
+      "weight": 5.9e-05
+    },
+    {
+      "prey": "seastars-echinoids",
+      "predator": "benthic-infauna",
+      "weight": 1e-05
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.31
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microzooplankton",
+      "weight": 0.402761
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 0.522579
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 1.0
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "mesopelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods-worms",
+      "predator": "seastars-echinoids",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-infauna",
+      "predator": "mesopelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "mesopelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "hake-guild",
+      "predator": "toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "javelinfish-guilds",
+      "predator": "toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "mesopelagic-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "orange-roughy",
+      "predator": "toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "cephalopods",
+      "qualitative": true
+    }
+  ]
+}

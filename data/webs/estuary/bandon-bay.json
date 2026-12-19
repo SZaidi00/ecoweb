@@ -1,0 +1,1199 @@
+{
+ "meta": {
+  "id": "bandon-bay",
+  "name": "Bandon Bay (2016)",
+  "location": "Bandon Bay, Surat Thani Province, Gulf of Thailand, Thailand",
+  "biome": "estuary",
+  "lat": 9.2,
+  "lng": 99.67,
+  "provenance": "empirical",
+  "tagline": "After ten years of crab-bank stocking, blue swimming crab biomass jumped 7.5-fold in this detritus-powered Thai bay",
+  "citations": [
+   "Sawusdee, A., Koolkalya, S., Thapanand, T. & Jutagate, T. (2023). Evolution of the Food Web in Bandon Bay, the Gulf of Thailand: Ten Years of the Blue Swimming Crab Stocking Programme. Tropical Life Sciences Research 34(2): 109–130. https://doi.org/10.21315/tlsr2023.34.2.6 (open access, CC BY 4.0; 2016 Ecopath model: group definitions in Tables 1 and 3, balanced parameters and trophic levels in Table 3, diet composition matrix in Table 5)."
+  ],
+  "sourceUrl": "https://doi.org/10.21315/tlsr2023.34.2.6",
+  "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the 2016 Ecopath model of Bandon Bay in Sawusdee et al. (2023), Tropical Life Sciences Research 34(2):109–130 (DOI 10.21315/tlsr2023.34.2.6), published open access under CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/). Curation and verification notes: (1) Period: this web encodes the 2016 post-stocking snapshot from ten research-trawl cruises, ten years after the Department of Fisheries and local communities began releasing hatchery-reared blue swimming crab larvae in 2007 (the Discussion on p. 125 also mentions releases 'since 2010'). The 2007 baseline (Table 4, 24 groups) was verified separately (all 22 columns sum to 1.0000; TLs reconcile within ±0.0050) and is not averaged into this web. (2) Authoritative tables: Table 1 is incomplete and internally inconsistent — it lists only 17 rows for 2016, omits 10 of the 26 Table 3 compartments (including Plotosus, Chirocentrus, Sciaenidae, Anodontostoma, Terapon, mantis shrimps, benthos, zooplankton, phytoplankton and detritus), lists Mugillidae both separately and inside Other pelagic fishes, and prints Charybdis feriatus twice in the crab row. Group identities, parameters and trophic levels therefore follow Tables 2–3 and the Table 5 matrix; species memberships in descriptions quote Table 1 verbatim (including 'S. tol.', 'Himautura', 'Engruaridae', 'Plectorhynchus', 'Platychephalidae', 'innermis' and 'dorap' in Table 5). (3) Matrix transcription and checks: Table 5 (p. 120, printed rotated 90°) was transcribed programmatically from exact PDF character coordinates and visually cross-checked against a page render (the PMC/HTML rendering of Table 5 misaligns several columns, e.g. printing Sciaenidae's crab share as 0.10 instead of 0.05). All 155 non-zero cells were recovered; all 24 predator columns sum to exactly 1.0000 as printed, and the standard Ecopath trophic-level recursion (TL_consumer = 1 + Σ DC×TL_prey, producers and detritus fixed at 1, self-loops included) reproduces all 26 Table 3 trophic levels within ±0.0049. (4) Aggregation (26 → 25 nodes): Scads (group 5, biomass 7.38 t/km², TL 3.28, Q/B 5.29) and Carangidae (group 7, biomass 1.72 t/km², TL 3.32, Q/B 5.37) were pooled into 'Scads and carangids' to meet the 25-node ceiling, since both are family Carangidae split only by species-level identification. Predator diet shares on off-diagonal prey are consumption-weighted means sum(B_c×Q/B_c×DC_ic)/sum(B_c×Q/B_c) with Q5 = 39.0402 and Q7 = 9.2364, rounded to 3 decimals (off-diagonal sum 0.983; the omitted 0.017 is within-pool cannibalism). Spanish mackerels' diet share on the pooled carangids is the exact sum 0.05 + 0.05 = 0.10. The pooled node's trophic level (3.29) is the consumption-weighted mean of the two balanced Table 3 values, and its biomass (9.10 t/km²) is their sum. Every other node maps 1:1 to a Table 3 compartment, and no links were invented. (5) Omitted self-loops: 11 printed diagonal self-loops (Spanish mackerels 0.05, eel catfishes 0.05, Scads 0.01, dorab wolf-herring 0.05, lizardfishes 0.05, goatfishes 0.05, pufferfishes 0.05, striped tiger perch 0.05, cephalopods 0.05, crabs 0.05, benthos 0.05) plus the 0.01 Scads→Carangidae cross-pool link (which becomes within-pool cannibalism) are omitted per atlas convention; printed off-diagonal weights are kept verbatim without renormalization, so consumer diet sums range from 0.950 to 1.000. (6) Trophic-level inversions: five genuine omnivory/intraguild links in the source matrix point to a lower-level predator and are retained intentionally — goatfishes (2.92) eating cephalopods (2.98, 0.10), other demersal fishes (2.85) eating cephalopods (2.98, 0.10), crabs (2.54) eating mantis shrimps (2.85, 0.05; reciprocal to mantis shrimps eating crabs at 0.10), croakers (3.25) eating striped tiger perch (3.28, 0.05) and eel catfishes (3.18) eating striped tiger perch (3.28, 0.05). None were introduced by pooling. (7) Data provenance and caveats: fish and shellfish biomasses were estimated from swept-area trawl surveys (using 480 km² as bay area in Eq. 4, whereas the Study Area section describes the bay as ~1,070 km²); diets came from Department of Fisheries stomach-content reports and were subtly adjusted during Ecopath mass-balancing (all EE < 1, GE 0.1–0.3). Biomass, P/B and Q/B of benthos, zooplankton, phytoplankton and detritus were taken from regional literature and held constant across 2007 and 2016. Two prose-vs-table discrepancies are flagged: p. 126 prose suggests ponyfish eats crabs, but Table 5 gives ponyfish 0% crabs (Sciaenidae eats crabs at 0.05); and Table 6 shows ascendency falling from 32.8% to 28.2% while p. 123 prose describes it as rising. Crab definition also changed between years ('Portunus pelagicus' in 2007 vs pooled 'Crabs' in 2016). Layout x/y hints are curator-seeded (pelagic left, demersal right; y monotonic in trophic level). Reuse requires citing Sawusdee et al. (2023) under CC BY 4.0.",
+  "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+  "dateCurated": "2026-12-19"
+ },
+ "nodes": [
+  {
+   "id": "spanish-mackerels",
+   "displayName": "Spanish mackerels",
+   "kind": "functional-group",
+   "trophicLevel": 3.59,
+   "functionalRole": "top-consumer",
+   "description": "Spanish mackerels (Scomberomorus commerson and S. tol., species names as printed in Table 1). Functional group pooling the two Scomberomorus mackerels of Bandon Bay because the source model measured them in one compartment. The bay's top predator (TL 3.59) and the only consumer that eats the pooled scads and carangids (10%); ponyfish is its staple (45%), with detritus (10%) and five other prey groups at 5% each. Nothing in the model preys on it (EE 0.18). Reported biomass (metrics.biomass) is the Table 3 standing stock in t/km².",
+   "layout": {
+    "x": 30,
+    "y": 92.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Scomberomorus"
+   },
+   "alsoKnownAs": [
+    "Scomberomorus",
+    "Scomberomorus spp."
+   ],
+   "metrics": {
+    "biomass": 3.56
+   }
+  },
+  {
+   "id": "scads-carangids",
+   "displayName": "Scads and carangids",
+   "kind": "functional-group",
+   "trophicLevel": 3.29,
+   "functionalRole": "intermediate-consumer",
+   "description": "Scads and carangids. Functional group pooling the source's Scads compartment (group 5: Megalaspis cordyla, Atule mate, Alepes djeddaba, A. kleinii and A. melanoptera) and its Carangidae compartment (group 7: unidentified carangid fishes) to meet the 25-node ceiling — both are carangid fishes that the source split only by whether survey catches were identified to species. Pooled diet (consumption-weighted by Q = B×Q/B): ponyfish (47.9%), detritus (12.1%), zooplankton (10%), clupeids (9%), phytoplankton (6.9%), cephalopods (5%), pomfrets (4%), pufferfishes (1%) and three fishes at 0.8% each; within-pool cannibalism (1.7%) is omitted. Despite 9.10 t/km² of biomass, ecotrophic efficiency is very low (EE 0.04 for scads, 0.20 for carangids), and only Spanish mackerels eat them in the model (10% of its diet). Reported biomass (metrics.biomass) sums 7.38 + 1.72 t/km².",
+   "layout": {
+    "x": 38,
+    "y": 81.8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Carangidae"
+   },
+   "alsoKnownAs": [
+    "Carangids"
+   ],
+   "metrics": {
+    "biomass": 9.1
+   }
+  },
+  {
+   "id": "stingrays",
+   "displayName": "Stingrays",
+   "kind": "functional-group",
+   "trophicLevel": 3.04,
+   "functionalRole": "intermediate-consumer",
+   "description": "Stingrays (family Dasyatidae: Dasyatis spp., Himautura spp. [as printed] and Maculabatis spp.). Functional group pooling the bay's whiptail stingrays, which were not recorded in the 2007 surveys and enter the web in 2016. Bottom-foraging predators taking benthos (35%), detritus (25%), other demersal fishes (10%), crabs (10%), zooplankton (10%), cephalopods (5%) and mantis shrimps (5%). Nothing in the model preys on them (EE 0.00). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 90,
+    "y": 73.3
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Dasyatidae"
+   },
+   "alsoKnownAs": [
+    "Dasyatidae"
+   ],
+   "metrics": {
+    "biomass": 8.25
+   }
+  },
+  {
+   "id": "dorab-wolf-herring",
+   "displayName": "Dorab wolf-herring",
+   "kind": "species",
+   "trophicLevel": 3.28,
+   "functionalRole": "intermediate-consumer",
+   "description": "Chirocentrus dorab (printed 'Chirocentrus dorap' in Table 5) — a slender, fast-swimming coastal predator that takes ponyfish (50%), other pelagic fishes (10%), penaeid shrimps (10%), zooplankton (10%), detritus (10%) and phytoplankton (5%). Single-species compartment as measured in Table 3. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 12,
+    "y": 81.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Chirocentrus_dorab"
+   },
+   "alsoKnownAs": [
+    "Chirocentrus dorab"
+   ],
+   "metrics": {
+    "biomass": 1.0
+   }
+  },
+  {
+   "id": "lizardfishes",
+   "displayName": "Lizardfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.31,
+   "functionalRole": "intermediate-consumer",
+   "description": "Lizardfishes (Saurida elongata and S. isarankurai). Functional group pooling the two Saurida lizardfishes of Bandon Bay because the source model measured them together. Ambush predators of the seafloor with a broad omnivorous diet: ponyfish (15%), other demersal fishes (15%), cephalopods (10%), benthos (10%), zooplankton (10%), phytoplankton (10%), detritus (10%), croakers (5%), penaeid shrimps (5%) and mantis shrimps (5%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 72,
+    "y": 82.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Saurida"
+   },
+   "alsoKnownAs": [
+    "Saurida spp."
+   ],
+   "metrics": {
+    "biomass": 1.14
+   }
+  },
+  {
+   "id": "eel-catfishes",
+   "displayName": "Eel catfishes",
+   "kind": "functional-group",
+   "trophicLevel": 3.18,
+   "functionalRole": "intermediate-consumer",
+   "description": "Eel catfishes (Plotosus spp.). Functional group pooling the Plotosus eel catfishes of Bandon Bay, which the source model measured as one genus-level compartment (omitted from Table 1's partial 2016 list). Feeds on ponyfish (25%), detritus (25%), zooplankton (15%), and striped tiger perch, other demersal fishes, cephalopods, crabs, mantis shrimps and benthos (5% each). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 62,
+    "y": 78.1
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Plotosus"
+   },
+   "alsoKnownAs": [
+    "Plotosus spp."
+   ],
+   "metrics": {
+    "biomass": 1.33
+   }
+  },
+  {
+   "id": "croakers",
+   "displayName": "Croakers",
+   "kind": "functional-group",
+   "trophicLevel": 3.25,
+   "functionalRole": "intermediate-consumer",
+   "description": "Croakers (family Sciaenidae, the drums and croakers). Functional group pooling the Sciaenidae compartment of Table 3 (not itemized by species in Table 1). Omnivorous bottom-associated feeders taking ponyfish (20%), other demersal fishes (10%), cephalopods (10%), crabs (10%), benthos (10%), zooplankton (10%), phytoplankton (10%), detritus (10%), striped tiger perch (5%) and penaeid shrimps (5%). Ecotrophic efficiency is low (EE 0.06), so most production leaves through unmodelled mortality. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 56,
+    "y": 80.4
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Sciaenidae"
+   },
+   "metrics": {
+    "biomass": 2.35
+   }
+  },
+  {
+   "id": "striped-tiger-perch",
+   "displayName": "Striped tiger perch",
+   "kind": "species",
+   "trophicLevel": 3.28,
+   "functionalRole": "intermediate-consumer",
+   "description": "Terapon theraps — a common estuarine and coastal perch of the Indo-West Pacific. Feeds on ponyfish (35%), cephalopods (10%), crabs (10%), phytoplankton (10%), detritus (10%), and penaeid shrimps, mantis shrimps, benthos and zooplankton (5% each); it is in turn eaten by eel catfishes and croakers (5% each). Single-species compartment as measured in Table 3 (omitted from Table 1's partial 2016 list). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 46,
+    "y": 81.5
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Terapon_theraps"
+   },
+   "alsoKnownAs": [
+    "Terapon theraps"
+   ],
+   "metrics": {
+    "biomass": 1.1
+   }
+  },
+  {
+   "id": "pomfrets",
+   "displayName": "Pomfrets",
+   "kind": "functional-group",
+   "trophicLevel": 3.0,
+   "functionalRole": "intermediate-consumer",
+   "description": "Pomfrets (Pampus argenteus, P. chinensis and Parastromateus niger, the black pomfret). Functional group pooling the source's Pampus compartment, which groups three pomfret species because they share the same pelagic niche in the bay. Feeds on ponyfish (45%), zooplankton (30%), phytoplankton (15%) and detritus (10%), and is eaten by Spanish mackerels (5%) and scads/carangids (4%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 28,
+    "y": 72.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Pampus"
+   },
+   "alsoKnownAs": [
+    "Pampus spp."
+   ],
+   "metrics": {
+    "biomass": 6.58
+   }
+  },
+  {
+   "id": "goatfishes",
+   "displayName": "Goatfishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.92,
+   "functionalRole": "intermediate-consumer",
+   "description": "Goatfishes (Upeneus tragula and U. sulphureus, printed 'U. Sulphureus' in Table 1). Functional group pooling the two Upeneus goatfishes, which probe the mud with chin barbels for food. Diet: zooplankton (30%), detritus (20%), benthos (15%), cephalopods (10%), crabs (10%) and phytoplankton (10%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 74,
+    "y": 69.2
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Upeneus"
+   },
+   "alsoKnownAs": [
+    "Upeneus spp."
+   ],
+   "metrics": {
+    "biomass": 4.31
+   }
+  },
+  {
+   "id": "cephalopods",
+   "displayName": "Cephalopods",
+   "kind": "functional-group",
+   "trophicLevel": 2.98,
+   "functionalRole": "intermediate-consumer",
+   "description": "Cephalopods (Photololigo duvaucelii, Sepiella innermis [as printed], Sepioteuthis lessoniana, Sepia pharaonis, Sepia recurvirostris and Nipponololigo sumatrensis — squids and cuttlefishes). Functional group pooling the six cephalopod species of the bay's trawl catches into one compartment. Feeds on zooplankton (30%), ponyfish (20%), detritus (15%), crabs (10%), benthos (10%) and phytoplankton (10%), and is a major shared prey eaten by nine predator groups (5–10% each). Biomass fell from 31.95 t/km² in 2007 to 26.59 t/km² in 2016. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 52,
+    "y": 71.3
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+   },
+   "metrics": {
+    "biomass": 26.59
+   }
+  },
+  {
+   "id": "pufferfishes",
+   "displayName": "Pufferfishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.98,
+   "functionalRole": "intermediate-consumer",
+   "description": "Pufferfishes (Lagocephalus lunaris and L. spadiceus, printed 'L. Spadiceus' in Table 1). Functional group pooling the two Lagocephalus pufferfishes of Bandon Bay. Feeds heavily on ponyfish (50%), plus detritus (20%), phytoplankton (15%) and zooplankton (10%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 66,
+    "y": 71.3
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Lagocephalus"
+   },
+   "alsoKnownAs": [
+    "Lagocephalus spp."
+   ],
+   "metrics": {
+    "biomass": 5.36
+   }
+  },
+  {
+   "id": "mantis-shrimps",
+   "displayName": "Mantis shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.85,
+   "functionalRole": "intermediate-consumer",
+   "description": "Mantis shrimps (order Stomatopoda; species not itemized in Table 1). Functional group pooling the bay's mantis shrimps — the only group the paper's mixed-trophic-impact analysis found negatively affected by the blue swimming crab's increase, through niche overlap. Feeds on zooplankton (40%), benthos (20%), detritus (20%), crabs (10%), penaeid shrimps (5%) and phytoplankton (5%), and is eaten by crabs (5%), stingrays (5%), eel catfishes (5%), lizardfishes (5%) and striped tiger perch (5%). Ecotrophic efficiency is 0.99, meaning nearly all production is consumed or landed. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 58,
+    "y": 66.9
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Stomatopoda"
+   },
+   "metrics": {
+    "biomass": 6.98
+   }
+  },
+  {
+   "id": "other-demersal-fishes",
+   "displayName": "Other demersal fishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.85,
+   "functionalRole": "intermediate-consumer",
+   "description": "Other demersal fishes (Plectorhynchus pictus [as printed], Balistoides spp., Drepane punctata, Platychephalidae [as printed] and Apogonidae). Functional group pooling the mixed bottom-fish catch of the bay that did not fit the named fish groups. Omnivorous diet: zooplankton (20%), phytoplankton (20%), detritus (20%), ponyfish (15%), cephalopods (10%), crabs (10%) and penaeid shrimps (5%); within-group cannibalism (10%) is omitted. Eaten by lizardfishes (15%), stingrays (10%), croakers (10%) and eel catfishes (5%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 82,
+    "y": 66.9
+   },
+   "metrics": {
+    "biomass": 3.09
+   }
+  },
+  {
+   "id": "crabs",
+   "displayName": "Blue swimming crab & portunids",
+   "kind": "functional-group",
+   "trophicLevel": 2.54,
+   "functionalRole": "intermediate-consumer",
+   "description": "Crabs — dominated by the blue swimming crab (Portunus pelagicus), the target of Bandon Bay's crab-bank stocking programme since 2007, pooled with the red-spotted swimming crab (Charybdis feriatus, printed twice in Table 1's crab row). Functional group matching Table 3's 'Crabs' compartment (note: the 2007 model labelled this compartment 'Portunus pelagicus', so cross-year comparisons are not a pure single-species contrast). In 2016 its biomass reached 16.87 t/km² (up from 2.25 t/km² in 2007), while its trophic level fell from 2.75 to 2.54 as detritus became its largest food source (45%), alongside zooplankton (20%), benthos (15%), phytoplankton (10%) and mantis shrimps (5%). Eaten by eight predator groups (5–10% each); ecotrophic efficiency is 0.90 under heavy trapping and gillnetting. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 68,
+    "y": 56.3
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Portunus_pelagicus"
+   },
+   "metrics": {
+    "biomass": 16.87
+   }
+  },
+  {
+   "id": "ponyfish",
+   "displayName": "Ponyfish",
+   "kind": "functional-group",
+   "trophicLevel": 2.56,
+   "functionalRole": "intermediate-consumer",
+   "description": "Ponyfish (Leiognathus elongatus, L. leuciscus, L. splendens, Secutor ruconius, S. insidiator and Pentaprion longimanus). Functional group pooling six small, deep-bodied leiognathid fishes that school over the bay's mudflats. Feeds on zooplankton (50%), phytoplankton (30%), detritus (15%) and benthos (5%). The web's largest living biomass (58.67 t/km²) and its central forage bottleneck: 13 predator groups eat ponyfish, and it supplies 35–50% of the diet of Spanish mackerels, dorab wolf-herring, pufferfishes, scads/carangids, pomfrets and striped tiger perch. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 50,
+    "y": 57.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Leiognathidae"
+   },
+   "alsoKnownAs": [
+    "Leiognathids"
+   ],
+   "metrics": {
+    "biomass": 58.67
+   }
+  },
+  {
+   "id": "clupeids",
+   "displayName": "Anchovies & clupeids",
+   "kind": "functional-group",
+   "trophicLevel": 2.76,
+   "functionalRole": "intermediate-consumer",
+   "description": "Clupeids (Stolephorus indicus, Stolephorus sp. and Engruaridae spp. [as printed — anchovies pooled with herring-like fishes by the source]). Functional group pooling the bay's small schooling clupeoid fishes. Feeds on zooplankton (55%), phytoplankton (20%), ponyfish (10%), detritus (10%) and benthos (5%), and is eaten by scads/carangids (9%) and Spanish mackerels (5%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 8,
+    "y": 63.8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Clupeidae"
+   },
+   "alsoKnownAs": [
+    "Clupeidae"
+   ],
+   "metrics": {
+    "biomass": 5.57
+   }
+  },
+  {
+   "id": "other-pelagic-fishes",
+   "displayName": "Other pelagic fishes",
+   "kind": "functional-group",
+   "trophicLevel": 2.56,
+   "functionalRole": "intermediate-consumer",
+   "description": "Other pelagic fishes (Ilisha elongata and all unidentified fishes in Family Mugillidae; Table 1 also lists Mugillidae as a separate row). Functional group pooling the remaining pelagic catch of Bandon Bay. Feeds on phytoplankton (45%), zooplankton (25%), ponyfish (20%) and detritus (10%), and is eaten by dorab wolf-herring (10%), Spanish mackerels (5%) and scads/carangids (0.8%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 34,
+    "y": 57.0
+   },
+   "metrics": {
+    "biomass": 0.97
+   }
+  },
+  {
+   "id": "gizzard-shad",
+   "displayName": "Gizzard shad",
+   "kind": "species",
+   "trophicLevel": 2.73,
+   "functionalRole": "intermediate-consumer",
+   "description": "Anodontostoma chacunda — an abundant estuarine shad of South and Southeast Asian mudflats. Feeds on zooplankton (50%), benthos (20%), phytoplankton (20%) and detritus (10%), and is eaten by Spanish mackerels (5%). Single-species compartment as measured in Table 3. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 18,
+    "y": 62.8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Anodontostoma_chacunda"
+   },
+   "alsoKnownAs": [
+    "Anodontostoma chacunda"
+   ],
+   "metrics": {
+    "biomass": 2.52
+   }
+  },
+  {
+   "id": "indian-mackerels",
+   "displayName": "Indian mackerels",
+   "kind": "functional-group",
+   "trophicLevel": 2.5,
+   "functionalRole": "primary-consumer",
+   "description": "Indian mackerels (Rastrelliger brachysoma and R. kanagurta). Functional group pooling the short mackerel and Indian mackerel, which the source measured together as a single plankton-feeding compartment (labelled 'Rastrelliger brachysoma' on the 2007 matrix row). Feeds on zooplankton (50%), phytoplankton (40%) and detritus (10%), and is eaten by Spanish mackerels (5%) and scads/carangids (0.8%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 10,
+    "y": 55.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Rastrelliger"
+   },
+   "alsoKnownAs": [
+    "Indian mackerels (Rastrelliger)",
+    "Rastrelliger spp."
+   ],
+   "metrics": {
+    "biomass": 1.3
+   }
+  },
+  {
+   "id": "penaeid-shrimps",
+   "displayName": "Penaeid shrimps",
+   "kind": "functional-group",
+   "trophicLevel": 2.32,
+   "functionalRole": "primary-consumer",
+   "description": "Penaeid shrimps (Metapenaeus lysianassa, M. palmensis, M. affinis and Penaeus merguiensis). Functional group pooling four commercial penaeid shrimp species of the bay's trawl catches. Detritus dominates their diet (60%), with benthos (15%), zooplankton (15%) and phytoplankton (10%). Eaten by dorab wolf-herring (10%) and five other predators (5% each). Biomass dropped sharply from 6.41 t/km² in 2007 to 1.36 t/km² in 2016, with ecotrophic efficiency at 0.96. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 88,
+    "y": 48.8
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Penaeidae"
+   },
+   "alsoKnownAs": [
+    "Peneid shrimps"
+   ],
+   "metrics": {
+    "biomass": 1.36
+   }
+  },
+  {
+   "id": "benthos",
+   "displayName": "Benthos",
+   "kind": "functional-group",
+   "trophicLevel": 2.16,
+   "functionalRole": "primary-consumer",
+   "description": "Benthos. Functional group pooling the bay's bottom-dwelling invertebrates (zoobenthos), whose biomass (33.00 t/km²) and parameters were taken from regional literature and held constant across 2007 and 2016. Processes detritus (65%), phytoplankton (20%) and zooplankton (10%); within-group predation (5%) is omitted. The key detritus-to-fish conveyor: eaten by 13 consumer groups, led by stingrays (35%), gizzard shad (20%), mantis shrimps (20%), goatfishes (15%), crabs (15%) and penaeid shrimps (15%). Ecotrophic efficiency is 0.94. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 76,
+    "y": 43.4
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
+   },
+   "metrics": {
+    "biomass": 33.0
+   }
+  },
+  {
+   "id": "zooplankton",
+   "displayName": "Zooplankton",
+   "kind": "functional-group",
+   "trophicLevel": 2.0,
+   "functionalRole": "primary-consumer",
+   "description": "Zooplankton. Functional group pooling the bay's planktonic animals, parameterised from regional literature and held constant across both study years. Feeds 100% on phytoplankton in the model. The principal grazing link to higher trophic levels, eaten by 21 consumer groups — including clupeids (55%), Indian mackerels (50%), ponyfish (50%), gizzard shad (50%), mantis shrimps (40%), pomfrets (30%), goatfishes (30%) and cephalopods (30%). Ecotrophic efficiency is 0.87. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 22,
+    "y": 38.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+   },
+   "metrics": {
+    "biomass": 20.0
+   }
+  },
+  {
+   "id": "phytoplankton",
+   "displayName": "Phytoplankton",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "producer",
+   "description": "Phytoplankton. Functional group pooling the bay's microscopic floating algae, parameterised from regional literature (20.00 t/km² in 2016, down from 30.00 t/km² in 2007, with EE rising from 0.60 to 0.93). The primary producer at the base of both the grazing chain (100% of zooplankton's diet) and direct planktivory by 19 consumer groups; removing it collapses 10 nodes across five waves in the structural dependency simulation. Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 32,
+    "y": 4.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+   },
+   "metrics": {
+    "biomass": 20.0
+   }
+  },
+  {
+   "id": "detritus",
+   "displayName": "Detritus",
+   "kind": "functional-group",
+   "trophicLevel": 1.0,
+   "functionalRole": "detritus",
+   "description": "Detritus. Functional group representing dead organic matter and recycling detrital carbon in Bandon Bay (10,000 t/km² standing stock, a literature input held constant across 2007 and 2016, with EE rising from 0.20 to 0.49). Anchors the bay's detrital food chain: eaten by 22 consumer groups, above all benthos (65%), penaeid shrimps (60%) and crabs (45%), and accounting for 10–25% of the diet of most demersal predators, including Spanish mackerels (10%) and stingrays (25%). Reported biomass (metrics.biomass) is the Table 3 value in t/km².",
+   "layout": {
+    "x": 68,
+    "y": 4.0
+   },
+   "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+   },
+   "metrics": {
+    "biomass": 10000.0
+   }
+  }
+ ],
+ "edges": [
+  {
+   "prey": "ponyfish",
+   "predator": "spanish-mackerels",
+   "weight": 0.45
+  },
+  {
+   "prey": "detritus",
+   "predator": "spanish-mackerels",
+   "weight": 0.1
+  },
+  {
+   "prey": "scads-carangids",
+   "predator": "spanish-mackerels",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "clupeids",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "gizzard-shad",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "indian-mackerels",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "pomfrets",
+   "predator": "spanish-mackerels",
+   "weight": 0.05
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "scads-carangids",
+   "weight": 0.479
+  },
+  {
+   "prey": "detritus",
+   "predator": "scads-carangids",
+   "weight": 0.121
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "scads-carangids",
+   "weight": 0.1
+  },
+  {
+   "prey": "clupeids",
+   "predator": "scads-carangids",
+   "weight": 0.09
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "scads-carangids",
+   "weight": 0.069
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "scads-carangids",
+   "weight": 0.05
+  },
+  {
+   "prey": "pomfrets",
+   "predator": "scads-carangids",
+   "weight": 0.04
+  },
+  {
+   "prey": "pufferfishes",
+   "predator": "scads-carangids",
+   "weight": 0.01
+  },
+  {
+   "prey": "dorab-wolf-herring",
+   "predator": "scads-carangids",
+   "weight": 0.008
+  },
+  {
+   "prey": "indian-mackerels",
+   "predator": "scads-carangids",
+   "weight": 0.008
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "scads-carangids",
+   "weight": 0.008
+  },
+  {
+   "prey": "benthos",
+   "predator": "stingrays",
+   "weight": 0.35
+  },
+  {
+   "prey": "detritus",
+   "predator": "stingrays",
+   "weight": 0.25
+  },
+  {
+   "prey": "crabs",
+   "predator": "stingrays",
+   "weight": 0.1
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "stingrays",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "stingrays",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "stingrays",
+   "weight": 0.05
+  },
+  {
+   "prey": "mantis-shrimps",
+   "predator": "stingrays",
+   "weight": 0.05
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.5
+  },
+  {
+   "prey": "detritus",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.1
+  },
+  {
+   "prey": "other-pelagic-fishes",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.1
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "dorab-wolf-herring",
+   "weight": 0.05
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "lizardfishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "lizardfishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "benthos",
+   "predator": "lizardfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "lizardfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "lizardfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "lizardfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "lizardfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "croakers",
+   "predator": "lizardfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "mantis-shrimps",
+   "predator": "lizardfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "lizardfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "detritus",
+   "predator": "eel-catfishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "eel-catfishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "eel-catfishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "benthos",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "crabs",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "mantis-shrimps",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "striped-tiger-perch",
+   "predator": "eel-catfishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "croakers",
+   "weight": 0.2
+  },
+  {
+   "prey": "benthos",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "other-demersal-fishes",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "croakers",
+   "weight": 0.1
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "croakers",
+   "weight": 0.05
+  },
+  {
+   "prey": "striped-tiger-perch",
+   "predator": "croakers",
+   "weight": 0.05
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "striped-tiger-perch",
+   "weight": 0.35
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "striped-tiger-perch",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs",
+   "predator": "striped-tiger-perch",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "striped-tiger-perch",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "striped-tiger-perch",
+   "weight": 0.1
+  },
+  {
+   "prey": "benthos",
+   "predator": "striped-tiger-perch",
+   "weight": 0.05
+  },
+  {
+   "prey": "mantis-shrimps",
+   "predator": "striped-tiger-perch",
+   "weight": 0.05
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "striped-tiger-perch",
+   "weight": 0.05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "striped-tiger-perch",
+   "weight": 0.05
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "pomfrets",
+   "weight": 0.45
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "pomfrets",
+   "weight": 0.3
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "pomfrets",
+   "weight": 0.15
+  },
+  {
+   "prey": "detritus",
+   "predator": "pomfrets",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "goatfishes",
+   "weight": 0.3
+  },
+  {
+   "prey": "detritus",
+   "predator": "goatfishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "benthos",
+   "predator": "goatfishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "goatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs",
+   "predator": "goatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "goatfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "cephalopods",
+   "weight": 0.3
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "cephalopods",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "cephalopods",
+   "weight": 0.15
+  },
+  {
+   "prey": "benthos",
+   "predator": "cephalopods",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs",
+   "predator": "cephalopods",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "cephalopods",
+   "weight": 0.1
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "pufferfishes",
+   "weight": 0.5
+  },
+  {
+   "prey": "detritus",
+   "predator": "pufferfishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "pufferfishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "pufferfishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "mantis-shrimps",
+   "weight": 0.4
+  },
+  {
+   "prey": "benthos",
+   "predator": "mantis-shrimps",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "mantis-shrimps",
+   "weight": 0.2
+  },
+  {
+   "prey": "crabs",
+   "predator": "mantis-shrimps",
+   "weight": 0.1
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "mantis-shrimps",
+   "weight": 0.05
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "mantis-shrimps",
+   "weight": 0.05
+  },
+  {
+   "prey": "detritus",
+   "predator": "other-demersal-fishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "other-demersal-fishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "other-demersal-fishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "other-demersal-fishes",
+   "weight": 0.15
+  },
+  {
+   "prey": "cephalopods",
+   "predator": "other-demersal-fishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "crabs",
+   "predator": "other-demersal-fishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "penaeid-shrimps",
+   "predator": "other-demersal-fishes",
+   "weight": 0.05
+  },
+  {
+   "prey": "detritus",
+   "predator": "crabs",
+   "weight": 0.45
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "crabs",
+   "weight": 0.2
+  },
+  {
+   "prey": "benthos",
+   "predator": "crabs",
+   "weight": 0.15
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "crabs",
+   "weight": 0.1
+  },
+  {
+   "prey": "mantis-shrimps",
+   "predator": "crabs",
+   "weight": 0.05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "ponyfish",
+   "weight": 0.5
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "ponyfish",
+   "weight": 0.3
+  },
+  {
+   "prey": "detritus",
+   "predator": "ponyfish",
+   "weight": 0.15
+  },
+  {
+   "prey": "benthos",
+   "predator": "ponyfish",
+   "weight": 0.05
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "clupeids",
+   "weight": 0.55
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "clupeids",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "clupeids",
+   "weight": 0.1
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "clupeids",
+   "weight": 0.1
+  },
+  {
+   "prey": "benthos",
+   "predator": "clupeids",
+   "weight": 0.05
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.45
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.25
+  },
+  {
+   "prey": "ponyfish",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "other-pelagic-fishes",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "gizzard-shad",
+   "weight": 0.5
+  },
+  {
+   "prey": "benthos",
+   "predator": "gizzard-shad",
+   "weight": 0.2
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "gizzard-shad",
+   "weight": 0.2
+  },
+  {
+   "prey": "detritus",
+   "predator": "gizzard-shad",
+   "weight": 0.1
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "indian-mackerels",
+   "weight": 0.5
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "indian-mackerels",
+   "weight": 0.4
+  },
+  {
+   "prey": "detritus",
+   "predator": "indian-mackerels",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "penaeid-shrimps",
+   "weight": 0.6
+  },
+  {
+   "prey": "benthos",
+   "predator": "penaeid-shrimps",
+   "weight": 0.15
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "penaeid-shrimps",
+   "weight": 0.15
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "penaeid-shrimps",
+   "weight": 0.1
+  },
+  {
+   "prey": "detritus",
+   "predator": "benthos",
+   "weight": 0.65
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "benthos",
+   "weight": 0.2
+  },
+  {
+   "prey": "zooplankton",
+   "predator": "benthos",
+   "weight": 0.1
+  },
+  {
+   "prey": "phytoplankton",
+   "predator": "zooplankton",
+   "weight": 1.0
+  }
+ ]
+}
