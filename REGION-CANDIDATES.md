@@ -1,288 +1,483 @@
 # Region Candidates — pre-research backlog
 
-**Status of everything in this file: UNRESEARCHED.** This is a list of places to *look*, compiled from what the
-project has already built and swept. Nothing here is a claim that a usable food web exists. A research agent
-picks a row, runs the Section 4 methodology in `ECOSYSTEMS.md`, and writes `researched/<slug>.md` (or parks it
-in `researched/notbuildable/`). Then the row's status is updated here and a ledger row is added to
-`ECOSYSTEMS.md` §11.
+**Status of every row in Part C: UNRESEARCHED.** This is a list of places to *look*, compiled from what the
+project has already built and swept. Nothing here claims that a usable food web exists.
 
-Compiled 2026-12-20 from `data/webs/index.json` (88 webs), the §11 sweep ledger, and the sweep files in
-`researched/`, `verified/`, `implemented/` and `blocked/`.
+A research agent picks a row, runs the Section 4 methodology in `ECOSYSTEMS.md`, and writes
+`researched/<slug>.md` (or parks it in `researched/notbuildable/`). Then the agent updates the row's Status
+here and adds a ledger row to `ECOSYSTEMS.md` §11.
+
+Compiled 2026-12-20 from:
+- `data/webs/index.json` (88 webs);
+- all 537 rows of the `ECOSYSTEMS.md` §11 sweep ledger;
+- the scope notes of every sweep file in `researched/`, `verified/`, `implemented/` and `blocked/`.
+
+Reviewed in a second pass the same day (see the change log at the end).
 
 ---
 
 ## How to use this list
 
-1. **Check the "Already swept" table first.** If your target overlaps a swept region, read that sweep file
-   before starting. Re-sweeping is only worth it for a sub-region or biome the earlier sweep explicitly skipped.
-2. **Respect the region-sizing rule** (`ECOSYSTEMS.md` §4 step 0). Rows below are already sized as
-   sub-regions. If a row still looks too large once you start, split it and record the split here.
-3. **Prefer under-represented biomes.** Current web counts by biome:
+**Order of work.** Parts A and B are cheaper than any new sweep, because the candidates are already found:
+1. **Part A:** finish candidates that are already researched or verified but not built.
+2. **Part B:** revisit candidates that were parked only by the old biome-saturation gate.
+3. **Part C:** sweep new sub-regions.
 
-   | Biome | Webs | Saturation |
-   |---|---|---|
-   | marine | 36 | saturated: only take a marine lead with a strong owner-approved reason |
-   | estuary | 24 | saturated: same |
-   | terrestrial-forest | 7 | open |
-   | wetland | 7 | open |
-   | grassland | 5 | **priority** |
-   | desert | 4 | **priority** |
-   | tundra | 4 | **priority** |
-   | freshwater (lakes, rivers, streams) | 3 | **top priority** |
+**Before sweeping a Part C row:**
+- Read its **Overlap** note and the sweep files it names. A row with an overlap note is a *narrower*
+  re-sweep, not a fresh start.
+- **The continental first passes were shallow.** The Africa, Asia, Europe, North America, South America
+  and Australia & Oceania sweeps ran when only 9–10 webs existed. They mostly searched databases plus a few
+  named queries. Country-level sweeps since then (Spain, France, Mexico, Japan, Ethiopia, …) have
+  repeatedly turned up material the continental pass missed. So "the continental pass found nothing for X"
+  is a weak negative, and those areas stay listed.
+- **Respect the region-sizing rule** (`ECOSYSTEMS.md` §4 step 0). If a row still looks too large, split it
+  and record the split here.
 
-   The owner ruled (2026-12) that more than 2 webs per biome is fine. Saturation is a ranking signal, not a
-   hard block.
-4. **Priority column:**
-   - **P1:** fills an empty country on the map *and* an under-represented biome.
-   - **P2:** fills one of the two.
-   - **P3:** marine or estuary in a saturated biome, or a country that already has webs. Kept for
-     completeness.
-5. **"Areas of interest"** names ecosystems worth querying (Web of Life, Ecopath/EcoBase, Dryad/figshare,
-   regional journals). They are search seeds, not candidates.
-6. Update the **Status** column as you go:
-   - `unresearched` → `in progress` → `swept: researched/<slug>.md` or `swept: notbuildable`
+**Biome balance** (current web counts):
+
+| Biome | Webs | Weight |
+|---|---|---|
+| marine | 36 | low: needs a strong reason |
+| estuary | 24 | low: needs a strong reason |
+| terrestrial-forest | 7 | normal |
+| wetland | 7 | normal |
+| grassland | 5 | **high** |
+| desert | 4 | **high** |
+| tundra | 4 | **high** |
+| freshwater (lakes, rivers, streams) | 3 | **highest** |
+
+**Priority key (Part C):**
+- **P1:** a country or territory with no webs and no prior country-level sweep, *and* an under-represented
+  biome.
+- **P2:** one of the two.
+- **P3:** mainly marine or estuary, or narrows an earlier sweep.
+
+**Status values:** `unresearched` → `in progress` → `swept: researched/<slug>.md` | `swept: notbuildable`.
 
 ---
 
-## Already swept — do not repeat (dedupe list)
+## Part A — Already in the pipeline: finish these, do not re-sweep
+
+### A1. Researched (Tier 1 / 2), not built, not blocked (28)
+
+Each has a ledger row. A `verified` stage means the next step is implementation; `—` means it still needs
+Stage 2 verification.
+
+| Candidate | Region | Tier | Stage reached |
+|---|---|---|---|
+| `pantanal-oxbow-lakes` | Brazil — Pantanal wetland lakes | 1 | verified |
+| `upper-parana-floodplain` | Brazil — Paraná river / reservoir | 2 | verified |
+| `sumatra-rainforest-energy-web` | Indonesia — Sumatra lowland rainforest (Jambi) | 1 | verified |
+| `bci-seed-predators` | Panama — Barro Colorado Island | 2 | verified |
+| `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | verified |
+| `el-yunque-understory-web` | Puerto Rico — experimental understory | 2 | verified |
+| `zackenberg-arctic-web` | Greenland — NE High Arctic tundra | 1 | verified |
+| `varanger-peninsula-coat` | Norway — sub-Arctic tundra | 2 | verified |
+| `barrow-ibp-tundra` | USA (Alaska) — coastal tundra | 2 | verified |
+| `svalbard-metaweb` | Norway — Svalbard | 2 | verified |
+| `narragansett-bay` | USA — Rhode Island estuary | 2 | verified |
+| `sanak-intertidal` | USA — Aleutian intertidal (humans in the web) | 2 | verified |
+| `yellowstone-composite` | USA — Wyoming montane (composite) | 2 | verified |
+| `yellow-river-estuary` | China — Yellow River estuary | 1 | verified |
+| `nepenthes-ampullaria-web` | Malaysia — pitcher-plant phytotelm | 1 | verified |
+| `gearagh-forest-floor` | Ireland — alluvial woodland floor | 2 | verified |
+| `white-river-peatland-soils` | Canada — Ontario peatland soil | 1 | verified |
+| `boreal-tetrapod-metaweb` | Canada — boreal tetrapod metaweb | 2 | verified |
+| `vatnajokull-nunataks` | Iceland — glacier nunataks | 2 | — |
+| `schiermonnikoog-soil-succession` | Netherlands — salt-marsh soil | 1 | — |
+| `hulshorsterzand-soil-succession` | Netherlands — dune / heathland soil | 1 | — |
+| `ex-arable-heathland-succession` | Netherlands — restored heathland soil | 1 | — |
+| `wekerom-scots-pine-soil` | Netherlands — coniferous forest soil | 1 | — |
+| `mondego-benthic` | Portugal — Mondego estuary | 1 | — |
+| `ria-de-aveiro` | Portugal — Ria de Aveiro lagoon | 1 | — |
+| `tagus-estuary` | Portugal — Tagus estuary | 1 | — |
+| `ria-formosa-lagoon` | Portugal — Ria Formosa lagoon | 2 | — |
+| `portuguese-intermittent-estuaries` | Portugal — intermittent estuaries | 2 | — |
+
+Ledger ids do not always match built web ids. Fourteen Tier 1/2 candidates are already built under another id
+and are left out of this table. For example, `persian-gulf` became `northern-oman-sea`, `te-tapuwae-reef`
+became `taputeranga-reef`, and `german-forest-soil-webs` became `hainich-beech-soil`. The ledger's
+Implemented column names the built file.
+
+### A2. Blocked candidates (28)
+
+Each has a `(blocked)` ledger row and a revisit condition in its sweep file. Unblocking one is usually a
+single access step: an author deposit, a request to a data owner, or an owner decision. Do not re-sweep these
+regions for the same webs.
+
+`la-parguera`, `banco-chinchorro`, `global-reef-fish-webs`, `opitz-caribbean-reef`, `moorea-metabarcoding`,
+`roopnarine-greater-antilles`, `coachella-valley`, `east-pacific-rise-vent` (re-scoped to Juan de Fuca),
+`el-verde-rainforest`, `bear-island-bjornoya`, `kluane-boreal-forest`, `silwood-grassland`,
+`southern-plateau-nz`, `okavango-delta`, `karnataka-arabian-sea`, `east-china-sea`, `beaufort-sea`,
+`northeast-greenland-epibenthic`, `eden-estuary`, `lake-burullus`, `rias-baixas`, `terminos-lagoon`,
+`tampamachoco-lagoon`, `malpelo-terrestrial`, `messel-shale-food-webs`, `anatolian-tetrapod-metaweb`,
+`movile-cave-chemosynthetic`, `lithuanian-tetrapod-metaweb`.
+
+---
+
+## Part B — Revisit: parked only by the biome-saturation gate (84)
+
+The hard gate in `ECOSYSTEMS.md` §5 was "aim for ≤3 webs per biome **until all biomes have ≥2**." Every
+biome now has at least 3 webs, so the condition that justified the gate no longer holds. The owner also ruled
+on 2026-12-20 that more than 2 webs per biome is acceptable.
+
+The 84 candidates below were filed `appendix` with **saturation as their only recorded reason**. Each one
+needs a fresh Section 5 score. It does **not** need a new sweep. Candidates whose ledger row cites saturation
+*plus* another reason (inaccessible matrix, low richness, no edge list, …) are excluded; they stay parked
+for that other reason.
+
+### B1. Freshwater (highest priority: 3 webs)
+
+| Candidate | Region |
+|---|---|
+| `bridge-brook-lake` | USA — Adirondack lake (classic; §8 Tier 1 lead) |
+| `skipwith-pond` | England — classic pond |
+| `broadstone-stream` | England — acid stream |
+| `loch-leven` | Scotland — lake |
+| `nz-stream-webs` | New Zealand — South Island streams |
+| `burdekin-dry-tropics-rivers` | Australia — Queensland dry-tropics rivers |
+| `magela-creek` | Australia — NT wet-dry tropics |
+| `murray-billabongs` | Australia — SE billabongs |
+| `lake-victoria` | East Africa — Nile perch |
+| `lake-malawi` | East Africa — cichlid radiation |
+| `lake-tanganyika` | East Africa — pilot model |
+| `lake-turkana` | Kenya — desert lake |
+| `lake-baiyangdian` | China — shallow lake, 5 periods |
+| `greenland-deglaciation-ponds` | Greenland — glacier-retreat ponds |
+| `hengill-stream-webs` | Iceland — geothermal streams |
+| `atlantic-rainforest-streams` | Brazil — Atlantic Forest streams |
+| `gredos-alpine-lakes` | Spain — high-mountain lakes |
+| `great-slave-lake` | Canada — NWT |
+| `ovre-heimdalsvatn` | Norway — subalpine lake |
+| `gatun-lake-pre-invasion` | Panama — Gatun Lake |
+| `rio-guabal-energy-web` | Panama — montane stream |
+| `yahuarcaca-lake` | Colombia — Amazon várzea lake |
+| `lake-constance-pelagic` | Germany — Lake Constance |
+| `lake-chad-ecopath` | Chad — historical Lake Chad |
+| `lake-vortsjarv-ecopath` | Estonia — Lake Võrtsjärv |
+| `lake-hayq-ecopath` | Ethiopia — highland lake |
+
+### B2. Grassland and soil (high priority)
+
+| Candidate | Region |
+|---|---|
+| `lovinkhoeve-farming-soil` | Netherlands — agricultural grassland soil |
+| `soest-pasture-microfauna` | Netherlands — abandoned grassland soil |
+
+### B3. Marine and estuary (low priority; recorded so they are not re-swept)
+
+`golfo-nuevo-green-crab`, `beagle-channel`, `north-water-polynya`, `icelandic-waters-ecopath`, `laizhou-bay`,
+`haizhou-bay`, `gulf-of-thailand-1973`, `kyoto-coastal-regime-shift`, `suo-nada`, `osaka-bay-anchovy`,
+`sanriku-demersal`, `suruga-bay`, `uljin-marine-ranch`, `east-sea-minke-whales`,
+`west-peninsular-malaysia-coast`, `sabah-sarawak-coastal`, `east-scotland-shelf`, `west-scotland-shelf`,
+`moray-firth`, `isla-del-coco-shallow`, `costa-rica-dome`, `central-chile-upwelling`, `tongoy-bay-scallops`,
+`san-vicente-bay-meabr`, `nyali-mombasa-reef`, `gulf-of-cadiz`, `cantabrian-sea-shelf`,
+`balearic-islands-shelf`, `ebro-delta-shelf`, `santa-pola-fish-farm`, `portuguese-continental-shelf`,
+`portuguese-tide-pools`, `aland-coastal-regime-webs`, `porsangerfjorden-red-king-crab`,
+`malangen-deep-kelp-subsidy`, `bahia-de-la-ascension`, `taboguilla-intertidal`, `gulf-of-salamanca`,
+`la-guajira-upwelling`, `bay-of-biscay-shelf`, `port-cros-mpa`, `sylt-romo-bight-energy-flow`,
+`german-bight-metaweb`, `sylt-outer-reef-ecopath`, `ecuador-small-pelagics`, `floreana-rocky-reef`,
+`bolivar-channel`, `darwin-wolf-islands`, `great-lagoon-szczecin`, `sea-of-marmara`, `lamas-region`,
+`curonian-lagoon-linked-npzd-ewe`, `gulf-of-riga-metaweb`, `gulf-of-riga-temporal-web`, `chwaka-bay`,
+`zanzibar-archipelago`.
+
+### B4. Leads named in sweep files but never given a ledger row
+
+Each was mentioned during an earlier sweep and set aside as out of scope or not followed up. Fold each one
+into the matching Part C row's sweep.
+
+| Lead | Where it was mentioned | Goes with Part C row |
+|---|---|---|
+| Lake Kivu (EcoBase 515) | `africa-research.md` | `rwanda-burundi-kivu` |
+| Lake Nokoué (EcoBase 511/514), Nigeria EEZ (408) | `africa-research.md` | `nigeria-benin` |
+| Togo shelf (EcoBase 388), Ébrié Lagoon (611) | `africa-research.md` | `gulf-of-guinea-west` |
+| Eritrea Red Sea coast (EcoBase 186) | `asia-research.md` | `horn-of-africa` |
+| Kaptai Lake Ecopath (open 15-group diet matrix, 2026) | `pakistan.md` (rejected as out of scope) | `bangladesh-inland` |
+| SW Viet Nam coast (EcoBase 318) | `asia-research.md` | `vietnam` |
+| Lingayen Gulf (EcoBase 340/376) | `asia-research.md` | `philippines-beyond-danajon` |
+| Yangtze estuary 2014, Beibu Gulf 1960/1998 Ecopath models | `asia-research.md` (index only) | `china-yangtze`, `china-south-china-sea` |
+| Florida Bay network (Ulanowicz et al. 1998–99, seasonal) | `north-america-research.md` | `us-gulf-florida` |
+| Duffin Creek & Lake Ontario networks (Mangal datasets 158/163) | `canada-boreal-shield-research.md` (rejected as out of scope) | `na-great-lakes` |
+| Cambrian food webs (Dunne et al. 2008, Chengjiang & Burgess Shale) | `desert-research.md` (as the source for Coachella) | `theme-paleo` |
+| Altai and Yenisei leads | `russia-baikal-southern-siberia.md` | `russia-siberian-arctic` |
+| Laguna de Rocha Ecopath model (Milessi 2003, in EcoBase) | `argentina-research.md` (set aside because it is in Uruguay) | `uruguay` |
+
+---
+
+## Part C — Already swept (dedupe list)
 
 | Scope | Sweep file(s) |
 |---|---|
-| Africa (continental first pass), Kenya, Zimbabwe | `implemented/{researched,verified}/africa*`, `kenya*`, `zimbabwe*` |
-| Tanzania, Chad, Ethiopia | `researched/notbuildable/{tanzania,chad,ethiopia}.md` |
+| Africa (continental first pass, shallow), Kenya, Zimbabwe | `implemented/{researched,verified}/africa*`, `kenya*`, `zimbabwe*` |
+| Tanzania, Chad, Ethiopia (country-wide, including the Rift Valley lakes) | `researched/notbuildable/{tanzania,chad,ethiopia}.md` |
 | Egypt: Red Sea, Mediterranean coast, Lower Nile | `researched/notbuildable/egypt-*`, `blocked/nile-lower-egypt*` |
-| Arabian Gulf & Arabian Sea states: Bahrain, Kuwait, Qatar, Saudi Arabia, Oman | `researched/notbuildable/*` |
-| Asia (continental first pass), Thailand, Malaysia, Nepal | `implemented/.../asia*`, `thailand*`, `verified/malaysia*`, `implemented/.../nepal*` |
+| Bahrain, Kuwait, Qatar, Saudi Arabia, Oman | `researched/notbuildable/*` |
+| Asia (continental first pass, shallow), Thailand, Malaysia (including Sabah & Sarawak), Nepal | `implemented/.../asia*`, `thailand*`, `verified/malaysia*`, `implemented/.../nepal*` |
 | China: Yellow Sea & Bohai | `verified/china-yellow-sea-bohai*` |
-| Japan, South Korea, Pakistan, Uzbekistan, Russia: Baikal & southern Siberia | `researched/notbuildable/*` |
+| Japan, South Korea, Pakistan, Uzbekistan, Russia (Baikal & southern Siberia only) | `researched/notbuildable/*` |
 | Turkey, Azerbaijan | `implemented/.../turkey*`, `azerbaijan*` |
-| Europe (continental first pass) | `implemented/.../europe*` |
-| France, Germany, Spain, Poland, Romania, Scotland, Norway | `implemented/...` |
-| Ireland | `verified/ireland*` |
-| Portugal, Netherlands, Iceland | `researched/*.md` |
+| Europe (continental first pass, shallow) | `implemented/.../europe*` |
+| France (metropolitan, including Corsica), Germany, Spain (mainland + Balearics), Poland, Romania, Scotland, Norway | `implemented/...` |
+| Ireland (including Northern Ireland) | `verified/ireland*` |
+| Portugal (mainland only), Netherlands, Iceland | `researched/*.md` |
 | Finland, Estonia, Latvia | `researched/notbuildable/*` |
 | Lithuania | `blocked/lithuania*` |
-| North America coasts & iconic inland, Great Plains, Canada boreal & Shield | `verified/north-america*`, `implemented/.../north-america-great-plains*`, `verified/canada-boreal-shield*` |
+| North America coasts & iconic inland (continental pass), Great Plains interior (including the Saskatchewan & Manitoba prairies), Canada boreal & Shield | `verified/north-america*`, `implemented/.../north-america-great-plains*`, `verified/canada-boreal-shield*` |
 | Mexico, Costa Rica, Panama | `implemented/.../mexico*`, `costa-rica*`, `researched/notbuildable/panama.md` |
-| South America (continental first pass), Colombia, Argentina, Patagonia | `verified/south-america*`, `implemented/...` |
-| Ecuador, central Chile, Brazilian Amazon rainforest | `researched/notbuildable/*` |
-| Australia & Oceania (first pass), Greenland | `implemented/.../australia-oceania*`, `greenland*` |
-| Thematic: coral reefs, deep sea, desert, tropical terrestrial, tundra-boreal, Arctic marine | `implemented/...` and `verified/...` |
+| South America (continental first pass), Colombia, Argentina | `verified/south-america*`, `implemented/...` |
+| Patagonia: Argentina and Chile south of 40°S, including the fjords | `implemented/.../patagonia*` |
+| Central Chile, 30–40°S | `researched/notbuildable/chile-central.md` |
+| Ecuador (including the Galápagos), Brazilian Amazon rainforest | `researched/notbuildable/*` |
+| Australia & New Zealand (continental pass: temperate, freshwater, marine, sub-Antarctic, Macquarie Island), Greenland | `implemented/.../australia-oceania*`, `greenland*` |
+| Thematic: coral reefs (global), deep sea, desert (global), tropical terrestrial, tundra-boreal (including Svalbard), Arctic marine | `implemented/...`, `verified/...` |
 
-**Pending sub-regions already approved in `ECOSYSTEMS.md` §9** (do these first; they are carried into the
-tables below and marked ★):
-- North America: Atlantic & Gulf estuaries.
-- Mexico & Mesoamerica, which in practice means Central America outside Mexico, Costa Rica and Panama.
+**Explicitly left for separate sweeps by earlier files** (these are carried into Part D):
+- Macaronesia: the Azores and Madeira (`portugal.md`) and the Canary Islands (`spain-research.md`).
+- Overseas France (`france-research.md`).
+- Northern Chile north of 30°S (`chile-central.md`).
+- European Russia, the Russian Arctic seas & tundra, Kamchatka, the Sea of Okhotsk and the rest of the
+  Russian Far East (`russia-baikal-southern-siberia.md`).
+- Bangladesh (`pakistan.md`).
+- North America's Atlantic & Gulf estuaries, and Central America outside Mexico, Costa Rica and Panama
+  (`ECOSYSTEMS.md` §9, approved 2026-11; marked ★).
 
 ---
 
-## Africa
+## Part D — New sub-regions to sweep
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `south-africa-fynbos-karoo` | Western & Northern Cape, South Africa | Fynbos shrubland, Succulent & Nama Karoo, Cape lowland vleis | desert, grassland, shrubland | P2 | unresearched |
-| `south-africa-savanna-kruger` | Kruger / Lowveld, South Africa | Kruger savanna, Hluhluwe-iMfolozi, Sabie & Olifants rivers | grassland, freshwater | P2 | unresearched |
-| `south-africa-estuaries-kzn` | KwaZulu-Natal & Eastern Cape coast | St Lucia (iSimangaliso), Kariega, Swartkops, Knysna estuaries | estuary | P3 | unresearched |
-| `namibia-botswana-kalahari` | Kalahari Basin | Kalahari dunes & pans, Central Kalahari, Makgadikgadi saltpans | desert | P1 | unresearched |
-| `botswana-okavango` | Okavango Delta | Seasonal floodplain, channels, lagoons | wetland, freshwater | P1 | unresearched |
-| `zambia-malawi-rift-lakes` | Lake Malawi / Nyasa & Zambian wetlands | Lake Malawi cichlid web, Kafue Flats, Bangweulu, Lake Kariba | freshwater | P1 | unresearched |
-| `lake-tanganyika` | Lake Tanganyika basin (Burundi, DRC, Zambia; Tanzanian shore excluded as already swept) | Pelagic sardine web, littoral cichlids | freshwater | P1 | unresearched |
-| `lake-victoria-uganda` | Lake Victoria & Kyoga, Uganda | Nile perch introduction web, Lake Kyoga, Lake George / Edward | freshwater | P1 | unresearched |
-| `uganda-rwanda-albertine` | Albertine Rift | Bwindi / Volcanoes montane forest, Queen Elizabeth NP savanna | terrestrial-forest, grassland | P1 | unresearched |
-| `drc-congo-basin` | Congo Basin, DRC & Republic of Congo | Lowland rainforest, Congo River, Lake Tumba / Mai-Ndombe | terrestrial-forest, freshwater | P1 | unresearched |
-| `gabon-cameroon-forest` | Gabon & Cameroon | Lopé, Dja, coastal lagoons (Nkomi, Ogooué delta) | terrestrial-forest | P1 | unresearched |
-| `ghana-ivory-coast` | Gulf of Guinea west | Volta Lake, Ébrié Lagoon, Keta Lagoon, Ghanaian shelf | freshwater, estuary | P2 | unresearched |
-| `nigeria-benin` | Niger Delta & Bight of Benin | Niger Delta mangroves, Lake Nokoué, Kainji Lake | estuary, freshwater | P2 | unresearched |
-| `sahel-niger-inner-delta` | Mali / Niger Sahel | Inner Niger Delta, W National Park, Sahelian ponds | wetland, grassland | P1 | unresearched |
-| `guinea-bissau-sierra-leone` | Upper Guinea coast | Bijagós Archipelago, Sierra Leone River estuary | estuary | P3 | unresearched |
-| `morocco-algeria-tunisia` | Maghreb | Atlas montane, Saharan oases, Merja Zerga, Lake Ichkeul, Bizerte Lagoon | desert, wetland | P2 | unresearched |
-| `sahara-central` | Central Sahara (Algeria, Libya, Niger) | Tassili / Ahaggar gueltas, Aïr Mountains, Ténéré | desert, freshwater | P1 | unresearched |
-| `sudan-south-sudan` | Upper Nile | Sudd wetland, Dinder NP, Lake Nubia / Nasser | wetland | P1 | unresearched |
-| `horn-of-africa` | Somalia, Djibouti, Eritrea | Somali coastal upwelling, Lake Assal, Dahlak Archipelago | desert, marine | P2 | unresearched |
-| `mozambique` | Mozambique coast & interior | Gorongosa, Maputo Bay, Zambezi delta, Lake Cahora Bassa | grassland, estuary | P1 | unresearched |
-| `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs | terrestrial-forest, desert | P1 | unresearched |
-| `wio-islands` | Western Indian Ocean islands | Mauritius, Seychelles (Aldabra), Réunion, Comoros reefs & lagoons | marine | P3 | unresearched |
-| `angola` | Angola | Benguela-north coast, Okavango headwaters, Quiçama | grassland, marine | P2 | unresearched |
-| `ethiopian-highlands-lakes` | *(Ethiopia swept: check `ethiopia.md` before reopening)* Rift Valley lakes | Lake Tana, Ziway, Awasa, Chamo | freshwater | P3 | unresearched |
+Columns: slug · sub-region · areas of interest (search seeds) · biome gap · overlap with earlier work ·
+priority · status.
 
-## Middle East & Central Asia
+### Africa
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `iran-caspian-interior` | Iran beyond the Oman Sea | Caspian coast (Anzali Lagoon), Lake Urmia, Persian Gulf (Iranian side), Zagros oak forest | wetland, freshwater | P2 | unresearched |
-| `caspian-sea` | Caspian Sea (Kazakhstan, Turkmenistan, Russia) | Northern Caspian, Volga delta, Kara-Bogaz-Gol | marine (inland), estuary | P2 | unresearched |
-| `aral-sea-kazakhstan` | Kazakhstan | Aral Sea (North), Lake Balkhash, Kazakh steppe, Charyn | freshwater, grassland, desert | P1 | unresearched |
-| `kyrgyzstan-tajikistan` | Tien Shan & Pamir | Issyk-Kul, alpine meadows, Pamir high desert | freshwater, tundra (alpine) | P1 | unresearched |
-| `turkmenistan-karakum` | Karakum Desert | Desert, Amu Darya riparian tugai forests | desert | P1 | unresearched |
-| `afghanistan` | Afghanistan | Band-e-Amir lakes, Wakhan corridor | freshwater, tundra (alpine) | P1 | unresearched |
-| `levant` | Israel, Jordan, Lebanon, Syria, Palestine | Sea of Galilee (Lake Kinneret), Dead Sea springs, Hula wetland, Gulf of Aqaba / Eilat reefs, Negev | freshwater, desert | P1 | unresearched |
-| `iraq-mesopotamian-marshes` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | P1 | unresearched |
-| `yemen-socotra` | Yemen | Socotra archipelago, Red Sea / Gulf of Aden coast | desert, marine | P2 | unresearched |
-| `uae` | United Arab Emirates | Gulf coast mangroves (Abu Dhabi), Hajar Mountains wadis | desert, estuary | P2 | unresearched |
-| `georgia-armenia` | South Caucasus (outside Azerbaijan) | Lake Sevan, Colchic forests, Black Sea coast, Javakheti plateau lakes | freshwater, terrestrial-forest | P1 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `south-africa-fynbos-karoo` | Western & Northern Cape | Fynbos, Succulent & Nama Karoo, Cape lowland vleis, West Coast (Langebaan) | desert, shrubland | Southern Benguela is built (marine) | P2 | unresearched |
+| `south-africa-savanna-lowveld` | Kruger / Lowveld / KwaZulu-Natal interior | Kruger, Hluhluwe-iMfolozi, Sabie & Olifants rivers, Pongola floodplain | grassland, freshwater | Continental pass ran one Kruger query and found nothing | P2 | unresearched |
+| `south-africa-estuaries` | KwaZulu-Natal & Eastern Cape coast | St Lucia (iSimangaliso), Kariega, Swartkops, Knysna, Kowie, South African kelp beds | estuary | — | P3 | unresearched |
+| `kalahari-basin` | Botswana (outside Okavango) & eastern Namibia | Central Kalahari, Makgadikgadi pans, Kgalagadi, Etosha pan | desert | Desert sweep: no Kalahari web found; Okavango is a blocked candidate | P1 | unresearched |
+| `zambia` | Zambia | Kafue Flats, Bangweulu swamps, Lake Mweru, Luangwa valley | wetland, freshwater | Kafue queried once in the continental pass; Lake Kariba is in the ledger | P1 | unresearched |
+| `malawi-mozambique-interior` | Malawi & interior Mozambique | Lake Chilwa, Shire River, Lake Cahora Bassa, Gorongosa | freshwater, grassland | Lake Malawi is in Part B | P1 | unresearched |
+| `mozambique-coast` | Mozambique coast | Maputo Bay, Inhambane, Zambezi delta, Bazaruto | estuary, marine | — | P3 | unresearched |
+| `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | unresearched |
+| `rwanda-burundi-kivu` | Rwanda, Burundi, eastern DRC | Lake Kivu (EcoBase 515), Volcanoes NP, Nyungwe, Akagera | freshwater, terrestrial-forest | Lead in Part B4 | P1 | unresearched |
+| `drc-congo-basin` | DRC & Republic of Congo | Lowland rainforest (Salonga, Ituri), Congo River, Lake Tumba / Mai-Ndombe | terrestrial-forest, freshwater | Continental pass: Congo River has isotope studies only | P1 | unresearched |
+| `central-africa-forest` | Gabon, Cameroon, Equatorial Guinea (Bioko), Central African Republic (Dzanga-Sangha), São Tomé & Príncipe | Lopé, Dja, Bioko montane forest, Ogooué delta, Nkomi lagoon | terrestrial-forest | — | P1 | unresearched |
+| `gulf-of-guinea-west` | Côte d'Ivoire, Ghana, Togo, Liberia | Ébrié Lagoon, Volta Lake, Keta Lagoon, Togo shelf, Sapo / Upper Guinea forest | freshwater, estuary | `gulf-of-guinea-shelf` is in the ledger (appendix, access unclear); leads in B4 | P2 | unresearched |
+| `nigeria-benin` | Nigeria & Benin | Niger Delta mangroves, Lake Nokoué, Kainji Lake, Lagos Lagoon | estuary, freshwater | Leads in B4 | P2 | unresearched |
+| `sahel-west` | Mali, Niger, Burkina Faso | Inner Niger Delta, W–Arly–Pendjari parks, Lake Bam, Sahelian temporary ponds | wetland, grassland | — | P1 | unresearched |
+| `upper-guinea-coast` | Guinea, Guinea-Bissau, Sierra Leone | Bijagós Archipelago, Sierra Leone River estuary, Fouta Djallon | estuary, freshwater | Senegambian shelf and Bamboung are built nearby | P3 | unresearched |
+| `maghreb` | Morocco, Western Sahara, Algeria, Tunisia | Atlas montane, Saharan oases, Merja Zerga, Dakhla Bay, Lake Ichkeul, Bizerte Lagoon | desert, wetland | — | P2 | unresearched |
+| `sahara-central` | Algeria, Libya, Niger (Sahara) | Tassili / Ahaggar gueltas, Aïr Mountains, Fezzan oases | desert, freshwater | Desert sweep: no Saharan web found (a weak negative) | P1 | unresearched |
+| `sudan-south-sudan` | Sudan & South Sudan | Sudd wetland, Dinder NP, Lake Nubia / Nasser (Sudanese side), Red Sea coast (Sanganeb) | wetland | Egypt sweeps covered the Egyptian Nile | P1 | unresearched |
+| `horn-of-africa` | Somalia, Djibouti, Eritrea | Somali upwelling, Lake Assal, Dahlak Archipelago, Eritrean Red Sea coast (EcoBase 186) | desert, marine | Lead in B4 | P2 | unresearched |
+| `southern-africa-highlands` | Lesotho & Eswatini | Lesotho highlands afroalpine wetlands, Katse / Mohale reservoirs, Eswatini lowveld | tundra (alpine), freshwater | — | P1 | unresearched |
+| `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | unresearched |
+| `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs, mangroves | terrestrial-forest, desert | — | P1 | unresearched |
+| `wio-islands` | Mauritius, Seychelles (Aldabra), Réunion, Mayotte, Comoros, Chagos | Lagoons, Aldabra terrestrial web, Mayotte lagoon | marine | `caffee-wio-reef` is in the ledger (coral sweep) | P3 | unresearched |
+| `south-atlantic-islands` | St Helena, Ascension, Tristan da Cunha & Gough, Bouvet | Gough Island house-mouse–seabird invasion web, Ascension seabird–crab web, Tristan rock lobster | tundra, marine | — | P2 | unresearched |
 
-## South Asia
+### Middle East, Caucasus & Central Asia
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `india-western-ghats` | Western Ghats | Shola forests, Silent Valley, Periyar, Kerala backwaters (Vembanad) | terrestrial-forest, wetland | P1 | unresearched |
-| `india-sundarbans-bengal` | Ganges–Brahmaputra delta (India & Bangladesh) | Sundarbans mangroves, Hooghly estuary, Bay of Bengal shelf | estuary, wetland | P2 | unresearched |
-| `india-thar-gujarat` | Thar Desert & Gujarat | Thar desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | P1 | unresearched |
-| `india-chilika-east-coast` | East coast lagoons | Chilika Lake, Pulicat Lake, Kolleru Lake, Godavari delta | estuary, freshwater | P2 | unresearched |
-| `india-himalaya-northeast` | Indian Himalaya & Northeast | Ladakh / Changthang cold desert, Loktak Lake, Kaziranga floodplain grassland | tundra (alpine), wetland, grassland | P1 | unresearched |
-| `india-central-tiger` | Central Indian forests | Kanha, Pench, Bandhavgarh tiger–prey webs | terrestrial-forest | P1 | unresearched |
-| `india-arabian-sea` | Indian west coast shelf | Kerala and Karnataka shelf Ecopath models | marine | P3 | unresearched |
-| `sri-lanka` | Sri Lanka | Dry-zone tanks / reservoirs, Negombo lagoon, Sinharaja rainforest | freshwater, terrestrial-forest | P1 | unresearched |
-| `bangladesh-haor` | Bangladesh inland | Haor basin wetlands, Kaptai Lake, Padma floodplain | wetland, freshwater | P1 | unresearched |
-| `maldives-lakshadweep` | Atoll systems | Maldivian atolls, Lakshadweep lagoons | marine (reef) | P3 | unresearched |
-| `bhutan` | Bhutan | Alpine meadows, Phobjikha valley, broadleaf forests | tundra (alpine), terrestrial-forest | P1 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `iran-inland` | Iran (outside the Oman Sea & Persian Gulf) | Anzali Lagoon, Lake Urmia, Zagros oak forest, Hamoun wetlands, Dasht-e Kavir | wetland, desert, freshwater | `northern-oman-sea` is built (from the `persian-gulf` candidate); Iranian Caspian was rejected (conference-only) | P2 | unresearched |
+| `caspian-north-east` | Kazakh, Turkmen & Russian Caspian | Northern Caspian, Volga delta, Kara-Bogaz-Gol | marine (inland), estuary | Iranian and Azerbaijani shores already handled | P3 | unresearched |
+| `kazakhstan` | Kazakhstan | North Aral Sea, Lake Balkhash, Kazakh steppe, Tengiz–Korgalzhyn lakes, Charyn | freshwater, grassland, desert | `southern-aral-sea` is in the ledger (Uzbekistan) | P1 | unresearched |
+| `kyrgyzstan-tajikistan` | Tien Shan & Pamir | Issyk-Kul, Son-Kul, alpine meadows, Pamir high desert | freshwater, tundra (alpine) | — | P1 | unresearched |
+| `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | unresearched |
+| `afghanistan` | Afghanistan | Band-e-Amir lakes, Wakhan corridor, Sistan wetlands | freshwater, tundra (alpine) | — | P1 | unresearched |
+| `levant` | Israel, Jordan, Lebanon, Syria, Palestine | Lake Kinneret (Sea of Galilee), Hula wetland, Dead Sea springs, Negev, Azraq oasis | freshwater, desert | `aqaba-reef-carbon-lim` rejected (Jordan); desert sweep: no Negev web | P1 | unresearched |
+| `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | unresearched |
+| `yemen-socotra` | Yemen | Socotra, Red Sea & Gulf of Aden coast | desert, marine | Saudi Red Sea already handled | P2 | unresearched |
+| `uae` | United Arab Emirates | Abu Dhabi mangroves & sabkha, Hajar Mountains wadis | desert, estuary | Neighbouring Gulf states swept | P2 | unresearched |
+| `south-caucasus-west` | Georgia & Armenia | Lake Sevan, Colchic forests, Georgian Black Sea coast, Javakheti lakes | freshwater, terrestrial-forest | Azerbaijan swept | P1 | unresearched |
 
-## East & Southeast Asia
+### South Asia
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `china-yangtze-lakes` | Middle–lower Yangtze | Lake Taihu, Poyang Lake, Dongting Lake, Yangtze estuary, Three Gorges Reservoir | freshwater, wetland | P2 | unresearched |
-| `china-south-china-sea` | South China Sea (Chinese shelf) | Beibu (Tonkin) Gulf, Daya Bay, Sanya reefs, Hainan | marine | P3 | unresearched |
-| `china-east-china-sea` | East China Sea & Zhoushan | Zhoushan fishing ground, Hangzhou Bay | marine | P3 | unresearched |
-| `china-tibetan-plateau` | Qinghai–Tibet Plateau | Qinghai Lake, alpine meadows, Sanjiangyuan, Nam Co | tundra (alpine), freshwater, grassland | P1 | unresearched |
-| `china-inner-mongolia-steppe` | Inner Mongolia | Xilingol steppe, Hulun Lake, Horqin sandy land | grassland | P2 | unresearched |
-| `china-southwest-forest` | Yunnan & Sichuan | Xishuangbanna rainforest, Wolong giant panda forests, Erhai / Dianchi lakes | terrestrial-forest, freshwater | P2 | unresearched |
-| `mongolia` | Mongolia | Gobi Desert, Mongolian steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | P1 | unresearched |
-| `taiwan` | Taiwan | Kuroshio coast, Tamsui estuary, Kenting reefs, Feitsui reservoir | marine, freshwater | P2 | unresearched |
-| `north-korea-japan-sea` | Sea of Japan / East Sea (Russian & Korean coasts) | Peter the Great Bay, Tumen estuary | marine | P3 | unresearched |
-| `vietnam` | Vietnam | Mekong delta, Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien forest | estuary, freshwater | P1 | unresearched |
-| `cambodia-tonle-sap` | Cambodia | Tonlé Sap lake & floodplain, Mekong fisheries | freshwater, wetland | P1 | unresearched |
-| `laos-mekong` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | P1 | unresearched |
-| `myanmar` | Myanmar | Inle Lake, Ayeyarwady delta, Mergui Archipelago | freshwater, estuary | P1 | unresearched |
-| `indonesia-sumatra-borneo` | Sumatra & Kalimantan | Peat-swamp forests, Danau Sentarum, Way Kambas | terrestrial-forest, wetland | P2 | unresearched |
-| `indonesia-sulawesi-wallacea` | Wallacea | Lake Matano / Towuti (Malili lakes), Spermonde Archipelago, Banda Sea | freshwater, marine | P2 | unresearched |
-| `indonesia-papua-raja-ampat` | Bird's Head & Papua | Raja Ampat reefs, Cenderawasih Bay, Lorentz NP | marine (reef), terrestrial-forest | P2 | unresearched |
-| `philippines-lakes-luzon` | Philippines beyond Danajon | Laguna de Bay, Taal Lake, Lake Lanao, Manila Bay, Tubbataha reefs | freshwater | P2 | unresearched |
-| `brunei-sabah-sarawak` | Northern Borneo (Malaysian states may overlap `malaysia.md`: check it) | Kinabatangan floodplain, Danum Valley, Brunei Bay | terrestrial-forest, wetland | P3 | unresearched |
-| `singapore` | Singapore | Johor Strait, reservoirs, Bukit Timah | marine, freshwater | P3 | unresearched |
-| `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | P2 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `india-western-ghats` | Western Ghats & Kerala | Shola forests, Silent Valley, Periyar, Vembanad backwaters | terrestrial-forest, wetland | — | P1 | unresearched |
+| `india-west-coast-shelf` | Kerala, Goa & Gujarat shelves | Kerala & NE Arabian Sea Ecopath models | marine | `karnataka-arabian-sea` is blocked (A2) | P3 | unresearched |
+| `india-thar-gujarat` | Thar & Gujarat | Thar Desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | Pakistan sweep's Thar queries covered only the Pakistani side | P1 | unresearched |
+| `india-east-coast-lagoons` | East coast | Chilika, Pulicat, Kolleru, Godavari delta | estuary, freshwater | — | P2 | unresearched |
+| `ganges-brahmaputra-delta` | Sundarbans (India & Bangladesh) | Sundarbans mangroves, Hooghly estuary, Bay of Bengal shelf | estuary, wetland | — | P2 | unresearched |
+| `india-central-forests` | Central India | Kanha, Pench, Bandhavgarh, Satpura tiger–prey webs | terrestrial-forest | — | P1 | unresearched |
+| `india-himalaya-northeast` | Indian Himalaya & Northeast | Ladakh / Changthang cold desert, Loktak Lake, Kaziranga floodplain | tundra (alpine), wetland, grassland | Nepal has a built high-Himalaya web | P1 | unresearched |
+| `bangladesh-inland` | Bangladesh | Kaptai Lake (B4 lead), haor basin, Padma floodplain | freshwater, wetland | Explicitly deferred by `pakistan.md` | P1 | unresearched |
+| `sri-lanka` | Sri Lanka | Dry-zone tanks / reservoirs, Negombo lagoon, Sinharaja, Horton Plains | freshwater, terrestrial-forest | `sri-lanka-coast` is in the ledger (appendix, access unclear) | P1 | unresearched |
+| `bhutan` | Bhutan | Alpine meadows, Phobjikha valley, broadleaf forests | tundra (alpine), terrestrial-forest | — | P1 | unresearched |
+| `maldives-lakshadweep` | Atolls | Maldivian atolls, Lakshadweep lagoons | marine (reef) | Coral sweep had no rows here | P3 | unresearched |
 
-## Russia & Northern Eurasia (outside Baikal / southern Siberia)
+### East & Southeast Asia
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `russia-european-north` | Kola, Karelia, White Sea | White Sea, Lake Ladoga & Onega, Kola tundra | freshwater, tundra, marine | P2 | unresearched |
-| `russia-siberian-arctic` | Taymyr, Yamal, Lena delta | Lena delta, Taymyr tundra lemming web, Kara & Laptev seas | tundra | P2 | unresearched |
-| `russia-far-east` | Kamchatka, Sakhalin, Okhotsk | Kamchatka salmon rivers, Kuril Lake, Sea of Okhotsk, Amur River | freshwater, marine | P2 | unresearched |
-| `russia-volga-steppe` | Volga basin & Pontic–Caspian steppe | Rybinsk reservoir, Volga delta, Orenburg steppe | freshwater, grassland | P2 | unresearched |
-| `ukraine-moldova-black-sea` | Northern Black Sea | Danube delta (Ukrainian side), Sea of Azov, Dnipro reservoirs, Askania-Nova steppe | grassland, estuary | P2 | unresearched |
-| `belarus` | Belarus | Polesia mires (Pripyat), Naroch lakes | wetland, freshwater | P1 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `china-yangtze` | Middle–lower Yangtze | Taihu, Poyang, Dongting, Chaohu, Three Gorges Reservoir, Yangtze estuary (2014 Ecopath) | freshwater, wetland | Lead in B4; `lake-baiyangdian` (N China) is in Part B | P2 | unresearched |
+| `china-south-china-sea` | South China shelf | Beibu Gulf (Ecopath 1960/1998), Daya Bay, Hainan, Hong Kong waters, Macau | marine | `pearl-river-estuary` is built; `xisha-islands` rejected (coral sweep) | P3 | unresearched |
+| `china-tibetan-plateau` | Qinghai–Tibet Plateau | Qinghai Lake, Nam Co, Sanjiangyuan, alpine meadows | tundra (alpine), freshwater, grassland | Continental pass: one query, nothing found (weak negative) | P1 | unresearched |
+| `china-north-steppe-desert` | Inner Mongolia, Gansu & Xinjiang | Xilingol steppe, Hulun Lake, Horqin sandy land, Taklamakan / Tarim tugai, Bosten Lake | grassland, desert | — | P1 | unresearched |
+| `china-southwest` | Yunnan & Sichuan | Xishuangbanna rainforest, Wolong, Erhai, Dianchi, Fuxian Lake | terrestrial-forest, freshwater | — | P2 | unresearched |
+| `china-northeast` | Heilongjiang & Jilin | Amur / Heilong River, Zhalong wetland, Changbai Mountain forest, Xingkai Lake | wetland, terrestrial-forest | — | P2 | unresearched |
+| `mongolia` | Mongolia | Gobi Desert, steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | Continental pass: one query, nothing found (weak negative) | P1 | unresearched |
+| `taiwan` | Taiwan | Kuroshio coast, Tamsui estuary, Kenting reefs, Feitsui reservoir, montane streams | marine, freshwater | — | P2 | unresearched |
+| `korean-peninsula-north` | North Korea | Tumen estuary, Mount Paektu, Yalu River | freshwater, terrestrial-forest | South Korea swept | P2 | unresearched |
+| `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | unresearched |
+| `cambodia` | Cambodia | Tonlé Sap lake & floodplain, Mekong fisheries, Cardamoms | freshwater, wetland | — | P1 | unresearched |
+| `laos` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | — | P1 | unresearched |
+| `myanmar` | Myanmar | Inle Lake, Indawgyi, Ayeyarwady delta, Mergui Archipelago | freshwater, estuary | — | P1 | unresearched |
+| `indonesia-borneo-sumatra` | Kalimantan & Sumatra (outside Jambi rainforest) | Peat-swamp forests, Danau Sentarum, Way Kambas, Mahakam delta | wetland, terrestrial-forest | `sumatra-rainforest-energy-web` is in A1 | P2 | unresearched |
+| `indonesia-wallacea` | Sulawesi, Moluccas, Lesser Sundas | Malili lakes (Matano, Towuti), Spermonde, Banda Sea, Komodo | freshwater, marine | — | P2 | unresearched |
+| `indonesia-papua` | Bird's Head & Papua | Raja Ampat, Cenderawasih Bay, Lorentz NP, Lake Sentani | marine (reef), terrestrial-forest | — | P2 | unresearched |
+| `philippines-beyond-danajon` | Philippines | Laguna de Bay, Taal Lake, Lake Lanao, Lingayen Gulf (B4 lead), Manila Bay, Tubbataha | freshwater, marine | `danajon-reef` is built | P2 | unresearched |
+| `brunei-singapore` | Brunei & Singapore | Brunei Bay, Temburong forest, Johor Strait, Singapore reservoirs | terrestrial-forest, marine | Malaysia sweep covered the neighbouring states | P3 | unresearched |
+| `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | — | P2 | unresearched |
 
-## Europe (countries not yet individually swept)
+### Russia & Eastern Europe (outside Baikal & southern Siberia)
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `uk-england-wales` | England & Wales | Lake Windermere, River Thames, Wytham Woods, Broads, Severn estuary, Skipwith Pond (§8 lead) | freshwater, terrestrial-forest | P2 | unresearched |
-| `sweden` | Sweden | Lake Erken, Abisko subarctic, Bothnian Bay, Gotland alvar | freshwater, tundra | P2 | unresearched |
-| `denmark` | Denmark | Limfjord, Lake Esrum, Wadden Sea (Danish), Mols Bjerge | estuary, freshwater | P2 | unresearched |
-| `belgium-luxembourg` | Belgium & Luxembourg | Scheldt estuary, Ardennes streams | estuary, freshwater | P3 | unresearched |
-| `switzerland-austria` | Alpine Europe | Lake Geneva, Lake Constance, Swiss National Park, Neusiedler See | freshwater, tundra (alpine) | P1 | unresearched |
-| `italy` | Italy | Venice Lagoon, Lake Maggiore, Po delta, Apennine beech forests, Adriatic & Tyrrhenian seas | estuary, freshwater | P2 | unresearched |
-| `greece-cyprus` | Greece & Cyprus | Prespa lakes, Amvrakikos Gulf, Aegean, Evros delta | freshwater, wetland | P2 | unresearched |
-| `balkans-west` | Croatia, Slovenia, Bosnia, Montenegro, Albania, North Macedonia | Lake Ohrid, Lake Skadar, Plitvice, Neretva delta, karst caves | freshwater | P1 | unresearched |
-| `bulgaria-serbia` | Bulgaria & Serbia | Danube floodplains, Rila mountains, Bulgarian Black Sea coast | freshwater, wetland | P1 | unresearched |
-| `czechia-slovakia` | Czechia & Slovakia | Šumava, Bohemian fishponds (Třeboň), Tatra lakes | freshwater, terrestrial-forest | P1 | unresearched |
-| `hungary` | Hungary | Lake Balaton, Hortobágy puszta, Kiskunság | freshwater, grassland | P1 | unresearched |
-| `mediterranean-islands` | Corsica, Sardinia, Sicily, Malta, Balearics | Island lagoons, Posidonia meadows, maquis | marine, shrubland | P3 | unresearched |
-| `faroe-svalbard` | Faroe Islands & Svalbard | Svalbard tundra (reindeer–fox–goose), Kongsfjorden, Faroe shelf | tundra, marine | P2 | unresearched |
-| `azores-macaronesia` | Azores, Madeira, Canary Islands, Cape Verde | Volcanic crater lakes, Canary laurel forest, seamount ecosystems | freshwater, terrestrial-forest | P2 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `russia-european-north` | Kola, Karelia, White Sea | White Sea, Lakes Ladoga & Onega, Kola tundra, Pechora delta | freshwater, tundra, marine | Explicitly deferred by the Russia sweep; Barents Sea is built | P2 | unresearched |
+| `russia-siberian-arctic` | Yamal, Taymyr, Lena delta, Yenisei | Taymyr lemming web, Lena delta, Kara & Laptev seas, Yenisei & Altai leads (B4) | tundra | Explicitly deferred by the Russia sweep | P2 | unresearched |
+| `russia-far-east` | Kamchatka, Sakhalin, Okhotsk, Amur, Chukotka | Kamchatka salmon rivers, Kuril Lake, Sea of Okhotsk, Amur River | freshwater, marine | Explicitly deferred; `western-bering-sea` is built | P2 | unresearched |
+| `russia-volga-steppe` | Volga basin & Pontic–Caspian steppe (Russia) | Rybinsk reservoir, Volga delta, Orenburg steppe, Kalmykia | freshwater, grassland | — | P2 | unresearched |
+| `ukraine-moldova` | Ukraine & Moldova | Sea of Azov, Dnipro reservoirs, Askania-Nova steppe, Dniester | grassland, estuary | Romania sweep covered the Lower Danube | P2 | unresearched |
+| `belarus` | Belarus | Polesia mires (Pripyat), Naroch lakes | wetland, freshwater | — | P1 | unresearched |
 
-## North America
+### Europe (countries not yet swept individually)
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| ★ `na-atlantic-gulf-estuaries` | US Atlantic & Gulf estuaries (approved §9) | Narragansett Bay, Delaware Bay, Pamlico Sound, Tampa Bay, Mobile Bay, Galveston Bay, Apalachicola | estuary | P3 (pre-approved) | unresearched |
-| `na-great-lakes` | Laurentian Great Lakes | Lake Erie, Lake Ontario, Lake Superior, Lake Michigan Ecopath models, Bay of Quinte | freshwater | P2 | unresearched |
-| `na-northeast-lakes-streams` | New York & New England inland waters | Bridge Brook Lake (§8 Tier 1 lead), Adirondack lakes, Hubbard Brook streams | freshwater | P2 | unresearched |
-| `na-southeast-rivers` | Southeastern US | Okefenokee, Mississippi delta wetlands, Florida springs (Silver Springs), Ichetucknee | freshwater, wetland | P2 | unresearched |
-| `na-mississippi-basin` | Mississippi & Ohio rivers | Upper Mississippi pools, Ohio River, Missouri River | freshwater | P2 | unresearched |
-| `na-pacific-northwest` | Washington, Oregon, British Columbia | Columbia River, Puget Sound, Strait of Georgia, Olympic rainforest, Lake Washington | freshwater, terrestrial-forest | P2 | unresearched |
-| `na-yellowstone-rockies` | Greater Yellowstone & Rockies | Yellowstone wolf–elk–aspen (§8 Tier 1 lead), Yellowstone Lake (lake trout), Glacier NP | grassland, terrestrial-forest, freshwater | P2 | unresearched |
-| `na-southwest-deserts` | Sonoran, Mojave, Chihuahuan & Great Basin (US side) | Coachella Valley (lead noted in `tropical-terrestrial.md`), Death Valley pupfish springs, Great Salt Lake, Mono Lake | desert, wetland | P1 within biome | unresearched |
-| `na-california-interior` | California inland | Sacramento–San Joaquin delta, Clear Lake, Eel River, Sierra Nevada lakes | freshwater, estuary | P2 | unresearched |
-| `na-appalachia-forest` | Appalachian forests | Coweeta, Great Smoky Mountains salamander webs | terrestrial-forest | P2 | unresearched |
-| `na-alaska-interior` | Interior & North Slope Alaska | Toolik Lake, Yukon–Kuskokwim delta, Bristol Bay salmon watersheds | tundra, freshwater | P2 | unresearched |
-| `ca-prairies-pothole` | Canadian Prairies & Prairie Pothole Region | Prairie potholes (Saskatchewan / N. Dakota), Lake Winnipeg | wetland, freshwater | P2 | unresearched |
-| `ca-atlantic` | Atlantic Canada | Bay of Fundy, Gulf of St. Lawrence, Newfoundland shelf, Sable Island | marine, estuary | P3 | unresearched |
-| `ca-arctic-archipelago` | Canadian Arctic Archipelago (beyond Bylot & Baffin) | Lake Hazen, Ellesmere, Banks Island, Mackenzie delta | tundra, freshwater | P2 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `england-wales` | England & Wales | Lake Windermere, River Thames, Wytham Woods, Severn estuary, Norfolk Broads, Welsh uplands | freshwater, terrestrial-forest | Skipwith, Broadstone and the Silwood webs are already in the ledger (Part B / A2) | P2 | unresearched |
+| `sweden` | Sweden | Lake Erken, Abisko subarctic, Gotland alvar, Swedish west coast | freshwater, tundra | Finland sweep queried the Bothnian Bay | P2 | unresearched |
+| `denmark` | Denmark | Limfjord, Lake Esrum, Mols Bjerge, Danish Wadden Sea | estuary, freshwater | Sylt–Rømø and Flensburg webs are in the ledger | P3 | unresearched |
+| `belgium-luxembourg` | Belgium & Luxembourg | Scheldt estuary (Belgian part), Ardennes streams, Belgian coast | estuary, freshwater | `westerschelde-food-chains` rejected (Netherlands/Belgium) | P3 | unresearched |
+| `alpine-europe` | Switzerland, Austria, Liechtenstein | Lake Geneva, Lake Zurich, Swiss National Park, Neusiedler See, Hohe Tauern | freshwater, tundra (alpine) | Lake Constance is in Part B (Germany) | P1 | unresearched |
+| `italy` | Italy, San Marino, Vatican | Venice Lagoon, Lake Maggiore, Po delta, Apennine beech forests, Adriatic & Tyrrhenian seas, Sicily, Sardinia | estuary, freshwater | — | P2 | unresearched |
+| `greece-cyprus-malta` | Greece, Cyprus, Malta | Prespa lakes, Amvrakikos Gulf, Evros delta, Cyprus salt lakes | freshwater, wetland | Aegean (`aegean-sea-keramidas`) is in the ledger | P2 | unresearched |
+| `balkans-west` | Slovenia, Croatia, Bosnia, Montenegro, Albania, North Macedonia, Kosovo | Lake Ohrid, Lake Skadar, Plitvice, Neretva delta, Dinaric karst caves | freshwater | — | P1 | unresearched |
+| `bulgaria-serbia` | Bulgaria & Serbia | Danube floodplains (non-Romanian bank), Rila & Pirin lakes, Bulgarian Black Sea coast | freshwater, wetland | — | P1 | unresearched |
+| `czechia-slovakia` | Czechia & Slovakia | Šumava, Třeboň fishponds, Tatra lakes | freshwater, terrestrial-forest | — | P1 | unresearched |
+| `hungary` | Hungary | Lake Balaton, Hortobágy puszta, Kiskunság | freshwater, grassland | — | P1 | unresearched |
+| `pyrenees-andorra` | Pyrenees (French & Spanish sides) & Andorra | High-mountain lakes, alpine meadows | tundra (alpine), freshwater | Spain & France sweeps may have touched it; check `gredos-alpine-lakes` | P3 | unresearched |
+| `faroe-jan-mayen` | Faroe Islands & Jan Mayen | Faroe shelf, seabird cliffs, Jan Mayen tundra | tundra, marine | Svalbard is covered by tundra-boreal | P2 | unresearched |
+| `macaronesia` | Azores, Madeira, Canary Islands, Cape Verde | Crater lakes, Canary laurel forest, Teide high mountain, Cape Verde islands, seamounts | freshwater, terrestrial-forest, desert | Explicitly deferred by the Portugal & Spain sweeps; Azorean vents are in the deep-sea sweep | P2 | unresearched |
 
-## Central America & Caribbean
+### North America
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| ★ `mesoamerica-north` | Guatemala, Belize, Honduras, El Salvador (approved §9) | Lake Atitlán, Lake Petén Itzá, Belize Barrier Reef, Gulf of Fonseca, Maya forest (Petén) | freshwater, terrestrial-forest | P1 | unresearched |
-| ★ `nicaragua` | Nicaragua (approved §9) | Lake Nicaragua & Lake Managua, Bosawás, Miskito Cays | freshwater | P1 | unresearched |
-| `greater-antilles` | Cuba, Hispaniola, Jamaica, Puerto Rico | Cuban shelf & Zapata swamp, Lake Enriquillo, Luquillo forest (El Verde web), Jamaica reefs | terrestrial-forest, marine | P2 | unresearched |
-| `lesser-antilles` | Lesser Antilles & St. Martin | St. Martin Island (§8 Tier 2 lead), Guadeloupe mangroves, Barbados reefs | marine | P3 | unresearched |
-| `bahamas-turks-caicos` | Bahamas & Turks and Caicos | Andros blue holes, Bahamas banks seagrass | marine | P3 | unresearched |
-| `abc-islands-venezuela-coast` | Venezuelan coast & ABC islands | Cariaco upwelling, Lake Maracaibo, Los Roques | marine, estuary | P2 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| ★ `us-atlantic-estuaries` | US Atlantic estuaries (approved §9) | Delaware Bay, Pamlico–Albemarle Sound, Long Island Sound, Hudson River estuary, Gulf of Maine | estuary | `narragansett-bay` is in A1; Chesapeake is built | P3 (pre-approved) | unresearched |
+| ★ `us-gulf-florida` | US Gulf coast & Florida (approved §9) | Florida Bay network (B4 lead), Crystal River, St Marks seagrass, Tampa Bay, Mobile Bay, Galveston Bay, Apalachicola, Mississippi delta | estuary, wetland | `weeks-bay` is in the ledger (provenance); cypress-wetland is built | P3 (pre-approved) | unresearched |
+| `na-great-lakes` | Laurentian Great Lakes | Lakes Erie, Ontario, Michigan, Superior & Huron Ecopath models; Bay of Quinte; Duffin Creek (B4) | freshwater | Rejected by scope in the Canada sweep, not on merit | P2 | unresearched |
+| `us-northeast-inland` | New York & New England inland | Adirondack lakes, Hubbard Brook, Lake Champlain, Mirror Lake | freshwater | `bridge-brook-lake` is in Part B | P2 | unresearched |
+| `us-southeast-inland` | Southeastern US inland | Okefenokee, Florida springs (Silver Springs, Ichetucknee), Apalachicola River, Coweeta streams | freshwater, wetland | — | P2 | unresearched |
+| `us-mississippi-basin` | Mississippi, Ohio & Missouri rivers | Upper Mississippi pools, Ohio River, Missouri River, Illinois River | freshwater | — | P2 | unresearched |
+| `us-pacific-northwest` | Washington, Oregon & British Columbia | Columbia River, Strait of Georgia, Olympic rainforest, Lake Washington, Fraser River | freshwater, terrestrial-forest | `puget-sound` is in the ledger (appendix, geography) | P2 | unresearched |
+| `us-rockies` | Rockies outside Yellowstone | Yellowstone Lake (lake trout), Glacier NP, Colorado alpine tundra (Niwot Ridge), Flathead Lake | freshwater, tundra (alpine) | `yellowstone-composite` is in A1 | P2 | unresearched |
+| `us-southwest-deserts` | Sonoran, Mojave, Chihuahuan & Great Basin (US side) | Jornada, Sevilleta, Death Valley pupfish springs, Great Salt Lake, Mono Lake, Cuatro Ciénegas (MX) springs | desert, wetland | `coachella-valley` is blocked (A2); desert sweep found none at Jornada / Sonoran (weak negative) | P2 | unresearched |
+| `us-california-inland` | California inland | Sacramento–San Joaquin delta, Clear Lake, Eel River, Sierra Nevada lakes, Lake Tahoe, Carpinteria Salt Marsh | freshwater, estuary | — | P2 | unresearched |
+| `us-appalachia-midwest-forest` | Appalachian & Midwest forests | Great Smoky Mountains, Cedar Creek (Minnesota), Konza Prairie | terrestrial-forest, grassland | Konza was rejected by the Great Plains sweep (no matrix) | P2 | unresearched |
+| `alaska-interior` | Interior & North Slope Alaska | Toolik Lake, Yukon–Kuskokwim delta, Bristol Bay salmon watersheds, Arctic NWR | tundra, freshwater | `barrow-ibp-tundra` is in A1 | P2 | unresearched |
+| `canada-manitoba-lakes` | Manitoba great lakes | Lake Winnipeg, Lake Manitoba, Lake Winnipegosis | freshwater | Great Plains sweep covered the prairie wetlands | P2 | unresearched |
+| `canada-atlantic` | Atlantic Canada | Bay of Fundy, Gulf of St. Lawrence, Newfoundland & Labrador shelf, Scotian Shelf, Sable Island | marine, estuary | — | P3 | unresearched |
+| `canada-arctic-archipelago` | Canadian Arctic Archipelago | Lake Hazen, Banks & Victoria islands, Mackenzie delta, Lancaster Sound | tundra, freshwater | Bylot is built; `north-water-polynya` & Krebs 17-site are in the ledger | P2 | unresearched |
+| `bermuda` | Bermuda | Harrington Sound, Bermuda reef platform | marine | — | P3 | unresearched |
+| `hawaii-terrestrial-freshwater` | Hawaiian Islands (land & streams) | Hawaiian stream webs (ʻoʻopu gobies), montane forest invasion webs, Hakalau | freshwater, terrestrial-forest | Two marine Hawaiʻi webs are built | P2 | unresearched |
 
-## South America
+### Central America & Caribbean
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `brazil-pantanal` | Pantanal (Brazil, Bolivia, Paraguay) | Pantanal floodplain, Paraguay River | wetland, freshwater | P2 | unresearched |
-| `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP | grassland, desert | P2 | unresearched |
-| `brazil-atlantic-forest` | Mata Atlântica & southern coast | Atlantic forest, Patos Lagoon, Cananéia estuary, Guanabara Bay | terrestrial-forest, estuary | P2 | unresearched |
-| `brazil-amazon-rivers` | Amazon aquatic (forest already swept; Tapajós built) | Central Amazon várzea lakes (Lago Catalão), Rio Negro, Madeira, Amazon plume | freshwater | P2 | unresearched |
-| `brazil-northeast-coast` | Northeast Brazil | Abrolhos reefs, Fernando de Noronha, Mundaú lagoon | marine, estuary | P3 | unresearched |
-| `venezuela-orinoco` | Orinoco basin | Llanos, Orinoco delta, Lake Valencia | grassland, freshwater | P1 | unresearched |
-| `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, coastal mudbanks | terrestrial-forest | P1 | unresearched |
-| `peru` | Peru | Humboldt upwelling (Peruvian anchoveta Ecopath), Lake Titicaca (with Bolivia), Manu, Pacaya-Samiria | marine, freshwater | P2 | unresearched |
-| `bolivia-altiplano` | Bolivian Altiplano & lowlands | Lake Titicaca, Lake Poopó, salares, Beni savannas | freshwater, desert | P1 | unresearched |
-| `chile-north-atacama` | Northern Chile | Atacama Desert, Mejillones / Humboldt coast, altiplano lagoons | desert | P1 | unresearched |
-| `chile-south-fjords` | Southern Chile (central swept; check `patagonia.md`) | Chiloé, Aysén fjords, Valdivian rainforest, Lake Llanquihue | terrestrial-forest, freshwater | P2 | unresearched |
-| `uruguay-paraguay` | Uruguay & Paraguay interior | Uruguayan coastal lagoons (Rocha), Chaco seco, Itaipú reservoir | wetland, grassland | P2 | unresearched |
-| `galapagos` | Galápagos (Ecuador swept: check whether islands were in scope) | Galápagos marine reserve, island terrestrial webs | marine, desert | P3 | unresearched |
-| `falklands-south-georgia` | Falklands / Malvinas & South Georgia | Falkland shelf, South Georgia krill–predator web | marine | P3 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| ★ `mesoamerica-north` | Guatemala, Belize, Honduras, El Salvador (approved §9) | Lake Atitlán, Lake Petén Itzá, Belize Barrier Reef, Gulf of Fonseca, Maya forest | freshwater, terrestrial-forest | — | P1 | unresearched |
+| ★ `nicaragua` | Nicaragua (approved §9) | Lakes Nicaragua & Managua, crater lakes (Apoyo — cichlid radiation), Bosawás, Miskito Cays | freshwater | — | P1 | unresearched |
+| `greater-antilles-land` | Cuba, Hispaniola, Jamaica, Cayman Islands (non-reef) | Zapata swamp, Lake Enriquillo, Cuban shelf, Jamaican rivers, Hispaniolan cloud forest | wetland, terrestrial-forest | Caribbean reef webs are blocked (A2) | P2 | unresearched |
+| `trinidad-tobago` | Trinidad & Tobago | Northern Range guppy streams, Caroni Swamp, Buccoo Reef | freshwater, wetland | — | P1 | unresearched |
+| `lesser-antilles` | Dominica, St Lucia, St Vincent, Grenada, Antigua, St Kitts, Barbados, Martinique, Guadeloupe, US Virgin Islands | Island streams, mangroves, seagrass | freshwater, marine | `st-martin-island` is in the ledger (inaccessible); Opitz is blocked | P3 | unresearched |
+| `bahamas-turks-caicos` | Bahamas & Turks and Caicos | Andros blue holes, Bahamas banks seagrass | marine | — | P3 | unresearched |
+| `venezuela-coast-abc` | Venezuelan coast & ABC islands | Cariaco upwelling, Lake Maracaibo, Los Roques, Bonaire | marine, estuary | — | P2 | unresearched |
 
-## Oceania & Pacific
+### South America
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `aus-great-barrier-reef` | Queensland | Great Barrier Reef (Ecopath / Ecosim), Moreton Bay, Wet Tropics rainforest | marine (reef), terrestrial-forest | P3 / P2 | unresearched |
-| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes | freshwater, wetland | P1 within biome | unresearched |
-| `aus-top-end` | Northern Territory & Kimberley | Kakadu floodplains, Daly River, Kimberley coast | wetland, freshwater | P2 | unresearched |
-| `aus-southwest` | Southwest Western Australia | Peel-Harvey estuary, kwongan heath, Shark Bay | shrubland, estuary | P2 | unresearched |
-| `aus-arid-interior` | Arid Australia (beyond Boolcoomatta & Lake Eyre springs) | Simpson Desert, Uluru-Kata Tjuta, Pilbara rangelands | desert | P2 | unresearched |
-| `aus-tasmania-alps` | Tasmania & Australian Alps | Tasmanian lakes & streams, alpine bogs, Derwent estuary | freshwater, tundra (alpine) | P2 | unresearched |
-| `nz-streams-lakes` | New Zealand freshwater | NZ stream webs (§8 Tier 2 lead), Lake Taupō, Rotorua lakes, braided rivers | freshwater | P2 | unresearched |
-| `nz-terrestrial` | New Zealand land | Beech forest mast web, tussock grassland, sub-Antarctic islands | terrestrial-forest, grassland | P2 | unresearched |
-| `png-solomons` | Papua New Guinea & Solomon Islands | Sepik / Fly rivers, Kimbe Bay, highland forests | freshwater, terrestrial-forest | P1 | unresearched |
-| `fiji-vanuatu-tonga-samoa` | Melanesia & West Polynesia | Fiji reefs & mangroves, Vanuatu, Tonga, Samoa lagoons | marine | P3 | unresearched |
-| `micronesia` | Palau, FSM, Marshall Islands, Kiribati, Guam | Palau jellyfish lake, Palmyra Atoll (well-studied parasite-inclusive web), Kiribati atolls | marine | P3 | unresearched |
-| `french-polynesia` | French Polynesia | Takapoto atoll lagoon (§8 Tier 2 lead), Moorea LTER, Rangiroa | marine (reef) | P3 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco, Itaipú reservoir | wetland, grassland | `pantanal-oxbow-lakes` (Brazil) is in A1 | P2 | unresearched |
+| `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP, São Francisco River | grassland, desert | — | P1 | unresearched |
+| `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | unresearched |
+| `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; `upper-parana-floodplain` is in A1 | P2 | unresearched |
+| `brazil-northeast-coast` | Northeast Brazil | Abrolhos, Fernando de Noronha, Mundaú–Manguaba lagoons | marine, estuary | — | P3 | unresearched |
+| `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | unresearched |
+| `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, Kaieteur, coastal mudbanks | terrestrial-forest | — | P1 | unresearched |
+| `peru` | Peru | Humboldt upwelling (anchoveta Ecopath), Manu, Pacaya-Samiria, Andean páramo / puna | marine, freshwater, grassland | — | P2 | unresearched |
+| `titicaca-altiplano` | Lake Titicaca & Altiplano (Peru & Bolivia) | Lake Titicaca, Lake Poopó, salares, puna wetlands (bofedales) | freshwater, desert | — | P1 | unresearched |
+| `bolivia-lowlands` | Bolivian lowlands | Beni savannas, Noel Kempff Mercado | grassland, wetland | — | P1 | unresearched |
+| `chile-north` | Chile north of 30°S | Atacama Desert, Humboldt coast (Mejillones), altiplano lagoons, fog oases (lomas) | desert | Explicitly deferred by `chile-central.md`; desert sweep found no Atacama web (weak negative) | P1 | unresearched |
+| `uruguay` | Uruguay | Laguna de Rocha (B4 lead), other Rocha coastal lagoons, Laguna Merín, Río Negro reservoirs | wetland, freshwater | `rio-de-la-plata` is built; Laguna de Rocha lead in B4 | P2 | unresearched |
+| `falklands-south-georgia` | Falklands / Malvinas & South Georgia | Falkland shelf, South Georgia krill–predator web, tussock grassland | marine, grassland | — | P2 | unresearched |
+| `easter-island-desventuradas` | Rapa Nui, Salas y Gómez, Juan Fernández, Desventuradas | Oceanic-island reefs, Juan Fernández endemic forest | marine, terrestrial-forest | — | P3 | unresearched |
 
-## Polar & open ocean
+### Oceania & Pacific
 
-| Slug | Sub-region | Areas of interest | Biome gap filled | Priority | Status |
-|---|---|---|---|---|---|
-| `antarctic-peninsula-ross` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay | marine | P3 | unresearched |
-| `antarctic-terrestrial-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes | freshwater, tundra | P1 within biome | unresearched |
-| `sub-antarctic-islands` | Sub-Antarctic islands | Marion Island, Macquarie Island, Crozet | tundra | P2 | unresearched |
-| `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea | marine | P3 | unresearched |
-| `seamounts-ridges` | Seamounts & ridges (deep sea swept: check `deep-sea.md`) | Mid-Atlantic Ridge (Azores vents), Juan de Fuca (blocked row), Condor seamount | marine (deep) | P3 | unresearched |
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `aus-queensland` | Queensland (non-reef) | Wet Tropics rainforest, Moreton Bay, Gulf of Carpentaria (Ecopath), Fraser Island lakes | terrestrial-forest, estuary | GBR reefs were in the coral sweep (`gbr-gribble-models`); Burdekin is in Part B | P2 | unresearched |
+| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | unresearched |
+| `aus-top-end-kimberley` | Northern Territory & Kimberley | Kakadu floodplains, Daly River, Fitzroy River, Kimberley coast | wetland, freshwater | `magela-creek` is in Part B | P2 | unresearched |
+| `aus-southwest` | SW Western Australia | Peel-Harvey estuary, kwongan heath, Swan River, jarrah forest, Shark Bay | shrubland, estuary | Continental pass: one Shark Bay query, nothing found | P2 | unresearched |
+| `aus-arid-interior` | Arid Australia (outside Boolcoomatta & Lake Eyre springs) | Simpson Desert, Uluru-Kata Tjuta, Pilbara rangelands, Great Victoria Desert | desert | Two desert webs built here (`australian-brown-web`, and `freeling-springs` from the Lake Eyre springs candidate) | P2 | unresearched |
+| `aus-tasmania-alps` | Tasmania & Australian Alps | Tasmanian lakes, Derwent estuary, Tasmanian kelp, alpine bogs | freshwater, tundra (alpine) | — | P2 | unresearched |
+| `nz-inland-terrestrial` | New Zealand lakes, rivers & land | Lake Taupō, Rotorua lakes, braided rivers, beech-forest mast web, tussock grassland | freshwater, terrestrial-forest, grassland | `nz-stream-webs` is in Part B; 6 NZ marine & estuary webs are built | P2 | unresearched |
+| `png-solomons` | Papua New Guinea & Solomon Islands | Sepik & Fly rivers, Lake Murray, Kimbe Bay, highland forests | freshwater, terrestrial-forest | PNG reefs were in the coral sweep | P1 | unresearched |
+| `melanesia-west-polynesia` | Fiji, Vanuatu, Tonga, Samoa, American Samoa, Wallis & Futuna | Reefs, mangroves, island streams | marine, freshwater | `uvea-atoll` (New Caledonia) is built | P3 | unresearched |
+| `micronesia` | Palau, FSM, Marshall Islands, Kiribati, Nauru, Tuvalu, Guam, Northern Marianas | Palau Jellyfish Lake, Palmyra Atoll, Guam brown tree snake invasion web | marine | Palmyra mentioned once (Colombia sweep) | P3 | unresearched |
+| `polynesia-east` | Cook Islands, Niue, Tokelau, Pitcairn (Henderson Island), French Polynesia outside Moorea & Takapoto | Henderson Island rat invasion web, Marquesas, Rangiroa | marine, terrestrial-forest | Moorea & Takapoto are in the ledger (coral sweep) | P3 | unresearched |
 
-## Thematic cross-cuts (biome-led sweeps rather than country-led)
+### Polar, sub-Antarctic & open ocean
 
-Use these when a biome gap matters more than geography. Each one draws candidates from many rows above.
+| Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
+|---|---|---|---|---|---|---|
+| `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | unresearched |
+| `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | unresearched |
+| `sub-antarctic-islands` | Marion / Prince Edward, Crozet, South Georgia land, Auckland & Campbell islands | Marion Island mouse invasion web, Crozet seabirds | tundra | Kerguelen is built; Macquarie was covered by the Australia & Oceania sweep | P2 | unresearched |
+| `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill | marine | — | P3 | unresearched |
+| `seamounts-trenches` | Seamounts, ridges & trenches | Condor seamount, Mid-Atlantic Ridge beyond the Azores, hadal trenches | marine (deep) | Deep-sea sweep: Menez Gwen rejected; Axial & hadal inaccessible | P3 | unresearched |
+
+### Thematic cross-cuts (habitat-led sweeps)
+
+Use these when a habitat gap matters more than geography. Each draws candidates from many rows above. Check
+the coral-reef, deep-sea, desert, tropical-terrestrial, tundra-boreal and Arctic-marine sweeps first: they
+were thematic too.
 
 | Slug | Theme | Why |
 |---|---|---|
-| `theme-freshwater-lakes` | Classic lake webs worldwide | Freshwater has only 3 webs. Strong Web of Life / Netzschleuder coverage (Bridge Brook, Skipwith, Tuesday-type lakes) |
-| `theme-streams-rivers` | Stream & river webs | No stream web yet. NZ streams, Hubbard Brook, Broadstone Stream (UK), Coweeta |
-| `theme-caves-groundwater` | Caves, karst & groundwater | Novel story: no light, detritus-based. Movile Cave (Romania; check `romania.md`), Postojna, Edwards Aquifer |
-| `theme-montane-alpine` | Alpine & montane meadows | Tundra has 4 webs, all glacier / Arctic. Alpine grassland is a gap |
+| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 3 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first |
+| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams |
+| `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst |
+| `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap |
 | `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories |
-| `theme-mangroves` | Mangrove forests | Several estuary webs include mangroves, but none is mangrove-led |
-| `theme-urban-agricultural` | Urban & farm webs | Cattle-grazing Wyoming (§8 Tier 2), rice paddies, city parks. Human-in-the-web stories |
-| `theme-islands-invasives` | Islands with invasion stories | Guam brown tree snake, Macquarie rabbits, Hawaiian islands. Strong cascade hero moments |
-| `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest built. Carpinteria Salt Marsh, Palmyra, Otago, Ythan parasites |
+| `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them |
+| `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built |
+| `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories |
+| `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers |
+| `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template |
+| `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories |
+| `theme-savanna-megafauna` | Large-mammal savanna webs | Serengeti is built; Kruger, Hwange herbivores (rejected) and Gorongosa (restoration story) |
+| `theme-urban-agricultural` | Urban & farm webs | Cattle grazing in Wyoming (§8 Tier 2), rice paddies, city parks, the Lovinkhoeve soil web (Part B) |
+| `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments |
+| `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest and Otago are built; also Carpinteria Salt Marsh, Palmyra, Sylt and Flensburg (ledger) |
+| `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files |
+| `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit |
+
+---
+
+## Coverage check
+
+The second pass checked every sovereign state and most inhabited territories (about 230 names) against the
+built webs, the sweep files and Parts A–D. Each is now covered somewhere, except the following, which were
+judged not worth a sweep of their own:
+- **Monaco:** covered by the Port-Cros / Ligurian records.
+- **Bouvet Island:** no terrestrial food web is plausible; folded into `south-atlantic-islands`.
 
 ---
 
@@ -290,4 +485,41 @@ Use these when a biome gap matters more than geography. Each one draws candidate
 
 | Date | Change |
 |---|---|
-| 2026-12-20 | Initial list compiled from repo state. All rows `unresearched`. |
+| 2026-12-20 | Initial list compiled from repo state (137 sub-regions + 9 themes). |
+| 2026-12-20 | **Second-pass review.** Cross-checked all 537 ledger rows, every sweep file's scope note and a full country list. The rest of this entry lists what changed. |
+
+**Added:**
+- Part A: 28 researched-not-built candidates (14 more turned out to be built under another id and were
+  excluded) and 28 blocked candidates.
+- Part B: 84 candidates parked only by the saturation gate, plus 13 unfollowed leads named in sweep files
+  (Lake Kivu, Kaptai Lake, Lingayen Gulf, the Togo shelf, Florida Bay, Laguna de Rocha, Duffin Creek & Lake Ontario,
+  Cambrian webs, …).
+- Rows for countries and territories missing from the first draft:
+  - **Africa:** Burkina Faso, CAR, Equatorial Guinea, São Tomé, Liberia, Lesotho, Eswatini, Western Sahara,
+    Mayotte.
+  - **South Atlantic:** St Helena, Ascension, Tristan da Cunha, Gough.
+  - **Caribbean & Atlantic:** Trinidad & Tobago, the small Lesser Antilles states, Martinique, Bermuda.
+  - **Europe:** Kosovo, Andorra, Liechtenstein, San Marino, Malta, Jan Mayen.
+  - **Asia:** Hong Kong, Macau, North Korea.
+  - **Pacific & South America:** Cook Islands, Niue, Tokelau, Tuvalu, Nauru, Wallis & Futuna,
+    American Samoa, Pitcairn, Rapa Nui.
+  - **North America:** Hawaiian land & streams.
+- 8 new themes: salt marsh & peatland, saline & soda lakes, temporary waters, kelp, sea ice, savanna
+  megafauna, phytotelmata, paleo.
+
+**Removed or narrowed, because already swept:**
+- **Removed:** Ethiopian lakes (the Ethiopia sweep was country-wide), Galápagos (Ecuador sweep),
+  southern Chile fjords (Patagonia sweep), Okavango (ledger, blocked), Lake Tanganyika (Part B),
+  Sabah & Sarawak (Malaysia sweep).
+- **Narrowed:**
+  - **Lakes & wetlands:** Lake Victoria to the other Ugandan lakes; Malawi and Zambia away from the ledgered
+    lakes; Canadian prairies to the Manitoba great lakes (the Great Plains sweep covered the wetlands).
+  - **Islands:** Svalbard to the Faroe Islands & Jan Mayen; French Polynesia to outside Moorea and Takapoto;
+    sub-Antarctic islands to exclude Macquarie and Kerguelen.
+  - **North America:** Yellowstone to the rest of the Rockies; the Atlantic & Gulf estuaries split into two
+    rows.
+
+**Corrected:**
+- Coachella Valley is a blocked desert-sweep candidate, not a lead from the tropical-terrestrial file.
+- England & Wales no longer lists Skipwith Pond as a new area; it is a Part B candidate.
+- An overlap note was added wherever an earlier sweep touched a row.
