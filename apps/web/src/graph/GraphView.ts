@@ -54,8 +54,12 @@ const ARROW_OFFSET = NODE_RADIUS + 6
 const PARTICLE_TRAVERSAL_MS = 8000
 /** Alpha for nodes/edges outside the focus-mode visible set. */
 const DIM_ALPHA = 0.1
-/** Unfocused links when "show all links" is off: present but quiet. */
-const QUIET_EDGE_ALPHA = 0.1
+/** Unfocused minor links when "show all links" is off: present but quiet. */
+const QUIET_EDGE_ALPHA = 0.22
+/** Unfocused links on webs with no diet shares to rank: all equally visible. */
+const UNRANKED_EDGE_ALPHA = 0.4
+/** A prey supplying at least this share of a consumer's diet is a main link. */
+const MAIN_LINK_SHARE = 0.3
 /** How far dimmed node bodies shift toward warm grey (mockup: saturate(.2)). */
 const DIM_DESATURATION = 0.8
 const CHIP_RADIUS = 8.5
@@ -133,6 +137,8 @@ interface EdgeView {
   graphics: Graphics
   particle: Graphics
   emphasis: EdgeEmphasis
+  /** One of the predator's main food sources: stays at full strength when quiet. */
+  main: boolean
   /** Touches a collapsed/removed node: faded to CASCADE_EDGE_ALPHA. */
   cascadeFaded: boolean
   /** Traversal parameter 0–1; advances each frame. */
@@ -173,6 +179,8 @@ export class GraphView {
   private hoverKey = ''
   /** Off by default: unfocused links stay quiet until hover/focus. */
   private showAllLinks = false
+  /** Whether any edge has a diet share (else quiet mode can't rank links). */
+  private rankedLinks = false
   private cameraAnim: {
     elapsed: number
     duration: number
@@ -277,6 +285,7 @@ export class GraphView {
         graphics: new Graphics(),
         particle: new Graphics(),
         emphasis: 'normal',
+        main: false,
         cascadeFaded: false,
         t: hash01(`${edge.prey}->${edge.predator}`),
         // Qualitative edges carry unquantified flow — drift them a touch slower.
@@ -289,6 +298,8 @@ export class GraphView {
       edgeLayer.addChild(view.graphics)
       this.particleLayer.addChild(view.particle)
     }
+    this.markMainLinks()
+    for (const view of this.edgeViews) this.paintEdge(view)
     world.addChild(edgeLayer)
     world.addChild(this.particleLayer)
 
@@ -364,8 +375,9 @@ export class GraphView {
     const color = hex(lit ? colors.focus : colors.edge)
     const alpha = lit ? 0.95 : emphasis === 'muted' ? 0.3 : edge.qualitative ? 0.55 : 0.5
     this.paintEdgeGeometry(view, alpha, lit ? color : undefined)
-    const quiet = emphasis === 'normal' && !this.showAllLinks
-    g.alpha = emphasis === 'dim' ? DIM_ALPHA : quiet ? QUIET_EDGE_ALPHA : 1
+    const quiet = emphasis === 'normal' && !this.showAllLinks && !view.main
+    const quietAlpha = this.rankedLinks ? QUIET_EDGE_ALPHA : UNRANKED_EDGE_ALPHA
+    g.alpha = emphasis === 'dim' ? DIM_ALPHA : quiet ? quietAlpha : 1
 
     view.particle
       .clear()
@@ -373,6 +385,23 @@ export class GraphView {
       .fill({ color: hex(lit ? colors.focus : colors.inkSoft), alpha: lit ? 0.85 : 0.4 })
     view.particle.alpha = emphasis === 'dim' ? DIM_ALPHA : emphasis === 'muted' ? 0.4 : 1
     if (quiet) view.particle.visible = false
+  }
+
+  /**
+   * Main links: each consumer's largest diet share, plus any prey supplying at
+   * least MAIN_LINK_SHARE. Qualitative edges carry no share, so none are main.
+   */
+  private markMainLinks(): void {
+    const top = new Map<string, number>()
+    for (const { edge } of this.edgeViews) {
+      if (edge.weight === null) continue
+      top.set(edge.predator, Math.max(top.get(edge.predator) ?? 0, edge.weight))
+    }
+    this.rankedLinks = top.size > 0
+    for (const view of this.edgeViews) {
+      const w = view.edge.weight
+      view.main = w !== null && (w >= MAIN_LINK_SHARE || w === top.get(view.edge.predator))
+    }
   }
 
   /** Toggle between quiet links (default) and every link drawn at full strength. */
