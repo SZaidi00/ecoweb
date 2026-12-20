@@ -105,19 +105,29 @@ export interface DependencyChain {
  */
 export const CHAIN_NODE_BUDGET = 10
 
+/** Most chain rows rendered; further distinct rows count as omitted. */
+export const CHAIN_ROW_LIMIT = 24
+
 /**
  * Cap on enumerated simple paths. Dense webs can have millions of distinct
- * downward paths; the heaviest-first walk only needs enough to fill the node
- * budget plus a representative remainder count to stay interactive.
+ * downward paths, so enumeration stops here. The budget is split evenly
+ * across the focused node's direct prey, so every first hop is sampled
+ * rather than the whole cap being spent inside the first prey's subtree.
  */
 export const CHAIN_PATH_ENUMERATION_CAP = 2000
 
-/** Enumerate downward paths from `id` to a node with no prey, cycle-safe and capped. */
+/**
+ * Enumerate downward paths from `id` to producers (nodes with no prey),
+ * cycle-safe and capped. Paths are grouped by first hop (heaviest prey
+ * first). Within each group, shortest paths come first. Paths that stop only
+ * because every remaining prey is already on the path (a cycle dead end) are
+ * kept only if no path reaches a producer.
+ */
 function rawPaths(
   web: EcosystemWeb,
   id: string,
   maxPaths: number = CHAIN_PATH_ENUMERATION_CAP,
-): { paths: string[][]; capped: boolean } {
+): { groups: string[][][]; capped: boolean } {
   const preyOf = new Map<string, Neighbor[]>()
   for (const node of web.nodes) preyOf.set(node.id, [])
   for (const edge of web.edges) {
@@ -125,31 +135,47 @@ function rawPaths(
   }
   for (const list of preyOf.values()) list.sort(byWeightDescThenId)
 
-  const paths: string[][] = []
+  const direct = (preyOf.get(id) ?? []).filter((n) => n.id !== id)
+  if (direct.length === 0) return { groups: [[[id]]], capped: false }
+
+  const perHop = Math.max(1, Math.floor(maxPaths / direct.length))
   let capped = false
-  const walk = (current: string, trail: string[], onPath: Set<string>): void => {
-    if (paths.length >= maxPaths) {
-      capped = true
-      return
-    }
-    const next = (preyOf.get(current) ?? []).filter((n) => !onPath.has(n.id))
-    if (next.length === 0) {
-      // Terminal: a producer/detritus node, or a dead end created by a cycle.
-      paths.push(trail)
-      return
-    }
-    for (const n of next) {
-      if (paths.length >= maxPaths) {
+  const deadEnds: string[][] = []
+
+  const groups = direct.map((first) => {
+    const paths: string[][] = []
+    const walk = (current: string, trail: string[], onPath: Set<string>): void => {
+      if (paths.length >= perHop) {
         capped = true
-        break
+        return
       }
-      onPath.add(n.id)
-      walk(n.id, [...trail, n.id], onPath)
-      onPath.delete(n.id)
+      const all = preyOf.get(current) ?? []
+      const next = all.filter((n) => !onPath.has(n.id))
+      if (all.length === 0) {
+        paths.push(trail) // a genuine producer/detritus terminal
+        return
+      }
+      if (next.length === 0) {
+        if (deadEnds.length < maxPaths) deadEnds.push(trail) // cycle dead end
+        return
+      }
+      for (const n of next) {
+        if (paths.length >= perHop) {
+          capped = true
+          break
+        }
+        onPath.add(n.id)
+        walk(n.id, [...trail, n.id], onPath)
+        onPath.delete(n.id)
+      }
     }
-  }
-  walk(id, [id], new Set([id]))
-  return { paths, capped }
+    walk(first.id, [id, first.id], new Set([id, first.id]))
+    // Shortest first (stable): direct dependencies before long detours.
+    return paths.map((p, i) => ({ p, i })).sort((a, b) => a.p.length - b.p.length || a.i - b.i).map((x) => x.p)
+  })
+
+  if (groups.every((g) => g.length === 0)) return { groups: [deadEnds], capped }
+  return { groups, capped }
 }
 
 /**
@@ -193,16 +219,36 @@ export function buildDependencyChains(
 ): DependencyChain {
   const used = new Set<string>([id])
   const paths: ChainPath[] = []
+  const rendered = new Set<string>()
   let omittedPaths = 0
-  const { paths: raws, capped } = rawPaths(web, id)
+  const { groups, capped } = rawPaths(web, id)
 
-  for (const raw of raws) {
-    const segments = collapsePath(raw)
-    if (used.size + newNodeIds(segments, used).length <= maxNodes) {
-      paths.push({ segments })
-    } else {
+  // Order: first the shortest path to each distinct producer (so every
+  // producer the node depends on is shown), then all remaining paths by
+  // length, interleaving first-hop groups at each length so no single
+  // direct prey consumes the node budget.
+  const tagged = groups.flatMap((group, g) => group.map((p, i) => ({ p, g, i })))
+  tagged.sort((a, b) => a.p.length - b.p.length || a.i - b.i || a.g - b.g)
+  const ordered: string[][] = []
+  const seenTerminal = new Set<string>()
+  for (const t of tagged) {
+    const terminal = t.p[t.p.length - 1]
+    if (!seenTerminal.has(terminal)) {
+      seenTerminal.add(terminal)
+      ordered.push(t.p)
+    }
+  }
+  const first = new Set(ordered)
+  for (const t of tagged) if (!first.has(t.p)) ordered.push(t.p)
+
+  const keyOf = (segments: ChainSegment[]) =>
+    segments.map((seg) => (seg.type === 'node' ? seg.id : `~${seg.ids.length}`)).join('>')
+
+  for (const raw of ordered) {
+    let segments = collapsePath(raw)
+    if (used.size + newNodeIds(segments, used).length > maxNodes) {
       // Over budget: fall back to a fully collapsed path (focus → via N → producer).
-      const fallback: ChainSegment[] =
+      segments =
         raw.length > 2
           ? [
               { type: 'node', id: raw[0] },
@@ -210,14 +256,21 @@ export function buildDependencyChains(
               { type: 'node', id: raw[raw.length - 1] },
             ]
           : segments
-      if (used.size + newNodeIds(fallback, used).length <= maxNodes) {
-        paths.push({ segments: fallback })
-      } else {
+      if (used.size + newNodeIds(segments, used).length > maxNodes) {
         omittedPaths++
         continue
       }
     }
-    for (const segment of paths[paths.length - 1].segments) {
+    // Paths that would render identically are shown once.
+    const key = keyOf(segments)
+    if (rendered.has(key)) continue
+    if (paths.length >= CHAIN_ROW_LIMIT) {
+      omittedPaths++
+      continue
+    }
+    rendered.add(key)
+    paths.push({ segments })
+    for (const segment of segments) {
       if (segment.type === 'node') used.add(segment.id)
     }
   }
