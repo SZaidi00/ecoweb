@@ -8,7 +8,7 @@ A research agent picks a row, runs the Section 4 methodology in `ECOSYSTEMS.md`,
 here and adds a ledger row to `ECOSYSTEMS.md` §11.
 
 Compiled 2026-12-20 from:
-- `data/webs/index.json` (88 webs);
+- `data/webs/index.json` (90 webs after merging `main` on 2026-12-20);
 - all 537 rows of the `ECOSYSTEMS.md` §11 sweep ledger;
 - the scope notes of every sweep file in `researched/`, `verified/`, `implemented/` and `blocked/`.
 
@@ -38,14 +38,14 @@ Reviewed in a second pass the same day (see the change log at the end).
 
 | Biome | Webs | Weight |
 |---|---|---|
-| marine | 36 | low: needs a strong reason |
+| marine | 34 | low: needs a strong reason |
 | estuary | 24 | low: needs a strong reason |
 | terrestrial-forest | 7 | normal |
-| wetland | 7 | normal |
+| wetland | 8 | normal |
 | grassland | 5 | **high** |
 | desert | 4 | **high** |
 | tundra | 4 | **high** |
-| freshwater (lakes, rivers, streams) | 3 | **highest** |
+| freshwater (lakes, rivers, streams) | 4 | **highest** |
 
 **Priority key (Part C):**
 - **P1:** a country or territory with no webs and no prior country-level sweep, *and* an under-represented
@@ -59,15 +59,13 @@ Reviewed in a second pass the same day (see the change log at the end).
 
 ## Part A — Already in the pipeline: finish these, do not re-sweep
 
-### A1. Researched (Tier 1 / 2), not built, not blocked (28)
+### A1. Researched (Tier 1 / 2), not built, not blocked (26)
 
 Each has a ledger row. A `verified` stage means the next step is implementation; `—` means it still needs
 Stage 2 verification.
 
 | Candidate | Region | Tier | Stage reached |
 |---|---|---|---|
-| `pantanal-oxbow-lakes` | Brazil — Pantanal wetland lakes | 1 | verified |
-| `upper-parana-floodplain` | Brazil — Paraná river / reservoir | 2 | verified |
 | `sumatra-rainforest-energy-web` | Indonesia — Sumatra lowland rainforest (Jambi) | 1 | verified |
 | `bci-seed-predators` | Panama — Barro Colorado Island | 2 | verified |
 | `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | verified |
@@ -95,9 +93,9 @@ Stage 2 verification.
 | `ria-formosa-lagoon` | Portugal — Ria Formosa lagoon | 2 | — |
 | `portuguese-intermittent-estuaries` | Portugal — intermittent estuaries | 2 | — |
 
-Ledger ids do not always match built web ids. Fourteen Tier 1/2 candidates are already built under another id
+Ledger ids do not always match built web ids. Sixteen Tier 1/2 candidates are already built under another id
 and are left out of this table. For example, `persian-gulf` became `northern-oman-sea`, `te-tapuwae-reef`
-became `taputeranga-reef`, and `german-forest-soil-webs` became `hainich-beech-soil`. The ledger's
+became `taputeranga-reef`, `pantanal-oxbow-lakes` became `baia-da-onca`, and `german-forest-soil-webs` became `hainich-beech-soil`. The ledger's
 Implemented column names the built file.
 
 ### A2. Blocked candidates (28)
@@ -127,7 +125,7 @@ needs a fresh Section 5 score. It does **not** need a new sweep. Candidates whos
 *plus* another reason (inaccessible matrix, low richness, no edge list, …) are excluded; they stay parked
 for that other reason.
 
-### B1. Freshwater (highest priority: 3 webs)
+### B1. Freshwater (highest priority: 4 webs)
 
 | Candidate | Region |
 |---|---|
@@ -225,7 +223,7 @@ into the matching Part C row's sweep.
 | Lithuania | `blocked/lithuania*` |
 | North America coasts & iconic inland (continental pass), Great Plains interior (including the Saskatchewan & Manitoba prairies), Canada boreal & Shield | `verified/north-america*`, `implemented/.../north-america-great-plains*`, `verified/canada-boreal-shield*` |
 | Mexico, Costa Rica, Panama | `implemented/.../mexico*`, `costa-rica*`, `researched/notbuildable/panama.md` |
-| South America (continental first pass), Colombia, Argentina | `verified/south-america*`, `implemented/...` |
+| South America (continental first pass), Colombia, Argentina | `implemented/{researched,verified}/south-america*`, `implemented/...` |
 | Patagonia: Argentina and Chile south of 40°S, including the fjords | `implemented/.../patagonia*` |
 | Central Chile, 30–40°S | `researched/notbuildable/chile-central.md` |
 | Ecuador (including the Galápagos), Brazilian Amazon rainforest | `researched/notbuildable/*` |
@@ -402,10 +400,10 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco, Itaipú reservoir | wetland, grassland | `pantanal-oxbow-lakes` (Brazil) is in A1 | P2 | unresearched |
+| `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco | wetland, grassland | Brazilian Pantanal (`baia-da-onca`) and Itaipú (`itaipu-reservoir`) are built | P2 | unresearched |
 | `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP, São Francisco River | grassland, desert | — | P1 | unresearched |
 | `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | unresearched |
-| `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; `upper-parana-floodplain` is in A1 | P2 | unresearched |
+| `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; Paraná `itaipu-reservoir` is built | P2 | unresearched |
 | `brazil-northeast-coast` | Northeast Brazil | Abrolhos, Fernando de Noronha, Mundaú–Manguaba lagoons | marine, estuary | — | P3 | unresearched |
 | `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | unresearched |
 | `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, Kaieteur, coastal mudbanks | terrestrial-forest | — | P1 | unresearched |
@@ -451,7 +449,7 @@ were thematic too.
 
 | Slug | Theme | Why |
 |---|---|---|
-| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 3 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first |
+| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first |
 | `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams |
 | `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst |
 | `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap |
@@ -489,7 +487,7 @@ judged not worth a sweep of their own:
 | 2026-12-20 | **Second-pass review.** Cross-checked all 537 ledger rows, every sweep file's scope note and a full country list. The rest of this entry lists what changed. |
 
 **Added:**
-- Part A: 28 researched-not-built candidates (14 more turned out to be built under another id and were
+- Part A: 26 researched-not-built candidates (16 more turned out to be built under another id and were
   excluded) and 28 blocked candidates.
 - Part B: 84 candidates parked only by the saturation gate, plus 13 unfollowed leads named in sweep files
   (Lake Kivu, Kaptai Lake, Lingayen Gulf, the Togo shelf, Florida Bay, Laguna de Rocha, Duffin Creek & Lake Ontario,
