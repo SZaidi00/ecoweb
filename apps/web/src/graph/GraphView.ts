@@ -62,6 +62,8 @@ const UNRANKED_EDGE_ALPHA = 0.4
 const MAIN_LINK_SHARE = 0.3
 /** How far dimmed node bodies shift toward warm grey (mockup: saturate(.2)). */
 const DIM_DESATURATION = 0.8
+/** Narrowest label wrap width; tighter bands stagger labels above/below. */
+const LABEL_MIN_WRAP = 90
 const CHIP_RADIUS = 8.5
 const CHIP_OFFSET_X = 16
 const CHIP_OFFSET_Y = -13
@@ -305,9 +307,10 @@ export class GraphView {
 
     const nodeLayer = new Container()
     this.labelLayer = new Container()
-    const wrapWidths = this.bandWrapWidths()
+    const labelLayouts = this.bandLabelLayouts()
     for (const layout of this.model.layout.nodes) {
-      const view = this.buildNode(layout, wrapWidths.get(layout.band) ?? 140)
+      const { wrapWidth, below } = labelLayouts.get(layout.id) ?? { wrapWidth: 140, below: false }
+      const view = this.buildNode(layout, wrapWidth, below)
       this.nodeViews.push(view)
       this.nodeViewById.set(layout.id, view)
       nodeLayer.addChild(view.container)
@@ -466,23 +469,30 @@ export class GraphView {
     }
   }
 
-  /** Per-band label wrap width derived from the tightest horizontal gap. */
-  private bandWrapWidths(): Map<number, number> {
-    const byBand = new Map<number, number[]>()
+  /**
+   * Per-node label wrap width and side. Width comes from the band's tightest
+   * horizontal gap; in a band too crowded for that, labels alternate above
+   * and below their nodes so each gets twice the room.
+   */
+  private bandLabelLayouts(): Map<string, { wrapWidth: number; below: boolean }> {
+    const byBand = new Map<number, LayoutNode[]>()
     for (const node of this.model.layout.nodes) {
-      byBand.set(node.band, [...(byBand.get(node.band) ?? []), node.x])
+      byBand.set(node.band, [...(byBand.get(node.band) ?? []), node])
     }
-    const widths = new Map<number, number>()
-    for (const [band, xs] of byBand) {
-      xs.sort((a, b) => a - b)
+    const result = new Map<string, { wrapWidth: number; below: boolean }>()
+    for (const nodes of byBand.values()) {
+      nodes.sort((a, b) => a.x - b.x)
       let minGap = 160
-      for (let i = 1; i < xs.length; i++) minGap = Math.min(minGap, xs[i] - xs[i - 1])
-      widths.set(band, Math.max(90, Math.min(150, minGap - 8)))
+      for (let i = 1; i < nodes.length; i++) minGap = Math.min(minGap, nodes[i].x - nodes[i - 1].x)
+      const stagger = minGap - 8 < LABEL_MIN_WRAP
+      const room = stagger ? 2 * minGap : minGap
+      const wrapWidth = Math.max(LABEL_MIN_WRAP, Math.min(150, room - 8))
+      nodes.forEach((node, i) => result.set(node.id, { wrapWidth, below: stagger && i % 2 === 1 }))
     }
-    return widths
+    return result
   }
 
-  private buildNode(layout: LayoutNode, labelWrapWidth: number): NodeView {
+  private buildNode(layout: LayoutNode, labelWrapWidth: number, labelBelow: boolean): NodeView {
     const container = new Container()
     container.position.set(layout.x, layout.y)
     container.eventMode = 'static'
@@ -515,8 +525,13 @@ export class GraphView {
         stroke: { color: hex(colors.paper), width: 3.5, join: 'round' },
       }),
     })
-    label.anchor.set(0.5, 1)
-    label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
+    if (labelBelow) {
+      label.anchor.set(0.5, 0)
+      label.position.set(layout.x, layout.y + NODE_RADIUS + 6)
+    } else {
+      label.anchor.set(0.5, 1)
+      label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
+    }
 
     container.addChild(halo, body, selectedRing, focusRing)
 

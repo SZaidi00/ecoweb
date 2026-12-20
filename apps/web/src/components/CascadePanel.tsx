@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import type { CascadeNodeState, CascadeResult, GraphModel } from '@foodweb/cascade'
 
 import { CascadeStateIcon } from '@/components/CascadeStateIcon'
@@ -53,6 +54,27 @@ function FlaskIcon() {
 
 /** Summary-card order: most severe first, release last. */
 const STATE_ORDER: CascadeNodeState[] = ['collapsed', 'severe', 'stressed', 'released']
+/** Names shown per state before the list folds behind "+N more". */
+const NAMES_SHOWN = 4
+
+/** A comma-separated name list that folds after NAMES_SHOWN entries. */
+function NameList({ names }: { names: string[] }) {
+  const [expanded, setExpanded] = useState(false)
+  const hidden = names.length - NAMES_SHOWN
+  if (hidden <= 0 || expanded) return <>{names.join(', ')}</>
+  return (
+    <>
+      {names.slice(0, NAMES_SHOWN).join(', ')}{' '}
+      <button
+        type="button"
+        onClick={() => setExpanded(true)}
+        className="font-semibold text-canopy underline decoration-dotted underline-offset-2"
+      >
+        +{hidden} more
+      </button>
+    </>
+  )
+}
 
 interface CascadeTotals {
   byState: Record<CascadeNodeState, string[]>
@@ -70,8 +92,10 @@ function totals(result: CascadeResult): CascadeTotals {
     released: [],
   }
   for (const [id, state] of Object.entries(result.finalStates)) {
+    // Each species is listed once, under its worst state: a consumer that lost
+    // food and also lost a predator counts as losing food.
     if (state.loss) byState[state.loss].push(id)
-    if (state.released) byState.released.push(id)
+    else if (state.released) byState.released.push(id)
   }
   let maxLoss = 0
   let maxLossId: string | null = null
@@ -154,12 +178,25 @@ export function CascadePanel({
                   {stateMeta[state]?.label}
                 </span>
                 <span className="text-muted"> — {stateMeta[state]?.description}: </span>
-                {byState[state].map(nameOf).join(', ')}
+                <NameList names={byState[state].map(nameOf)} />
               </li>
             ))}
           </ul>
         </div>
       )}
+
+      <div className="mb-3">
+        <button type="button" onClick={onRestore} className={btnGhost}>
+          <RestoreIcon />
+          Restore ecosystem
+        </button>
+        {complete && (
+          <button type="button" onClick={onRemoveAnother} className={btnGhost}>
+            <FlaskIcon />
+            Remove another species
+          </button>
+        )}
+      </div>
 
       <details className={panelBox} open={!complete}>
         <summary className="cursor-pointer text-[10.5px] font-bold uppercase tracking-[0.9px] text-canopy">
@@ -192,16 +229,6 @@ export function CascadePanel({
         </p>
       )}
 
-      <button type="button" onClick={onRestore} className={btnGhost}>
-        <RestoreIcon />
-        Restore ecosystem
-      </button>
-      {complete && (
-        <button type="button" onClick={onRemoveAnother} className={btnGhost}>
-          <FlaskIcon />
-          Remove another species
-        </button>
-      )}
     </div>
   )
 }
