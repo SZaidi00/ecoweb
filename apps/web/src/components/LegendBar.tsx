@@ -9,8 +9,20 @@ const ROLES = [
   { label: 'Apex predators', color: colors.trophic.apex },
 ] as const
 
+export interface LegendBarProps {
+  cascadeActive?: boolean
+  /** Show the line-width key only when the web has weighted (diet-share) edges. */
+  hasWeightedEdges?: boolean
+  /** Show the dashed-line key only when the web has qualitative edges. */
+  hasQualitativeEdges?: boolean
+}
+
 /** Legend bar under the canvas: trophic ramp, edge encodings, energy-flow cue. */
-export function LegendBar({ cascadeActive = false }: { cascadeActive?: boolean }) {
+export function LegendBar({
+  cascadeActive = false,
+  hasWeightedEdges = true,
+  hasQualitativeEdges = true,
+}: LegendBarProps) {
   return (
     <div
       className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-hairline bg-panel px-8 py-2.5 text-[11.5px] text-inkSoft"
@@ -45,26 +57,30 @@ export function LegendBar({ cascadeActive = false }: { cascadeActive?: boolean }
           ))}
         </>
       )}
-      <span className="inline-flex items-center gap-1.5">
-        <svg width="26" height="6" aria-hidden="true">
-          <line x1="0" y1="3" x2="26" y2="3" stroke={colors.edge} strokeWidth="3" />
-        </svg>
-        Line width = share of diet
-      </span>
-      <span className="inline-flex items-center gap-1.5">
-        <svg width="26" height="6" aria-hidden="true">
-          <line
-            x1="0"
-            y1="3"
-            x2="26"
-            y2="3"
-            stroke={colors.edge}
-            strokeWidth="1.5"
-            strokeDasharray="5 4"
-          />
-        </svg>
-        Documented link, strength unquantified
-      </span>
+      {hasWeightedEdges && (
+        <span className="inline-flex items-center gap-1.5">
+          <svg width="26" height="6" aria-hidden="true">
+            <line x1="0" y1="3" x2="26" y2="3" stroke={colors.edge} strokeWidth="3" />
+          </svg>
+          Line width = share of diet
+        </span>
+      )}
+      {hasQualitativeEdges && (
+        <span className="inline-flex items-center gap-1.5">
+          <svg width="26" height="6" aria-hidden="true">
+            <line
+              x1="0"
+              y1="3"
+              x2="26"
+              y2="3"
+              stroke={colors.edge}
+              strokeWidth="1.5"
+              strokeDasharray="5 4"
+            />
+          </svg>
+          Documented link, strength unquantified
+        </span>
+      )}
       <span className="ml-auto inline-flex items-center gap-1.5 font-semibold uppercase tracking-wider text-muted">
         <svg
           width="12"

@@ -334,7 +334,11 @@ export function WebPage() {
         </div>
       )}
 
-      <LegendBar cascadeActive={cascadeVisible} />
+      <LegendBar
+        cascadeActive={cascadeVisible}
+        hasWeightedEdges={model.web.edges.some((edge) => 'weight' in edge)}
+        hasQualitativeEdges={model.web.edges.some((edge) => 'qualitative' in edge)}
+      />
     </section>
   )
 }

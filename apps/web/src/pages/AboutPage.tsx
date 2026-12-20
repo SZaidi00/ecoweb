@@ -473,7 +473,7 @@ const webSources = [
   {
     name: 'Santa Barbara Channel Kelp Forest',
     href: 'https://doi.org/10.1038/s41597-021-00880-4',
-    note: 'Morton et al. 2021, Scientific Data 8:99 (CC BY 4.0), with companion analysis in Morton & Lafferty 2022, Ecological Monographs 92(2):e1506; topological metaweb from the CC0 1.0 Dryad deposit 10.25349/D9JG70 (v9; 1_Nodes.csv and 2_Links.csv obtained via the byte-identical public mirror Anna-Nirvana/kelp-web after Dryad\'s 2026 login gate). 492 free-living species (549 life-stage nodes) pooled to 25 guild nodes with 194 qualitative edges; 549 parasite life-stage nodes and predator-parasite links excluded per the source\'s energy-transfer guidance, and 5 non-feeding association rows (commensal scale worm on hosts, date clam boring into a whelk shell) excluded; links are literature-compiled across species\' ranges (only 17% of link rows cite Santa Barbara Channel or Channel Islands records), so they are documented interactions included by the authors, not all observed locally; locally extirpated/historical sea otter, sunflower star, California halibut and four abalones retained and flagged.',
+    note: 'Morton et al. 2021, Scientific Data 8:99 (CC BY 4.0), with companion analysis in Morton & Lafferty 2022, Ecological Monographs 92(2):e1506; topological metaweb from the CC0 1.0 Dryad deposit 10.25349/D9JG70 (v9; 1_Nodes.csv and 2_Links.csv obtained via the byte-identical public mirror Anna-Nirvana/kelp-web after Dryad\'s 2026 login gate). 492 free-living species (549 life-stage nodes) pooled to 25 guild nodes with 194 qualitative edges; 549 parasite life-stage nodes and predator-parasite links excluded per the source\'s energy-transfer guidance, and 5 non-feeding association rows (commensal scale worm on hosts, date clam boring into a whelk shell) excluded; links are literature-compiled across species\' ranges (only 17% of link rows cite Santa Barbara Channel or Channel Islands records), so they are documented or author-inferred interactions included in this regional metaweb, not all observed locally; locally extirpated/historical sea otter, sunflower star, California halibut and four abalones retained and flagged.',
   },
 ]
 
@@ -615,9 +615,13 @@ export function AboutPage() {
       </h3>
       <p className={bodyText}>
         Removing a species propagates structural dependency outward in waves.
-        A consumer that loses its last food path collapses; one that loses a
-        major share of its diet is stressed or severely affected; and prey
-        suddenly freed from predation can flourish — the “released” state.
+        A consumer that loses more than 70% of its food supply collapses, and
+        its own consumers then lose that food in turn; one that loses 30–70%
+        is severely affected, and one that loses less than 30% is stressed.
+        Prey suddenly freed from predation can flourish — the “released”
+        state. Where a source records links without diet shares, each of a
+        consumer’s unquantified links is treated as an equal share of what
+        remains.
       </p>
       <p className={bodyText}>
         This is a map of dependency, not a crystal ball. The model has no prey

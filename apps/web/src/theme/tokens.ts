@@ -100,7 +100,7 @@ export const cascadeStates: readonly CascadeStateMeta[] = [
     id: 'collapsed',
     label: 'Collapsed',
     color: colors.cascade.collapsed,
-    description: 'lost over 70% of its food — dies out too',
+    description: 'lost over 70% of its food — collapses, passing the loss on',
   },
   {
     id: 'released',
