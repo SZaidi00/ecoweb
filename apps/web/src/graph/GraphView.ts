@@ -54,6 +54,8 @@ const ARROW_OFFSET = NODE_RADIUS + 6
 const PARTICLE_TRAVERSAL_MS = 8000
 /** Alpha for nodes/edges outside the focus-mode visible set. */
 const DIM_ALPHA = 0.1
+/** Unfocused links when "show all links" is off: present but quiet. */
+const QUIET_EDGE_ALPHA = 0.1
 /** How far dimmed node bodies shift toward warm grey (mockup: saturate(.2)). */
 const DIM_DESATURATION = 0.8
 const CHIP_RADIUS = 8.5
@@ -167,6 +169,10 @@ export class GraphView {
   private chipLayer: Container | null = null
   /** Focused id on last repaint; focus visuals only re-render when it changes. */
   private focusKey = ''
+  /** Hover preview key (no focus): lights the hovered node's links only. */
+  private hoverKey = ''
+  /** Off by default: unfocused links stay quiet until hover/focus. */
+  private showAllLinks = false
   private cameraAnim: {
     elapsed: number
     duration: number
@@ -358,13 +364,22 @@ export class GraphView {
     const color = hex(lit ? colors.focus : colors.edge)
     const alpha = lit ? 0.95 : emphasis === 'muted' ? 0.3 : edge.qualitative ? 0.55 : 0.5
     this.paintEdgeGeometry(view, alpha, lit ? color : undefined)
-    g.alpha = emphasis === 'dim' ? DIM_ALPHA : 1
+    const quiet = emphasis === 'normal' && !this.showAllLinks
+    g.alpha = emphasis === 'dim' ? DIM_ALPHA : quiet ? QUIET_EDGE_ALPHA : 1
 
     view.particle
       .clear()
       .circle(0, 0, 2.2)
       .fill({ color: hex(lit ? colors.focus : colors.inkSoft), alpha: lit ? 0.85 : 0.4 })
     view.particle.alpha = emphasis === 'dim' ? DIM_ALPHA : emphasis === 'muted' ? 0.4 : 1
+    if (quiet) view.particle.visible = false
+  }
+
+  /** Toggle between quiet links (default) and every link drawn at full strength. */
+  setShowAllLinks(show: boolean): void {
+    if (show === this.showAllLinks) return
+    this.showAllLinks = show
+    for (const view of this.edgeViews) this.paintEdge(view)
   }
 
   /** Stroke the curve + arrowhead at a single alpha; color defaults to edge. */
@@ -843,6 +858,24 @@ export class GraphView {
       const visible = this.model.getVisibleIds()
       this.applyFocusVisuals(focusedId, visible)
       this.animateCameraForFocus(focusedId, visible)
+      this.hoverKey = ''
+    }
+
+    // Hover preview (only when nothing is focused): light the hovered
+    // node's links so the web can be skimmed without committing to focus.
+    const nextHover = focusedId === null && hoveredId !== null ? hoveredId : ''
+    if (focusedId === null && nextHover !== this.hoverKey) {
+      this.hoverKey = nextHover
+      for (const view of this.edgeViews) {
+        if (view.cascadeFaded) continue
+        const touches =
+          nextHover !== '' && (view.edge.prey === nextHover || view.edge.predator === nextHover)
+        const emphasis: EdgeEmphasis = touches ? 'lit' : 'normal'
+        if (emphasis !== view.emphasis) {
+          view.emphasis = emphasis
+          this.paintEdge(view)
+        }
+      }
     }
   }
 
