@@ -1,0 +1,869 @@
+{
+  "meta": {
+    "id": "itaipu-reservoir",
+    "name": "Itaipu Reservoir",
+    "location": "Itaipu Reservoir, Paraná River, Brazil–Paraguay border",
+    "biome": "freshwater",
+    "lat": -25.4,
+    "lng": -54.6,
+    "provenance": "empirical",
+    "tagline": "Detritus feeds an old dam reservoir where giant catfish Group 2 and traíra hold the apex",
+    "citations": [
+      "Angelini, R., Agostinho, A.A. & Gomes, L.C. (2006). Modeling energy flow in a large Neotropical reservoir: a tool do evaluate fishing and stability [publisher title typo \"do\" quoted verbatim]. Neotropical Ichthyology 4(2): 253–260. https://doi.org/10.1590/S1679-62252006000200011 (open PDF and HTML via SciELO and UFRN repository: Table 2 diet composition and TL, p. 256; Table 1 parameters, p. 255)"
+    ],
+    "sourceUrl": "https://doi.org/10.1590/S1679-62252006000200011",
+    "licenseNote": "Scope: candidate ledger id is upper-parana-floodplain, but per Stage-2 verification the confirmed open matrix is Table 2 of Angelini, Agostinho & Gomes (2006), which models ITAIPU RESERVOIR (not the 2005 Upper Paraná floodplain model of Angelini & Agostinho 2005, Ecological Modelling 181:109–121, which was not used). Meta id/name/pin honestly identify Itaipu Reservoir; Table 2 diet composition and TLs are stated by the paper to apply to both its periods (ITAIPU-1 1983–87 and ITAIPU-2 1988–92). Rights: PDF p. 253 states Copyright © 2006 Sociedade Brasileira de Ictiologia; article is open access on SciELO/UFRN and published under the non-exclusive UFRN distribution license in the repository — factual tables are transcribed with full attribution and reuse requires citing Angelini et al. (2006). Publisher title typo \"a tool do evaluate\" is quoted verbatim per verified spec. Matrix extraction and verification: Table 2 (PDF p. 256) is vector text; tokens were extracted with pdfplumber exact coordinates (x1 right edge matched to header columns 4–31; row numbers from explicit left labels 1–32) and cross-checked visually on a 200-dpi render of the PDF page and against SciELO's table image. All 28 consumer columns (4–31) sum to exactly 1.00 and all 141 body tokens were accounted for (140 numeric values plus one lone period \".\" at row 7, col 4 — non-numeric punctuation omitted, not used as a weight and not interpreted as a feeding link; disclosed on benthos). Basal-pinned (TL 1 for groups 1, 2, 3, 32) Ecopath TL recursion over the 32-group transcribed matrix reproduces all 32 printed Table 2 TLs with max absolute difference 0.1099 (31/32 within 0.05; only group 24 differs by 0.11 [calc 3.410 vs printed 3.3]), proving prey=row, predator=column orientation and Table 2 internal numbering. Source table ordering discrepancies resolved and verified: Table 1 has NO numeric group-number column and its body order differs from Table 2 at positions 21/22 and 26–31: Table 1 body lists Group 2* then Group 1* (21st/22nd rows) and Moenkhausia intermedia, Megalancistrus parananus, Rhinelepis aspera, Other detritivores, Other omnivores, Other insectivores (positions 26–31), whereas Table 2 explicitly numbers rows 21 Group 1, 22 Group 2, 26 other ilio/det, 27 other insectiv, 28 other omnivores, 29 M. intermedia, 30 M. parananus, 31 R. aspera. We use Table 2's explicit compartment numbering and labels (which match column diets, e.g. col 26 = 70% detritus, col 27 = 60% insects, col 28 broad omnivore mix, col 29 = 70% zooplankton matching M. intermedia, cols 30–31 detritivores) and match Table 1 parameter rows BY NAME (Group 1 via footnote/prose Pimelodus maculatus + Plagioscion squamosissimus + Serrasalmus marginatus; Group 2 via footnote/prose Ageneiosus ucayalensis, Other piscivores, Zungaro zungaro, Pseudoplatystoma corruscans). Verified by mass balance: ITAIPU-1 Group 1 (B 1.20) prod 1.462 vs consumption 1.477 (1.011) and Group 2 (B 0.41) prod 0.925 vs 0.925 (1.000); ITAIPU-2 groups 26–28 ratios 1.074/0.991/1.005 and rows 30 & 31 both have B x P/B x EE = 0.798 matching identical prey rows. Table 1 also gives \"-\" (absent) for two compartments per period (Trachydoras paraguayensis & Moenkhausia intermedia absent in 88–92; Megalancistrus parananus & Rhinelepis aspera absent in 83–87) even though methods text says 32 components per model — disclosed per node. Aggregation (32 -> 23 nodes) and exact partition: phytoplankton <- Table 2 group(s) 1; macrophytes <- Table 2 group(s) 2; periphyton <- Table 2 group(s) 3; benthos <- Table 2 group(s) 4; insects <- Table 2 group(s) 5; zooplankton <- Table 2 group(s) 6; detritus <- Table 2 group(s) 32; loricariid-catfishes <- Table 2 group(s) 7, 9, 30, 31; schizodon-borellii <- Table 2 group(s) 8; other-detritivores <- Table 2 group(s) 26; prochilodus-lineatus <- Table 2 group(s) 10; hypophthalmus-edentatus <- Table 2 group(s) 12; leporinus-omnivores <- Table 2 group(s) 14, 15; pterodoras-granulosus <- Table 2 group(s) 17; other-insectivores <- Table 2 group(s) 27; other-omnivores <- Table 2 group(s) 28; small-invertivorous-catfishes <- Table 2 group(s) 11, 13, 16, 19; lambari-characins <- Table 2 group(s) 18, 29; group-1-piscivores <- Table 2 group(s) 21; group-2-piscivores <- Table 2 group(s) 22; hoplias-malabaricus <- Table 2 group(s) 23; pinirampus-pirinampu <- Table 2 group(s) 24; piscivorous-characins <- Table 2 group(s) 20, 25. Weight provenance: every weight comes solely from Table 2 (p. 256); weights on merged prey pools are exact sums of Table 2 fractions and merged predator weights are the unweighted arithmetic mean of constituent source predators' fractions on that prey pool (rounded to 5 decimals; never renormalized; Tapajós convention). Simple averaging (rather than Q = B x Q/B weighting) was chosen so weights depend only on Table 2 and do not import Table 1's period-specific missing B values or its row-order inconsistencies. The four printed cannibalism self-loops (0.10 on 21 Group 1, 0.10 on 22 Group 2, 0.20 on 23 H. malabaricus, 0.10 on 25 R. vulpinus) and all within-pool links after pooling are omitted as self-loops, so some predator edge weights sum to less than 1 (per-node sums and omitted shares stated in descriptions). Table 2 has no Import row. Trophic levels and inversions: unmerged nodes use published Table 2 TLs verbatim; merged nodes use the arithmetic mean of constituent published Table 2 TLs rounded to 2 decimals. 2 emitted edge(s) have predator TL < prey TL and are kept and warned by the validator (exact pairs: Group 2 (large piscivores) TL 3.9 -> Group 1 (medium piscivores) TL 3.4 (weight 0.05); Lambari characins (Astyanax & Moenkhausia) TL 2.9 -> Leporinus omnivores TL 2.6 (weight 0.1); first is intrinsic to Table 2 Group 2 eating Group 1, second is a pooling-mean TL crossover). Metrics and model provenance: metrics.biomass is Table 1 ITAIPU-2 (1988–92) biomass B in t km-2 (surface area 1,350 km2; omitted on two merged pools containing group 13 or 29 whose B88 is \"-\"). Bracketed Table 1 values are stated by the caption to be Ecopath-estimated rather than independent measurements. Fish diet composition was compiled by the authors from Hahn et al. (1997) and Agostinho et al. (1997), whose data partly refer to the Upper Paraná River Floodplain with similar fish fauna (disclosed model input, so empirical badge reflects a single published reservoir model with that stated diet-source caveat); non-fish parameters came from cited literature and some diets/TLs reflect literature/allometric inputs. Fishery landings quoted from p. 256 (1998 landings used in Ecosim simulations) are context in descriptions, not edges (no fishery/human node in Table 2). Map pin (-25.4, -54.6) is the Itaipu dam/reservoir site from the verified research file.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae of the reservoir's open water. Functional group representing the source's single phytoplankton compartment (group 1 in Table 2 and Table 1); a basal producer fixed at trophic level 1. Biomass metric: 0.28 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Basal non-consumer compartment: columns 1, 2, 3 and 32 are absent from Table 2's consumer diet header (4–31), so it has no outgoing prey edges.",
+      "metrics": {
+        "biomass": 0.28
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "macrophytes",
+      "displayName": "Aquatic macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Rooted and floating aquatic macrophytes of the reservoir margins. Functional group representing the source's single macrophytes compartment (group 2), measured separately from phytoplankton and periphyton. Producer at trophic level 1. Biomass metric: 100 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Basal non-consumer compartment: columns 1, 2, 3 and 32 are absent from Table 2's consumer diet header (4–31), so it has no outgoing prey edges.",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "periphyton",
+      "displayName": "Periphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Attached algae and biofilm growing on submerged surfaces. Functional group representing the source's single periphyton compartment (group 3), one of the source's three producer compartments. Producer at trophic level 1. Biomass metric: 14.8 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Basal non-consumer compartment: columns 1, 2, 3 and 32 are absent from Table 2's consumer diet header (4–31), so it has no outgoing prey edges.",
+      "metrics": {
+        "biomass": 14.8
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "benthos",
+      "displayName": "Benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom-dwelling invertebrates. Functional group representing the source's non-fish benthos compartment (group 4); the methods count it among the seven non-fish compartments and source non-fish diets from literature. Table 2 gives its diet as 50% periphyton and 50% detritus, with published TL 2.0. A lone printed '.' character in cell (row 7 Loricaria sp., column 4 Benthos) is non-numeric punctuation and was omitted rather than treated as a number or link (column 4 already sums to 1.00 without it). Biomass metric: 4.8 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 4 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 4.8
+      },
+      "layout": {
+        "x": 68.0,
+        "y": 35.0
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Aquatic and terrestrial insects as a non-fish prey pool. Functional group representing the source's single Insects compartment (group 5), one of the seven non-fish compartments. Table 2 gives its diet as 20% macrophytes and 80% detritus (published TL 2.0), and it is one of the most heavily used prey columns in the reservoir. Biomass metric: 1.57 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 5 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 1.57
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 35.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting planktonic animals of the reservoir. Functional group representing the source's single Zooplankton compartment (group 6), one of the seven non-fish compartments. Table 2 gives its diet as 50% phytoplankton and 50% detritus (published TL 2.0). Biomass metric: 0.38 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 6 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.38
+      },
+      "layout": {
+        "x": 56.0,
+        "y": 35.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living particulate organic matter. Functional group representing the source's detritus compartment (group 32), fixed at trophic level 1 with no diet column. Detritus is the largest single diet item for many consumers here (0.5–0.9 shares in several columns), and Table 3 reports 0.51 (51%) flow from detritus. Biomass metric omitted: detritus B is reported as '-' (not estimated numerically) in both Table 1 periods. Basal non-consumer compartment: columns 1, 2, 3 and 32 are absent from Table 2's consumer diet header (4–31), so it has no outgoing prey edges.",
+      "layout": {
+        "x": 92.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "loricariid-catfishes",
+      "displayName": "Loricariid catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Armored loricariid catfishes: Loricaria sp. (group 7), Hypostomus spp. (9), Megalancistrus parananus (30) and Rhinelepis aspera (31). Functional group pooling four Loricariidae source compartments because all have published TLs of 2.0–2.3 and detritus-dominated diets (60%, 80%, 90% and 80% detritus in Table 2, with periphyton, phytoplankton, benthos or small insect shares). Loricaria sp. and Hypostomus spp. are genus-level source groups (Hypostomus spp. explicitly multi-species); all four are pooled by family and feeding guild. Biomass metric: 1.07 t km-2, summed over member compartments' Table 1 ITAIPU-2 (1988-92) B values (0.05, 0.11, 0.35, 0.56 t km-2). Edge weights: emitted source diet weights sum to 1.0000; for this merged predator they average the Table 2 diet fractions of source predators 7, 9, 30, 31 on each pooled prey pool (arithmetic mean across source predators, rounded to 5 decimals, never renormalized). Omitted within-pool links (self-loops after pooling, including cannibalism where printed) average 0.0000 of source diet; Table 2 columns have no Import row and sum to 1.00.",
+      "metrics": {
+        "biomass": 1.07
+      },
+      "layout": {
+        "x": 32.0,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "schizodon-borellii",
+      "displayName": "Schizodon borellii",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Schizodon borellii ('Schizodon borelii' in Table 1, 'S. borelli' in Table 2 and 'boreilii' in prose), an herbivorous/detritivorous anostomid fish kept one-to-one with source compartment 8. Table 2 column 8 gives a 30% phytoplankton and 70% macrophytes diet (published TL 2.0, column sums to 1.00). Biomass metric: 0.06 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 8 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 35.0
+      }
+    },
+    {
+      "id": "other-detritivores",
+      "displayName": "Other detritivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Source guild 'other ilio/det' (Table 2 row/column 26), matched by name to Table 1's 'Other detritivores'. Functional group representing one feeding-habit guild that the authors themselves pooled to balance the model (methods ii): detritivorous fish not given their own species box. Table 2 diet is 70% detritus, 10% phytoplankton, 10% benthos and 10% insects (published TL 2.2). Biomass metric: 0.07 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 26 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.07
+      },
+      "layout": {
+        "x": 44.0,
+        "y": 41.2
+      }
+    },
+    {
+      "id": "prochilodus-lineatus",
+      "displayName": "Prochilodus lineatus",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Prochilodus lineatus (curimbatá), a major migratory detritivorous fish kept one-to-one with source compartment 10 (Table 1 'Prochilodus lineatus', Table 2 'P. lineatus'). Table 2 diet is 70% detritus, 15% phytoplankton and 15% benthos (published TL 2.2). It is one of the paper's focal fishery species: 1998 landings listed on p. 256 are 0.19 t km-2 yr-1, and fishing simulations highlight it as a species whose effort/landings could increase. Biomass metric: 0.48 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 10 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.48
+      },
+      "layout": {
+        "x": 80.0,
+        "y": 41.2
+      }
+    },
+    {
+      "id": "hypophthalmus-edentatus",
+      "displayName": "Hypophthalmus edentatus",
+      "kind": "species",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hypophthalmus edentatus (mapará), kept one-to-one with source compartment 12 ('H. edentatus' in Table 2). Table 2 diet is 70% zooplankton and 30% phytoplankton (published TL 2.7), and it is a principal fishery target in the paper: p. 256 lists 1998 landings of 0.3 t km-2 yr-1 (the largest single-species landing listed), and simulations indicate its biomass would decline if fishing effort stays at the 1998 pattern. Biomass metric: 0.65 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 12 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.65
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "leporinus-omnivores",
+      "displayName": "Leporinus omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two Leporinus species measured separately by the source: Leporinus friderici (group 14) and Leporinus obtusidens (group 15). Functional group pooling them because Table 2 prints literally identical diet columns for columns 14 and 15 (30% macrophytes, 20% insects, 20% detritus, 10% Astyanax altiparanae, 10% other omnivores, 5% phytoplankton, 5% benthos) and the same published TL of 2.6, so merging loses no dietary contrast in the source data. Biomass metric: 0.59 t km-2, summed over member compartments' Table 1 ITAIPU-2 (1988-92) B values (0.21, 0.38 t km-2). Edge weights: emitted source diet weights sum to 1.0000; for this merged predator they average the Table 2 diet fractions of source predators 14, 15 on each pooled prey pool (arithmetic mean across source predators, rounded to 5 decimals, never renormalized). Omitted within-pool links (self-loops after pooling, including cannibalism where printed) average 0.0000 of source diet; Table 2 columns have no Import row and sum to 1.00.",
+      "metrics": {
+        "biomass": 0.59
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 53.7
+      }
+    },
+    {
+      "id": "pterodoras-granulosus",
+      "displayName": "Pterodoras granulosus",
+      "kind": "species",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Pterodoras granulosus ('P. granulosus' in Table 2), an omnivorous armored doradid catfish kept one-to-one with source compartment 17. Table 2 diet is 50% macrophytes, 10% each phytoplankton, benthos, insects, zooplankton and detritus (published TL 2.3). It is a named fishery species (1998 landings 0.18 t km-2 yr-1 on p. 256), and the discussion identifies P. granulosus biomass as vulnerable to decline under sustained fishing effort. Biomass metric: 0.4 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 17 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 20.0,
+        "y": 44.3
+      }
+    },
+    {
+      "id": "other-insectivores",
+      "displayName": "Other insectivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source guild 'other insectiv' (Table 2 group 27), matched by name to Table 1's 'Other insectivores'. Functional group representing the authors' own feeding-habit guild of insectivorous fishes pooled to model the 80+ fish species of Itaipu without species-level splitting (methods ii). Table 2 diet is 60% insects, 20% macrophytes, 10% zooplankton and 10% detritus (published TL 2.7). Biomass metric: 0.25 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 27 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "other-omnivores",
+      "displayName": "Other omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source guild 'other omnivores' (Table 2 group 28), matched by name to Table 1's 'Other omnivores' (note Table 1's body lists 'Other omnivores' and 'Other insectivores' in swapped positions relative to Table 2's numbering 27/28; we match by guild name and Table 2's explicit labels and numbers). Functional group representing the source's omnivorous fish guild. Table 2 diet is broad: 30% insects, 20% macrophytes, 15% benthos, 10% phytoplankton, 10% zooplankton, 10% detritus and 5% periphyton (published TL 2.6). Biomass metric: 0.67 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 28 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.67
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 53.7
+      }
+    },
+    {
+      "id": "small-invertivorous-catfishes",
+      "displayName": "Small invertivorous catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Four non-loricariid, non-piscivore catfish source compartments pooled by invertivorous/omnivorous guild: Iheringichthys labrosus (group 11, 'I. labrosus'), Trachydoras paraguayensis (13, 'T.paraguayensis'), Parauchenipterus galeatus (16, 'P. galeatus') and Auchenipterus nuchalis (19, 'A. nuchalis'). Their Table 2 diets centre on insects (0.15–0.70), benthos, zooplankton, detritus and macrophytes at published TLs of 2.5–3.0, distinct from the detritus-dominated loricariids and the piscivorous catfishes. Group 13 (Trachydoras) has Table 1 B reported only for 1983–87 (B = 0.04) and '-' for 1988–92, while the other three have 1988–92 B; pooled biomass is therefore omitted rather than summed over mismatched availability. Biomass metric omitted: group 13 (T.paraguayensis, whose ITAIPU-1 B83 = 0.04 t km-2) has Table 1 B = '-' (not present/numerically reported in ITAIPU-2 1988-92); reported member biomasses are group 11 (B88 = 0.08 t km-2), group 16 (B88 = 0.47 t km-2), group 19 (B88 = 0.08 t km-2), so a complete pooled total is not summed. Edge weights: emitted source diet weights sum to 1.0000; for this merged predator they average the Table 2 diet fractions of source predators 11, 13, 16, 19 on each pooled prey pool (arithmetic mean across source predators, rounded to 5 decimals, never renormalized). Omitted within-pool links (self-loops after pooling, including cannibalism where printed) average 0.0000 of source diet; Table 2 columns have no Import row and sum to 1.00.",
+      "layout": {
+        "x": 36.0,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "lambari-characins",
+      "displayName": "Lambari characins (Astyanax & Moenkhausia)",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small forage characins ('lambari' guild): Astyanax altiparanae (group 18, 'A. altiparanae') and Moenkhausia intermedia (29, 'M. intermedia'). Functional group pooling two small characin species compartments (Astyanax and Moenkhausia) because both feed on zooplankton and insects with small benthos/detritus shares at published TLs 2.8 and 3.0: group 18 is a generalist omnivore (30% insects, 20% macrophytes, 10% each phytoplankton, zooplankton and small prey items) while group 29 is a planktivore (70% zooplankton, 20% insects, 10% benthos). Group 29's prey row has no predator entries in Table 2 (nobody is recorded eating it in the matrix), and Table 1 reports B for it only in 1983–87 (0.16) and '-' in 1988–92, so merged biomass is omitted and explained rather than partially summed. Biomass metric omitted: group 29 (M. intermedia, whose ITAIPU-1 B83 = 0.16 t km-2) has Table 1 B = '-' (not present/numerically reported in ITAIPU-2 1988-92); reported member biomasses are group 18 (B88 = 1.14 t km-2), so a complete pooled total is not summed. Edge weights: emitted source diet weights sum to 1.0000; for this merged predator they average the Table 2 diet fractions of source predators 18, 29 on each pooled prey pool (arithmetic mean across source predators, rounded to 5 decimals, never renormalized). Omitted within-pool links (self-loops after pooling, including cannibalism where printed) average 0.0000 of source diet; Table 2 columns have no Import row and sum to 1.00.",
+      "layout": {
+        "x": 50.0,
+        "y": 63.0
+      }
+    },
+    {
+      "id": "group-1-piscivores",
+      "displayName": "Group 1 (medium piscivores)",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "top-consumer",
+      "description": "Source's 'Group 1' (Table 2 group 21, TL 3.4). Functional group representing the authors' multi-species piscivore pool created to balance the model (methods iii and Table 1 footnote): Pimelodus maculatus, Plagioscion squamosissimus and Serrasalmus marginatus (prose species list on p. 255 and Table 1 footnote). Source label trap resolved: Table 1 body prints 'Group 2*' on its 21st row and 'Group 1*' on its 22nd, swapped relative to Table 1's own footnote, methods text and Table 2 labels; we follow the footnote/prose species definitions and Table 2 numbering, verified by Ecopath mass balance in ITAIPU-1 (B x P/B x EE = 1.462 vs consumption 1.477 for Group 1 B = 1.20). Table 2 diet spans many small/medium fishes plus benthos, insects, zooplankton and detritus, with a 0.10 cannibalism self-loop on group 21 omitted. It carries the largest group landing quoted on p. 256 (0.24 t km-2 yr-1), and the discussion reports P. maculatus and P. squamosissimus fisheries near maximum sustainable yield with Group 1 biomass among the most stable. Biomass metric: 1.03 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 21 diet fractions summing to 0.9000 after omitting self-loops, including 0.1000 cannibalism self-loop omitted; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 1.03
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 78.5
+      }
+    },
+    {
+      "id": "group-2-piscivores",
+      "displayName": "Group 2 (large piscivores)",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Source's 'Group 2' (Table 2 group 22, TL 3.9 — the highest published trophic level in the web). Functional group representing the source's large-piscivore pool (methods iii and Table 1 footnote): Ageneiosus ucayalensis, 'Other piscivores' (also included in the source's own description of Group 2), Zungaro zungaro and Pseudoplatystoma corruscans. As with Group 1, Table 1's body swapped the printed Group 1*/Group 2* labels on positions 21/22; we follow the footnote/prose species membership and Table 2's explicit labels, corroborated by ITAIPU-1 mass balance (B = 0.41 gives B x P/B x EE = 0.925 vs consumption 0.925) and the higher TL 3.9 expected for jau/surubim predators. Table 2 column 22 includes fish prey from Loricaria sp. through Group 1 and P. pirinampu, with 1998 landings of 0.05 t km-2 yr-1 quoted on p. 256 and a 0.10 self-loop omitted. Biomass metric: 0.31 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 22 diet fractions summing to 0.9000 after omitting self-loops, including 0.1000 cannibalism self-loop omitted; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.31
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "hoplias-malabaricus",
+      "displayName": "Hoplias malabaricus",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Hoplias malabaricus (trahira), a predatory characiform fish kept one-to-one with source compartment 23 ('H. malabaricus' in Table 2). Table 2 diet is small/medium fishes (20% each Prochilodus lineatus, Leporinus obtusidens and Pterodoras granulosus, 10% Acestrorhynchus lacustris, 10% other insectivores plus a 20% cannibalism self-loop that is omitted from edges). Published TL 3.8 (p. 257 also cites TL = 3.8 for H. malabaricus as a main predator whose reduced biomass explains simulated prey responses); 1998 landing 0.02 t km-2 yr-1. Biomass metric: 0.09 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 23 diet fractions summing to 0.8000 after omitting self-loops, including 0.2000 cannibalism self-loop omitted; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.09
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 90.9
+      }
+    },
+    {
+      "id": "pinirampus-pirinampu",
+      "displayName": "Pinirampus pirinampu",
+      "kind": "species",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "Pinirampus pirinampu ('P. pirinampu' in Table 2), a piscivorous pimelodid catfish kept one-to-one with source compartment 24. Table 2 diet consists entirely of fish prey (20% Trachydoras paraguayensis, 15% each Leporinus friderici and Parauchenipterus galeatus, plus Loricaria sp., Schizodon, Hypostomus, Pterodoras and Astyanax shares) at published TL 3.3 (p. 257 cites TL = 3.3). A focal fishery species: 1998 landing 0.02 t km-2 yr-1, and the paper concludes fishing effort towards P. pirinampu (alongside P. lineatus) could be increased, with simulated biomass rising when a competitor declines. Biomass metric: 0.11 t km-2 from Table 1 ITAIPU-2 (1988-92) B for this compartment (bracketed Table 1 values are Ecopath-estimated). Edge weights are verbatim Table 2 column 24 diet fractions summing to 1.0000 after omitting self-loops; Table 2 has no Import row.",
+      "metrics": {
+        "biomass": 0.11
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 75.4
+      }
+    },
+    {
+      "id": "piscivorous-characins",
+      "displayName": "Piscivorous characins",
+      "kind": "functional-group",
+      "trophicLevel": 3.65,
+      "functionalRole": "top-consumer",
+      "description": "Two predatory characiform fishes of family Characidae (subfamily/guild piscivores): Acestrorhynchus lacustris (group 20; Table 1 prints 'Acestrorhyncus lacustris' and footnote 'Acestrohyncus lacustris' — spelling variants flagged, standard Acestrorhynchus used; Table 2 'A. lacustris') and Rhaphiodon vulpinus (group 25, 'R. vulpinus'). Functional group pooling them because both are streamlined fish-eating predators at published TLs 3.6 and 3.7 whose Table 2 diets are dominated by fish prey (group 20 also takes small loricariid/detritivore prey; group 25 eats P. lineatus, P. galeatus, A. altiparanae and others). Group 25's 0.10 cannibalism self-loop is omitted; 1998 landings for R. vulpinus are quoted as 0.04 t km-2 yr-1 on p. 256. Biomass metric: 0.3 t km-2, summed over member compartments' Table 1 ITAIPU-2 (1988-92) B values (0.12, 0.18 t km-2). Edge weights: emitted source diet weights sum to 0.9000; for this merged predator they average the Table 2 diet fractions of source predators 20, 25 on each pooled prey pool (arithmetic mean across source predators, rounded to 5 decimals, never renormalized). Omitted within-pool links (self-loops after pooling, including cannibalism where printed) average 0.1000 of source diet; Table 2 columns have no Import row and sum to 1.00.",
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 86.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthos",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthos",
+      "predator": "lambari-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthos",
+      "predator": "leporinus-omnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthos",
+      "predator": "loricariid-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthos",
+      "predator": "other-detritivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthos",
+      "predator": "other-omnivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthos",
+      "predator": "prochilodus-lineatus",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthos",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthos",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.0875
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthos",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "group-1-piscivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "insects",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "leporinus-omnivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "loricariid-catfishes",
+      "weight": 0.775
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-detritivores",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-insectivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "prochilodus-lineatus",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "group-1-piscivores",
+      "predator": "group-2-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "group-2-piscivores",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "hypophthalmus-edentatus",
+      "predator": "group-2-piscivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "insects",
+      "predator": "group-1-piscivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "insects",
+      "predator": "lambari-characins",
+      "weight": 0.25
+    },
+    {
+      "prey": "insects",
+      "predator": "leporinus-omnivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "insects",
+      "predator": "loricariid-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "other-detritivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "insects",
+      "predator": "other-insectivores",
+      "weight": 0.6
+    },
+    {
+      "prey": "insects",
+      "predator": "other-omnivores",
+      "weight": 0.3
+    },
+    {
+      "prey": "insects",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.1
+    },
+    {
+      "prey": "insects",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.4125
+    },
+    {
+      "prey": "lambari-characins",
+      "predator": "group-1-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "lambari-characins",
+      "predator": "group-2-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "lambari-characins",
+      "predator": "leporinus-omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "lambari-characins",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.1
+    },
+    {
+      "prey": "lambari-characins",
+      "predator": "piscivorous-characins",
+      "weight": 0.2
+    },
+    {
+      "prey": "leporinus-omnivores",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "leporinus-omnivores",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.2
+    },
+    {
+      "prey": "leporinus-omnivores",
+      "predator": "lambari-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "leporinus-omnivores",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.15
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "group-2-piscivores",
+      "weight": 0.15
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "lambari-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.2
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "piscivorous-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "insects",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "lambari-characins",
+      "weight": 0.1
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "leporinus-omnivores",
+      "weight": 0.3
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "other-insectivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "other-omnivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.5
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "schizodon-borellii",
+      "weight": 0.7
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-detritivores",
+      "predator": "piscivorous-characins",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-detritivores",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.025
+    },
+    {
+      "prey": "other-insectivores",
+      "predator": "group-1-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-insectivores",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-insectivores",
+      "predator": "piscivorous-characins",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "group-2-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "lambari-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "leporinus-omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-omnivores",
+      "predator": "piscivorous-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "periphyton",
+      "predator": "benthos",
+      "weight": 0.5
+    },
+    {
+      "prey": "periphyton",
+      "predator": "loricariid-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "periphyton",
+      "predator": "other-omnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "periphyton",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.025
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "hypophthalmus-edentatus",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lambari-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "leporinus-omnivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "loricariid-catfishes",
+      "weight": 0.075
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-detritivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "prochilodus-lineatus",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "schizodon-borellii",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "pinirampus-pirinampu",
+      "predator": "group-2-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "piscivorous-characins",
+      "predator": "group-2-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "piscivorous-characins",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.1
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "group-2-piscivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.2
+    },
+    {
+      "prey": "prochilodus-lineatus",
+      "predator": "piscivorous-characins",
+      "weight": 0.1
+    },
+    {
+      "prey": "pterodoras-granulosus",
+      "predator": "group-1-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "pterodoras-granulosus",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.2
+    },
+    {
+      "prey": "pterodoras-granulosus",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.1
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "group-2-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.1
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "piscivorous-characins",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-invertivorous-catfishes",
+      "predator": "group-1-piscivores",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-invertivorous-catfishes",
+      "predator": "group-2-piscivores",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-invertivorous-catfishes",
+      "predator": "pinirampus-pirinampu",
+      "weight": 0.35
+    },
+    {
+      "prey": "small-invertivorous-catfishes",
+      "predator": "piscivorous-characins",
+      "weight": 0.25
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "group-1-piscivores",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hypophthalmus-edentatus",
+      "weight": 0.7
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lambari-characins",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-insectivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pterodoras-granulosus",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-invertivorous-catfishes",
+      "weight": 0.15
+    }
+  ]
+}
