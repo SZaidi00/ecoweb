@@ -475,6 +475,16 @@ const webSources = [
     href: 'https://doi.org/10.1038/s41597-021-00880-4',
     note: 'Morton et al. 2021, Scientific Data 8:99 (CC BY 4.0), with companion analysis in Morton & Lafferty 2022, Ecological Monographs 92(2):e1506; topological metaweb from the CC0 1.0 Dryad deposit 10.25349/D9JG70 (v9; 1_Nodes.csv and 2_Links.csv obtained via the byte-identical public mirror Anna-Nirvana/kelp-web after Dryad\'s 2026 login gate). 492 free-living species (549 life-stage nodes) pooled to 25 guild nodes with 196 qualitative edges; 549 parasite life-stage nodes and predator-parasite links excluded per the source\'s energy-transfer guidance; locally extirpated/historical sea otter, sunflower star, California halibut and four abalones retained and flagged.',
   },
+  {
+    name: 'Baía da Onça Oxbow Lake',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2013.01.001',
+    note: 'Angelini, de Morais, Catella, Resende & Libralato 2013, Ecological Modelling 253:82–96; ONC model (Baía da Onça) of the three Pantanal oxbow lakes, 39 compartments pooled to 24 nodes with 123 weighted diet-share edges (0% qualitative); diet matrix from open publisher Annex A Table A1 (EMF vector strings extracted by exact cell coordinates; SOMA and mass-balance checks pass) and parameters/TLs from Table 1 (open UFRN repository full text); external Import row and within-pool self-loops omitted, never renormalized.',
+  },
+  {
+    name: 'Itaipu Reservoir',
+    href: 'https://doi.org/10.1590/S1679-62252006000200011',
+    note: 'Angelini, Agostinho & Gomes 2006, Neotropical Ichthyology 4(2):253–260 (open SciELO / UFRN PDF; title typo "a tool do evaluate" as printed); shipped for candidate upper-parana-floodplain per Stage-2 verification because the open matrix is the Itaipu Reservoir model, not the 2005 floodplain model. Table 2 diet matrix and TLs (p. 256), 32 compartments pooled to 23 nodes with 102 weighted edges (0% qualitative); 4 cannibalism self-loops omitted, one non-numeric "." cell omitted and disclosed; Table 1 vs Table 2 group-order discrepancies reconciled by name and verified by mass balance; metrics.biomass from Table 1 ITAIPU-2 (1988–92).',
+  },
 ]
 
 function ArrowUpRightIcon() {

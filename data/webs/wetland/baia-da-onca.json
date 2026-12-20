@@ -1,0 +1,998 @@
+{
+  "meta": {
+    "id": "baia-da-onca",
+    "name": "Baía da Onça Oxbow Lake",
+    "location": "Baía da Onça oxbow lake, lower Aquidauana River floodplain, South Pantanal, Mato Grosso do Sul, Brazil",
+    "biome": "wetland",
+    "lat": -19.5,
+    "lng": -57.0,
+    "provenance": "empirical",
+    "tagline": "Yacaré caiman, otters, piranhas and flood-borne detritus in a fishery-free Pantanal oxbow lake",
+    "citations": [
+      "Angelini, R., de Morais, R.J., Catella, A.C., Resende, E.K. & Libralato, S. (2013). Aquatic food webs of the oxbow lakes in the Pantanal: A new site for fisheries guaranteed by alternated control? Ecological Modelling 253: 82–96. https://doi.org/10.1016/j.ecolmodel.2013.01.001 (diet matrix: Supplementary Annex A Table A1, https://ars.els-cdn.com/content/image/1-s2.0-S030438001300015X-mmc1.docx; group parameters and names: Table 1, open full text via UFRN repository handle 123456789/30743)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2013.01.001",
+    "licenseNote": "Scope and source: ships ONLY the ONC (Baía da Onça) Ecopath model of Angelini et al. (2013), selected per the verified spec over the MAC and MAB sister lakes (39 compartments, 37 consumer diet columns 2–38). Structure and diet weights are factual data transcribed from the paper and its publisher supplement; the article is copyright Elsevier (© 2013 Elsevier B.V.) and is cited with attribution — reuse requires citing Angelini et al. (2013). Matrix extraction and verification: Annex A Table A1 is embedded as EMF vector graphics inside 1-s2.0-S030438001300015X-mmc1.docx. Every text run was extracted programmatically from EMF EMR_EXTTEXTOUTW records (exact UTF-16 strings and bounding boxes, no OCR) and assigned to its predator column by exact right-edge coordinate (xmax) equality with header numbers; all 37 printed SOMA cells equal 1 and each column's parsed diet plus Import row sums to 0.999–1.000 (rounding). Independent mass-balance verification: using Table 1 B, P/B, Q/B, EE and the parsed DC matrix, in-web predation consumption sum_j B_j*QB_j*DC_ij matches B_i*P/B_i*EE_i within rounding (~0.99–1.005 ratio) for nearly all living groups (only small source residuals on Plagioscion ternetzi and Serrasalmus spp.), and summed detritus consumption is 1224.117 t km-2 yr-1 vs the paper's printed 1224.0. Aggregation (39 -> 24 nodes) and exact partition: phytoplankton <- group(s) 1; detritus <- group(s) 39; zooplankton <- group(s) 5; aquatic-insects <- group(s) 6; terrestrial-insects <- group(s) 7; loricariid-catfishes <- group(s) 9, 14, 18, 32; curimatid-detritivores <- group(s) 15, 19, 34, 35; herbivorous-detritivorous-fishes <- group(s) 13, 21; schizodon-borellii <- group(s) 8; hypophthalmus-edentatus <- group(s) 25; cichlid-omnivores <- group(s) 11, 30; tetragonopterus-argenteus <- group(s) 10; omnivorous-characins <- group(s) 17, 36, 38; invertivorous-catfishes <- group(s) 20, 31, 37; trachydoras-paraguayensis <- group(s) 27; roeboides-spp <- group(s) 33; medium-piscivores <- group(s) 22, 23, 24, 26; pseudoplatystoma-reticulatum <- group(s) 12; pseudoplatystoma-corruscans <- group(s) 16; hoplias-malabaricus <- group(s) 28; piranhas-serrasalmus <- group(s) 29; birds <- group(s) 4; caimans <- group(s) 3; mammals <- group(s) 2. Weight provenance: every edge weight is a positive source Table A1 diet fraction (prey share of predator diet) summed over source prey groups in the prey pool and, where a predator pools several source groups, averaged (unweighted arithmetic mean across constituent source predators, rounded to 5 decimals; same averaging convention as tapajos-river). No weights were renormalized to force column sums to 1 and no weights were invented. Within-pool links (which become node self-loops after pooling) and the Annex A external Import row are omitted from edges; each predator description states its emitted weight sum and mean Import and within-pool shares. Raw Table A1 has zero diagonal (cannibalism) cells. Trophic levels and inversions: unmerged nodes carry published Table 1 TLs verbatim; merged nodes carry the arithmetic mean of their constituent groups' published Table 1 TLs rounded to 2 decimals (chosen because published EwE TLs incorporate external Import and model balancing, whereas naive recursion on Import-omitted in-web weights drifts lower). 2 emitted edge(s) have predator TL < prey TL and are retained as source structure (exact pairs: Hoplias malabaricus TL 3.5 -> Pseudoplatystoma reticulatum TL 3.43 (weight 0.12); Tetragonopterus argenteus TL 2.94 -> Invertivorous catfishes TL 2.88 (weight 0.01)). Metrics and model caveats: metrics.biomass is Table 1 B in t km-2 (wet-weight units per Fig. 2), exact for 1:1 nodes and summed across pooled compartments for merged nodes. This is an Ecopath mass-balance model (EwE 6.0 with 5.2 preliminary balancing; annual budgets from 1988–2000 sampling), not raw stomach counts alone: fish diets were analysed from stomach contents (Resende & Pereira 1998; Resende et al. 1998, 2000a,b) but non-fish B values and some P/B, Q/B, EE and diet parameters were borrowed from literature and empirical regressions (e.g. caiman diet from Borteiro et al. 2009 in Uruguay, bird diet distribution and Q/B from Villanueva et al. 2006a in Africa, mammal parameters from otters per Waldemarin et al. 2007). Source label discrepancies flagged per node: Table 1 vs Annex A label differences for rows 12 (Pseudoplatystoma reticulatum vs P. fasciatum), 14 (Hypostomus spp. vs H. plecostomus), 23 (Acestrorhynchus pantaneiro vs Acestrorhynchus spp), 24 (Hemisorubim platyrhynchos vs H. platyrhynchus), 38 (Astyanax sp vs A. altiparanae; prose section 3.2 also says Astyanax altiparanae), and Répteis for caimans; Table 1 names are followed. Coordinates: map pin (-19.5, -57.0) is the approximate South Pantanal study-area coordinate recorded in the research sweep; the paper text locates Baía da Onça on the lower Aquidauana River (0.153 km2 area, max depth 3 m, joining river Dec–Jan and disconnected Apr–May) without printing decimal coordinates in text.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-19"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae of the open water of Baía da Onça. Functional group representing the source's single phytoplankton compartment (group 1, 'Fitoplâncton' in Annex A) because the source measured phytoplankton as one producer pool. Producers sit at trophic level 1 and are grazed chiefly by zooplankton and small planktivorous fish. Biomass metric: 3.82 t km-2 from Table 1 group 1 (ONC model; wet-weight units per source figures). Basal non-consumer compartment: no diet column exists in Annex A, so it has no outgoing prey edges.",
+      "metrics": {
+        "biomass": 3.82
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter in the lake water and sediments, replenished by flood pulses from the Aquidauana River and surrounding semi-deciduous riparian forest. Functional group representing the source's single detritus compartment (group 39, 'Detritos'), kept separate from living producers because the source models grazing and detritus pathways separately. The paper stresses detrital dependence in ONC; summing source consumption B x Q/B x DC over in-web predators gives about 1224.1 t km-2 yr-1, matching the paper's stated 1224.0 tww km-2 yr-1 flow from detritus. Biomass metric: 30 t km-2 from Table 1 group 39 (ONC model; wet-weight units per source figures). Basal non-consumer compartment: no diet column exists in Annex A, so it has no outgoing prey edges.",
+      "metrics": {
+        "biomass": 30.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 4.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting crustaceans and other planktonic animals. Functional group representing the source's single zooplankton compartment (group 5), measured together as one pool. Its source diet is 40% phytoplankton and 60% detritus, and it is a major forage item for planktivorous and omnivorous fishes. Biomass metric: 3.03 t km-2 from Table 1 group 5 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 5 diet fractions (no renormalization); emitted in-web weights sum to 1.0000, with 0.0000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 3.03
+      },
+      "layout": {
+        "x": 18.5,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "aquatic-insects",
+      "displayName": "Aquatic insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Aquatic insect larvae and nymphs living in the water. Functional group representing the source's single aquatic-insects compartment (group 6), kept separate from terrestrial insects because the source measured aquatic and terrestrial insect food sources as distinct compartments. Its source diet column lists 60% detritus in-web and 40% external Import. Biomass metric: 4.28 t km-2 from Table 1 group 6 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 6 diet fractions (no renormalization); emitted in-web weights sum to 0.6000, with 0.4000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 4.28
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "terrestrial-insects",
+      "displayName": "Terrestrial insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Terrestrial insects falling from riparian vegetation onto the lake surface, an important land-to-water subsidy in floodplain lakes. Functional group representing the source's single terrestrial-insects compartment (group 7), measured as one pool and separated from aquatic insects by origin. Its source diet column lists 20% detritus in-web and 80% external Import. Biomass metric: 2.42 t km-2 from Table 1 group 7 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 7 diet fractions (no renormalization); emitted in-web weights sum to 0.2000, with 0.8000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 2.42
+      },
+      "layout": {
+        "x": 39.5,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "loricariid-catfishes",
+      "displayName": "Loricariid catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Armored suckermouth catfishes of family Loricariidae: Sturisoma robustum (group 9), Hypostomus spp. (14), Loricaria spp. (18) and Loricariichthys spp. (32). Functional group pooling these four source compartments because all four have published trophic level 2.00 and feed overwhelmingly on detritus in Table A1 (91%, 98%, 88% and 91.9% detritus respectively). Three of the four source groups are themselves genus-level spp. pools of multiple species, and we pool them further by family and identical detritivore guild rather than splitting them. Biomass metric: 2.68 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 0.4, 1.33, 0.15, 0.8). Edge weights: emitted source diet weights sum to 0.9223; for this merged predator they average the Table A1 diet fractions of source predators 9, 14, 18, 32 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.0777 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 2.68
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "curimatid-detritivores",
+      "displayName": "Curimatid detritivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Detritivorous characiform fishes of family Curimatidae: Psectrogaster curviventris (group 15), Potamorhina squamoralevis (19), Steindachnerina spp. (34) and Curimatella dorsalis (35). Functional group pooling these four source groups because they all sit at published trophic level 2.00 and take 86.7–97.5% detritus in Table A1 (Steindachnerina also takes 9.2% phytoplankton). Steindachnerina spp. is a multi-species source group, so the pool never exceeds the source's own resolution. Biomass metric: 12.36 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 3.63, 1.08, 1.82, 5.83). Edge weights: emitted source diet weights sum to 0.9613; for this merged predator they average the Table A1 diet fractions of source predators 15, 19, 34, 35 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.0387 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 12.36
+      },
+      "layout": {
+        "x": 60.5,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "herbivorous-detritivorous-fishes",
+      "displayName": "Herbivorous & detritivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "Lower-level plant- and detritus-feeding fishes: Hemiodus orthonops (group 13) and Leporinus spp. (21). Functional group pooling two source compartments of nearly identical published trophic level (2.10 and 2.04) whose diets are plant/detrital-based rather than piscivorous; Table A1 gives Hemiodus 26% phytoplankton plus small invertebrate/detritus cells (with 70% external Import) and Leporinus spp. 86.7% detritus (9.6% Import). Group 21 already pools multiple Leporinus species in the source, whereas group 13 is a single species; they are pooled here as a trophic guild, and their source diets are averaged explicitly. Biomass metric: 0.45 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 0.28, 0.17). Edge weights: emitted source diet weights sum to 0.6020; for this merged predator they average the Table A1 diet fractions of source predators 13, 21 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.3980 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 0.45
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "schizodon-borellii",
+      "displayName": "Schizodon borellii",
+      "kind": "species",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Schizodon borellii, an anostomid fish kept one-to-one with source compartment 8 (Table 1 'Schizodon borellii', Annex A row 'S. borellii') because the source measured it as its own species. Notably, Table A1 prints only 10% aquatic insects in-web and 90% external Import for this compartment, even though the paper reports OI 0.324 and TL 2.17 — a source table peculiarity kept verbatim rather than 'repaired' by inventing links. Biomass metric: 0.66 t km-2 from Table 1 group 8 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 8 diet fractions (no renormalization); emitted in-web weights sum to 0.1000, with 0.9000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.66
+      },
+      "layout": {
+        "x": 81.5,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "hypophthalmus-edentatus",
+      "displayName": "Hypophthalmus edentatus",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Hypophthalmus edentatus (mapará), a planktivorous/detritivorous catfish kept one-to-one with source compartment 25. Section 2.2.1 names H. edentatus and Cynopotamus kincaidi as the only two fish species sampled in Baía da Onça among the three lakes' shared species comparison that were not found in MAC and MAB (source: 'Cynopotamus kincaidi and Hypophthalmus edentatus were only found in the Baia da Onca'). Its Table A1 diet is 70.9% detritus and 24.1% zooplankton (5% Import). Biomass metric: 0.73 t km-2 from Table 1 group 25 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 25 diet fractions (no renormalization); emitted in-web weights sum to 0.9500, with 0.0500 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.73
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "cichlid-omnivores",
+      "displayName": "Cichlid omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two cichlid fishes of family Cichlidae: Chaetobranchopsis australis (group 11) and Gymnogeophagus balzanii (30). Functional group pooling them because they have virtually identical published trophic levels (2.57 and 2.56) and omnivorous diets of zooplankton, detritus, insects and phytoplankton in Table A1 (group 11 eats 50% zooplankton and 35% detritus; group 30 eats 38.9% detritus, 25.7% terrestrial insects and 24.3% zooplankton). Biomass metric: 0.39 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 0.27, 0.12). Edge weights: emitted source diet weights sum to 0.9125; for this merged predator they average the Table A1 diet fractions of source predators 11, 30 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.0875 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 0.39
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 48.4
+      }
+    },
+    {
+      "id": "tetragonopterus-argenteus",
+      "displayName": "Tetragonopterus argenteus",
+      "kind": "species",
+      "trophicLevel": 2.94,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tetragonopterus argenteus ('T. argenteus' in Annex A), kept one-to-one as a single-species compartment in the source. Table A1 gives a strongly insectivorous diet: 79.5% aquatic insects, 8% zooplankton, 6.3% detritus and 3.2% terrestrial insects, with 3% external Import; published TL 2.94. Biomass metric: 0.11 t km-2 from Table 1 group 10 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 10 diet fractions (no renormalization); emitted in-web weights sum to 0.9700, with 0.0300 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.11
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 59.3
+      }
+    },
+    {
+      "id": "omnivorous-characins",
+      "displayName": "Omnivorous characins",
+      "kind": "functional-group",
+      "trophicLevel": 2.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small-to-medium omnivorous characiform fishes: Moenkhausia spp. (group 17), Triportheus spp. (36) and the Astyanax compartment (38). Functional group pooling them because all three eat broad mixed diets of zooplankton, terrestrial and aquatic insects, phytoplankton and detritus at intermediate published trophic levels (2.99, 2.72 and 2.59). Groups 17 and 36 are genus-level spp. pools and group 38 is genus-level/unresolved in Table 1 ('Astyanax sp'), while Annex A labels row 38 'A. altiparanae' (matching prose section 3.2 which names Astyanax altiparanae); we pool rather than invent species resolution and flag both source labels. Section 3.2 notes these taxa have omnivory index OI > 0.25. Biomass metric: 6.27 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 5.36, 0.79, 0.12). Edge weights: emitted source diet weights sum to 0.7297; for this merged predator they average the Table A1 diet fractions of source predators 17, 36, 38 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.2700 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 6.27
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 54.4
+      }
+    },
+    {
+      "id": "invertivorous-catfishes",
+      "displayName": "Invertivorous catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.88,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mid-sized invertivorous and omnivorous catfishes: Auchenipterus nuchalis (group 20), Pimelodus spp. (31) and Pimelodella spp. (37). Functional group pooling them by shared feeding guild because aquatic and terrestrial insects are their main animal prey in Table A1 (insects total about 95% for A. nuchalis, 51.9% for Pimelodus spp. and 64.7% for Pimelodella spp., supplemented by detritus and zooplankton) and their published TLs are close (2.98, 2.74 and 2.93). Groups 31 and 37 are multi-species spp. pools in the source. Biomass metric: 2.49 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 0.29, 1.78, 0.42). Edge weights: emitted source diet weights sum to 0.9003; for this merged predator they average the Table A1 diet fractions of source predators 20, 31, 37 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.0997 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0000 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 2.49
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "trachydoras-paraguayensis",
+      "displayName": "Trachydoras paraguayensis",
+      "kind": "species",
+      "trophicLevel": 2.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Trachydoras paraguayensis ('T. paraguayensis' in Annex A), a small doradid catfish kept one-to-one with source compartment 27. Table A1 gives a mixed planktivore-detritivore diet of 53.2% zooplankton, 27.1% detritus, 4.9% aquatic insects, 5.4% terrestrial insects and 6.5% phytoplankton (2.9% Import); published TL 2.65. Biomass metric: 0.1 t km-2 from Table 1 group 27 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 27 diet fractions (no renormalization); emitted in-web weights sum to 0.9710, with 0.0290 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "roeboides-spp",
+      "displayName": "Roeboides spp.",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Roeboides spp., a characin group kept at the source's own genus-level resolution (group 33, 'Roeboides spp.'). Functional group representing one source compartment that the authors already pooled at genus level; Table A1 records a mixed diet of aquatic insects (30%), Moenkhausia spp. (27%), Curimatella dorsalis (10%), zooplankton (8%), detritus (10%) and other items with 15% Import, giving published TL 3.20 and OI 0.424 (section 3.2 lists Roeboides spp. among high-OI intermediate-TL taxa). Biomass metric: 1.06 t km-2 from Table 1 group 33 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 33 diet fractions (no renormalization); emitted in-web weights sum to 0.8500, with 0.1500 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 1.06
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 66.7
+      }
+    },
+    {
+      "id": "medium-piscivores",
+      "displayName": "Medium piscivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Medium-sized fish-eating fishes of four source compartments: Plagioscion ternetzi (group 22, TL 3.31), Acestrorhynchus pantaneiro (23, TL 3.41), Hemisorubim platyrhynchos (24, TL 3.34) and Cynopotamus kincaidi (26, TL 3.14). Functional group pooling across taxonomic families (Sciaenidae, Characidae and Pimelodidae) by shared piscivorous guild and close trophic levels (3.14–3.41): Table A1 diets consist almost entirely of small fish prey compartments. Group 26 (C. kincaidi) is one of the two species section 2.2.1 reports only in ONC among the three lakes. Annex A label variants ('Acestrorhynchus spp' for 23, 'H. platyrhynchus' for 24) differ from Table 1 names, which we follow; pooling means individual species cascades inside this guild are shown jointly. Biomass metric: 0.84 t km-2, summed across the pooled Table 1 compartments (units t km-2 wet weight; constituent B values 0.32, 0.15, 0.11, 0.26). Edge weights: emitted source diet weights sum to 0.8678; for this merged predator they average the Table A1 diet fractions of source predators 22, 23, 24, 26 on each pooled prey pool (unweighted mean of source predator fractions, rounded to 5 decimals). Excluded external Import averages 0.1222 of source diet and omitted within-pool feeding (self-loops after pooling) averages 0.0100 of source diet (each source predator's in-web diet plus Import sums to about 1.000).",
+      "metrics": {
+        "biomass": 0.84
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 69.5
+      }
+    },
+    {
+      "id": "pseudoplatystoma-reticulatum",
+      "displayName": "Pseudoplatystoma reticulatum",
+      "kind": "species",
+      "trophicLevel": 3.43,
+      "functionalRole": "top-consumer",
+      "description": "Pseudoplatystoma reticulatum (cachara/surubim), a large piscivorous pimelodid catfish kept one-to-one with Table 1 compartment 12. The introduction credits P. corruscans and P. reticulatum together with 50% of professional and sport fish catch, and Table 5 ranks P. reticulatum third in ONC keystone-species index (KSi 0.105). Source label discrepancy: Annex A labels row 12 'P. fasciatum' whereas Table 1 prints 'Pseudoplatystoma reticulatum'; we use Table 1's name and disclose the mismatch. Published TL 3.43. Biomass metric: 0.74 t km-2 from Table 1 group 12 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 12 diet fractions (no renormalization); emitted in-web weights sum to 0.9200, with 0.0800 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.74
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 73.2
+      }
+    },
+    {
+      "id": "pseudoplatystoma-corruscans",
+      "displayName": "Pseudoplatystoma corruscans",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Pseudoplatystoma corruscans (pintado), a large piscivorous pimelodid catfish kept one-to-one with source compartment 16. Section 3.2 gives it TL 3.50, tied with Hoplias malabaricus as the highest fish trophic level in ONC, and the introduction names it with P. reticulatum as 50% of the catch. Its Table A1 diet consists of small and medium fish compartments (19% Import omitted). Biomass metric: 0.1 t km-2 from Table 1 group 16 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 16 diet fractions (no renormalization); emitted in-web weights sum to 0.8100, with 0.1900 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "hoplias-malabaricus",
+      "displayName": "Hoplias malabaricus",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Hoplias malabaricus (trahira), an ambush piscivore kept one-to-one with source compartment 28. Section 3.2 lists its published TL of 3.50 as tied highest among ONC fishes, and Table 5 ranks H. malabaricus second among keystone species in ONC (KSi 0.108, behind only Birds). Table A1 shows a diverse fish diet (small detritivores, characins and other fish groups; 18% Import omitted). Biomass metric: 1.23 t km-2 from Table 1 group 28 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 28 diet fractions (no renormalization); emitted in-web weights sum to 0.8190, with 0.1800 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 1.23
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "piranhas-serrasalmus",
+      "displayName": "Piranhas (Serrasalmus spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "Piranhas of genus Serrasalmus ('Serrasalmus spp.'). Functional group pooling the source's genus-level compartment 29 because the study measured piranhas together without species resolution. Published TL 3.30; Table A1 records a carnivorous diet of fish compartments (including Psectrogaster curviventris, Moenkhausia spp., Steindachnerina spp. and Curimatella dorsalis, with small insect shares and 25.5% external Import omitted). The discussion lists Serrasalmus spp. among top predators with high keystone-species indices, and Table 5 ranks it first in the sister MAB lake model. Biomass metric: 0.58 t km-2 from Table 1 group 29 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 29 diet fractions (no renormalization); emitted in-web weights sum to 0.7440, with 0.2550 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.58
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 69.5
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Waterbirds (birds compartment)",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "Fish-eating waterbirds of the source's bird compartment (group 4, 'Birds' in Table 1, 'Aves' in Annex A). Functional group representing one multi-species source pool: the methods name Ardea alba, Egretta thula, Phalacrocorax brasilianus and Sterna superciliaris among the birds included, with B from Figueira et al. (2006) and P/B, Q/B and diet distribution (generally among small fish) from Villanueva et al. (2006a). Table 5 ranks Birds as the #1 keystone species in ONC (KSi 0.194). Published TL 3.62; Table A1 also prints a small 3% detritus cell which is retained verbatim. Biomass metric: 0.1 t km-2 from Table 1 group 4 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 4 diet fractions (no renormalization); emitted in-web weights sum to 1.0000, with 0.0000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "caimans",
+      "displayName": "Yacaré caiman",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "Yacaré caiman, represented by the source's caiman compartment (group 3, 'Caymans' in Table 1 and 'Répteis' in Annex A). Functional group rather than a pure species node because the compartment label is broader ('Caymans'/'Reptiles'), while parameters target Caiman crocodilus yacare (Caiman yacare): methods give B and P/B from Campos et al. (2006), diet composition from Borteiro et al. (2009) (the text notes caimans studied in Uruguay) and Q/B from African crocodiles per Villanueva et al. (2006a). Highest published TL in ONC (4.16) and EE = 0 (no predators in the model); Table A1 diet is fish compartments with no Import. Biomass metric: 0.1 t km-2 from Table 1 group 3 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 3 diet fractions (no renormalization); emitted in-web weights sum to 1.0000, with 0.0000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "mammals",
+      "displayName": "Otters (mammals compartment)",
+      "kind": "functional-group",
+      "trophicLevel": 4.08,
+      "functionalRole": "top-consumer",
+      "description": "Top mammal predators in the source's mammal compartment (group 2, 'Mammals'/'Mamíferos'). Functional group because the label is Mammals, but parameterized as otters: methods state P/B, Q/B and diet composition were taken from Waldemarin et al. (2007), who studied giant otter Pteronura brasiliensis and neotropical otter Lontra longicaudis in the Pantanal, with B estimated from Desbiez et al. (2010). Published TL 4.08 (second highest after caimans), EE = 0, and Table 5 ranks Mammals fourth in ONC keystone-species index (KSi 0.094); the discussion reports mammals and P. reticulatum were key groups lost first (at F = 10 multiplier) in simulated fishing. Biomass metric: 0.41 t km-2 from Table 1 group 2 (ONC model; wet-weight units per source figures). Edge weights are verbatim Table A1 column 2 diet fractions (no renormalization); emitted in-web weights sum to 1.0000, with 0.0000 on the excluded external Import row.",
+      "metrics": {
+        "biomass": 0.41
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 91.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "aquatic-insects",
+      "predator": "cichlid-omnivores",
+      "weight": 0.016
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "herbivorous-detritivorous-fishes",
+      "weight": 0.0225
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.55033
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "medium-piscivores",
+      "weight": 0.055
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "omnivorous-characins",
+      "weight": 0.11833
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.013
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "roeboides-spp",
+      "weight": 0.3
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "schizodon-borellii",
+      "weight": 0.1
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "tetragonopterus-argenteus",
+      "weight": 0.795
+    },
+    {
+      "prey": "aquatic-insects",
+      "predator": "trachydoras-paraguayensis",
+      "weight": 0.049
+    },
+    {
+      "prey": "cichlid-omnivores",
+      "predator": "birds",
+      "weight": 0.05
+    },
+    {
+      "prey": "cichlid-omnivores",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.01667
+    },
+    {
+      "prey": "cichlid-omnivores",
+      "predator": "medium-piscivores",
+      "weight": 0.0125
+    },
+    {
+      "prey": "cichlid-omnivores",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.001
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "caimans",
+      "weight": 0.08
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.358
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "mammals",
+      "weight": 0.1
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "medium-piscivores",
+      "weight": 0.337
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.448
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.39
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.31
+    },
+    {
+      "prey": "curimatid-detritivores",
+      "predator": "roeboides-spp",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "aquatic-insects",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "birds",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "cichlid-omnivores",
+      "weight": 0.3695
+    },
+    {
+      "prey": "detritus",
+      "predator": "curimatid-detritivores",
+      "weight": 0.93825
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-detritivorous-fishes",
+      "weight": 0.4385
+    },
+    {
+      "prey": "detritus",
+      "predator": "hypophthalmus-edentatus",
+      "weight": 0.709
+    },
+    {
+      "prey": "detritus",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.10533
+    },
+    {
+      "prey": "detritus",
+      "predator": "loricariid-catfishes",
+      "weight": 0.92225
+    },
+    {
+      "prey": "detritus",
+      "predator": "medium-piscivores",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-characins",
+      "weight": 0.11967
+    },
+    {
+      "prey": "detritus",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "roeboides-spp",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "terrestrial-insects",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "tetragonopterus-argenteus",
+      "weight": 0.063
+    },
+    {
+      "prey": "detritus",
+      "predator": "trachydoras-paraguayensis",
+      "weight": 0.271
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "herbivorous-detritivorous-fishes",
+      "predator": "birds",
+      "weight": 0.03
+    },
+    {
+      "prey": "herbivorous-detritivorous-fishes",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.03
+    },
+    {
+      "prey": "hoplias-malabaricus",
+      "predator": "caimans",
+      "weight": 0.3
+    },
+    {
+      "prey": "hoplias-malabaricus",
+      "predator": "mammals",
+      "weight": 0.2
+    },
+    {
+      "prey": "hoplias-malabaricus",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.1
+    },
+    {
+      "prey": "hoplias-malabaricus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.12
+    },
+    {
+      "prey": "hypophthalmus-edentatus",
+      "predator": "mammals",
+      "weight": 0.16
+    },
+    {
+      "prey": "hypophthalmus-edentatus",
+      "predator": "medium-piscivores",
+      "weight": 0.0075
+    },
+    {
+      "prey": "hypophthalmus-edentatus",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.03
+    },
+    {
+      "prey": "hypophthalmus-edentatus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.01
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "birds",
+      "weight": 0.17
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "caimans",
+      "weight": 0.09
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.04
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "medium-piscivores",
+      "weight": 0.0825
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.02
+    },
+    {
+      "prey": "invertivorous-catfishes",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.03
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "birds",
+      "weight": 0.09
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "caimans",
+      "weight": 0.05
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "medium-piscivores",
+      "weight": 0.1325
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.02
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.03
+    },
+    {
+      "prey": "loricariid-catfishes",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.24
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "birds",
+      "weight": 0.09
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "caimans",
+      "weight": 0.03
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.001
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "mammals",
+      "weight": 0.079
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.03
+    },
+    {
+      "prey": "medium-piscivores",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.06
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "birds",
+      "weight": 0.26
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "caimans",
+      "weight": 0.09
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.209
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.013
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "medium-piscivores",
+      "weight": 0.16375
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.156
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.1
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.05
+    },
+    {
+      "prey": "omnivorous-characins",
+      "predator": "roeboides-spp",
+      "weight": 0.27
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cichlid-omnivores",
+      "weight": 0.027
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "curimatid-detritivores",
+      "weight": 0.023
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "herbivorous-detritivorous-fishes",
+      "weight": 0.131
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-characins",
+      "weight": 0.04733
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "trachydoras-paraguayensis",
+      "weight": 0.065
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "piranhas-serrasalmus",
+      "predator": "caimans",
+      "weight": 0.04
+    },
+    {
+      "prey": "piranhas-serrasalmus",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.048
+    },
+    {
+      "prey": "piranhas-serrasalmus",
+      "predator": "mammals",
+      "weight": 0.06
+    },
+    {
+      "prey": "piranhas-serrasalmus",
+      "predator": "medium-piscivores",
+      "weight": 0.01175
+    },
+    {
+      "prey": "piranhas-serrasalmus",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.04
+    },
+    {
+      "prey": "pseudoplatystoma-corruscans",
+      "predator": "caimans",
+      "weight": 0.02
+    },
+    {
+      "prey": "pseudoplatystoma-corruscans",
+      "predator": "mammals",
+      "weight": 0.01
+    },
+    {
+      "prey": "pseudoplatystoma-reticulatum",
+      "predator": "caimans",
+      "weight": 0.25
+    },
+    {
+      "prey": "pseudoplatystoma-reticulatum",
+      "predator": "mammals",
+      "weight": 0.3
+    },
+    {
+      "prey": "roeboides-spp",
+      "predator": "birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "roeboides-spp",
+      "predator": "caimans",
+      "weight": 0.05
+    },
+    {
+      "prey": "roeboides-spp",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.101
+    },
+    {
+      "prey": "roeboides-spp",
+      "predator": "mammals",
+      "weight": 0.09
+    },
+    {
+      "prey": "roeboides-spp",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.052
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.002
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "mammals",
+      "weight": 0.001
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "medium-piscivores",
+      "weight": 0.01
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "pseudoplatystoma-corruscans",
+      "weight": 0.09
+    },
+    {
+      "prey": "schizodon-borellii",
+      "predator": "pseudoplatystoma-reticulatum",
+      "weight": 0.06
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "cichlid-omnivores",
+      "weight": 0.1285
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "herbivorous-detritivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "hoplias-malabaricus",
+      "weight": 0.03
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.155
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "medium-piscivores",
+      "weight": 0.01775
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "omnivorous-characins",
+      "weight": 0.21133
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "piranhas-serrasalmus",
+      "weight": 0.034
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "tetragonopterus-argenteus",
+      "weight": 0.032
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "trachydoras-paraguayensis",
+      "weight": 0.054
+    },
+    {
+      "prey": "tetragonopterus-argenteus",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "tetragonopterus-argenteus",
+      "predator": "medium-piscivores",
+      "weight": 0.0125
+    },
+    {
+      "prey": "trachydoras-paraguayensis",
+      "predator": "birds",
+      "weight": 0.03
+    },
+    {
+      "prey": "trachydoras-paraguayensis",
+      "predator": "medium-piscivores",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cichlid-omnivores",
+      "weight": 0.3715
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hypophthalmus-edentatus",
+      "weight": 0.241
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "invertivorous-catfishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivorous-characins",
+      "weight": 0.233
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "roeboides-spp",
+      "weight": 0.08
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "tetragonopterus-argenteus",
+      "weight": 0.08
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "trachydoras-paraguayensis",
+      "weight": 0.532
+    }
+  ]
+}

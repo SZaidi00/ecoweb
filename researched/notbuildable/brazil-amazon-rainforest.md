@@ -61,7 +61,7 @@
 
 ## Rejected and excluded leads
 
-- **`balbina-forest-islands`:** already independently rejected in `verified/south-america.md` because links are probabilistic/model-inferred. Not duplicated here.
+- **`balbina-forest-islands`:** already independently rejected in `implemented/verified/south-america.md` because links are probabilistic/model-inferred. Not duplicated here.
 - **`amazon-vertebrate-metaweb`:** already appendix in `researched/tropical-terrestrial.md` (preprint; SCFN-model-predicted links). Not duplicated here.
 - **Yasuní soil food web:** Cárdenas, R.E., Donoso, D.A., Argoti, A. & Dangles, O. (2017), *Ecosphere* 8:e01692, DOI [10.1002/ecs2.1692](https://doi.org/10.1002/ecs2.1692). Ecuador, outside this Brazil sweep. It reports 541 morphospecies and 12 functional groups, but functional feeding assignments and exclusion treatments are not a resolved pairwise matrix.
 - **Amazon bromeliad invertebrate communities:** O'Reilly-Berkeley et al. (2025), DOI [10.1111/een.70030](https://doi.org/10.1111/een.70030), Dryad [10.5061/dryad.41ns1rnt9](https://datadryad.org/dataset/doi:10.5061/dryad.41ns1rnt9). Ecuador, outside scope; community measurements rather than a link matrix.
