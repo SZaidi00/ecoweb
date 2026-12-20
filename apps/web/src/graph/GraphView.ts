@@ -54,8 +54,16 @@ const ARROW_OFFSET = NODE_RADIUS + 6
 const PARTICLE_TRAVERSAL_MS = 8000
 /** Alpha for nodes/edges outside the focus-mode visible set. */
 const DIM_ALPHA = 0.1
+/** Unfocused minor links when "show all links" is off: present but quiet. */
+const QUIET_EDGE_ALPHA = 0.22
+/** Unfocused links on webs with no diet shares to rank: all equally visible. */
+const UNRANKED_EDGE_ALPHA = 0.4
+/** A prey supplying at least this share of a consumer's diet is a main link. */
+const MAIN_LINK_SHARE = 0.3
 /** How far dimmed node bodies shift toward warm grey (mockup: saturate(.2)). */
 const DIM_DESATURATION = 0.8
+/** Narrowest label wrap width; tighter bands stagger labels above/below. */
+const LABEL_MIN_WRAP = 90
 const CHIP_RADIUS = 8.5
 const CHIP_OFFSET_X = 16
 const CHIP_OFFSET_Y = -13
@@ -131,6 +139,8 @@ interface EdgeView {
   graphics: Graphics
   particle: Graphics
   emphasis: EdgeEmphasis
+  /** One of the predator's main food sources: stays at full strength when quiet. */
+  main: boolean
   /** Touches a collapsed/removed node: faded to CASCADE_EDGE_ALPHA. */
   cascadeFaded: boolean
   /** Traversal parameter 0–1; advances each frame. */
@@ -167,6 +177,12 @@ export class GraphView {
   private chipLayer: Container | null = null
   /** Focused id on last repaint; focus visuals only re-render when it changes. */
   private focusKey = ''
+  /** Hover preview key (no focus): lights the hovered node's links only. */
+  private hoverKey = ''
+  /** Off by default: unfocused links stay quiet until hover/focus. */
+  private showAllLinks = false
+  /** Whether any edge has a diet share (else quiet mode can't rank links). */
+  private rankedLinks = false
   private cameraAnim: {
     elapsed: number
     duration: number
@@ -271,6 +287,7 @@ export class GraphView {
         graphics: new Graphics(),
         particle: new Graphics(),
         emphasis: 'normal',
+        main: false,
         cascadeFaded: false,
         t: hash01(`${edge.prey}->${edge.predator}`),
         // Qualitative edges carry unquantified flow — drift them a touch slower.
@@ -283,14 +300,17 @@ export class GraphView {
       edgeLayer.addChild(view.graphics)
       this.particleLayer.addChild(view.particle)
     }
+    this.markMainLinks()
+    for (const view of this.edgeViews) this.paintEdge(view)
     world.addChild(edgeLayer)
     world.addChild(this.particleLayer)
 
     const nodeLayer = new Container()
     this.labelLayer = new Container()
-    const wrapWidths = this.bandWrapWidths()
+    const labelLayouts = this.bandLabelLayouts()
     for (const layout of this.model.layout.nodes) {
-      const view = this.buildNode(layout, wrapWidths.get(layout.band) ?? 140)
+      const { wrapWidth, below } = labelLayouts.get(layout.id) ?? { wrapWidth: 140, below: false }
+      const view = this.buildNode(layout, wrapWidth, below)
       this.nodeViews.push(view)
       this.nodeViewById.set(layout.id, view)
       nodeLayer.addChild(view.container)
@@ -358,13 +378,40 @@ export class GraphView {
     const color = hex(lit ? colors.focus : colors.edge)
     const alpha = lit ? 0.95 : emphasis === 'muted' ? 0.3 : edge.qualitative ? 0.55 : 0.5
     this.paintEdgeGeometry(view, alpha, lit ? color : undefined)
-    g.alpha = emphasis === 'dim' ? DIM_ALPHA : 1
+    const quiet = emphasis === 'normal' && !this.showAllLinks && !view.main
+    const quietAlpha = this.rankedLinks ? QUIET_EDGE_ALPHA : UNRANKED_EDGE_ALPHA
+    g.alpha = emphasis === 'dim' ? DIM_ALPHA : quiet ? quietAlpha : 1
 
     view.particle
       .clear()
       .circle(0, 0, 2.2)
       .fill({ color: hex(lit ? colors.focus : colors.inkSoft), alpha: lit ? 0.85 : 0.4 })
     view.particle.alpha = emphasis === 'dim' ? DIM_ALPHA : emphasis === 'muted' ? 0.4 : 1
+    if (quiet) view.particle.visible = false
+  }
+
+  /**
+   * Main links: each consumer's largest diet share, plus any prey supplying at
+   * least MAIN_LINK_SHARE. Qualitative edges carry no share, so none are main.
+   */
+  private markMainLinks(): void {
+    const top = new Map<string, number>()
+    for (const { edge } of this.edgeViews) {
+      if (edge.weight === null) continue
+      top.set(edge.predator, Math.max(top.get(edge.predator) ?? 0, edge.weight))
+    }
+    this.rankedLinks = top.size > 0
+    for (const view of this.edgeViews) {
+      const w = view.edge.weight
+      view.main = w !== null && (w >= MAIN_LINK_SHARE || w === top.get(view.edge.predator))
+    }
+  }
+
+  /** Toggle between quiet links (default) and every link drawn at full strength. */
+  setShowAllLinks(show: boolean): void {
+    if (show === this.showAllLinks) return
+    this.showAllLinks = show
+    for (const view of this.edgeViews) this.paintEdge(view)
   }
 
   /** Stroke the curve + arrowhead at a single alpha; color defaults to edge. */
@@ -422,23 +469,30 @@ export class GraphView {
     }
   }
 
-  /** Per-band label wrap width derived from the tightest horizontal gap. */
-  private bandWrapWidths(): Map<number, number> {
-    const byBand = new Map<number, number[]>()
+  /**
+   * Per-node label wrap width and side. Width comes from the band's tightest
+   * horizontal gap; in a band too crowded for that, labels alternate above
+   * and below their nodes so each gets twice the room.
+   */
+  private bandLabelLayouts(): Map<string, { wrapWidth: number; below: boolean }> {
+    const byBand = new Map<number, LayoutNode[]>()
     for (const node of this.model.layout.nodes) {
-      byBand.set(node.band, [...(byBand.get(node.band) ?? []), node.x])
+      byBand.set(node.band, [...(byBand.get(node.band) ?? []), node])
     }
-    const widths = new Map<number, number>()
-    for (const [band, xs] of byBand) {
-      xs.sort((a, b) => a - b)
+    const result = new Map<string, { wrapWidth: number; below: boolean }>()
+    for (const nodes of byBand.values()) {
+      nodes.sort((a, b) => a.x - b.x)
       let minGap = 160
-      for (let i = 1; i < xs.length; i++) minGap = Math.min(minGap, xs[i] - xs[i - 1])
-      widths.set(band, Math.max(90, Math.min(150, minGap - 8)))
+      for (let i = 1; i < nodes.length; i++) minGap = Math.min(minGap, nodes[i].x - nodes[i - 1].x)
+      const stagger = minGap - 8 < LABEL_MIN_WRAP
+      const room = stagger ? 2 * minGap : minGap
+      const wrapWidth = Math.max(LABEL_MIN_WRAP, Math.min(150, room - 8))
+      nodes.forEach((node, i) => result.set(node.id, { wrapWidth, below: stagger && i % 2 === 1 }))
     }
-    return widths
+    return result
   }
 
-  private buildNode(layout: LayoutNode, labelWrapWidth: number): NodeView {
+  private buildNode(layout: LayoutNode, labelWrapWidth: number, labelBelow: boolean): NodeView {
     const container = new Container()
     container.position.set(layout.x, layout.y)
     container.eventMode = 'static'
@@ -471,8 +525,13 @@ export class GraphView {
         stroke: { color: hex(colors.paper), width: 3.5, join: 'round' },
       }),
     })
-    label.anchor.set(0.5, 1)
-    label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
+    if (labelBelow) {
+      label.anchor.set(0.5, 0)
+      label.position.set(layout.x, layout.y + NODE_RADIUS + 6)
+    } else {
+      label.anchor.set(0.5, 1)
+      label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
+    }
 
     container.addChild(halo, body, selectedRing, focusRing)
 
@@ -843,6 +902,24 @@ export class GraphView {
       const visible = this.model.getVisibleIds()
       this.applyFocusVisuals(focusedId, visible)
       this.animateCameraForFocus(focusedId, visible)
+      this.hoverKey = ''
+    }
+
+    // Hover preview (only when nothing is focused): light the hovered
+    // node's links so the web can be skimmed without committing to focus.
+    const nextHover = focusedId === null && hoveredId !== null ? hoveredId : ''
+    if (focusedId === null && nextHover !== this.hoverKey) {
+      this.hoverKey = nextHover
+      for (const view of this.edgeViews) {
+        if (view.cascadeFaded) continue
+        const touches =
+          nextHover !== '' && (view.edge.prey === nextHover || view.edge.predator === nextHover)
+        const emphasis: EdgeEmphasis = touches ? 'lit' : 'normal'
+        if (emphasis !== view.emphasis) {
+          view.emphasis = emphasis
+          this.paintEdge(view)
+        }
+      }
     }
   }
 

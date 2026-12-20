@@ -234,4 +234,35 @@ describe('buildDependencyChains', () => {
       expect(last.type).toBe('node')
     }
   })
+
+  it('samples every direct prey, renders no duplicate rows and ends at producers on dense webs', () => {
+    // Dense cyclic web as above; the focused node also eats one short-chain
+    // herbivore that must not be crowded out by the omnivore subtrees.
+    const nodes = [node('base1', 1), node('base2', 1), node('herb', 2)]
+    const edges = [{ prey: 'base1', predator: 'herb', qualitative: true }]
+    for (let i = 0; i < 10; i++) nodes.push(node(`omni${i}`, 2 + (i % 4)))
+    nodes.push(node('top', 5))
+    const omnis = nodes.filter((n) => n.id.startsWith('omni')).map((n) => n.id)
+    for (const consumer of [...omnis, 'top']) {
+      edges.push({ prey: 'base1', predator: consumer, qualitative: true })
+      edges.push({ prey: 'base2', predator: consumer, qualitative: true })
+      for (const prey of omnis) {
+        if (prey !== consumer) edges.push({ prey, predator: consumer, qualitative: true })
+      }
+    }
+    edges.push({ prey: 'herb', predator: 'top', qualitative: true })
+    const web = { ...fixture(), nodes, edges }
+    const chain = buildDependencyChains(web, 'top')
+    expect(chain.pathsCapped).toBe(true)
+    const rows = chain.paths.map((p) =>
+      p.segments.map((s) => (s.type === 'node' ? s.id : `~${s.ids.length}`)).join('>'),
+    )
+    expect(new Set(rows).size).toBe(rows.length)
+    expect(rows).toContain('top>herb>base1')
+    const producers = new Set(['base1', 'base2'])
+    for (const path of chain.paths) {
+      const last = path.segments[path.segments.length - 1]
+      expect(last.type === 'node' && producers.has(last.id)).toBe(true)
+    }
+  })
 })

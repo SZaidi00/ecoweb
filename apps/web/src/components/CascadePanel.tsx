@@ -1,7 +1,8 @@
-import type { CascadeResult, GraphModel } from '@foodweb/cascade'
+import { useState } from 'react'
+import type { CascadeNodeState, CascadeResult, GraphModel } from '@foodweb/cascade'
 
 import { CascadeStateIcon } from '@/components/CascadeStateIcon'
-import { colors } from '@/theme/tokens'
+import { cascadeStates, colors } from '@/theme/tokens'
 
 const panelBox =
   'mb-3 rounded-xl border border-hairline bg-paper px-4 py-3.5 text-[13px] leading-relaxed text-inkSoft'
@@ -51,6 +52,64 @@ function FlaskIcon() {
   )
 }
 
+/** Summary-card order: most severe first, release last. */
+const STATE_ORDER: CascadeNodeState[] = ['collapsed', 'severe', 'stressed', 'released']
+/** Names shown per state before the list folds behind "+N more". */
+const NAMES_SHOWN = 4
+
+/** A comma-separated name list that folds after NAMES_SHOWN entries. */
+function NameList({ names }: { names: string[] }) {
+  const [expanded, setExpanded] = useState(false)
+  const hidden = names.length - NAMES_SHOWN
+  if (hidden <= 0 || expanded) return <>{names.join(', ')}</>
+  return (
+    <>
+      {names.slice(0, NAMES_SHOWN).join(', ')}{' '}
+      <button
+        type="button"
+        onClick={() => setExpanded(true)}
+        className="font-semibold text-canopy underline decoration-dotted underline-offset-2"
+      >
+        +{hidden} more
+      </button>
+    </>
+  )
+}
+
+interface CascadeTotals {
+  byState: Record<CascadeNodeState, string[]>
+  /** Largest cumulative diet share lost by any consumer (0–1). */
+  maxLoss: number
+  maxLossId: string | null
+}
+
+/** Group final states into per-state name lists for the summary card. */
+function totals(result: CascadeResult): CascadeTotals {
+  const byState: Record<CascadeNodeState, string[]> = {
+    collapsed: [],
+    severe: [],
+    stressed: [],
+    released: [],
+  }
+  for (const [id, state] of Object.entries(result.finalStates)) {
+    // Each species is listed once, under its worst state: a consumer that lost
+    // food and also lost a predator counts as losing food.
+    if (state.loss) byState[state.loss].push(id)
+    else if (state.released) byState.released.push(id)
+  }
+  let maxLoss = 0
+  let maxLossId: string | null = null
+  for (const wave of result.waves) {
+    for (const effect of wave.effects) {
+      if (effect.dietLostPct !== null && effect.dietLostPct > maxLoss) {
+        maxLoss = effect.dietLostPct
+        maxLossId = effect.nodeId
+      }
+    }
+  }
+  return { byState, maxLoss, maxLossId }
+}
+
 /**
  * Sidebar during a cascade: streams the model's pre-generated plain-language
  * summary lines in sync with the wave animation, then the limitations note.
@@ -67,6 +126,10 @@ export function CascadePanel({
   const removedName = model.getNode(result.removedId)?.node.displayName ?? result.removedId
   const visibleLines = result.summary.filter((line) => line.wave >= 1 && line.wave <= visibleWave)
   const limitations = result.summary.find((line) => line.wave === -1)
+  const nameOf = (id: string) => model.getNode(id)?.node.displayName ?? id
+  const { byState, maxLoss, maxLossId } = totals(result)
+  const unquantified = model.web.edges.every((edge) => 'qualitative' in edge)
+  const stateMeta = Object.fromEntries(cascadeStates.map((state) => [state.id, state]))
 
   return (
     <div>
@@ -75,12 +138,74 @@ export function CascadePanel({
         {removedName} removed · structural simulation
       </p>
 
-      <div className={panelBox} aria-live="polite">
-        <h3 className={panelHeading}>Observed effects</h3>
+      {complete && (
+        <div className={panelBox} aria-live="polite">
+          <h3 className={panelHeading}>What happened</h3>
+          <div className="mb-3 grid grid-cols-4 gap-1.5">
+            {STATE_ORDER.map((state) => (
+              <div
+                key={state}
+                className="rounded-lg bg-panel px-1.5 py-2 text-center"
+                style={{ opacity: byState[state].length === 0 ? 0.55 : 1 }}
+              >
+                <div
+                  className="flex items-center justify-center gap-1 text-[20px] font-semibold leading-none"
+                  style={{ color: colors.cascade[state] }}
+                >
+                  <CascadeStateIcon state={state} className="h-[14px] w-[14px]" />
+                  {byState[state].length}
+                </div>
+                <div className="mt-1 text-[10.5px] text-muted">{stateMeta[state]?.label}</div>
+              </div>
+            ))}
+          </div>
+
+          {byState.collapsed.length === 0 && (
+            <p className="mb-2 text-[12.5px]">
+              <strong className="font-semibold text-ink">No species collapsed.</strong>{' '}
+              {maxLossId
+                ? `The hardest hit, ${nameOf(maxLossId)}, lost ${Math.round(maxLoss * 100)}% of its food — collapse takes more than 70%.`
+                : `Nothing here depended on ${removedName} for food.`}
+              {unquantified &&
+                ' This study records who eats whom but not how much, so each food source counts as an equal share; consumers with many food sources rarely lose most of their diet to one removal.'}
+            </p>
+          )}
+
+          <ul className="space-y-1.5">
+            {STATE_ORDER.filter((state) => byState[state].length > 0).map((state) => (
+              <li key={state} className="text-[12.5px]">
+                <span className="font-semibold" style={{ color: colors.cascade[state] }}>
+                  {stateMeta[state]?.label}
+                </span>
+                <span className="text-muted"> — {stateMeta[state]?.description}: </span>
+                <NameList names={byState[state].map(nameOf)} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <div className="mb-3">
+        <button type="button" onClick={onRestore} className={btnGhost}>
+          <RestoreIcon />
+          Restore ecosystem
+        </button>
+        {complete && (
+          <button type="button" onClick={onRemoveAnother} className={btnGhost}>
+            <FlaskIcon />
+            Remove another species
+          </button>
+        )}
+      </div>
+
+      <details className={panelBox} open={!complete}>
+        <summary className="cursor-pointer text-[10.5px] font-bold uppercase tracking-[0.9px] text-canopy">
+          Wave by wave
+        </summary>
         {visibleLines.length === 0 ? (
-          <p className="text-[12.5px] text-muted">Watching the first wave…</p>
+          <p className="mt-2 text-[12.5px] text-muted">Watching the first wave…</p>
         ) : (
-          <ul>
+          <ul className="mt-2">
             {visibleLines.map((line, i) => (
               <li key={i} className="flex items-baseline gap-2.5 py-[3px] text-[12.5px]">
                 {line.state && (
@@ -96,7 +221,7 @@ export function CascadePanel({
             ))}
           </ul>
         )}
-      </div>
+      </details>
 
       {complete && limitations && (
         <p className="mb-3 rounded-xl border border-hairline bg-paper px-4 py-3 text-[12px] italic leading-relaxed text-muted">
@@ -104,16 +229,6 @@ export function CascadePanel({
         </p>
       )}
 
-      <button type="button" onClick={onRestore} className={btnGhost}>
-        <RestoreIcon />
-        Restore ecosystem
-      </button>
-      {complete && (
-        <button type="button" onClick={onRemoveAnother} className={btnGhost}>
-          <FlaskIcon />
-          Remove another species
-        </button>
-      )}
     </div>
   )
 }

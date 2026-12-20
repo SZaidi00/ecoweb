@@ -31,7 +31,11 @@ export function WebPanel({
   web: EcosystemWeb
   onEnterCascadeMode: () => void
 }) {
-  const pooledNode = web.nodes.find((node) => node.kind !== 'species')
+  // The example must genuinely pool several species: life-stage groups are one
+  // species, and detritus pools are not species at all.
+  const pooledNode = web.nodes.find(
+    (node) => node.kind === 'functional-group' && node.functionalRole !== 'detritus',
+  )
   const hasWeightedEdges = web.edges.some((edge) => 'weight' in edge)
   return (
     <div>

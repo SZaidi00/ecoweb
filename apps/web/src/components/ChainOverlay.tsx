@@ -21,8 +21,9 @@ const BAND_DOT = [
 
 /**
  * "Trace to producers" — a separate overlay (not the full graph) listing
- * every dependency path from the focused node down to producers, with long
- * runs collapsed into "via N intermediate species" segments.
+ * dependency paths from the focused node down to producers (every path, or a
+ * per-prey sample on dense webs), with long runs collapsed into
+ * "via N intermediate species" segments.
  */
 export function ChainOverlay({ model, focusId, onFocus, onClose }: ChainOverlayProps) {
   const chain = useMemo(() => buildDependencyChains(model.web, focusId), [model, focusId])
@@ -59,7 +60,9 @@ export function ChainOverlay({ model, focusId, onFocus, onClose }: ChainOverlayP
         <div>
           <h3 className="font-heading text-base font-semibold">Trace to producers</h3>
           <p className="mt-0.5 text-xs text-muted">
-            Every path from {nameOf(focusId)} down to the producers it depends on.
+            {chain.pathsCapped
+              ? `A sample of the paths from ${nameOf(focusId)} down to the producers it depends on — this web has too many to list.`
+              : `Every path from ${nameOf(focusId)} down to the producers it depends on.`}
           </p>
         </div>
         <button
@@ -96,12 +99,13 @@ export function ChainOverlay({ model, focusId, onFocus, onClose }: ChainOverlayP
         ))}
       </ol>
 
-      {chain.omittedPaths > 0 && (
+      {(chain.omittedPaths > 0 || chain.pathsCapped) && (
         <p className="border-t border-hairline px-4 py-2 text-xs italic text-muted">
-          …and {chain.omittedPaths.toLocaleString()}
-          {chain.pathsCapped ? '+' : ''} more{' '}
-          {chain.omittedPaths === 1 && !chain.pathsCapped ? 'path' : 'paths'}, collapsed to keep the
-          chain readable.
+          {chain.pathsCapped
+            ? 'More paths exist than can be listed; routes through each direct food source are sampled, shortest first, and repeats are shown once.'
+            : `…and ${chain.omittedPaths.toLocaleString()} more ${
+                chain.omittedPaths === 1 ? 'path' : 'paths'
+              }, collapsed to keep the chain readable.`}
         </p>
       )}
     </div>

@@ -24,6 +24,8 @@ interface TooltipState {
 export interface GraphCanvasProps {
   model: GraphModel
   particlesEnabled: boolean
+  /** Draw every link at full strength (default off: links stay quiet until hover/focus). */
+  showAllLinks?: boolean
   /** Fired on node/chip click or Enter (id); `null` when focus is cleared. */
   onFocusChange: (id: string | null) => void
   /**
@@ -41,6 +43,7 @@ export interface GraphCanvasProps {
 export function GraphCanvas({
   model,
   particlesEnabled,
+  showAllLinks = false,
   onFocusChange,
   interactionMode = 'focus',
   onCascadeTarget,
@@ -49,6 +52,7 @@ export function GraphCanvas({
   const hostRef = useRef<HTMLDivElement>(null)
   const viewRef = useRef<GraphView | null>(null)
   const [tooltip, setTooltip] = useState<TooltipState | null>(null)
+  const showAllLinksRef = useRef(showAllLinks)
 
   // Keep latest callbacks reachable from the long-lived Pixi view without
   // re-creating the view on every render.
@@ -102,6 +106,7 @@ export function GraphCanvas({
       }
       view = created
       viewRef.current = created
+      created.setShowAllLinks(showAllLinksRef.current)
       callbacksRef.current.onViewReady?.(created)
     })
 
@@ -115,6 +120,11 @@ export function GraphCanvas({
   useEffect(() => {
     viewRef.current?.setParticlesEnabled(particlesEnabled)
   }, [particlesEnabled])
+
+  useEffect(() => {
+    showAllLinksRef.current = showAllLinks
+    viewRef.current?.setShowAllLinks(showAllLinks)
+  }, [showAllLinks])
 
   // Tab order follows the energy flow: producers first, apex last.
   const keyboardOrder = [...model.layout.nodes].sort(

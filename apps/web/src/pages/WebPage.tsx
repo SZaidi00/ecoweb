@@ -80,6 +80,7 @@ export function WebPage() {
 
   const [chainOpen, setChainOpen] = useState(false)
   const [motion, setMotion] = useState(() => !prefersReducedMotion())
+  const [showAllLinks, setShowAllLinks] = useState(false)
 
   const [cascadePhase, setCascadePhase] = useState<CascadePhase>('idle')
   const [cascadeResult, setCascadeResult] = useState<CascadeResult | null>(null)
@@ -225,7 +226,7 @@ export function WebPage() {
           ? 'Cascade complete. Restore the ecosystem, or remove another species to compare.'
           : focusedNode
             ? 'Only direct dependencies stay lit. Click empty space to clear.'
-            : 'Select any species to see what it eats — and what eats it. Click empty space to clear.'
+            : 'Hover a species to preview its links — click to see what it eats and what eats it.'
 
   return (
     <section aria-label={model.web.meta.name} className="flex h-full flex-col">
@@ -241,6 +242,7 @@ export function WebPage() {
           <GraphCanvas
             model={model}
             particlesEnabled={motion}
+            showAllLinks={showAllLinks}
             onFocusChange={onFocusChange}
             interactionMode={
               cascadePhase === 'arming'
@@ -278,6 +280,14 @@ export function WebPage() {
             />
           )}
 
+          <button
+            type="button"
+            onClick={() => setShowAllLinks((on) => !on)}
+            aria-pressed={showAllLinks}
+            className="absolute right-[130px] top-4 rounded-full border border-hairline bg-panel/90 px-3.5 py-1.5 text-xs font-medium text-inkSoft shadow-sm transition-colors hover:bg-panel"
+          >
+            {showAllLinks ? 'Quiet links' : 'Show all links'}
+          </button>
           <button
             type="button"
             onClick={() => setMotion((on) => !on)}
@@ -334,7 +344,11 @@ export function WebPage() {
         </div>
       )}
 
-      <LegendBar cascadeActive={cascadeVisible} />
+      <LegendBar
+        cascadeActive={cascadeVisible}
+        hasWeightedEdges={model.web.edges.some((edge) => 'weight' in edge)}
+        hasQualitativeEdges={model.web.edges.some((edge) => 'qualitative' in edge)}
+      />
     </section>
   )
 }

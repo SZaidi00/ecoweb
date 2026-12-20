@@ -76,6 +76,8 @@ export function SpeciesEntryPage() {
 
   const { entry } = state
   const sourceWebName = webNameById.get(entry.sourceWeb) ?? entry.sourceWeb
+  // Count distinct ecosystems: one web can hold two nodes in the same group.
+  const ecosystemCount = new Set(entry.occurrences.map((occurrence) => occurrence.web)).size
 
   return (
     <section className="mx-auto max-w-2xl px-6 py-10">
@@ -84,8 +86,8 @@ export function SpeciesEntryPage() {
       </p>
       <h2 className="mt-2 font-heading text-2xl font-semibold text-ink">{entry.name}</h2>
       <p className="mt-1 text-sm text-muted">
-        {KIND_LABELS[entry.kind]} · Appears in {entry.occurrences.length}{' '}
-        {entry.occurrences.length === 1 ? 'ecosystem' : 'ecosystems'}
+        {KIND_LABELS[entry.kind]} · Appears in {ecosystemCount}{' '}
+        {ecosystemCount === 1 ? 'ecosystem' : 'ecosystems'}
       </p>
 
       <div className="mt-6 rounded-xl border border-hairline bg-panel px-4 py-3.5 text-sm leading-relaxed text-inkSoft">
