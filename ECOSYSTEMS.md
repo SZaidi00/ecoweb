@@ -183,6 +183,8 @@ For every candidate, record:
 5. **Deep sea / hydrothermal vents** — exciting story, very sparse resolved food webs; treat as research bonus, not pipeline blocker.
 6. **N. America interior** — approved 2026-11 for gap-fill sub-region sweeps (the original single-file N. America sweep was coasts-only): Great Plains interior (done → `researched/north-america-great-plains.md`); Mexico & Mesoamerica; Atlantic & Gulf estuaries; Boreal forest & Canadian Shield (pending). Boundaries: coasts & iconic inland stay in `researched/north-america.md`; tundra → tundra-boreal; sub-Arctic seas → arctic-marine; deserts → desert; Caribbean reefs → coral-reefs.
 
+**Unresearched region backlog:** [`REGION-CANDIDATES.md`](REGION-CANDIDATES.md) lists sub-regions and thematic sweeps not yet attempted, compiled from what's built and swept. Pick the next sweep from there and update its Status column when done.
+
 ---
 
 ## 10. Definition of Done for a Research Sweep
