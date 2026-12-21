@@ -292,7 +292,7 @@ priority · status.
 | `south-africa-savanna-lowveld` | Kruger / Lowveld / KwaZulu-Natal interior | Kruger, Hluhluwe-iMfolozi, Sabie & Olifants rivers, Pongola floodplain | grassland, freshwater | Continental pass ran one Kruger query and found nothing | P2 | unresearched |
 | `south-africa-estuaries` | KwaZulu-Natal & Eastern Cape coast | St Lucia (iSimangaliso), Kariega, Swartkops, Knysna, Kowie, South African kelp beds | estuary | — | P3 | unresearched |
 | `kalahari-basin` | Botswana (outside Okavango) & eastern Namibia | Central Kalahari, Makgadikgadi pans, Kgalagadi, Etosha pan | desert | Desert sweep: no Kalahari web found; Okavango is a blocked candidate | P1 | swept: notbuildable (researched/notbuildable/kalahari-basin.md, 2026-12-21) |
-| `zambia` | Zambia | Kafue Flats, Bangweulu swamps, Lake Mweru, Luangwa valley | wetland, freshwater | Kafue queried once in the continental pass; Lake Kariba is in the ledger | P1 | unresearched |
+| `zambia` | Zambia | Kafue Flats, Bangweulu swamps, Lake Mweru, Luangwa valley | wetland, freshwater | Kafue queried once in the continental pass; Lake Kariba is in the ledger | P1 | swept: notbuildable (researched/notbuildable/zambia.md, 2026-12-21) |
 | `malawi-mozambique-interior` | Malawi & interior Mozambique | Lake Chilwa, Shire River, Lake Cahora Bassa, Gorongosa | freshwater, grassland | Lake Malawi is in Part B | P1 | unresearched |
 | `mozambique-coast` | Mozambique coast | Maputo Bay, Inhambane, Zambezi delta, Bazaruto | estuary, marine | — | P3 | unresearched |
 | `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | unresearched |
