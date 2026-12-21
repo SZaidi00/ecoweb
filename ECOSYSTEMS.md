@@ -885,3 +885,4 @@ For every candidate, record:
 | lake-volvi-ecopath | Greece — Lake Volvi Ecopath (Moutopoulos et al. 2018, Hydrobiologia 822:259) | appendix (access; Springer; local-retry) | researched — researched/greece-cyprus-malta.md | — | — |
 | north-aegean-ecopath | Greece — North Aegean Sea Ecopath 1990s/2003, 40 groups (Tsagarakis et al. 2010/2022; EcoBase 495/778) | appendix (alternate; overlaps aegean-sea-keramidas) | researched — researched/greece-cyprus-malta.md | — | — |
 | ne-ionian-dolphin-ecopath | Greece — NE Ionian (Inner Ionian Archipelago) 1964/2007 Ecopaths (Piroddi et al. 2010/2011; EcoBase 474/475) | appendix (access; EcoBase withheld) | researched — researched/greece-cyprus-malta.md | — | — |
+| faroe-shelf-ecopath | Faroe Islands — Faroe shelf Ecopath 1997, 20 groups (Zeller & Reinert 2004, Ecol Model 172:403; EcoBase 46) | 2 | researched — researched/faroe-jan-mayen.md | — | — |
