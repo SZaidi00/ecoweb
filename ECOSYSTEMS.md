@@ -933,3 +933,6 @@ For every candidate, record:
 | deep-creek-desert-stream-web | USA — Deep Creek (Idaho–Utah) cool-desert stream web, 32 nodes (Koslucher & Minshall 1973; Mangal 1517) | 2 | researched — researched/us-rockies.md | — | — |
 | cement-creek-trout-stream-web | USA — Cement Creek (Colorado) mountain trout stream web, 19 nodes (Allan 1982, Ecology 63:1444; Mangal 1443) | 2 | researched — researched/us-rockies.md | — | — |
 | flathead-lake-mysis-web | USA — Flathead Lake (Montana) Mysis–lake trout–kokanee pelagic web (USGS studies) | appendix (local-retry; matrix not seen) | researched — researched/us-rockies.md | — | — |
+| chihuahuan-rabbit-carrion-webs | USA — Chihuahuan Desert (Texas/New Mexico) rabbit carrion arthropod webs, up to 27 nodes (Schoenly & Reid 1983; McKinnerney 1978; Mangal 1544–1549, 1561/1562) | 2 | researched — researched/us-southwest-deserts.md | — | — |
+| chihuahuan-dung-arthropod-web | USA — Chihuahuan Desert (El Paso) dung arthropod web, 28 nodes (Schoenly 1983, Ann Entomol Soc Am 76:790; Mangal 1499) | appendix (alternate of ithaca-dung-insect-web) | researched — researched/us-southwest-deserts.md | — | — |
+| atriplex-gall-parasitoid-webs | USA — southern California Atriplex gall–parasitoid communities (Hawkins & Goeden 1984; Mangal 1550–1560) | rejected (host–parasitoid) | researched — researched/us-southwest-deserts.md | — | — |
