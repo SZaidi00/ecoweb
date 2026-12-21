@@ -393,7 +393,7 @@ priority · status.
 | `greece-cyprus-malta` | Greece, Cyprus, Malta | Prespa lakes, Amvrakikos Gulf, Evros delta, Cyprus salt lakes | freshwater, wetland | Aegean (`aegean-sea-keramidas`) is in the ledger | P2 | unresearched |
 | `balkans-west` | Slovenia, Croatia, Bosnia, Montenegro, Albania, North Macedonia, Kosovo | Lake Ohrid, Lake Skadar, Plitvice, Neretva delta, Dinaric karst caves | freshwater | — | P1 | swept: notbuildable (researched/notbuildable/balkans-west.md, 2026-12-21; no leads) |
 | `bulgaria-serbia` | Bulgaria & Serbia | Danube floodplains (non-Romanian bank), Rila & Pirin lakes, Bulgarian Black Sea coast | freshwater, wetland | — | P1 | swept: notbuildable (researched/notbuildable/bulgaria-serbia.md, 2026-12-21; no new leads) |
-| `czechia-slovakia` | Czechia & Slovakia | Šumava, Třeboň fishponds, Tatra lakes | freshwater, terrestrial-forest | — | P1 | unresearched |
+| `czechia-slovakia` | Czechia & Slovakia | Šumava, Třeboň fishponds, Tatra lakes | freshwater, terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/czechia-slovakia.md, 2026-12-21; no leads) |
 | `hungary` | Hungary | Lake Balaton, Hortobágy puszta, Kiskunság | freshwater, grassland | — | P1 | unresearched |
 | `pyrenees-andorra` | Pyrenees (French & Spanish sides) & Andorra | High-mountain lakes, alpine meadows | tundra (alpine), freshwater | Spain & France sweeps may have touched it; check `gredos-alpine-lakes` | P3 | unresearched |
 | `faroe-jan-mayen` | Faroe Islands & Jan Mayen | Faroe shelf, seabird cliffs, Jan Mayen tundra | tundra, marine | Svalbard is covered by tundra-boreal | P2 | unresearched |
