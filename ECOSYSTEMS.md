@@ -756,3 +756,4 @@ For every candidate, record:
 | sudd-fish-diets | South Sudan — Sudd perennial swamp fish diets (Hickley & Bailey 1987) | appendix (access) | researched — researched/notbuildable/sudan-south-sudan.md (Wiley paywall; local-retry) | — | — |
 | lake-nasser-ecopath-template | Egypt/Sudan — Lake Nasser/Nubia reservoir (ICLARM 2000 proposed 16-group Ecopath) | rejected (template only; no matrix) | researched — researched/notbuildable/sudan-south-sudan.md (WorldFish PDF opened) | — | — |
 | madagascar-nepenthes-inquilines | Madagascar — Nepenthes madagascariensis pitcher inquiline web (Beaver 1985; Mangal 1452) | rejected (12 nodes < 15) | researched — researched/notbuildable/madagascar.md (Mangal nodes/links opened) | — | — |
+| north-aral-sea | Kazakhstan — North (Small) Aral Sea brackish lake | rejected (no resolved matrix) | researched — researched/notbuildable/kazakhstan.md (faunal surveys only) | — | — |
