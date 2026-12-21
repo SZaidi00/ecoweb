@@ -324,7 +324,7 @@ priority · status.
 | `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | swept: notbuildable (researched/notbuildable/turkmenistan.md, 2026-12-21; no leads) |
 | `afghanistan` | Afghanistan | Band-e-Amir lakes, Wakhan corridor, Sistan wetlands | freshwater, tundra (alpine) | — | P1 | swept: notbuildable (researched/notbuildable/afghanistan.md, 2026-12-21; no leads) |
 | `levant` | Israel, Jordan, Lebanon, Syria, Palestine | Lake Kinneret (Sea of Galilee), Hula wetland, Dead Sea springs, Negev, Azraq oasis | freshwater, desert | `aqaba-reef-carbon-lim` rejected (Jordan); desert sweep: no Negev web | P1 | swept: notbuildable (researched/notbuildable/levant.md, 2026-12-21; 1 local-retry lead — Kinneret, provisional 12) |
-| `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | unresearched |
+| `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | swept: notbuildable (researched/notbuildable/iraq-mesopotamia.md, 2026-12-21; 1 local-retry lead) |
 | `yemen-socotra` | Yemen | Socotra, Red Sea & Gulf of Aden coast | desert, marine | Saudi Red Sea already handled | P2 | unresearched |
 | `uae` | United Arab Emirates | Abu Dhabi mangroves & sabkha, Hajar Mountains wadis | desert, estuary | Neighbouring Gulf states swept | P2 | unresearched |
 | `south-caucasus-west` | Georgia & Armenia | Lake Sevan, Colchic forests, Georgian Black Sea coast, Javakheti lakes | freshwater, terrestrial-forest | Azerbaijan swept | P1 | unresearched |
