@@ -752,3 +752,4 @@ For every candidate, record:
 | drc-coast-ecopath | DRC — Atlantic coast / lagoon marine (Ecopath, EcoBase 509) | appendix (access) | researched — researched/notbuildable/drc-congo-basin.md (EcoBase withholds model; local-retry) | — | — |
 | cameroon-mangrove-ecopath | Cameroon — Douala-Edea / Cameroon estuary mangrove (ECOPATH II, 21 groups) | appendix (access) | researched — researched/notbuildable/central-africa-forest.md (IJSR/IntechOpen unreachable; local-retry) | — | — |
 | sao-tome-shelf-ecopath | São Tomé & Príncipe — continental shelf marine (Ecopath, EcoBase 510) | appendix (access) | researched — researched/notbuildable/central-africa-forest.md (EcoBase withholds model) | — | — |
+| bagre-reservoir-ecopath | Burkina Faso — Bagré reservoir freshwater (Ecopath, Villanueva et al. 2006) | appendix (access) | researched — researched/notbuildable/sahel-west.md (Elsevier paywall; local-retry) | — | — |
