@@ -225,6 +225,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
 | `hengill-stream-webs` | 2 | assumed — local-retry for weighted upgrade | `researched/hengill-stream-webs.md` | 2026-12-21 |
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
+| `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 
 ---
 
