@@ -476,7 +476,7 @@ priority · status.
 | `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | swept: researched/notbuildable/antarctic-land-lakes.md (no candidates; soil/lake webs <15 taxa; marine models forwarded to antarctic-ross-peninsula) |
 | `sub-antarctic-islands` | Marion / Prince Edward, Crozet, South Georgia land, Auckland & Campbell islands | Marion Island mouse invasion web, Crozet seabirds | tundra | Kerguelen is built; Macquarie was covered by the Australia & Oceania sweep | P2 | swept: researched/notbuildable/sub-antarctic-islands.md (no Tier 1/2; Marion ego-network appendix) |
 | `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill | marine | — | P3 | swept: 3 Tier 2 (researched/high-seas-pelagic.md, 2026-12-21) |
-| `seamounts-trenches` | Seamounts, ridges & trenches | Condor seamount, Mid-Atlantic Ridge beyond the Azores, hadal trenches | marine (deep) | Deep-sea sweep: Menez Gwen rejected; Axial & hadal inaccessible | P3 | unresearched |
+| `seamounts-trenches` | Seamounts, ridges & trenches | Condor seamount, Mid-Atlantic Ridge beyond the Azores, hadal trenches | marine (deep) | Deep-sea sweep: Menez Gwen rejected; Axial & hadal inaccessible | P3 | swept: notbuildable (researched/notbuildable/seamounts-trenches.md, 2026-12-21) |
 
 ### Thematic cross-cuts (habitat-led sweeps)
 

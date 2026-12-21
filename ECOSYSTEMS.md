@@ -1083,3 +1083,4 @@ For every candidate, record:
 | central-north-pacific-pelagic-ecopath | High seas — central North Pacific (Hawaii longline area) Ecopath (MEPS 549:9–25) | appendix (local-retry) | researched — researched/high-seas-pelagic.md | — | — |
 | western-pacific-warm-pool-ewe | High seas — Western & Central Pacific warm pool EwE (WCPFC papers; citation to confirm) | appendix (local-retry) | researched — researched/high-seas-pelagic.md | — | — |
 | tropical-indian-ocean-pelagic-ecopath | High seas — tropical Indian Ocean pelagic Ecopath (IOTC-2024-WPEB20AS-23) | appendix (diet table not checked) | researched — researched/high-seas-pelagic.md | — | — |
+| clarion-clipperton-nodule-web | Deep sea — Clarion-Clipperton Zone nodule-field carbon webs, 71–75 compartments (Front Mar Sci 2023, 10.3389/fmars.2023.1151442) | appendix (size; model-inferred flows) | researched — researched/notbuildable/seamounts-trenches.md | — | — |
