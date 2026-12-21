@@ -484,25 +484,25 @@ Use these when a habitat gap matters more than geography. Each draws candidates 
 the coral-reef, deep-sea, desert, tropical-terrestrial, tundra-boreal and Arctic-marine sweeps first: they
 were thematic too.
 
-| Slug | Theme | Why |
-|---|---|---|
-| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first |
-| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams |
-| `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst |
-| `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap |
-| `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories |
-| `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them |
-| `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built |
-| `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories |
-| `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers |
-| `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template |
-| `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories |
-| `theme-savanna-megafauna` | Large-mammal savanna webs | Serengeti is built; Kruger, Hwange herbivores (rejected) and Gorongosa (restoration story) |
-| `theme-urban-agricultural` | Urban & farm webs | Cattle grazing in Wyoming (§8 Tier 2), rice paddies, city parks, the Lovinkhoeve soil web (Part B) |
-| `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments |
-| `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest and Otago are built; also Carpinteria Salt Marsh, Palmyra, Sylt and Flensburg (ledger) |
-| `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files |
-| `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit |
+| Slug | Theme | Why | Status |
+|---|---|---|---|
+| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first | unresearched |
+| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams | unresearched |
+| `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst | swept: researched/notbuildable/theme-caves-groundwater.md (no candidate; 1 appendix; Movile already ledgered) |
+| `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap | unresearched |
+| `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories | unresearched |
+| `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | unresearched |
+| `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | unresearched |
+| `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | unresearched |
+| `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | unresearched |
+| `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template | unresearched |
+| `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories | unresearched |
+| `theme-savanna-megafauna` | Large-mammal savanna webs | Serengeti is built; Kruger, Hwange herbivores (rejected) and Gorongosa (restoration story) | unresearched |
+| `theme-urban-agricultural` | Urban & farm webs | Cattle grazing in Wyoming (§8 Tier 2), rice paddies, city parks, the Lovinkhoeve soil web (Part B) | unresearched |
+| `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments | unresearched |
+| `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest and Otago are built; also Carpinteria Salt Marsh, Palmyra, Sylt and Flensburg (ledger) | unresearched |
+| `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files | unresearched |
+| `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit | unresearched |
 
 ---
 
