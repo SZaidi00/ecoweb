@@ -975,6 +975,6 @@ For every candidate, record:
 | arachania-sandy-beach-ecopath | Uruguay — Arachania reflective sandy beach Ecopath, 9 groups (Lercari et al. 2010; EcoBase 567) | rejected (<15 groups) | researched — researched/uruguay.md | — | — |
 | south-georgia-krill-foodweb | South Georgia — shelf pelagic krill food web, 32 groups (Hill, Keeble, Atkinson & Murphy 2012, Deep-Sea Res II 59–60:237; NORA manuscript) | 1 | researched — researched/falklands-south-georgia.md | — | — |
 | falkland-shelf-squid-ewe | Falklands — shelf EwE, Doryteuthis gahi wasp-waist, 36 groups (Büring et al. 2024, JMBA 104:e2, CC BY; EcoBase 772) | 2 | researched — researched/falklands-south-georgia.md | — | — |
-| southern-scotia-sea-web | Southern Ocean — southern Scotia Sea pelagic web, 56 nodes (Hopkins et al. 1993; Mangal 1474) | 2 | researched — researched/falklands-south-georgia.md | — | — |
+| southern-scotia-sea-web | Southern Ocean — southern Scotia Sea pelagic web, 56 nodes (Hopkins et al. 1993, DOI 10.1007/BF01681980; Mangal 1474) | 2 | researched — researched/falklands-south-georgia.md | — | — |
 | falkland-1990-ewe | Falklands — 1990 shelf EwE, 44 groups (Cheung & Pitcher 2005; EcoBase 411) | appendix (alternate of falkland-shelf-squid-ewe) | researched — researched/falklands-south-georgia.md | — | — |
 | south-georgia-orkneys-ewe | South Georgia & South Orkneys — EwE models (UBC thesis; FAO 48.2/48.3) | appendix (tables unseen) | researched — researched/falklands-south-georgia.md | — | — |

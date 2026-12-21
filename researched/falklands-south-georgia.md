@@ -57,7 +57,7 @@
   - **Groups include:** two *D. gahi* cohorts, *Illex*, penguins, seals and sea lions, toothed and baleen whales, toothfish, hakes, hoki, rock cod, kelp and discards.
   - **Scores:** data 3 · story 3 · geo 1 · cost 2 · rec 2.
 - **southern-scotia-sea-web (10):**
-  - **Source:** Hopkins T.L. et al. 1993, southern Scotia Sea (Mangal 1474). The citation is to be confirmed from the Mangal reference.
+  - **Source:** Hopkins T.L., Ainley D.G., Torres J.J., Lancraft T.M. 1993. Trophic structure in open waters of the marginal ice zone in the Scotia–Weddell confluence region… (title truncated in the Mangal record). *Polar Biology* 13(6):389–397. DOI 10.1007/BF01681980. Mangal 1474. The journal name is inferred from the DOI prefix and volume; confirm it.
   - **Data:** **56 nodes, 178 links**: 136 predation, 38 herbivory, 4 detritivory.
   - **Scores:** data 3 · story 2 · geo 1 · cost 2 · rec 2.
 
