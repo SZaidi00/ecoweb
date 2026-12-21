@@ -230,6 +230,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `ovre-heimdalsvatn` | 2 | assumed | `researched/ovre-heimdalsvatn.md` | 2026-12-21 |
 | `gatun-lake-pre-invasion` | 1 | assumed | `researched/gatun-lake-pre-invasion.md` | 2026-12-21 |
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
+| `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 
 ---
 
