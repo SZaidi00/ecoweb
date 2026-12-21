@@ -982,3 +982,7 @@ For every candidate, record:
 | mulgrave-wet-tropics-river-web | Australia — Mulgrave River (Wet Tropics, Queensland) food web, 66 nodes (Rayner et al. 2010, Mar Freshw Res 61:909; Mangal 1488) | 2 | researched — researched/aus-queensland.md | — | — |
 | gulf-of-carpentaria-ewe | Australia — Gulf of Carpentaria EwE, 83 groups (Okey et al.; EcoBase 466) | appendix (size) | researched — researched/aus-queensland.md | — | — |
 | albatross-bay-ewe | Australia — Albatross Bay (Gulf of Carpentaria) EwE, 99 groups (Okey 2006; EcoBase 465) | appendix (size) | researched — researched/aus-queensland.md | — | — |
+| coorong-ewe | Australia — Coorong (Murray mouth) North Coorong & South Lagoon Ecopath (Goldsworthy et al., Goyder TR 22/11) | 2 (provisional; diet matrices unread, local-retry) | researched — researched/aus-murray-darling.md | — | — |
+| lerderderg-intermittent-stream-webs | Australia — Lerderderg River (Victoria) intermittent-stream webs, 21–31 nodes (Closs & Lake 1994, Ecol Monogr 64:1; Mangal 1089–1096) | 2 | researched — researched/aus-murray-darling.md | — | — |
+| port-phillip-bay-ewe | Australia — Port Phillip Bay (Victoria) EwE, 34 groups (Fulton & Smith 2002; EcoBase 431) | 2 | researched — researched/aus-murray-darling.md | — | — |
+| east-bass-strait-ewe | Australia — East Bass Strait shelf EwE, 59 groups (Bulman et al.; EcoBase 406) | appendix (size) | researched — researched/aus-murray-darling.md | — | — |

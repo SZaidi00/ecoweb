@@ -457,7 +457,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `aus-queensland` | Queensland (non-reef) | Wet Tropics rainforest, Moreton Bay, Gulf of Carpentaria (Ecopath), Fraser Island lakes | terrestrial-forest, estuary | GBR reefs were in the coral sweep (`gbr-gribble-models`); Burdekin is in Part B | P2 | swept: researched/aus-queensland.md (Tier 1 moreton-bay-megafauna-ewe; Tier 2 mulgrave-wet-tropics-river-web; 2 appendix) |
-| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | unresearched |
+| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | swept: researched/aus-murray-darling.md (Tier 2 coorong-ewe provisional/local-retry, lerderderg streams, port-phillip-bay; no Murray channel web) |
 | `aus-top-end-kimberley` | Northern Territory & Kimberley | Kakadu floodplains, Daly River, Fitzroy River, Kimberley coast | wetland, freshwater | `magela-creek` is in Part B | P2 | unresearched |
 | `aus-southwest` | SW Western Australia | Peel-Harvey estuary, kwongan heath, Swan River, jarrah forest, Shark Bay | shrubland, estuary | Continental pass: one Shark Bay query, nothing found | P2 | unresearched |
 | `aus-arid-interior` | Arid Australia (outside Boolcoomatta & Lake Eyre springs) | Simpson Desert, Uluru-Kata Tjuta, Pilbara rangelands, Great Victoria Desert | desert | Two desert webs built here (`australian-brown-web`, and `freeling-springs` from the Lake Eyre springs candidate) | P2 | unresearched |
