@@ -759,3 +759,5 @@ For every candidate, record:
 | north-aral-sea | Kazakhstan — North (Small) Aral Sea brackish lake | rejected (no resolved matrix) | researched — researched/notbuildable/kazakhstan.md (faunal surveys only) | — | — |
 | issyk-kul | Kyrgyzstan — Lake Issyk-Kul endorheic mountain lake | rejected (no resolved matrix) | researched — researched/notbuildable/kyrgyzstan-tajikistan.md (FAO narrative reviews only) | — | — |
 | lake-balkhash-fish-diets | Kazakhstan — Lake Balkhash fish community diets (Satbek et al. 2026) | rejected (diets in figures only; partial fish subweb) | researched — researched/notbuildable/kazakhstan.md (MDPI HTML + supplement opened) | — | — |
+| lake-kinneret-ecopath | Israel — Lake Kinneret (Sea of Galilee) freshwater lake (Ecopath, ~29 groups, Ofir et al. 2016) | appendix (access) | researched — researched/notbuildable/levant.md (Elsevier paywall; local-retry; provisional score 12) | — | — |
+| lake-kinneret-1980-ecopath | Israel — Lake Kinneret 1980 ECOPATH II (Walline et al. 1993; EcoBase 230) | rejected (14 groups < 15) | researched — researched/notbuildable/levant.md (EcoBase listing) | — | — |
