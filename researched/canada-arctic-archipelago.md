@@ -15,7 +15,7 @@
 ## Sweep log
 - **Mangal:**
   - 81: Bradstreet & Cross 1982, high-Arctic ice edges, Lancaster Sound.
-  - 12 (Hocking 1968) and 18 (Mosquin & Martin 1967): flower-visitor networks. These are mutualism only, so rejected and not ledgered.
+  - 12 (Mangal "howking_1968") and 18 (Mosquin & Martin 1967): flower-visitor networks. These are mutualism only, so rejected and not ledgered.
 - **GATEWAy:** Legagneux et al. 2014 sites:
   - Alert (16 nodes);
   - Herschel (23 nodes, forwarded from `alaska-interior` / `russia-european-north`);
@@ -24,7 +24,10 @@
   - 763, West Baffin Bay coastal & shelf (Pedro et al. 2023);
   - 775, North Water Polynya 2005 (Bryndum-Buchholz et al.; the `north-water-polynya` lead, already ledgered).
 - **Web of Life:** nothing.
-- **Web search:** none beyond the database sweep. The Lake Hazen and Mackenzie delta queries were covered by the earlier tundra/boreal sweep, which found nothing.
+- **Web search** (verbatim): `"Lake Hazen" OR "Mackenzie Delta" OR "Victoria Island" OR "Banks Island" Arctic food web trophic links matrix OR Ecopath OR "food web structure"`
+  → the Canadian Beaufort Sea shelf EwE (31 groups; already `beaufort-sea`), Alaskan Beaufort lagoon benthic webs
+  (isotopes), Belcher Islands and Southampton Island isotope/network studies (isotope-based; rejected by precedent).
+  Nothing for Lake Hazen, Victoria Island or the Mackenzie delta.
 
 ## Tier 1
 
