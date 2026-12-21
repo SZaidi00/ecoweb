@@ -216,6 +216,7 @@ Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
 | `lake-victoria` | 1 | assumed | `researched/lake-victoria.md` | 2026-12-21 |
+| `lake-malawi` | 2 | assumed | `researched/lake-malawi.md` | 2026-12-21 |
 
 ---
 
