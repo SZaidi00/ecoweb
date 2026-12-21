@@ -494,7 +494,7 @@ were thematic too.
 | `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | swept: researched/theme-mangroves-seagrass.md (Tier 1 everglades-mangrove-detritus-web; 1 appendix) |
 | `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | swept: researched/notbuildable/theme-salt-marsh-peatland.md (no new candidate; sapelo, white-river and others already ledgered) |
 | `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | swept: researched/notbuildable/theme-saline-soda-lakes.md (no new candidate) |
-| `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | unresearched |
+| `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | swept: researched/notbuildable/theme-temporary-waters.md (no new row; see dorset-drought-stream-webs; 2 local-retry leads) |
 | `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template | unresearched |
 | `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories | unresearched |
 | `theme-savanna-megafauna` | Large-mammal savanna webs | Serengeti is built; Kruger, Hwange herbivores (rejected) and Gorongosa (restoration story) | unresearched |
