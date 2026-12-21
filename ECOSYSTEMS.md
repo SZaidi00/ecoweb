@@ -753,3 +753,5 @@ For every candidate, record:
 | cameroon-mangrove-ecopath | Cameroon — Douala-Edea / Cameroon estuary mangrove (ECOPATH II, 21 groups) | appendix (access) | researched — researched/notbuildable/central-africa-forest.md (IJSR/IntechOpen unreachable; local-retry) | — | — |
 | sao-tome-shelf-ecopath | São Tomé & Príncipe — continental shelf marine (Ecopath, EcoBase 510) | appendix (access) | researched — researched/notbuildable/central-africa-forest.md (EcoBase withholds model) | — | — |
 | bagre-reservoir-ecopath | Burkina Faso — Bagré reservoir freshwater (Ecopath, Villanueva et al. 2006) | appendix (access) | researched — researched/notbuildable/sahel-west.md (Elsevier paywall; local-retry) | — | — |
+| sudd-fish-diets | South Sudan — Sudd perennial swamp fish diets (Hickley & Bailey 1987) | appendix (access) | researched — researched/notbuildable/sudan-south-sudan.md (Wiley paywall; local-retry) | — | — |
+| lake-nasser-ecopath-template | Egypt/Sudan — Lake Nasser/Nubia reservoir (ICLARM 2000 proposed 16-group Ecopath) | rejected (template only; no matrix) | researched — researched/notbuildable/sudan-south-sudan.md (WorldFish PDF opened) | — | — |

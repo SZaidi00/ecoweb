@@ -305,7 +305,7 @@ priority · status.
 | `upper-guinea-coast` | Guinea, Guinea-Bissau, Sierra Leone | Bijagós Archipelago, Sierra Leone River estuary, Fouta Djallon | estuary, freshwater | Senegambian shelf and Bamboung are built nearby | P3 | unresearched |
 | `maghreb` | Morocco, Western Sahara, Algeria, Tunisia | Atlas montane, Saharan oases, Merja Zerga, Dakhla Bay, Lake Ichkeul, Bizerte Lagoon | desert, wetland | — | P2 | unresearched |
 | `sahara-central` | Algeria, Libya, Niger (Sahara) | Tassili / Ahaggar gueltas, Aïr Mountains, Fezzan oases | desert, freshwater | Desert sweep: no Saharan web found (a weak negative) | P1 | swept: notbuildable (researched/notbuildable/sahara-central.md, 2026-12-21; no leads) |
-| `sudan-south-sudan` | Sudan & South Sudan | Sudd wetland, Dinder NP, Lake Nubia / Nasser (Sudanese side), Red Sea coast (Sanganeb) | wetland | Egypt sweeps covered the Egyptian Nile | P1 | unresearched |
+| `sudan-south-sudan` | Sudan & South Sudan | Sudd wetland, Dinder NP, Lake Nubia / Nasser (Sudanese side), Red Sea coast (Sanganeb) | wetland | Egypt sweeps covered the Egyptian Nile | P1 | swept: notbuildable (researched/notbuildable/sudan-south-sudan.md, 2026-12-21; 1 local-retry lead) |
 | `horn-of-africa` | Somalia, Djibouti, Eritrea | Somali upwelling, Lake Assal, Dahlak Archipelago, Eritrean Red Sea coast (EcoBase 186) | desert, marine | Lead in B4 | P2 | unresearched |
 | `southern-africa-highlands` | Lesotho & Eswatini | Lesotho highlands afroalpine wetlands, Katse / Mohale reservoirs, Eswatini lowveld | tundra (alpine), freshwater | — | P1 | unresearched |
 | `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | unresearched |
