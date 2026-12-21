@@ -837,3 +837,4 @@ For every candidate, record:
 | nanwan-bay-reef-ecopath | Taiwan — Nanwan Bay (Kenting) coral reef Ecopath, 18 groups (Liu et al.; EcoBase 454 withheld) | appendix (access; EcoBase withheld; local-retry) | researched — researched/taiwan.md | — | — |
 | east-taiwan-ewe-thesis | Taiwan — eastern Taiwan (Kuroshio) EwE, NTU thesis 2014 | appendix (access; host blocked; local-retry) | researched — researched/taiwan.md | — | — |
 | chiku-lagoon-ecopath | Taiwan — Chiku sandy barrier lagoon Ecopath (Lin et al. 1999, ECSS; EcoBase 267) | rejected (13 groups) | researched — researched/taiwan.md | — | — |
+| maninjau-lake-fish-web | Indonesia — Lake Maninjau (West Sumatra) fish stomach-content food web (Yuniarti 2010, LIPI proceedings) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/indonesia-borneo-sumatra.md | — | — |
