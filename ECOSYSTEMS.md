@@ -1035,3 +1035,15 @@ For every candidate, record:
 | narragansett-kremer-nixon-web | USA — Narragansett Bay web, 25 nodes (Kremer & Nixon 1978; Mangal 93) | appendix (alternate of narragansett-bay) | researched — researched/us-atlantic-estuaries.md | — | — |
 | hodgkins-cove-intertidal-web | USA — Hodgkin's Cove (Cape Ann) intertidal web (Edwards 1982; Mangal 1463) | rejected (13 nodes) | researched — researched/us-atlantic-estuaries.md | — | — |
 | new-england-rocky-shore-webs | USA — Pemaquid Point & Grindstone Neck (Maine) rocky shore webs (Menge & Sutherland 1976; Mangal 1477/1478) | rejected (5 and 8 nodes) | researched — researched/us-atlantic-estuaries.md | — | — |
+| florida-keys-mangrove-island-webs | USA — Florida Keys red-mangrove islet arthropod/vertebrate webs (Simberloff–Wilson defaunation islands), 54–211 nodes (Piechnik et al. 2008; GATEWAy FloridaIslandE1–E9) | 1 | researched — researched/us-gulf-florida.md | — | — |
+| florida-bay-ewe | USA — Florida Bay EwE 2006, 47 groups (Smith et al. 2020, Mar Freshw Res MF20125; EcoBase 764/785) | 2 | researched — researched/us-gulf-florida.md | — | — |
+| st-marks-seagrass-web | USA — St Marks (Florida) winter seagrass web, 48 nodes weighted (Christian & Luczkovich 1999, Ecol Model; Web of Life FW_007) | 2 | researched — researched/us-gulf-florida.md | — | — |
+| looe-key-reef-ecopath | USA — Looe Key (Florida Keys) coral reef Ecopath, 20 groups (McCormick Venier 1997; EcoBase 269) | 2 | researched — researched/us-gulf-florida.md | — | — |
+| crystal-river-power-plant-web | USA — Crystal River (Florida) estuary web near power plants, 15 nodes (Kemp et al. 1977; Mangal 80) | 2 | researched — researched/us-gulf-florida.md | — | — |
+| apalachicola-bay-ewe | USA — Apalachicola Bay (Florida) EwE, 52–54 groups (Allen 2022; Allen & Lewis 2024, Food Webs; EcoBase 768/776) | 2 | researched — researched/us-gulf-florida.md | — | — |
+| tampa-bay-ewe | USA — Tampa Bay EwE, 52/74 groups (Walters et al. 2008; Chagaris & Mahmoudi 2010; EcoBase 153/729) | appendix (size) | researched — researched/us-gulf-florida.md | — | — |
+| west-florida-shelf-ewe | USA — West Florida Shelf EwE, 59–83 groups (EcoBase 173/727/755) | appendix (size) | researched — researched/us-gulf-florida.md | — | — |
+| mississippi-delta-ewe | USA — Mississippi River Delta EwE, 70 groups (de Mutsert et al. 2017; EcoBase 779) | appendix (size) | researched — researched/us-gulf-florida.md | — | — |
+| northern-gulf-of-mexico-ewe | USA — Northern Gulf of Mexico EwE, 66–75 groups (EcoBase 740/786) | appendix (size) | researched — researched/us-gulf-florida.md | — | — |
+| gulf-of-mexico-1950-ewe | USA/Mexico — Gulf of Mexico shelf EwE 1950, 48 groups (Walters et al. 2008; EcoBase 520) | appendix (alternate) | researched — researched/us-gulf-florida.md | — | — |
+| barataria-bay-ewe | USA — Barataria Bay (Louisiana) EwE vs CASM (source to locate) | appendix (unseen) | researched — researched/us-gulf-florida.md | — | — |
