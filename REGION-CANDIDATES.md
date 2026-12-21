@@ -208,6 +208,7 @@ Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026
 | Candidate | New tier | Accessibility | File | Date |
 |---|---|---|---|---|
 | `bridge-brook-lake` | 2 | assumed | `researched/bridge-brook-lake.md` | 2026-12-21 |
+| `skipwith-pond` | 2 (story-risk) | assumed | `researched/skipwith-pond.md` | 2026-12-21 |
 
 ---
 
