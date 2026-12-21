@@ -747,3 +747,5 @@ For every candidate, record:
 | lake-malawi-crocodile-creek | Malawi — Lake Malawi inflow creek freshwater web | appendix (alternate of lake-malawi-rocky-shore; same source) | researched — researched/malawi-mozambique-interior.md (Mangal 1465; 37 nodes/77 links) | — | — |
 | lake-george-ecopath | Uganda — Lake George freshwater (ICLARM Ecopath II, 1970s) | rejected (14 groups < 15) | researched — researched/notbuildable/uganda-lakes.md (CP26 Table 3 read; rows sum to 100; Stage-1 ASSUMED) | — | — |
 | lake-edward-ewe | Uganda/DRC — Lake Edward freshwater (EwE, 2024 thesis) | appendix (access) | researched — researched/notbuildable/uganda-lakes.md (KU Leuven thesis; inaccessible — local-retry) | — | — |
+| lake-kivu-ecopath | Rwanda/DRC — Lake Kivu southern basin freshwater (Ecopath) | rejected (14 groups < 15) | researched — researched/notbuildable/rwanda-burundi-kivu.md (Archimer author MS opened; 14 groups stated) | — | — |
+| lake-ihema-ecopath | Rwanda — Lake Ihema (Akagera) freshwater (ECOPATH II) | appendix (access) | researched — researched/notbuildable/rwanda-burundi-kivu.md (Mavuti et al. 1996; inaccessible — local-retry) | — | — |
