@@ -64,6 +64,13 @@ obtained.
   matrix is obtained (data would then score at least 2).
 - **Recorded tier:** **appendix (access), local-retry.** Highest priority for local retry among the Part D leads so far.
 
+## Retry pass (2026-12-21)
+- After the owner allowed `scholarsarchive.byu.edu`: `GET …/iemssconference/2016/Stream-A/50/` → HTML 47,757 B. The
+  abstract confirms **"29 groups in the model that included 7 phytoplankton groups, 3 zooplankton functional groups,
+  all commercial fish's species and top predators like the catfish and cormorant birds"**. It is an abstract only, with
+  no matrix.
+- The matrix is still behind the Elsevier paywall: **local-retry** stands.
+
 ## Local retry
 1. https://doi.org/10.1016/j.ecolmodel.2015.08.026: the paper plus any "Appendix A. Supplementary data" (the diet
    composition table). Also check the corresponding author's (Gal, Kinneret Limnological Laboratory) or the University

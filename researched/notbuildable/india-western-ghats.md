@@ -65,6 +65,27 @@ local-retry.
 - **Recorded tier:** **appendix (marine saturation; overlap with karnataka-arabian-sea; grey literature).** Worth
   checking only as a substitute if `karnataka-arabian-sea` stays blocked.
 
+## Retry pass (2026-12-21)
+- **Vellayani** resolved to: Bijukumar, A., Regi, S.R. & Smrithi, R. (2015). Trophic structure, interactions and
+  ecosystem attributes of Vellayani Lake, Kerala, India, with special reference to fisheries. *J. Aquatic Biology &
+  Fisheries* 3:63–73.
+  - The copy at `www.keralamarinelife.in/Journals/Vol3-12/04 Bijukumar et al.pdf` is unreachable even though the host is
+    allowed ("connect_unreachable": the host is down or not public). ICAR article 88300 returned 404.
+  - Still **local-retry**.
+- **ICAR IJF 177215, opened:** **PDF 1,067,608 B, 11 pp., sha256
+  `1c0c335e7e5cba1efd65fee8a1bd442ca3d6289a71afc4b3764ad4b0679ca303`**.
+  - Panikkar et al. 2026. Ecological sustainability assessment of the Netravathi-Gurupur estuarine ecosystem in
+    south-west India. *Indian J. Fish.* 73(2):10–20, DOI 10.21077/ijf.2026.73.2.177215-02.
+  - **28 groups** (Table 1: aquatic birds; 18 fish groups; crabs, mud crabs, shrimps, molluscs, insects, zoobenthos,
+    zooplankton, phytoplankton, detritus).
+  - **The diet matrix is not published.** Tables 1–4 are groups, basic estimates, transfer efficiencies and indicators.
+  - New ledger row `netravathi-gurupur-estuary-ecopath`: **appendix (no published matrix; estuary saturation).**
+- **Kerala Lenfest report, opened:** **PDF 1,512,959 B, 37 pp., sha256
+  `a4aebc8afd5861ded71639a0baaba5f5dde5a3cc4d78f8d19e45a45176cfaa8d`**. "The final diet matrix used for the model is
+  given in Supplementary Table", which is not in the report. Diets were "mostly sourced from the Arabian Sea Model
+  Karnataka". `kerala-shelf-ecopath` stays **appendix** (no matrix in the report; derived from `karnataka-arabian-sea`).
+  The local-retry flag is dropped.
+
 ## Local retry
 - Vellayani: https://epubs.icar.org.in/index.php/IJF/article/download/88300/42316/278653 and
   …/177215/66883/536507 (check which is Vellayani). Record the citation, group count, diet table, and file size and

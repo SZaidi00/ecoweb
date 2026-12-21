@@ -298,7 +298,7 @@ priority · status.
 | `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | swept: notbuildable (researched/notbuildable/uganda-lakes.md, 2026-12-21; 1 local-retry lead) |
 | `rwanda-burundi-kivu` | Rwanda, Burundi, eastern DRC | Lake Kivu (EcoBase 515), Volcanoes NP, Nyungwe, Akagera | freshwater, terrestrial-forest | Lead in Part B4 | P1 | swept: notbuildable (researched/notbuildable/rwanda-burundi-kivu.md, 2026-12-21; 1 local-retry lead) |
 | `drc-congo-basin` | DRC & Republic of Congo | Lowland rainforest (Salonga, Ituri), Congo River, Lake Tumba / Mai-Ndombe | terrestrial-forest, freshwater | Continental pass: Congo River has isotope studies only | P1 | swept: notbuildable (researched/notbuildable/drc-congo-basin.md, 2026-12-21; 1 local-retry lead, marine) |
-| `central-africa-forest` | Gabon, Cameroon, Equatorial Guinea (Bioko), Central African Republic (Dzanga-Sangha), São Tomé & Príncipe | Lopé, Dja, Bioko montane forest, Ogooué delta, Nkomi lagoon | terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/central-africa-forest.md, 2026-12-21; 1 local-retry lead) |
+| `central-africa-forest` | Gabon, Cameroon, Equatorial Guinea (Bioko), Central African Republic (Dzanga-Sangha), São Tomé & Príncipe | Lopé, Dja, Bioko montane forest, Ogooué delta, Nkomi lagoon | terrestrial-forest | — | P1 | swept: researched/central-africa-forest.md (2026-12-21; amended in retry pass: 1 Tier 2 high-curation-risk — cameroon-mangrove-ecopath) |
 | `gulf-of-guinea-west` | Côte d'Ivoire, Ghana, Togo, Liberia | Ébrié Lagoon, Volta Lake, Keta Lagoon, Togo shelf, Sapo / Upper Guinea forest | freshwater, estuary | `gulf-of-guinea-shelf` is in the ledger (appendix, access unclear); leads in B4 | P2 | unresearched |
 | `nigeria-benin` | Nigeria & Benin | Niger Delta mangroves, Lake Nokoué, Kainji Lake, Lagos Lagoon | estuary, freshwater | Leads in B4 | P2 | unresearched |
 | `sahel-west` | Mali, Niger, Burkina Faso | Inner Niger Delta, W–Arly–Pendjari parks, Lake Bam, Sahelian temporary ponds | wetland, grassland | — | P1 | swept: notbuildable (researched/notbuildable/sahel-west.md, 2026-12-21; 1 local-retry lead) |
@@ -324,7 +324,7 @@ priority · status.
 | `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | swept: notbuildable (researched/notbuildable/turkmenistan.md, 2026-12-21; no leads) |
 | `afghanistan` | Afghanistan | Band-e-Amir lakes, Wakhan corridor, Sistan wetlands | freshwater, tundra (alpine) | — | P1 | swept: notbuildable (researched/notbuildable/afghanistan.md, 2026-12-21; no leads) |
 | `levant` | Israel, Jordan, Lebanon, Syria, Palestine | Lake Kinneret (Sea of Galilee), Hula wetland, Dead Sea springs, Negev, Azraq oasis | freshwater, desert | `aqaba-reef-carbon-lim` rejected (Jordan); desert sweep: no Negev web | P1 | swept: notbuildable (researched/notbuildable/levant.md, 2026-12-21; 1 local-retry lead — Kinneret, provisional 12) |
-| `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | swept: notbuildable (researched/notbuildable/iraq-mesopotamia.md, 2026-12-21; 1 local-retry lead) |
+| `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | swept: notbuildable (researched/notbuildable/iraq-mesopotamia.md, 2026-12-21; 1 local-retry lead after retry pass) |
 | `yemen-socotra` | Yemen | Socotra, Red Sea & Gulf of Aden coast | desert, marine | Saudi Red Sea already handled | P2 | unresearched |
 | `uae` | United Arab Emirates | Abu Dhabi mangroves & sabkha, Hajar Mountains wadis | desert, estuary | Neighbouring Gulf states swept | P2 | unresearched |
 | `south-caucasus-west` | Georgia & Armenia | Lake Sevan, Colchic forests, Georgian Black Sea coast, Javakheti lakes | freshwater, terrestrial-forest | Azerbaijan swept | P1 | swept: notbuildable (researched/notbuildable/south-caucasus-west.md, 2026-12-21; no leads) |
@@ -333,7 +333,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `india-western-ghats` | Western Ghats & Kerala | Shola forests, Silent Valley, Periyar, Vembanad backwaters | terrestrial-forest, wetland | — | P1 | swept: notbuildable (researched/notbuildable/india-western-ghats.md, 2026-12-21; 2 local-retry leads) |
+| `india-western-ghats` | Western Ghats & Kerala | Shola forests, Silent Valley, Periyar, Vembanad backwaters | terrestrial-forest, wetland | — | P1 | swept: notbuildable (researched/notbuildable/india-western-ghats.md, 2026-12-21; 1 local-retry lead after retry pass) |
 | `india-west-coast-shelf` | Kerala, Goa & Gujarat shelves | Kerala & NE Arabian Sea Ecopath models | marine | `karnataka-arabian-sea` is blocked (A2) | P3 | unresearched |
 | `india-thar-gujarat` | Thar & Gujarat | Thar Desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | Pakistan sweep's Thar queries covered only the Pakistani side | P1 | swept: notbuildable (researched/notbuildable/india-thar-gujarat.md, 2026-12-21; no leads) |
 | `india-east-coast-lagoons` | East coast | Chilika, Pulicat, Kolleru, Godavari delta | estuary, freshwater | — | P2 | unresearched |

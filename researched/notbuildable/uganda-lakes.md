@@ -87,3 +87,8 @@
   - Download the full text if it is open, or note the embargo.
   - Record the functional groups and whether a diet-composition matrix table is printed. Give its table number, the
     group count per lake, and the file size and sha256.
+
+## Retry pass (2026-12-21)
+- `lirias.kuleuven.be/4147796` redirects to `kuleuven.limo.libis.be/discovery/search?…LIRIAS4147796…`. The owner
+  allowed that host, but the page is a JavaScript discovery app (4,811 B shell, no record data).
+- The Lake Edward thesis stays **local-retry**: open it in a browser.

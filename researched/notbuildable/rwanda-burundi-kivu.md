@@ -62,9 +62,14 @@
 
 ### Lake Ihema (Akagera) multispecies trophic model — `lake-ihema-ecopath`
 - **Source:** Mavuti et al. (1996), *Hydrobiologia* 321, DOI 10.1007/BF00023166.
-- **Data access:** **INACCESSIBLE (local-retry):** the Springer identity redirect and the ITC host are both blocked here.
-  Group count unknown. 1990s ECOPATH II lake models in this series ran 7–16 groups, so the 15-node gate is uncertain.
-- **Tier:** **appendix (access).**
+- **Retry pass (2026-12-21, after the owner allowed `filetransfer.itc.nl`):**
+  - `GET https://filetransfer.itc.nl/pub/naivasha/mavuti1996.pdf` → **PDF 730,884 B, 12 pp., sha256
+    `3f3ef11950091c42604c2d32cc39ff87ed215136f08772413ec06d48080b32df`** (OmniPage OCR scan).
+  - Table 2 (Ihema inputs) and Table 4 (Ihema diet matrix) list **12 groups**: fish-eating birds, catfishes,
+    tilapiines, *Harpagochromis*, insectivorous haplochromines, planktivorous haplochromines, other fishes,
+    zooplankton, zoobenthos, phytoplankton, benthic producers, detritus.
+  - Lake Naivasha (Tables 1 and 3) has 11.
+- **Tier:** **rejected (12 groups < 15).** Lake Naivasha (Kenya) is also too small (11).
 
 ### Other leads (rejected)
 - **Lake Mugesera *Haplochromis* gut contents** (Janssens de Bisthoven et al., *Belg. J. Zool.* 120). A single
@@ -72,7 +77,7 @@
 - **Volcanoes, Nyungwe, Akagera (terrestrial):** no web, composite or diet matrix found. **No lead.**
 
 ## Local retry
-- Lake Ihema / Naivasha (Mavuti et al. 1996):
+- Resolved in the retry pass (see above). Kept for the record:
   - author copy: https://filetransfer.itc.nl/pub/naivasha/mavuti1996.pdf
   - publisher: https://doi.org/10.1007/BF00023166
   - Record the Lake Ihema group count and diet-table number, plus the file size and sha256.

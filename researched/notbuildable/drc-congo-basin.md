@@ -64,7 +64,14 @@ appendix (access), local-retry.
   found. It is marine/estuary (already the best-covered biomes), so it should be revisited with `angola` (P2), the
   nearest coastal row.
 
-## Local retry
+## Retry pass (2026-12-21)
+- After the owner allowed `www.cbd.int`: `GET …/ebsa-sea-01-submission-drc-06-fr.pdf` → **PDF 1,517,311 B, 68 pp., sha256
+  `d4ddac0c3dd5ac8c650c78e6487fbf2a4e4173b51e65fae8a8b50e3798e66beb`**. It is Mongolu Bongu's fisheries-indicator report.
+  The only Ecopath mention is a reference (Christensen & Walters 2004). **There is no group list or diet matrix.**
+- `drc-coast-ecopath` stays **appendix (access)**: EcoBase withholds model 509, and the thesis is not online. The
+  local-retry flag is dropped; there is nothing further to fetch.
+
+## Local retry (resolved — kept for the record)
 - https://www.cbd.int/doc/meetings/mar/ebsa-sea-01/other/ebsa-sea-01-submission-drc-06-fr.pdf
   - Check for an Ecopath group list and diet matrix.
   - If found, record the file size, sha256, table number and group count.

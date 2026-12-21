@@ -45,6 +45,31 @@ fish-diet studies is appendix (access), **local-retry**.
   geography 3 (no Middle East wetland web is built), cost 2, recognition 2 = 11.
 - **Recorded tier:** **appendix (access), local-retry.** Re-score once a table is read.
 
+## Retry pass (2026-12-21)
+After the owner allowed the regional hosts:
+- `faculty.uobasrah.edu.iq/…/1609225310.pdf` → PDF 283,282 B, sha256
+  `716379cdfe5cf29029069ef60bd9db89b6324901d1bd02f08ba67d2eabf1fc50`.
+  - Mohamed et al. 2012, *Ecohydrol. Hydrobiol.* 12(1):65–74, DOI 10.2478/v10104-012-0006-2 (Chybayish marsh fish
+    assemblage).
+  - Diets are given **only as an IRI bar figure (Fig. 2)**. **Rejected (figures only; partial fish subweb).**
+- `faculty.uobasrah.edu.iq/…/1693733477.pdf` → PDF 1,365,997 B, sha256
+  `8b6263c9aec4ad6e030fd33c14fa09394cccdec3097de1a0b637ac88105cbb37`.
+  - Mohamed & Abood 2021, *World J. Adv. Res. Rev.* (14 Shatt al-Arab fish species).
+  - Diet IRI is given **only in Fig. 2**. The tables hold Levins breadth (Table 2), Jaccard overlap (Table 3) and a
+    comparison (Table 4). **Rejected (figures only; partial fish subweb).**
+- e-Marefa records BIM-116945 (*Marsh Bulletin* 1(1):9–18, 2006; 11 Al-Hammar species) and BIM-115581 (*Marsh
+  Bulletin* 4(1):21–35, 2009). Bibliographic pages only; full text is a subscription (walled; not bypassed).
+- `iasj.rdd.edu.iq` PDFs: the connection closed mid-exchange twice (network failure). Still **local-retry**.
+- **Kadhim thesis, opened:** `flore.unifi.it/retrieve/e398c37e-…/Kadhim Final thesis.pdf` → **PDF 7,434,582 B,
+  201 pp., sha256 `aa005e286baab57517edfe50e21b470aa78b48b5bff567a1283f6a4f17c3cc10`**.
+  - Al-Zireg, K.J.L. (2019). *Functional diversity and some ecological aspects of fish community in Hawr Ad Dalmaj
+    marsh, Southern Iraq.* PhD thesis, University of Florence.
+  - Its food web is **Fig. 7, "Principal pathways of energy flow in the food web of fish"**, a schematic of fish guilds.
+    The only diet table is for one species (*Planiliza abu*).
+  - **Rejected (schematic figure only; no matrix).**
+- `mesopotamian-marsh-fish-diets` stays **appendix (access), local-retry**, now narrowed to the two *Marsh Bulletin*
+  papers.
+
 ## Local retry
 - Open the e-Marefa records BIM-116945 and BIM-115581, and the uobasrah.edu.iq publication PDFs 1609225310.pdf and
   1693733477.pdf. Find which holds the 11-species Al-Hammar table and the 2009 restored-marsh table.
