@@ -212,6 +212,7 @@ Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
 | `nz-stream-webs` | 2 | assumed | `researched/nz-stream-webs.md` | 2026-12-21 |
+| `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
 
 ---
 
