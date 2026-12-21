@@ -943,3 +943,10 @@ For every candidate, record:
 | del-mar-kelp-bed-web | USA — Del Mar (California) giant kelp bed web, 21 nodes (Rosenthal et al. 1974; Mangal 94) | 2 | researched — researched/us-california-inland.md | — | — |
 | san-diego-sand-bottom-web | USA — San Diego sand-bottom community web, 24 nodes (Clarke et al. 1967; Mangal 83) | 2 | researched — researched/us-california-inland.md | — | — |
 | california-current-ewe | USA — California Current EwE models, 36–92 groups (Field 2004; Walters et al. 2010; Koehn et al. 2016; EcoBase 519/521) | appendix (size; marine) | researched — researched/us-california-inland.md | — | — |
+| prince-william-sound-prespill-ecopath | USA — Prince William Sound (Alaska) pre-spill 1980s Ecopath, 19 groups (Dalsgaard, Pauly & Okey 1997; EcoBase 2) | 1 | researched — researched/alaska-interior.md | — | — |
+| ivishak-arctic-stream-webs | USA — Ivishak (North Slope, Alaska) spring vs mountain stream webs, 37–45 nodes (Parker & Huryn 2006, Freshw Biol 51:1249; Mangal 1526–1529) | 2 | researched — researched/alaska-interior.md | — | — |
+| western-aleutians-otter-web | USA — Western Aleutians sea otter–urchin–kelp web with prehistoric Aleuts, 15 nodes (Simenstad et al. 1978, Science 200:403; Mangal 1281/1282) | 2 | researched — researched/alaska-interior.md | — | — |
+| aleutian-islands-sea-lion-ewe | USA — Aleutian Islands 1963 EwE, Steller sea lion stages, 40 groups (Guénette et al. 2006; EcoBase 252) | 2 | researched — researched/alaska-interior.md | — | — |
+| torch-bay-intertidal-web | USA — Torch Bay (SE Alaska) rocky intertidal web, 26 nodes (Paine 1980; Mangal 1486) | 2 | researched — researched/alaska-interior.md | — | — |
+| prince-william-sound-okey-ewe | USA — Prince William Sound 1994 EwE, 48 groups (Okey & Wright 2004; EcoBase 279) | appendix (alternate of prince-william-sound-prespill-ecopath) | researched — researched/alaska-interior.md | — | — |
+| arctic-coastal-plain-lake-diets | USA — Arctic Coastal Plain (Alaska) lake fish diets 2011–2013 (USGS Alaska Science Center) | appendix (raw diets; no published matrix) | researched — researched/alaska-interior.md | — | — |
