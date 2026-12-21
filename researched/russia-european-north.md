@@ -24,8 +24,7 @@ Search box: lat 60 to 70.5, lon 28 to 60.
 ## Candidates
 
 ### nenets-tundra-web — Tier 1 (score 12)
-- **Source:** Legagneux P., Gauthier G., Lecomte N., Schmidt N.M., Reid D., Cadieux M.-C., Berteaux D., Bêty J.,
-  Krebs C.J., Ims R.A., Yoccoz N.G., Morrison R.I.G., Leroux S.J., Loreau M., Gravel D. 2014. Arctic ecosystem
+- **Source:** Legagneux P. et al. 2014 (full author list not confirmed this session). Arctic ecosystem
   structure and functioning shaped by climate and herbivore body size. *Nature Climate Change* 4:379–383.
   DOI 10.1038/nclimate2168. The article is paywalled. The web is taken from the **GATEWAy** compilation (Brose et al.,
   CC BY; local Netzschleuder bundle `dl/gw`), where every edge cites "Legagneux et al. (2014)".
