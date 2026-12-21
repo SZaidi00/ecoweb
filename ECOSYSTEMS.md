@@ -770,3 +770,5 @@ For every candidate, record:
 | chalakudy-river-ewe | India — Chalakudy River, Kerala (EwE, 12 groups) | rejected (12 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
 | keoladeo-wetland | India — Keoladeo (Bharatpur) seasonal wetland | rejected (no resolved matrix) | researched — researched/notbuildable/india-thar-gujarat.md (descriptive sources only) | — | — |
 | central-india-tiger-prey | India — Central Indian forests carnivore–prey (Kanha/Pench/Tadoba scat diets) | rejected (partial carnivore–prey subweb) | researched — researched/notbuildable/india-central-forests.md | — | — |
+| kaptai-lake-ecopath | Bangladesh — Kaptai Lake reservoir (Ecopath, Chakma et al. 2026; EcoBase 790) | rejected (13 groups < 15) | researched — researched/notbuildable/bangladesh-inland.md (EcoBase XML opened) | — | — |
+| kaptai-2020-ecopath | Bangladesh — Kaptai reservoir preliminary Ecopath (Khatun et al. 2020) | appendix (access) | researched — researched/notbuildable/bangladesh-inland.md (Springer bot challenge; local-retry) | — | — |
