@@ -995,3 +995,4 @@ For every candidate, record:
 | tasmanian-seamounts-ewe | Australia — Tasmanian Seamounts Marine Reserve EwE, orange roughy & corals, 25 groups (Bulman, Butler & Condie 2002; EcoBase 407) | 2 | researched — researched/aus-tasmania-alps.md | — | — |
 | tasmanian-waters-ewe | Australia — Tasmanian waters EwE, 47 groups (Watson et al. 2013, Ecol Model; EcoBase 703) | 2 | researched — researched/aus-tasmania-alps.md | — | — |
 | tasmanian-midslope-ewe | Australia — southern Tasmania mid-slope demersal fish EwE (Bulman PhD thesis, UTAS) | appendix (tables unseen) | researched — researched/aus-tasmania-alps.md | — | — |
+| nz-pine-harvest-stream-webs | New Zealand — Otago/Catlins streams after pine-plantation harvest, 57–69 nodes ×12 (Thompson & Townsend 2004, NZ J Mar Freshw Res 38:595; Mangal 1569–1580) | 2 | researched — researched/nz-inland-terrestrial.md | — | — |
