@@ -803,3 +803,9 @@ For every candidate, record:
 | manus-reef-fish-network | Papua New Guinea — Manus target reef-fish predator–prey network (JCU dataset; ~60 spp) | rejected (model-inferred links; fish-only partial subweb) | researched — researched/notbuildable/png-solomons.md | — | — |
 | cape-sandy-beach-web | South Africa — Cape Peninsula intertidal sandy-beach web (Brown 1964, S Afr J Sci; Mangal 1521) | 2 | researched — researched/south-africa-fynbos-karoo.md | — | — |
 | kruger-large-mammal-predation | South Africa — Kruger large-carnivore × ungulate kill-record web (Owen-Smith & Mills 2008, J Anim Ecol 77:173–183) | appendix (two-level subweb, no producers; access; local-retry) | researched — researched/notbuildable/south-africa-savanna-lowveld.md | — | — |
+| ebrie-lagoon-ecopath | Côte d’Ivoire — Ébrié Lagoon Ecopath, 42 groups (Villanueva et al. 2006, Ecol. Model. 197:461–477; open Archimer AAM) | 2 | researched — researched/gulf-of-guinea-west.md | — | — |
+| keta-lagoon-ecopath | Ghana — Keta Lagoon EwE, 17 groups (W. Afr. J. Appl. Ecol. 2024) | appendix (access: host reset; local-retry; provisional 10) | researched — researched/gulf-of-guinea-west.md | — | — |
+| sakumo-lagoon-ecopath | Ghana — Sakumo Lagoon Ecopath (Pauly 2002; EcoBase 224) | rejected (13 groups; richness) | researched — researched/gulf-of-guinea-west.md | — | — |
+| ghana-shelf-ecopath-2005 | Ghana — continental shelf Ecopath (Osei & Ayivi 2011; EcoBase 515) | rejected (13 groups; richness) | researched — researched/gulf-of-guinea-west.md | — | — |
+| liberia-shelf-ecopath | Liberia — continental shelf Ecopath (Kay 2011; EcoBase 513) | rejected (14 groups; richness) | researched — researched/gulf-of-guinea-west.md | — | — |
+| togo-shelf-ecopath | Togo — continental shelf Ecopath (Sedzro 2011; EcoBase 516, 16 groups) | appendix (access; dissemination false; GCLME report) | researched — researched/gulf-of-guinea-west.md | — | — |
