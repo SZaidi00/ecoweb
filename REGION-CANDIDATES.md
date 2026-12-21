@@ -367,7 +367,7 @@ priority · status.
 | `indonesia-papua` | Bird's Head & Papua | Raja Ampat, Cenderawasih Bay, Lorentz NP, Lake Sentani | marine (reef), terrestrial-forest | — | P2 | swept: researched/indonesia-papua.md (Tier 2 raja-ampat-reef-ecopath) |
 | `philippines-beyond-danajon` | Philippines | Laguna de Bay, Taal Lake, Lake Lanao, Lingayen Gulf (B4 lead), Manila Bay, Tubbataha | freshwater, marine | `danajon-reef` is built | P2 | swept: researched/philippines-beyond-danajon.md (Tier 2 laguna-de-bay, bolinao, leyte-gulf, visayan-sea[prov]; 3 appendix) |
 | `brunei-singapore` | Brunei & Singapore | Brunei Bay, Temburong forest, Johor Strait, Singapore reservoirs | terrestrial-forest, marine | Malaysia sweep covered the neighbouring states | P3 | unresearched |
-| `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | — | P2 | unresearched |
+| `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | — | P2 | swept: notbuildable (no leads) |
 
 ### Russia & Eastern Europe (outside Baikal & southern Siberia)
 
