@@ -897,3 +897,7 @@ For every candidate, record:
 | lake-erie-central-basin-ewe | Lake Erie — central basin hypoxia EwE, 33 groups (Zhang et al. 2023; U. Michigan supplement) | appendix (access; host blocked; local-retry) | researched — researched/na-great-lakes.md | — | — |
 | lake-superior-ecopath-2001-2016 | Lake Superior — Ecopath 2001–2016 (USGS data release, CC0; J Great Lakes Res 2021) | appendix (access; host blocked; local-retry) | researched — researched/na-great-lakes.md | — | — |
 | lake-ontario-ecopath-halfon | Lake Ontario — Ecopath (Halfon & Schito 1993, ICLARM CP 26:29; EcoBase 200) | rejected (14 groups) | researched — researched/na-great-lakes.md | — | — |
+| maine-forest-stream-web | USA — Maine forest stream web, 105 nodes (Thompson & Townsend 2003, Ecology 84; Web of Life FW_011) | 2 | researched — researched/us-northeast-inland.md | — | — |
+| ithaca-dung-insect-web | USA — Ithaca (NY) cattle-dung arthropod succession web, 26 nodes (Valiela 1974; Mangal 1507/1508) | 2 | researched — researched/us-northeast-inland.md | — | — |
+| adirondack-havens-lake-webs | USA — 49 further Adirondack lake pelagic webs (Havens 1992, Science 257:1107; Mangal 1216–1265) | appendix (alternates of bridge-brook-lake) | researched — researched/us-northeast-inland.md | — | — |
+| lake-champlain-ewe | USA — Lake Champlain whole-lake EwE, alewife & lake trout (Lesser et al. 2024, J Great Lakes Res 50:102249) | appendix (access; Elsevier; local-retry) | researched — researched/us-northeast-inland.md | — | — |
