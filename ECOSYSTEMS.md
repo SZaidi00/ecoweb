@@ -851,3 +851,4 @@ For every candidate, record:
 | san-miguel-bay-ecopath | Philippines — San Miguel Bay small-scale fisheries Ecopath (Bundy & Pauly 2001, Fish Res 53:263; EcoBase 129) | appendix (access; EcoBase withheld) | researched — researched/philippines-beyond-danajon.md | — | — |
 | nenets-tundra-web | Russia — Nenets (European Arctic) tundra vertebrate web, 24 nodes (Legagneux et al. 2014, Nat Clim Change 4:379; GATEWAy) | 1 | researched — researched/russia-european-north.md | — | — |
 | yamal-tundra-web | Russia — Yamal (West Siberian Arctic) tundra vertebrate web, 22 nodes (Legagneux et al. 2014; GATEWAy) | 2 | researched — researched/russia-siberian-arctic.md | — | — |
+| okhotsk-sea-ecopath | Russia — Sea of Okhotsk Ecopath in a subarctic Pacific food-web model report (series unconfirmed; Hamburg epub Report25) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/russia-far-east.md | — | — |
