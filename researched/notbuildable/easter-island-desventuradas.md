@@ -18,7 +18,7 @@
   → hits:
   - "Tracing trophic pathways through the marine ecosystem of Rapa Nui (Easter Island)" (*Aquat. Conserv.* 2021): stable isotopes plus MixSIAR. Isotope-only, so rejected under precedent.
   - **Porobic J., Fulton E.A., Parada C., Frusher S., Ernst B., Manríquez P. 2019. The impact of fishing on a highly vulnerable ecosystem, the case of Juan Fernández Ridge ecosystem. *PLOS ONE* 14(2):e0212485. DOI 10.1371/journal.pone.0212485. CC BY.** This is an Atlantis end-to-end model.
-  - Ernst et al. 2010 (*PLOS ONE*, DOI 10.1371/journal.pone.0013670): *Jasus frontalis* lobster stock dynamics. Not a web.
+  - a 2010 *PLOS ONE* paper (DOI 10.1371/journal.pone.0013670; authors not confirmed this session): *Jasus frontalis* lobster stock dynamics. Not a web.
 - **Opened:** the Porobic et al. article page on journals.plos.org, plus supplements S1 (s002, the functional-group table) and S6 (s007, the predator–prey information sources).
   - **S1:** about 30 functional groups. They include J.F. spiny lobster *Jasus frontalis*, golden crab *Chaceon chilensis*, J.F. morwong, moray eels, yellowtail amberjack, alfonsino, orange roughy, *Octopus crusoe*, *Squalus* sharks, J.F. fur seal, small and large pelagic and benthic fish, sea urchins, coral, zooplankton, macroalgae and phytoplankton. S6 also lists dolphins, seabirds and squid.
   - **S6:** lists **only the species and references used** for the predator–prey relationships, built "based on literature reviews". **No diet or availability (pPREY) matrix is published** in the article or the supplements seen.
