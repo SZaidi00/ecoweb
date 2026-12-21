@@ -987,3 +987,7 @@ For every candidate, record:
 | port-phillip-bay-ewe | Australia — Port Phillip Bay (Victoria) EwE, 34 groups (Fulton & Smith 2002; EcoBase 431) | 2 | researched — researched/aus-murray-darling.md | — | — |
 | east-bass-strait-ewe | Australia — East Bass Strait shelf EwE, 59 groups (Bulman et al.; EcoBase 406) | appendix (size) | researched — researched/aus-murray-darling.md | — | — |
 | darwin-harbour-ecopath | Australia — Darwin Harbour Ecopath, 21 groups (EcoBase 37; reference not in index) | appendix (withheld; no citation) | researched — researched/notbuildable/aus-top-end-kimberley.md | — | — |
+| cockburn-sound-ewe | Australia — Cockburn Sound (WA) EwE, 73 groups (Lozano-Montes et al. 2024; EcoBase 774) | appendix (size) | researched — researched/notbuildable/aus-southwest.md | — | — |
+| jurien-bay-ewe | Australia — Jurien Bay (WA) marine-reserve EwE, 80 groups (Lozano-Montes et al. 2011; EcoBase 456) | appendix (size) | researched — researched/notbuildable/aus-southwest.md | — | — |
+| kimberley-mse-ewe | Australia — Kimberley coast EwE, 59 groups (CSIRO Kimberley MSE) | appendix (size; belongs to aus-top-end-kimberley) | researched — researched/notbuildable/aus-southwest.md | — | — |
+| nw-shelf-jems-ewe | Australia — North West Shelf JEMS EwE (data.gov.au) | appendix (not opened; likely size) | researched — researched/notbuildable/aus-southwest.md | — | — |
