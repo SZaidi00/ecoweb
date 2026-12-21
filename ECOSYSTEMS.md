@@ -1047,3 +1047,10 @@ For every candidate, record:
 | northern-gulf-of-mexico-ewe | USA — Northern Gulf of Mexico EwE, 66–75 groups (EcoBase 740/786) | appendix (size) | researched — researched/us-gulf-florida.md | — | — |
 | gulf-of-mexico-1950-ewe | USA/Mexico — Gulf of Mexico shelf EwE 1950, 48 groups (Walters et al. 2008; EcoBase 520) | appendix (alternate) | researched — researched/us-gulf-florida.md | — | — |
 | barataria-bay-ewe | USA — Barataria Bay (Louisiana) EwE vs CASM (source to locate) | appendix (unseen) | researched — researched/us-gulf-florida.md | — | — |
+| eastern-scotian-shelf-ecopath | Canada — Eastern Scotian Shelf Ecopath before/after cod collapse (1980/1995), 39 groups (Bundy 2004, Can Tech Rep; EcoBase 40/41) | 2 | researched — researched/canada-atlantic.md | — | — |
+| newfoundland-shelf-ecopath | Canada — Newfoundland–Labrador shelf (2J3KL) Ecopath 1985–87, 31 groups (Bundy 2002, FCRR; EcoBase 655) | 2 | researched — researched/canada-atlantic.md | — | — |
+| northern-gulf-st-lawrence-ecopath | Canada — Northern Gulf of St. Lawrence Ecopath mid-1980s, 32 groups (Morissette et al. 2003; EcoBase 116/462) | 2 | researched — researched/canada-atlantic.md | — | — |
+| st-lawrence-tide-pool-webs | Canada — St. Lawrence estuary rocky tide-pool webs ×28, 10–27 nodes (Mendonça et al. 2018; GATEWAy) | 2 | researched — researched/canada-atlantic.md | — | — |
+| southern-gulf-st-lawrence-ecopath | Canada — Southern Gulf of St. Lawrence Ecopath mid-1980s, 30 groups (Savenkoff et al. 2004; EcoBase 145) | appendix (alternate of northern-gulf-st-lawrence-ecopath) | researched — researched/canada-atlantic.md | — | — |
+| newfoundland-50-group-ecopath | Canada — Newfoundland/Grand Banks Ecopath 1900/1980/1990, 50 groups (Heymans 2003; Ainsworth & Sumaila 2005; EcoBase 105/107/108/518) | appendix (size) | researched — researched/canada-atlantic.md | — | — |
+| newfoundland-labrador-2018-ewe | Canada — NL shelf & Grand Banks EwE 2018, 42–45 groups (Wudrick; EcoBase 781/782) | appendix (alternate) | researched — researched/canada-atlantic.md | — | — |
