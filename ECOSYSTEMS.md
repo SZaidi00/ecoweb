@@ -787,3 +787,5 @@ For every candidate, record:
 | tonle-sap-ecopath | Cambodia — Tonlé Sap flood-pulse lake Ecopath (Chea et al. 2016, Ecol. Model. 323:1–11) | appendix (access; Elsevier; local-retry; provisional 13) | researched — researched/notbuildable/cambodia.md | — | — |
 | nam-ngum-reservoir-ecopath | Laos — Nam Ngum reservoir Ecopath (Jutagate et al., J. Fish. Environ. 24:1–14) | appendix (access; host blocked; local-retry; provisional 11; group count unknown) | researched — researched/notbuildable/laos.md | — | — |
 | grand-caricaie-marsh-webs | Switzerland — Grand Caricaie wet-meadow marsh webs, Lake Neuchâtel (Cattin Blandenier 2004 via GATEWAy; 8 webs, 125–211 taxa) | 2 | researched — researched/alpine-europe.md | — | — |
+| balaton-ecopath-2022 | Hungary — Lake Balaton Ecopath, aggregated (Patonai & Fábián 2022, Community Ecol. 23:439–451) | rejected (8 nodes; richness) | researched — researched/notbuildable/hungary.md | — | — |
+| balaton-ecopath-biro-2002 | Hungary — Lake Balaton original Ecopath (Bíró 2002; citation unconfirmed) | appendix (unconfirmed group count + access; local-retry) | researched — researched/notbuildable/hungary.md | — | — |
