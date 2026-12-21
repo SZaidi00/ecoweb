@@ -2,8 +2,9 @@
 
 **Researched:** 2026-12-21 · **Part D row:** `high-seas-pelagic` (P3)
 **Verdict:**
+- **Tier 1:** `eastern-tropical-pacific-tuna-ecopath` (12).
 - **Tier 2:** `central-atlantic-oceanic-ecopath` (10), `tropical-epipelagic-parin-web` (10), `pacific-upwelling-plankton-web` (9).
-- **Appendix:** `north-atlantic-oceanic-ecopath`, `eastern-tropical-pacific-tuna-ecopath`, `central-north-pacific-pelagic-ecopath`, `western-pacific-warm-pool-ewe`, `tropical-indian-ocean-pelagic-ecopath`.
+- **Appendix:** `north-atlantic-oceanic-ecopath`, `central-north-pacific-pelagic-ecopath`, `western-pacific-warm-pool-ewe`, `tropical-indian-ocean-pelagic-ecopath`.
 - **Not found:** no Sargasso Sea web.
 
 **Scope:** North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill (krill webs are in `antarctic-ross-peninsula` and `falklands-south-georgia`).
@@ -16,6 +17,15 @@
 - **Web searches** (verbatim):
   - `"North Pacific Subtropical Gyre" OR "Eastern Tropical Pacific" OR "Sargasso Sea" OR "Southern Ocean" pelagic Ecopath OR "food web" diet matrix supplementary tuna`
   - `Sargasso Sea OR "Bermuda Atlantic" OR "North Pacific Subtropical Gyre" OR "Indian Ocean" pelagic ecosystem model Ecopath functional groups published diet composition table open access`
+
+## Tier 1
+- **eastern-tropical-pacific-tuna-ecopath (12):**
+  - **Source:** Olson R.J., Watters G.M. 2003. A model of the pelagic ecosystem in the eastern tropical Pacific Ocean. *Inter-American Tropical Tuna Commission Bulletin* 22(3):135–248. Open PDF at www.iattc.org, read this session. EcoBase 42 is the same model but is not disseminated.
+  - **Read:** **Table 3a, the full diet matrix** of the final model (ETP7), and Table 2a (B, P/B, Q/B, EE). **38 living groups** plus detritus and outside prey; 36 consumers and **315 non-zero diet entries**.
+  - **Check:** 27 of the 36 predator columns sum to 1. In the other nine, a few cells are shifted between neighbouring columns in the PDF text layer; together the nine sum to 9.000. Read those cells from the page image: predators 11, 12, 22, 23 and 25–29.
+  - **Groups:** spotted and mesopelagic dolphins, baleen and toothed whales, pursuit and grazing birds, sea turtles, sharks, rays, large and small yellowfin, bigeye, marlin, sailfish, swordfish, dorado and wahoo, skipjack, albacore, bluefin, *Auxis*, flyingfishes, cephalopods, crabs and plankton.
+  - **Story:** the tuna–dolphin fishery behind "dolphin-safe" tuna, with yellowfin, spotted dolphins and seabirds feeding together.
+  - **Scores:** data 3 · story 3 · geo 1 · cost 2 (38 → ~25; large/small pairs merge easily) · rec 3 = **12**.
 
 ## Tier 2
 - **central-atlantic-oceanic-ecopath (10):**
@@ -36,19 +46,15 @@
 
 ## Appendix
 - **north-atlantic-oceanic-ecopath (alternate of `central-atlantic-oceanic-ecopath`):** same chapter; EcoBase 111 (1950) and 112 (1997). The same 38 groups, 232 links.
-- **eastern-tropical-pacific-tuna-ecopath (`local-retry`):** Olson R.J., Watters G.M. 2003. A model of the pelagic ecosystem in the eastern tropical Pacific Ocean. *IATTC Bulletin*, pp. 135–248 (volume to confirm). 39 groups per EcoBase 42. **Best lead in this row:** if its diet table is readable, rescore it; the tuna–dolphin fishery story is strong.
-- **central-north-pacific-pelagic-ecopath (`local-retry`):** *MEPS* 549:9–25 (2016; authors to confirm), a model of the Hawaii longline area, NOAA repository copy. Older versions: Cox et al. 2002 (26 groups, EcoBase 33), Kitchell et al. 2002 (22 groups, EcoBase 134), Essington 2006 (16 groups, EcoBase 428).
-- **western-pacific-warm-pool-ewe (`local-retry`):** WCPFC meeting papers, forwarded from `melanesia-west-polynesia`. Citation to confirm.
+- **central-north-pacific-pelagic-ecopath (diet table `local-retry`):** Choy C.A., Wabnitz C.C.C., Weijerman M., Woodworth-Jefcoats P.A., Polovina J.J. 2016. Finding the way to the top: how the composition of oceanic mid-trophic micronekton groups determines apex predator biomass in the central North Pacific. *Mar. Ecol. Prog. Ser.* 549:9–25. DOI 10.3354/meps11680. Open access; the NOAA repository PDF was read. 41 groups (Table 1): blue sharks, swordfish, marlins, tunas (adult and juvenile), mahi-mahi, lancetfish, opah, whales, nine micronekton groups. The diet matrix is only in **Table S2** of the int-res supplement. **Provisional 11** (data 3 · story 2 · geo 1 · cost 2 · rec 3) if S2 is readable. Older versions: Cox et al. 2002 (26 groups, EcoBase 33), Kitchell et al. 2002 (22 groups, EcoBase 134), Essington 2006 (16 groups, EcoBase 428).
+- **western-pacific-warm-pool-ewe (`inaccessible` here):** WCPFC meeting papers, forwarded from `melanesia-west-polynesia`. The site answers with a browser check, which was not bypassed. Citation to confirm.
 - **tropical-indian-ocean-pelagic-ecopath (not opened):** IOTC-2024-WPEB20AS-23, forwarded from `wio-islands`. Diet table not checked.
 
 ## Rejected (not ledgered)
 - **Mangal 1280** (Shushkina & Vinogradov 1979, tropical pelagic): 14 nodes.
 
 ## Local retry
-Hosts blocked here:
-- https://iattc.org/GetAttachment/e121271c-ffc6-4fbd-9451-b95b6cd5163b/A%20model%20of%20the%20pelagic%20ecosystem%20in%20the%20eastern%20tropical%20Pacific%20Ocean
-- https://repository.library.noaa.gov/view/noaa/65271/noaa_65271_DS1.pdf (central North Pacific)
-- https://swfsc-publications.fisheries.noaa.gov/publications/CR/2004/2004Hinke.pdf (compares the ETP and central North Pacific models)
-- https://meetings.wcpfc.int/file/1787/download and https://meetings.wcpfc.int/file/2105/download
-
-Not tried here: the IOTC document IOTC-2024-WPEB20AS-23.
+- Choy et al. 2016 supplement, Table S2 (host blocked here): www.int-res.com/articles/suppl/m549p009_supp.pdf
+- Hinke et al. 2004, comparing the ETP and central North Pacific models (host blocked here): https://swfsc-publications.fisheries.noaa.gov/publications/CR/2004/2004Hinke.pdf
+- WCPFC papers, by hand in a browser: https://meetings.wcpfc.int/file/1787/download and https://meetings.wcpfc.int/file/2105/download
+- Not tried here: the IOTC document IOTC-2024-WPEB20AS-23.

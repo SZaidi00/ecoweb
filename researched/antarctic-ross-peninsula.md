@@ -57,6 +57,6 @@
 - **Lead, not opened:** Ballerini T. et al. 2014. *Prog. Oceanogr.* 122:10–29. DOI 10.1016/j.pocean.2013.11.007. 24 groups.
 
 ## Local retry
-- Pinkerton et al. 2010: https://www.ccamlr.org/en/system/files/science_journal_papers/01pinkerton-et-al.pdf (host blocked here).
+- Pinkerton et al. 2010: https://www.ccamlr.org/en/system/files/science_journal_papers/01pinkerton-et-al.pdf (the host was allowed later in the session, but this link and the article landing page both returned 404; find the current link on the CCAMLR site).
 - Marina et al. 2018 author PDF: https://lsaravia.github.io/publication/marina-2018/marina-2018.pdf (host blocked here; the data were read from figshare).
 - Scotia Sea network supplement: https://repository.essex.ac.uk/32539/7/Scotia_Sea_foodweb_network_PDF_supplements-1.pdf (host blocked here).
