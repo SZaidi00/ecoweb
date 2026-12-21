@@ -969,3 +969,7 @@ For every candidate, record:
 | sechura-bay-enso-ewe | Peru — Sechura Bay EwE over an ENSO cycle, 21 groups (Taylor et al. 2008, Helgol Mar Res 62:15; EcoBase 489) | 2 | researched — researched/peru.md | — | — |
 | peru-1953-guenette-ewe | Peru — Peruvian upwelling 1953 EwE, 28 groups (Guénette, Christensen & Pauly 2008; EcoBase 439) | appendix (alternate of peru-upwelling-guano-ecopath) | researched — researched/peru.md | — | — |
 | peruvian-bays-la-nina-ewe | Peru — Sechura & Independencia bays La Niña 2007/08 EwE (Del Solar et al. 2022, Front Mar Sci 9:829424) | appendix (alternate; supplement unread) | researched — researched/peru.md | — | — |
+| barra-del-chuy-sandy-beach-ecopath | Uruguay — Barra del Chuy dissipative sandy beach Ecopath, yellow clam, 20 groups (Lercari, Bergamino & Defeo 2010, Ecol Model 221:2751; EcoBase 568) | 2 | researched — researched/uruguay.md | — | — |
+| laguna-de-rocha-ecopath | Uruguay — Laguna de Rocha coastal lagoon Ecopath, 27 groups (Milessi et al. 2010, Ecol Model 221:2859) | appendix (access; Elsevier; not in EcoBase index) | researched — researched/uruguay.md | — | — |
+| uruguay-lagoon-fishers-ewe | Uruguay — coastal lagoon EwE with fishers' knowledge, 23 groups (Malfatti et al. 2024, AEHM 26(3)) | appendix (access; lagoon to confirm) | researched — researched/uruguay.md | — | — |
+| arachania-sandy-beach-ecopath | Uruguay — Arachania reflective sandy beach Ecopath, 9 groups (Lercari et al. 2010; EcoBase 567) | rejected (<15 groups) | researched — researched/uruguay.md | — | — |
