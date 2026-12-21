@@ -1010,3 +1010,6 @@ For every candidate, record:
 | guinea-coast-44-group-ecopath | Guinea — coastal Ecopath 1998, 44 groups (Guénette & Diallo 2004; EcoBase 646) | appendix (alternate of guinea-shelf-ewe) | researched — researched/upper-guinea-coast.md | — | — |
 | guinea-bissau-shelf-ecopath | Guinea-Bissau — shelf Ecopath 1990, 32 groups (Amorim et al.; EcoBase 57) | appendix (access; not disseminated) | researched — researched/upper-guinea-coast.md | — | — |
 | kargbo-sierra-leone-ecopath | Sierra Leone — Ecopath (Kargbo 2011; EcoBase 512) | rejected (12 groups) | researched — researched/upper-guinea-coast.md | — | — |
+| zuari-estuary-ecopath | India — Zuari estuary, Goa (Ecopath, 22 groups; Sreekanth et al. 2020, IJMS 49:774–789; open CMFRI PDF, Table 2 diet matrix) | 2 | researched — researched/india-west-coast-shelf.md | — | — |
+| ulhas-estuary-ecopath | India — Ulhas River estuary, Mumbai (Ecopath, 20 groups; Lal et al. 2021, ESPR 28:35073) | appendix (access; diet in Springer supplement; local-retry) | researched — researched/india-west-coast-shelf.md | — | — |
+| goa-cage-culture-ecopath | India — Goa small-scale coastal aquaculture Ecopath (Indian J. Fish.; CMFRI eprint 14741) | rejected (12 groups) | researched — researched/india-west-coast-shelf.md | — | — |

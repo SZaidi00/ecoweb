@@ -334,7 +334,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `india-western-ghats` | Western Ghats & Kerala | Shola forests, Silent Valley, Periyar, Vembanad backwaters | terrestrial-forest, wetland | — | P1 | swept: notbuildable (researched/notbuildable/india-western-ghats.md, 2026-12-21; 1 local-retry lead after retry pass) |
-| `india-west-coast-shelf` | Kerala, Goa & Gujarat shelves | Kerala & NE Arabian Sea Ecopath models | marine | `karnataka-arabian-sea` is blocked (A2) | P3 | unresearched |
+| `india-west-coast-shelf` | Kerala, Goa & Gujarat shelves | Kerala & NE Arabian Sea Ecopath models | marine | `karnataka-arabian-sea` is blocked (A2) | P3 | swept: researched/india-west-coast-shelf.md (2026-12-21; 1 Tier 2; Ulhas local-retry) |
 | `india-thar-gujarat` | Thar & Gujarat | Thar Desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | Pakistan sweep's Thar queries covered only the Pakistani side | P1 | swept: notbuildable (researched/notbuildable/india-thar-gujarat.md, 2026-12-21; no leads) |
 | `india-east-coast-lagoons` | East coast | Chilika, Pulicat, Kolleru, Godavari delta | estuary, freshwater | — | P2 | swept: notbuildable (researched/notbuildable/india-east-coast-lagoons.md, 2026-12-21; chilika-lagoon-ecopath appendix access, local-retry HIGH) |
 | `ganges-brahmaputra-delta` | Sundarbans (India & Bangladesh) | Sundarbans mangroves, Hooghly estuary, Bay of Bengal shelf | estuary, wetland | — | P2 | swept: notbuildable (researched/notbuildable/ganges-brahmaputra-delta.md, 2026-12-21; 3 Ecopaths appendix access, local-retry) |
