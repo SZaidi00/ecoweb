@@ -339,7 +339,7 @@ priority · status.
 | `india-east-coast-lagoons` | East coast | Chilika, Pulicat, Kolleru, Godavari delta | estuary, freshwater | — | P2 | unresearched |
 | `ganges-brahmaputra-delta` | Sundarbans (India & Bangladesh) | Sundarbans mangroves, Hooghly estuary, Bay of Bengal shelf | estuary, wetland | — | P2 | unresearched |
 | `india-central-forests` | Central India | Kanha, Pench, Bandhavgarh, Satpura tiger–prey webs | terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/india-central-forests.md, 2026-12-21; no leads) |
-| `india-himalaya-northeast` | Indian Himalaya & Northeast | Ladakh / Changthang cold desert, Loktak Lake, Kaziranga floodplain | tundra (alpine), wetland, grassland | Nepal has a built high-Himalaya web | P1 | unresearched |
+| `india-himalaya-northeast` | Indian Himalaya & Northeast | Ladakh / Changthang cold desert, Loktak Lake, Kaziranga floodplain | tundra (alpine), wetland, grassland | Nepal has a built high-Himalaya web | P1 | swept: notbuildable (researched/notbuildable/india-himalaya-northeast.md, 2026-12-21; no leads; Chilika forwarded to india-east-coast-lagoons) |
 | `bangladesh-inland` | Bangladesh | Kaptai Lake (B4 lead), haor basin, Padma floodplain | freshwater, wetland | Explicitly deferred by `pakistan.md` | P1 | unresearched |
 | `sri-lanka` | Sri Lanka | Dry-zone tanks / reservoirs, Negombo lagoon, Sinharaja, Horton Plains | freshwater, terrestrial-forest | `sri-lanka-coast` is in the ledger (appendix, access unclear) | P1 | unresearched |
 | `bhutan` | Bhutan | Alpine meadows, Phobjikha valley, broadleaf forests | tundra (alpine), terrestrial-forest | — | P1 | unresearched |
