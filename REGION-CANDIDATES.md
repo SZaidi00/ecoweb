@@ -442,7 +442,7 @@ priority · status.
 | `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | unresearched |
 | `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; Paraná `itaipu-reservoir` is built | P2 | unresearched |
 | `brazil-northeast-coast` | Northeast Brazil | Abrolhos, Fernando de Noronha, Mundaú–Manguaba lagoons | marine, estuary | — | P3 | unresearched |
-| `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | unresearched |
+| `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | swept: researched/venezuela-orinoco.md (2026-12-21; Tier 2 ne-venezuela-shelf-ecopath, llanos-stream-fish-webs) |
 | `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, Kaieteur, coastal mudbanks | terrestrial-forest | — | P1 | unresearched |
 | `peru` | Peru | Humboldt upwelling (anchoveta Ecopath), Manu, Pacaya-Samiria, Andean páramo / puna | marine, freshwater, grassland | — | P2 | unresearched |
 | `titicaca-altiplano` | Lake Titicaca & Altiplano (Peru & Bolivia) | Lake Titicaca, Lake Poopó, salares, puna wetlands (bofedales) | freshwater, desert | — | P1 | unresearched |
