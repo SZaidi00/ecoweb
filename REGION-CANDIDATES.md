@@ -201,6 +201,14 @@ into the matching Part C row's sweep.
 | Altai and Yenisei leads | `russia-baikal-southern-siberia.md` | `russia-siberian-arctic` |
 | Laguna de Rocha Ecopath model (Milessi 2003, in EcoBase) | `argentina-research.md` (set aside because it is in Uruguay) | `uruguay` |
 
+### B5. Revisit progress
+
+Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026-12-20).
+
+| Candidate | New tier | Accessibility | File | Date |
+|---|---|---|---|---|
+| `bridge-brook-lake` | 2 | assumed | `researched/bridge-brook-lake.md` | 2026-12-21 |
+
 ---
 
 ## Part C — Already swept (dedupe list)
