@@ -388,7 +388,7 @@ priority · status.
 | `sweden` | Sweden | Lake Erken, Abisko subarctic, Gotland alvar, Swedish west coast | freshwater, tundra | Finland sweep queried the Bothnian Bay | P2 | unresearched |
 | `denmark` | Denmark | Limfjord, Lake Esrum, Mols Bjerge, Danish Wadden Sea | estuary, freshwater | Sylt–Rømø and Flensburg webs are in the ledger | P3 | unresearched |
 | `belgium-luxembourg` | Belgium & Luxembourg | Scheldt estuary (Belgian part), Ardennes streams, Belgian coast | estuary, freshwater | `westerschelde-food-chains` rejected (Netherlands/Belgium) | P3 | unresearched |
-| `alpine-europe` | Switzerland, Austria, Liechtenstein | Lake Geneva, Lake Zurich, Swiss National Park, Neusiedler See, Hohe Tauern | freshwater, tundra (alpine) | Lake Constance is in Part B (Germany) | P1 | unresearched |
+| `alpine-europe` | Switzerland, Austria, Liechtenstein | Lake Geneva, Lake Zurich, Swiss National Park, Neusiedler See, Hohe Tauern | freshwater, tundra (alpine) | Lake Constance is in Part B (Germany) | P1 | swept: researched/alpine-europe.md (2026-12-21; Tier 2 grand-caricaie-marsh-webs) |
 | `italy` | Italy, San Marino, Vatican | Venice Lagoon, Lake Maggiore, Po delta, Apennine beech forests, Adriatic & Tyrrhenian seas, Sicily, Sardinia | estuary, freshwater | — | P2 | unresearched |
 | `greece-cyprus-malta` | Greece, Cyprus, Malta | Prespa lakes, Amvrakikos Gulf, Evros delta, Cyprus salt lakes | freshwater, wetland | Aegean (`aegean-sea-keramidas`) is in the ledger | P2 | unresearched |
 | `balkans-west` | Slovenia, Croatia, Bosnia, Montenegro, Albania, North Macedonia, Kosovo | Lake Ohrid, Lake Skadar, Plitvice, Neretva delta, Dinaric karst caves | freshwater | — | P1 | unresearched |

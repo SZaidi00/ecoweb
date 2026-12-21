@@ -786,3 +786,4 @@ For every candidate, record:
 | mekong-delta-coastal-ecopath | Vietnam — Mekong delta coastal Ecopath (Van et al. 2010, Asian Fish. Sci. 23) | rejected (14 groups; richness) | researched — researched/vietnam.md | — | — |
 | tonle-sap-ecopath | Cambodia — Tonlé Sap flood-pulse lake Ecopath (Chea et al. 2016, Ecol. Model. 323:1–11) | appendix (access; Elsevier; local-retry; provisional 13) | researched — researched/notbuildable/cambodia.md | — | — |
 | nam-ngum-reservoir-ecopath | Laos — Nam Ngum reservoir Ecopath (Jutagate et al., J. Fish. Environ. 24:1–14) | appendix (access; host blocked; local-retry; provisional 11; group count unknown) | researched — researched/notbuildable/laos.md | — | — |
+| grand-caricaie-marsh-webs | Switzerland — Grand Caricaie wet-meadow marsh webs, Lake Neuchâtel (Cattin Blandenier 2004 via GATEWAy; 8 webs, 125–211 taxa) | 2 | researched — researched/alpine-europe.md | — | — |
