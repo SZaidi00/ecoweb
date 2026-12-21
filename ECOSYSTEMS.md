@@ -841,3 +841,4 @@ For every candidate, record:
 | bitung-reef-ecopath | Indonesia — Bitung (North Sulawesi) reef Ecopath vs stable isotopes, 19 groups (Du et al. 2020, ECSS 233:106518) | appendix (access; local-retry) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
 | ternate-reef-ecopath | Indonesia — Ternate Island (North Maluku) coral reef Ecopath, 30 groups (Rumagia et al., Depik) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
 | bali-strait-ecopath | Indonesia — Bali Strait sardine fishery Ecopath (Buchary et al. 2002; EcoBase 329) | rejected (14 groups) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
+| raja-ampat-reef-ecopath | Indonesia — Raja Ampat (Bird's Head Seascape) coral reef EwE 1990/2005, 98 groups (Pitcher et al. 2007, FCRR 15(5); EcoBase 400/401) | 2 | researched — researched/indonesia-papua.md | — | — |
