@@ -784,3 +784,4 @@ For every candidate, record:
 | khovsgol-fish-isotopes | Mongolia — Lake Khövsgöl fish stable-isotope trophic niches (Young et al. 2015 JGLR) | rejected (isotope niches only; ~10 fish spp; <15 groups) | researched — researched/notbuildable/mongolia.md | — | — |
 | sw-vietnam-shelf-ecopath | Vietnam — SW Viet Nam continental shelf (EcoBase 415, Christensen et al. 2003) | 2 | researched — researched/vietnam.md | — | — |
 | mekong-delta-coastal-ecopath | Vietnam — Mekong delta coastal Ecopath (Van et al. 2010, Asian Fish. Sci. 23) | rejected (14 groups; richness) | researched — researched/vietnam.md | — | — |
+| tonle-sap-ecopath | Cambodia — Tonlé Sap flood-pulse lake Ecopath (Chea et al. 2016, Ecol. Model. 323:1–11) | appendix (access; Elsevier; local-retry; provisional 13) | researched — researched/notbuildable/cambodia.md | — | — |
