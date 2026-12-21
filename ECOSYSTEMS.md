@@ -814,3 +814,7 @@ For every candidate, record:
 | nigeria-shelf-ecopath-2005 | Nigeria — continental shelf Ecopath (Williams & Abioye 2011; EcoBase 517) | appendix (access; dissemination false; GCLME report) | researched — researched/nigeria-benin.md | — | — |
 | benin-shelf-ecopath | Benin — continental shelf Ecopath (Fiogbe 2011; EcoBase 511) | rejected (13 groups; richness) | researched — researched/nigeria-benin.md | — | — |
 | bight-of-benin-estuary-ecopath | Nigeria — Bight of Benin coastal estuary Ecopath (preliminary) | rejected (14 groups; richness) | researched — researched/nigeria-benin.md | — | — |
+| gulf-of-gabes-ecopath | Tunisia — Gulf of Gabès trawled shelf Ecopath, 41 groups (Hattab et al. 2013, J. Mar. Syst. 128:159–174; EcoBase 739) | 2 | researched — researched/maghreb.md | — | — |
+| morocco-atlantic-ecopath-1985 | Morocco — Atlantic coast mid-1980s Ecopath (Stanford et al. 2001; EcoBase 654) | appendix (score 7; template groups) | researched — researched/maghreb.md | — | — |
+| moroccan-mediterranean-ewe | Morocco — Mediterranean marine EwE, 40 groups (Aboussalam et al. 2026, Community Ecol. 27:57–75) | appendix (access; local-retry; provisional 9) | researched — researched/maghreb.md | — | — |
+| nador-lagoon-ecopath | Morocco — Nador (Marchica) lagoon food-web models (Bocci et al. 2016, ECSS 171:133–143) | appendix (access; group count unknown; local-retry) | researched — researched/maghreb.md | — | — |
