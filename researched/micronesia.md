@@ -48,4 +48,4 @@
 - **Scores:** data 2 · story 3 · geography 3 (terrestrial Pacific atoll; no such web built) · cost 3 · recognition 1 = **12**.
 
 ## Rejected
-- **marshall-islands-reef-fish-web:** Mangal 98 (Hiatt R.W., Strasburg D.W. 1960, *Ecol. Monogr.* 30(1):65–127), 14 guild nodes. Below 15.
+- **marshall-islands-reef-fish-web:** Mangal 98 (Hiatt R.W., Strasburg D.W. 1960, 30(1):65–127, DOI 10.2307/1942181; the journal name is truncated in Mangal, *Ecol. Monogr.* expected, to confirm), 14 guild nodes. Below 15.
