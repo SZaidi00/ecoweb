@@ -742,3 +742,6 @@ For every candidate, record:
 | serengeti-termitaria-isotopes | Tanzania — Serengeti termite-mound invertebrates | rejected (no pairwise matrix + existing Serengeti + grassland saturation) | researched — researched/notbuildable/tanzania.md | — | — |
 | tanzania-other-terrestrial-webs | Tanzania — forests, miombo, mountains, savannas and soils | rejected (no resolved community matrix) | researched — researched/notbuildable/tanzania.md | — | — |
 | tanzania-other-inland-waters | Tanzania — other lakes, rivers and wetlands | rejected (no resolved matrix + freshwater saturation where applicable) | researched — researched/notbuildable/tanzania.md | — | — |
+| lake-malawi-rocky-shore | Malawi — Lake Malawi rocky littoral (mbuna) freshwater web | 2 | researched — researched/malawi-mozambique-interior.md (Mangal 1466, Fryer 1959; 39 nodes/106 links; Stage-1 ASSUMED) | — | — |
+| lake-malawi-sandy-shore | Malawi — Lake Malawi sandy littoral freshwater web | appendix (alternate of lake-malawi-rocky-shore; same source) | researched — researched/malawi-mozambique-interior.md (Mangal 1467; 42 nodes/103 links) | — | — |
+| lake-malawi-crocodile-creek | Malawi — Lake Malawi inflow creek freshwater web | appendix (alternate of lake-malawi-rocky-shore; same source) | researched — researched/malawi-mozambique-interior.md (Mangal 1465; 37 nodes/77 links) | — | — |
