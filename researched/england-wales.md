@@ -83,7 +83,7 @@ North Sea and Western Channel models are ledgered here.
 
 ### north-sea-1981-ecopath — Tier 2 (score 11)
 - **Source:** Christensen V. 1995. A model of trophic interactions in the North Sea in 1981, the Year of the Stomach.
-  *Dana* 11(1):1–28. EcoBase **680** (dissemination true; XML sha256 41f777e2…).
+  *Dana* 11:1–28 (volume per memory; confirm at verification; EcoBase gives pp 1–28). EcoBase **680** (dissemination true; XML sha256 41f777e2…).
 - **Read:** **29 groups and 124 links**. All diets plus imports sum to 1.
 - **Story:** built on ICES's 1981 international "Year of the Stomach" sampling programme, the stomach dataset behind
   multispecies fisheries assessment.
@@ -122,7 +122,7 @@ North Sea and Western Channel models are ledgered here.
 
 ### western-channel-ecopath — Tier 2 (score 8)
 - **Source:** Araújo J.N., Mackinson S., Ellis J.R., Hart P.J.B. 2005. An Ecopath model of the western English Channel
-  ecosystem with an exploration of its dynamic properties. Cefas Sci. Ser. Tech. Rep. 125. EcoBase **526** (1973) and
+  ecosystem with an exploration of its dynamic properties. Cefas Science Series Technical Report (number to confirm at verification). EcoBase **526** (1973) and
   **403** (1993) (sha256 9ffe9aa9… / f6707e96…).
 - **Read:** **52 groups and 424 links** in each. Diets plus imports sum to 1.
 - **Scores:** data 3 · story 2 (Plymouth long-term series; Russell cycle) · geography 1 · cost 1 (52 → ~22) · recognition 1 = **8**.
@@ -131,7 +131,7 @@ North Sea and Western Channel models are ledgered here.
 - **clydach-calcareous-stream-web:** Jones J.R.E. 1949. *J. Anim. Ecol.* 18:142–159. DOI 10.2307/1596. Mangal 1472
   (29 nodes, 105 links) and 1531 (16 nodes, 57 links). Same author and region as Rheidol; an alternate.
 - **north-sea-1991-ecopath:** Mackinson S., Daskalov G. 2008. An ecosystem model of the North Sea to support an
-  ecosystem approach to fisheries management. Cefas Sci. Ser. Tech. Rep. 142. EcoBase 457, **68 groups and 930 links**,
+  ecosystem approach to fisheries management. Cefas Science Series Technical Report (number to confirm at verification). EcoBase 457, **68 groups and 930 links**,
   dissemination true (sha256 e2e17798…). An alternate to the 1981 model, at heavy aggregation cost. North Sea 413
   (1974, 32 groups) is not ledgered separately.
 
