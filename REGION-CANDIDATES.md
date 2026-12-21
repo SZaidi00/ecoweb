@@ -473,7 +473,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | unresearched |
-| `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | unresearched |
+| `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | swept: researched/notbuildable/antarctic-land-lakes.md (no candidates; soil/lake webs <15 taxa; marine models forwarded to high-seas-pelagic) |
 | `sub-antarctic-islands` | Marion / Prince Edward, Crozet, South Georgia land, Auckland & Campbell islands | Marion Island mouse invasion web, Crozet seabirds | tundra | Kerguelen is built; Macquarie was covered by the Australia & Oceania sweep | P2 | unresearched |
 | `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill | marine | — | P3 | unresearched |
 | `seamounts-trenches` | Seamounts, ridges & trenches | Condor seamount, Mid-Atlantic Ridge beyond the Azores, hadal trenches | marine (deep) | Deep-sea sweep: Menez Gwen rejected; Axial & hadal inaccessible | P3 | unresearched |
