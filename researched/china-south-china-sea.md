@@ -64,12 +64,12 @@
 
 ## Appendix
 - **beibu-gulf-ecopath-1997:**
-  - **Source:** Chen Z.Z., Qiu Y.S., Jia X.P., Xu S.N. 2008. Using an ecosystem modeling approach to explore possible ecosystem impacts of fishing in the Beibu Gulf, northern South China Sea. *Ecosystems* (volume to confirm). EcoBase 408, 20 groups.
+  - **Source:** Chen Z.Z., Qiu Y.S., Jia X.P., Xu S.N. 2008. Using an ecosystem modeling approach to explore possible ecosystem impacts of fishing in the Beibu Gulf, northern South China Sea. Journal: *Ecosystems* (from memory; confirm). The EcoBase record gives only the title. EcoBase 408, 20 groups.
   - **Status:** not disseminated, and the paper is on Springer (access). The 16-group 2006 version is EcoBase 409.
   - **Provisional score:** data 1 · story 2 · geo 1 · cost 3 · rec 2 = **9**. Held in the appendix until the matrix is seen.
 - **beibu-gulf-marine-ranching-ecopath** (local-retry, Springer ESM):
   - **Source:** Cheng C., Yu H. et al. 2025. Ecological characteristics and carrying capacity analysis of marine ranching ecosystem in Beibu Gulf based on Ecopath model. *J. Oceanol. Limnol.* DOI 10.1007/s00343-025-4285-z.
-  - **Read (ORBi PDF):** paired ranching and control-area models; the control area has 20 functional groups.
+  - **Read (ORBi PDF):** paired ranching and control-area models, with 25 and 20 functional groups.
   - **Missing:** diets come from the literature plus FishBase, and are in Supplementary Tables S3/S4, which are not in the PDF.
   - **Provisional score:** data 1 · story 1 · geo 1 · cost 2 · rec 1 = **6**.
 
