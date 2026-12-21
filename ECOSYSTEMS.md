@@ -1093,3 +1093,4 @@ For every candidate, record:
 | everglades-mangrove-detritus-web | USA — south Florida mangrove detritus web, 34 nodes (Odum & Heald 1975, Estuarine Research 1:265; Mangal 1268; site to confirm) | 1 | researched — researched/theme-mangroves-seagrass.md | — | — |
 | atlantic-canada-zostera-webs | Canada — Atlantic Canada eelgrass webs, 16 sites, 107 groups (Coll et al. 2011, PLoS ONE 6:e22591) | appendix (matrix not published) | researched — researched/theme-mangroves-seagrass.md | — | — |
 | peri-lake-coastal-web | Brazil — Peri Lake (Santa Catarina) subtropical coastal lake web, 130 names, 1,313 links by season (Peralta-Maraver et al. 2017, Ecol Evol 7:4534) | 2 | researched — researched/theme-lakes.md | — | — |
+| dorset-drought-stream-webs | England — Dorset stream-channel drought experiment webs, 8 gut-content webs of 46–65 nodes (Ma et al. 2025, Commun Biol 8:1641) | 2 | researched — researched/theme-streams-rivers.md | — | — |

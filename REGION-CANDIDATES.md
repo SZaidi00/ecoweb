@@ -487,7 +487,7 @@ were thematic too.
 | Slug | Theme | Why | Status |
 |---|---|---|---|
 | `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first | swept: researched/theme-lakes.md (Tier 2 peri-lake-coastal-web) |
-| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams | unresearched |
+| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams | swept: researched/theme-streams-rivers.md (Tier 2 dorset-drought-stream-webs) |
 | `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst | swept: researched/notbuildable/theme-caves-groundwater.md (no candidate; 1 appendix; Movile already ledgered) |
 | `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap | swept: researched/notbuildable/theme-alpine.md (no candidate; 1 appendix; high-himalaya and midtdalsbreen already ledgered) |
 | `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories | swept: researched/notbuildable/theme-mediterranean-shrubland.md (no candidate) |
