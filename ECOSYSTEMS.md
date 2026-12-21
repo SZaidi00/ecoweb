@@ -1024,7 +1024,7 @@ For every candidate, record:
 | belgian-north-sea-ecopath-1991 | Belgium — Belgian part of the North Sea Ecopath, 1991 baseline (presentation; publication to locate) | appendix (access; local-retry; unseen) | researched — researched/notbuildable/belgium-luxembourg.md | — | — |
 | sapelo-salt-marsh-web | USA — Sapelo Island (Georgia) salt marsh web, 20 nodes (Teal 1962, Ecology 43:614; Mangal 3259) | 1 | researched — researched/us-atlantic-estuaries.md | — | — |
 | long-island-ddt-estuary-web | USA — Long Island estuary DDT biomagnification web, 24 nodes (Woodwell 1967, Sci Am 216(3):24; Mangal 26) | 1 | researched — researched/us-atlantic-estuaries.md | — | — |
-| barnegat-bay-ewe | USA — Barnegat Bay (New Jersey) Ecopath 1981, 27 groups (Vasslides et al. 2017, Estuaries Coasts; EcoBase 728) | 2 | researched — researched/us-atlantic-estuaries.md | — | — |
+| barnegat-bay-ewe | USA — Barnegat Bay (New Jersey) Ecopath 1981, 27 groups (Vasslides et al., Estuaries Coasts, DOI 10.1007/s12237-016-0151-8; EcoBase 728) | 2 | researched — researched/us-atlantic-estuaries.md | — | — |
 | gulf-of-maine-1977-ecopath | USA — Gulf of Maine 1977–86 Ecopath, 29 groups (Heymans 2001, FCRR; EcoBase 444) | 2 | researched — researched/us-atlantic-estuaries.md | — | — |
 | cape-ann-tidal-inlet-webs | USA — Cape Ann (Massachusetts) tidal-inlet habitat webs ×5, 19–37 nodes (Dexter 1947, Ecol Monogr 17:261; Mangal 1104–1108) | 2 | researched — researched/us-atlantic-estuaries.md | — | — |
 | pamlico-oligohaline-web | USA — North Carolina oligohaline estuary web, 18 nodes (Copeland 1974; Mangal 28) | 2 | researched — researched/us-atlantic-estuaries.md | — | — |
