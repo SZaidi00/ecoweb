@@ -646,7 +646,7 @@ For every candidate, record:
 | qatar-desert-terrestrial | Qatar — desert, rawdha, soil and agricultural systems | rejected (no resolved terrestrial community matrix) | researched — researched/notbuildable/qatar.md | — | — |
 | qatar-freshwater-wetland | Qatar — ponds, rawdhas and non-marine wetlands | rejected (no whole-web matrix; freshwater saturation) | researched — researched/notbuildable/qatar.md | — | — |
 | qatar-contaminant-food-chains | Qatar — EEZ fish contaminant pathways | rejected (richness; no resolved edges; marine saturation) | researched — researched/notbuildable/qatar.md | — | — |
-| lake-chad-ecopath | Chad / transboundary — whole Lake Chad freshwater lake (historical Ecopath) | appendix (freshwater-saturation gate) | researched — researched/notbuildable/chad.md (15 compartments incl. detritus; open Table 2 weighted matrix; Stage-1 ASSUMED) | — | — |
+| lake-chad-ecopath | Chad / transboundary — whole Lake Chad freshwater lake (historical Ecopath) | 1 | researched — researched/lake-chad-ecopath.md (revisit 2026-12-21) | — | — |
 | chari-logone-floodplain | Chad — Chari–Logone rivers and floodplain | rejected (no resolved community matrix) | researched — researched/notbuildable/chad.md | — | — |
 | lake-fitri | Chad — seasonal lake/wetland | rejected (no resolved matrix; fish-only richness) | researched — researched/notbuildable/chad.md | — | — |
 | lake-iro-fisheries | Chad — seasonal freshwater lake | rejected (no local pairwise matrix; nonlocal diet assignments; freshwater saturation) | researched — researched/notbuildable/chad.md | — | — |

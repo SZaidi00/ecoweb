@@ -232,6 +232,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 | `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
+| `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
 
 ---
 
