@@ -493,7 +493,7 @@ were thematic too.
 | `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories | swept: researched/notbuildable/theme-mediterranean-shrubland.md (no candidate) |
 | `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | swept: researched/theme-mangroves-seagrass.md (Tier 1 everglades-mangrove-detritus-web; 1 appendix) |
 | `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | swept: researched/notbuildable/theme-salt-marsh-peatland.md (no new candidate; sapelo, white-river and others already ledgered) |
-| `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | unresearched |
+| `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | swept: researched/notbuildable/theme-saline-soda-lakes.md (no new candidate) |
 | `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | unresearched |
 | `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template | unresearched |
 | `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories | unresearched |
