@@ -991,3 +991,4 @@ For every candidate, record:
 | jurien-bay-ewe | Australia — Jurien Bay (WA) marine-reserve EwE, 80 groups (Lozano-Montes et al. 2011; EcoBase 456) | appendix (size) | researched — researched/notbuildable/aus-southwest.md | — | — |
 | kimberley-mse-ewe | Australia — Kimberley coast EwE, 59 groups (CSIRO Kimberley MSE) | appendix (size; belongs to aus-top-end-kimberley) | researched — researched/notbuildable/aus-southwest.md | — | — |
 | nw-shelf-jems-ewe | Australia — North West Shelf JEMS EwE (data.gov.au) | appendix (not opened; likely size) | researched — researched/notbuildable/aus-southwest.md | — | — |
+| arid-dingo-trophic-network | Australia — arid-zone dingo-influence trophic network model (Swansea cronfa 49043; citation to confirm) | appendix (local-retry; possibly model-inferred) | researched — researched/notbuildable/aus-arid-interior.md | — | — |
