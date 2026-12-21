@@ -809,3 +809,8 @@ For every candidate, record:
 | ghana-shelf-ecopath-2005 | Ghana — continental shelf Ecopath (Osei & Ayivi 2011; EcoBase 515) | rejected (13 groups; richness) | researched — researched/gulf-of-guinea-west.md | — | — |
 | liberia-shelf-ecopath | Liberia — continental shelf Ecopath (Kay 2011; EcoBase 513) | rejected (14 groups; richness) | researched — researched/gulf-of-guinea-west.md | — | — |
 | togo-shelf-ecopath | Togo — continental shelf Ecopath (Sedzro 2011; EcoBase 516, 16 groups) | appendix (access; dissemination false; GCLME report) | researched — researched/gulf-of-guinea-west.md | — | — |
+| nokoue-lagoon-ecopath | Benin — Lake Nokoué lagoon Ecopath, 31 groups (Villanueva et al. 2006, Ecol. Model. 197:461–477; open Archimer AAM) | 2 | researched — researched/nigeria-benin.md | — | — |
+| niger-delta-ekperiama-ecopath | Nigeria — Niger Delta (Ekperiama) Ecopath, 23 groups (2014) | appendix (access; host blocked; local-retry; provisional 10) | researched — researched/nigeria-benin.md | — | — |
+| nigeria-shelf-ecopath-2005 | Nigeria — continental shelf Ecopath (Williams & Abioye 2011; EcoBase 517) | appendix (access; dissemination false; GCLME report) | researched — researched/nigeria-benin.md | — | — |
+| benin-shelf-ecopath | Benin — continental shelf Ecopath (Fiogbe 2011; EcoBase 511) | rejected (13 groups; richness) | researched — researched/nigeria-benin.md | — | — |
+| bight-of-benin-estuary-ecopath | Nigeria — Bight of Benin coastal estuary Ecopath (preliminary) | rejected (14 groups; richness) | researched — researched/nigeria-benin.md | — | — |
