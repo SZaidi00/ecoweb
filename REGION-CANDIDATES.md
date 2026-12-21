@@ -492,7 +492,7 @@ were thematic too.
 | `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap | swept: researched/notbuildable/theme-alpine.md (no candidate; 1 appendix; high-himalaya and midtdalsbreen already ledgered) |
 | `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories | swept: researched/notbuildable/theme-mediterranean-shrubland.md (no candidate) |
 | `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | swept: researched/theme-mangroves-seagrass.md (Tier 1 everglades-mangrove-detritus-web; 1 appendix) |
-| `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | unresearched |
+| `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | swept: researched/notbuildable/theme-salt-marsh-peatland.md (no new candidate; sapelo, white-river and others already ledgered) |
 | `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | unresearched |
 | `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | unresearched |
 | `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template | unresearched |
