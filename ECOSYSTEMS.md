@@ -796,3 +796,4 @@ For every candidate, record:
 | cerrado-river-fw002 | Brazil — Cerrado river fish web (Angelini et al. 2011; Web of Life FW_002) | rejected (13 real nodes; richness) | researched — researched/notbuildable/brazil-cerrado-caatinga.md | — | — |
 | ne-venezuela-shelf-ecopath | Venezuela — NE Venezuela shelf Ecopath (Mendoza 1993, ICLARM CP 26 pp. 285–297; EcoBase 282) | 2 | researched — researched/venezuela-orinoco.md | — | — |
 | llanos-stream-fish-webs | Venezuela — Central Llanos clear-water stream fish trophic networks (Peterson et al. 2017, Neotrop. Ichthyol.) | 2 (provisional; diet supplement unread, local-retry) | researched — researched/venezuela-orinoco.md | — | — |
+| titicaca-fish-isotopes | Peru/Bolivia — Lake Titicaca native & introduced fish isotope trophic groups (Monroy et al. 2014, J Fish Biol) | rejected (isotope groups only; no pairwise matrix; <15 groups) | researched — researched/notbuildable/titicaca-altiplano.md | — | — |

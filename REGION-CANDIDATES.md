@@ -445,7 +445,7 @@ priority · status.
 | `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | swept: researched/venezuela-orinoco.md (2026-12-21; Tier 2 ne-venezuela-shelf-ecopath, llanos-stream-fish-webs) |
 | `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, Kaieteur, coastal mudbanks | terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/guianas.md, 2026-12-21; isotope studies only) |
 | `peru` | Peru | Humboldt upwelling (anchoveta Ecopath), Manu, Pacaya-Samiria, Andean páramo / puna | marine, freshwater, grassland | — | P2 | unresearched |
-| `titicaca-altiplano` | Lake Titicaca & Altiplano (Peru & Bolivia) | Lake Titicaca, Lake Poopó, salares, puna wetlands (bofedales) | freshwater, desert | — | P1 | unresearched |
+| `titicaca-altiplano` | Lake Titicaca & Altiplano (Peru & Bolivia) | Lake Titicaca, Lake Poopó, salares, puna wetlands (bofedales) | freshwater, desert | — | P1 | swept: notbuildable (researched/notbuildable/titicaca-altiplano.md, 2026-12-21; titicaca-fish-isotopes rejected) |
 | `bolivia-lowlands` | Bolivian lowlands | Beni savannas, Noel Kempff Mercado | grassland, wetland | — | P1 | unresearched |
 | `chile-north` | Chile north of 30°S | Atacama Desert, Humboldt coast (Mejillones), altiplano lagoons, fog oases (lomas) | desert | Explicitly deferred by `chile-central.md`; desert sweep found no Atacama web (weak negative) | P1 | unresearched |
 | `uruguay` | Uruguay | Laguna de Rocha (B4 lead), other Rocha coastal lagoons, Laguna Merín, Río Negro reservoirs | wetland, freshwater | `rio-de-la-plata` is built; Laguna de Rocha lead in B4 | P2 | unresearched |
