@@ -219,6 +219,7 @@ Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026
 | `lake-malawi` | 2 | assumed | `researched/lake-malawi.md` | 2026-12-21 |
 | `lake-tanganyika` | rejected (7 groups < 15) | assumed | `researched/notbuildable/lake-tanganyika.md` | 2026-12-21 |
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
+| `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
 
 ---
 
