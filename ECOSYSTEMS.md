@@ -769,3 +769,4 @@ For every candidate, record:
 | veli-lake-ecopath | India — Veli Lake, Kerala (ECOPATH II, EcoBase 229) | rejected (14 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
 | chalakudy-river-ewe | India — Chalakudy River, Kerala (EwE, 12 groups) | rejected (12 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
 | keoladeo-wetland | India — Keoladeo (Bharatpur) seasonal wetland | rejected (no resolved matrix) | researched — researched/notbuildable/india-thar-gujarat.md (descriptive sources only) | — | — |
+| central-india-tiger-prey | India — Central Indian forests carnivore–prey (Kanha/Pench/Tadoba scat diets) | rejected (partial carnivore–prey subweb) | researched — researched/notbuildable/india-central-forests.md | — | — |
