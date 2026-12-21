@@ -76,9 +76,15 @@
   - **Status:** seasonal snapshot ENA networks for a temporarily closed estuary and a permanently open one. Group counts and diet tables were not seen.
   - **Provisional score:** data 2 · story 2 · geo 1 · cost 2 · rec 1 = **8**.
 
+- **algoa-bay-ecopath** (addendum from the `mozambique-coast` sweep; local-retry, `open.uct.ac.za`):
+  - **Lead:** a University of Cape Town thesis that builds mass-balanced Ecopath models of Algoa Bay (Eastern Cape).
+  - **Not confirmed:** author, year, group count and diet table. The web search snippet only said the thesis built Algoa Bay Ecopath models.
+  - **Score:** none yet. Held in the appendix (access).
+
 ## Rejected
 - **Mangal 931**, dune-forest fruit–frugivore network (Frost 1980). Frugivory only, so it fails the trophic-structure gate.
 
 ## Local retry
+- `https://open.uct.ac.za/bitstreams/dac73235-f2d9-48ad-8fbd-d22989f759b3/download` and `https://open.uct.ac.za/bitstreams/dc713503-b56e-483e-a93e-23df6bd6efe6/download`: UCT theses from the mozambique-coast search. One is the Algoa Bay Ecopath thesis and one the Sofala Bank shrimp thesis; which is which is not known. Read the Algoa Bay group list and diet matrix.
 - `https://www.int-res.com/articles/meps/99/m099p221.pdf`: Baird & Ulanowicz 1993. Read the Swartkops and Kromme compartment lists and the flow/diet tables.
 - `https://pure.iiasa.ac.at/20088/1/1-s2.0-S2211464524001283-main.pdf`: Gerber et al. 2024. Check the group counts and whether the diet matrices are in the supplement.

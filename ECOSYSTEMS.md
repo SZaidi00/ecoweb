@@ -1002,3 +1002,6 @@ For every candidate, record:
 | swartkops-kromme-estuary-networks | South Africa — Swartkops & Kromme estuary flow networks (Baird & Ulanowicz 1993, MEPS 99:221) | appendix (access; local-retry) | researched — researched/south-africa-estuaries.md | — | — |
 | kromme-estuary-energy-flow | South Africa — Kromme estuary energy-flow network (Heymans & Baird 1995, ECSS 41:39) | appendix (access; Elsevier) | researched — researched/south-africa-estuaries.md | — | — |
 | umdloti-umlalazi-snapshot-networks | South Africa — uMdloti & uMlalazi estuary snapshot networks (Gerber et al. 2024, Environ Dev 52:101090) | appendix (access; local-retry) | researched — researched/south-africa-estuaries.md | — | — |
+| maputo-tide-pool-webs | Mozambique — Maputo Bay shore rocky tide-pool webs ×8, 45–58 nodes (Mendonça et al. 2018; GATEWAy F1P1–F2P4) | 2 | researched — researched/mozambique-coast.md | — | — |
+| maputo-bay-ecopath | Mozambique — Maputo Bay Ecopath (De Paula e Silva et al. 1993; EcoBase 248) | rejected (10 groups) | researched — researched/mozambique-coast.md | — | — |
+| algoa-bay-ecopath | South Africa — Algoa Bay Ecopath (UCT thesis; author/year to confirm) | appendix (access; local-retry) | researched — researched/south-africa-estuaries.md | — | — |
