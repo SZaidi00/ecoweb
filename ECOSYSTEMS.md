@@ -829,3 +829,4 @@ For every candidate, record:
 | qiandao-lake-ecopath | China — Lake Qiandaohu biomanipulation Ecopath, 16 nodes (Liu et al. 2007; Mangal 1473) | 2 | researched — researched/china-yangtze.md | — | — |
 | yangtze-cascade-reservoirs-ecopath | China — Shuibuya/Geheyan/Gaobazhou reservoir Ecopaths with introduced icefish (Huang et al. 2020, Hydrobiologia 847:3637–3657) | appendix (access; Springer; local-retry) | researched — researched/china-yangtze.md | — | — |
 | hubei-stream-macroinvertebrate-web | China — Hubei second-order stream benthic macroinvertebrate web (Huang et al. 2008; Mangal 1589) | rejected (no predator links; partial basal subweb) | researched — researched/china-yangtze.md | — | — |
+| dianchi-lake-ecopath | China — Lake Dianchi hypereutrophic plateau lake Ecopath 2009–2010 (Ecol Model 291:82–95, 2014) | appendix (access; Elsevier; local-retry) | researched — researched/notbuildable/china-southwest.md | — | — |
