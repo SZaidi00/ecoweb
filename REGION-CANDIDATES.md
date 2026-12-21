@@ -341,7 +341,7 @@ priority · status.
 | `india-central-forests` | Central India | Kanha, Pench, Bandhavgarh, Satpura tiger–prey webs | terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/india-central-forests.md, 2026-12-21; no leads) |
 | `india-himalaya-northeast` | Indian Himalaya & Northeast | Ladakh / Changthang cold desert, Loktak Lake, Kaziranga floodplain | tundra (alpine), wetland, grassland | Nepal has a built high-Himalaya web | P1 | swept: notbuildable (researched/notbuildable/india-himalaya-northeast.md, 2026-12-21; no leads; Chilika forwarded to india-east-coast-lagoons) |
 | `bangladesh-inland` | Bangladesh | Kaptai Lake (B4 lead), haor basin, Padma floodplain | freshwater, wetland | Explicitly deferred by `pakistan.md` | P1 | swept: notbuildable (researched/notbuildable/bangladesh-inland.md, 2026-12-21; Kaptai 13 groups; 1 local-retry lead) |
-| `sri-lanka` | Sri Lanka | Dry-zone tanks / reservoirs, Negombo lagoon, Sinharaja, Horton Plains | freshwater, terrestrial-forest | `sri-lanka-coast` is in the ledger (appendix, access unclear) | P1 | unresearched |
+| `sri-lanka` | Sri Lanka | Dry-zone tanks / reservoirs, Negombo lagoon, Sinharaja, Horton Plains | freshwater, terrestrial-forest | `sri-lanka-coast` is in the ledger (appendix, access unclear) | P1 | swept: researched/sri-lanka.md (2026-12-21; 1 Tier 2 — minneriya-reservoir-fish-web; 1 local-retry lead) |
 | `bhutan` | Bhutan | Alpine meadows, Phobjikha valley, broadleaf forests | tundra (alpine), terrestrial-forest | — | P1 | unresearched |
 | `maldives-lakshadweep` | Atolls | Maldivian atolls, Lakshadweep lagoons | marine (reef) | Coral sweep had no rows here | P3 | unresearched |
 

@@ -776,3 +776,7 @@ For every candidate, record:
 | chybayish-marsh-fish-diets | Iraq — Chybayish marsh fish assemblage diets (Mohamed et al. 2012) | rejected (diets in figures only; partial fish subweb) | researched — researched/notbuildable/iraq-mesopotamia.md | — | — |
 | shatt-al-arab-fish-diets | Iraq — Shatt al-Arab 14-species fish diets (Mohamed & Abood 2021) | rejected (diets in figures only; partial fish subweb) | researched — researched/notbuildable/iraq-mesopotamia.md | — | — |
 | dalmaj-marsh-fish-web | Iraq — Hawr Ad Dalmaj marsh fish energy pathways (Al-Zireg 2019 thesis) | rejected (schematic figure only; no matrix) | researched — researched/notbuildable/iraq-mesopotamia.md (thesis PDF opened) | — | — |
+| minneriya-reservoir-fish-web | Sri Lanka — Minneriya ancient irrigation reservoir fish community (Weliange & Amarasinghe 2007) | 2 | researched — researched/sri-lanka.md (AFS open PDF; Table 3 28 fish × 12 food categories) | — | — |
+| udawalawe-reservoir-fish-web | Sri Lanka — Udawalawe reservoir fish community (same source, Table 4) | appendix (alternate to minneriya-reservoir-fish-web) | researched — researched/sri-lanka.md | — | — |
+| parakrama-samudra-ecopath | Sri Lanka — Parakrama Samudra reservoir (Ecopath, 17 groups, EcoBase 265; ACIAR PR98) | appendix (access) | researched — researched/sri-lanka.md (ACIAR 403; local-retry) | — | — |
+| sri-lanka-nepenthes-inquilines | Sri Lanka — Nepenthes distillatoria pitcher web (Mangal 1451) | rejected (9 nodes < 15) | researched — researched/sri-lanka.md | — | — |
