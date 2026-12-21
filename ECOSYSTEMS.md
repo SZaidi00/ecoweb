@@ -877,3 +877,11 @@ For every candidate, record:
 | north-adriatic-ecopath | Italy — N-C Adriatic Sea Ecopath 1975/1990, 40 groups (Coll et al. 2007/2009; EcoBase 419/421) | appendix (access; EcoBase withheld) | researched — researched/italy.md | — | — |
 | lazio-pond-trophic-web | Italy — pond community trophic structure, stomach contents + isotopes (Bissattini et al. 2021) | appendix (access; host blocked; local-retry) | researched — researched/italy.md | — | — |
 | orbetello-lagoon-ecopath | Italy — Orbetello lagoon Ecopath (Brando et al. 2004, Ecol Model 172:213; EcoBase 232) | rejected (12 groups) | researched — researched/italy.md | — | — |
+| lake-trichonis-ecopath | Greece — Lake Trichonis (largest Greek lake) Ecopath, 22 groups incl. endemic fish & pelicans (Petriki et al. 2021, Water 13:3329, CC BY) | 1 | researched — researched/greece-cyprus-malta.md | — | — |
+| cyprus-shelf-alien-ecopath | Cyprus — insular shelf Ecopath with Lessepsian aliens & monk seal, 40 groups (Michailidis et al. 2019, OCM; EcoBase 746) | 2 | researched — researched/greece-cyprus-malta.md | — | — |
+| gulf-of-corinth-ecopath | Greece — Gulf of Corinth deep-gulf Ecopath with dolphins, 39 groups (Raptis et al. 2025, DSR; EcoBase 784) | 2 | researched — researched/greece-cyprus-malta.md | — | — |
+| pagasitikos-gulf-ecopath | Greece — Pagasitikos (untrawled) Gulf Ecopath, 31 groups (Dimarchopoulou et al. 2019, Front Mar Sci 6:648; EcoBase 750) | 2 | researched — researched/greece-cyprus-malta.md | — | — |
+| thermaikos-gulf-ecopath | Greece — Thermaikos Gulf fishing-ground Ecopath, 33 groups (Dimarchopoulou et al. 2022, ECSS; EcoBase 759) | 2 | researched — researched/greece-cyprus-malta.md | — | — |
+| lake-volvi-ecopath | Greece — Lake Volvi Ecopath (Moutopoulos et al. 2018, Hydrobiologia 822:259) | appendix (access; Springer; local-retry) | researched — researched/greece-cyprus-malta.md | — | — |
+| north-aegean-ecopath | Greece — North Aegean Sea Ecopath 1990s/2003, 40 groups (Tsagarakis et al. 2010/2022; EcoBase 495/778) | appendix (alternate; overlaps aegean-sea-keramidas) | researched — researched/greece-cyprus-malta.md | — | — |
+| ne-ionian-dolphin-ecopath | Greece — NE Ionian (Inner Ionian Archipelago) 1964/2007 Ecopaths (Piroddi et al. 2010/2011; EcoBase 474/475) | appendix (access; EcoBase withheld) | researched — researched/greece-cyprus-malta.md | — | — |
