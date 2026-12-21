@@ -472,7 +472,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | unresearched |
+| `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | swept: 2 Tier 1, 1 Tier 2 (researched/antarctic-ross-peninsula.md, 2026-12-21) |
 | `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | swept: researched/notbuildable/antarctic-land-lakes.md (no candidates; soil/lake webs <15 taxa; marine models forwarded to antarctic-ross-peninsula) |
 | `sub-antarctic-islands` | Marion / Prince Edward, Crozet, South Georgia land, Auckland & Campbell islands | Marion Island mouse invasion web, Crozet seabirds | tundra | Kerguelen is built; Macquarie was covered by the Australia & Oceania sweep | P2 | swept: researched/notbuildable/sub-antarctic-islands.md (no Tier 1/2; Marion ego-network appendix) |
 | `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill | marine | — | P3 | unresearched |
