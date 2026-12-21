@@ -223,6 +223,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
+| `hengill-stream-webs` | 2 | assumed — local-retry for weighted upgrade | `researched/hengill-stream-webs.md` | 2026-12-21 |
 
 ---
 

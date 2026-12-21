@@ -366,7 +366,7 @@ For every candidate, record:
 | northeast-greenland-epibenthic (blocked) | Greenland — NE seascape epibenthos | — | — | blocked — revisit only if the authors deposit a link/mixing-model matrix (paper OA at DOI 10.1016/j.marenvres.2026.108295; current Zenodo deposit is isotope CSV only) | — |
 | vatnajokull-nunataks | Iceland — Vatnajökull terrestrial nunataks | 2 (high-curation-risk) | researched — researched/iceland.md | — | — |
 | icelandic-waters-ecopath | Iceland — surrounding shelf/EEZ (Ecopath) | appendix (biome-saturation gate) | researched — researched/iceland.md | — | — |
-| hengill-stream-webs | Iceland — Hengill geothermal freshwater streams | appendix (biome-saturation gate) | researched — researched/iceland.md | — | — |
+| hengill-stream-webs | Iceland — Hengill geothermal freshwater streams | 2 | researched — researched/hengill-stream-webs.md (revisit 2026-12-21) | — | — |
 | skaftafellsjokull-soil-web | Iceland — Skaftafellsjökull glacier-foreland soil | appendix (richness gate) | researched — researched/iceland.md | — | — |
 | myvatn-midge-grassland | Iceland — Mývatn midge-subsidised grassland | rejected (no edge matrix) | researched — researched/iceland.md | — | — |
 | myvatn-lake-web | Iceland — Mývatn freshwater lake | rejected (no resolved matrix) | researched — researched/iceland.md | — | — |
