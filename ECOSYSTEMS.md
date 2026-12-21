@@ -762,3 +762,4 @@ For every candidate, record:
 | lake-kinneret-ecopath | Israel — Lake Kinneret (Sea of Galilee) freshwater lake (Ecopath, ~29 groups, Ofir et al. 2016) | appendix (access) | researched — researched/notbuildable/levant.md (Elsevier paywall; local-retry; provisional score 12) | — | — |
 | lake-kinneret-1980-ecopath | Israel — Lake Kinneret 1980 ECOPATH II (Walline et al. 1993; EcoBase 230) | rejected (14 groups < 15) | researched — researched/notbuildable/levant.md (EcoBase listing) | — | — |
 | mesopotamian-marsh-fish-diets | Iraq — Mesopotamian marshes (Hammar/Hawizeh) fish diet tables | appendix (access) | researched — researched/notbuildable/iraq-mesopotamia.md (open regional hosts blocked here; local-retry; provisional 11) | — | — |
+| lake-sevan | Armenia — Lake Sevan high-altitude lake | rejected (no resolved matrix) | researched — researched/notbuildable/south-caucasus-west.md (zooplankton–whitefish cascade papers only) | — | — |
