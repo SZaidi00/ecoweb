@@ -83,7 +83,7 @@ The product occupies deliberate white space: educational tools (Gizmos, KiwiBee)
 - [ ] Node/edge data actually obtainable (verified, not assumed)
 - [ ] Plausible aggregation to 15–25 nodes
 - [ ] Has a trophic structure usable in a vertical layout
-- [ ] Biome not already saturated (aim for ≤3 webs per biome until all biomes have ≥2)
+- ~~Biome not already saturated (aim for ≤3 webs per biome until all biomes have ≥2)~~ — **retired 2026-12-20.** Every biome now has ≥4 webs, so the gate's own condition is met, and the repository owner ruled that more than 2 webs per biome is acceptable. Do not reject or park a candidate for saturation. Biome balance now counts only in the **Geographic coverage** score below (current counts in `data/webs/index.json`). Ledger rows filed `appendix` for saturation alone are listed for re-scoring in `REGION-CANDIDATES.md` Part B.
 
 **Scoring rubric (1–3 each; higher is better):**
 
@@ -91,7 +91,7 @@ The product occupies deliberate white space: educational tools (Gizmos, KiwiBee)
 |---|---|
 | **Data quality** | Weighted diet/flow data documented; or exceptionally clean qualitative matrix |
 | **Story potential** | Removing 1–2 nodes produces a dramatic, explainable cascade; flagship/keystone species present |
-| **Geographic coverage** | Fills an empty region/biome on the map; not another north-temperate aquatic web |
+| **Geographic coverage** | Fills an empty region/biome on the map; not another north-temperate aquatic web. Score lower in heavily represented biomes (marine, estuary) |
 | **Aggregation cost** | Usable raw (≤30 nodes) or natural functional groups exist in the source |
 | **Audience recognition** | Ecosystem people have heard of: Great Barrier Reef, Amazon, Yellowstone |
 
