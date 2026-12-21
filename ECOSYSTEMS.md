@@ -768,3 +768,4 @@ For every candidate, record:
 | cochin-backwater-qasim | India — Cochin backwater estuary (Qasim 1970; Mangal 101) | rejected (9 nodes < 15) | researched — researched/notbuildable/india-western-ghats.md (Mangal opened) | — | — |
 | veli-lake-ecopath | India — Veli Lake, Kerala (ECOPATH II, EcoBase 229) | rejected (14 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
 | chalakudy-river-ewe | India — Chalakudy River, Kerala (EwE, 12 groups) | rejected (12 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
+| keoladeo-wetland | India — Keoladeo (Bharatpur) seasonal wetland | rejected (no resolved matrix) | researched — researched/notbuildable/india-thar-gujarat.md (descriptive sources only) | — | — |

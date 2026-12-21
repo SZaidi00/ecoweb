@@ -335,7 +335,7 @@ priority · status.
 |---|---|---|---|---|---|---|
 | `india-western-ghats` | Western Ghats & Kerala | Shola forests, Silent Valley, Periyar, Vembanad backwaters | terrestrial-forest, wetland | — | P1 | swept: notbuildable (researched/notbuildable/india-western-ghats.md, 2026-12-21; 2 local-retry leads) |
 | `india-west-coast-shelf` | Kerala, Goa & Gujarat shelves | Kerala & NE Arabian Sea Ecopath models | marine | `karnataka-arabian-sea` is blocked (A2) | P3 | unresearched |
-| `india-thar-gujarat` | Thar & Gujarat | Thar Desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | Pakistan sweep's Thar queries covered only the Pakistani side | P1 | unresearched |
+| `india-thar-gujarat` | Thar & Gujarat | Thar Desert, Rann of Kutch, Gulf of Kachchh, Gir forest | desert, grassland | Pakistan sweep's Thar queries covered only the Pakistani side | P1 | swept: notbuildable (researched/notbuildable/india-thar-gujarat.md, 2026-12-21; no leads) |
 | `india-east-coast-lagoons` | East coast | Chilika, Pulicat, Kolleru, Godavari delta | estuary, freshwater | — | P2 | unresearched |
 | `ganges-brahmaputra-delta` | Sundarbans (India & Bangladesh) | Sundarbans mangroves, Hooghly estuary, Bay of Bengal shelf | estuary, wetland | — | P2 | unresearched |
 | `india-central-forests` | Central India | Kanha, Pench, Bandhavgarh, Satpura tiger–prey webs | terrestrial-forest | — | P1 | unresearched |
