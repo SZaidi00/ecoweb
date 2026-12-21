@@ -1005,3 +1005,8 @@ For every candidate, record:
 | maputo-tide-pool-webs | Mozambique — Maputo Bay shore rocky tide-pool webs ×8, 45–58 nodes (Mendonça et al. 2018; GATEWAy F1P1–F2P4) | 2 | researched — researched/mozambique-coast.md | — | — |
 | maputo-bay-ecopath | Mozambique — Maputo Bay Ecopath (De Paula e Silva et al. 1993; EcoBase 248) | rejected (10 groups) | researched — researched/mozambique-coast.md | — | — |
 | algoa-bay-ecopath | South Africa — Algoa Bay Ecopath (UCT thesis; author/year to confirm) | appendix (access; local-retry) | researched — researched/south-africa-estuaries.md | — | — |
+| sierra-leone-shelf-ecopath | Sierra Leone — continental shelf Ecopath 1964/1978/1990, 44 groups (Heymans & Vakily 2004, FCRR; EcoBase 135–137) | 2 | researched — researched/upper-guinea-coast.md | — | — |
+| guinea-shelf-ewe | Guinea — continental shelf EwE 1985/2004, 35 groups (Gascuel et al. 2009, FCRR; EcoBase 725/726) | 2 | researched — researched/upper-guinea-coast.md | — | — |
+| guinea-coast-44-group-ecopath | Guinea — coastal Ecopath 1998, 44 groups (Guénette & Diallo 2004; EcoBase 646) | appendix (alternate of guinea-shelf-ewe) | researched — researched/upper-guinea-coast.md | — | — |
+| guinea-bissau-shelf-ecopath | Guinea-Bissau — shelf Ecopath 1990, 32 groups (Amorim et al.; EcoBase 57) | appendix (access; not disseminated) | researched — researched/upper-guinea-coast.md | — | — |
+| kargbo-sierra-leone-ecopath | Sierra Leone — Ecopath (Kargbo 2011; EcoBase 512) | rejected (12 groups) | researched — researched/upper-guinea-coast.md | — | — |
