@@ -886,3 +886,9 @@ For every candidate, record:
 | north-aegean-ecopath | Greece — North Aegean Sea Ecopath 1990s/2003, 40 groups (Tsagarakis et al. 2010/2022; EcoBase 495/778) | appendix (alternate; overlaps aegean-sea-keramidas) | researched — researched/greece-cyprus-malta.md | — | — |
 | ne-ionian-dolphin-ecopath | Greece — NE Ionian (Inner Ionian Archipelago) 1964/2007 Ecopaths (Piroddi et al. 2010/2011; EcoBase 474/475) | appendix (access; EcoBase withheld) | researched — researched/greece-cyprus-malta.md | — | — |
 | faroe-shelf-ecopath | Faroe Islands — Faroe shelf Ecopath 1997, 20 groups (Zeller & Reinert 2004, Ecol Model 172:403; EcoBase 46) | 2 | researched — researched/faroe-jan-mayen.md | — | — |
+| madeira-oceanic-ewe | Madeira — oceanic archipelago EwE with monk seal & sperm whale, 51 groups (Romero et al. 2024, MER 195:106382; EcoBase 783) | 2 | researched — researched/macaronesia.md | — | — |
+| azores-open-ocean-ewe | Azores — open-ocean & deep-sea EwE, 45 groups (Morato et al. 2016, Front Mar Sci 3:245; EcoBase 738) | 2 | researched — researched/macaronesia.md | — | — |
+| cape-verde-shelf-ecopath | Cape Verde — coastal shelf Ecopath, 31 groups (Stobberup et al. 2004, FCRR 12(7):39–56; EcoBase 486) | 2 | researched — researched/macaronesia.md | — | — |
+| madeira-tidepool-webs | Madeira — intertidal tide-pool webs ×14, 12–31 nodes (Mendonça et al. 2018; GATEWAy) | 2 | researched — researched/macaronesia.md | — | — |
+| azores-1997-ecopath | Azores — archipelago Ecopath 1997, 44 groups (Guénette & Morato 2001, FCRR 9(4); EcoBase 7) | appendix (alternate of azores-open-ocean-ewe) | researched — researched/macaronesia.md | — | — |
+| montana-clara-island-web | Canary Islands — Montaña Clara islet multilayer web, rats–lizards–invertebrates (López-Darias et al. 2024, Biodivers Conserv 33:2775, CC BY) | appendix (access; Springer supplement; local-retry) | researched — researched/macaronesia.md | — | — |

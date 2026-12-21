@@ -397,7 +397,7 @@ priority · status.
 | `hungary` | Hungary | Lake Balaton, Hortobágy puszta, Kiskunság | freshwater, grassland | — | P1 | swept: notbuildable (researched/notbuildable/hungary.md, 2026-12-21; balaton-ecopath-2022 rejected; Bíró 2002 local-retry) |
 | `pyrenees-andorra` | Pyrenees (French & Spanish sides) & Andorra | High-mountain lakes, alpine meadows | tundra (alpine), freshwater | Spain & France sweeps may have touched it; check `gredos-alpine-lakes` | P3 | unresearched |
 | `faroe-jan-mayen` | Faroe Islands & Jan Mayen | Faroe shelf, seabird cliffs, Jan Mayen tundra | tundra, marine | Svalbard is covered by tundra-boreal | P2 | swept: researched/faroe-jan-mayen.md (Tier 2 faroe-shelf-ecopath) |
-| `macaronesia` | Azores, Madeira, Canary Islands, Cape Verde | Crater lakes, Canary laurel forest, Teide high mountain, Cape Verde islands, seamounts | freshwater, terrestrial-forest, desert | Explicitly deferred by the Portugal & Spain sweeps; Azorean vents are in the deep-sea sweep | P2 | unresearched |
+| `macaronesia` | Azores, Madeira, Canary Islands, Cape Verde | Crater lakes, Canary laurel forest, Teide high mountain, Cape Verde islands, seamounts | freshwater, terrestrial-forest, desert | Explicitly deferred by the Portugal & Spain sweeps; Azorean vents are in the deep-sea sweep | P2 | swept: researched/macaronesia.md (Tier 2 madeira-oceanic, azores-open-ocean, cape-verde-shelf, madeira-tidepools; 2 appendix) |
 
 ### North America
 
