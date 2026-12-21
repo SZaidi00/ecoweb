@@ -950,3 +950,7 @@ For every candidate, record:
 | torch-bay-intertidal-web | USA — Torch Bay (SE Alaska) rocky intertidal web, 26 nodes (Paine 1980; Mangal 1486) | 2 | researched — researched/alaska-interior.md | — | — |
 | prince-william-sound-okey-ewe | USA — Prince William Sound 1994 EwE, 48 groups (Okey & Wright 2004; EcoBase 279) | appendix (alternate of prince-william-sound-prespill-ecopath) | researched — researched/alaska-interior.md | — | — |
 | arctic-coastal-plain-lake-diets | USA — Arctic Coastal Plain (Alaska) lake fish diets 2011–2013 (USGS Alaska Science Center) | appendix (raw diets; no published matrix) | researched — researched/alaska-interior.md | — | — |
+| west-baffin-bay-ewe | Canada — western Baffin Bay (Nunavut) coastal & shelf EwE, 30 groups (Pedro et al. 2023, Elementa 11:00015, CC BY; EcoBase 763) | 1 | researched — researched/canada-arctic-archipelago.md | — | — |
+| herschel-island-tundra-web | Canada — Herschel Island (Yukon) tundra web, 23 nodes (Legagneux et al. 2014, Nat Clim Change 4:379; GATEWAy) | 2 | researched — researched/canada-arctic-archipelago.md | — | — |
+| alert-tundra-web | Canada — Alert (Ellesmere Island) polar-desert tundra web, 16 nodes (Legagneux et al. 2014; GATEWAy) | appendix (size) | researched — researched/canada-arctic-archipelago.md | — | — |
+| lancaster-sound-ice-edge-web | Canada — Lancaster Sound high-Arctic ice-edge web, 12 nodes (Bradstreet & Cross 1982, Arctic 35; Mangal 81) | rejected (<15 nodes) | researched — researched/canada-arctic-archipelago.md | — | — |
