@@ -450,7 +450,7 @@ priority · status.
 | `chile-north` | Chile north of 30°S | Atacama Desert, Humboldt coast (Mejillones), altiplano lagoons, fog oases (lomas) | desert | Explicitly deferred by `chile-central.md`; desert sweep found no Atacama web (weak negative) | P1 | swept: notbuildable (researched/notbuildable/chile-north.md, 2026-12-21; 2 Ecopaths rejected on richness; Ortiz benthic models local-retry) |
 | `uruguay` | Uruguay | Laguna de Rocha (B4 lead), other Rocha coastal lagoons, Laguna Merín, Río Negro reservoirs | wetland, freshwater | `rio-de-la-plata` is built; Laguna de Rocha lead in B4 | P2 | swept: researched/uruguay.md (Tier 2 barra-del-chuy-sandy-beach-ecopath; Laguna de Rocha appendix — Elsevier, not in EcoBase) |
 | `falklands-south-georgia` | Falklands / Malvinas & South Georgia | Falkland shelf, South Georgia krill–predator web, tussock grassland | marine, grassland | — | P2 | swept: researched/falklands-south-georgia.md (Tier 1 south-georgia-krill-foodweb; 2 Tier 2; no tussock web) |
-| `easter-island-desventuradas` | Rapa Nui, Salas y Gómez, Juan Fernández, Desventuradas | Oceanic-island reefs, Juan Fernández endemic forest | marine, terrestrial-forest | — | P3 | unresearched |
+| `easter-island-desventuradas` | Rapa Nui, Salas y Gómez, Juan Fernández, Desventuradas | Oceanic-island reefs, Juan Fernández endemic forest | marine, terrestrial-forest | — | P3 | swept: notbuildable (researched/notbuildable/easter-island-desventuradas.md, 2026-12-21) |
 
 ### Oceania & Pacific
 
