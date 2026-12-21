@@ -17,7 +17,7 @@
   `Bermuda reef OR "Harrington Sound" Ecopath OR "food web" OR "trophic model" lionfish parrotfish diet matrix functional groups`
   → no Bermuda or Harrington Sound web or model. Hits:
   - a 2020 *Front. Mar. Sci.* Bermuda lionfish stable-isotope study (10.3389/fmars.2020.00435). Isotope-only, a single invader's niche, so rejected under precedent.
-  - a northern Gulf of Mexico reef EwE with lionfish, already covered in `us-gulf-florida`.
+  - a northern Gulf of Mexico reef EwE with lionfish. Off-row (US Gulf), and not separately ledgered in `us-gulf-florida`; it can be screened there in an addendum.
   - a Puerto Rico reef Ecopath (off-row; the Caribbean rows cover it).
 
 ## Rejected (not ledgered)
