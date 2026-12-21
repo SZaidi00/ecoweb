@@ -831,3 +831,9 @@ For every candidate, record:
 | hubei-stream-macroinvertebrate-web | China — Hubei second-order stream benthic macroinvertebrate web (Huang et al. 2008; Mangal 1589) | rejected (no predator links; partial basal subweb) | researched — researched/china-yangtze.md | — | — |
 | dianchi-lake-ecopath | China — Lake Dianchi hypereutrophic plateau lake Ecopath 2009–2010 (Ecol Model 291:82–95, 2014) | appendix (access; Elsevier; local-retry) | researched — researched/notbuildable/china-southwest.md | — | — |
 | tanghe-reservoir-ecopath | China — Tanghe Reservoir (Liaoning) Ecopath, 18 groups (Qiu et al. 2024, Water 16:200, CC BY) | appendix (data; diet matrix unpublished, on request) | researched — researched/notbuildable/china-northeast.md | — | — |
+| xinhuwei-estuary-dolphin-ecopath | Taiwan — Xin-Huwei/Zhuoshui estuaries + offshore Ecopaths with Indo-Pacific humpback dolphin, 19 groups ×3 (Pan et al. 2016, PLOS ONE, CC BY) | 1 | researched — researched/taiwan.md | — | — |
+| kuosheng-bay-ecopath | Taiwan — Kuosheng Bay (north coast) Ecopath, 17 groups (Lin et al. 2004, JMST 12:424; EcoBase 266) | 2 | researched — researched/taiwan.md | — | — |
+| tapong-bay-lagoon-ecopath | Taiwan — Tapong Bay eutrophic oyster-culture lagoon Ecopath, 18 nodes (Lin et al. 2006, MER 62:61; Mangal 89) | 2 | researched — researched/taiwan.md | — | — |
+| nanwan-bay-reef-ecopath | Taiwan — Nanwan Bay (Kenting) coral reef Ecopath, 18 groups (Liu et al.; EcoBase 454 withheld) | appendix (access; EcoBase withheld; local-retry) | researched — researched/taiwan.md | — | — |
+| east-taiwan-ewe-thesis | Taiwan — eastern Taiwan (Kuroshio) EwE, NTU thesis 2014 | appendix (access; host blocked; local-retry) | researched — researched/taiwan.md | — | — |
+| chiku-lagoon-ecopath | Taiwan — Chiku sandy barrier lagoon Ecopath (Lin et al. 1999, ECSS; EcoBase 267) | rejected (13 groups) | researched — researched/taiwan.md | — | — |
