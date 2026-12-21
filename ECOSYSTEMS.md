@@ -749,3 +749,4 @@ For every candidate, record:
 | lake-edward-ewe | Uganda/DRC — Lake Edward freshwater (EwE, 2024 thesis) | appendix (access) | researched — researched/notbuildable/uganda-lakes.md (KU Leuven thesis; inaccessible — local-retry) | — | — |
 | lake-kivu-ecopath | Rwanda/DRC — Lake Kivu southern basin freshwater (Ecopath) | rejected (14 groups < 15) | researched — researched/notbuildable/rwanda-burundi-kivu.md (Archimer author MS opened; 14 groups stated) | — | — |
 | lake-ihema-ecopath | Rwanda — Lake Ihema (Akagera) freshwater (ECOPATH II) | appendix (access) | researched — researched/notbuildable/rwanda-burundi-kivu.md (Mavuti et al. 1996; inaccessible — local-retry) | — | — |
+| drc-coast-ecopath | DRC — Atlantic coast / lagoon marine (Ecopath, EcoBase 509) | appendix (access) | researched — researched/notbuildable/drc-congo-basin.md (EcoBase withholds model; local-retry) | — | — |
