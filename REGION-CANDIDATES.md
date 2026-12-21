@@ -318,7 +318,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `iran-inland` | Iran (outside the Oman Sea & Persian Gulf) | Anzali Lagoon, Lake Urmia, Zagros oak forest, Hamoun wetlands, Dasht-e Kavir | wetland, desert, freshwater | `northern-oman-sea` is built (from the `persian-gulf` candidate); Iranian Caspian was rejected (conference-only) | P2 | swept: notbuildable (researched/notbuildable/iran-inland.md, 2026-12-21; no inland leads) |
-| `caspian-north-east` | Kazakh, Turkmen & Russian Caspian | Northern Caspian, Volga delta, Kara-Bogaz-Gol | marine (inland), estuary | Iranian and Azerbaijani shores already handled | P3 | unresearched |
+| `caspian-north-east` | Kazakh, Turkmen & Russian Caspian | Northern Caspian, Volga delta, Kara-Bogaz-Gol | marine (inland), estuary | Iranian and Azerbaijani shores already handled | P3 | swept: notbuildable (researched/notbuildable/caspian-north-east.md, 2026-12-21) |
 | `kazakhstan` | Kazakhstan | North Aral Sea, Lake Balkhash, Kazakh steppe, Tengiz–Korgalzhyn lakes, Charyn | freshwater, grassland, desert | `southern-aral-sea` is in the ledger (Uzbekistan) | P1 | swept: notbuildable (researched/notbuildable/kazakhstan.md, 2026-12-21; no leads) |
 | `kyrgyzstan-tajikistan` | Tien Shan & Pamir | Issyk-Kul, Son-Kul, alpine meadows, Pamir high desert | freshwater, tundra (alpine) | — | P1 | swept: notbuildable (researched/notbuildable/kyrgyzstan-tajikistan.md, 2026-12-21; no leads) |
 | `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | swept: notbuildable (researched/notbuildable/turkmenistan.md, 2026-12-21; no leads) |
