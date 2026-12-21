@@ -838,3 +838,6 @@ For every candidate, record:
 | east-taiwan-ewe-thesis | Taiwan — eastern Taiwan (Kuroshio) EwE, NTU thesis 2014 | appendix (access; host blocked; local-retry) | researched — researched/taiwan.md | — | — |
 | chiku-lagoon-ecopath | Taiwan — Chiku sandy barrier lagoon Ecopath (Lin et al. 1999, ECSS; EcoBase 267) | rejected (13 groups) | researched — researched/taiwan.md | — | — |
 | maninjau-lake-fish-web | Indonesia — Lake Maninjau (West Sumatra) fish stomach-content food web (Yuniarti 2010, LIPI proceedings) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/indonesia-borneo-sumatra.md | — | — |
+| bitung-reef-ecopath | Indonesia — Bitung (North Sulawesi) reef Ecopath vs stable isotopes, 19 groups (Du et al. 2020, ECSS 233:106518) | appendix (access; local-retry) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
+| ternate-reef-ecopath | Indonesia — Ternate Island (North Maluku) coral reef Ecopath, 30 groups (Rumagia et al., Depik) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
+| bali-strait-ecopath | Indonesia — Bali Strait sardine fishery Ecopath (Buchary et al. 2002; EcoBase 329) | rejected (14 groups) | researched — researched/notbuildable/indonesia-wallacea.md | — | — |
