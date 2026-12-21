@@ -781,3 +781,4 @@ For every candidate, record:
 | parakrama-samudra-ecopath | Sri Lanka — Parakrama Samudra reservoir (Ecopath, 17 groups, EcoBase 265; ACIAR PR98) | appendix (access) | researched — researched/sri-lanka.md (ACIAR 403; local-retry) | — | — |
 | sri-lanka-nepenthes-inquilines | Sri Lanka — Nepenthes distillatoria pitcher web (Mangal 1451) | rejected (9 nodes < 15) | researched — researched/sri-lanka.md | — | — |
 | qinghai-lake-isotope-web | China — Qinghai Lake waterbird–naked carp isotope trophic ladder (Zool. Res. 2009) | rejected (no resolved matrix; <15 groups) | researched — researched/notbuildable/china-tibetan-plateau.md | — | — |
+| khovsgol-fish-isotopes | Mongolia — Lake Khövsgöl fish stable-isotope trophic niches (Young et al. 2015 JGLR) | rejected (isotope niches only; ~10 fish spp; <15 groups) | researched — researched/notbuildable/mongolia.md | — | — |

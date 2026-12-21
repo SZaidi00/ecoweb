@@ -355,7 +355,7 @@ priority · status.
 | `china-north-steppe-desert` | Inner Mongolia, Gansu & Xinjiang | Xilingol steppe, Hulun Lake, Horqin sandy land, Taklamakan / Tarim tugai, Bosten Lake | grassland, desert | — | P1 | swept: notbuildable (researched/notbuildable/china-north-steppe-desert.md, 2026-12-21; no leads) |
 | `china-southwest` | Yunnan & Sichuan | Xishuangbanna rainforest, Wolong, Erhai, Dianchi, Fuxian Lake | terrestrial-forest, freshwater | — | P2 | unresearched |
 | `china-northeast` | Heilongjiang & Jilin | Amur / Heilong River, Zhalong wetland, Changbai Mountain forest, Xingkai Lake | wetland, terrestrial-forest | — | P2 | unresearched |
-| `mongolia` | Mongolia | Gobi Desert, steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | Continental pass: one query, nothing found (weak negative) | P1 | unresearched |
+| `mongolia` | Mongolia | Gobi Desert, steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | Continental pass: one query, nothing found (weak negative) | P1 | swept: notbuildable (researched/notbuildable/mongolia.md, 2026-12-21; khovsgol-fish-isotopes rejected) |
 | `taiwan` | Taiwan | Kuroshio coast, Tamsui estuary, Kenting reefs, Feitsui reservoir, montane streams | marine, freshwater | — | P2 | unresearched |
 | `korean-peninsula-north` | North Korea | Tumen estuary, Mount Paektu, Yalu River | freshwater, terrestrial-forest | South Korea swept | P2 | unresearched |
 | `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | unresearched |
