@@ -755,3 +755,4 @@ For every candidate, record:
 | bagre-reservoir-ecopath | Burkina Faso — Bagré reservoir freshwater (Ecopath, Villanueva et al. 2006) | appendix (access) | researched — researched/notbuildable/sahel-west.md (Elsevier paywall; local-retry) | — | — |
 | sudd-fish-diets | South Sudan — Sudd perennial swamp fish diets (Hickley & Bailey 1987) | appendix (access) | researched — researched/notbuildable/sudan-south-sudan.md (Wiley paywall; local-retry) | — | — |
 | lake-nasser-ecopath-template | Egypt/Sudan — Lake Nasser/Nubia reservoir (ICLARM 2000 proposed 16-group Ecopath) | rejected (template only; no matrix) | researched — researched/notbuildable/sudan-south-sudan.md (WorldFish PDF opened) | — | — |
+| madagascar-nepenthes-inquilines | Madagascar — Nepenthes madagascariensis pitcher inquiline web (Beaver 1985; Mangal 1452) | rejected (12 nodes < 15) | researched — researched/notbuildable/madagascar.md (Mangal nodes/links opened) | — | — |

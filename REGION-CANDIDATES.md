@@ -309,7 +309,7 @@ priority · status.
 | `horn-of-africa` | Somalia, Djibouti, Eritrea | Somali upwelling, Lake Assal, Dahlak Archipelago, Eritrean Red Sea coast (EcoBase 186) | desert, marine | Lead in B4 | P2 | unresearched |
 | `southern-africa-highlands` | Lesotho & Eswatini | Lesotho highlands afroalpine wetlands, Katse / Mohale reservoirs, Eswatini lowveld | tundra (alpine), freshwater | — | P1 | swept: notbuildable (researched/notbuildable/southern-africa-highlands.md, 2026-12-21; no leads) |
 | `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | unresearched |
-| `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs, mangroves | terrestrial-forest, desert | — | P1 | unresearched |
+| `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs, mangroves | terrestrial-forest, desert | — | P1 | swept: notbuildable (researched/notbuildable/madagascar.md, 2026-12-21; Tulear reef already in global-reef-fish-webs) |
 | `wio-islands` | Mauritius, Seychelles (Aldabra), Réunion, Mayotte, Comoros, Chagos | Lagoons, Aldabra terrestrial web, Mayotte lagoon | marine | `caffee-wio-reef` is in the ledger (coral sweep) | P3 | unresearched |
 | `south-atlantic-islands` | St Helena, Ascension, Tristan da Cunha & Gough, Bouvet | Gough Island house-mouse–seabird invasion web, Ascension seabird–crab web, Tristan rock lobster | tundra, marine | — | P2 | unresearched |
 
