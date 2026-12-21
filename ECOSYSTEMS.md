@@ -996,3 +996,4 @@ For every candidate, record:
 | tasmanian-waters-ewe | Australia — Tasmanian waters EwE, 47 groups (Watson et al. 2013, Ecol Model; EcoBase 703) | 2 | researched — researched/aus-tasmania-alps.md | — | — |
 | tasmanian-midslope-ewe | Australia — southern Tasmania mid-slope demersal fish EwE (Bulman PhD thesis, UTAS) | appendix (tables unseen) | researched — researched/aus-tasmania-alps.md | — | — |
 | nz-pine-harvest-stream-webs | New Zealand — Otago/Catlins streams after pine-plantation harvest, 57–69 nodes ×12 (Thompson & Townsend 2004, NZ J Mar Freshw Res 38:595; Mangal 1569–1580) | 2 | researched — researched/nz-inland-terrestrial.md | — | — |
+| marion-island-sheathbill-ego-network | Marion Island — Lesser Sheathbill ego-network of the island food web over 300 years (Olesen et al. 2022, Ecol Evol 12, DOI 10.1002/ece3.8916) | appendix (likely literature-compiled; ego network) | researched — researched/notbuildable/sub-antarctic-islands.md | — | — |
