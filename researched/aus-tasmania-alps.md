@@ -26,7 +26,7 @@
   - Nothing for freshwater, alpine or the Derwent.
 
 ## Tier 2
-- **tasmanian-seamounts-ewe (10):**
+- **tasmanian-seamounts-ewe (11):**
   - **Source:** Bulman C.M., Butler A.J., Condie S. 2002. A trophodynamic model for the Tasmanian Seamounts Marine Reserve: links between pelagic and deepwater ecosystems. Report to CSIRO Marine Research / Environment Australia (report details to confirm).
   - **Data:** EcoBase **407**: **25 groups, 114 links**. Diet + import = 1 for all consumers.
   - **Groups include:** orange roughy, warty and other oreos, corals, megabenthos, scavengers, migratory and non-migratory small fish, squids, sharks, and tunas/billfishes.
