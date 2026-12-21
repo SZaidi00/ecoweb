@@ -321,7 +321,7 @@ priority · status.
 | `caspian-north-east` | Kazakh, Turkmen & Russian Caspian | Northern Caspian, Volga delta, Kara-Bogaz-Gol | marine (inland), estuary | Iranian and Azerbaijani shores already handled | P3 | unresearched |
 | `kazakhstan` | Kazakhstan | North Aral Sea, Lake Balkhash, Kazakh steppe, Tengiz–Korgalzhyn lakes, Charyn | freshwater, grassland, desert | `southern-aral-sea` is in the ledger (Uzbekistan) | P1 | swept: notbuildable (researched/notbuildable/kazakhstan.md, 2026-12-21; no leads) |
 | `kyrgyzstan-tajikistan` | Tien Shan & Pamir | Issyk-Kul, Son-Kul, alpine meadows, Pamir high desert | freshwater, tundra (alpine) | — | P1 | swept: notbuildable (researched/notbuildable/kyrgyzstan-tajikistan.md, 2026-12-21; no leads) |
-| `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | unresearched |
+| `turkmenistan` | Turkmenistan | Karakum Desert, Amu Darya tugai forests, Repetek reserve | desert | — | P1 | swept: notbuildable (researched/notbuildable/turkmenistan.md, 2026-12-21; no leads) |
 | `afghanistan` | Afghanistan | Band-e-Amir lakes, Wakhan corridor, Sistan wetlands | freshwater, tundra (alpine) | — | P1 | unresearched |
 | `levant` | Israel, Jordan, Lebanon, Syria, Palestine | Lake Kinneret (Sea of Galilee), Hula wetland, Dead Sea springs, Negev, Azraq oasis | freshwater, desert | `aqaba-reef-carbon-lim` rejected (Jordan); desert sweep: no Negev web | P1 | unresearched |
 | `iraq-mesopotamia` | Iraq | Mesopotamian marshes, Shatt al-Arab, Tigris–Euphrates | wetland | — | P1 | unresearched |
