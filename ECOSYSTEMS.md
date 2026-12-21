@@ -849,3 +849,4 @@ For every candidate, record:
 | maqueda-seagrass-ecopath | Philippines — Maqueda Channel (Caramoan) seagrass Ecopaths (Clores & Cuesta 2019, AER 41(3):14–31) | appendix (access; host blocked; local-retry) | researched — researched/philippines-beyond-danajon.md | — | — |
 | lingayen-gulf-ecopath | Philippines — Lingayen Gulf soft-bottom Ecopath (Guarin 1991; EcoBase 340/376/437) | appendix (access; EcoBase withheld) | researched — researched/philippines-beyond-danajon.md | — | — |
 | san-miguel-bay-ecopath | Philippines — San Miguel Bay small-scale fisheries Ecopath (Bundy & Pauly 2001, Fish Res 53:263; EcoBase 129) | appendix (access; EcoBase withheld) | researched — researched/philippines-beyond-danajon.md | — | — |
+| nenets-tundra-web | Russia — Nenets (European Arctic) tundra vertebrate web, 24 nodes (Legagneux et al. 2014, Nat Clim Change 4:379; GATEWAy) | 1 | researched — researched/russia-european-north.md | — | — |
