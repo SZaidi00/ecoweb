@@ -235,6 +235,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
 | `lake-vortsjarv-ecopath` | 1 | assumed | `researched/lake-vortsjarv-ecopath.md` | 2026-12-21 |
 | `lake-hayq-ecopath` | 1 | assumed | `researched/lake-hayq-ecopath.md` | 2026-12-21 |
+| `lovinkhoeve-farming-soil` | appendix (access) | inaccessible — **local-retry** (Springer identity redirect) | `researched/notbuildable/lovinkhoeve-farming-soil.md` | 2026-12-21 |
 
 ---
 
