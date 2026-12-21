@@ -82,7 +82,7 @@
 
 ## Tier 2
 - **barnegat-bay-ewe (10):**
-  - **Source:** Vasslides J.M., Townsend H., Belton T., Jensen O.P. et al. 2017. *Estuaries and Coasts*. DOI 10.1007/s12237-016-0151-8 (title and volume to confirm). EcoBase **728** (1981; fish diets from a 1979 Manahawkin study).
+  - **Source:** Vasslides J.M., Townsend H., Belton T., Jensen O.P. et al. (2016 or 2017; the EcoBase index truncates the year). *Estuaries and Coasts*, per the Springer DOI prefix. DOI 10.1007/s12237-016-0151-8. Title and volume to confirm. EcoBase **728** (1981; fish diets from a 1979 Manahawkin study).
   - **Read:** **27 groups and 109 links**, diets clean. Groups include striped bass, bluefish, weakfish, summer and winter flounder, menhaden, river herring, bay anchovy, mummichog, silversides, spot, croaker, blue crab, hard clams, oyster, sea nettles, ctenophores, seabirds, SAV and benthic algae.
   - **Scores:** data 3 · story 2 · geo 1 · cost 3 · rec 1 = **10**.
 - **gulf-of-maine-1977-ecopath (10):**
@@ -91,12 +91,12 @@
   - **Story:** the pre-collapse New England groundfish shelf.
   - **Scores:** data 3 · story 2 · geo 1 · cost 3 · rec 1 = **10**.
 - **cape-ann-tidal-inlet-webs (9):**
-  - **Source:** Dexter R.W. 1947. The marine communities of a tidal inlet at Cape Ann, Massachusetts: a study in bio-ecology. *Ecol. Monogr.* 17(3):261–294. DOI 10.2307/1948658. Mangal **1104–1108**.
+  - **Source:** Dexter R.W. 1947. The marine communities of a tidal inlet at Cape Ann, Massachusetts: a study in bio-ecology. 17(3):261–294. DOI 10.2307/1948658. The Mangal bibtex truncates the journal name; *Ecological Monographs* is expected, to confirm. Mangal **1104–1108**.
   - **Read:** five habitat webs: shallow sublittoral 35/107, rocky shore 29/124, mudflat 37/175, low marsh 25/60, high marsh 19/44. Interaction type is "unspecified".
   - **Taxa (mudflat):** *Limulus*, *Mya*, *Ensis*, *Polinices*, *Nassarius*, *Cancer*, *Asterias*, winter flounder, sculpin, kingfisher and terns. The sublittoral adds harbor seal, bluefish, herring, mackerel and squid.
   - **Scores:** data 2 · story 2 · geo 1 · cost 2 (37 → ~25) · rec 2 = **9**.
 - **pamlico-oligohaline-web (9):**
-  - **Source:** Copeland B.J. 1974. Oligohaline regime. Pp. 315–357 (web p. 318) in Odum H.T., Copeland B.J., McMahan E.A. (eds) *Coastal Ecological Systems of the United States*, Vol. IV (C-8). Conservation Foundation / NOAA, Washington DC. Mangal **28**.
+  - **Source:** Copeland B.J. 1974. Oligohaline regime. Pp. 315–357 (web p. 318) in Odum H.T., McMahan E.A., Copeland B.J. (eds), Conservation Foundation with NOAA, Washington DC, section IV.C-8. The book title is truncated in Mangal; *Coastal Ecological Systems of the United States* is from memory, to confirm. Mangal **28**.
   - **Read:** **18 nodes and 38 links**: *Acartia*, *Rangia*, *Gammarus*, mullet, menhaden, small spot, croaker, blue crab, ctenophores, striped bass, *Cynoscion*, *Palaemonetes*, small flounder, harpacticoids, dinoflagellates, *Ruppia*, benthic diatoms, detritus.
   - **Scores:** data 2 · story 2 · geo 1 · cost 3 · rec 1 = **9**.
 - **chesapeake-eelgrass-bed-webs (9):**
@@ -105,7 +105,7 @@
   - **Relation:** distinct from the built Chesapeake Ecopath (seagrass mesograzer habitat).
   - **Scores:** data 2 · story 2 · geo 1 · cost 3 · rec 1 = **9**.
 - **barnegat-piling-epifauna-web (8):**
-  - **Source:** Peterson C.H. 1979. The importance of predation and competition in organizing the intertidal epifaunal communities of Barnegat Inlet, New Jersey. *Oecologia* 39(1):1–24. DOI 10.1007/bf00345993. Mangal **95**.
+  - **Source:** Peterson C.H. 1979. The importance of predation and competition in organizing the intertidal epifaunal commu[nities …] (the title is truncated in Mangal; full title to confirm). *Oecologia* 39(1):1–24. DOI 10.1007/bf00345993. Mangal **95**.
   - **Read:** **15 nodes and 27 links**: barnacles, ribbed mussel, *Molgula*, *Littorina*, bryozoans, *Hydroides*, *Haliplanella*, *Urosalpinx* drill, mud crab, blue crab, plankton, seaweeds, detritus.
   - **Size:** exactly at the gate.
   - **Scores:** data 2 · story 1 · geo 1 · cost 3 · rec 1 = **8**.
