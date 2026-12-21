@@ -472,7 +472,7 @@ For every candidate, record:
 | ex-arable-heathland-succession | Netherlands — central Veluwe restored heathland soil | 1 | researched — researched/netherlands.md | — | — |
 | wekerom-scots-pine-soil | Netherlands — central temperate coniferous forest soil | 1 (access-dependent) | researched — researched/netherlands.md | — | — |
 | lovinkhoeve-farming-soil | Netherlands — Marknesse agricultural grassland soil | appendix (access) | researched — researched/notbuildable/lovinkhoeve-farming-soil.md (revisit 2026-12-21) | — | — |
-| soest-pasture-microfauna | Netherlands — Soest abandoned grassland soil | appendix (biome-saturation gate) | researched — researched/netherlands.md | — | — |
+| soest-pasture-microfauna | Netherlands — Soest abandoned grassland soil | 2 | researched — researched/soest-pasture-microfauna.md (revisit 2026-12-21) | — | — |
 | ijsselmeer-ecopath | Netherlands — shallow eutrophic freshwater lake | appendix (freshwater saturation; inaccessible matrix) | researched — researched/netherlands.md | — | — |
 | subtidal-wadden-interactions | Netherlands — Dutch subtidal Wadden Sea benthos | appendix (marine saturation; high-curation-risk) | researched — researched/netherlands.md | — | — |
 | dutch-wadden-food-web-model | Netherlands — Dutch Wadden Sea whole-system model | appendix (preprint; inaccessible matrix; marine saturation) | researched — researched/netherlands.md | — | — |
