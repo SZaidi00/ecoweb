@@ -963,3 +963,9 @@ For every candidate, record:
 | se-brazilian-bight-ewe | Brazil — Southeastern Brazilian Bight demersal shelf & slope EwE, 37 groups (citation to confirm) | appendix (local-retry) | researched — researched/brazil-atlantic-coast.md | — | — |
 | caete-mangrove-estuary-ecopath | Brazil — Caeté mangrove estuary (Pará, Amazon coast) Ecopath, 19 groups (Wolff, Koch & Isaac 2000; EcoBase 189) | 2 | researched — researched/brazil-amazon-aquatic.md | — | — |
 | madeira-river-dam-ewe | Brazil — Madeira River (Amazon) Ecopath before & after damming (Lima et al. 2020, Ecol Indic) | appendix (local-retry) | researched — researched/brazil-amazon-aquatic.md | — | — |
+| peru-upwelling-guano-ecopath | Peru — Peruvian upwelling Ecopath 1953/1960/1973, anchoveta & guano birds, 20 groups (Jarre-Teichmann & Pauly 1993, ICLARM CP 26:307–314; EcoBase 311/312/658) | 1 | researched — researched/peru.md | — | — |
+| northern-humboldt-enso-ewe | Peru — Northern Humboldt Current EwE, La Niña vs El Niño, 33 groups (Tam et al. 2008, Prog Oceanogr 79:352; EcoBase 487/488) | 1 | researched — researched/peru.md | — | — |
+| independencia-bay-enso-ewe | Peru — Independence Bay EwE over an ENSO cycle, 20 groups (Taylor et al. 2008; EcoBase 490) | 2 | researched — researched/peru.md | — | — |
+| sechura-bay-enso-ewe | Peru — Sechura Bay EwE over an ENSO cycle, 21 groups (Taylor et al. 2008, Helgol Mar Res 62:15; EcoBase 489) | 2 | researched — researched/peru.md | — | — |
+| peru-1953-guenette-ewe | Peru — Peruvian upwelling 1953 EwE, 28 groups (Guénette, Christensen & Pauly 2008; EcoBase 439) | appendix (alternate of peru-upwelling-guano-ecopath) | researched — researched/peru.md | — | — |
+| peruvian-bays-la-nina-ewe | Peru — Sechura & Independencia bays La Niña 2007/08 EwE (Del Solar et al. 2022, Front Mar Sci 9:829424) | appendix (alternate; supplement unread) | researched — researched/peru.md | — | — |
