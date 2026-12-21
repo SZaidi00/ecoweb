@@ -310,7 +310,7 @@ priority · status.
 | `southern-africa-highlands` | Lesotho & Eswatini | Lesotho highlands afroalpine wetlands, Katse / Mohale reservoirs, Eswatini lowveld | tundra (alpine), freshwater | — | P1 | swept: notbuildable (researched/notbuildable/southern-africa-highlands.md, 2026-12-21; no leads) |
 | `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | swept: researched/angola.md (2026-12-21; Tier 2 angola-shelf-ecopath) |
 | `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs, mangroves | terrestrial-forest, desert | — | P1 | swept: notbuildable (researched/notbuildable/madagascar.md, 2026-12-21; Tulear reef already in global-reef-fish-webs) |
-| `wio-islands` | Mauritius, Seychelles (Aldabra), Réunion, Mayotte, Comoros, Chagos | Lagoons, Aldabra terrestrial web, Mayotte lagoon | marine | `caffee-wio-reef` is in the ledger (coral sweep) | P3 | unresearched |
+| `wio-islands` | Mauritius, Seychelles (Aldabra), Réunion, Mayotte, Comoros, Chagos | Lagoons, Aldabra terrestrial web, Mayotte lagoon | marine | `caffee-wio-reef` is in the ledger (coral sweep) | P3 | swept: notbuildable (researched/notbuildable/wio-islands.md, 2026-12-21; Uvea → melanesia-west-polynesia, IOTC pelagic → high-seas-pelagic) |
 | `south-atlantic-islands` | St Helena, Ascension, Tristan da Cunha & Gough, Bouvet | Gough Island house-mouse–seabird invasion web, Ascension seabird–crab web, Tristan rock lobster | tundra, marine | — | P2 | swept: notbuildable (researched/notbuildable/south-atlantic-islands.md, 2026-12-21; no leads) |
 
 ### Middle East, Caucasus & Central Asia
