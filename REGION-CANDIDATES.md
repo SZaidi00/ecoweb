@@ -378,7 +378,7 @@ priority · status.
 | `russia-far-east` | Kamchatka, Sakhalin, Okhotsk, Amur, Chukotka | Kamchatka salmon rivers, Kuril Lake, Sea of Okhotsk, Amur River | freshwater, marine | Explicitly deferred; `western-bering-sea` is built | P2 | unresearched |
 | `russia-volga-steppe` | Volga basin & Pontic–Caspian steppe (Russia) | Rybinsk reservoir, Volga delta, Orenburg steppe, Kalmykia | freshwater, grassland | — | P2 | unresearched |
 | `ukraine-moldova` | Ukraine & Moldova | Sea of Azov, Dnipro reservoirs, Askania-Nova steppe, Dniester | grassland, estuary | Romania sweep covered the Lower Danube | P2 | unresearched |
-| `belarus` | Belarus | Polesia mires (Pripyat), Naroch lakes | wetland, freshwater | — | P1 | unresearched |
+| `belarus` | Belarus | Polesia mires (Pripyat), Naroch lakes | wetland, freshwater | — | P1 | swept: notbuildable (researched/notbuildable/belarus.md, 2026-12-21; no leads) |
 
 ### Europe (countries not yet swept individually)
 
