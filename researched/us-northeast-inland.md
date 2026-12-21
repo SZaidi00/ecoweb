@@ -32,7 +32,7 @@ Coastal Cape Ann and rocky-shore webs are forwarded to `us-atlantic-estuaries`.
 
 ### maine-forest-stream-web — Tier 2 (score 10)
 - **Source:** Thompson R.M., Townsend C.R. 2003. Impacts on stream food webs of native and exotic forest: an
-  intercontinental comparison. *Ecology* 84(1). Pages and DOI are to be confirmed. Web of Life **FW_011** (Maine site).
+  intercontinental comparison. *Ecology* 84(1):145–161 (pages confirmed from the Web of Life metadata; DOI to be confirmed). Web of Life **FW_011** (Maine site).
 - **Read:** **105 nodes and 343 links**, binary. It includes "Terrestrial invertebrates" inputs and stonefly predators (*Acroneuria*).
 - **Story:** whether forest type (native vs exotic plantation) reshapes stream food webs. The Maine site is the
   North American arm of an NZ/US comparison.

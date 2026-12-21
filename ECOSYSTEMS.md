@@ -901,3 +901,8 @@ For every candidate, record:
 | ithaca-dung-insect-web | USA — Ithaca (NY) cattle-dung arthropod succession web, 26 nodes (Valiela 1974; Mangal 1507/1508) | 2 | researched — researched/us-northeast-inland.md | — | — |
 | adirondack-havens-lake-webs | USA — 49 further Adirondack lake pelagic webs (Havens 1992, Science 257:1107; Mangal 1216–1265) | appendix (alternates of bridge-brook-lake) | researched — researched/us-northeast-inland.md | — | — |
 | lake-champlain-ewe | USA — Lake Champlain whole-lake EwE, alewife & lake trout (Lesser et al. 2024, J Great Lakes Res 50:102249) | appendix (access; Elsevier; local-retry) | researched — researched/us-northeast-inland.md | — | — |
+| chassahowitzka-spring-river-ecopath | USA — Florida spring-fed Chassahowitzka River EwE, 29 groups (Lauretta et al. 2019, PLOS ONE 14:e0219236, CC0) | 2 | researched — researched/us-southeast-inland.md | — | — |
+| duke-forest-rotting-log-webs | USA — Duke Forest (NC) rotting oak & pine log webs, 36–90 nodes (Savely 1939; Mangal 1494–1497) | 2 | researched — researched/us-southeast-inland.md | — | — |
+| north-carolina-forest-stream-web | USA — North Carolina forest stream webs (Thompson & Townsend 2003; Web of Life FW_012) | appendix (alternate of maine-forest-stream-web) | researched — researched/us-southeast-inland.md | — | — |
+| coweeta-litter-exclusion-flow-webs | USA — Coweeta (NC) litter-exclusion stream flow webs (Hall, Wallace & Eggert 2000, Ecology 81:3445) | appendix (access; ESA/Wiley) | researched — researched/us-southeast-inland.md | — | — |
+| lake-okeechobee-webs | USA — Lake Okeechobee littoral & pelagic webs (Havens et al. 1996, Oikos) | appendix (local-retry) | researched — researched/us-southeast-inland.md | — | — |
