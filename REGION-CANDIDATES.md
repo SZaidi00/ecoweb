@@ -466,7 +466,7 @@ priority · status.
 | `png-solomons` | Papua New Guinea & Solomon Islands | Sepik & Fly rivers, Lake Murray, Kimbe Bay, highland forests | freshwater, terrestrial-forest | PNG reefs were in the coral sweep | P1 | swept: notbuildable (researched/notbuildable/png-solomons.md, 2026-12-21; manus-reef-fish-network rejected) |
 | `melanesia-west-polynesia` | Fiji, Vanuatu, Tonga, Samoa, American Samoa, Wallis & Futuna | Reefs, mangroves, island streams | marine, freshwater | `uvea-atoll` (New Caledonia) is built | P3 | swept: notbuildable (researched/notbuildable/melanesia-west-polynesia.md, 2026-12-21; WCPFC pelagic leads → high-seas-pelagic) |
 | `micronesia` | Palau, FSM, Marshall Islands, Kiribati, Nauru, Tuvalu, Guam, Northern Marianas | Palau Jellyfish Lake, Palmyra Atoll, Guam brown tree snake invasion web | marine | Palmyra mentioned once (Colombia sweep) | P3 | swept: researched/micronesia.md (2026-12-21; Tier 1 kapingamarangi-atoll-terrestrial-web) |
-| `polynesia-east` | Cook Islands, Niue, Tokelau, Pitcairn (Henderson Island), French Polynesia outside Moorea & Takapoto | Henderson Island rat invasion web, Marquesas, Rangiroa | marine, terrestrial-forest | Moorea & Takapoto are in the ledger (coral sweep) | P3 | unresearched |
+| `polynesia-east` | Cook Islands, Niue, Tokelau, Pitcairn (Henderson Island), French Polynesia outside Moorea & Takapoto | Henderson Island rat invasion web, Marquesas, Rangiroa | marine, terrestrial-forest | Moorea & Takapoto are in the ledger (coral sweep) | P3 | swept: notbuildable (researched/notbuildable/polynesia-east.md, 2026-12-21) |
 
 ### Polar, sub-Antarctic & open ocean
 
