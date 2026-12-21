@@ -3,7 +3,7 @@
 **Researched:** 2026-12-21 · **Part D row:** `antarctic-land-lakes` (P2)
 
 **Verdict:** **no candidates.** Antarctic soil and lake webs are far below 15 resolved taxa, and the published work is isotope- or co-occurrence-based.
-The marine Antarctic models found are forwarded to `high-seas-pelagic` (P3, Southern Ocean krill).
+The marine Antarctic models found are forwarded to `antarctic-ross-peninsula` (P3).
 
 **Scope:** McMurdo Dry Valleys lakes and soils, the Signy Island lakes, and Antarctic moss banks.
 **Search box:** lat −90 to −60, all longitudes.
@@ -26,7 +26,7 @@ The marine Antarctic models found are forwarded to `high-seas-pelagic` (P3, Sout
   - Dry Valleys soils are described as "the simplest soil food webs encountered on Earth".
   - No matrix with 15 or more nodes.
 
-## Forwarded to `high-seas-pelagic`
+## Forwarded to `antarctic-ross-peninsula`
 - Ross Sea: Mangal 82 (Patten 1979) and 930 (Smith 2007).
 - Western Antarctic Peninsula EwE (EcoBase 756; Dahood et al. 2020).
 - Antarctic EwE (EcoBase 447; Hoover 2009).
