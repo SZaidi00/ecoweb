@@ -961,3 +961,5 @@ For every candidate, record:
 | potreirinho-atlantic-forest-stream-web | Brazil — Potreirinho Creek (São Paulo) Atlantic-forest stream web, 106 nodes (Motta & Uieda 2005, Austral Ecol 30:58; Mangal 1530) | 2 | researched — researched/brazil-atlantic-coast.md | — | — |
 | sao-paulo-tide-pool-webs | Brazil — São Paulo coast rocky tide-pool webs ×18, 11–31 nodes (Mendonça et al. 2018; GATEWAy) | 2 | researched — researched/brazil-atlantic-coast.md | — | — |
 | se-brazilian-bight-ewe | Brazil — Southeastern Brazilian Bight demersal shelf & slope EwE, 37 groups (citation to confirm) | appendix (local-retry) | researched — researched/brazil-atlantic-coast.md | — | — |
+| caete-mangrove-estuary-ecopath | Brazil — Caeté mangrove estuary (Pará, Amazon coast) Ecopath, 19 groups (Wolff, Koch & Isaac 2000; EcoBase 189) | 2 | researched — researched/brazil-amazon-aquatic.md | — | — |
+| madeira-river-dam-ewe | Brazil — Madeira River (Amazon) Ecopath before & after damming (Lima et al. 2020, Ecol Indic) | appendix (local-retry) | researched — researched/brazil-amazon-aquatic.md | — | — |
