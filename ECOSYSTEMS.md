@@ -955,3 +955,5 @@ For every candidate, record:
 | alert-tundra-web | Canada — Alert (Ellesmere Island) polar-desert tundra web, 16 nodes (Legagneux et al. 2014; GATEWAy) | appendix (size) | researched — researched/canada-arctic-archipelago.md | — | — |
 | lancaster-sound-ice-edge-web | Canada — Lancaster Sound high-Arctic ice-edge web, 12 nodes (Bradstreet & Cross 1982, Arctic 35; Mangal 81) | rejected (<15 nodes) | researched — researched/canada-arctic-archipelago.md | — | — |
 | hawaii-goby-stream-web | USA — Hawaiian stream native goby food webs (Kido 1997, Micronesica 30:71) | appendix (local-retry; source unseen) | researched — researched/notbuildable/hawaii-terrestrial-freshwater.md | — | — |
+| discovery-bay-zooplankton-ecopath | Jamaica — Discovery Bay planktonic-community Ecopath (Persad & Webber 2009, Open Mar Biol J 3:95) | appendix (local-retry; plankton-only) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
+| foul-folly-bays-ewe | Jamaica — Foul & Folly Bays (Morant wetlands) EwE (Ocean Coast Manage 105, 2015) | appendix (access; Elsevier) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
