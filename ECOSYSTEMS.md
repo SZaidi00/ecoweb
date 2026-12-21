@@ -819,3 +819,4 @@ For every candidate, record:
 | moroccan-mediterranean-ewe | Morocco — Mediterranean marine EwE, 40 groups (Aboussalam et al. 2026, Community Ecol. 27:57–75) | appendix (access; local-retry; provisional 9) | researched — researched/maghreb.md | — | — |
 | nador-lagoon-ecopath | Morocco — Nador (Marchica) lagoon food-web models (Bocci et al. 2016, ECSS 171:133–143) | appendix (access; group count unknown; local-retry) | researched — researched/maghreb.md | — | — |
 | eritrea-reef-ecopath | Eritrea — Red Sea coral-reef artisanal fishery Ecopath, 19 groups (Tsehaye & Nagelkerke 2008, Ecol. Model. 212:319–333; EcoBase 496) | 2 | researched — researched/horn-of-africa.md | — | — |
+| angola-shelf-ecopath | Angola — shelf fishery-landings Ecopath, 28 nodes (Angelini & Vaz-Velho 2011, Sci. Mar. 75:309–319, CC BY; Web of Life FW_003) | 2 | researched — researched/angola.md | — | — |
