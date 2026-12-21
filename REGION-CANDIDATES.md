@@ -295,7 +295,7 @@ priority · status.
 | `zambia` | Zambia | Kafue Flats, Bangweulu swamps, Lake Mweru, Luangwa valley | wetland, freshwater | Kafue queried once in the continental pass; Lake Kariba is in the ledger | P1 | swept: notbuildable (researched/notbuildable/zambia.md, 2026-12-21) |
 | `malawi-mozambique-interior` | Malawi & interior Mozambique | Lake Chilwa, Shire River, Lake Cahora Bassa, Gorongosa | freshwater, grassland | Lake Malawi is in Part B | P1 | swept: researched/malawi-mozambique-interior.md (1 Tier 2, 2026-12-21) |
 | `mozambique-coast` | Mozambique coast | Maputo Bay, Inhambane, Zambezi delta, Bazaruto | estuary, marine | — | P3 | unresearched |
-| `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | unresearched |
+| `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | swept: notbuildable (researched/notbuildable/uganda-lakes.md, 2026-12-21; 1 local-retry lead) |
 | `rwanda-burundi-kivu` | Rwanda, Burundi, eastern DRC | Lake Kivu (EcoBase 515), Volcanoes NP, Nyungwe, Akagera | freshwater, terrestrial-forest | Lead in Part B4 | P1 | unresearched |
 | `drc-congo-basin` | DRC & Republic of Congo | Lowland rainforest (Salonga, Ituri), Congo River, Lake Tumba / Mai-Ndombe | terrestrial-forest, freshwater | Continental pass: Congo River has isotope studies only | P1 | unresearched |
 | `central-africa-forest` | Gabon, Cameroon, Equatorial Guinea (Bioko), Central African Republic (Dzanga-Sangha), São Tomé & Príncipe | Lopé, Dja, Bioko montane forest, Ogooué delta, Nkomi lagoon | terrestrial-forest | — | P1 | unresearched |

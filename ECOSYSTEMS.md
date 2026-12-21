@@ -745,3 +745,5 @@ For every candidate, record:
 | lake-malawi-rocky-shore | Malawi — Lake Malawi rocky littoral (mbuna) freshwater web | 2 | researched — researched/malawi-mozambique-interior.md (Mangal 1466, Fryer 1959; 39 nodes/106 links; Stage-1 ASSUMED) | — | — |
 | lake-malawi-sandy-shore | Malawi — Lake Malawi sandy littoral freshwater web | appendix (alternate of lake-malawi-rocky-shore; same source) | researched — researched/malawi-mozambique-interior.md (Mangal 1467; 42 nodes/103 links) | — | — |
 | lake-malawi-crocodile-creek | Malawi — Lake Malawi inflow creek freshwater web | appendix (alternate of lake-malawi-rocky-shore; same source) | researched — researched/malawi-mozambique-interior.md (Mangal 1465; 37 nodes/77 links) | — | — |
+| lake-george-ecopath | Uganda — Lake George freshwater (ICLARM Ecopath II, 1970s) | rejected (14 groups < 15) | researched — researched/notbuildable/uganda-lakes.md (CP26 Table 3 read; rows sum to 100; Stage-1 ASSUMED) | — | — |
+| lake-edward-ewe | Uganda/DRC — Lake Edward freshwater (EwE, 2024 thesis) | appendix (access) | researched — researched/notbuildable/uganda-lakes.md (KU Leuven thesis; inaccessible — local-retry) | — | — |
