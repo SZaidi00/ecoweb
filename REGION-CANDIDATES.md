@@ -384,7 +384,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `england-wales` | England & Wales | Lake Windermere, River Thames, Wytham Woods, Severn estuary, Norfolk Broads, Welsh uplands | freshwater, terrestrial-forest | Skipwith, Broadstone and the Silwood webs are already in the ledger (Part B / A2) | P2 | unresearched |
+| `england-wales` | England & Wales | Lake Windermere, River Thames, Wytham Woods, Severn estuary, Norfolk Broads, Welsh uplands | freshwater, terrestrial-forest | Skipwith, Broadstone and the Silwood webs are already in the ledger (Part B / A2) | P2 | swept: researched/england-wales.md (10 Tier 2: stream webs, chalk stream, North Sea 1981, Western Channel, rock pools; 2 appendix; 3 rejected) |
 | `sweden` | Sweden | Lake Erken, Abisko subarctic, Gotland alvar, Swedish west coast | freshwater, tundra | Finland sweep queried the Bothnian Bay | P2 | unresearched |
 | `denmark` | Denmark | Limfjord, Lake Esrum, Mols Bjerge, Danish Wadden Sea | estuary, freshwater | Sylt–Rømø and Flensburg webs are in the ledger | P3 | unresearched |
 | `belgium-luxembourg` | Belgium & Luxembourg | Scheldt estuary (Belgian part), Ardennes streams, Belgian coast | estuary, freshwater | `westerschelde-food-chains` rejected (Netherlands/Belgium) | P3 | unresearched |

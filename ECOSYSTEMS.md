@@ -852,3 +852,18 @@ For every candidate, record:
 | nenets-tundra-web | Russia — Nenets (European Arctic) tundra vertebrate web, 24 nodes (Legagneux et al. 2014, Nat Clim Change 4:379; GATEWAy) | 1 | researched — researched/russia-european-north.md | — | — |
 | yamal-tundra-web | Russia — Yamal (West Siberian Arctic) tundra vertebrate web, 22 nodes (Legagneux et al. 2014; GATEWAy) | 2 | researched — researched/russia-siberian-arctic.md | — | — |
 | okhotsk-sea-ecopath | Russia — Sea of Okhotsk Ecopath in a subarctic Pacific food-web model report (series unconfirmed; Hamburg epub Report25) | appendix (access; host blocked; local-retry) | researched — researched/notbuildable/russia-far-east.md | — | — |
+| hardknott-gill-acid-stream-web | England — Lake District acid upland stream webs (Hardknott Gill 42 nodes + Duddon, Mosendale, Afon Hafren, Old Lodge; Layer et al. 2010; GATEWAy) | 2 | researched — researched/england-wales.md | — | — |
+| mill-stream-chalk-web | England — Mill Stream (Dorset) chalk-stream web, 82 nodes incl. 10 fish (Layer et al. 2010; GATEWAy) | 2 | researched — researched/england-wales.md | — | — |
+| rheidol-stream-web | Wales — River Rheidol main-stream insect web, 25 nodes (Jones 1950, J Anim Ecol 19:159; Mangal 1524) | 2 | researched — researched/england-wales.md | — | — |
+| river-cam-fish-web | England — River Cam coarse-fish community web, 22 nodes (Hartley 1948, J Anim Ecol 17:1; Mangal 1520) | 2 | researched — researched/england-wales.md | — | — |
+| north-sea-1981-ecopath | North Sea — 1981 "Year of the Stomach" Ecopath, 29 groups (Christensen 1995, Dana 11; EcoBase 680) | 2 | researched — researched/england-wales.md | — | — |
+| welsh-dee-tributaries-web | Wales — Welsh Dee tributary stream web, 36 nodes (Badcock 1949, J Anim Ecol 18:193; Mangal 1590) | 2 | researched — researched/england-wales.md | — | — |
+| oxshott-pine-insect-web | England — Oxshott Heath young-pine insect community, 23 nodes (Richards 1926, J Ecol 14; Mangal 1566) | 2 | researched — researched/england-wales.md | — | — |
+| yorkshire-streams-percival-web | England — West Riding (Yorkshire) stream-bed web, 61 nodes (Percival & Whitehead 1929, J Ecol 17:282; Mangal 3258) | 2 | researched — researched/england-wales.md | — | — |
+| plymouth-rockpool-webs | England — Plymouth (Mount Batten, Wembury) rock-pool webs ×8, 19–39 nodes (Mendonça et al. 2018; GATEWAy) | 2 | researched — researched/england-wales.md | — | — |
+| western-channel-ecopath | England — Western English Channel Ecopath 1973/1993, 52 groups (Araújo et al. 2005; EcoBase 403/526) | 2 | researched — researched/england-wales.md | — | — |
+| clydach-calcareous-stream-web | Wales — Clydach calcareous stream web, 29 nodes (Jones 1949, J Anim Ecol 18:142; Mangal 1472/1531) | appendix (alternate of rheidol-stream-web) | researched — researched/england-wales.md | — | — |
+| north-sea-1991-ecopath | North Sea — 1991 Ecopath, 68 groups (Mackinson & Daskalov 2008; EcoBase 457) | appendix (alternate of north-sea-1981-ecopath; aggregation cost) | researched — researched/england-wales.md | — | — |
+| english-chalk-stream-extrapolated-webs | England — Bure/Loddon/Lyde/Test/Wensum chalk-stream webs (Gray et al. 2015; Thompson et al. 2017; GATEWAy) | rejected (link extrapolation from similar taxa) | researched — researched/england-wales.md | — | — |
+| wytham-oak-gall-parasitoid-web | England — Wytham Woods oak-gall chalcid parasitoid web (Askew 1975; Mangal 1536) | rejected (host–parasitoid subweb; no producers) | researched — researched/england-wales.md | — | — |
+| sheffield-elm-flux-web | England — Sheffield elm-flux insect community (Robinson 1953; Mangal 1493) | rejected (9 nodes) | researched — researched/england-wales.md | — | — |
