@@ -55,7 +55,7 @@
 ## Tier 1
 
 ### florida-keys-mangrove-island-webs — Tier 1 (score 13)
-- **Source:** Piechnik D.A., Lawler S.P., Martinez N.D. 2008, as cited in GATEWAy ("Piechnik et al. (2008), Simberloff and Wilson (1969)"). The journal is *Oikos*, from memory; confirm. Underlying data: Simberloff D.S., Wilson E.O. 1969, the mangrove-island defaunation experiment (*Ecology*; confirm). GATEWAy foodwebs **FloridaIslandE1, E2, E3, E7, E9**.
+- **Source:** Piechnik et al. 2008, as cited in GATEWAy (co-authors from memory: Lawler & Martinez; confirm) ("Piechnik et al. (2008), Simberloff and Wilson (1969)"). The journal is *Oikos*, from memory; confirm. Underlying data: Simberloff D.S., Wilson E.O. 1969, the mangrove-island defaunation experiment (*Ecology*; confirm). GATEWAy foodwebs **FloridaIslandE1, E2, E3, E7, E9**.
 - **Read (GATEWAy bundle):**
   - Small islands: E2 59/298, E7 54/301, E9 56/361.
   - Large islands: E1 210/3560, E3 211/3671.
@@ -81,7 +81,7 @@
   - **Scores:** data 3 · story 2 · geo 1 · cost 3 · rec 1 = **10**.
 - **crystal-river-power-plant-web (9):**
   - **Source:** Kemp W.M., Smith W.H.B., McKellar H.N. et al. 1977. Energy cost-benefit analysis applied to power plants near Crystal River, Florida. In *Ecosystem Modeling in Theory and Practice* (Hall & Day, eds; editors from memory), Wiley, New York. Mangal **80**.
-  - **Read:** **15 nodes and 31 links**: mullet, blue crabs, rays, black drum, sheepshead, trout, jack, red drum, porpoise, shark, small fish, juvenile penaeid shrimp, benthic invertebrates, zooplankton, producers and detritus.
+  - **Read:** **15 nodes and 31 links**: mullet, blue crabs, rays, black drum, sheepshead, trout, jack, red drum, "porpoise shark" (a single node in Mangal; meaning to confirm), small fish, juvenile penaeid shrimp, benthic invertebrates, zooplankton, producers and detritus.
   - **Story:** a power plant's thermal discharge into a Gulf salt-marsh estuary.
   - **Scores:** data 2 · story 2 · geo 1 · cost 3 · rec 1 = **9**.
 - **apalachicola-bay-ewe (8):**
