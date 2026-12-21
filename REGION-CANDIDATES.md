@@ -496,7 +496,7 @@ were thematic too.
 | `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | swept: researched/notbuildable/theme-saline-soda-lakes.md (no new candidate) |
 | `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | swept: researched/notbuildable/theme-temporary-waters.md (no new row; see dorset-drought-stream-webs; 2 local-retry leads) |
 | `theme-kelp-forests` | Kelp forests outside California | Southern African, Tasmanian, Chilean and Norwegian kelp. The Santa Barbara web is the template | swept: researched/notbuildable/theme-kelp-forests.md (1 appendix cape-kelp-forest-ewe, local-retry, strong lead) |
-| `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories | unresearched |
+| `theme-sea-ice` | Sea-ice associated webs | Beaufort is blocked; Hudson Bay is built. Ice-algae stories | swept: researched/notbuildable/theme-sea-ice.md (no candidate; 1 appendix) |
 | `theme-savanna-megafauna` | Large-mammal savanna webs | Serengeti is built; Kruger, Hwange herbivores (rejected) and Gorongosa (restoration story) | unresearched |
 | `theme-urban-agricultural` | Urban & farm webs | Cattle grazing in Wyoming (§8 Tier 2), rice paddies, city parks, the Lovinkhoeve soil web (Part B) | unresearched |
 | `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments | unresearched |
