@@ -358,7 +358,7 @@ priority · status.
 | `mongolia` | Mongolia | Gobi Desert, steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | Continental pass: one query, nothing found (weak negative) | P1 | swept: notbuildable (researched/notbuildable/mongolia.md, 2026-12-21; khovsgol-fish-isotopes rejected) |
 | `taiwan` | Taiwan | Kuroshio coast, Tamsui estuary, Kenting reefs, Feitsui reservoir, montane streams | marine, freshwater | — | P2 | unresearched |
 | `korean-peninsula-north` | North Korea | Tumen estuary, Mount Paektu, Yalu River | freshwater, terrestrial-forest | South Korea swept | P2 | unresearched |
-| `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | unresearched |
+| `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | swept: researched/vietnam.md (2026-12-21; Tier 2 sw-vietnam-shelf-ecopath) |
 | `cambodia` | Cambodia | Tonlé Sap lake & floodplain, Mekong fisheries, Cardamoms | freshwater, wetland | — | P1 | unresearched |
 | `laos` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | — | P1 | unresearched |
 | `myanmar` | Myanmar | Inle Lake, Indawgyi, Ayeyarwady delta, Mergui Archipelago | freshwater, estuary | — | P1 | unresearched |

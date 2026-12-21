@@ -782,3 +782,5 @@ For every candidate, record:
 | sri-lanka-nepenthes-inquilines | Sri Lanka — Nepenthes distillatoria pitcher web (Mangal 1451) | rejected (9 nodes < 15) | researched — researched/sri-lanka.md | — | — |
 | qinghai-lake-isotope-web | China — Qinghai Lake waterbird–naked carp isotope trophic ladder (Zool. Res. 2009) | rejected (no resolved matrix; <15 groups) | researched — researched/notbuildable/china-tibetan-plateau.md | — | — |
 | khovsgol-fish-isotopes | Mongolia — Lake Khövsgöl fish stable-isotope trophic niches (Young et al. 2015 JGLR) | rejected (isotope niches only; ~10 fish spp; <15 groups) | researched — researched/notbuildable/mongolia.md | — | — |
+| sw-vietnam-shelf-ecopath | Vietnam — SW Viet Nam continental shelf (EcoBase 415, Christensen et al. 2003) | 2 | researched — researched/vietnam.md | — | — |
+| mekong-delta-coastal-ecopath | Vietnam — Mekong delta coastal Ecopath (Van et al. 2010, Asian Fish. Sci. 23) | rejected (14 groups; richness) | researched — researched/vietnam.md | — | — |
