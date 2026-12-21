@@ -958,3 +958,6 @@ For every candidate, record:
 | discovery-bay-zooplankton-ecopath | Jamaica — Discovery Bay planktonic-community Ecopath (Persad & Webber 2009, Open Mar Biol J 3:95) | appendix (local-retry; plankton-only) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
 | foul-folly-bays-ewe | Jamaica — Foul & Folly Bays (Morant wetlands) EwE (Ocean Coast Manage 105, 2015) | appendix (access; Elsevier) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
 | los-roques-seagrass-fish-web | Venezuela — Los Roques seagrass-bed fish trophic web (citation to confirm) | appendix (local-retry; source unseen) | researched — researched/notbuildable/venezuela-coast-abc.md | — | — |
+| potreirinho-atlantic-forest-stream-web | Brazil — Potreirinho Creek (São Paulo) Atlantic-forest stream web, 106 nodes (Motta & Uieda 2005, Austral Ecol 30:58; Mangal 1530) | 2 | researched — researched/brazil-atlantic-coast.md | — | — |
+| sao-paulo-tide-pool-webs | Brazil — São Paulo coast rocky tide-pool webs ×18, 11–31 nodes (Mendonça et al. 2018; GATEWAy) | 2 | researched — researched/brazil-atlantic-coast.md | — | — |
+| se-brazilian-bight-ewe | Brazil — Southeastern Brazilian Bight demersal shelf & slope EwE, 37 groups (citation to confirm) | appendix (local-retry) | researched — researched/brazil-atlantic-coast.md | — | — |
