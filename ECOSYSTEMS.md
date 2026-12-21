@@ -1092,3 +1092,4 @@ For every candidate, record:
 | polish-basin-triassic-jurassic-webs | Poland — Triassic–Jurassic webs from fossil droppings, 5 assemblages (Qvarnström et al. 2024, Nature 636:397) | appendix (matrix not confirmed) | researched — researched/theme-paleo.md | — | — |
 | everglades-mangrove-detritus-web | USA — south Florida mangrove detritus web, 34 nodes (Odum & Heald 1975, Estuarine Research 1:265; Mangal 1268; site to confirm) | 1 | researched — researched/theme-mangroves-seagrass.md | — | — |
 | atlantic-canada-zostera-webs | Canada — Atlantic Canada eelgrass webs, 16 sites, 107 groups (Coll et al. 2011, PLoS ONE 6:e22591) | appendix (matrix not published) | researched — researched/theme-mangroves-seagrass.md | — | — |
+| peri-lake-coastal-web | Brazil — Peri Lake (Santa Catarina) subtropical coastal lake web, 130 names, 1,313 links by season (Peralta-Maraver et al. 2017, Ecol Evol 7:4534) | 2 | researched — researched/theme-lakes.md | — | — |
