@@ -502,7 +502,7 @@ were thematic too.
 | `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments | unresearched |
 | `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest and Otago are built; also Carpinteria Salt Marsh, Palmyra, Sylt and Flensburg (ledger) | unresearched |
 | `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files | unresearched |
-| `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit | unresearched |
+| `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit | swept: researched/theme-paleo.md (Tier 2 dinosaur-park-formation-web, burgess-shale-web, chengjiang-shale-web; 1 appendix) |
 
 ---
 
