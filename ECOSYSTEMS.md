@@ -758,3 +758,4 @@ For every candidate, record:
 | madagascar-nepenthes-inquilines | Madagascar — Nepenthes madagascariensis pitcher inquiline web (Beaver 1985; Mangal 1452) | rejected (12 nodes < 15) | researched — researched/notbuildable/madagascar.md (Mangal nodes/links opened) | — | — |
 | north-aral-sea | Kazakhstan — North (Small) Aral Sea brackish lake | rejected (no resolved matrix) | researched — researched/notbuildable/kazakhstan.md (faunal surveys only) | — | — |
 | issyk-kul | Kyrgyzstan — Lake Issyk-Kul endorheic mountain lake | rejected (no resolved matrix) | researched — researched/notbuildable/kyrgyzstan-tajikistan.md (FAO narrative reviews only) | — | — |
+| lake-balkhash-fish-diets | Kazakhstan — Lake Balkhash fish community diets (Satbek et al. 2026) | rejected (diets in figures only; partial fish subweb) | researched — researched/notbuildable/kazakhstan.md (MDPI HTML + supplement opened) | — | — |
