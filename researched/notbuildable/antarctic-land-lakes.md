@@ -19,7 +19,7 @@ The marine Antarctic models found are forwarded to `high-seas-pelagic` (P3, Sout
 - **Web of Life:** nothing.
 - **Web search** (verbatim):
   `Antarctic terrestrial OR lake food web "Signy Island" OR "McMurdo Dry Valleys" OR "moss bank" nematode tardigrade microbial trophic links matrix food web structure`
-  - A Taylor Valley soil web from N-isotopes: three levels (cyanobacterial mats → *Plectus*, *Acutuncus*, rotifers → *Scottnema* and *Eudorylaimus*). Isotope-only and under 15 taxa.
+  - A Taylor Valley soil web from N-isotopes: three levels (cyanobacterial mats → *Plectus*, *Acutuncus*, rotifers). Isotope-only and under 15 taxa.
   - Signy Island nematode food-preference lab trials: diet preferences only.
   - Bokhorst et al. 2019 (NERC): penguin and seal N subsidy, traced by isotopes.
   - A 2018 *Communications Biology* nematode co-occurrence model: inferred, not trophic links.
