@@ -986,3 +986,4 @@ For every candidate, record:
 | lerderderg-intermittent-stream-webs | Australia — Lerderderg River (Victoria) intermittent-stream webs, 21–31 nodes (Closs & Lake 1994, Ecol Monogr 64:1; Mangal 1089–1096) | 2 | researched — researched/aus-murray-darling.md | — | — |
 | port-phillip-bay-ewe | Australia — Port Phillip Bay (Victoria) EwE, 34 groups (Fulton & Smith 2002; EcoBase 431) | 2 | researched — researched/aus-murray-darling.md | — | — |
 | east-bass-strait-ewe | Australia — East Bass Strait shelf EwE, 59 groups (Bulman et al.; EcoBase 406) | appendix (size) | researched — researched/aus-murray-darling.md | — | — |
+| darwin-harbour-ecopath | Australia — Darwin Harbour Ecopath, 21 groups (EcoBase 37; reference not in index) | appendix (withheld; no citation) | researched — researched/notbuildable/aus-top-end-kimberley.md | — | — |
