@@ -501,7 +501,7 @@ were thematic too.
 | `theme-urban-agricultural` | Urban & farm webs | Cattle grazing in Wyoming (§8 Tier 2), rice paddies, city parks, the Lovinkhoeve soil web (Part B) | swept: researched/notbuildable/theme-urban-agricultural.md (1 appendix philippine-irrigated-rice-webs, local-retry) |
 | `theme-islands-invasives` | Islands with invasion stories | Guam snakes, Gough & Marion mice, Henderson rats, Macquarie rabbits. Strong cascade hero moments | swept: researched/notbuildable/theme-islands-invasives.md (no candidate) |
 | `theme-parasite-inclusive` | Webs with parasites resolved | Kelp forest and Otago are built; also Carpinteria Salt Marsh, Palmyra, Sylt and Flensburg (ledger) | swept: researched/theme-parasite-inclusive.md (Tier 2 bahia-falsa-san-quintin-parasite-web; 1 appendix) |
-| `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files | unresearched |
+| `theme-phytotelmata` | Pitcher plants, bromeliads & tree holes | Nepenthes is built (one more in A1); bromeliad webs are mentioned in 5 sweep files | swept: researched/notbuildable/theme-phytotelmata.md (no candidate; 1 appendix; both Nepenthes webs already ledgered) |
 | `theme-paleo` | Fossil food webs | Messel is blocked (A2); Cambrian Chengjiang & Burgess Shale (Dunne et al. 2008) are in B4. A "deep time" exhibit | swept: researched/theme-paleo.md (Tier 2 dinosaur-park-formation-web, burgess-shale-web, chengjiang-shale-web; 1 appendix) |
 
 ---
