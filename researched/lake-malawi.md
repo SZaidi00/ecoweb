@@ -69,3 +69,11 @@
     Darwall 2010 copy and use its weighted diet matrix.
   - **Tier change:** appendix → Tier 2. Saturation has lapsed and an open matrix is located. The previously recorded
     Darwall "open PDF" route did not hold up as a legitimate open copy.
+
+## Local retry (optional upgrade to weighted data)
+- **Why:** the weighted matrices were not reachable from this session. The candidate is already Tier 2 on the open
+  GATEWAy copy.
+- **Try:**
+  1. The Nsiku 1999 UBC thesis (cIRcle hdl 2429/10334 / open.library.ubc.ca): diet composition table.
+  2. Darwall et al. 2010 via ScienceDirect, only with institutional access.
+- A weighted 25–26-group matrix would raise data to 3 (total 12 → Tier 1).

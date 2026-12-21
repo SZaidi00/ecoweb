@@ -203,20 +203,22 @@ into the matching Part C row's sweep.
 
 ### B5. Revisit progress
 
-Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026-12-20).
+Stage 1 revisits of B1–B2 (one file per candidate, saturation gate lapsed 2026-12-20). `local-retry` in the Accessibility
+column marks a source blocked only by this cloud session's network or a bot challenge; the file's "Local retry"
+section gives the URLs for an agent on the owner's machine. Paywalls and "no matrix in source" are not marked.
 
 | Candidate | New tier | Accessibility | File | Date |
 |---|---|---|---|---|
 | `bridge-brook-lake` | 2 | assumed | `researched/bridge-brook-lake.md` | 2026-12-21 |
 | `skipwith-pond` | 2 (story-risk) | assumed | `researched/skipwith-pond.md` | 2026-12-21 |
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
-| `loch-leven` | appendix (access) | inaccessible | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
+| `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
 | `nz-stream-webs` | 2 | assumed | `researched/nz-stream-webs.md` | 2026-12-21 |
-| `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
+| `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible — **local-retry** (bot challenge) | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
 | `lake-victoria` | 1 | assumed | `researched/lake-victoria.md` | 2026-12-21 |
-| `lake-malawi` | 2 | assumed | `researched/lake-malawi.md` | 2026-12-21 |
+| `lake-malawi` | 2 | assumed — local-retry for weighted upgrade | `researched/lake-malawi.md` | 2026-12-21 |
 | `lake-tanganyika` | rejected (7 groups < 15) | assumed | `researched/notbuildable/lake-tanganyika.md` | 2026-12-21 |
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |

@@ -49,3 +49,10 @@ cap applies." No scores. Stage 2 (`implemented/verified/europe.md`) confirmed it
   free-living web overlaps the shipped Ythan parasite story from the same authors. Record-only.
 - **Revisit if:** the Napier repository holds an open full text with the web in a table, or the authors deposit the
   link list. Check napier-repository.worktribe.com/output/453796 from a session that can reach it.
+
+## Local retry (for an agent on the owner's machine)
+- **Why it failed here:** host outside this cloud session's network (not a paywall).
+- **Try:** https://napier-repository.worktribe.com/output/453796/parasites-and-food-web-patterns. Check whether a full-text
+  PDF is attached and whether the Loch Leven web is printed as a table or appendix.
+- **Do not** use JSTOR (DOI 10.2307/5752) without institutional access.
+- If a printed link table is found, re-run this candidate's Stage 1 scoring.

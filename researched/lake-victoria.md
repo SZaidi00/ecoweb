@@ -77,3 +77,8 @@
     2. Confirm which period to build (recommend 1985–86, the Nile-perch web, with the 1971–72 contrast in narrative).
     3. Check Natugonza 2016 as a modern alternative.
     4. The scan is a 1993 typeset table: transcribe from page images at ≥150 dpi, since there is no text layer.
+
+## Local retry (optional companion model)
+- **Try:** https://www.grocentre.is/static/gro/publication/313/document/vianny15prf.pdf (Natugonza 2015 GRÓ-FTP final
+  project; diet composition table for the 2014 whole-lake model). This host was outside this session's network.
+- Not needed for Tier 1: the 1993 matrix is already located.

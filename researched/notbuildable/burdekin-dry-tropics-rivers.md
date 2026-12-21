@@ -49,3 +49,14 @@
   - **Revisit if:** a session with ordinary browser access to UChicago Press (or the JCU repository copy) can read the
     paper's diet tables. If those tables are gut-content volumetric proportions per site, re-score. A single waterhole
     web with ~15–25 fish and invertebrate guilds is plausible.
+
+## Local retry (for an agent on the owner's machine)
+- **Why it failed here:** Cloudflare bot challenge on an article described as open access. An ordinary browser session
+  should pass legitimately.
+- **Try:**
+  1. https://www.journals.uchicago.edu/doi/full/10.1086/674632 (or `/doi/reader/10.1086/674632`): look for the gut-content
+     diet tables and any supplementary file.
+  2. James Cook University repository (researchonline.jcu.edu.au), searching for "Omnivory and opportunism characterize
+     food webs".
+- Record whether diets are gut-content volumetric % per site (buildable, weighted) or SIAR model output only (not a
+  link matrix).
