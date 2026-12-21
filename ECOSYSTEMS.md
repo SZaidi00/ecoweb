@@ -763,3 +763,8 @@ For every candidate, record:
 | lake-kinneret-1980-ecopath | Israel — Lake Kinneret 1980 ECOPATH II (Walline et al. 1993; EcoBase 230) | rejected (14 groups < 15) | researched — researched/notbuildable/levant.md (EcoBase listing) | — | — |
 | mesopotamian-marsh-fish-diets | Iraq — Mesopotamian marshes (Hammar/Hawizeh) fish diet tables | appendix (access) | researched — researched/notbuildable/iraq-mesopotamia.md (open regional hosts blocked here; local-retry; provisional 11) | — | — |
 | lake-sevan | Armenia — Lake Sevan high-altitude lake | rejected (no resolved matrix) | researched — researched/notbuildable/south-caucasus-west.md (zooplankton–whitefish cascade papers only) | — | — |
+| vellayani-lake-ecopath | India — Vellayani Lake, Kerala freshwater (Ecopath, 17 compartments) | appendix (access) | researched — researched/notbuildable/india-western-ghats.md (ICAR ePubs host blocked; local-retry) | — | — |
+| kerala-shelf-ecopath | India — Kerala marine fishery shelf (Ecopath, 47 groups, Lenfest 2021 report) | appendix (marine saturation; overlaps karnataka-arabian-sea) | researched — researched/notbuildable/india-western-ghats.md (local-retry) | — | — |
+| cochin-backwater-qasim | India — Cochin backwater estuary (Qasim 1970; Mangal 101) | rejected (9 nodes < 15) | researched — researched/notbuildable/india-western-ghats.md (Mangal opened) | — | — |
+| veli-lake-ecopath | India — Veli Lake, Kerala (ECOPATH II, EcoBase 229) | rejected (14 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
+| chalakudy-river-ewe | India — Chalakudy River, Kerala (EwE, 12 groups) | rejected (12 groups < 15) | researched — researched/notbuildable/india-western-ghats.md | — | — |
