@@ -456,7 +456,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `aus-queensland` | Queensland (non-reef) | Wet Tropics rainforest, Moreton Bay, Gulf of Carpentaria (Ecopath), Fraser Island lakes | terrestrial-forest, estuary | GBR reefs were in the coral sweep (`gbr-gribble-models`); Burdekin is in Part B | P2 | unresearched |
+| `aus-queensland` | Queensland (non-reef) | Wet Tropics rainforest, Moreton Bay, Gulf of Carpentaria (Ecopath), Fraser Island lakes | terrestrial-forest, estuary | GBR reefs were in the coral sweep (`gbr-gribble-models`); Burdekin is in Part B | P2 | swept: researched/aus-queensland.md (Tier 1 moreton-bay-megafauna-ewe; Tier 2 mulgrave-wet-tropics-river-web; 2 appendix) |
 | `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | unresearched |
 | `aus-top-end-kimberley` | Northern Territory & Kimberley | Kakadu floodplains, Daly River, Fitzroy River, Kimberley coast | wetland, freshwater | `magela-creek` is in Part B | P2 | unresearched |
 | `aus-southwest` | SW Western Australia | Peel-Harvey estuary, kwongan heath, Swan River, jarrah forest, Shark Bay | shrubland, estuary | Continental pass: one Shark Bay query, nothing found | P2 | unresearched |

@@ -978,3 +978,7 @@ For every candidate, record:
 | southern-scotia-sea-web | Southern Ocean — southern Scotia Sea pelagic web, 56 nodes (Hopkins et al. 1993, DOI 10.1007/BF01681980; Mangal 1474) | 2 | researched — researched/falklands-south-georgia.md | — | — |
 | falkland-1990-ewe | Falklands — 1990 shelf EwE, 44 groups (Cheung & Pitcher 2005; EcoBase 411) | appendix (alternate of falkland-shelf-squid-ewe) | researched — researched/falklands-south-georgia.md | — | — |
 | south-georgia-orkneys-ewe | South Georgia & South Orkneys — EwE models (UBC thesis; FAO 48.2/48.3) | appendix (tables unseen) | researched — researched/falklands-south-georgia.md | — | — |
+| moreton-bay-megafauna-ewe | Australia — Moreton Bay (Queensland) EwE, dugongs/turtles/dolphins & discards, 18 groups (Fondo et al. 2015, PLOS ONE 10:e0144543, CC BY; EcoBase 730) | 1 | researched — researched/aus-queensland.md | — | — |
+| mulgrave-wet-tropics-river-web | Australia — Mulgrave River (Wet Tropics, Queensland) food web, 66 nodes (Rayner et al. 2010, Mar Freshw Res 61:909; Mangal 1488) | 2 | researched — researched/aus-queensland.md | — | — |
+| gulf-of-carpentaria-ewe | Australia — Gulf of Carpentaria EwE, 83 groups (Okey et al.; EcoBase 466) | appendix (size) | researched — researched/aus-queensland.md | — | — |
+| albatross-bay-ewe | Australia — Albatross Bay (Gulf of Carpentaria) EwE, 99 groups (Okey 2006; EcoBase 465) | appendix (size) | researched — researched/aus-queensland.md | — | — |
