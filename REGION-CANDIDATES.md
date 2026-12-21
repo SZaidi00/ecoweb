@@ -425,7 +425,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| ★ `mesoamerica-north` | Guatemala, Belize, Honduras, El Salvador (approved §9) | Lake Atitlán, Lake Petén Itzá, Belize Barrier Reef, Gulf of Fonseca, Maya forest | freshwater, terrestrial-forest | — | P1 | unresearched |
+| ★ `mesoamerica-north` | Guatemala, Belize, Honduras, El Salvador (approved §9) | Lake Atitlán, Lake Petén Itzá, Belize Barrier Reef, Gulf of Fonseca, Maya forest | freshwater, terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/mesoamerica-north.md, 2026-12-21; calabash-caye + cayos-cochinos reef Ecopath appendix access, local-retry) |
 | ★ `nicaragua` | Nicaragua (approved §9) | Lakes Nicaragua & Managua, crater lakes (Apoyo — cichlid radiation), Bosawás, Miskito Cays | freshwater | — | P1 | unresearched |
 | `greater-antilles-land` | Cuba, Hispaniola, Jamaica, Cayman Islands (non-reef) | Zapata swamp, Lake Enriquillo, Cuban shelf, Jamaican rivers, Hispaniolan cloud forest | wetland, terrestrial-forest | Caribbean reef webs are blocked (A2) | P2 | unresearched |
 | `trinidad-tobago` | Trinidad & Tobago | Northern Range guppy streams, Caroni Swamp, Buccoo Reef | freshwater, wetland | — | P1 | unresearched |
