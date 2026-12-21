@@ -992,3 +992,6 @@ For every candidate, record:
 | kimberley-mse-ewe | Australia — Kimberley coast EwE, 59 groups (CSIRO Kimberley MSE) | appendix (size; belongs to aus-top-end-kimberley) | researched — researched/notbuildable/aus-southwest.md | — | — |
 | nw-shelf-jems-ewe | Australia — North West Shelf JEMS EwE (data.gov.au) | appendix (not opened; likely size) | researched — researched/notbuildable/aus-southwest.md | — | — |
 | arid-dingo-trophic-network | Australia — arid-zone dingo-influence trophic network model (Swansea cronfa 49043; citation to confirm) | appendix (local-retry; possibly model-inferred) | researched — researched/notbuildable/aus-arid-interior.md | — | — |
+| tasmanian-seamounts-ewe | Australia — Tasmanian Seamounts Marine Reserve EwE, orange roughy & corals, 25 groups (Bulman, Butler & Condie 2002; EcoBase 407) | 2 | researched — researched/aus-tasmania-alps.md | — | — |
+| tasmanian-waters-ewe | Australia — Tasmanian waters EwE, 47 groups (Watson et al. 2013, Ecol Model; EcoBase 703) | 2 | researched — researched/aus-tasmania-alps.md | — | — |
+| tasmanian-midslope-ewe | Australia — southern Tasmania mid-slope demersal fish EwE (Bulman PhD thesis, UTAS) | appendix (tables unseen) | researched — researched/aus-tasmania-alps.md | — | — |
