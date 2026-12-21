@@ -227,6 +227,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
 | `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
+| `ovre-heimdalsvatn` | 2 | assumed | `researched/ovre-heimdalsvatn.md` | 2026-12-21 |
 
 ---
 
