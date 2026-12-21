@@ -929,3 +929,7 @@ For every candidate, record:
 | northern-bc-ecopath | Canada — Northern British Columbia Ecopath 1950/2000, 53 groups (Ainsworth et al. 2002; EcoBase 674/675) | appendix (size) | researched — researched/us-pacific-northwest.md | — | — |
 | bc-coast-ne-pacific-ewe | Canada/USA — BC coast & NE Pacific EwE (Preikshot 2007; EcoBase 478/479) | appendix (size) | researched — researched/us-pacific-northwest.md | — | — |
 | makah-san-juan-rocky-shore-webs | USA — Makah Bay & San Juan Island rocky shore webs, 13–14 nodes (Menge & Sutherland 1976; Mangal 1479/1480) | rejected (<15 nodes) | researched — researched/us-pacific-northwest.md | — | — |
+| yellowstone-thermal-spring-web | USA — Yellowstone alkaline thermal spring algal-mat web, 15 nodes (Collins, Mitchell & Wiegert 1976, Ecology 57:1221; Mangal 1459) | 1 | researched — researched/us-rockies.md | — | — |
+| deep-creek-desert-stream-web | USA — Deep Creek (Idaho–Utah) cool-desert stream web, 32 nodes (Koslucher & Minshall 1973; Mangal 1517) | 2 | researched — researched/us-rockies.md | — | — |
+| cement-creek-trout-stream-web | USA — Cement Creek (Colorado) mountain trout stream web, 19 nodes (Allan 1982, Ecology 63:1444; Mangal 1443) | 2 | researched — researched/us-rockies.md | — | — |
+| flathead-lake-mysis-web | USA — Flathead Lake (Montana) Mysis–lake trout–kokanee pelagic web (USGS studies) | appendix (local-retry; matrix not seen) | researched — researched/us-rockies.md | — | — |
