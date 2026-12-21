@@ -374,7 +374,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `russia-european-north` | Kola, Karelia, White Sea | White Sea, Lakes Ladoga & Onega, Kola tundra, Pechora delta | freshwater, tundra, marine | Explicitly deferred by the Russia sweep; Barents Sea is built | P2 | swept: researched/russia-european-north.md (Tier 1 nenets-tundra-web) |
-| `russia-siberian-arctic` | Yamal, Taymyr, Lena delta, Yenisei | Taymyr lemming web, Lena delta, Kara & Laptev seas, Yenisei & Altai leads (B4) | tundra | Explicitly deferred by the Russia sweep | P2 | unresearched |
+| `russia-siberian-arctic` | Yamal, Taymyr, Lena delta, Yenisei | Taymyr lemming web, Lena delta, Kara & Laptev seas, Yenisei & Altai leads (B4) | tundra | Explicitly deferred by the Russia sweep | P2 | swept: researched/russia-siberian-arctic.md (Tier 2 yamal-tundra-web; B4 Taymyr/Altai/Yenisei leads closed) |
 | `russia-far-east` | Kamchatka, Sakhalin, Okhotsk, Amur, Chukotka | Kamchatka salmon rivers, Kuril Lake, Sea of Okhotsk, Amur River | freshwater, marine | Explicitly deferred; `western-bering-sea` is built | P2 | unresearched |
 | `russia-volga-steppe` | Volga basin & Pontic–Caspian steppe (Russia) | Rybinsk reservoir, Volga delta, Orenburg steppe, Kalmykia | freshwater, grassland | — | P2 | unresearched |
 | `ukraine-moldova` | Ukraine & Moldova | Sea of Azov, Dnipro reservoirs, Askania-Nova steppe, Dniester | grassland, estuary | Romania sweep covered the Lower Danube | P2 | unresearched |
