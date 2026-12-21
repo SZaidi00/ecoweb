@@ -233,6 +233,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 | `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
 | `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
+| `lake-vortsjarv-ecopath` | 1 | assumed | `researched/lake-vortsjarv-ecopath.md` | 2026-12-21 |
 
 ---
 
