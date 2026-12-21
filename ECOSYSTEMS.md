@@ -785,3 +785,4 @@ For every candidate, record:
 | sw-vietnam-shelf-ecopath | Vietnam — SW Viet Nam continental shelf (EcoBase 415, Christensen et al. 2003) | 2 | researched — researched/vietnam.md | — | — |
 | mekong-delta-coastal-ecopath | Vietnam — Mekong delta coastal Ecopath (Van et al. 2010, Asian Fish. Sci. 23) | rejected (14 groups; richness) | researched — researched/vietnam.md | — | — |
 | tonle-sap-ecopath | Cambodia — Tonlé Sap flood-pulse lake Ecopath (Chea et al. 2016, Ecol. Model. 323:1–11) | appendix (access; Elsevier; local-retry; provisional 13) | researched — researched/notbuildable/cambodia.md | — | — |
+| nam-ngum-reservoir-ecopath | Laos — Nam Ngum reservoir Ecopath (Jutagate et al., J. Fish. Environ. 24:1–14) | appendix (access; host blocked; local-retry; provisional 11; group count unknown) | researched — researched/notbuildable/laos.md | — | — |

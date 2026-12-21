@@ -360,7 +360,7 @@ priority · status.
 | `korean-peninsula-north` | North Korea | Tumen estuary, Mount Paektu, Yalu River | freshwater, terrestrial-forest | South Korea swept | P2 | unresearched |
 | `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | swept: researched/vietnam.md (2026-12-21; Tier 2 sw-vietnam-shelf-ecopath) |
 | `cambodia` | Cambodia | Tonlé Sap lake & floodplain, Mekong fisheries, Cardamoms | freshwater, wetland | — | P1 | swept: notbuildable (researched/notbuildable/cambodia.md, 2026-12-21; tonle-sap-ecopath appendix access, local-retry) |
-| `laos` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | — | P1 | unresearched |
+| `laos` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | — | P1 | swept: notbuildable (researched/notbuildable/laos.md, 2026-12-21; nam-ngum-reservoir-ecopath appendix access, local-retry) |
 | `myanmar` | Myanmar | Inle Lake, Indawgyi, Ayeyarwady delta, Mergui Archipelago | freshwater, estuary | — | P1 | unresearched |
 | `indonesia-borneo-sumatra` | Kalimantan & Sumatra (outside Jambi rainforest) | Peat-swamp forests, Danau Sentarum, Way Kambas, Mahakam delta | wetland, terrestrial-forest | `sumatra-rainforest-energy-web` is in A1 | P2 | unresearched |
 | `indonesia-wallacea` | Sulawesi, Moluccas, Lesser Sundas | Malili lakes (Matano, Towuti), Spermonde, Banda Sea, Komodo | freshwater, marine | — | P2 | unresearched |
