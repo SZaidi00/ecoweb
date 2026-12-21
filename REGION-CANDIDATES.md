@@ -228,6 +228,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
 | `ovre-heimdalsvatn` | 2 | assumed | `researched/ovre-heimdalsvatn.md` | 2026-12-21 |
+| `gatun-lake-pre-invasion` | 1 | assumed | `researched/gatun-lake-pre-invasion.md` | 2026-12-21 |
 
 ---
 
