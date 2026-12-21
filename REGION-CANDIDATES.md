@@ -431,7 +431,7 @@ priority · status.
 | `trinidad-tobago` | Trinidad & Tobago | Northern Range guppy streams, Caroni Swamp, Buccoo Reef | freshwater, wetland | — | P1 | swept: notbuildable (researched/notbuildable/trinidad-tobago.md, 2026-12-21; gulf-of-paria-ecopath appendix access, local-retry) |
 | `lesser-antilles` | Dominica, St Lucia, St Vincent, Grenada, Antigua, St Kitts, Barbados, Martinique, Guadeloupe, US Virgin Islands | Island streams, mangroves, seagrass | freshwater, marine | `st-martin-island` is in the ledger (inaccessible); Opitz is blocked | P3 | unresearched |
 | `bahamas-turks-caicos` | Bahamas & Turks and Caicos | Andros blue holes, Bahamas banks seagrass | marine | — | P3 | unresearched |
-| `venezuela-coast-abc` | Venezuelan coast & ABC islands | Cariaco upwelling, Lake Maracaibo, Los Roques, Bonaire | marine, estuary | — | P2 | unresearched |
+| `venezuela-coast-abc` | Venezuelan coast & ABC islands | Cariaco upwelling, Lake Maracaibo, Los Roques, Bonaire | marine, estuary | — | P2 | swept: researched/notbuildable/venezuela-coast-abc.md (no Tier 1/2; los-roques lead local-retry; shelf & Paria already ledgered) |
 
 ### South America
 

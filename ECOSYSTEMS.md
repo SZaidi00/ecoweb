@@ -957,3 +957,4 @@ For every candidate, record:
 | hawaii-goby-stream-web | USA — Hawaiian stream native goby food webs (Kido 1997, Micronesica 30:71) | appendix (local-retry; source unseen) | researched — researched/notbuildable/hawaii-terrestrial-freshwater.md | — | — |
 | discovery-bay-zooplankton-ecopath | Jamaica — Discovery Bay planktonic-community Ecopath (Persad & Webber 2009, Open Mar Biol J 3:95) | appendix (local-retry; plankton-only) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
 | foul-folly-bays-ewe | Jamaica — Foul & Folly Bays (Morant wetlands) EwE (Ocean Coast Manage 105, 2015) | appendix (access; Elsevier) | researched — researched/notbuildable/greater-antilles-land.md | — | — |
+| los-roques-seagrass-fish-web | Venezuela — Los Roques seagrass-bed fish trophic web (citation to confirm) | appendix (local-retry; source unseen) | researched — researched/notbuildable/venezuela-coast-abc.md | — | — |
