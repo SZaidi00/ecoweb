@@ -437,7 +437,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco | wetland, grassland | Brazilian Pantanal (`baia-da-onca`) and Itaipú (`itaipu-reservoir`) are built | P2 | unresearched |
+| `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco | wetland, grassland | Brazilian Pantanal (`baia-da-onca`) and Itaipú (`itaipu-reservoir`) are built | P2 | swept: researched/notbuildable/pantanal-chaco-paraguay-bolivia.md (no leads outside Brazil) |
 | `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP, São Francisco River | grassland, desert | — | P1 | swept: notbuildable (researched/notbuildable/brazil-cerrado-caatinga.md, 2026-12-21; sitios-novos-reservoir-ecopath appendix access, local-retry HIGH) |
 | `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | unresearched |
 | `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; Paraná `itaipu-reservoir` is built | P2 | unresearched |
