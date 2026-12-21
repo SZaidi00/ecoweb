@@ -419,7 +419,7 @@ priority · status.
 | `canada-atlantic` | Atlantic Canada | Bay of Fundy, Gulf of St. Lawrence, Newfoundland & Labrador shelf, Scotian Shelf, Sable Island | marine, estuary | — | P3 | unresearched |
 | `canada-arctic-archipelago` | Canadian Arctic Archipelago | Lake Hazen, Banks & Victoria islands, Mackenzie delta, Lancaster Sound | tundra, freshwater | Bylot is built; `north-water-polynya` & Krebs 17-site are in the ledger | P2 | swept: researched/canada-arctic-archipelago.md (Tier 1 west-baffin-bay-ewe; Tier 2 herschel-island-tundra-web; 1 appendix) |
 | `bermuda` | Bermuda | Harrington Sound, Bermuda reef platform | marine | — | P3 | unresearched |
-| `hawaii-terrestrial-freshwater` | Hawaiian Islands (land & streams) | Hawaiian stream webs (ʻoʻopu gobies), montane forest invasion webs, Hakalau | freshwater, terrestrial-forest | Two marine Hawaiʻi webs are built | P2 | unresearched |
+| `hawaii-terrestrial-freshwater` | Hawaiian Islands (land & streams) | Hawaiian stream webs (ʻoʻopu gobies), montane forest invasion webs, Hakalau | freshwater, terrestrial-forest | Two marine Hawaiʻi webs are built | P2 | swept: researched/notbuildable/hawaii-terrestrial-freshwater.md (no Tier 1/2; hawaii-goby-stream-web appendix, local-retry) |
 
 ### Central America & Caribbean
 

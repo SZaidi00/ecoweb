@@ -954,3 +954,4 @@ For every candidate, record:
 | herschel-island-tundra-web | Canada — Herschel Island (Yukon) tundra web, 23 nodes (Legagneux et al. 2014, Nat Clim Change 4:379; GATEWAy) | 2 | researched — researched/canada-arctic-archipelago.md | — | — |
 | alert-tundra-web | Canada — Alert (Ellesmere Island) polar-desert tundra web, 16 nodes (Legagneux et al. 2014; GATEWAy) | appendix (size) | researched — researched/canada-arctic-archipelago.md | — | — |
 | lancaster-sound-ice-edge-web | Canada — Lancaster Sound high-Arctic ice-edge web, 12 nodes (Bradstreet & Cross 1982, Arctic 35; Mangal 81) | rejected (<15 nodes) | researched — researched/canada-arctic-archipelago.md | — | — |
+| hawaii-goby-stream-web | USA — Hawaiian stream native goby food webs (Kido 1997, Micronesica 30:71) | appendix (local-retry; source unseen) | researched — researched/notbuildable/hawaii-terrestrial-freshwater.md | — | — |
