@@ -405,7 +405,7 @@ priority · status.
 |---|---|---|---|---|---|---|
 | ★ `us-atlantic-estuaries` | US Atlantic estuaries (approved §9) | Delaware Bay, Pamlico–Albemarle Sound, Long Island Sound, Hudson River estuary, Gulf of Maine | estuary | `narragansett-bay` is in A1; Chesapeake is built | P3 (pre-approved) | unresearched |
 | ★ `us-gulf-florida` | US Gulf coast & Florida (approved §9) | Florida Bay network (B4 lead), Crystal River, St Marks seagrass, Tampa Bay, Mobile Bay, Galveston Bay, Apalachicola, Mississippi delta | estuary, wetland | `weeks-bay` is in the ledger (provenance); cypress-wetland is built | P3 (pre-approved) | unresearched |
-| `na-great-lakes` | Laurentian Great Lakes | Lakes Erie, Ontario, Michigan, Superior & Huron Ecopath models; Bay of Quinte; Duffin Creek (B4) | freshwater | Rejected by scope in the Canada sweep, not on merit | P2 | unresearched |
+| `na-great-lakes` | Laurentian Great Lakes | Lakes Erie, Ontario, Michigan, Superior & Huron Ecopath models; Bay of Quinte; Duffin Creek (B4) | freshwater | Rejected by scope in the Canada sweep, not on merit | P2 | swept: researched/na-great-lakes.md (Tier 1 lake-ontario-offshore-web; Tier 2 duffin-creek; Erie & Superior local-retry) |
 | `us-northeast-inland` | New York & New England inland | Adirondack lakes, Hubbard Brook, Lake Champlain, Mirror Lake | freshwater | `bridge-brook-lake` is in Part B | P2 | unresearched |
 | `us-southeast-inland` | Southeastern US inland | Okefenokee, Florida springs (Silver Springs, Ichetucknee), Apalachicola River, Coweeta streams | freshwater, wetland | — | P2 | unresearched |
 | `us-mississippi-basin` | Mississippi, Ohio & Missouri rivers | Upper Mississippi pools, Ohio River, Missouri River, Illinois River | freshwater | — | P2 | unresearched |
