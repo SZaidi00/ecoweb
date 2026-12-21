@@ -17,6 +17,8 @@ the connection). Several small shelf and lagoon Ecopaths were rejected on richne
   - 511 Benin (13; belongs to `nigeria-benin`);
   - 135/136 Sierra Leone (44 groups, open; out of box/row; Sierra Leone row);
   - 28/29, 118 (regional or open ocean); 125 Ria Formosa (keyword noise).
+  - The B4 note's IDs (Togo shelf 388, Ébrié 611) were requested directly via `soap-client.php`. Both return "Datas for
+    this model are not available" (withheld), so the open AAM below is the data route.
 - **Web search** (verbatim):
   `Ecopath "Ebrie lagoon" OR "Volta Lake" OR "Lake Volta" OR "Keta Lagoon" OR "Bui reservoir" OR "Weija" trophic model functional groups Ghana Côte d'Ivoire`
   → results:
