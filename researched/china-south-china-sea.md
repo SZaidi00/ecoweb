@@ -64,7 +64,7 @@
 
 ## Appendix
 - **beibu-gulf-ecopath-1997:**
-  - **Source:** Chen Z.Z., Qiu Y.S., Jia X.P., Xu S.N. 2008. Using an ecosystem modeling approach to explore possible ecosystem impacts of fishing in the Beibu Gulf, northern South China Sea. Journal: *Ecosystems* (from memory; confirm). The EcoBase record gives only the title. EcoBase 408, 20 groups.
+  - **Source:** Chen Z.Z., Qiu Y.S., Jia X.P., Xu S.N. 2008. Using an ecosystem modeling approach to explore possible ecosystem impacts of fishing in the Beibu Gulf, northern South China Sea. *Ecosystems*, pp. 1318–1334 (the volume is not given). DOI 10.1007/s10021-008-9200-x. Citation as in the EcoBase index record. EcoBase 408, 20 groups.
   - **Status:** not disseminated, and the paper is on Springer (access). The 16-group 2006 version is EcoBase 409.
   - **Provisional score:** data 1 · story 2 · geo 1 · cost 3 · rec 2 = **9**. Held in the appendix until the matrix is seen.
 - **beibu-gulf-marine-ranching-ecopath** (local-retry, Springer ESM):
