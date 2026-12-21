@@ -19,7 +19,7 @@
   - a Bahamas elasmobranch resource-pool **isotope** study (17 species; PMC10089721; *Proc. R. Soc. B* 2023);
   - a Grand Bahama and Andros mangrove prop-root **isotope / mixing-model** study (*Bull. Mar. Sci.* 2004);
   - a TCI seagrass food-security paper (social-ecological, not trophic);
-  - a UBC green-turtle thesis EwE of a generic Caribbean system (not row-specific; already covered by the Caribbean rows);
+  - a UBC green-turtle thesis EwE of a generic Caribbean system (not specific to this row and not screened here; a lead for a Caribbean-reef addendum);
   - an Allgeier PhD thesis (Bahamas fish nutrient cycling; not a web).
 
   All are rejected under the isotope-only precedent or are off-target. None is ledgered.
