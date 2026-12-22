@@ -38,3 +38,31 @@
 ## Local retry
 - **Pedregal arthropods:** `https://ru.dgb.unam.mx/jspui/bitstream/20.500.14330/TES01000639989/3/0639989_A1.pdf`; the host reset or closed every connection from this container. Look for a species × species table.
 - **Lake Huayamilpas (Mexico City) Ecopath thesis:** `https://ru.dgb.unam.mx/jspui/bitstream/20.500.14330/TES01000310895/3/0310895.pdf`; same fault. The search snippet lists a prey/predator matrix; the number of groups is unknown.
+
+## Translation notes for verification
+*General rule: ECOSYSTEMS.md Section 4, step 3. Tick these off at verification; nothing here is verified yet.*
+
+**`cienaga-grande-santa-marta-ecopath`** (source in Spanish; numbers use decimal commas)
+- **Use Table 2 of the thesis as the key.** It gives a representative scientific name for the fish groups, crabs and shrimps. It gives none for molluscs, other invertebrates, zooplankton, macrophytes, phytoplankton or detritus.
+
+| Term in source | Scientific name (from the source) | Suggested English name | Check |
+|---|---|---|---|
+| Lisas (Mugilidae) | *Mugil incilis* | Mullets | |
+| Macabí, tarpones (Elopidae) | *Elops smithi* | Ladyfish | "Tarpones" here is not the tarpon; that is group 6 |
+| Sábalos (Megalopidae) | *Megalops atlanticus* | Tarpon | "Sábalo" means other fish in other countries |
+| Chivos (Ariidae) | *Cathorops mapale* | Sea catfishes | Literally "goats" |
+| Mojarras (Gerreidae) | *Eugerres plumieri* | Mojarras | In some countries "mojarra" also means cichlids, a separate group here |
+| Cíclidos (Cichlidae) | *Oreochromis niloticus* | Cichlids | The representative species is the introduced Nile tilapia |
+| Mocholo (Erythrinidae) | *Hoplias malabaricus* | Trahira | |
+| Bocachicos (Prochilodontidae) | *Prochilodus magdalenae* | Bocachico | |
+| Cuatro ojos (Anostomidae) | *Leporinus muyscorum* | A headstander fish | Literally "four eyes"; not the four-eyed fish (*Anableps*) |
+| Viejitas y Doradas | *Cyphocharax magdalenae* | Toothless characins | Which fish "Doradas" means is not stated; not the dorado |
+| Cachamas (Serrasalmidae) | *Colossoma macropomum* | Tambaqui | Confirm whether native or farmed here |
+| Ratona, mayupa (Sternopygidae) | *Sternopygus macrurus* | Knifefish | |
+| Sables (Trichiuridae) | *Trichiurus lepturus* | Cutlassfish | Printed "Thrichiuridae" |
+| Jaibas (Portunidae) | *Callinectes bocourti* | Swimming crabs | |
+
+- **Possible slips in the source:** Table 2 lists *Loricaria* (a freshwater catfish) under Sciaenidae (drums). Record it as printed and note the doubt.
+- English names above are suggestions; confirm them against a species database.
+
+**`pedregal-muhlenbergia-arthropod-web`** (if retrieved): many nodes may be morphospecies or families. Keep the thesis codes, and check whether *Vejovis mexicanus* is still the accepted name.

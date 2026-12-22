@@ -25,3 +25,12 @@
 - **Strait of Sicily** (Forastiere M., Università di Padova): 72 groups, marine, focused on sharks and rays.
 - **Orbetello:** already rejected (12 groups). **Comacchio** before and after eutrophication: a search hit only; no article or matrix located.
 - Nothing for caves or macchia.
+
+## Translation notes for verification
+*General rule: ECOSYSTEMS.md Section 4, step 3. Tick these off at verification; nothing here is verified yet.*
+
+**`lake-garda-ecopath`** (thesis text and table in English)
+- Little to translate: nodes already carry scientific names. Local names used in Italian sources: *carpione* = *Salmo carpio*, *agone* = *Alosa agone*. "Carpione" is a trout relative, not a carp.
+- The bleak is printed both as *Alburnus arborella* and *Alburnus alborella*. Record both and confirm the accepted name.
+- "Carn. Cladocera" = predatory water fleas (*Bythotrephes*, *Leptodora*); "Herb. Cladocera" = grazing water fleas (*Daphnia* and others). Keep them separate.
+- Confirm the English names for *Coregonus lavaretus* (whitefish) and *Echinogammarus stammeri* (a freshwater shrimp).

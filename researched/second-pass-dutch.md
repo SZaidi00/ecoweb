@@ -21,3 +21,29 @@
 
 ## Not found
 - Nothing new for the Wadden Sea, dunes or Scheldt.
+
+## Translation notes for verification
+*General rule: ECOSYSTEMS.md Section 4, step 3. Tick these off at verification; nothing here is verified yet.*
+
+**`markermeer-ecopath`** (source in Dutch)
+- The source models **groups, not species**. Names below say who is inside each group; do not split a group into species, since no separate diet is given.
+
+| Term in source | English group | Who the report puts in it |
+|---|---|---|
+| Visetende vis | Fish-eating fish | pike-perch (snoekbaars, 90%), perch (baars, 33%), eel (aal, 33%) |
+| Benthivore vis | Bottom-feeding fish | flounder (bot, 100%), ruffe (pos, 100%), bream (brasem, 67%), roach (blankvoorn), perch and eel (33% each) |
+| Planktivore vis | Plankton-eating fish | smelt (spiering, 100%), roach (67%), bream, perch and eel (33% each), pike-perch (10%) |
+| Benthivore vogels | Mussel- and bottom-feeding ducks | goldeneye (brilduiker), tufted duck (kuifeend), pochard (tafeleend), scaup (topper) |
+| Herbivore vogels | Plant-eating birds | mute swan (knobbelzwaan), coot (meerkoet); geese excluded |
+| Visetende vogels (heel) | Birds fishing at all depths | cormorant (aalscholver), great crested grebe (fuut) |
+| Visetende vogels (boven) | Birds fishing in the top 1–2 m | goosander (grote zaagbek), red-breasted merganser (middelste zaagbek), smew (nonnetje) |
+| Visetende vogels (top) | Birds fishing at the surface | gulls, common tern (visdief), black tern (zwarte stern) |
+| Mosselen | Freshwater mussels | zebra mussel (driehoeksmossel) in the 1980s, now mostly quagga mussel |
+| Kranswieren / Fonteinkruiden | Stoneworts / Pondweeds | |
+| Draadwieren / Overige waterplanten | Thread algae / Other water plants | |
+| Groenalgen / Diatomeeën / Cyanobacteriën | Green algae / Diatoms / Cyanobacteria | |
+
+- **Traps:** "boven" (upper layer) and "top" (surface) are different groups. "Mosselen" are freshwater mussels, not sea mussels. "Zaagbek" and "nonnetje" are ducks.
+- The fish shares come from Table 5-1, which is an **image** (p. 31), so read them by eye again at verification.
+- The report uses Dutch common names for the fish and birds; the English names above are ours. Add scientific names from a species database and mark them "added by us".
+- The round goby (zwartbekgrondel) is discussed but **left out** of the model. Do not add it.
