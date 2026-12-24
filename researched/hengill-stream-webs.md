@@ -1,4 +1,5 @@
-**Revisit of:** researched/iceland.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** researched/iceland.md (Part B, saturation gate lapsed 2026-12-20; original file now `verified/iceland-research.md`)
+**Stage 2 status:** verified (corrected) on 2026-12-24 in `verified/iceland.md` (GATEWAy IS8 April 2009 route recommended; Essex zip opened — no trout node in its webs). No need to re-run Stage 2 for this candidate.
 
 # Hengill geothermal stream webs, SW Iceland — Stage 1 revisit
 
