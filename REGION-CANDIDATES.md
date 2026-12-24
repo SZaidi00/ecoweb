@@ -233,8 +233,8 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 | `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
 | `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
-| `lake-vortsjarv-ecopath` | 1 | assumed | `researched/lake-vortsjarv-ecopath.md` | 2026-12-21 |
-| `lake-hayq-ecopath` | 1 | assumed | `researched/lake-hayq-ecopath.md` | 2026-12-21 |
+| `lake-vortsjarv-ecopath` | 1 | verified (Table S1 open figshare docx, 106 off-diag links + 5 self-loops; data-access label corrected) | `verified/lake-vortsjarv-research.md` (Stage 2: `verified/lake-vortsjarv.md`) | 2026-12-21 |
+| `lake-hayq-ecopath` | 1 | verified (Mangal 1464 matrix live + reconciled vs open PHAIDRA thesis Table 5 / paper Table 4; access ASSUMED→VERIFIED; altitude 2030 m corrected — see Stage 2) | `verified/lake-hayq-ecopath-research.md` (Stage 2: `verified/lake-hayq-ecopath.md`) | 2026-12-21 |
 | `lovinkhoeve-farming-soil` | appendix (access) | inaccessible — **local-retry** (Springer identity redirect) | `researched/notbuildable/lovinkhoeve-farming-soil.md` | 2026-12-21 |
 | `soest-pasture-microfauna` | 2 | assumed | `researched/soest-pasture-microfauna.md` | 2026-12-21 |
 
@@ -294,7 +294,7 @@ priority · status.
 | `south-africa-estuaries` | KwaZulu-Natal & Eastern Cape coast | St Lucia (iSimangaliso), Kariega, Swartkops, Knysna, Kowie, South African kelp beds | estuary | — | P3 | swept: researched/south-africa-estuaries.md (2026-12-21; 2 Tier 2; Swartkops/uMdloti local-retry) |
 | `kalahari-basin` | Botswana (outside Okavango) & eastern Namibia | Central Kalahari, Makgadikgadi pans, Kgalagadi, Etosha pan | desert | Desert sweep: no Kalahari web found; Okavango is a blocked candidate | P1 | swept: notbuildable (researched/notbuildable/kalahari-basin.md, 2026-12-21) |
 | `zambia` | Zambia | Kafue Flats, Bangweulu swamps, Lake Mweru, Luangwa valley | wetland, freshwater | Kafue queried once in the continental pass; Lake Kariba is in the ledger | P1 | swept: notbuildable (researched/notbuildable/zambia.md, 2026-12-21) |
-| `malawi-mozambique-interior` | Malawi & interior Mozambique | Lake Chilwa, Shire River, Lake Cahora Bassa, Gorongosa | freshwater, grassland | Lake Malawi is in Part B | P1 | swept: researched/malawi-mozambique-interior.md (1 Tier 2, 2026-12-21) |
+| `malawi-mozambique-interior` | Malawi & interior Mozambique | Lake Chilwa, Shire River, Lake Cahora Bassa, Gorongosa | freshwater, grassland | Lake Malawi is in Part B | P1 | swept: verified/malawi-mozambique-interior-research.md (2026-12-21; verified 2026-12-24: verified/malawi-mozambique-interior.md — Tier 2 lake-malawi-rocky-shore verified (corrected), 2 appendix confirmed record-only) |
 | `mozambique-coast` | Mozambique coast | Maputo Bay, Inhambane, Zambezi delta, Bazaruto | estuary, marine | — | P3 | swept: researched/mozambique-coast.md (2026-12-21; 1 Tier 2) |
 | `uganda-lakes` | Uganda (outside Lake Victoria) | Lakes Kyoga, George, Edward, Albert; Queen Elizabeth NP | freshwater, grassland | Lake Victoria is in Part B | P1 | swept: notbuildable (researched/notbuildable/uganda-lakes.md, 2026-12-21; 1 local-retry lead) |
 | `rwanda-burundi-kivu` | Rwanda, Burundi, eastern DRC | Lake Kivu (EcoBase 515), Volcanoes NP, Nyungwe, Akagera | freshwater, terrestrial-forest | Lead in Part B4 | P1 | swept: notbuildable (researched/notbuildable/rwanda-burundi-kivu.md, 2026-12-21; 1 local-retry lead) |
