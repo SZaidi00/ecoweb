@@ -223,12 +223,12 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
-| `hengill-stream-webs` | 2 | assumed — local-retry for weighted upgrade | `researched/hengill-stream-webs.md` | 2026-12-21 |
+| `hengill-stream-webs` | 2 | verified (GATEWAy IS8 April 2009 37/216; Essex ERDR-00000186 also opened) | `verified/hengill-stream-webs-research.md` (Stage 2: `verified/hengill-stream-webs.md`) | 2026-12-21 |
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
 | `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
 | `ovre-heimdalsvatn` | 2 | assumed | `researched/ovre-heimdalsvatn.md` | 2026-12-21 |
-| `gatun-lake-pre-invasion` | 1 | assumed | `researched/gatun-lake-pre-invasion.md` | 2026-12-21 |
+| `gatun-lake-pre-invasion` | 1 | verified (Mangal 1511 matrix; paper Fig. 3 link endpoints unchecked — see Stage 2) | `verified/gatun-lake-pre-invasion-research.md` (Stage 2: `verified/gatun-lake-pre-invasion.md`) | 2026-12-21 |
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 | `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
@@ -359,14 +359,14 @@ priority · status.
 | `mongolia` | Mongolia | Gobi Desert, steppe, Lake Khövsgöl, Uvs Nuur | desert, grassland, freshwater | Continental pass: one query, nothing found (weak negative) | P1 | swept: notbuildable (researched/notbuildable/mongolia.md, 2026-12-21; khovsgol-fish-isotopes rejected) |
 | `taiwan` | Taiwan | Kuroshio coast, Tamsui estuary, Kenting reefs, Feitsui reservoir, montane streams | marine, freshwater | — | P2 | swept: researched/taiwan.md (Tier 1 xinhuwei-estuary-dolphin-ecopath; Tier 2 kuosheng-bay, tapong-bay; 2 appendix local-retry) |
 | `korean-peninsula-north` | North Korea | Tumen estuary, Mount Paektu, Yalu River | freshwater, terrestrial-forest | South Korea swept | P2 | swept: notbuildable (no leads) |
-| `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | swept: researched/vietnam.md (2026-12-21; Tier 2 sw-vietnam-shelf-ecopath) |
+| `vietnam` | Vietnam | Mekong delta, SW coast (EcoBase 415, not 318), Tam Giang–Cau Hai lagoon, Ha Long Bay, Cat Tien | estuary, freshwater | Lead in B4 | P1 | verified: 1 Tier 2 verified-corrected (sw-vietnam-shelf-ecopath, EcoBase 415, score 8), mekong-delta-coastal-ecopath rejection confirmed (14 groups); see verified/vietnam.md (research: verified/vietnam-research.md, swept 2026-12-21, verified 2026-12-24) |
 | `cambodia` | Cambodia | Tonlé Sap lake & floodplain, Mekong fisheries, Cardamoms | freshwater, wetland | — | P1 | swept: notbuildable (researched/notbuildable/cambodia.md, 2026-12-21; tonle-sap-ecopath appendix access, local-retry) |
 | `laos` | Laos | Middle Mekong, Nam Ngum reservoir, Siphandone | freshwater | — | P1 | swept: notbuildable (researched/notbuildable/laos.md, 2026-12-21; nam-ngum-reservoir-ecopath appendix access, local-retry) |
 | `myanmar` | Myanmar | Inle Lake, Indawgyi, Ayeyarwady delta, Mergui Archipelago | freshwater, estuary | — | P1 | swept: notbuildable (researched/notbuildable/myanmar.md, 2026-12-21; no leads) |
 | `indonesia-borneo-sumatra` | Kalimantan & Sumatra (outside Jambi rainforest) | Peat-swamp forests, Danau Sentarum, Way Kambas, Mahakam delta | wetland, terrestrial-forest | `sumatra-rainforest-energy-web` is in A1 | P2 | swept: notbuildable (maninjau-lake-fish-web appendix, local-retry) |
 | `indonesia-wallacea` | Sulawesi, Moluccas, Lesser Sundas | Malili lakes (Matano, Towuti), Spermonde, Banda Sea, Komodo | freshwater, marine | — | P2 | swept: notbuildable (bitung + ternate reef Ecopaths appendix, local-retry; bali-strait rejected) |
 | `indonesia-papua` | Bird's Head & Papua | Raja Ampat, Cenderawasih Bay, Lorentz NP, Lake Sentani | marine (reef), terrestrial-forest | — | P2 | swept: researched/indonesia-papua.md (Tier 2 raja-ampat-reef-ecopath) |
-| `philippines-beyond-danajon` | Philippines | Laguna de Bay, Taal Lake, Lake Lanao, Lingayen Gulf (B4 lead), Manila Bay, Tubbataha | freshwater, marine | `danajon-reef` is built | P2 | swept: researched/philippines-beyond-danajon.md (Tier 2 laguna-de-bay, bolinao, leyte-gulf, visayan-sea[prov]; 3 appendix) |
+| `philippines-beyond-danajon` | Philippines | Laguna de Bay, Taal Lake, Lake Lanao, Lingayen Gulf (B4 lead), Manila Bay, Tubbataha | freshwater, marine | `danajon-reef` is built | P2 | swept: verified/philippines-beyond-danajon-research.md (Tier 2 laguna-de-bay, bolinao, leyte-gulf, visayan-sea[prov]; 3 appendix) |
 | `brunei-singapore` | Brunei & Singapore | Brunei Bay, Temburong forest, Johor Strait, Singapore reservoirs | terrestrial-forest, marine | Malaysia sweep covered the neighbouring states | P3 | swept: researched/brunei-singapore.md (2026-12-21; 1 Tier 2) |
 | `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | — | P2 | swept: notbuildable (no leads) |
 
