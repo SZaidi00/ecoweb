@@ -209,7 +209,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 
 | Candidate | New tier | Accessibility | File | Date |
 |---|---|---|---|---|
-| `bridge-brook-lake` | 2 | assumed | `researched/bridge-brook-lake.md` | 2026-12-21 |
+| `bridge-brook-lake` | 2 | verified (Mangal 1222) | `verified/bridge-brook-lake-research.md` (Stage 2: `verified/bridge-brook-lake.md`) | 2026-12-21 |
 | `skipwith-pond` | 2 (story-risk) | assumed | `researched/skipwith-pond.md` | 2026-12-21 |
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
