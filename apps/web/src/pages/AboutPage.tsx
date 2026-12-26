@@ -211,6 +211,11 @@ const webSources = [
     note: 'Aydin, Lapko, Radchenko & Livingston 2002, NOAA Technical Memorandum NMFS-AFSC-130 (open report); Appendix Table B5 diet matrix and Table B2 parameters, 36 shelf+slope groups (1980s) pooled to 25.',
   },
   {
+    name: 'Beaufort Sea',
+    href: 'https://digitalcommons.usf.edu/msc_facpub/261/',
+    note: 'Suprenand, Ainsworth & Hoover 2018, USF Marine Science Faculty Publications 261 (1970 baseline Ecopath model); Table 1 parameters and "Biomass, Diets, and Harvesting Rates" diet percentages, 36 groups pooled to 25.',
+  },
+  {
     name: 'Midtdalsbreen Glacier Foreland',
     href: 'https://doi.org/10.1657/AAAR0014-046',
     note: 'Hågvar & Pedersen 2015, Arctic, Antarctic, and Alpine Research 47(3):561-572 (open PDF); gut-content matrices Tables 1-3, all edges qualitative.',

@@ -35,3 +35,17 @@ None. Sources encountered during verification belonged to existing candidates or
 - The eight ledger rows match the research file. No `researched` or `implemented` fields were changed.
 - Sweep-log claims about unsuccessful Kara/Laptev/East Siberian/Central Arctic searches were not independently re-run; no positive verdict depends on those absence claims.
 - Tier 2 narrative claims beyond the requested citation/size/story sanity checks remain subject to full verification if promoted.
+
+
+---
+
+## Stage-3 implementation addendum — `beaufort-sea` (2026-12-26)
+
+The Stage-2 "matrix unconfirmed" note for `beaufort-sea` and the 2026-12-05 Stage-3 block (`beaufort-sea (blocked)` row) were superseded on 2026-12-26: the full report PDF (cover + 107 numbered pages = 108 PDF pages) was obtained intact from Internet Archive Wayback Machine capture `20240130113945` of the official USF Digital Commons file (`https://web.archive.org/web/20240130113945id_/https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1260&context=msc_facpub`). The live USF `viewcontent.cgi` endpoint still returns HTTP 403 Cloudflare challenges to automated downloads, while the canonical landing page (`https://digitalcommons.usf.edu/msc_facpub/261/`) returns 200. Earlier "6–8-page fragment" reports appear to stem from trusting PDF magic-byte page hints or interrupted front-matter reads; `pdfinfo` confirms 108 pages and full text extraction.
+
+Verified in the opened PDF:
+- **Table 1 (report p. 7):** all 36 functional groups with printed `TL`, `B`, `PB`, `QB`, `EE`. Caption says "Balanced WAP Ecopath model parameters" — an author copy-paste typo; rows match the 36 Beaufort Sea groups on pp. 5–6 and the text's biomass values.
+- **"Biomass, Diets, and Harvesting Rates" (report pp. 43–69):** explicit group-by-group diet percentages for all 30 consumer compartments. 27 sum to 100%; Polar Bears is 99% + 1% land-based import; Bowhead Whales prints 12 items summing to 95.5%; Char & Dolly Varden prints 12 items summing to 71%. Capelin and Arctic & Polar Cods print identical diet lists verbatim (disclosed in web metadata).
+- **Table S1 (report pp. 70–72):** species lists for Birds and fish compartments (binomials of Arctic Cod and Polar Cod swapped in the source table).
+
+Shipped as `data/webs/marine/beaufort-sea.json` (25 nodes, 162 edges, 100% weighted / 0% qualitative, empirical Ecopath baseline 1970, pin 71.5°N −140.0°W). With `beaufort-sea` implemented and all other Arctic marine candidates already `implemented`, zero actionable `verified` rows remain for this region and ≥1 web shipped, so both region files moved here per the Stage-3 region-archive rule. Ledger paths were updated without altering any Stage-1 or Stage-2 statuses or verdicts; the stale duplicate `beaufort-sea (blocked)` row was removed.
