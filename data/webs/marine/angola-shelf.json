@@ -1,0 +1,976 @@
+{
+  "meta": {
+    "id": "angola-shelf",
+    "name": "Angolan Shelf (1986)",
+    "location": "Angolan continental shelf, SW Africa (5°S–17°15′S)",
+    "biome": "marine",
+    "lat": -11.1,
+    "lng": 12.3,
+    "provenance": "empirical",
+    "tagline": "Where the warm Angola Current meets the cold Benguela, sardinellas and horse mackerels anchor the fishery",
+    "citations": [
+      "Angelini, R. & Vaz-Velho, F. (2011). Ecosystem structure and trophic analysis of Angolan fishery landings. Scientia Marina 75(2): 309–319. https://doi.org/10.3989/scimar.2011.75n2309 (open access, CC BY 4.0; diet matrix Appendix 2 p. 319, input parameters and trophic levels Table 1 p. 313, catches Table 3 p. 315, compartment composition Dataset pp. 311–312).",
+      "Web of Life ecological networks database, network FW_003 (Angelini & Vaz-Velho 2011 Angola web, machine-readable mirror; downloaded 2026-12-25). https://www.web-of-life.es/get_networks.php?network_name=FW_003"
+    ],
+    "sourceUrl": "https://doi.org/10.3989/scimar.2011.75n2309",
+    "licenseNote": "All structure and weights come from the open CC BY 4.0 1986 baseline Ecopath model of Angelini & Vaz-Velho (2011, Scientia Marina 75(2):309–319), Appendix 2 diet composition matrix (p. 319; rows = prey groups 1–28, columns = consumer groups 1–26, share of consumer's diet 0–1, printed column sums all 1). Transcription and cross-checks: Appendix 2 was parsed by exact PDF word x-coordinates from the open publisher PDF and matched cell-for-cell against the Web of Life FW_003 machine-readable download (127 non-zero cells each, 0 discrepancies; WoL typos 'Condrichtis', 'Miscelaneous', 'Cephalopodes' and 'Aristeu varidens' normalized to Table 1 / correct taxonomy). As an independent check, solving the Ecopath trophic-level recursion (TL_j = 1 + sum DC_ij TL_i with diagonal self-loops) on the transcribed 28-group matrix reproduces all 28 printed Table 1 trophic levels to within ±0.005. Aggregation (28 → 25 compartments, merge-only, zero group splits): (1) source shrimp groups 10 (Parapenaeus longirostris), 12 (Aristeu varidens [sic; Aristeus varidens]) and 20 (Penaeus) pooled into penaeoid-shrimps (all TL 2.0, all 100% detritus diets); (2) Serranidae (8) and Haemulidae (11) pooled into groupers-grunts (published TLs 3.40/3.44, diet cosine 0.863); the other 23 source compartments map one-to-one. Weight derivation: for predators on a merged prey pool, member diet shares are summed; for a merged predator pool's own diet, member diet columns are averaged weighted by consumption Q = B × Q/B (Serranidae Q = 0.079×2.5 = 0.1975, Haemulidae Q = 0.022×9.0 = 0.198 t km⁻² yr⁻¹) and rounded to 4 decimals (groupers-grunts emitted weights sum to 0.9999; never renormalized). Checksum: 127 non-zero source cells = 3 diagonal self-loops + 124 cross-pool source links (0 off-diagonal within-pool links); the 124 cross-pool instances collapse to 116 unique pooled edges. Omitted self-loops (non-edges per atlas convention): group 5 Merluccius 0.04 (emitted column sum 0.96), group 17 Chondrichthyes 0.05 (sum 0.95) and group 23 Macrobenthos 0.05 (sum 0.95). All other consumer columns' emitted weights sum to 1.00 (except groupers-grunts 0.9999 rounding). Phytoplankton and Detritus are the only two basal compartments. Trophic levels: Table 1 published TLs verbatim on the 23 unmerged compartments; consumption-weighted Table 1 TLs on the 2 merged pools (penaeoid-shrimps 2.0, groupers-grunts 3.42). Six mild omnivory/TL inversions relative to these TLs are inherent to the source model and disclosed: Pseudotolithus (3.97) → Ariidae (3.79, w 0.05), Sardinella (2.82) → small pelagics (2.7, w 0.10), groupers-grunts (3.42) → demersal fish (3.37, w 0.1), Ariidae (3.79) → cephalopods (3.47, w 0.05) and → seabirds (3.52, w 0.05), and large zooplankton (2.6) → miscellaneous demersals (2.46, w 0.1). Model provenance caveats stated by the authors (Dataset p. 312 and Discussion pp. 315–317): fish biomass B in 1985/86 was estimated from six research surveys (Strømme et al. 1986); Ecopath estimated B for phytoplankton, small and large zooplankton and macro-/mesobenthos; marine mammal and seabird B (0.01 t/km² each) are explicit 'guesstimates of a very small biomass' (p. 312). Local Angolan gut-content data were unavailable, so diet compositions were taken from Heymans et al. (2004, Ecological Modelling 172:175–195 — northern Benguela diets) and FishBase (Froese & Pauly 2007), and non-fish P/B, Q/B and EE approximations from Shannon et al. (2003, Journal of Marine Systems 39:83–116 — southern Benguela); the authors explicitly caution that diet compositions carry great uncertainty and that the system appears to operate under mixed control with bottom-up tendencies (Dentex is the sole compartment with tuned vulnerability >2, Vul = 25, suggesting top-down influence on its prey). Spatial scope and pin: the model covers Angolan fishing grounds between 5°S and 17°15′S (Kunene River mouth), ~500,000 km² of exploited area, at the transition between the south-flowing warm Angola Current and the north-flowing cold Benguela Current (which meet at the Angola–Benguela front between 14°S and 17°S, p. 310). Map pin (−11.1, 12.3) is a representative offshore shelf point at the midpoint of that 5°S–17°15′S latitudinal span, not a specific sampling station. Fishery context: Table 3 shows 1986 model landings 1.1 t/km² (Sardinella 0.428 + Trachurus 0.422 = ~77%) and 2003 landings 0.46 t/km² for the modelled groups (FAO landings ~214,000 t/yr per Introduction); the paper's headline result is that mean trophic level of landings did NOT decline (TLm 2.97 in 1986, 3.12 in 2003, abstract TLm ~3.3 long-term), i.e. no 'fishing down the food web' signal. metrics.biomass units are wet-weight tonnes per km² (t/km²) as printed in Table 1; omitted on Detritus (Table 1 prints '-').",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-25"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae and the sole primary producer compartment in this model. Aggregation statement: Matches the source model's group 27 (Phytoplankton) one-to-one; the source did not resolve phytoplankton to species. Its modelled biomass is 3.601 t/km² (an Ecopath-estimated value, Table 1). Eaten by 8 consumer groups: small zooplankton (70% of diet), small pelagics (50%), Sardinella (40%), miscellaneous demersals (30%), Trachurus horse mackerels (30%), large zooplankton (20%), mesobenthos (15%) and macrobenthos (5%). The authors highlight plankton dynamics as essential to Sardinella.",
+      "layout": {
+        "x": 72,
+        "y": 4
+      },
+      "metrics": {
+        "biomass": 3.601
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter feeding the benthic and detritivore base. Aggregation statement: Matches the source model's group 28 (Detritus) one-to-one; the source pooled detritus from all sources into one non-living compartment (Table 1 prints no biomass, '-', so metrics.biomass is omitted). Eaten directly by 7 consumer groups: penaeoid shrimps (100% of diet), mesobenthos (85%), macrobenthos (80%), small zooplankton (30%), miscellaneous demersals (30%), large zooplankton (20%) and threadfins (5%). In this atlas's cascade engine, removing detritus is the web's single strongest collapse trigger.",
+      "layout": {
+        "x": 22,
+        "y": 6
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustacean and other micro/mesozooplankton grazers. Aggregation statement: Matches the source model's group 26 (Small Zoo / Small zooplankton) one-to-one; pooled by the source across small planktonic taxa without species resolution. Diet is 70% phytoplankton and 30% detritus (TL 2.0). Modelled biomass is 1.300 t/km² (Ecopath-estimated, Table 1). The most connected prey node in the web, eaten by 13 consumer compartments.",
+      "layout": {
+        "x": 80,
+        "y": 15
+      },
+      "metrics": {
+        "biomass": 1.3
+      }
+    },
+    {
+      "id": "mesobenthos",
+      "displayName": "Mesobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small-to-medium bottom-dwelling invertebrates. Aggregation statement: Matches the source model's group 24 (Mesobenthos in Table 1; 'Middlebenthos' in Appendix 2 and Web of Life; called mesobenthos/microbenthos in the paper text) one-to-one; the source pooled benthic invertebrates by size fraction rather than species. Diet is 85% detritus and 15% phytoplankton (TL 2.0). Modelled biomass is 0.858 t/km² (Ecopath-estimated). Eaten by 11 pooled consumer groups (12 source compartments before merging Serranidae and Haemulidae), including Trachurus, Sciaenidae, merluccius hakes and cephalopods.",
+      "layout": {
+        "x": 14,
+        "y": 15
+      },
+      "metrics": {
+        "biomass": 0.858
+      }
+    },
+    {
+      "id": "penaeoid-shrimps",
+      "displayName": "Penaeoid shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Edible bottom-dwelling penaeoid shrimps pooled into one detritus-feeding pool. Aggregation statement: pools three source compartments that were measured separately: group 10 Parapenaeus longirostris, group 12 Aristeu varidens [sic; *Aristeus* varidens, spelled 'Aristeus varidens' in Appendix 1] and group 20 Penaeus spp. Pooled because all three are shrimp compartments with the exact same modelled diet (100% detritus) and trophic level (2.0), and curating them as one pool keeps the web within the 25-node ceiling. Combined model biomass is 0.050 t/km² (summed Table 1 B; weights computed by pooling member diets weighted by consumption Q = B × Q/B). Eaten by threadfins, dentex, Pseudotolithus croakers and groupers & grunts (via its Serranidae member).",
+      "layout": {
+        "x": 34,
+        "y": 15
+      },
+      "metrics": {
+        "biomass": 0.05
+      }
+    },
+    {
+      "id": "macrobenthos",
+      "displayName": "Macrobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.16,
+      "functionalRole": "primary-consumer",
+      "description": "Large bottom-dwelling invertebrates (worms, bivalves, crabs and other macrofauna). Aggregation statement: Matches the source model's group 23 (Macrobenthos) one-to-one; pooled by size/functional fraction in the source rather than by species. Diet is 80% detritus, 10% mesobenthos, 5% phytoplankton and 5% its own compartment (the 0.05 cannibalism self-loop is omitted here, leaving in-web diet weights summing to 0.95; TL 2.16). Modelled biomass is 0.378 t/km² (Ecopath-estimated). Preyed on by 8 pooled consumer groups (9 other source compartments after omitting its 0.05 cannibalism self-loop, with Serranidae and Haemulidae sharing one pool).",
+      "layout": {
+        "x": 10,
+        "y": 20
+      },
+      "metrics": {
+        "biomass": 0.378
+      }
+    },
+    {
+      "id": "miscellaneous-demersals",
+      "displayName": "Miscellaneous demersals",
+      "kind": "functional-group",
+      "trophicLevel": 2.46,
+      "functionalRole": "primary-consumer",
+      "description": "Residual demersal fish assemblage modelled mostly on plankton and detritus. Aggregation statement: Matches the source's own residual 'Miscellaneous' compartment (group 19) one-to-one: per p. 311 it pools Diplodus, Priacanthus (printed 'Priachanthus'), Cynoglossidae (tongue soles) and another nine groups that were not modelled individually. Despite the demersal-fish label, Appendix 2 gives its diet as 30% phytoplankton, 30% detritus, 20% small zooplankton, 10% mesobenthos and 10% large zooplankton, so its published trophic level is only 2.46. Model biomass is 0.166 t/km². A major forage pool eaten by 10 consumer groups including marine mammals, sea catfishes and sharks & rays.",
+      "layout": {
+        "x": 50,
+        "y": 24
+      },
+      "metrics": {
+        "biomass": 0.166
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larger zooplankton (macrozooplankton grazers/predators). Aggregation statement: Matches the source model's group 25 (Large Zoo / Large zooplankton) one-to-one; size-fraction pool not resolved to species. Diet is 60% small zooplankton, 20% phytoplankton and 20% detritus (TL 2.6). Modelled biomass is 0.401 t/km² (Ecopath-estimated). A key mid-trophic link eaten by 12 consumer groups including Trachurus, Sardinella and small pelagics.",
+      "layout": {
+        "x": 68,
+        "y": 27
+      },
+      "metrics": {
+        "biomass": 0.401
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Small pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small open-water schooling fishes other than the main Sardinella and Trachurus stocks. Aggregation statement: Matches the source model's group 13 (Small pelagics): per p. 311 it pools Scomber japonicus (chub mackerel), Stromateidae (butterfishes), Engraulis capensis (Cape anchovy), Chloroscombrus chrysurus (Atlantic bumper), Sardinops sagax and another 11 functional groups from the FAO landings statistics. Diet is 50% phytoplankton, 20% large zooplankton, 20% small zooplankton and 10% Sardinella (TL 2.7). Model biomass is 0.25 t/km²; catch was 0.051 t/km² in 1986 (9.06% of 2003 landings per Table 3). Eaten by 8 pooled predator groups here (9 source compartments before merging Serranidae and Haemulidae).",
+      "layout": {
+        "x": 90,
+        "y": 29
+      },
+      "metrics": {
+        "biomass": 0.25
+      }
+    },
+    {
+      "id": "sardinellas",
+      "displayName": "Sardinellas",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sardinella round and flat sardinellas — the most iconic planktivorous fish of the warm Angola Current side of the shelf. Aggregation statement: Matches the source model's group 2 (Sardinella), which pools Sardinella aurita and Sardinella spp. (notably S. maderensis mentioned in the Introduction) as one fish-stock compartment from FAO landings. Diet is 40% phytoplankton, 35% large zooplankton, 15% small zooplankton, 5% macrobenthos and 5% mesobenthos (TL 2.82). Model biomass is 0.778 t/km² and 1986 catch 0.428 t/km² (the single largest 1986 catch; ~20% of landings in recent decades per text). Preyed on by 9 pooled consumer groups here (10 source compartments before merging Serranidae and Haemulidae into one predator pool), including merluccius hakes, sea catfishes, large pelagics, seabirds and marine mammals.",
+      "layout": {
+        "x": 74,
+        "y": 32
+      },
+      "metrics": {
+        "biomass": 0.778
+      }
+    },
+    {
+      "id": "threadfins",
+      "displayName": "Threadfins",
+      "kind": "functional-group",
+      "trophicLevel": 2.99,
+      "functionalRole": "intermediate-consumer",
+      "description": "Polynemidae threadfins — coastal/demersal fishes with elongated pectoral filaments. Aggregation statement: Matches the source model's group 9 (Polynemidae family) one-to-one; the family was modelled as a single group without species resolution. Diet is 35% mesobenthos, 25% Parapenaeus longirostris, 25% macrobenthos, 10% Penaeus and 5% detritus (TL 2.99) — here the two shrimp shares combine onto the pooled penaeoid-shrimps node (35%). Model biomass is 0.013 t/km². Eaten by marine mammals and Pseudotolithus; collapses in wave 2 when detritus is removed.",
+      "layout": {
+        "x": 28,
+        "y": 34
+      },
+      "metrics": {
+        "biomass": 0.013
+      }
+    },
+    {
+      "id": "horse-mackerels",
+      "displayName": "Horse mackerels",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Trachurus horse mackerels — together with sardinellas, half of Angola's small-pelagic catch backbone and the top historical landing genus. Aggregation statement: Matches the source model's group 1 (Trachurus), which pools three species named on p. 311: Trachurus trecae, T. capensis and T. trachurus. Diet is 50% large zooplankton, 30% phytoplankton, 15% small zooplankton and 5% mesobenthos (TL 3.0). Model biomass is 0.778 t/km² and 1986 catch 0.422 t/km² (horse mackerel share of landings fell from ~60% in the 1980s to ~40% in 2003, text p. 313). Eaten by marine mammals and groupers & grunts (via Haemulidae).",
+      "layout": {
+        "x": 58,
+        "y": 36
+      },
+      "metrics": {
+        "biomass": 0.778
+      }
+    },
+    {
+      "id": "dentex",
+      "displayName": "Dentex",
+      "kind": "functional-group",
+      "trophicLevel": 3.27,
+      "functionalRole": "intermediate-consumer",
+      "description": "Dentex seabreams — a commercially important demersal predator that the authors flag as the model's one group with potential top-down control on its prey. Aggregation statement: Matches the source model's group 6 (Dentex), which pools D. angolensis and Dentex spp. per p. 311. Diet is 30% large zooplankton, 25% mesobenthos, 20% macrobenthos, 10% small zooplankton, 5% Parapenaeus longirostris, 5% small pelagics and 5% miscellaneous demersals (TL 3.27). Model biomass is 0.04 t/km². Fitted Ecosim vulnerability is 25.0 (versus ~1.0–2.0 for all other groups; p. 314), and the authors report a ~4-fold increase in Dentex catch proportion from 1986 to 2003 (Table 3: 0.01 to 0.04 t/km²).",
+      "layout": {
+        "x": 36,
+        "y": 41
+      },
+      "metrics": {
+        "biomass": 0.04
+      }
+    },
+    {
+      "id": "sciaenid-croakers",
+      "displayName": "Sciaenid croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sciaenidae drums/croakers (excluding the separately modelled Pseudotolithus pool). Aggregation statement: Matches the source model's group 3 (Sciaenidae family), kept separate from genus Pseudotolithus (group 7) because the source modelled it as a major landing compartment. Diet is 32% large zooplankton, 23% macrobenthos, 20% mesobenthos, 15% miscellaneous demersals and 10% small zooplankton (TL 3.3). Model biomass is 0.11 t/km². Preyed on by merluccius hakes and groupers & grunts (via Serranidae).",
+      "layout": {
+        "x": 20,
+        "y": 43
+      },
+      "metrics": {
+        "biomass": 0.11
+      }
+    },
+    {
+      "id": "mesopelagics-model-group",
+      "displayName": "Mesopelagics (model group)",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pelagic fish pool that the source named 'Mesopelagics' — kept with a qualifier because the listed species are open-water predators rather than classic midwater myctophid-type mesopelagics. Aggregation statement: Matches the source model's group 14 one-to-one: per p. 311 it comprises Katsuwonus pelamis (skipjack tuna), Sphyraena (barracudas) and Caranx hippos (crevalle jack). Diet is 50% large zooplankton and 50% small zooplankton (TL 3.3). Model biomass is 0.20 t/km². Eaten by marine mammals, sea catfishes, merluccius hakes, large pelagics and sharks & rays.",
+      "layout": {
+        "x": 66,
+        "y": 43
+      },
+      "metrics": {
+        "biomass": 0.2
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other demersal fishes not captured in the named family or species compartments. Aggregation statement: Matches the source model's group 16 (Demersal fish): per p. 311 it pools Pagellus bellottii (red pandora), Pseudopeneus prayensis [spelling as printed in paper] (red mullet), Lepidopus caudatus (silver scabbardfish) and another 12 groups. Diet is 30% macrobenthos, 30% large zooplankton, 30% small zooplankton and 10% Serranidae (TL 3.37). Model biomass is 0.016 t/km². Eaten by marine mammals, sea catfishes, cephalopods and sharks & rays.",
+      "layout": {
+        "x": 12,
+        "y": 46
+      },
+      "metrics": {
+        "biomass": 0.016
+      }
+    },
+    {
+      "id": "groupers-grunts",
+      "displayName": "Groupers & grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Reef/demersal predatory fish families Serranidae (groupers and sea basses) and Haemulidae (grunts/sweetlips). Aggregation statement: pools source groups 8 (Serranidae) and 11 (Haemulidae), which were measured separately in the model. Pooled because their published trophic levels are nearly identical (3.40 and 3.44) and their diets are strongly overlapping (cosine similarity 0.863: both heavily eat macrobenthos, mesobenthos, Sardinella and small pelagics), and this merge plus the shrimp merge brings 28 source compartments to the 25-node ceiling without splitting any group. Member diets are combined weighted by consumption Q = B × Q/B (0.1975 and 0.198 t/km²/yr) and rounded to 4 decimals (sum 0.9999; within-pool predation between the two families is zero). Combined model biomass is 0.101 t/km²; pooled trophic level 3.42 is the consumption-weighted mean of published TLs. Eaten by merluccius hakes, Pseudotolithus croakers and demersal fish.",
+      "layout": {
+        "x": 48,
+        "y": 49
+      },
+      "metrics": {
+        "biomass": 0.101
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squids and octopuses — a small-biomass, fast-turnover group in this model with no recorded predators in Appendix 2. Aggregation statement: Matches the source model's group 18 (Cephalopods; spelled 'Cephalopodes' in Appendix 2): per p. 311 it pools Loligo squids, Octopodidae, Octopus vulgaris and another seven groups. Diet is 25% macrobenthos, 25% large zooplankton, 15% mesobenthos, 10% miscellaneous demersals, 5% Sardinella, 5% Ariidae, 5% small pelagics, 5% demersal fish and 5% small zooplankton (TL 3.47). Model biomass is 0.001 t/km² (the smallest in Table 1). Cephalopod catch rose four-fold from 1986 to 2003 (0.001 to 0.004 t/km², Table 3), a rise the EwE simulation could not reproduce.",
+      "layout": {
+        "x": 28,
+        "y": 53
+      },
+      "metrics": {
+        "biomass": 0.001
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.52,
+      "functionalRole": "top-consumer",
+      "description": "Fish-eating and plankton-eating marine birds. Aggregation statement: Matches the source model's group 22 ('Seabirds' in Table 1 and Dataset text; 'Marine birds' in Appendix 2 and Web of Life) one-to-one — species not resolved. Diet is 25% small zooplankton, 20% small pelagics, 20% miscellaneous demersals, 20% large zooplankton, 10% Sardinella and 5% Ariidae (published TL 3.52). Model biomass is 0.01 t/km² — the paper (p. 312) explicitly describes marine mammal and seabird biomass inputs as 'a guesstimate of a very small biomass'. Unpreyed upon in this model.",
+      "layout": {
+        "x": 82,
+        "y": 57
+      },
+      "metrics": {
+        "biomass": 0.01
+      }
+    },
+    {
+      "id": "large-pelagics",
+      "displayName": "Large pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Large open-water predatory fishes such as tunas and billfishes. Aggregation statement: Matches the source model's group 15 (Large pelagics): per p. 311 it pools Thunnus spp. (printed 'Thunus spp.'), Istiophoridae (marlins/sailfishes) and another four groups. Diet is 20% Sardinella, 20% small pelagics, 20% large zooplankton, 20% small zooplankton, 10% mesopelagics (model group) and 10% miscellaneous demersals (TL 3.6). Model biomass is 0.02 t/km². Preyed on only by sharks & rays (15% of diet).",
+      "layout": {
+        "x": 92,
+        "y": 60
+      },
+      "metrics": {
+        "biomass": 0.02
+      }
+    },
+    {
+      "id": "merluccius-hakes",
+      "displayName": "Merluccius hakes",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "Hakes of the genus Merluccius — a Benguela icon whose role in Angolan landings shrank sharply after 1986. Aggregation statement: Matches the source model's group 5 (Merluccius), which pools M. polli, M. capensis and Merluccius spp. per p. 311. Diet is 20% large zooplankton, 20% small zooplankton, 15% mesobenthos, 10% Serranidae, 10% small pelagics, 10% mesopelagics (model group), 6% Sciaenidae, 5% Sardinella and 4% its own compartment (the 0.04 cannibalism self-loop is omitted, so emitted diet shares sum to 0.96; TL 3.64). Model biomass is 0.12 t/km². Merluccius catch fell from 0.04 t/km² in 1986 to 0.0015 t/km² in 2003 (~96% drop; 0.33% of 2003 landings vs Pseudotolithus's rise). Eaten by marine mammals, Pseudotolithus and sharks & rays.",
+      "layout": {
+        "x": 56,
+        "y": 63
+      },
+      "metrics": {
+        "biomass": 0.12
+      }
+    },
+    {
+      "id": "sea-catfishes",
+      "displayName": "Sea catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Ariidae sea catfishes — coastal predatory fish families. Aggregation statement: Matches the source model's group 4 (Ariidae family) one-to-one; family not resolved to species. Diet is 25% Sardinella, 20% mesopelagics (model group), 15% miscellaneous demersals, 10% small pelagics, 10% macrobenthos, 10% mesobenthos, 5% Pseudotolithus and 5% demersal fish (TL 3.79). Model biomass is 0.042 t/km² and ecotrophic efficiency 0.988 (Table 1, near the 1.0 carrying-capacity limit). Eaten by cephalopods and seabirds.",
+      "layout": {
+        "x": 74,
+        "y": 68
+      },
+      "metrics": {
+        "biomass": 0.042
+      }
+    },
+    {
+      "id": "pseudotolithus-croakers",
+      "displayName": "Pseudotolithus croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "Pseudotolithus croakers — a genus-level fish stock whose landings surged as hakes declined. Aggregation statement: Matches the source model's group 7 (Pseudotolithus) one-to-one: the source modelled this genus as its own compartment because it is a distinct major FAO stock, separate from the broader Sciaenidae family compartment (group 3); genus is not resolved to species in the paper. Diet is 20% merluccius hakes, 20% Aristeus varidens (in penaeoid shrimps pool here), 15% Serranidae and 10% Haemulidae (both in groupers & grunts pool here, so 25% combined), 10% Sardinella, 10% Polynemidae and 10% miscellaneous demersals (TL 3.97). Model biomass is 0.012 t/km². Catch rose seven-fold from 0.006 t/km² in 1986 to 0.042 in 2003 (~9% of 2003 landings, Table 3); the authors removed this compartment from their Chi-square fit test because the model could not reproduce that surge (pp. 314–315, 317), and call it and hakes top predators of the system (p. 317).",
+      "layout": {
+        "x": 44,
+        "y": 76
+      },
+      "metrics": {
+        "biomass": 0.012
+      }
+    },
+    {
+      "id": "marine-mammals",
+      "displayName": "Marine mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Whales, dolphins and seals of the Angolan shelf — apex consumers in the model. Aggregation statement: Matches the source model's group 21 (Marine mammals) one-to-one; marine mammal species were not resolved. Diet is 26% miscellaneous demersals, 25% merluccius hakes, 20% small pelagics, 10% mesopelagics (model group), 5% Trachurus horse mackerels, 5% Sardinella, 5% demersal fish and 4% Polynemidae (TL 4.0). Model biomass is 0.01 t/km² — explicitly described by the authors (p. 312) as a 'guesstimate of a very small biomass' with PB and QB from Benguela-wide values (Heymans et al. 2004). Not preyed upon by any compartment.",
+      "layout": {
+        "x": 64,
+        "y": 86
+      },
+      "metrics": {
+        "biomass": 0.01
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.32,
+      "functionalRole": "top-consumer",
+      "description": "Chondrichthyans — sharks, skates and rays, the highest-trophic-level compartment in the model. Aggregation statement: Matches the source model's group 17 (Chondrichthyes; misspelled 'Condrichtis' in Appendix 2 and Web of Life, normalized to Table 1's Chondrichthyes): per p. 311 it pools Raja (skates/rays) and another five groups. Diet is 25% merluccius hakes, 25% mesopelagics (model group), 20% miscellaneous demersals, 15% large pelagics, 10% demersal fish and 5% its own compartment (the 0.05 self-loop is omitted, leaving emitted diet weights summing to 0.95; published TL 4.32, highest in Table 1). Model biomass is 0.007 t/km². Eaten by no other compartment once the cannibalism self-loop is omitted.",
+      "layout": {
+        "x": 86,
+        "y": 93
+      },
+      "metrics": {
+        "biomass": 0.007
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "mesobenthos",
+      "predator": "horse-mackerels",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "horse-mackerels",
+      "weight": 0.5
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "horse-mackerels",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "horse-mackerels",
+      "weight": 0.3
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sardinellas",
+      "weight": 0.05
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "sardinellas",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sardinellas",
+      "weight": 0.35
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "sardinellas",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sardinellas",
+      "weight": 0.4
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "sciaenid-croakers",
+      "weight": 0.15
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sciaenid-croakers",
+      "weight": 0.23
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "sciaenid-croakers",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sciaenid-croakers",
+      "weight": 0.32
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "sciaenid-croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "sea-catfishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "pseudotolithus-croakers",
+      "predator": "sea-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "sea-catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesopelagics-model-group",
+      "predator": "sea-catfishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sea-catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "sea-catfishes",
+      "weight": 0.15
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sea-catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "sea-catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "merluccius-hakes",
+      "weight": 0.05
+    },
+    {
+      "prey": "sciaenid-croakers",
+      "predator": "merluccius-hakes",
+      "weight": 0.06
+    },
+    {
+      "prey": "groupers-grunts",
+      "predator": "merluccius-hakes",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "merluccius-hakes",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesopelagics-model-group",
+      "predator": "merluccius-hakes",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "merluccius-hakes",
+      "weight": 0.15
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "merluccius-hakes",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "merluccius-hakes",
+      "weight": 0.2
+    },
+    {
+      "prey": "penaeoid-shrimps",
+      "predator": "dentex",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "dentex",
+      "weight": 0.05
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "dentex",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "dentex",
+      "weight": 0.2
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "dentex",
+      "weight": 0.25
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "dentex",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "dentex",
+      "weight": 0.1
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "merluccius-hakes",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.2
+    },
+    {
+      "prey": "dentex",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.05
+    },
+    {
+      "prey": "groupers-grunts",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.25
+    },
+    {
+      "prey": "threadfins",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "penaeoid-shrimps",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.2
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "pseudotolithus-croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "groupers-grunts",
+      "weight": 0.0501
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "groupers-grunts",
+      "weight": 0.175
+    },
+    {
+      "prey": "sciaenid-croakers",
+      "predator": "groupers-grunts",
+      "weight": 0.0499
+    },
+    {
+      "prey": "penaeoid-shrimps",
+      "predator": "groupers-grunts",
+      "weight": 0.0499
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "groupers-grunts",
+      "weight": 0.1501
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "groupers-grunts",
+      "weight": 0.0499
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "groupers-grunts",
+      "weight": 0.225
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "groupers-grunts",
+      "weight": 0.25
+    },
+    {
+      "prey": "penaeoid-shrimps",
+      "predator": "threadfins",
+      "weight": 0.35
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "threadfins",
+      "weight": 0.25
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "threadfins",
+      "weight": 0.35
+    },
+    {
+      "prey": "detritus",
+      "predator": "threadfins",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "penaeoid-shrimps",
+      "weight": 1.0
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "small-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagics",
+      "weight": 0.5
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "mesopelagics-model-group",
+      "weight": 0.5
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "mesopelagics-model-group",
+      "weight": 0.5
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "large-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "large-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "mesopelagics-model-group",
+      "predator": "large-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "large-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "large-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-pelagics",
+      "weight": 0.2
+    },
+    {
+      "prey": "groupers-grunts",
+      "predator": "demersal-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "demersal-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "demersal-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "demersal-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "merluccius-hakes",
+      "predator": "sharks-rays",
+      "weight": 0.25
+    },
+    {
+      "prey": "mesopelagics-model-group",
+      "predator": "sharks-rays",
+      "weight": 0.25
+    },
+    {
+      "prey": "large-pelagics",
+      "predator": "sharks-rays",
+      "weight": 0.15
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks-rays",
+      "weight": 0.1
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "sharks-rays",
+      "weight": 0.2
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "sea-catfishes",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "cephalopods",
+      "weight": 0.1
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "cephalopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "miscellaneous-demersals",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "miscellaneous-demersals",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "miscellaneous-demersals",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "miscellaneous-demersals",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "miscellaneous-demersals",
+      "weight": 0.3
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "marine-mammals",
+      "weight": 0.05
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "marine-mammals",
+      "weight": 0.05
+    },
+    {
+      "prey": "merluccius-hakes",
+      "predator": "marine-mammals",
+      "weight": 0.25
+    },
+    {
+      "prey": "threadfins",
+      "predator": "marine-mammals",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "marine-mammals",
+      "weight": 0.2
+    },
+    {
+      "prey": "mesopelagics-model-group",
+      "predator": "marine-mammals",
+      "weight": 0.1
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "marine-mammals",
+      "weight": 0.05
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "marine-mammals",
+      "weight": 0.26
+    },
+    {
+      "prey": "sardinellas",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "sea-catfishes",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "seabirds",
+      "weight": 0.2
+    },
+    {
+      "prey": "miscellaneous-demersals",
+      "predator": "seabirds",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.25
+    },
+    {
+      "prey": "mesobenthos",
+      "predator": "macrobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrobenthos",
+      "weight": 0.8
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mesobenthos",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "mesobenthos",
+      "weight": 0.85
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-zooplankton",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-zooplankton",
+      "weight": 0.3
+    }
+  ]
+}

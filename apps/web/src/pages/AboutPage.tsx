@@ -510,6 +510,11 @@ const webSources = [
     href: 'https://grande-caricaie.ch/data/pdf/doc_neuch_these_foodwebecology_cattin_2004.pdf',
     note: 'Cattin Blandenier 2004, PhD thesis, Université de Neuchâtel (open thesis PDF via Grande Cariçaie portal); CC1 unmown Cladietum marisci web, season 1 (Appendix 3.4 matrix with Appendix 3.1 species list and Appendix 3.3 dry biomass), 166 taxa and 2,082 binary links including basal plants, mosses and litter, cross-checked against the CC BY 4.0 GATEWAy v1.0 consumer layer ClControl1 (1,666 consumer links; Brose 2018, doi:10.25829/idiv.283-3-756); pooled to 25 guilds, all 110 edges qualitative.',
   },
+  {
+    name: 'Angolan Shelf (1986)',
+    href: 'https://doi.org/10.3989/scimar.2011.75n2309',
+    note: 'Angelini & Vaz-Velho 2011, Scientia Marina 75(2):309–319 (open access, CC BY 4.0); Appendix 2 diet composition matrix (cross-checked 1:1 against Web of Life FW_003) and Table 1 parameters/TLs, 28 compartments pooled to 25 nodes (three penaeoid shrimp compartments and the Serranidae + Haemulidae families merged), 116 weighted diet-share edges; three self-loops omitted and diets disclosed as Benguela-literature/FishBase approximations.',
+  },
 ]
 
 function ArrowUpRightIcon() {
