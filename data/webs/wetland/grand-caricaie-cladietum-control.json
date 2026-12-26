@@ -1,0 +1,947 @@
+{
+  "meta": {
+    "id": "grand-caricaie-cladietum-control",
+    "name": "Grand Caricaie Marsh (Unmown Cladietum)",
+    "location": "Grande Cariçaie wetland (Lake Neuchâtel south shore), Switzerland",
+    "biome": "wetland",
+    "lat": 46.94191,
+    "lng": 6.98683,
+    "provenance": "empirical",
+    "tagline": "When marsh litter disappears, snails starve first — and snail-eating ground beetles follow a wave later",
+    "citations": [
+      "Cattin Blandenier, M.-F. (2004). Food web ecology: models and application to conservation. PhD thesis, Université de Neuchâtel, Switzerland. Open thesis PDF (Chapter III, Appendices 3.1, 3.3 and 3.4): https://grande-caricaie.ch/data/pdf/doc_neuch_these_foodwebecology_cattin_2004.pdf (complete CC1 matrix including basal plants, mosses and litter).",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; consumer-only component 'Grand Caricaie marsh dominated by Cladietum marisci, not mown ClControl1' cross-checked via https://networks.skewed.de/net/gateway_foodwebs).",
+      "Brose, U. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (GATEWAy archive compilation and trait/interaction framework)."
+    ],
+    "sourceUrl": "https://networks.skewed.de/net/gateway_foodwebs",
+    "licenseNote": "Scope and provenance: one measured food web out of the eight Grand Caricaie webs of Cattin Blandenier (2004) — web CC1, the unmown (control) Cladietum marisci plot, season 1 (first sampling period, 24 May–21 July 2000; CC1 in Appendix 3.4, corresponding to GATEWAy component 'ClControl1' whose GATEWAy site coordinates are 46.94191 N, 6.98683 E). It is a swiss lakeshore wet-meadow mowing experiment on a Ramsar-listed wetland (Grande Cariçaie, ~2,300–3,000 ha); mowing is practised triennially with hay and litter removal. No mown web is merged into this file so the control treatment is not diluted. Primary matrix source and GATEWAy cross-check: GATEWAy v1.0 / Netzschleuder `gateway_foodwebs` contains only consumer nodes for these 8 webs (all 11,497 Grand Caricaie edges cite 'Cattin Blandenier (2004)'), so the basal plants, mosses and litter were taken from the openly downloadable thesis PDF itself (2,606,916 bytes), Appendix 3.4 matrix pages 81–84 of Chapter III together with the species list (Appendix 3.1, codes 1–460) and dry biomass densities (Appendix 3.3). Matrix orientation and exact integrity check: geometric bbox parsing of all four CC1 matrix pages (rows = resource/prey, columns = consumer; verified because no consumer column has links into basal rows and basal rows only link to consumer columns) recovers exactly 166 rows, 166 columns and 2,082 ones — identical to Table 1 of Chapter III (S* = 166, L* = 2,082 for CC1). Of these 2,082 links, 1,666 run between non-basal consumer codes (>43) and 416 run from basal codes (<=43) to consumers. GATEWAy ClControl1 independently holds 1,666 consumer-to-resource edges (1,397 ibi + 269 nibi; 1,659 predacious + 7 parasitic), matching the thesis consumer-only link count 1,666 exactly, though GATEWAy lists 172 consumer (name, lifestage) nodes versus the thesis's 148 consumer codes because GATEWAy re-encodes life-stage metadata (e.g. adults/juveniles/imature splits and the synonym Hypostenus latifrons/Hypocyphtus discoideus). 1,594 of GATEWAy's 1,665 unique name+lifestage consumer link pairs (95.7%) match thesis CC1 consumer links directly; remaining differences trace to six life-stage/synonym label pairs (including Ceratopogonidae blood-feeding on Anguis fragilis in GATEWAy versus Emberiza schoeniclus in the printed CC1 matrix). To avoid splicing links across two different encodings, EVERY edge here (consumer and basal) is drawn solely from the single thesis Appendix 3.4 CC1 matrix; GATEWAy served as an independent cross-check. Binary links and weights: all 2,082 source links are unweighted (0/1 matrix entries, established mainly from literature, internet field-natural-history sources and occasional field observations — methodology 'published account internet field natural history'; thesis notes feeding habits were partly inferred from body size and behaviour). Therefore ALL 110 edges here are qualitative: true and no diet shares or flows were invented. Salmon-rule aggregation (166 source codes -> 25 nodes, union of binary links only): node granularity pools only taxa measured by the study, using taxonomy plus the source's own measured diets; an inter-group edge exists iff at least one raw matrix link connected a member of the prey group to a member of the predator group. Zero links were added between groups that were unconnected in the source. Exactly 1,967 cross-group raw binary links union into 110 unique inter-group edges; 115 raw links collapse inside a single group and are omitted as intra-group self-links (105 non-self intra-group links in hunting-spiders 60, rove-litter-beetles 21, dragonflies-caddisflies 19, micro-predators 6, predatory-biting-flies 6 and sap-sucking-insects 3, plus 10 diagonal cannibalism self-loops in the source matrix — 10 + 105 + 1,967 = 2,082 accounted). Grouping details worth flagging: (1) Sap-sucking insects & thrips pools 11 Homoptera codes, 2 herbivorous Heteroptera codes (Pachybrachius sp., Pentatomidae larvae) and 4 Thysanoptera codes — all 11 Homoptera and both herbivorous bugs have the exact same 14-plant diet and zero animal prey, and the 4 thrips codes' pooled external diet is a subset of plants (internal thrips-on-thrips predation becomes a dropped intra-group link). (2) Plant-chewing insects pools 3 Lepidoptera and 3 herbivorous beetle codes. (3) Snails, slugs & springtails pools 10 mollusc codes (8 Stylommatophora + 2 Hygrophila) and 2 Collembola codes, ALL of which feed exclusively on litter (code 43) in CC1. (4) Nectar- & detritus-feeding flies pools the 24 Diptera codes with zero recorded animal prey (they eat five nectar herbs plus litter); predatory & biting flies pools the 5 Diptera codes that have animal prey. Source-data caveat retained: some larval predators among those 24 fly codes (notably Sciomyzidae snail-killing flies Limnia paludicola, Pherbina coryleti and Sepedon spinipes) are linked in the thesis matrix only to adult flower food (5 herbs), not to snails — disclosed rather than rewritten. (5) Flower-visiting wasps (Rhopalum sp. Crabronidae, Ichneumonidae, Callitula ferrierei Pteromalidae) are pooled because all three have the identical five-flower nectar diet in the thesis matrix; the source recorded no parasitoid prey links for them, so none were invented. (6) Field vole & roe deer pools Microtus agrestis and Capreolus capreolus, both of which eat solely Carex sp. and Poaceae. (7) Rove & litter beetles pools 7 Staphylinidae codes (incl. litter-eating Platystethus sp. and Staphylinidae larvae) with two litter-only beetles (Dryops auriculatus and Enochrus testaceus), which add no new basal links. (8) Predatory bugs, lacewing larvae & predatory mites pools 4 predatory bug codes, Chrysopidae larvae and the source's pooled Acari (predators) code 54. (9) Dragonflies & caddisflies pools the 10 Odonata codes with Leptoceridae caddisfly (code 455), which has ZERO recorded prey links in CC1 and enters only as food for 19 raw predator taxa — adding it adds no diet links and is stated in its description. (10) Herbivorous & detritivorous mites corresponds 1:1 to the source's own pooled 'Acari (herbivores)' compartment (code 55). Single-species nodes kept unmerged: Cladium mariscus (code 8), Haemopis sanguisuga (code 50), Emberiza schoeniclus (code 463), Natrix natrix (code 459), Vulpes vulpes (code 466) and Falco subbuteo (code 461). Documented haematophagy and inversions: GATEWAy marks 7 ClControl1 links as interaction_type 'parasitic' — blood-feeding by Ceratopogonidae (biting midges) on five vertebrates and by Haematopota sp. (horsefly) on Capreolus capreolus and Vulpes vulpes. The thesis CC1 matrix likewise links Ceratopogonidae to vertebrates and Emberiza, so predatory-biting-flies has source prey links to herbivorous-mammals, grass-snake, red-fox and reed-bunting. Trophic levels are NOT printed as continuous numbers for our 25 groups (thesis Table 2 uses three coarse levels: basal = 1, herbivores/detritivores = 2, carnivores/omnivores = 3). Here they are curator-computed by the Ecopath prey-averaged recursion TL_j = 1 + mean(TL_i over incoming prey groups) on the self-loop-free pooled graph, with producers and litter fixed at 1.00, converged to <1e-12 (30 iterations) and rounded to 2 decimals (range 1.00–3.98; hobby highest). 15 trophic-level inversions result: 12 omnivory/intraguild-predation loops among spiders, rove beetles, micro-predators, grasshoppers, predatory/biting flies, dragonflies and reed bunting (source food webs explicitly include loops and cannibalism) plus 3 blood-feeding links from predatory-biting-flies to red-fox (3.71), reed-bunting (3.53) and grass-snake (3.50) vs flies' 3.39; all retained verbatim and explained. Biomass note: Appendix 3.3 reports dry biomass density in g/m2 per taxon (CC1 living basal producers total ~331.10 g/m2 summed across the 17 non-litter basal codes; litter = 1,477.2 g/m2; Cladium mariscus = 270.3 g/m2; Phragmites communis = 29.681 g/m2). Per-node metrics is omitted because summing biomass across heterogeneous guilds is not a source-reported metric; key source values are stated with units in descriptions instead. Cascade figures quoted in node descriptions come from production simulateRemoval (DEFAULT_CASCADE_THRESHOLDS severe=0.3, collapsed=0.7; qualitative-only diets split equally across incoming links) on this exact 25-node graph. Rights & attribution: GATEWAy v1.0 data are CC BY 4.0 (Brose 2018, doi:10.25829/idiv.283-3-756). The thesis PDF is hosted openly by the official Grande Cariçaie management portal (grande-caricaie.ch); copyright in the thesis text/matrices remains with M.-F. Cattin Blandenier (2004), Université de Neuchâtel. This aggregated educational adaptation cites the thesis and GATEWAy in full; downstream reuse must cite both Cattin Blandenier (2004) and Brose (2018, CC BY 4.0).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-25"
+  },
+  "nodes": [
+    {
+      "id": "cladium-mariscus",
+      "displayName": "Saw sedge",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Saw sedge (Cladium mariscus), the dominant tall sedge of the Cladietum marisci association (270.3 g/m² dry biomass in CC1 — more than 80% of the web's ~331.10 g/m² living basal producer biomass) and the species targeted by mowing management. Kept unmerged at species level exactly as measured (thesis code 8). It is grazed or sap-sucked by five consumer guilds (sap-sucking insects, plant-chewing insects, herbivorous mites, grasshoppers and crickets, and reed bunting). Trophic level 1.00.",
+      "layout": {
+        "x": 22,
+        "y": 6.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cladium_mariscus"
+      },
+      "alsoKnownAs": [
+        "Cladium mariscus"
+      ]
+    },
+    {
+      "id": "reeds-sedges-grasses",
+      "displayName": "Reeds, sedges & grasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Grasses, sedges, rush and common reed: Carex sp., Juncus articulatus, Phragmites communis, Poaceae and Schoenus nigricans + S. ferrugineus. Functional group pooling five graminoid and rush taxa (source codes 6, 20, 28, 31 and 35) that form the non-sedge-dominant grass-like producer base of the meadow. Phragmites communis alone contributes 29.68 g/m² dry biomass in CC1. Eaten by six consumer guilds including herbivorous mammals (field vole & roe deer feed solely on Carex and Poaceae); removing this group collapses field vole & roe deer in wave 1 and severely stresses grass snake and red fox in wave 2 in the structural model. Trophic level 1.00.",
+      "layout": {
+        "x": 40,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "marsh-herbs-mosses",
+      "displayName": "Marsh herbs & mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Marsh herbs and mosses: three bryophyte taxa (Bryopsida, Campylium stellatum, Fissidens sp.) and eight herb taxa (Epilobium palustre, Galium palustre, Hydrocotyle vulgaris, Lythrum salicaria, Peucedanum palustre, Scutellaria galericulata, Thalictrum flavum and Utricularia sp.). Functional group pooling 11 basal producer codes (3, 4, 10, 14, 17, 18, 23, 27, 36, 40 and 41) representing the forb, moss and flower layer. Five of these herbs (Epilobium, Lythrum, Peucedanum, Scutellaria, Thalictrum) are the source's floral/nectar links for flies and wasps. Removing this group collapses flower-visiting wasps in wave 1 (their sole food source in the matrix) and leaves nectar- and detritus-feeding flies at severe diet loss. Trophic level 1.00.",
+      "layout": {
+        "x": 62,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "litter",
+      "displayName": "Marsh litter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Marsh litter — dead plant material and decomposing organic matter (thesis code 43, source label 'litter'). Functional group representing the source's single detritus compartment, which holds 1,477.2 g/m² dry mass in CC1 — over four times the combined living basal producer biomass (~331.10 g/m²) and the main target lost with hay removal under mowing. It is the sole food of snails, slugs & springtails and a food source for five other guilds. Removing litter in the production cascade model collapses litter-detritivores in wave 1 (100% diet loss) and snail-specialist ground beetles in wave 2, with nectar- and detritus-feeding flies severely stressed. Trophic level 1.00.",
+      "layout": {
+        "x": 8,
+        "y": 6.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+      }
+    },
+    {
+      "id": "sap-sucking-insects",
+      "displayName": "Sap-sucking insects & thrips",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sap-sucking insects & thrips: 11 Homoptera taxa/stages (aphids Aphidoidea, Cicadina/Cicadoidea, Fulgoroidea, Sternorrhyncha and hoppers Deltocephalinae, Delphacidae, Delphacinae, Jassidae, mostly with separate immature/larval codes), two herbivorous true bugs (Pachybrachius sp. and Pentatomidae larvae) and four thrips codes (Haplothrips sp., Phlaeothripidae predator and herbivore codes, Thripidae). Functional group pooling 17 codes whose source diet is purely plant sap/tissue: all 11 Homoptera and both plant bugs eat the identical 14 vascular plant species (and no animals), and thrips links add only plant links outside the group once thrips-on-thrips cannibalism is dropped. Source quirk kept transparent: thrips code 451 is labelled 'Phlaeothripidae (herbivores)' yet has zero recorded prey links, while code 450 carries the plant links. Eats all three living-plant groups and is eaten by nine consumer guilds. Trophic level 2.00.",
+      "layout": {
+        "x": 40,
+        "y": 30.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phloem_sap"
+      }
+    },
+    {
+      "id": "plant-chewing-insects",
+      "displayName": "Plant-chewing insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Plant-chewing insects (caterpillars & leaf beetles): Lepidoptera, Lepidoptera larvae and Mythimna straminea (Noctuidae moth), plus herbivorous beetles Lema melanopus, Limnobaris dolorosa and Agriotes sp. Functional group pooling six herbivorous insect codes (218, 221, 229, 410, 411 and 413) grouped by chewing-herbivore feeding mode and an identical 14-plant basal diet union across all three living-plant groups. They are eaten by nine consumer guilds including the Eurasian hobby (which eats Mythimna straminea) and horse leech (which eats Lepidoptera larvae). Trophic level 2.00.",
+      "layout": {
+        "x": 56,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "litter-detritivores",
+      "displayName": "Snails, slugs & springtails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails, slugs & springtails: ten mollusc taxa/stages — aquatic snails Stagnicola corvus and Planorbis planorbis (order Hygrophila) and eight land snails/slugs (Helicidae, Trichia sericea, Oxyloma elegans adult and immature, Succinea putris, Vertigo antivertigo, Vertigo pygmaea and Oxychilus cellarius) — plus two springtail groups (Poduromorpha and Sminthuridae). Functional group pooling 12 source codes (thesis mollusc and Collembola taxa) because every single one feeds exclusively on litter (code 43) in the CC1 matrix. Removing this group collapses their sole predator specialist, ground beetles, in wave 1 of the cascade model. Trophic level 2.00.",
+      "layout": {
+        "x": 10,
+        "y": 30.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Detritivore"
+      }
+    },
+    {
+      "id": "herbivorous-mites",
+      "displayName": "Herbivorous & detritivorous mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous & detritivorous mites — the source's own pooled 'Acari (herbivores)' compartment (thesis code 55). Functional group matching a single source code that aggregates all herbivorous mites because mites were not resolved to species. Uniquely among primary consumers it feeds on all four basal groups (saw sedge, grasses/sedges, herbs/mosses and litter). It is eaten by micro-predators (predatory mites and small bugs) and rove/litter beetles. Trophic level 2.00.",
+      "layout": {
+        "x": 24,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "nectar-litter-flies",
+      "displayName": "Nectar & detritus flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Nectar- & detritus-feeding flies: 24 Diptera taxa/stages (including Calliphoridae, Sarcophagidae, two Muscidae guilds, Episyrphus balteatus hoverfly, Tipula sp., Chironomidae adults and larvae, Ceratopogonidae larvae, Chloropidae, Cecidomyiidae, Phoridae, Sciaridae, Psychodidae larvae, Stratiomyidae larvae, Sphaerocidae and three Sciomyzidae — Limnia paludicola, Pherbina coryleti, Sepedon spinipes). Functional group pooling the 24 fly codes that have zero animal prey in the CC1 matrix: together they feed only on the five flowering herbs in marsh herbs & mosses and on litter. Source caveat stated plainly: Sciomyzidae larvae are well-known snail predators, but the thesis matrix links these Sciomyzidae codes only to adult flower food, and we follow the source rather than inventing snail links. Eaten by ten consumer guilds. Trophic level 2.00.",
+      "layout": {
+        "x": 72,
+        "y": 30.0
+      }
+    },
+    {
+      "id": "flower-visiting-wasps",
+      "displayName": "Flower-visiting wasps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Flower-visiting wasps: Rhopalum sp. (Crabronidae solitary wasp), Ichneumonidae and Callitula ferrierei (Pteromalidae) — thesis codes 391, 402 and 404. Functional group pooling three Hymenoptera codes that share the exact same five-flower diet (Epilobium palustre, Lythrum salicaria, Peucedanum palustre, Scutellaria galericulata and Thalictrum flavum, all in marsh herbs & mosses). Source limitation disclosed: these wasps are parasitoids/predators in nature, but the thesis matrix recorded only their adult nectar links and zero animal prey, so they sit at trophic level 2.00 as flower feeders and we invent no prey links. Removing marsh herbs & mosses collapses them immediately in the cascade model. Trophic level 2.00.",
+      "layout": {
+        "x": 85,
+        "y": 30.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pollinator"
+      }
+    },
+    {
+      "id": "herbivorous-mammals",
+      "displayName": "Field vole & roe deer",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Field vole & roe deer (Microtus agrestis, thesis code 464, and Capreolus capreolus, thesis code 465). Functional group pooling two mammal species that have the identical measured diet in CC1: both eat solely Carex sp. and Poaceae (both in reeds, sedges & grasses). Both are blood-fed on by biting flies (and field vole is also eaten by grass snake and red fox, kept verbatim as union links). Removing reeds, sedges & grasses cuts 100% of their documented food and collapses them in wave 1 of the cascade model. Trophic level 2.00.",
+      "layout": {
+        "x": 94,
+        "y": 30.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Field_vole"
+      }
+    },
+    {
+      "id": "grasshoppers-crickets",
+      "displayName": "Grasshoppers & crickets",
+      "kind": "functional-group",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Grasshoppers & crickets: an unresolved Saltatoria group (code 436), Stethophyma grossum (code 442, marsh grasshopper) and Conocephalus dorsalis (code 447, long-winged conehead). Functional group pooling three Saltatoria taxa by order. Their diets are mixed in the source: Stethophyma eats four plants, while the unresolved Saltatoria node and Conocephalus dorsalis also carry 45 animal prey links each (including beetles, flies and other invertebrates) plus plants and litter — so this guild is omnivorous and feeds on 11 pooled prey guilds, not just plants. Eaten by five predators including red fox, Eurasian hobby, hunting spiders and reed bunting. Trophic level 3.13.",
+      "layout": {
+        "x": 52,
+        "y": 57.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grasshopper"
+      }
+    },
+    {
+      "id": "ground-beetles",
+      "displayName": "Ground beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ground beetles (Carabidae): Agonum thoreyi, Agonum viduum and Carabidae larvae (thesis codes 203, 204 and 206). Functional group pooling three ground-beetle taxa/life stages that feed exclusively on molluscs in CC1 — six to eight snail and slug taxa each, all inside the litter-detritivores guild (their sole prey group here). They are eaten by grasshoppers/crickets (omnivory links), micro-predators and reed bunting. Because they depend 100% on snails, slugs & springtails for food, they collapse in wave 1 if that guild is removed and in wave 2 when litter is removed. Trophic level 3.00.",
+      "layout": {
+        "x": 12,
+        "y": 54.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ground_beetle"
+      }
+    },
+    {
+      "id": "rove-litter-beetles",
+      "displayName": "Rove & litter beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.51,
+      "functionalRole": "intermediate-consumer",
+      "description": "Rove & litter beetles: seven Staphylinidae codes (Edaphus blühweissi [source spelling], Hypocyphtus discoideus, Hypostenus sp., Lesteva sicula, Nestus carbonarius, Platystethus sp. and Staphylinidae larvae) plus two litter-eating beetles, Dryops auriculatus and Enochrus testaceus. Functional group pooling nine ground/litter-layer beetle codes (source family Staphylinidae plus two small litter beetles); the two litter beetles add no new external food links because Platystethus and Staphylinidae larvae already link to litter. Predatory/omnivorous on mites, springtails, small spiders, snails and flies across eight pooled prey guilds. Trophic level 3.51.",
+      "layout": {
+        "x": 38,
+        "y": 66.3
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Rove_beetle"
+      }
+    },
+    {
+      "id": "micro-predators",
+      "displayName": "Predatory bugs, lacewings & mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory bugs, lacewing larvae & predatory mites: predatory mites (source's pooled 'Acari (predators)' code 54), four predatory true bug taxa/stages (Heteroptera larvae, Microphysidae, Nabidae larvae and the shore bug Chartoscirta cincta) and Chrysopidae (lacewing) larvae. Functional group pooling six small invertebrate predator codes (four Heteroptera codes plus Chrysopidae larvae and one pooled mite code) because they share a diet of mites, springtails, aphids and small fly larvae. They have eight pooled prey guilds and are entangled in intraguild predation with spiders and rove beetles. Trophic level 3.54.",
+      "layout": {
+        "x": 86,
+        "y": 66.9
+      }
+    },
+    {
+      "id": "predatory-biting-flies",
+      "displayName": "Predatory & biting flies",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory & biting flies: five Diptera codes with animal prey — Dolichopus nubilius (long-legged fly, 34 raw prey taxa), Empididae (dance flies, also five nectar links), Ephydridae (shore flies, litter plus seven animal prey), Ceratopogonidae biting midges (five nectar plants plus vertebrates) and Haematopota sp. horsefly (blood-feeding on mammals). Functional group pooling the five animal-feeding Diptera codes. In addition to insects and litter/plants they carry blood-feeding links (labelled 'parasitic' in GATEWAy) on field vole/roe deer, grass snake, red fox and reed bunting — producing documented trophic-level inversions that we keep verbatim. Trophic level 3.39.",
+      "layout": {
+        "x": 95,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "leech",
+      "displayName": "Horse leech",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Horse leech (Haemopis sanguisuga), thesis code 50 — kept unmerged as a single species. In the CC1 matrix it preys on five larval fly/moth codes (Ceratopogonidae, Chironomidae, Psychodidae and Stratiomyidae larvae plus Lepidoptera larvae), which map here to nectar- and detritus-feeding flies and plant-chewing insects. It is eaten by grass snake (2 raw prey items in the matrix) and red fox (5 raw prey items), forming a marsh wet-habitat link from fly larvae to leech to vertebrate predators. Trophic level 3.00.",
+      "layout": {
+        "x": 25,
+        "y": 54.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Leech",
+        "iNaturalist": "https://www.inaturalist.org/taxa/47686-Haemopis-sanguisuga"
+      },
+      "alsoKnownAs": [
+        "Haemopis sanguisuga"
+      ]
+    },
+    {
+      "id": "web-building-spiders",
+      "displayName": "Web-building spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Web-building spiders (orb, cobweb & funnel weavers): 11 Araneae codes — Agelenidae immature (funnel weaver), Araneidae immature, Larinioides sp. immature and Neoscona adianta adult and immature (orb weavers), Pachygnatha sp. immature, Tetragnatha pinicola, Tetragnatha sp. immature and Tetragnathidae immature (long-jawed orb weavers), and Theridion impressum plus Theridion pictum (cobweb weavers). Functional group pooling 11 taxa/life stages from four spider families (Agelenidae, Araneidae, Tetragnathidae, Theridiidae) that catch prey in webs strung in or above the vegetation. Their diet union spans nine consumer guilds dominated by flying insects, and they are eaten by hunting spiders and reed bunting. Trophic level 3.79.",
+      "layout": {
+        "x": 62,
+        "y": 73.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Spider"
+      }
+    },
+    {
+      "id": "sheet-weaver-spiders",
+      "displayName": "Sheet weavers & money spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sheet weavers & money spiders: nine Linyphiidae codes (Araeoncus humilis, Bathyphantes gracilis, Bathyphantes setiger, Gnathonarium dentatum, Gongylidiellum murcidum, Linyphiidae immature, Meioneta rurestris [source spelling], Satilatlas britteni and Trichopterna thorelli) and two Antistea elegans life stages (Hahniidae). Functional group pooling 11 small spider taxa/stages from Linyphiidae and Hahniidae by family and small-prey niche: their diet union is concentrated on minute ground/litter prey (mites, springtails, small beetles and aphids) rather than large flying insects. In the pooled graph their only cross-group predator is rove & litter beetles. Trophic level 3.76.",
+      "layout": {
+        "x": 30,
+        "y": 72.3
+      }
+    },
+    {
+      "id": "hunting-spiders",
+      "displayName": "Wolf & hunting spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Wolf, nursery-web & hunting spiders: 19 Araneae taxa/life stages across six families — Lycosidae (Lycosidae, Lycosidae immature, Pardosa prativaga, Pirata piraticus, Pirata sp. immature, P. tenuitarsis), Pisauridae (Pisaura mirabilis, Dolomedes fimbriatus, Dolomedes sp. immature), Clubionidae (Clubiona stagnatilis, C. sp. immature), Philodromidae (Philodromidae immature, Philodromus sp. immature, Tibellus sp. and immature), Salticidae (Marpissa radiata, Marpissa sp. immature, Salticidae) and Thomisidae (Thomisidae immature). Functional group pooling active hunting spiders from those six source families that stalk or ambush prey without a capture web. They are key intraguild predators feeding on 11 pooled prey guilds (including other spiders, snails, beetles and flies) and are eaten by micro-predators, rove & litter beetles, reed bunting and web-building spiders (a documented omnivory loop). Trophic level 3.79.",
+      "layout": {
+        "x": 48,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "dragonflies-caddisflies",
+      "displayName": "Dragonflies & caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Dragonflies & caddisflies: ten Odonata taxa (Anisoptera, Zygoptera, Aeshna sp., Coenagrion sp., Somatochlora sp., Libellula depressa, Libellulidae and three Sympetrum taxa) plus Leptoceridae caddisfly (thesis code 455). Functional group pooling 11 wetland insect codes (10 Odonata and 1 Trichoptera). Source-data disclosure: Leptoceridae has zero recorded prey links of its own in the CC1 matrix (it appears only as food for 19 raw predator codes), so pooling it here adds no diet links and it is included for habitat/taxonomic transparency; the guild's five prey groups come entirely from the Odonata predators. Eaten by four guilds including the Eurasian hobby. Trophic level 3.28.",
+      "layout": {
+        "x": 70,
+        "y": 60.7
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Dragonfly"
+      }
+    },
+    {
+      "id": "reed-bunting",
+      "displayName": "Reed bunting",
+      "kind": "species",
+      "trophicLevel": 3.53,
+      "functionalRole": "intermediate-consumer",
+      "description": "Reed bunting (Emberiza schoeniclus), thesis code 463 — an unmerged species node and typical breeding bird of reed/sedge marsh. Highly omnivorous in the source: 103 raw food items (plant material plus spiders, insects and snails), which pool into 16 prey guilds spanning all three living-plant groups and invertebrate predators alike. It is eaten by Eurasian hobby (Falco subbuteo) and linked to blood-feeding biting midges. Removing it releases 16 prey guilds in the structural cascade model. Trophic level 3.53.",
+      "layout": {
+        "x": 16,
+        "y": 66.6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Reed_bunting",
+        "iNaturalist": "https://www.inaturalist.org/taxa/13707-Emberiza-schoeniclus"
+      },
+      "alsoKnownAs": [
+        "Emberiza schoeniclus"
+      ]
+    },
+    {
+      "id": "grass-snake",
+      "displayName": "Grass snake",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Grass snake (Natrix natrix), thesis code 459 — an unmerged species node. In CC1 the source records two food items for it: horse leech (Haemopis sanguisuga) and field vole (Microtus agrestis), mapping to leech and herbivorous-mammals here. Its only predator link comes from blood-feeding biting midges (inside predatory-biting-flies), which is a parasitic rather than a carnivorous link; classified as a top vertebrate consumer. Removing field vole & roe deer takes away half of its pooled diet (severe stress in wave 1 of the cascade model). Trophic level 3.50.",
+      "layout": {
+        "x": 86,
+        "y": 66.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Grass_snake",
+        "iNaturalist": "https://www.inaturalist.org/taxa/52604-Natrix-natrix"
+      },
+      "alsoKnownAs": [
+        "Natrix natrix"
+      ]
+    },
+    {
+      "id": "red-fox",
+      "displayName": "Red fox",
+      "kind": "species",
+      "trophicLevel": 3.71,
+      "functionalRole": "top-consumer",
+      "description": "Red fox (Vulpes vulpes), thesis code 466 — an unmerged species node. In CC1 the thesis records three diet items: horse leech (Haemopis sanguisuga), grasshoppers (Saltatoria, Stethophyma grossum, Conocephalus dorsalis) and field vole (Microtus agrestis) — mapping here to leech, grasshoppers & crickets and herbivorous mammals. Like the other large vertebrates its only 'predator' link is blood-feeding by biting flies. Removing it releases its three direct prey guilds in the structural cascade model. Trophic level 3.71.",
+      "layout": {
+        "x": 95,
+        "y": 71.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Red_fox",
+        "iNaturalist": "https://www.inaturalist.org/taxa/42049-Vulpes-vulpes"
+      },
+      "alsoKnownAs": [
+        "Vulpes vulpes"
+      ]
+    },
+    {
+      "id": "hobby",
+      "displayName": "Eurasian hobby",
+      "kind": "species",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Eurasian hobby (Falco subbuteo), thesis code 461 — an unmerged species node and the web's sole apex predator with zero predator links in the pooled graph. Its 12 raw source food items (Mythimna straminea moth, eight Odonata taxa — Anisoptera, Aeshna sp., Somatochlora sp., Libellula depressa, Libellulidae and three Sympetrum — plus grasshoppers Stethophyma grossum and Conocephalus dorsalis and reed bunting Emberiza schoeniclus) collapse to exactly four prey guilds: dragonflies & caddisflies, grasshoppers & crickets, plant-chewing insects and reed bunting. Removing hobby releases those four guilds from predation in the structural model without collapsing any other consumer. Trophic level 3.98 (highest in web).",
+      "layout": {
+        "x": 60,
+        "y": 77.6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Eurasian_hobby",
+        "iNaturalist": "https://www.inaturalist.org/taxa/14601-Falco-subbuteo"
+      },
+      "alsoKnownAs": [
+        "Hobby",
+        "Falco subbuteo"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cladium-mariscus",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "cladium-mariscus",
+      "predator": "herbivorous-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "cladium-mariscus",
+      "predator": "plant-chewing-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "cladium-mariscus",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "cladium-mariscus",
+      "predator": "sap-sucking-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies-caddisflies",
+      "predator": "hobby",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies-caddisflies",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies-caddisflies",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies-caddisflies",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "flower-visiting-wasps",
+      "predator": "dragonflies-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "flower-visiting-wasps",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "flower-visiting-wasps",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "flower-visiting-wasps",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "flower-visiting-wasps",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "grass-snake",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-crickets",
+      "predator": "hobby",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-crickets",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-crickets",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-crickets",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-crickets",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "ground-beetles",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "ground-beetles",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "ground-beetles",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "herbivorous-mammals",
+      "predator": "grass-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "herbivorous-mammals",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "herbivorous-mammals",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "herbivorous-mites",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "herbivorous-mites",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-spiders",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-spiders",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-spiders",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-spiders",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "grass-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "herbivorous-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "litter-detritivores",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "nectar-litter-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "litter",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "litter-detritivores",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "litter-detritivores",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "litter-detritivores",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "litter-detritivores",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "litter-detritivores",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "flower-visiting-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "herbivorous-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "nectar-litter-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "plant-chewing-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-herbs-mosses",
+      "predator": "sap-sucking-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "sheet-weaver-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "dragonflies-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "sheet-weaver-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "nectar-litter-flies",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "dragonflies-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "hobby",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-chewing-insects",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-biting-flies",
+      "predator": "dragonflies-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-biting-flies",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-biting-flies",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-biting-flies",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-biting-flies",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "red-fox",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "reed-bunting",
+      "predator": "hobby",
+      "qualitative": true
+    },
+    {
+      "prey": "reed-bunting",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "herbivorous-mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "herbivorous-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "plant-chewing-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "reeds-sedges-grasses",
+      "predator": "sap-sucking-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-litter-beetles",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-litter-beetles",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-litter-beetles",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-litter-beetles",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "rove-litter-beetles",
+      "predator": "sheet-weaver-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "dragonflies-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "grasshoppers-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "predatory-biting-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "reed-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "sheet-weaver-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-sucking-insects",
+      "predator": "web-building-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sheet-weaver-spiders",
+      "predator": "rove-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "web-building-spiders",
+      "predator": "hunting-spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "web-building-spiders",
+      "predator": "reed-bunting",
+      "qualitative": true
+    }
+  ]
+}
