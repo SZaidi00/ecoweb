@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "id": "western-aleutians-otter-web",
+    "name": "Western Aleutians Sea Otter–Urchin Web",
+    "location": "Western Aleutian Islands, Alaska, USA",
+    "biome": "marine",
+    "lat": 51.4942,
+    "lng": 179.0426,
+    "provenance": "empirical",
+    "tagline": "Classic 15-node Aleutian web where prehistoric Aleut hunters prey on sea otters above urchins and kelp",
+    "citations": [
+      "Simenstad, C.A., Estes, J.A. & Kenyon, K.W. (1978). Aleuts, Sea Otters, and Alternate Stable-State Communities. Science 200(4340): 403–411. https://doi.org/10.1126/science.200.4340.403 — primary source; 15-node / 26-link matrix via Mangal dataset 51, network 1281 (https://mangal.io/api/v2/network/1281).",
+      "Mangal ecological network database (Poisot, Stouffer & Gravel 2015, Methods in Ecology and Evolution 6(5): 502–508), API v2 network 1281 / nodes / interactions endpoints (retrieved 2026-12-25)."
+    ],
+    "sourceUrl": "https://doi.org/10.1126/science.200.4340.403",
+    "licenseNote": "Empirical web from Mangal network 1281 (name simenstad_1978_19690101_1281, dataset 51 'simenstad_1978', reference 52), machine-readable mirror of Simenstad, Estes & Kenyon (1978) 'Aleuts, Sea Otters, and Alternate Stable-State Communities', Science 200(4340): 403–411. Built 1:1 with ALL 15 source nodes and all 26 unique interactions (0 self-loops, 0 duplicate pairs, 0 within-pool omissions, 0 isolated nodes) — 15 is already at the 15-node floor so NO aggregation merges were made. Mangal network date field 1969-01-01 is an archival placeholder date (paper published April 1978); dataset 51 has 1281 (15 nodes, 26 links) and 1282 (14 nodes, 28 links — below the 15-node floor, not used). Mangal geom Point [179.042579, 51.494153] in western Aleutians; pin set to lat 51.4942, lng 179.0426 (note +179.04°E is near the 180th meridian in the western Aleutians). Direction convention: Mangal node_from = consumer, node_to = resource/prey (verified on sea otters eating sea urchins/decapods/fishes and mussels eating nearshore phytoplankton); edges map prey = node_to, predator = node_from. Method on all 26 links is 'observation', attribute presence/absence value=1 (17 predation, 6 herbivory, 3 detritivore): the source documents link presence only and no diet shares, so all 26 edges are qualitative: true (100%). Taxonomy note: Mangal automatic taxonomy mislabels some higher-taxa original_names (mussels mapped to class Bivalvia, macroalgae to 'Archanara algae', epibenthic crustacea to species Aegerita crustacea); all node labels and descriptions follow original_name verbatim, never taxonomy.name. Human node: source label 'prehistoric Aleut man' is the study's Indigenous Unangax (Aleut) harvesting compartment; displayed as 'Prehistoric Aleut hunters' with alsoKnownAs preserving the verbatim label. Overlap caveat: human harvest overlaps topically with the separate Sanak Island human-in-web research candidate (Dunne et al. 2016 / Maschner et al. 2009), but this web is a different, smaller classic study (Simenstad et al. 1978, 15 nodes/26 links, otter–urchin–macroalgae alternate stable states with Aleut predation on sea otters) and is not combined with it. Source coverage caveat: all_interactions is false in Mangal — three basal nodes (macroalgae, detritus, nearshore phytoplankton) have no recorded predators (expected for producers/detritus) All 12 non-basal nodes appear as prey in at least one recorded link (only the 3 basal pools are never preyed on). Trophic levels are curator-computed structural estimates (prey-averaged, basals fixed at 1.0), range 1.0–4.58; 0 TL inversions (none). Paper closed access (OpenAlex); matrix obtained live from Mangal v2 API (15/26 counts verified).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-25"
+  },
+  "nodes": [
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Macroalgae. Aggregation statement: Kept 1:1 from Mangal original_name 'macroalgae'. Kelp and other intertidal/subtidal macroalgae pooled by the study as one producer compartment. Structural trophic level 1.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 50.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "nearshore-phytoplankton",
+      "displayName": "Nearshore phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Nearshore phytoplankton. Aggregation statement: Kept 1:1 from Mangal original_name 'nearshore phytoplankton'. Suspended microscopic primary producers of the nearshore water column, kept 1:1 as the source single phytoplankton functional group. Structural trophic level 1.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 92.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Aggregation statement: Kept 1:1 from Mangal original_name 'detritus'. Non-living particulate organic detritus pool measured by the source; kept 1:1 as one detritus functional group. Structural trophic level 1.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 8.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "limpets",
+      "displayName": "Limpets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Limpets. Aggregation statement: Kept 1:1 from Mangal original_name 'limpets'. Patellogastropod limpets pooled by the source into one herbivorous gastropod group. Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 64.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "mussels",
+      "displayName": "Mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mussels. Aggregation statement: Kept 1:1 from Mangal original_name 'mussels'. Bivalve mussels pooled by the source into one filter-feeding group; taxonomic name in source label is mussels (Mangal taxonomy class Bivalvia is broader — original_name used). Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 78.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "chitons",
+      "displayName": "Chitons",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Chitons. Aggregation statement: Kept 1:1 from Mangal original_name 'chitons'. Polyplacophoran chitons pooled by the source into one grazer group. Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 22.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Gastropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Gastropods. Aggregation statement: Kept 1:1 from Mangal original_name 'gastropods'. Gastropod snails other than the separately listed limpets, pooled by the source as one herbivore/detritivore group. Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 50.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "sea-urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sea urchins. Aggregation statement: Kept 1:1 from Mangal original_name 'sea urchins'. Echinoid sea urchins (Echinoidea) pooled by the source into one grazing echinoderm group. Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 92.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "epibenthic-crustacea",
+      "displayName": "Epibenthic crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Epibenthic crustaceans. Aggregation statement: Kept 1:1 from Mangal original_name 'epibenthic crustacea'. Surface-dwelling benthic crustaceans (source label epibenthic crustacea) pooled by the source into one detritus-feeding group. Structural trophic level 2.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 36.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "decapods",
+      "displayName": "Decapod crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Decapod crustaceans. Aggregation statement: Kept 1:1 from Mangal original_name 'decapods'. Crabs, shrimps and other decapods pooled by the source into one decapod group (mussel predation and detritus feeding recorded). Structural trophic level 2.50 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 8.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "nearshore-fishes",
+      "displayName": "Nearshore fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nearshore fishes. Aggregation statement: Kept 1:1 from Mangal original_name 'nearshore fishes'. Nearshore fish community pooled by the source into one fish group because species-level fish diets were not separated in this compartment. Structural trophic level 3.10 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "harbor-seals",
+      "displayName": "Harbor seal",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Harbor seal. Source granularity: Kept 1:1 from Mangal original_name 'harbor seals'. Single species Phoca vitulina compartment (source label harbor seals, plural), kept 1:1 with no split. Structural trophic level 4.10 computed by equal-weight prey averaging on the 26 qualitative links (not a measured diet value).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harbor_seal"
+      },
+      "alsoKnownAs": [
+        "Harbour seal"
+      ],
+      "layout": {
+        "x": 8.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "sea-otters",
+      "displayName": "Sea otter",
+      "kind": "species",
+      "trophicLevel": 3.53,
+      "functionalRole": "top-consumer",
+      "description": "Sea otter. Source granularity: Kept 1:1 from Mangal original_name 'sea otters'. Single species Enhydra lutris compartment (source label sea otters, plural), kept 1:1 with no split — the keystone predator of the study. Structural trophic level 3.53 computed by equal-weight prey averaging on the 26 qualitative links (not a measured diet value).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_otter"
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "asteroids",
+      "displayName": "Sea stars (asteroids)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea stars (asteroids). Aggregation statement: Kept 1:1 from Mangal original_name 'asteroids'. Asteroid sea stars pooled by the source into one predatory echinoderm group (shellfish predators). Structural trophic level 3.00 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "prehistoric-aleut-hunters",
+      "displayName": "Prehistoric Aleut hunters",
+      "kind": "functional-group",
+      "trophicLevel": 4.58,
+      "functionalRole": "top-consumer",
+      "description": "Prehistoric Aleut hunters. Aggregation statement: Kept 1:1 from Mangal original_name 'prehistoric Aleut man'. Human (Homo sapiens, Unangax/Aleut Indigenous people) compartment labelled \"prehistoric Aleut man\" verbatim in the source, representing Indigenous hunter-gatherers preying on sea otters, harbor seals and nearshore fishes before historic fur-trade depletion. Pooled as one human cultural/harvesting functional group; kind functional-group used rather than species to reflect the cultural-harvesting compartment. Structural trophic level 4.58 computed by equal-weight prey averaging on the 26 qualitative links (basal producers and detritus fixed at TL 1.0; not a measured diet value).",
+      "alsoKnownAs": [
+        "prehistoric Aleut man"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 93
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "chitons",
+      "predator": "asteroids",
+      "qualitative": true
+    },
+    {
+      "prey": "gastropods",
+      "predator": "asteroids",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "asteroids",
+      "qualitative": true
+    },
+    {
+      "prey": "mussels",
+      "predator": "asteroids",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "chitons",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "mussels",
+      "predator": "decapods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "epibenthic-crustacea",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "nearshore-fishes",
+      "predator": "harbor-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "limpets",
+      "qualitative": true
+    },
+    {
+      "prey": "nearshore-phytoplankton",
+      "predator": "mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "chitons",
+      "predator": "nearshore-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "nearshore-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "epibenthic-crustacea",
+      "predator": "nearshore-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "gastropods",
+      "predator": "nearshore-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "nearshore-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "harbor-seals",
+      "predator": "prehistoric-aleut-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "nearshore-fishes",
+      "predator": "prehistoric-aleut-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-otters",
+      "predator": "prehistoric-aleut-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "decapods",
+      "predator": "sea-otters",
+      "qualitative": true
+    },
+    {
+      "prey": "nearshore-fishes",
+      "predator": "sea-otters",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "sea-otters",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-urchins",
+      "qualitative": true
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "sea-urchins",
+      "qualitative": true
+    },
+    {
+      "prey": "nearshore-phytoplankton",
+      "predator": "sea-urchins",
+      "qualitative": true
+    }
+  ]
+}

@@ -485,6 +485,26 @@ const webSources = [
     href: 'https://doi.org/10.1590/S1679-62252006000200011',
     note: 'Angelini, Agostinho & Gomes 2006, Neotropical Ichthyology 4(2):253–260 (open SciELO / UFRN PDF; title typo "a tool do evaluate" as printed); shipped for candidate upper-parana-floodplain per Stage-2 verification because the open matrix is the Itaipu Reservoir model, not the 2005 floodplain model. Table 2 diet matrix and TLs (p. 256), 32 compartments pooled to 23 nodes with 102 weighted edges (0% qualitative); 4 cannibalism self-loops omitted, one non-numeric "." cell omitted and disclosed; Table 1 vs Table 2 group-order discrepancies reconciled by name and verified by mass balance; metrics.biomass from Table 1 ITAIPU-2 (1988–92).',
   },
+  {
+    name: 'Ivishak Spring Stream',
+    href: 'https://doi.org/10.1111/j.1365-2427.2006.01567.x',
+    note: 'Parker & Huryn 2006, Freshwater Biology 51(7):1249–1263; Ivishak Spring Stream matrix via Mangal network 1526 (2002-07-25 occasion), 45 nodes / 193 links pooled to 18 nodes / 48 qualitative links.',
+  },
+  {
+    name: 'Western Aleutians Sea Otter–Urchin Web',
+    href: 'https://doi.org/10.1126/science.200.4340.403',
+    note: 'Simenstad, Estes & Kenyon 1978, Science 200(4340):403–411; via Mangal network 1281, kept 1:1 at 15 nodes and all 26 qualitative links (includes the source’s prehistoric Aleut harvest compartment).',
+  },
+  {
+    name: 'Aleutian Islands (1963)',
+    href: 'https://doi.org/10.1139/f06-136',
+    note: 'Guénette et al. 2006, Canadian Journal of Fisheries and Aquatic Sciences 63(11):2495–2517; 1963 Steller sea lion Ecopath diet matrix via EcoBase #252 (pinned GitHub SOAP cache, sha256-verified), 40 groups pooled to 25 weighted nodes (179 edges).',
+  },
+  {
+    name: 'Torch Bay Rocky Intertidal',
+    href: 'https://doi.org/10.2307/4220',
+    note: 'Paine 1980, Journal of Animal Ecology 49(3):666–685; via Mangal network 1486 (Torch Bay, SE Alaska), 26 nodes / 45 links reduced to 25 nodes / 43 qualitative links by merging the two diet-identical Thais groups.',
+  },
 ]
 
 function ArrowUpRightIcon() {

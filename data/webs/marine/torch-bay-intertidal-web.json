@@ -1,0 +1,542 @@
+{
+  "meta": {
+    "id": "torch-bay-intertidal-web",
+    "name": "Torch Bay Rocky Intertidal",
+    "location": "Torch Bay (Chatham Strait), Southeast Alaska, USA",
+    "biome": "marine",
+    "lat": 58.3211,
+    "lng": -136.795,
+    "provenance": "empirical",
+    "tagline": "Paine’s Torch Bay intertidal web: sea stars and Thais whelks over mussels, barnacles and algal grazers",
+    "citations": [
+      "Paine, R.T. (1980). Food Webs: Linkage, Interaction Strength and Community Infrastructure. Journal of Animal Ecology 49(3): 666–685. https://doi.org/10.2307/4220 — primary study; 26-node / 45-link Torch Bay web via Mangal dataset 111, network 1486 (https://mangal.io/api/v2/network/1486).",
+      "Mangal ecological network database (Poisot, Stouffer & Gravel 2015, Methods in Ecology and Evolution 6(5): 502–508), API v2 network 1486 / nodes / interactions endpoints (retrieved 2026-12-25)."
+    ],
+    "sourceUrl": "https://doi.org/10.2307/4220",
+    "licenseNote": "Empirical web from Mangal network 1486 (name paine_19630601_1486, dataset 111 'paine', reference 110), machine-readable mirror of Paine, R.T. (1980) 'Food Webs: Linkage, Interaction Strength and Community Infrastructure', Journal of Animal Ecology 49(3): 666–685 (DOI 10.2307/4220; Crossref/Mangal print first page 666, some printings/citations list first page 667 — discrepancy noted in source records, page range per Stage-2 verified correction). Scoped to Torch Bay, SE Alaska (network description verbatim 'The structure of a rocky intertidal food web in Torch Bay, Alaska'); dataset 111 also holds the sibling Cape Flattery web (Mangal 1487, separate candidate). Mangal network date field 1963-06-01 and geom Point [-136.795, 58.3211111]; pin lat 58.3211, lng -136.795. 26 source nodes / 45 unique raw interactions -> 25 curated nodes via ONE whole-group merge: Thais sp. + Thais canaliculata -> thais-whelks (chosen because both taxa have identical recorded diets, Mytilus edulis and barnacles; Thais lima has a different diet and is kept 1:1). All other 24 nodes kept 1:1 with zero species splits. Link checksum: 45 raw links = 0 diagonal self-loops + 0 within-pool raw links omitted + 45 cross-pool raw instances collapsing to 43 unique (prey, predator) pairs; because the two merged Thais taxa share both prey (Mytilus edulis and barnacles), 2 duplicate cross-pool links collapse to 1 pair each and no Thais-on-Thais link occurs inside the merged pair (Thais lima is outside the pool). All 45 raw links are method 'field observation/experiments', attribute presence/absence value=1 (27 predation, 6 herbivory, 6 detritivore, 6 unspecified — the 6 unspecified links are suspension feeders on the plankton compartment, per sibling Cape Flattery verification); no diet weights exist, so 100% of edges are qualitative: true. Direction: Mangal node_from = consumer, node_to = resource/prey (verified: Pisaster -> Mytilus edulis and Littorina -> benthic algae). Mangal automatic taxonomy is unreliable on several labels (benthic algae -> Archanara algae, tunicates -> Corbula tunicata, Searlesia -> Lirabuccinum fuscolabiatum, Thais canaliculata -> Stramonita canaliculata); all labels use original_name verbatim. Biome marine chosen for open rocky shore intertidal (consistent with rocky intertidal webs on coast). Source coverage caveat: all_interactions is false in Mangal — 13 of 25 pools have 0 recorded predators in this dataset (basal food pools and top carnivores; absence of recorded predation is not proof none occurs). Trophic levels are curator-computed structural estimates (prey-averaged on unique pooled links, basals fixed 1.0), range 1.0–3.25; 0 trophic-level inversions: none. Paper closed access (OpenAlex / publisher closed); matrix pulled live from Mangal v2 API.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-25"
+  },
+  "nodes": [
+    {
+      "id": "benthic-algae",
+      "displayName": "Benthic algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic algae. Aggregation statement: Source compartment benthic algae (intertidal macroalgae and microalgal film pooled by the study) kept 1:1; Mangal automatic taxonomy mislabels it Archanara algae — original_name used. Structural trophic level 1.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 8.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "plankton",
+      "displayName": "Plankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plankton. Aggregation statement: Source compartment plankton kept 1:1 as the pooled suspended plankton food base for filter feeders. The source links suspension feeders to it with interaction type unspecified and records no diet of its own; treated as basal suspended food at TL 1.0 (phytoplankton vs zooplankton composition not resolved in the source label). Structural trophic level 1.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 92.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Aggregation statement: Non-living particulate detritus pool kept 1:1 from source compartment detritus; fixed at TL 1.0. Structural trophic level 1.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 50.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "halichondria",
+      "displayName": "Halichondria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Halichondria. Aggregation statement: Single sponge genus compartment (Halichondria) kept 1:1 as a functional group of species not resolved by the study. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 46.2,
+        "y": 28
+      }
+    },
+    {
+      "id": "littorina",
+      "displayName": "Littorina",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Littorina. Aggregation statement: Single gastropod genus compartment (Littorina periwinkles) kept 1:1 as a functional group; species not resolved. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 61.5,
+        "y": 28
+      }
+    },
+    {
+      "id": "barnacles",
+      "displayName": "Barnacles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Barnacles. Aggregation statement: Barnacle functional group (Cirripedia) pooled by the source itself; kept 1:1 with no further split. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 30.9,
+        "y": 28
+      }
+    },
+    {
+      "id": "mytilus-edulis",
+      "displayName": "Mytilus edulis",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mytilus edulis. Source granularity: Source label Mytilus edulis kept verbatim and 1:1 (blue mussel compartment; species name follows the 1980 source label without taxonomic revision). Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 69.1,
+        "y": 28
+      }
+    },
+    {
+      "id": "limpets",
+      "displayName": "Limpets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Limpets. Aggregation statement: Limpet functional group pooled by the source (Mangal taxonomy maps to Gastropoda broadly); original_name used, kept 1:1. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 53.8,
+        "y": 28
+      }
+    },
+    {
+      "id": "thais-whelks",
+      "displayName": "Thais whelks (T. sp. & T. canaliculata)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Thais whelks (T. sp. & T. canaliculata). Aggregation statement: Aggregation statement: pools the two source congeners Thais sp. and Thais canaliculata because both have the exact same recorded diet in this web (Mytilus edulis and barnacles), merging two identical-diet whelk groups into one pool to reach the 25-node ceiling. Leaves Thais lima (different diet) unmerged. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "anemones",
+      "displayName": "Anemones",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Anemones. Aggregation statement: Sea anemone functional group (Actiniaria) pooled by the source; kept 1:1. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 23.3,
+        "y": 28
+      }
+    },
+    {
+      "id": "tunicates",
+      "displayName": "Tunicates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tunicates. Aggregation statement: Tunicate (ascidian) functional group pooled by the source; kept 1:1 (Mangal taxonomy label Corbula tunicata rejected in favour of original_name tunicates). Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 84.4,
+        "y": 28
+      }
+    },
+    {
+      "id": "bryozoa",
+      "displayName": "Bryozoans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bryozoans. Aggregation statement: Bryozoan (moss animal) functional group (Ectoprocta) pooled by the source; kept 1:1. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 38.5,
+        "y": 28
+      }
+    },
+    {
+      "id": "tonicella",
+      "displayName": "Tonicella",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tonicella. Aggregation statement: Single chiton genus compartment (Tonicella) kept 1:1 as a functional group. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 76.7,
+        "y": 28
+      }
+    },
+    {
+      "id": "acmaea-mitra",
+      "displayName": "Acmaea mitra",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Acmaea mitra. Source granularity: Source label Acmaea mitra (whitecap limpet) — single binomial species compartment kept 1:1. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 15.6,
+        "y": 28
+      }
+    },
+    {
+      "id": "urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sea urchins. Aggregation statement: Sea urchin functional group (Echinoidea) pooled by the source; kept 1:1. Structural trophic level 2.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 92.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "katharina",
+      "displayName": "Katharina",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Katharina. Aggregation statement: Single chiton genus compartment (Katharina, the black leather chiton) kept 1:1 as a functional group; source records both algal grazing and Halichondria predation. Structural trophic level 2.50 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 8.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "searlesia",
+      "displayName": "Searlesia",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Searlesia. Aggregation statement: Single whelk genus compartment (source original_name Searlesia; Mangal taxonomy label Lirabuccinum fuscolabiatum not substituted) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 82.7,
+        "y": 50
+      }
+    },
+    {
+      "id": "pycnopodia",
+      "displayName": "Pycnopodia",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "top-consumer",
+      "description": "Pycnopodia. Aggregation statement: Sunflower sea star genus compartment (Pycnopodia) kept 1:1 as a functional group. Structural trophic level 3.25 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "henricia",
+      "displayName": "Henricia",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Henricia. Aggregation statement: Blood star genus compartment (Henricia) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 54.7,
+        "y": 50
+      }
+    },
+    {
+      "id": "archidoris",
+      "displayName": "Archidoris",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Archidoris. Aggregation statement: Sea lemon dorid genus compartment (Archidoris) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 26.7,
+        "y": 50
+      }
+    },
+    {
+      "id": "dermasterias",
+      "displayName": "Dermasterias",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Dermasterias. Aggregation statement: Leather star genus compartment (Dermasterias) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 36.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "pisaster",
+      "displayName": "Pisaster",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Pisaster. Aggregation statement: Ochre sea star genus compartment (Pisaster) kept 1:1 as a functional group — the classic keystone starfish of Paine 1980, recorded here preying on Mytilus edulis and barnacles. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Pisaster"
+      },
+      "layout": {
+        "x": 73.3,
+        "y": 50
+      }
+    },
+    {
+      "id": "thais-lima",
+      "displayName": "Thais lima",
+      "kind": "species",
+      "trophicLevel": 3.25,
+      "functionalRole": "top-consumer",
+      "description": "Thais lima. Source granularity: Source binomial label Thais lima kept verbatim and 1:1 (distinct diet from Thais sp. and T. canaliculata, including whelk-eating links, so not merged into thais-whelks). Structural trophic level 3.25 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 17.3,
+        "y": 50
+      }
+    },
+    {
+      "id": "emplectonema",
+      "displayName": "Emplectonema",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Emplectonema. Aggregation statement: Nemertean worm genus compartment (Emplectonema) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 45.3,
+        "y": 50
+      }
+    },
+    {
+      "id": "leptasterias",
+      "displayName": "Leptasterias",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Leptasterias. Aggregation statement: Six-rayed star genus compartment (Leptasterias) kept 1:1 as a functional group. Structural trophic level 3.00 computed by equal-weight prey averaging on the pooled qualitative links (basal algae, plankton and detritus fixed at TL 1.0; curator estimate, not a measured diet share).",
+      "layout": {
+        "x": 64.0,
+        "y": 50
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-algae",
+      "predator": "acmaea-mitra",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "halichondria",
+      "predator": "archidoris",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "barnacles",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "barnacles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bryozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "bryozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "anemones",
+      "predator": "dermasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "bryozoa",
+      "predator": "dermasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "tunicates",
+      "predator": "dermasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "emplectonema",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "halichondria",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "halichondria",
+      "qualitative": true
+    },
+    {
+      "prey": "halichondria",
+      "predator": "henricia",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "katharina",
+      "qualitative": true
+    },
+    {
+      "prey": "halichondria",
+      "predator": "katharina",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "leptasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "bryozoa",
+      "predator": "leptasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "leptasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "mytilus-edulis",
+      "predator": "leptasterias",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "limpets",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "littorina",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mytilus-edulis",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "mytilus-edulis",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "pisaster",
+      "qualitative": true
+    },
+    {
+      "prey": "mytilus-edulis",
+      "predator": "pisaster",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "pycnopodia",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "pycnopodia",
+      "qualitative": true
+    },
+    {
+      "prey": "mytilus-edulis",
+      "predator": "pycnopodia",
+      "qualitative": true
+    },
+    {
+      "prey": "thais-whelks",
+      "predator": "pycnopodia",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "searlesia",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina",
+      "predator": "searlesia",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "thais-lima",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "thais-lima",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina",
+      "predator": "thais-lima",
+      "qualitative": true
+    },
+    {
+      "prey": "thais-whelks",
+      "predator": "thais-lima",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "thais-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "mytilus-edulis",
+      "predator": "thais-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "tonicella",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "tunicates",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "tunicates",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "urchins",
+      "qualitative": true
+    }
+  ]
+}

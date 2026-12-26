@@ -1,0 +1,1303 @@
+{
+  "meta": {
+    "id": "aleutian-islands-1963",
+    "name": "Aleutian Islands (1963)",
+    "location": "Western & central Aleutian Islands shelf, Alaska, USA (170–190°E, 50–54°N model domain)",
+    "biome": "marine",
+    "lat": 52.0,
+    "lng": 179.5,
+    "provenance": "empirical",
+    "tagline": "1963 pre-decline baseline: transient orcas take 80% sea lions and 3% sea otters in a weighted Steller sea lion food web",
+    "citations": [
+      "Guénette, S., Heymans, S.J.J., Christensen, V. & Trites, A.W. (2006). Ecosystem models show combined effects of fishing, predation, competition, and ocean productivity on Steller sea lions (Eumetopias jubatus) in Alaska. Canadian Journal of Fisheries and Aquatic Sciences 63(11): 2495–2517. https://doi.org/10.1139/f06-136 — model #252 (1963 baseline).",
+      "EcoBase model #252 (official Ecopath model repository, dissemination_allow=true; live host unreachable at curation). Matrix, metadata and balanced TLs obtained from public cache of official EcoBase SOAP responses, GitHub idocarmel1/GlobalPPREstimation at pinned commit 7b2989fa2afce05130a198f67901d94c48cf7eec: common_reference_data/ecobase/models/252_252_Aleutian_Islands_(1963).json (sha256 8c31e333a90e60bdf05c07b0a19dd2f320041d5d5f20fd0237ca241b6f13a465) and source_data/{model_diet_datas,model_datas,model_metadatas}.json."
+    ],
+    "sourceUrl": "https://doi.org/10.1139/f06-136",
+    "licenseNote": "Empirical Ecopath model web: Guénette, S., Heymans, S.J.J., Christensen, V. & Trites, A.W. (2006), Canadian Journal of Fisheries and Aquatic Sciences 63(11): 2495–2517, model year 1963, Aleutian Islands (EcoBase model #252, name Aleutian Islands, reference verbatim in model_metadatas: 'Guénette S.,Heymans S.J.J.,Christensen V.,Trites A.W.(2006). Ecosystem models show combined effects of fishing, predation, competition, and ocean productivity on Steller sea lions (Eumetopias jubatus) in Alaska Canadian Journal of Fisheries and Aquatic Sciences. pp 2495-2517'). Matrix source & access provenance (Stage-3 verified): official EcoBase SOAP XML host sirs.agrocampus-ouest.fr timed out on TCP connect from this curation environment (and ecobase.org domain has lapsed per prior Stage-2 checks), so the diet matrix and balanced parameters were obtained from the documented public GitHub cache of official EcoBase SOAP responses, repository idocarmel1/GlobalPPREstimation pinned to commit 7b2989fa2afce05130a198f67901d94c48cf7eec (NOT main): per-model file common_reference_data/ecobase/models/252_252_Aleutian_Islands_(1963).json (112,358 bytes, sha256 8c31e333a90e60bdf05c07b0a19dd2f320041d5d5f20fd0237ca241b6f13a465), verified byte-structure identical (==) to entry '252' of source_data/model_diet_datas.json (29,147,099 bytes, sha256 0291588b98c858fcab00a3e2e8acfb3f015ce0685514e40fc6238831fc849b3b). Balanced TLs and cross-checks from source_data/model_datas.json (2,517,977 bytes, sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d) and metadata from source_data/model_metadatas.json (614,131 bytes, sha256 d4565656be940d04acbf539c0fb92a90916bb6e99d0735eea5c114980347a06d); all three combined-file sha256s match previously published Stage-2 verification records. Metadata values: num_group=40, model_year=1963, country United States of America, ecosystem_type continental shelf, whole_food_web=true, dissemination_allow=true, currency_units WetWeight, area field '56936' (56,936 km² — note Stage-2 file mentioned 5,693,661 km² from another field/unit; mirror model_metadatas area string is verbatim '56936', flagging this metadata discrepancy), geographic_extent BOX(170 50,190 54) (lon 170–190°E, lat 50–54°N); representative pin chosen offshore inside the model box in the western/central Aleutian passage region at lat 52.0, lng 179.5 (near international date line, -180° longitude wraps to +180°E). Official balanced trophic-level cross-check on the raw matrix (linear TL_j = 1 + sum_i proportion_ij * TL_i solved by Gauss-Seidel to <1e-12 residual over all 40 groups, Detritus and Macrophytes and Phytoplankton fixed at TL 1, self-loops and detritus rows included verbatim; converges in 15 iterations) reproduces model_datas official TLs with max abs error 0.00371 across all 38 non-Import consumers (residual <=0.0037 is pure 3-dp cell rounding: printed column sums 0.999–1.001). SSL embryo and SSL pups have diet_imp=1.0 and 0 diet cells so their model TL is 1.0 (milk/Import baseline artifact, not fish-eating TL). Raw link accounting: 352 positive consumer diet cells = 12 original diagonal self-loops + 340 original off-diagonal positive cells (Stage 1's '352 links' = all positive diet cells including self-loops, exactly reproduced). After 40 -> 25 whole-group pooling, 22 positive raw diet cells fall on omitted within-pool/self-loop destinations (all 12 original self-loops + within-pool links inside merged groups) and 330 raw cross-pool cells collapse to 179 unique (prey, predator) weighted edges. Edge weight convention (house Ecopath rules): for unmerged consumer groups eating unmerged prey, weight is the exact source XML proportion (rounded to 6 d.p.); for a merged consumer pool, its diet vector is the Q=B×Q/B-weighted average of member raw diet proportions (consumption-weighted by Q = B × Q/B); for unmerged consumers eating merged prey pools, weight is the sum of their exact source proportions on the pool members. All weights rounded to 6 d.p., never renormalized after omitting self-loops/within-pool links and external Import; emitted weight sums and omitted within-pool/Import shares are stated per consumer in node descriptions. External Import (diet_imp) is omitted as an edge/node per house convention: non-zero ONLY on SSL embryo (diet_imp=1.0) and SSL pups (diet_imp=1.0, maternal milk/external input; together they give Q-weighted Import 0.034862 on the merged SSL pool). All other 38 groups have diet_imp=0. Diagonal self-loops and within-pool links omitted per house convention. No detritus-fate vector trap: Detritus (group_seq 40, pp=2) has 0 positive diet entries, and all consumers eating detritus (prey_seq 40, e.g. benthic inverts 97.3%) are genuine detritivory links retained. Grouping & salmon rule: 40 source groups mapped by group_seq (never list order — JSON list order is scrambled) to 25 pools via whole-group merges only, ZERO group splits, ZERO invented species names (taxon_descr is null for all 40 groups in the deposit, so abbreviations like POP [Pacific ocean perch], Dem S M, Deep L are kept as verbatim source labels with cautious glosses). Merges (15 net reductions): SSL 4 stages (4,5,6,7)->1; pollock juv+ad (19,20)->1; zooplankton large+small (36,37)->1; sharks (11,12)->1; pelagic fishes (14,15,17,18)->1; rockfish POP+Rockfish (21,22)->1; flatfishes Halibut+Arrowtooth+Flatfish (25,26,27)->1; demersal fish guilds (28,29,30)->1; Shrimps+Epiben carnivores (32,34)->1. Species-like labels: sea otter (Sea otters, group 9), Pacific cod (24), Atka mackerel (16), Sablefish (23), Salmon (13) kept 1:1; kind set to functional-group where model labels pool stocks/species or lack taxon_descr (Sea otters kept functional-group matching Ecopath group granularity). Pedigree & curator-comment caveat (mandatory disclosure per verified spec): in-model metadata description field reads verbatim 'orca 80% based on Sylvie 16%; 21/02/2005 16:26:14; 21-Feb-2005 22:50:06; 22-Feb-2005 10:31:11; 03-Mar-2005 17:07:57; 03-Mar-2005 17:45:14'. Transient orca diet in the matrix is 0.40 juvenile SSL + 0.30 adult SSL + 0.10 SSL pups = 0.80 Steller sea lion share (plus 0.15 Small mammals, 0.03 Sea otters, 0.01 Baleen whales, 0.01 Birds), reflecting the authors' 80% sea-lion diet assumption noted against Sylvie's 16% estimate. Treat transient-orca feeding weights as a model scenario assumption with uncertain empirical pedigree, not measured stomach-content certainty. SSL embryo/pups model TL = 1.0 is an artifact of 100% milk Import in Ecopath; merged into the 4-stage SSL life-stage pool whose Q-weighted TL is 4.365. Paper itself is closed access (OpenAlex); citation and journal volume/pages Crossref-exact (63(11):2495–2517, DOI 10.1139/f06-136). Trophic-level inversions (predator TL < prey TL; listed as prey -> predator): 19 — pacific-cod (3.984) -> baleen-whales (3.835); birds (4.361) -> sharks-and-skates (4.039); small-mammals (4.455) -> sharks-and-skates (4.039); steller-sea-lion (4.365) -> sharks-and-skates (4.039); toothed-whales (4.378) -> sharks-and-skates (4.039); cephalopods (3.533) -> salmon (3.018); cephalopods (3.533) -> pelagic-fishes (3.331); demersal-fishes (3.499) -> pelagic-fishes (3.331); myctophids (3.35) -> pelagic-fishes (3.331); pollock (3.582) -> pelagic-fishes (3.331); cephalopods (3.533) -> atka-mackerel (3.501); pollock (3.582) -> atka-mackerel (3.501); cephalopods (3.533) -> rockfishes (3.365); demersal-fishes (3.499) -> rockfishes (3.365); pollock (3.582) -> rockfishes (3.365); pacific-cod (3.984) -> flatfishes (3.77); atka-mackerel (3.501) -> demersal-fishes (3.499); cephalopods (3.533) -> demersal-fishes (3.499); pollock (3.582) -> demersal-fishes (3.499) (arise from matrix omnivory such as baleen/toothed whales eating zooplankton plus fish, orca eating birds/small mammals, and detritus eating by omnivores; kept verbatim as model properties). Provenance badge empirical: single published Ecopath model's diet matrix and balanced parameters; underlying diets were compiled by the model authors from stomach-content and literature data (standard for Ecopath single-model empirical webs).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-25"
+  },
+  "nodes": [
+    {
+      "id": "transient-orca",
+      "displayName": "Transient orca",
+      "kind": "functional-group",
+      "trophicLevel": 5.097,
+      "functionalRole": "top-consumer",
+      "description": "Transient orca. Aggregation statement: Kept 1:1 as one source functional group (group_seq 1, label \"Transient orca\", the mammal-eating killer whale ecotype; taxon_descr not populated in deposit). Trophic level 5.097 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.0006 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.0006
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Orcinus_orca"
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 93
+      }
+    },
+    {
+      "id": "steller-sea-lion",
+      "displayName": "Steller sea lions (all stages)",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.365,
+      "functionalRole": "top-consumer",
+      "description": "Steller sea lions (all stages). Aggregation statement: Pools all four source life-stage groups of Steller sea lion — SSL embryo (4), SSL pups (5), SSL juveniles (6) and SSL Adults (7) — into one life-stage-group so sea lion stages are never split further and their mixed milk/import diets are represented together. Merging all four also avoids SSL embryo being an isolated node (embryo has 0 in-web diet links and 0 predators, diet_imp = 1.0). Trophic level 4.365 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (SSL embryo 1.000, SSL pups 1.000, SSL juveniles 4.486, SSL Adults 4.486). metrics.biomass = 0.180098 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.965138 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.034862; raw weights never renormalized). Note: SSL pups and embryos have diet_imp = 1.0 (100% external Import milk diet, 0 in-web prey cells, which also explains their model TL of 1.0); pooling them with feeding juveniles/adults dilutes in-web prey weights by the pups/embryo share of consumption Q (Import share ≈0.0349).",
+      "metrics": {
+        "biomass": 0.180098
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Steller_sea_lion"
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 93
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales (non-orca)",
+      "kind": "functional-group",
+      "trophicLevel": 4.378,
+      "functionalRole": "top-consumer",
+      "description": "Toothed whales (non-orca). Aggregation statement: Kept 1:1 from source group_seq 2 \"Toothed whales\" (non-orca odontocetes in the model); label retained from model since taxon_descr is not populated. Trophic level 4.378 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.013 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.999000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.013
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 93
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.835,
+      "functionalRole": "top-consumer",
+      "description": "Baleen whales. Aggregation statement: Kept 1:1 from source group_seq 3 \"Baleen whales\" functional group; species composition not itemised in model taxon_descr. Trophic level 3.835 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.145 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.145
+      },
+      "layout": {
+        "x": 26.7,
+        "y": 72
+      }
+    },
+    {
+      "id": "small-mammals",
+      "displayName": "Small mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.455,
+      "functionalRole": "top-consumer",
+      "description": "Small mammals. Aggregation statement: Kept 1:1 from source group_seq 8 \"Small mammals\" functional group (taxon_descr not populated in EcoBase deposit; label kept verbatim rather than guessing species). Trophic level 4.455 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.022 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.022
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 93
+      }
+    },
+    {
+      "id": "sea-otters",
+      "displayName": "Sea otters",
+      "kind": "functional-group",
+      "trophicLevel": 3.551,
+      "functionalRole": "top-consumer",
+      "description": "Sea otters. Aggregation statement: Kept 1:1 from source group_seq 9 \"Sea otters\" functional group (single otter species Enhydra lutris biologically, labelled plural in source; kind functional-group matches Ecopath group granularity). Trophic level 3.551 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.004 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.004
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sea_otter"
+      },
+      "layout": {
+        "x": 54.7,
+        "y": 72
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 4.361,
+      "functionalRole": "top-consumer",
+      "description": "Birds. Aggregation statement: Kept 1:1 from source group_seq 10 \"Birds\" functional group (seabirds pooled by model). Trophic level 4.361 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.001773 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.999000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 0.001773
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 93
+      }
+    },
+    {
+      "id": "sharks-and-skates",
+      "displayName": "Sharks and skates (incl. mammal-eating shark)",
+      "kind": "functional-group",
+      "trophicLevel": 4.039,
+      "functionalRole": "top-consumer",
+      "description": "Sharks and skates (incl. mammal-eating shark). Aggregation statement: Pools source group_seq 11 \"Shark mammal eater\" and group_seq 12 \"Shark and skates\" into one chondrichthyan functional group; whole-group merge combining the two shark/skate compartments of the model. Trophic level 4.039 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Shark mammal eater 4.750, Shark and skates 4.028). metrics.biomass = 2.65 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.993555 (omitted within-pool/self-loop share 0.006448, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 2.65
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "salmon",
+      "displayName": "Salmon",
+      "kind": "functional-group",
+      "trophicLevel": 3.018,
+      "functionalRole": "intermediate-consumer",
+      "description": "Salmon. Aggregation statement: Kept 1:1 from source group_seq 13 \"Salmon\" functional group (Pacific salmon species pooled by model; species not itemised). Trophic level 3.018 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 1.1625 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 1.1625
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "pelagic-fishes",
+      "displayName": "Pelagic fishes (large & small pelagics, herring, sand lance)",
+      "kind": "functional-group",
+      "trophicLevel": 3.331,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pelagic fishes (large & small pelagics, herring, sand lance). Aggregation statement: Pools four pelagic-fish functional groups from the source: group_seq 14 \"Large pelagics\", 15 \"Small pelagics\", 17 \"Sandlance\" and 18 \"Herring\" into one pelagic fish guild pool. Sandlance (17) and Small pelagics (15) have identical 90% large-zooplankton / 10% macrophytes diets; Herring (18) also eats large/small zooplankton. Trophic level 3.331 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Large pelagics 3.721, Small pelagics 3.308, Sandlance 3.308, Herring 3.442). metrics.biomass = 6.2767 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.999745 (omitted within-pool/self-loop share 0.000082, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 6.2767
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "atka-mackerel",
+      "displayName": "Atka mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.501,
+      "functionalRole": "intermediate-consumer",
+      "description": "Atka mackerel. Aggregation statement: Kept 1:1 from source group_seq 16 \"Atka mackerel\" functional group (Pleurogrammus monopterygius model compartment, single stock label kept verbatim). Trophic level 3.501 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 13.5 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.999675 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 13.5
+      },
+      "layout": {
+        "x": 82.7,
+        "y": 72
+      }
+    },
+    {
+      "id": "pollock",
+      "displayName": "Pollock (juvenile & adult)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.582,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pollock (juvenile & adult). Aggregation statement: Pools source group_seq 19 \"Juvenile pollock\" and group_seq 20 \"Adult pollock\" into one life-stage-group for walleye pollock (Gadus chalcogrammus); source modelled two stanzas of one species which we recombine without inventing stage-specific splits. Trophic level 3.582 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Juvenile pollock 3.329, Adult pollock 3.647). metrics.biomass = 6.752 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.996002 (omitted within-pool/self-loop share 0.003998, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 6.752
+      },
+      "layout": {
+        "x": 45.3,
+        "y": 72
+      }
+    },
+    {
+      "id": "rockfishes",
+      "displayName": "Rockfishes (POP & rockfish)",
+      "kind": "functional-group",
+      "trophicLevel": 3.365,
+      "functionalRole": "intermediate-consumer",
+      "description": "Rockfishes (POP & rockfish). Aggregation statement: Pools source group_seq 21 \"POP\" (Pacific ocean perch, itself a rockfish) and group_seq 22 \"Rockfish\" — two rockfish compartments separated in the model and recombined into one whole-group taxonomic pool. Trophic level 3.365 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (POP 3.213, Rockfish 3.458). metrics.biomass = 2.3405 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000240 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 2.3405
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "sablefish",
+      "displayName": "Sablefish",
+      "kind": "functional-group",
+      "trophicLevel": 3.549,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sablefish. Aggregation statement: Kept 1:1 from source group_seq 23 \"Sablefish\" functional group. Trophic level 3.549 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 1.799 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.999000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 1.799
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "pacific-cod",
+      "displayName": "Pacific cod",
+      "kind": "functional-group",
+      "trophicLevel": 3.984,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pacific cod. Aggregation statement: Kept 1:1 from source group_seq 24 \"Pacific cod\" functional group. Trophic level 3.984 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 2.4 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.998028 (omitted within-pool/self-loop share 0.001972, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 2.4
+      },
+      "layout": {
+        "x": 17.3,
+        "y": 72
+      }
+    },
+    {
+      "id": "flatfishes",
+      "displayName": "Flatfishes (halibut, arrowtooth & flatfish)",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfishes (halibut, arrowtooth & flatfish). Aggregation statement: Pools three flatfish functional groups from the model: group_seq 25 \"Halibut\", 26 \"Arrowtooth\" (arrowtooth flounder) and 27 \"Flatfish\" into one flatfish (Pleuronectiformes) guild pool; source separated Halibut and Arrowtooth from the remaining Flatfish group. Trophic level 3.770 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Halibut 4.264, Arrowtooth 4.185, Flatfish 3.634). metrics.biomass = 3.7249 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.998926 (omitted within-pool/self-loop share 0.000310, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 3.7249
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "demersal-fishes",
+      "displayName": "Demersal fishes (small/medium, large & deep guilds)",
+      "kind": "functional-group",
+      "trophicLevel": 3.499,
+      "functionalRole": "intermediate-consumer",
+      "description": "Demersal fishes (small/medium, large & deep guilds). Aggregation statement: Pools three demersal size/depth functional groups from the model: group_seq 28 \"Dem S M\" (small/medium demersals — verbatim source label kept in parentheses for clarity), 29 \"Large pred demersals\" (large predatory demersals) and 30 \"Deep L\" (deep large demersals) into one demersal fish guild pool. Trophic level 3.499 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Dem S M 3.379, Large pred demersals 3.726, Deep L 3.856). metrics.biomass = 8.8218 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.944465 (omitted within-pool/self-loop share 0.055535, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 8.8218
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 72
+      }
+    },
+    {
+      "id": "myctophids",
+      "displayName": "Myctophids (lanternfishes)",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Myctophids (lanternfishes). Aggregation statement: Kept 1:1 from source group_seq 31 \"Myctophids\" mesopelagic lanternfish functional group. Trophic level 3.350 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 7.6047 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.997000 (omitted within-pool/self-loop share 0.002000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 7.6047
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "crustacean-benthos",
+      "displayName": "Shrimps & epibenthic carnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.853,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps & epibenthic carnivores. Aggregation statement: Pools source group_seq 32 \"Shrimps\" and group_seq 34 \"Epiben carnivores\" (epibenthic carnivores) into one benthic crustacean/epibenthos feeding pool; both are mobile benthic crustacean compartments in the model. Trophic level 2.853 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Shrimps 2.694, Epiben carnivores 2.981). metrics.biomass = 11.3407 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.974584 (omitted within-pool/self-loop share 0.025416, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 11.3407
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "benthic-inverts",
+      "displayName": "Benthic invertebrates (detritus-feeding)",
+      "kind": "functional-group",
+      "trophicLevel": 2.008,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic invertebrates (detritus-feeding). Aggregation statement: Kept 1:1 from source group_seq 33 \"Benthic inverts\" functional group (diet 97.3% detritus, 1.9% macrophytes, 0.8% self — detritivore benthic invertebrate pool, principal sea otter food at 60% of sea otter diet). Trophic level 2.008 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 26.2084 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.992000 (omitted within-pool/self-loop share 0.008000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 26.2084
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.533,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cephalopods. Aggregation statement: Kept 1:1 from source group_seq 35 \"Cephalopods\" functional group (squids and octopuses pooled by model). Trophic level 3.533 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 2.0927 t/km² wet weight (source group standing biomass). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 2.0927
+      },
+      "layout": {
+        "x": 73.3,
+        "y": 72
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton (large & small)",
+      "kind": "functional-group",
+      "trophicLevel": 2.171,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton (large & small). Aggregation statement: Pools source group_seq 36 \"Large zooplankton\" and group_seq 37 \"Small zooplankton\" into one size-combined zooplankton pool (both size fractions eat phytoplankton, small zooplankton also detritus, and cannibalism links within/between size classes become omitted self-loops after pooling). Trophic level 2.171 is the Q=B×Q/B consumption-weighted mean of official balanced EcoBase TLs (Large zooplankton 2.453, Small zooplankton 2.111). metrics.biomass = 23.4816 t/km² wet weight (sum of member group biomasses). Diet weights are Q=B×Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 0.846260 (omitted within-pool/self-loop share 0.153740, external Import diet_imp share 0.000000; raw weights never renormalized).",
+      "metrics": {
+        "biomass": 23.4816
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 28
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton. Aggregation statement: Kept 1:1 from source group_seq 38 \"Phytoplankton\" primary producer functional group (pp = 1). Trophic level 1.000 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 17.186 t/km² wet weight (source group standing biomass). Basal non-consumer group in the model (no prey links emitted; official TL 1.0).",
+      "metrics": {
+        "biomass": 17.186
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "macrophytes",
+      "displayName": "Macrophytes (kelp & seaweeds)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Macrophytes (kelp & seaweeds). Aggregation statement: Kept 1:1 from source group_seq 39 \"Macrophytes\" primary producer functional group (pp = 1; kelp/seaweed producer base). Trophic level 1.000 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 12.9948 t/km² wet weight (source group standing biomass). Basal non-consumer group in the model (no prey links emitted; official TL 1.0).",
+      "metrics": {
+        "biomass": 12.9948
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Aggregation statement: Kept 1:1 from source group_seq 40 \"Detritus\" non-living pool (pp = 2, official TL 1.0; its diet_descr has 0 positive cells so no detritus-fate vector edges are emitted). Trophic level 1.000 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 1.0 t/km² wet weight (source group standing biomass). Basal non-consumer group in the model (no prey links emitted; official TL 1.0).",
+      "metrics": {
+        "biomass": 1.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-inverts",
+      "predator": "atka-mackerel",
+      "weight": 0.053412
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "atka-mackerel",
+      "weight": 0.103858
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "atka-mackerel",
+      "weight": 0.027695
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "atka-mackerel",
+      "weight": 0.001978
+    },
+    {
+      "prey": "detritus",
+      "predator": "atka-mackerel",
+      "weight": 0.000989
+    },
+    {
+      "prey": "myctophids",
+      "predator": "atka-mackerel",
+      "weight": 0.008902
+    },
+    {
+      "prey": "pollock",
+      "predator": "atka-mackerel",
+      "weight": 0.061
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "atka-mackerel",
+      "weight": 0.74184
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "baleen-whales",
+      "weight": 0.1337
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "baleen-whales",
+      "weight": 0.0118
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.0369
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "baleen-whales",
+      "weight": 0.0022
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.1823
+    },
+    {
+      "prey": "pollock",
+      "predator": "baleen-whales",
+      "weight": 0.0897
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "baleen-whales",
+      "weight": 0.0013
+    },
+    {
+      "prey": "salmon",
+      "predator": "baleen-whales",
+      "weight": 0.0019
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.5402
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-inverts",
+      "weight": 0.973
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "benthic-inverts",
+      "weight": 0.019
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "birds",
+      "weight": 0.022
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "birds",
+      "weight": 0.011
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "birds",
+      "weight": 0.363
+    },
+    {
+      "prey": "myctophids",
+      "predator": "birds",
+      "weight": 0.082
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "birds",
+      "weight": 0.035
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "birds",
+      "weight": 0.373
+    },
+    {
+      "prey": "pollock",
+      "predator": "birds",
+      "weight": 0.038
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "birds",
+      "weight": 0.002
+    },
+    {
+      "prey": "salmon",
+      "predator": "birds",
+      "weight": 0.031
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "birds",
+      "weight": 0.042
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "cephalopods",
+      "weight": 0.25
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "cephalopods",
+      "weight": 0.225
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "myctophids",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "cephalopods",
+      "weight": 0.125
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.3
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "crustacean-benthos",
+      "weight": 0.555808
+    },
+    {
+      "prey": "detritus",
+      "predator": "crustacean-benthos",
+      "weight": 0.234247
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "crustacean-benthos",
+      "weight": 0.016023
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crustacean-benthos",
+      "weight": 0.168507
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "demersal-fishes",
+      "weight": 0.032455
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "demersal-fishes",
+      "weight": 0.438721
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "demersal-fishes",
+      "weight": 0.02138
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "demersal-fishes",
+      "weight": 0.232994
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-fishes",
+      "weight": 0.006893
+    },
+    {
+      "prey": "myctophids",
+      "predator": "demersal-fishes",
+      "weight": 0.001882
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "demersal-fishes",
+      "weight": 0.024741
+    },
+    {
+      "prey": "pollock",
+      "predator": "demersal-fishes",
+      "weight": 0.00679
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-fishes",
+      "weight": 0.178609
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "flatfishes",
+      "weight": 0.04695
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "flatfishes",
+      "weight": 0.3212
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "flatfishes",
+      "weight": 0.088963
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "flatfishes",
+      "weight": 0.174366
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "flatfishes",
+      "weight": 0.035245
+    },
+    {
+      "prey": "detritus",
+      "predator": "flatfishes",
+      "weight": 0.004939
+    },
+    {
+      "prey": "myctophids",
+      "predator": "flatfishes",
+      "weight": 0.203022
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "flatfishes",
+      "weight": 0.000846
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "flatfishes",
+      "weight": 0.014974
+    },
+    {
+      "prey": "pollock",
+      "predator": "flatfishes",
+      "weight": 0.026767
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "flatfishes",
+      "weight": 0.004584
+    },
+    {
+      "prey": "sablefish",
+      "predator": "flatfishes",
+      "weight": 0.00299
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flatfishes",
+      "weight": 0.074078
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "myctophids",
+      "weight": 0.028
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "myctophids",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "myctophids",
+      "weight": 0.919
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "pacific-cod",
+      "weight": 0.150888
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "pacific-cod",
+      "weight": 0.076923
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pacific-cod",
+      "weight": 0.071006
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "pacific-cod",
+      "weight": 0.341223
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "pacific-cod",
+      "weight": 0.193294
+    },
+    {
+      "prey": "detritus",
+      "predator": "pacific-cod",
+      "weight": 0.051282
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "pacific-cod",
+      "weight": 0.002959
+    },
+    {
+      "prey": "myctophids",
+      "predator": "pacific-cod",
+      "weight": 0.039448
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "pacific-cod",
+      "weight": 0.02071
+    },
+    {
+      "prey": "pollock",
+      "predator": "pacific-cod",
+      "weight": 0.04142
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "pacific-cod",
+      "weight": 0.001972
+    },
+    {
+      "prey": "sablefish",
+      "predator": "pacific-cod",
+      "weight": 0.001972
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pacific-cod",
+      "weight": 0.004931
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "pelagic-fishes",
+      "weight": 5e-05
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pelagic-fishes",
+      "weight": 3.7e-05
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "pelagic-fishes",
+      "weight": 1.2e-05
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "pelagic-fishes",
+      "weight": 3e-06
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "pelagic-fishes",
+      "weight": 0.082593
+    },
+    {
+      "prey": "myctophids",
+      "predator": "pelagic-fishes",
+      "weight": 7e-06
+    },
+    {
+      "prey": "pollock",
+      "predator": "pelagic-fishes",
+      "weight": 8e-06
+    },
+    {
+      "prey": "salmon",
+      "predator": "pelagic-fishes",
+      "weight": 6e-06
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-fishes",
+      "weight": 0.917028
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "pollock",
+      "weight": 0.027985
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "pollock",
+      "weight": 0.087428
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pollock",
+      "weight": 0.021588
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "pollock",
+      "weight": 0.055602
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "pollock",
+      "weight": 0.007804
+    },
+    {
+      "prey": "detritus",
+      "predator": "pollock",
+      "weight": 0.007196
+    },
+    {
+      "prey": "myctophids",
+      "predator": "pollock",
+      "weight": 0.1993
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pollock",
+      "weight": 0.589098
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "rockfishes",
+      "weight": 0.155483
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "rockfishes",
+      "weight": 0.009341
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "rockfishes",
+      "weight": 0.268306
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "rockfishes",
+      "weight": 0.004861
+    },
+    {
+      "prey": "detritus",
+      "predator": "rockfishes",
+      "weight": 0.00124
+    },
+    {
+      "prey": "myctophids",
+      "predator": "rockfishes",
+      "weight": 0.010115
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "rockfishes",
+      "weight": 0.004341
+    },
+    {
+      "prey": "pollock",
+      "predator": "rockfishes",
+      "weight": 0.004341
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rockfishes",
+      "weight": 0.542211
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "sablefish",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sablefish",
+      "weight": 0.097
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sablefish",
+      "weight": 0.882
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "salmon",
+      "weight": 0.1
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "salmon",
+      "weight": 0.35
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "salmon",
+      "weight": 0.55
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "sea-otters",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "sea-otters",
+      "weight": 0.6
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "sea-otters",
+      "weight": 0.02
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "sea-otters",
+      "weight": 0.3
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "sea-otters",
+      "weight": 0.04
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "sharks-and-skates",
+      "weight": 0.040389
+    },
+    {
+      "prey": "baleen-whales",
+      "predator": "sharks-and-skates",
+      "weight": 0.000327
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "sharks-and-skates",
+      "weight": 0.136034
+    },
+    {
+      "prey": "birds",
+      "predator": "sharks-and-skates",
+      "weight": 5.9e-05
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks-and-skates",
+      "weight": 0.141197
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "sharks-and-skates",
+      "weight": 0.213857
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "sharks-and-skates",
+      "weight": 0.067472
+    },
+    {
+      "prey": "detritus",
+      "predator": "sharks-and-skates",
+      "weight": 0.023266
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "sharks-and-skates",
+      "weight": 0.078585
+    },
+    {
+      "prey": "myctophids",
+      "predator": "sharks-and-skates",
+      "weight": 0.02288
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "sharks-and-skates",
+      "weight": 0.010955
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "sharks-and-skates",
+      "weight": 0.038028
+    },
+    {
+      "prey": "pollock",
+      "predator": "sharks-and-skates",
+      "weight": 0.065388
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "sharks-and-skates",
+      "weight": 0.007193
+    },
+    {
+      "prey": "sablefish",
+      "predator": "sharks-and-skates",
+      "weight": 0.040493
+    },
+    {
+      "prey": "salmon",
+      "predator": "sharks-and-skates",
+      "weight": 0.043671
+    },
+    {
+      "prey": "small-mammals",
+      "predator": "sharks-and-skates",
+      "weight": 6e-05
+    },
+    {
+      "prey": "steller-sea-lion",
+      "predator": "sharks-and-skates",
+      "weight": 0.000549
+    },
+    {
+      "prey": "toothed-whales",
+      "predator": "sharks-and-skates",
+      "weight": 0.000104
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharks-and-skates",
+      "weight": 0.063047
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "small-mammals",
+      "weight": 0.100899
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "small-mammals",
+      "weight": 0.00999
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "small-mammals",
+      "weight": 0.334665
+    },
+    {
+      "prey": "crustacean-benthos",
+      "predator": "small-mammals",
+      "weight": 0.01998
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "small-mammals",
+      "weight": 0.121878
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "small-mammals",
+      "weight": 0.025974
+    },
+    {
+      "prey": "myctophids",
+      "predator": "small-mammals",
+      "weight": 0.02997
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "small-mammals",
+      "weight": 0.040959
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "small-mammals",
+      "weight": 0.161838
+    },
+    {
+      "prey": "pollock",
+      "predator": "small-mammals",
+      "weight": 0.112887
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "small-mammals",
+      "weight": 0.013986
+    },
+    {
+      "prey": "sablefish",
+      "predator": "small-mammals",
+      "weight": 0.005994
+    },
+    {
+      "prey": "salmon",
+      "predator": "small-mammals",
+      "weight": 0.01998
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-mammals",
+      "weight": 0.000999
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "steller-sea-lion",
+      "weight": 0.388972
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "steller-sea-lion",
+      "weight": 0.072853
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "steller-sea-lion",
+      "weight": 0.225088
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "steller-sea-lion",
+      "weight": 0.039413
+    },
+    {
+      "prey": "myctophids",
+      "predator": "steller-sea-lion",
+      "weight": 0.014054
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "steller-sea-lion",
+      "weight": 0.065895
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "steller-sea-lion",
+      "weight": 0.003669
+    },
+    {
+      "prey": "pollock",
+      "predator": "steller-sea-lion",
+      "weight": 0.027453
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "steller-sea-lion",
+      "weight": 0.015674
+    },
+    {
+      "prey": "salmon",
+      "predator": "steller-sea-lion",
+      "weight": 0.105313
+    },
+    {
+      "prey": "sharks-and-skates",
+      "predator": "steller-sea-lion",
+      "weight": 0.006756
+    },
+    {
+      "prey": "atka-mackerel",
+      "predator": "toothed-whales",
+      "weight": 0.015
+    },
+    {
+      "prey": "benthic-inverts",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "toothed-whales",
+      "weight": 0.66
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.03
+    },
+    {
+      "prey": "myctophids",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "pacific-cod",
+      "predator": "toothed-whales",
+      "weight": 0.003
+    },
+    {
+      "prey": "pelagic-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.058
+    },
+    {
+      "prey": "pollock",
+      "predator": "toothed-whales",
+      "weight": 0.011
+    },
+    {
+      "prey": "rockfishes",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "sablefish",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "salmon",
+      "predator": "toothed-whales",
+      "weight": 0.159
+    },
+    {
+      "prey": "sharks-and-skates",
+      "predator": "toothed-whales",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "baleen-whales",
+      "predator": "transient-orca",
+      "weight": 0.01
+    },
+    {
+      "prey": "birds",
+      "predator": "transient-orca",
+      "weight": 0.01
+    },
+    {
+      "prey": "sea-otters",
+      "predator": "transient-orca",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-mammals",
+      "predator": "transient-orca",
+      "weight": 0.15
+    },
+    {
+      "prey": "steller-sea-lion",
+      "predator": "transient-orca",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.206095
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.640165
+    }
+  ]
+}
