@@ -1,0 +1,1069 @@
+{
+  "meta": {
+    "id": "atlantic-rainforest-streams",
+    "name": "Cananéia Atlantic Forest Streams",
+    "location": "Cananéia watershed headwater streams (S1, S6, S8/8B/8C), São Paulo, Brazil",
+    "biome": "freshwater",
+    "lat": -24.9,
+    "lng": -47.9,
+    "provenance": "composite",
+    "tagline": "Biofilm and omnivorous small fish link rainforest insects to predators in Brazil's Atlantic Forest streams",
+    "citations": [
+      "Saito, V.S., Kratina, P., Barbosa, G., Ferreira, F.C., Leal, J.B., Zemelka, G., Sarmento, H. & Perkins, D.M. (2024). Untangling the complex food webs of tropical rainforest streams. Journal of Animal Ecology 93(8): 1022–1035. https://doi.org/10.1111/1365-2656.14121",
+      "Saito, V.S. et al. (2024). Data from: Untangling the complex food webs of tropical rainforest streams. Zenodo (published 2024-05-22), CC BY 4.0. https://doi.org/10.5281/zenodo.11242668 (Gut Content data from Cananeia.xlsx, Literature data from Cananeia.xlsx, Individual Size data from Cananeia.xlsx, Stable Isotopes data from Cananeia.xlsx)."
+    ],
+    "sourceUrl": "https://doi.org/10.5281/zenodo.11242668",
+    "licenseNote": "Data © Saito et al. (2024), Zenodo 10.5281/zenodo.11242668, licensed CC BY 4.0. Composite qualitative input-link union assembled by curators from the open deposit, NOT the authors' posterior EcoDiet meta-web: the posterior 61-component / 307-link matrix (after removing 54 links with Gelman–Rubin Rhat > 1.1) and its fluxweb energy weights are not in the deposit and are not reproduced in the Wiley supporting information. Consequently NO edge weights are used (all 146 edges qualitative: true). Inputs: (a) Gut Content data from Cananeia.xlsx, Original data sheet — 145 fish rows, 44 prey-count columns (Arthropod_fragments…Unidentified_organic_material; 4 Sum_* columns excluded), giving 115 unique species×prey-category pairs; (b) Literature data from Cananeia.xlsx, For_Ecodiet sheet — 276 unique consumer–resource pairs, of which 3 have resource \"NA\" (Biofilm/leaf/moss × \"NA\"), leaving 273 pairs with named resources; (c) Literature metadata sheet and Original data taxonomic columns (con.family) used for pooling and generalisation disclosure; Stable Isotopes (For Ecodiet) and Individual Size sheets used only to cross-check taxon identities and δ15N context, never as edge weights. Exact reduction to the 25-node web: literature 273 named-resource pairs minus 2 links of omitted consumers (Synbranchus_marmoratus→Chironomidae and Sl→Chironomidae) = 271, minus 7 intra-caddisfly-pool links (Synoestropsis eating itself and 6 other caddisfly taxa) = 264 cross-pool links, deduplicating to 121 unique node-level edges; gut 115 pairs minus 3 Mc links (from 3 gut-dissected fish at site 8C whose code \"Mc\" is never resolved to a species name in the deposit) and 8 Arthropod_fragments / Unidentified_organic_material links (unresolved fragment categories, not assigned to a taxon) = 104 mapped links, deduplicating to 47 unique node-level edges. The 121 literature and 47 gut node-level edge sets overlap on 22 edges, giving the 146-edge union, with 0 isolated nodes. Generalisation disclosure (Literature metadata sheet, paraphrased/quoted): exact matches kept; coarser identifications expanded to all taxa found locally (\"when a fish eats Trichoptera, we considered that it could eat all genera we found\"); missing specific interactions generalized \"to the closest groups, both in terms of phylogeny and function (e.g. if a fish eats a particular fish, we set that eat could also eat other fishes in this family)\"; allochtonous vegetation mapped to leaf, allochthonous animals to terrestrial_invertebrates; unspecified interactions (\"eating fish in general\") discarded by the authors. Thus many literature links are potential rather than locally observed interactions — a key reason for the composite provenance badge and qualitative-only edges; invertebrate consumers were not gut-sampled in the deposit. Literature-only taxon notes: Hoplias_malabaricus is kept as a species node but all its diet links are literature-only (flagged in its description); Synbranchus marmoratus is omitted as a node because its sole deposit link is Chironomidae (1 literature link, also flagged at Stage 2) and Sl (unresolved abbreviation) is omitted; both omissions plus Mc are disclosed here rather than silently dropped. Trophic levels are structural curator estimates computed by equal-weight prey averaging (TL = 1 + mean prey TL, producers and detritus fixed at 1.0), not measured diet proportions. 7 minor trophic-level inversions (0.06–0.30 TL) are intentional and arise from generalist fish preying on the predatory Odonata/Megaloptera pool, which averages TL 3.26 on its documented insect-prey links. Within-pool links (all 7 being caddisfly-pool internal links) and self-loops are omitted. Coordinates (-24.9, -47.9) are the representative Cananéia watershed pin from the approved research spec: the open text and deposit report five 2nd–3rd-order stream stretches (S1, S6, S8 and S8 stretches 8B, 8C / isotope stretches S8a, S8b, S8c) <3 km apart at 24, 45 and 88 m altitude in the Cananéia catchment (sampled October 2019) without publishing exact stretch lat/lng.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "biofilm",
+      "displayName": "Biofilm & algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling the source's basal \"Biofilm\" resource (scrapes of biofilm collected from stones and boulders) with the gut-content \"Algae\" category. Pooled because both represent the attached algal/microbial basal film on stream substrate; biofilm was the largest basal contributor to energy flux in the study (followed by moss and leaves). Basal source for 18 consumer nodes in this web. Structural trophic level 1.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 12.0,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "moss",
+      "displayName": "Aquatic moss",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group for the source's single basal moss pool (\"moss\" in For_Ecodiet, mosses attached to the substrate, 7 δ15N samples). Kept as one basal taxon group because the authors treated all moss together rather than resolving moss species. Basal source for 14 consumer nodes in this web. Structural trophic level 1.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 50.0,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "leaf-litter",
+      "displayName": "Leaf litter & plant detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling the authors' \"leaf\" basal resource (formed by their rule mapping allochthonous vegetation to leaf) with the gut-content plant categories \"Leaves\", \"Vegetable_material\" and palm (\"Arecales\") seeds. Pooled because these are all terrestrial-derived plant detritus/vegetation inputs rather than live consumer taxa. Basal source for 10 consumer nodes in this web. Structural trophic level 1.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 88.0,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "simuliids-other-diptera",
+      "displayName": "Blackflies & other non-chironomid flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling Simuliidae (blackflies; Simulium in Individual Size data, linked to Biofilm and moss in literature) with the smaller Diptera pools Ceratopogonidae and Tipulidae and the unresolved gut fly categories Diptera_pupa, Diptera_Muscidae, Diptera_Dixidae and Diptera_Tipulidae. Pooled because all are non-chironomid dipterans (or unresolved dipteran life stages) whose documented diets are biofilm/moss and which serve as shared prey for invertebrate and fish predators; Simuliidae itself was among the top 10 energy-flux taxa. Its 2 incoming prey links comprise 0 gut-observed and 2 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 22.9,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "ept-grazers",
+      "displayName": "Mayflies & stonefly grazers (EPT grazers)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling the biofilm-grazing mayfly taxa Baetidae, Campsurus, Farrodes, Leptohyphes, Leptophlebiidae_spA and Miroculis (each linked to Biofilm in the literature file, plus Campilocia in fish guts) with the grazing stonefly Gripopteryx (Gripopterygidae; linked to biofilm in literature and in fish guts, δ15N mean 0.63‰). Pooled as the source's low-trophic-position EPT grazer guild that scrapes biofilm and converts it to prey for stoneflies, shrimps and fish. Its 1 incoming prey links comprise 0 gut-observed and 1 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 33.7,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "aquatic-beetles",
+      "displayName": "Aquatic beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling aquatic Coleoptera taxa in For_Ecodiet (Heterelmis, Hexacylloepus, Macrelmis, Neoelmis, Psephenus — each linked to Biofilm in the literature input) with the gut columns Coleoptera_Elmidae, Coleoptera_Psephenidae and Coleoptera_Scirtidae. Pooled at order/family guild level because the authors resolved their diets only to biofilm grazing and treated them together as biofilm-eating prey for stoneflies, odonates and fish. Its 1 incoming prey links comprise 0 gut-observed and 1 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 44.6,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "chironomids",
+      "displayName": "Chironomid midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling Chironomidae (resolved only to family by the authors, explicitly noted in their methods) with the aquatic gut column Diptera_Chironomidae. Terrestrial chironomid adults found in fish guts (\"Terrestrial_Diptera_Chironomidae\") are placed in terrestrial-invertebrates instead. Chironomids were among the top two energy-flux taxa in the study and the single most widely eaten prey group here. Its 2 incoming prey links comprise 0 gut-observed and 2 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 66.3,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "terrestrial-invertebrates",
+      "displayName": "Terrestrial invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling the source's \"terrestrial_invertebrates\" allochthonous animal pool (its metadata rule maps allochthonous animals to terrestrial_invertebrates) with gut prey recorded as Terrestrial_invertebrate, ants (Hymenoptera_Formicidae), terrestrial winged Hymenoptera, terrestrial beetles, terrestrial Lepidoptera, terrestrial chironomids, thrips (Thysanoptera), Blattaria/Blattodea (cockroaches), spiders (Araneae) and Lepidoptera_Pyralidae. Pooled because they enter the stream as a mixed riparian/terrestrial insect subsidy that the authors grouped together; the literature also links them as food for water striders and several fish. Its 3 incoming prey links comprise 0 gut-observed and 3 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 77.1,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "tadpoles",
+      "displayName": "Tadpoles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group for anuran larvae recorded collectively as \"Tadpole\" by the source (no species resolution; 1 δ15N sample, mean δ15N 4.39‰). Literature links document grazing on biofilm, leaf and moss, and predation by water bugs (Belostomatidae) and Hoplias. Its 3 incoming prey links comprise 0 gut-observed and 3 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 88.0,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "molluscs-worms",
+      "displayName": "Snails, worms & small benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling the source's minor benthic taxa Snail_spA (snail species A, Biofilm), Oligochaeta_spA (oligochaete worms, Biofilm) and Planaria (flatworms, Chironomidae in literature) with the gut-only categories Gastropoda (in Hollandichthys) and Isopoda (in Hollandichthys and Deuterodon). Pooled because each has very few links and the source did not resolve species or finer diets for them. Its 2 incoming prey links comprise 0 gut-observed and 2 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.50 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 12.0,
+        "y": 47.0
+      }
+    },
+    {
+      "id": "caddisfly-larvae",
+      "displayName": "Caddisfly larvae (Trichoptera)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling the Trichoptera taxa in For_Ecodiet — Blepharopus (labelled Macrostemum in the paper's text and figures), Cernotina, Chimarra, Cyrnellus, Helicopsyche, Hydrobiosidae, Hydropsychidae_spA, Hydroptilidae, Leptoceridae, Leptonema, Macronema, Phylloicus, Smicridea and Synoestropsis (confirmed family Hydropsychidae in Literature Original data) — plus all Trichoptera* gut-prey columns. Pooled because they share heavily overlapping biofilm/moss/leaf diets and are preyed on by the same predators; pooling absorbs Synoestropsis's literature self-link. Note the source's generalisation rule expanded Trichoptera diet records to all local genera, and Smicridea/Phylloicus contribute leaf and terrestrial-invertebrate links. Its 6 incoming prey links comprise 0 gut-observed and 6 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.50 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 55.4,
+        "y": 47.0
+      }
+    },
+    {
+      "id": "predatory-stoneflies",
+      "displayName": "Predatory stoneflies (Perlidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the three perlid stonefly genera Anacroneuria, Kempnyia and Macrogynoplax. All three are resolved only to genus in the deposit (family Perlidae in Literature Original data con.family) and carry nearly identical literature link profiles (Anacroneuria 15 prey, Kempnyia 15, Macrogynoplax 14, sharing the same generalized insect + biofilm/moss lists). Pooling is by family/genus guild; none of their documented literature prey items are fellow perlids, so no inter-perlid links are lost by pooling. Its 7 incoming prey links comprise 0 gut-observed and 7 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.79 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 56.3,
+        "y": 54.5
+      }
+    },
+    {
+      "id": "macrobrachium",
+      "displayName": "Palaemonid shrimp (Macrobrachium)",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling all Macrobrachium palaemonid shrimp, which the authors treated as one taxon (\"Macrobrachium\" in For_Ecodiet and isotope code \"macro\"; gut column \"Decapoda_Palaemonidae_Macrobrachium\"), without species-level resolution. Macrobrachium was the most abundant large invertebrate (322 individuals in size data, ~1060 mg mean dry mass in the paper) and one of the 10 taxa carrying 70% of regional energy flux. Its 7 incoming prey links comprise 0 gut-observed and 7 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.90 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 31.0,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "acentronichthys-leptos",
+      "displayName": "Acentronichthys leptos",
+      "kind": "species",
+      "trophicLevel": 2.96,
+      "functionalRole": "intermediate-consumer",
+      "description": "Armored heptapterid catfish (code Al in the deposit; 19 gut-dissected individuals across the five stretches). Kept at species level as measured in gut contents, with literature links added from the authors' For_Ecodiet compilation. An omnivorous invertivore feeding on chironomids, terrestrial insects, trichopterans and plant material. Its 9 incoming prey links comprise 5 gut-observed and 6 literature-compiled links (2 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.96 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 81.7,
+        "y": 59.0
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Acentronichthys_leptos"
+      }
+    },
+    {
+      "id": "mimagoniates-microlepis",
+      "displayName": "Mimagoniates microlepis",
+      "kind": "species",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "Characid lambari fish (code Mm; 19 gut-dissected individuals; distinct from M. lateralis, which is pooled in other-small-fish). Kept at the source's species-level resolution; feeds on aquatic and terrestrial insects and plant material in gut contents. Its 11 incoming prey links comprise 7 gut-observed and 8 literature-compiled links (4 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.97 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 37.3,
+        "y": 59.2
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mimagoniates_microlepis"
+      }
+    },
+    {
+      "id": "gymnotus-pantherinus",
+      "displayName": "Gymnotus pantherinus",
+      "kind": "species",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "Banded knifefish (Gymnotidae; deposit code Gp and taxon label Gymnotus pantherinus, spelled \"Gymninotus\" in the paper's body text; 17 gut-dissected individuals). Kept at species level. The paper singles out knifefish Gymnotus pantherinus (22 food items in its text) as a high-impact omnivore connecting food-web compartments. Its 11 incoming prey links comprise 8 gut-observed and 6 literature-compiled links (3 supported by both; non-exclusive totals) after pooling. Structural trophic level 2.97 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 75.3,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Freshwater crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Freshwater crabs (display name chosen to distinguish this freshwater pool from brackish/marine shrimp-bridged \"Crabs\" labels). Functional group for freshwater crabs, which the source recorded and modelled only as the unresolved group \"Crab\" (no genus or species given; 4 stable-isotope samples). Kept separate from Macrobrachium because the source separated crabs from palaemonid shrimp; its single literature link is to chironomids. Its 1 incoming prey links comprise 0 gut-observed and 1 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.00 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 62.7,
+        "y": 60.0
+      }
+    },
+    {
+      "id": "water-bugs",
+      "displayName": "Aquatic true bugs (Hemiptera)",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three Hemiptera groups from the source: Belostomatidae (giant water bugs, linked to Anacroneuria, Chironomidae, Leptonema and Tadpole), Corixidae (water boatmen, Biofilm and Chironomidae) and Veliidae_spA (water striders, terrestrial_invertebrates). Pooled at order level because each has few literature links within the 25-node budget and all are surface/shore aquatic Hemiptera. Its 6 incoming prey links comprise 0 gut-observed and 6 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.05 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 88.0,
+        "y": 61.3
+      }
+    },
+    {
+      "id": "other-small-fish",
+      "displayName": "Other small fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three fish taxa kept separate in the literature file — Mimagoniates lateralis, Phalloceros (poeciliid livebearer, isotope code Ph) and Schizolecis guntheri (loricariid catfish) — plus the unresolved gut-prey label \"Small_fish_Characidium_spp\". Pooled to keep the 25-node budget focused on well-sampled fish species while retaining their documented predator–prey links; their diets are similar insect/biofilm/moss mixes. Its 11 incoming prey links comprise 0 gut-observed and 11 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.13 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 43.7,
+        "y": 63.4
+      }
+    },
+    {
+      "id": "deuterodon-iguape",
+      "displayName": "Deuterodon iguape",
+      "kind": "species",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous characid tetra (code Di; 44 gut-dissected individuals, the most dissected species in the deposit). Kept 1:1 at the source's species resolution. One of the study's highlighted omnivorous fish linking basal resources, aquatic insects and terrestrial prey. Its 14 incoming prey links comprise 10 gut-observed and 8 literature-compiled links (4 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.14 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 18.3,
+        "y": 63.6
+      }
+    },
+    {
+      "id": "hollandichthys-multifasciatus",
+      "displayName": "Hollandichthys multifasciatus",
+      "kind": "species",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Characid fish (code Hm; 24 gut-dissected individuals). Kept at source species resolution, pooling no other fish species into this node. Its diet links span small fish (Characidium spp. pooled into the other-small-fish node), Macrobrachium shrimp, aquatic insects and terrestrial invertebrates. Its 12 incoming prey links comprise 9 gut-observed and 7 literature-compiled links (4 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.19 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 24.7,
+        "y": 64.9
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hollandichthys_multifasciatus"
+      }
+    },
+    {
+      "id": "rhamdia-quelen",
+      "displayName": "Rhamdia quelen",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Heptapterid catfish (code Rq; 10 gut-dissected individuals), distinct from Acentronichthys leptos in the source and kept separate here. One of the widest diets in the literature compilation (invertebrates, shrimp, small fish, plant material). Its 13 incoming prey links comprise 4 gut-observed and 11 literature-compiled links (2 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.20 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 69.0,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "characidium-lanei",
+      "displayName": "Characidium lanei",
+      "kind": "species",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-dwelling characid darter (code Cl; 9 gut-dissected individuals). Species granularity follows the source study's species-level identification; links combine its gut contents with literature records. Feeds mainly on chironomid larvae/pupae and other small aquatic invertebrates, plus moss and terrestrial invertebrates in the literature compilation. Its 10 incoming prey links comprise 4 gut-observed and 9 literature-compiled links (3 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.26 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 12.0,
+        "y": 66.8
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Characidium_lanei"
+      }
+    },
+    {
+      "id": "predatory-odonata-megaloptera",
+      "displayName": "Dragonflies, damselflies & alderflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the predatory odonate taxa Argia, Heteragrion, Libellulidae and Gomphidae (identical literature prey lists: Campsurus, Chironomidae and Simuliidae; plus all five gut Odonata_* columns for Anisoptera, Gomphidae, Libellulidae, Megapodagrionidae and Coenagrionidae) with Megaloptera (Corydalidae alderfly larvae, 4 literature prey items). Pooled as predatory aquatic insect larvae with strongly overlapping insect diets. Its 5 incoming prey links comprise 0 gut-observed and 5 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.26 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 50.0,
+        "y": 66.8
+      }
+    },
+    {
+      "id": "hoplias-malabaricus",
+      "displayName": "Hoplias malabaricus",
+      "kind": "species",
+      "trophicLevel": 3.87,
+      "functionalRole": "top-consumer",
+      "description": "LITERATURE-ONLY NODE: no Hoplias individuals were gut-dissected in this deposit. Its position as top fish predator (mangueira/hoplias) and all of its incoming prey links come from the authors' literature compilation (For_Ecodiet) — including links to other fish, shrimp, odonates, macroinvertebrates and terrestrial invertebrates — and it was also sampled once for stable isotopes (code Hop, δ15N 7.76‰). Kept as a separate species node because the source resolved it to species. Its 9 incoming prey links comprise 0 gut-observed and 9 literature-compiled links (0 supported by both; non-exclusive totals) after pooling. Structural trophic level 3.87 (equal-weight average on curated qualitative links; curator estimate).",
+      "layout": {
+        "x": 50,
+        "y": 82.6
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hoplias_malabaricus"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "aquatic-beetles",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "aquatic-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "chironomids",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "ept-grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "molluscs-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "simuliids-other-diptera",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "tadpoles",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "terrestrial-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "biofilm",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "predatory-odonata-megaloptera",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisfly-larvae",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "characidium-lanei",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "molluscs-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "predatory-odonata-megaloptera",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomids",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "deuterodon-iguape",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "predatory-odonata-megaloptera",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-grazers",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "hollandichthys-multifasciatus",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "tadpoles",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter",
+      "predator": "terrestrial-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "macrobrachium",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "mimagoniates-microlepis",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "chironomids",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "simuliids-other-diptera",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "tadpoles",
+      "qualitative": true
+    },
+    {
+      "prey": "moss",
+      "predator": "terrestrial-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "other-small-fish",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "other-small-fish",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "other-small-fish",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-odonata-megaloptera",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "predatory-odonata-megaloptera",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-stoneflies",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "macrobrachium",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "predatory-odonata-megaloptera",
+      "qualitative": true
+    },
+    {
+      "prey": "simuliids-other-diptera",
+      "predator": "predatory-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "acentronichthys-leptos",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "caddisfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "gymnotus-pantherinus",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "mimagoniates-microlepis",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "other-small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-invertebrates",
+      "predator": "water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "water-bugs",
+      "predator": "characidium-lanei",
+      "qualitative": true
+    },
+    {
+      "prey": "water-bugs",
+      "predator": "deuterodon-iguape",
+      "qualitative": true
+    },
+    {
+      "prey": "water-bugs",
+      "predator": "hollandichthys-multifasciatus",
+      "qualitative": true
+    },
+    {
+      "prey": "water-bugs",
+      "predator": "rhamdia-quelen",
+      "qualitative": true
+    }
+  ]
+}

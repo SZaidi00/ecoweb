@@ -535,6 +535,11 @@ const webSources = [
     href: 'https://doi.org/10.6084/m9.figshare.4498715',
     note: 'Marina et al. 2018, Estuarine, Coastal and Shelf Science 200:141–151; site-specific literature link compilation from figshare 4498715 v4 Appendix_A.xlsx (309 per-link cited records) and Appendix_B.xlsx functional groups. All 64 inter-pool links qualitative across 23 nodes, normalising spelling variants and grouping along the source\'s Functional group column. The figshare deposit declares no license (attributed with author citation, not CC BY); composite provenance.',
   },
+  {
+    name: 'Cananéia Atlantic Forest Streams',
+    href: 'https://doi.org/10.5281/zenodo.11242668',
+    note: 'Saito et al. 2024, Journal of Animal Ecology 93(8):1022–1035, Zenodo 11242668 (CC BY 4.0); qualitative union of fish gut-content links (Original data) and literature input links (For_Ecodiet) across 5 rainforest headwater stretches, 25 nodes (8 species incl. literature-only Hoplias, 17 functional groups), authors taxonomic generalisations disclosed; posterior 61/307 matrix and weights are not in the open deposit.',
+  },
 ]
 
 function ArrowUpRightIcon() {
