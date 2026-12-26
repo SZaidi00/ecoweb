@@ -1,0 +1,56 @@
+# Verification — New Zealand inland terrestrial (`nz-inland-terrestrial`) (Stage 2 of 3)
+
+**Verified:** 2026-12-24 · **Research file:** `verified/nz-inland-terrestrial-research.md` (moved from `researched/nz-inland-terrestrial.md`) · **Part D row:** `nz-inland-terrestrial` (P2)
+
+## Verdict table
+
+| Candidate | Tier | Verdict | Evidence & corrections |
+|---|---|---|---|
+| `nz-pine-harvest-stream-webs` | 2 | **corrected** (spot check; verified obtainable, Tier 2 stands, score **10 → 9**) | Citation exact (title completed); all 12 matrices live and parsed from Mangal API with exact link/node checks; quoted counts for 1569/1570/1574 exact. Corrections: 1569–1580 are **network** IDs in **dataset 157** (not dataset IDs); full node range **39–81** (links 103–288), not 57–69; link `value` 1–5 is an ordinal gut-count category, not a diet weight → 100% qualitative web; taxon labels messy with resolver errors → pool via curated `original_name` map; 2004 paper's own headline is 4 land uses (18 webs) while these 12 are the pine-harvest subset; *Salmo trutta* present in only 4/12 webs. |
+
+## What was verified
+
+- **Citation exact (title completed).** Thompson RM & Townsend CR (2004), *Land-use influences on New Zealand stream communities: Effects on species composition, functional organisation, and food-web structure*, *New Zealand Journal of Marine and Freshwater Research* **38(4):595–608**, DOI `10.1080/00288330.2004.9517265` — verified via Crossref (authors, journal, volume, issue, pages, year all match). Mangal reference `#154` (`first_author: thompson`, `year: 2004`) carries this exact DOI and `paper_url` on tandfonline.
+- **Paper access & abstract.** T&F PDF endpoint returned HTTP 403 to scripts and Semantic Scholar lists `openAccessPdf.status = CLOSED` (OpenAlex still labels bronze OA at T&F — treat full text as not openly fetched by script). Abstract read verbatim via OpenAlex inverted index: paper assembled **18 food webs across four land uses (exotic pasture, native tussock, native forest, pine plantation)**; forested (native + pine) vs grassland (tussock + pasture) differed in algal productivity and organic-matter standing crop; grassland webs were more connected, "triangular", with more trophic levels; forested webs less connected, fewer trophic levels, "squarer".
+- **Matrix obtainability — confirmed live, all 12 fetched and parsed.** Correct API base is `https://mangal.io/api/v2` (DNS for `api.mangal.io` fails). IDs **1569–1580 are network IDs** belonging to **`/dataset/157`** (`name: thompson_townsend_2004`, `ref_id: 154`, description "Food web structure of stream communities, New Zealand"). Endpoints used: `/network/{id}`, `/node?network_id={id}&count=5000`, `/interaction?network_id={id}&count=50000`.
+- **Exact raw sizes (all 12 parsed):**
+
+  | Mangal net ID | Mangal description (stream & treatment) | Nodes | Links (rows = unique pairs) | Fish present |
+  |---|---|---|---|---|
+  | 1569 | Venlaw stream (1 year post harvest) | 68 | 169 | *Salmo trutta* |
+  | 1570 | Catlins stream (1 year post harvest) | 57 | 142 | none |
+  | 1571 | Berwick stream (1 year post harvest) | 72 | 224 | *Salmo trutta* |
+  | 1572 | Akatore A Creek (1 year post harvest) | 69 | 188 | none |
+  | 1573 | Akatore B Creek (1 year post harvest) | 67 | 158 | none |
+  | 1574 | Control pine stream (1 year post harvest) | 69 | 154 | none |
+  | 1575 | Venlaw stream (2 years post harvest) | 81 | 288 | *Salmo trutta* |
+  | 1576 | Catlins stream (2 years post harvest) | 39 | 103 | none |
+  | 1577 | Berwick stream (2 years post harvest) | 70 | 181 | *Salmo trutta* |
+  | 1578 | Akatore A Creek (2 years post harvest) | 55 | 129 | none |
+  | 1579 | Akatore B Creek (2 years post harvest) | 59 | 151 | none |
+  | 1580 | Control pine stream (2 years post harvest) | 49 | 108 | none |
+
+  Research's three spot counts match exactly (1569: 68/169 ✓, 1570: 57/142 ✓, 1574: 69/154 ✓). Six streams × two post-harvest time points confirmed by Mangal descriptions; stream identity = five harvested pine streams + one unharvested control pine stream. Pine-harvest provenance of these named streams is corroborated by the ResearchGate table snippet for this paper (Venlaw, Berwick, Akatore tagged `Pine forest (Pn)`) and the companion logging study Thompson, Phillips & Townsend (2009) *Forest Ecology and Management* 257:931–940, DOI `10.1016/j.foreco.2008.10.025` ("Biological consequences of clear-cut logging around streams—Moderating effects of management"; Venlaw, Akatore B, Berwick named).
+- **Link semantics & direction.** Direction is **`node_from` = consumer → `node_to` = prey/resource** (verified: crane-fly larva *Aphrophila* links to diatoms *Achnanthes*, detritus, plant material with `type: herbivory`/`detritivore`; *Salmo trutta* consumes 19–23 prey taxa). Every one of the 1,995 links has `method: "gut content"` and `type` in **`herbivory` (1,317), `predation` (351), `detritivore` (327)** — research's "herbivory, detritivory and predation" holds (Mangal's literal string is `detritivore`). 3 self-loop rows total: 1569 *Paranephrops zealandicus* cannibalism, 1574 `galeld` cannibalism, 1577 *Salmo trutta* cannibalism.
+- **Non-duplication.** None of these 12 networks is ledgered or implemented elsewhere (`ECOSYSTEMS.md` row 1001 is the only ledger row for the 2004 paper). `nz-stream-webs` (row 291, Part B revisit) targets Taieri Dempsters/FW_013 (Thompson & Townsend 2003) and GATEWAy Townsend et al. 1998 webs — different study; `maine-forest-stream-web` is Web of Life FW_011 from the 2003 *Ecology* 84(1):145–161 intercontinental comparison (sibling relationship confirmed). Sibling claim in research is accurate. Mangal `reference.data_url` points to defunct `https://globalwebdb.com/` — Mangal itself is the live deposit.
+- **Hard gates.** Published/citable ✓ · node/link data obtainable ✓ (live Mangal API, no paywall on matrix) · plausible aggregation to 15–25 nodes ✓ (diatoms/algae → 1–3 pools, chironomids, mayflies [*Deleatidium* etc.], stoneflies, caddisflies, craneflies [*Aphrophila*/*Zelandotipula*], beetles, oligochaetes, gastropods [*Potamopyrgus*/*Gyraulus*], amphipods [*Paracalliope*], kōura [*Paranephrops*], brown trout where present, plus basal Unidentified detritus / Plant material / fungi → ~20–24 pools) · vertical trophic layout ✓ (basal resources + 1–3 consumer tiers; detritus-heavy food chains must be labelled honestly). No salmon-rule split of a shared unresolved prey pool required for standard taxonomic/feeding-guild pooling.
+
+## Corrections to the research file (and Stage-3 instructions)
+
+1. **Mangal IDs are network IDs under dataset 157.** Querying `/api/v2/dataset/1569` returns 404. Stage 3 must pull `network_id` 1569–1580 from `https://mangal.io/api/v2`.
+2. **Raw size range is 39–81 nodes and 103–288 links**, not "57–69" (that was only the min/max of the three webs Agent A read). Ledger Region text updated to 39–81 nodes ×12.
+3. **Edges are 100% qualitative for curation purposes — `value` is not a weight.** Every link has `value` ∈ {1,2,3,4,5} tagged `attribute.name = "number of individuals in gut"`, and consumer sums of `value` range from 1 to 64 (e.g. net 1569). These are ordinal gut-count abundance categories, not proportions summing to 1. Do **not** pass `value` (or per-predator normalised `value`) as `weight` — emitting them as weights would fabricate diet shares. Disclose the 1–5 gut-count categories in `licenseNote`/provenance and ship qualitative edges (omit self-loops and within-pool links per house convention).
+4. **Dirty taxon labels & faulty `taxonomy` resolver — pool by curated `original_name`, not `taxonomy_id` or `taxonomy.name` blindly.** Mangal `taxonomy.name` differs from `original_name` on 18–38 nodes per network, with concrete resolver errors in net 1569: `Unknown green algal cells` → *Archanara algae* (a moth genus!), `Gomphoneis herculeana` → `Gomphonema herculeana` (different diatom genus). `original_name` itself contains typos/fragments/duplicates (`Eukiefidrella` alongside `Eukiefiriella` [Mangal taxon `Eukiefferiella`], `fungii`, `frustv`, `phrea`, `galeld`, `Hydora l`, `Oligochaeta lumbr blue`), and life-stage duplicates (`Hydora nitida (larva)` vs `(adult)`). Build an explicit hand-audited alias table on `original_name` before pooling, and verify counts after merging typos.
+5. **Scope & story framing for one static web.** The 2004 paper's headline result is a **four-land-use comparison** (18 webs), while Mangal 157 supplies only the 12 pine-harvest-subset webs. A single web JSON represents **one** chosen network (recommend choosing one and stating it explicitly, e.g. **Venlaw 1 year post harvest (1569)** — largest richness with brown trout, or another named network — or one of the two time snapshots; do not silently merge 1-yr and 2-yr snapshots into an unlabelled composite). Frame the story as the land-use / pine-harvest context of that one stream's food web (detritus-heavy brown-food-web base — `Unidentified detritus` is eaten by 30–36 consumers per web — plus *Salmo trutta* where present), not as a built-in before/after harvest toggle.
+6. **Predator & cascade caveat.** *Salmo trutta* (exotic brown trout) occurs in only 4/12 webs (Venlaw and Berwick only); the other 8 have **no fish consumers at all**, leaving kōura (*Paranephrops zealandicus*, in 8/12 webs) and predatory invertebrates as top consumers. Check `simulateRemoval` cascades on the actual chosen and pooled matrix at Stage 3 (removing detritus will hit many consumers directly; non-detritus consumer removals should be tested rather than assumed from "clear-felling" framing). All 12 Mangal records carry placeholder date `1995-11-01` — do not report 1995-11-01 as the verified sampling date without the paper's Table 1.
+7. **Score correction (10 → 9, still Tier 2).** Data quality **3 → 2** (links are gut-content qualitative/ordinal 1–5, not diet proportions, and taxon strings need cleanup — not "weighted diet data" or an "exceptionally clean" matrix); story 2, geography 2 (NZ has 4 implemented marine/estuary webs, 0 freshwater), cost 2, recognition 1 unchanged → **2 + 2 + 2 + 2 + 1 = 9 → Tier 2**.
+
+## Missed candidates (pointers only — not investigated)
+
+- **Thompson, Phillips & Townsend 2009, *Forest Ecology and Management* 257:931–940** (DOI `10.1016/j.foreco.2008.10.025`) — follow-up to the same NZ pine clear-cut logging experiment; matrix availability unverified.
+- **The other 6 land-use webs of Thompson & Townsend 2004** (pasture/tussock/native-forest sites outside the 12 pine-harvest networks in Mangal 157) — matrix location unverified (not in Mangal dataset 157).
+- **PeerJ 7:e7013 (2019)** (`10.7717/peerj.7013`, PMC6546078, *Integrating species and interactions into similarity metrics…*) — open `Dataset S1` and text report a cleaned/typo-corrected version of the NCEAS `thomps_towns` 16-community compilation (which includes Akatore A, Berwick, Catlins, Venlaw but cites mixed sources 1998–2005, not 2004 specifically). Potential cross-check for taxon spellings only; may belong to pre-harvest/other-source webs rather than these 12 snapshots.
+
+## Appendix candidates
+
+None in this sweep file (Primack 1983 pollination webs were rejected at Stage 1 as mutualism-only and not ledgered — not checked further).
