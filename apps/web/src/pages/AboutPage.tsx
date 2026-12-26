@@ -515,6 +515,21 @@ const webSources = [
     href: 'https://doi.org/10.3989/scimar.2011.75n2309',
     note: 'Angelini & Vaz-Velho 2011, Scientia Marina 75(2):309–319 (open access, CC BY 4.0); Appendix 2 diet composition matrix (cross-checked 1:1 against Web of Life FW_003) and Table 1 parameters/TLs, 28 compartments pooled to 25 nodes (three penaeoid shrimp compartments and the Serranidae + Haemulidae families merged), 116 weighted diet-share edges; three self-loops omitted and diets disclosed as Benguela-literature/FishBase approximations.',
   },
+  {
+    name: 'Ross Sea Continental Shelf',
+    href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1764832/',
+    note: 'Smith, Ainley & Cattaneo-Vietti 2007, Philosophical Transactions of the Royal Society B 362(1477):95–111 (open access); qualitative synthesis web from Fig. 5 and Table 2 with Mangal network 930 as scaffold. Toothfish corrected to Dissostichus mawsoni, DOM restored to dissolved organic matter (not Mangal\'s tilefish taxonomy tag), and Mangal\'s split of the single copepods/meroplankton box reunified: 24 functional groups and species with 38 qualitative edges; provenance composite.',
+  },
+  {
+    name: 'Western Antarctic Peninsula (late 1990s baseline)',
+    href: 'https://doi.org/10.1016/j.biocon.2020.108766',
+    note: 'Dahood, de Mutsert & Watters 2020, Biological Conservation 251:108766; balanced Ecopath model from EcoBase #756 (input diet matrix and balanced trophic levels via official XML web-service data mirrored in GlobalPPREstimation\'s SOAP cache; live sirs host timed out). Composite model lineage (Hoover 2012 + Ballerini 2014 + Cornejo-Donoso & Antezana 2008, literature-updated and balance-adjusted), 35 groups pooled to 25 nodes with 114 weighted diet-share edges; published balanced TLs on unmerged groups and consumption-weighted TLs on merges.',
+  },
+  {
+    name: 'Potter Cove',
+    href: 'https://doi.org/10.6084/m9.figshare.4498715',
+    note: 'Marina et al. 2018, Estuarine, Coastal and Shelf Science 200:141–151; site-specific literature link compilation from figshare 4498715 v4 Appendix_A.xlsx (309 per-link cited records) and Appendix_B.xlsx functional groups. All 64 inter-pool links qualitative across 23 nodes, normalising spelling variants and grouping along the source\'s Functional group column. The figshare deposit declares no license (attributed with author citation, not CC BY); composite provenance.',
+  },
 ]
 
 function ArrowUpRightIcon() {

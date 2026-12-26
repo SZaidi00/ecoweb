@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "id": "ross-sea-shelf-web",
+    "name": "Ross Sea continental shelf",
+    "location": "Ross Sea continental shelf, Antarctica",
+    "biome": "marine",
+    "lat": -76.0,
+    "lng": -175.0,
+    "provenance": "composite",
+    "tagline": "Three killer whale types and a krill-and-silverfish backbone on Earth's most intact shelf",
+    "citations": [
+      "Smith, W.O., Ainley, D.G. & Cattaneo-Vietti, R. (2007). Trophic interactions within the Ross Sea continental shelf ecosystem. Philosophical Transactions of the Royal Society B: Biological Sciences 362(1477): 95-111. https://doi.org/10.1098/rstb.2006.1956 (open access full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC1764832/).",
+      "Mangal ecological networks database, network 930 (smith_2007_20070101_930, \"Food web of the Ross Sea continental shelf ecosystem\"), https://mangal.io/api/v2/network/930 (machine-readable 44-link digitisation used as scaffold, cross-checked against Smith et al. 2007 Fig. 5 and Table 2)."
+    ],
+    "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1764832/",
+    "licenseNote": "Composite literature-synthesis web: Smith et al. (2007) compiled their schematic Ross Sea shelf web (Fig. 5) from diet studies and field observations; no diet shares or flow weights are published, so every edge is qualitative and no weights were invented. Node labels and granularity were anchored to Fig. 5 (read from the open PMC article PDF p. 104) and Table 2, with Mangal network 930 as scaffold. Fixes to Mangal digitisation: (1) toothfish is Antarctic toothfish Dissostichus mawsoni (Mangal taxonomy tag said D. eleginoides); (2) DOM is dissolved organic matter per Fig. 5 caption (Mangal taxonomy tag mapped DOM to the NW Atlantic tilefish Caulolatilus cyanops, which created a spurious-looking bacteria-to-tilefish label); (3) Ice algae taxonomy tag Archanara (a moth genus) discarded; (4) four nodes with blank Mangal taxonomy labels use their exact Fig. 5 original labels; (5) Fig. 5 draws ONE box \"copepods, meroplankton\" which Mangal split into Copepods and Meroplankton with identical link sets \u2014 we reunite them into one functional-group node under the salmon rule, reducing 25 scaffold nodes to 24 and 44 links to 38 unique cross-pool links (6 duplicated links collapsed, 0 self-loops). Fig. 5 also draws vertical-flux and advective-flux export arrows, two benthic flux boxes (shallow benthos/macroalgae and deep benthos) and direct release arrows into the DOM pool; non-predation export/release flux arrows and the two benthos flux boxes are not modelled as predator-prey links (DOM is retained as the basal pool eaten by bacteria). As flagged by Stage 2, the source's schematic/Mangal scaffold includes some ecologically unusual lower-zooplankton links (e.g. copepods/meroplankton listed eating pteropods and gelatinous zooplankton, and microzooplankton listed eating the copepod/meroplankton pool); these are retained from the source synthesis rather than silently rewritten and create matrix-inherent trophic-level inversions (3 edges where predator TL < prey TL among the equal-share structural TLs; TLs computed by mean-prey recursion with producers and DOM fixed at 1). In removal simulations all links of a consumer carry equal share, matching the qualitative-edge policy. Pin (-76, -175) is Mangal network 930's Ross Sea point. Reuse requires citing Smith et al. (2007).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "ice-algae",
+      "displayName": "Ice algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae growing in and beneath sea ice on the Ross Sea shelf; contributes roughly 20% of annual integrated primary production in the source review. Functional group pooling sea-ice algal communities: Smith et al. (2007) Fig. 5 draws two boxes both labelled \"ice algae\", represented here as one compartment as in the source's sea-ice assemblage. Mangal's taxonomy tag for this node wrongly pointed to the moth genus Archanara; that tag was discarded and the Fig. 5 label used. Structural mean trophic level computed from the aggregated qualitative links is 1.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 12,
+        "y": 5
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Diatom phytoplankton of the Ross Sea shelf, often dominant in blooms near ice edges. Functional group pooling diatom taxa (Table 2 of Smith et al. lists Corethron coriophyllum, Pseudonitzschia spp., Fragilariopsis spp., Rhizosolenia spp. and Thalassiosira spp.) because the source web groups them into one diatom functional group. Structural mean trophic level computed from the aggregated qualitative links is 1.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 34,
+        "y": 5
+      }
+    },
+    {
+      "id": "phaeocystis",
+      "displayName": "Phaeocystis",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Colonial haptophyte phytoplankton dominating many Ross Sea blooms. Functional group for the haptophyte compartment labelled \"phaeocystis\" in Fig. 5 (Table 2 identifies Phaeocystis antarctica as the critical haptophyte species, with solitary cells grazed by microzooplankton and large colonies largely escaping grazing); kept at the source's group label. Structural mean trophic level computed from the aggregated qualitative links is 1.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 56,
+        "y": 5
+      }
+    },
+    {
+      "id": "cryptophytes",
+      "displayName": "Cryptophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Cryptophyte flagellates, a phytoplankton functional group that can bloom under stratified summer conditions. Functional group representing the cryptophytes compartment drawn in Fig. 5 (Table 2 lists cryptophytes without a single critical species); pooled by the source as one phytoplankton group. Structural mean trophic level computed from the aggregated qualitative links is 1.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 78,
+        "y": 5
+      }
+    },
+    {
+      "id": "dom",
+      "displayName": "Dissolved organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dissolved organic matter (DOM), the non-living dissolved carbon pool drawn as \"DOM\" in Fig. 5 (defined in the figure caption) and labelled as TL 1 detritus-like basal pool here. Functional group / material pool aggregated by the source as dissolved organic carbon rather than living taxa. Mangal's digitisation taxon-mapped this node to the western Atlantic tilefish Caulolatilus cyanops and printed a misleading label in expanded views; we use Fig. 5's DOM label, and the arrow between bacteria and DOM is bacteria absorbing DOM (paper's microbial-loop account). Structural mean trophic level computed from the aggregated qualitative links is 1.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 91,
+        "y": 5
+      },
+      "alsoKnownAs": [
+        "DOM"
+      ]
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic bacteria that absorb dissolved organic matter (DOM) and are grazed by microzooplankton (paper notes microzooplankton probably use bacteria as a major food source). Functional group pooling bacterial taxa because the source model groups them as one bacterial compartment; consumers DOM via a documented qualitative link. Structural mean trophic level computed from the aggregated qualitative links is 2.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 86,
+        "y": 15
+      }
+    },
+    {
+      "id": "copepods-meroplankton",
+      "displayName": "Copepods & meroplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods and meroplankton (larval stages of benthic organisms). Functional group reuniting the single box \"copepods, meroplankton\" drawn in Smith et al. Fig. 5: Table 2 lists copepod species Calanoides acutus, Metridia gerlachei and Euchaeta antarctica, and the source schematic pooled copepods with meroplankton. Mangal split this one box into two nodes (Copepods and Meroplankton) with identical link sets; we merge them back under the salmon rule, collapsing their six duplicated links and adding no new links. Structural mean trophic level computed from the aggregated qualitative links is 3.11 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 59.9
+      }
+    },
+    {
+      "id": "pteropods",
+      "displayName": "Pteropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.69,
+      "functionalRole": "primary-consumer",
+      "description": "Planktonic pteropod snails, with Limacina helicina the key species in the source review (Table 2 and section on pteropod-mediated vertical flux). Functional group pooling pteropods as drawn in the \"pteropods\" box of Fig. 5 rather than splitting species or stages. Structural mean trophic level computed from the aggregated qualitative links is 2.69 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 48.9
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.78,
+      "functionalRole": "primary-consumer",
+      "description": "Small heterotrophic plankton (heterotrophic dinoflagellates and choanoflagellates per Table 2) grazing bacteria and small phytoplankton cells. Functional group representing Fig. 5's \"Microzooplankton\" box; Mangal left its taxonomy field blank, so the label comes directly from Fig. 5. Structural mean trophic level computed from the aggregated qualitative links is 2.78 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 51.3
+      }
+    },
+    {
+      "id": "gelatinous-zooplankton",
+      "displayName": "Gelatinous zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.74,
+      "functionalRole": "primary-consumer",
+      "description": "Gelatinous zooplankton (jellyfish/salps and related gelatinous forms) as drawn in Fig. 5's \"gelatinous zooplankton\" box. Functional group pooled by the source into a single guild without species-level diet fractions; Mangal left its taxonomy field blank, so the label follows Fig. 5. Structural mean trophic level computed from the aggregated qualitative links is 3.74 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "crystal-krill",
+      "displayName": "Crystal krill",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crystal krill (ice krill, Euphausia crystallorophias), the single most important grazer of neritic diatoms on the shelf and a central prey item linking sea ice to top predators (Smith et al. sections 2(a) and 3). Kept at species resolution because Fig. 5's \"crystal krill\" box names this species (Antarctic krill E. superba occurs mainly near the shelf break and is not merged into this node). Structural mean trophic level computed from the aggregated qualitative links is 2.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid (cephalopod prey/predator compartment; Psychroteuthis glacialis is noted as important near the shelf break). Functional group using Fig. 5's \"squid\" box, which pools squid species rather than a single species. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 8.0,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "small-fish",
+      "displayName": "Small fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small shelf fishes dominated by Antarctic silverfish Pleuragramma antarcticum (>90% of mid-water fish biomass as subadults), with Trematomus bernacchii, Pagothenia borchgrevinki and myctophids near the shelf break listed in Table 2. Functional group pooling the \"small fish\" compartment exactly as Smith et al. Fig. 5 and Table 2 group them; Antarctic silverfish is the principal component and key prey alongside crystal krill. Structural mean trophic level computed from the aggregated qualitative links is 3.60 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 72.6
+      }
+    },
+    {
+      "id": "antarctic-toothfish",
+      "displayName": "Antarctic toothfish",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Antarctic toothfish (Dissostichus mawsoni), the largest fish in Antarctic waters and a voracious piscine predator feeding primarily on silverfish and also cephalopods and mysids. Kept as a species node per Table 2 (\"large fishes: Dissostichus mawsoni\") and section 2(b); Fig. 5 labels the box \"tooth-fish\". Mangal's taxonomy tag wrongly gave Dissostichus eleginoides (Patagonian toothfish) and is corrected here. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 36.0,
+        "y": 77.8
+      },
+      "alsoKnownAs": [
+        "Tooth-fish"
+      ]
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Baleen whales over the shelf (minke whales Balaenoptera bonaerensis are the dominant baleen whales over the inner shelf; blue whales and other large baleen whales occur near the shelf break, while Arnoux's beaked whale is mentioned separately in text). Functional group for Fig. 5's \"baleen whales\" box, pooled by the source. Structural mean trophic level computed from the aggregated qualitative links is 3.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 8.0,
+        "y": 57.0
+      }
+    },
+    {
+      "id": "leopard-seal",
+      "displayName": "Leopard seal",
+      "kind": "species",
+      "trophicLevel": 4.8,
+      "functionalRole": "top-consumer",
+      "description": "Leopard seal (Hydrurga leptonyx), a pack-ice seal of the Ross Sea top-predator guild (Table 2 and Fig. 5's \"leopard seals\" box). Kept as species resolution because the source names a single seal species in this compartment; plural label also noted. Structural mean trophic level computed from the aggregated qualitative links is 4.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 8.0,
+        "y": 96
+      },
+      "alsoKnownAs": [
+        "Leopard seals"
+      ]
+    },
+    {
+      "id": "crabeater-seal",
+      "displayName": "Crabeater seal",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabeater seal (Lobodon carcinophaga; written Lobodon carcinophagus in the source review), the most abundant seal over the Ross Sea shelf and a krill specialist feeding on crystal krill in Fig. 5. Kept at species resolution per Table 2/Fig. 5 compartment. Structural mean trophic level computed from the aggregated qualitative links is 3.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 57.0
+      },
+      "alsoKnownAs": [
+        "Crabeater seals"
+      ]
+    },
+    {
+      "id": "weddell-seal",
+      "displayName": "Weddell seal",
+      "kind": "species",
+      "trophicLevel": 4.8,
+      "functionalRole": "top-consumer",
+      "description": "Weddell seal (Leptonychotes weddellii), a fast-ice seal that feeds on toothfish (paper emphasizes intensive predation on toothfish and carcass detritus input to benthos) and silverfish. Kept at species resolution per Table 2 and Fig. 5's \"Weddell seals\" box. Structural mean trophic level computed from the aggregated qualitative links is 4.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 96
+      },
+      "alsoKnownAs": [
+        "Weddell seals"
+      ]
+    },
+    {
+      "id": "adelie-penguin",
+      "displayName": "Adelie penguin",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Adelie penguin (Pygoscelis adeliae; Ad\u00e9lie penguin), an ice-associated penguin preying on crystal krill and small fish (Antarctic silverfish) as documented in text and Fig. 5. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 64.0,
+        "y": 77.8
+      },
+      "alsoKnownAs": [
+        "Adelie penguins",
+        "Ad\u00e9lie penguin"
+      ]
+    },
+    {
+      "id": "emperor-penguin",
+      "displayName": "Emperor penguin",
+      "kind": "species",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "Emperor penguin (Aptenodytes forsteri), a top avian predator of the Ross Sea shelf feeding on small fish and crystal krill and preyed on by type B killer whales in the source web. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 4.60 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 96
+      },
+      "alsoKnownAs": [
+        "Emperor penguins"
+      ]
+    },
+    {
+      "id": "petrels",
+      "displayName": "Petrels",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Flighted petrels (Table 2 lists Pagodroma nivea and Thalassoica antarctica; text notes snow and Antarctic petrels and south polar skuas). Functional group pooling petrels into Fig. 5's single \"petrels\" compartment because the source web does not separate their diets. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "killer-whale-type-a",
+      "displayName": "Killer whale (type A)",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Killer whale type A (Orcinus orca ecotype A), the mammal-eating form feeding on baleen whales (minke whales) in Fig. 5. Functional group for an ecological ecotype compartment rather than a taxonomic species split: the source distinguishes three Orcinus orca types because their diets and prey differ. Structural mean trophic level computed from the aggregated qualitative links is 4.00 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 83.0
+      }
+    },
+    {
+      "id": "killer-whale-type-b",
+      "displayName": "Killer whale (type B)",
+      "kind": "functional-group",
+      "trophicLevel": 5.13,
+      "functionalRole": "top-consumer",
+      "description": "Killer whale type B (Orcinus orca ecotype B), a seal- and penguin-eating form linked in Fig. 5 to crabeater seals, Weddell seals and emperor penguins. Functional group for the source's ecotype compartment (not a separate species). Structural mean trophic level computed from the aggregated qualitative links is 5.13 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 50.0,
+        "y": 96
+      }
+    },
+    {
+      "id": "killer-whale-type-c",
+      "displayName": "Killer whale (type C)",
+      "kind": "functional-group",
+      "trophicLevel": 4.8,
+      "functionalRole": "top-consumer",
+      "description": "Killer whale type C (Orcinus orca ecotype C), the fish-eating form that feeds heavily on Antarctic toothfish (Pitman & Ensor 2003 cited in text: preys solely on fishes). Functional group for the source's third ecotype compartment of Orcinus orca. Structural mean trophic level computed from the aggregated qualitative links is 4.80 (producers and DOM fixed at TL 1).",
+      "layout": {
+        "x": 92.0,
+        "y": 96
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "adelie-penguin",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-toothfish",
+      "predator": "killer-whale-type-c",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-toothfish",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microzooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "pteropods",
+      "qualitative": true
+    },
+    {
+      "prey": "baleen-whales",
+      "predator": "killer-whale-type-a",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods-meroplankton",
+      "predator": "microzooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods-meroplankton",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "crabeater-seal",
+      "predator": "killer-whale-type-b",
+      "qualitative": true
+    },
+    {
+      "prey": "cryptophytes",
+      "predator": "microzooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "antarctic-toothfish",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "petrels",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "crystal-krill",
+      "predator": "squid",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "copepods-meroplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "crystal-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "pteropods",
+      "qualitative": true
+    },
+    {
+      "prey": "dom",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "emperor-penguin",
+      "predator": "killer-whale-type-b",
+      "qualitative": true
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "copepods-meroplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "copepods-meroplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "ice-algae",
+      "predator": "crystal-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "gelatinous-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "pteropods",
+      "qualitative": true
+    },
+    {
+      "prey": "phaeocystis",
+      "predator": "microzooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "phaeocystis",
+      "predator": "pteropods",
+      "qualitative": true
+    },
+    {
+      "prey": "pteropods",
+      "predator": "copepods-meroplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "pteropods",
+      "predator": "gelatinous-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "pteropods",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "antarctic-toothfish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "petrels",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "squid",
+      "qualitative": true
+    },
+    {
+      "prey": "weddell-seal",
+      "predator": "killer-whale-type-b",
+      "qualitative": true
+    }
+  ]
+}

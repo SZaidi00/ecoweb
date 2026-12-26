@@ -1,0 +1,620 @@
+{
+  "meta": {
+    "id": "potter-cove",
+    "name": "Potter Cove",
+    "location": "Potter Cove, King George Island, South Shetland Islands, Antarctica",
+    "biome": "marine",
+    "lat": -62.2333,
+    "lng": -58.6667,
+    "provenance": "composite",
+    "tagline": "Algal forest vs detritus in a glacier-retreating Antarctic fjord food web",
+    "citations": [
+      "Marina, T.I., Salinas, V., Cordone, G., Campana, G., Moreira, E., Deregibus, D., Torre, L., Sahade, R., Tati\u00e1n, M., Barrera Oro, E., De Troch, M., Doyle, S., Quartino, M.L., Saravia, L.A. & Momo, F.R. (2018). The Food Web of Potter Cove (Antarctica): complexity, structure and function. Estuarine, Coastal and Shelf Science 200: 141-151. https://doi.org/10.1016/j.ecss.2017.10.015.",
+      "Marina, T.I. et al. (2018) data deposit on figshare, 10.6084/m9.figshare.4498715 v4, Appendix_A.xlsx (309 link records with Predator, Prey, Reference and Method columns; MD5 bfd08b3b55182576abcf6526dc9e5902) and Appendix_B.xlsx (91 trophic species rows with Functional group and Taxonomic group; MD5 269cda0186bb1321d38096ccf977fade). https://doi.org/10.6084/m9.figshare.4498715"
+    ],
+    "sourceUrl": "https://doi.org/10.6084/m9.figshare.4498715",
+    "licenseNote": "Site-specific literature-compiled web: Marina et al. (2018) assembled the Potter Cove web from published Potter Cove gut-content and field/laboratory feeding observations rather than one new field survey, so provenance is labelled composite with the single paper and deposit cited. Each link in Appendix_A.xlsx carries its own literature reference and method (raw rows: gut content 147, in vitro observation 100, in situ observation 55, untagged 7). LICENSE: the figshare deposit declares no license (figshare API license field null; landing page states no license), so underlying data remain under default author copyright \u2014 used here with attribution of compiled facts and links, NOT labelled CC BY. Reuse requires citing Marina et al. (2018). Reconciliation of Appendix A and B: Appendix A has 309 link rows over 88 distinct raw node strings and 219 distinct raw (predator, prey) string pairs; Appendix B has 91 rows including pooled pairs (e.g. Hippo-Orcho *, Stylo-Myca *), non-A names, and a Degree column that does not match Appendix A link counts (sum of B Degree = 632 vs 2*309 = 618 raw link endpoints). We therefore build links directly and completely from Appendix A's explicit Predator/Prey records, normalising spelling and whitespace variants across A and B (Laternulla\u2192Laternula elliptica, Dendrilla antartica\u2192antarctica, Austrodoris kerguelensis\u2192kerguelenensis, Malacobelmnon\u2192Malacobelemnon daytoni, Urticinopsis antartica\u2192antarctica, Perknaster fuscus antarticus\u2192antarcticus, Notothenia rossii kept over B typo Nothotenia rossii, and Rosella antartica + Rosella sp. unified to Rossella sp. whose neighbour sets are identical). After normalisation and collapsing Rossella duplicates there are 211 distinct normalised species-level non-self links. Aggregation follows Appendix B's own Functional group column (23 nodes): six pairs/triples of related functional groups merged (three detritus/necromass groups into one detritus pool; Demospongiae+Hexactinellida into sponges; Polychaeta+Oligochaeta into annelid worms; Cnidaria+Pennatulacea into cnidarians; Bryozoa+Ascidiacea into sessile filterers; Isopoda+Malacostraca into isopods & mysids), while Antarctic krill Euphausia superba is shown as its own species node (source Taxonomic group Euphausiidae) rather than buried inside Appendix B's Amphipoda functional group. Edges are 100% qualitative because Appendix A publishes link presence and evidence method, not diet shares \u2014 no weights were invented. Within-pool links omitted per atlas convention (7 normalised species-level pairs / 7 raw Appendix A rows collapsed inside pools); all 64 inter-pool links deduplicated. Published Appendix B trophic levels and Degree values were not imposed because B's TL column includes artifacts for its own internal network (e.g. Squids TL=1.0 while source links show squids eaten by predators and eating prey; Degree totals disagree with A) \u2014 trophic levels here are structural prey-averaged TLs on the curated web with producers and detritus fixed at TL 1 (consumer pools with no cross-pool diet links in Appendix A anchored at their published Appendix B mean TL rather than left at an artificial TL 1) (2 TL inversions on qualitative links, reported not corrected). Pin (-62.2333, -58.6667) is 62\u00b014'S, 58\u00b040'W, the study-area coordinates of Potter Cove in Marina et al. (2018) and companion papers.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "brown-algae",
+      "displayName": "Brown macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Brown macroalgae (Phaeophyceae). Functional group using Appendix B's \"Brown algae\" functional group (Desmarestia, Ascoseira, Adenocystis, Phaeurus, Geminocarpus species), pooled by the source as a primary-producer guild. Aggregation statement: functional group pooling 6 source taxa (Adenocystis utricularis, Ascoseira mirabilis, Desmarestia anceps, Desmarestia antarctica, Desmarestia menziesii, Phaeurus antarcticus) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 8.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "detritus-necromass",
+      "displayName": "Detritus & necromass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter pools pooled from Appendix B functional groups \"Detritus (algae)\" (Fresh detritus), \"Detritus (feces)\" (Aged detritus) and \"Necromass\" (Necromass), which represent decaying organic material rather than separate living species. Aggregation statement: functional group pooling 3 source taxa (Aged detritus, Fresh detritus, Necromass) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 24.8,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "bryozoans-ascidians",
+      "displayName": "Bryozoans & ascidians",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bryozoans (Appendix A Camptoplites sp. and Cellarinella sp., corresponding to Appendix B's Bryozoa row) and ascidians (Ascidians) pooled as sessile filter-feeding suspension feeders because Appendix B's separate Bryozoa and Ascidiacea functional groups were merged to stay within 25 nodes. Aggregation statement: functional group pooling 3 source taxa (Ascidians, Camptoplites sp., Cellarinella sp.) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 8.0,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Gastropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Gastropod snails (herbivorous and predatory/scavenging forms). Functional group using Appendix B's \"Gastropoda\" functional group (Neobuccinum, Margarella, Austrodoris, Nacella, Laevilacunaria, Eatoniella), pooled by the source. Aggregation statement: functional group pooling 6 source taxa (Austrodoris kerguelenensis, Eatoniella sp., Laevilacunaria antarctica, Margarella antarctica, Nacella concinna, Neobuccinum eatoni) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.29 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 38.5
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Benthic & epiphytic diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Diatoms. Functional group pooling Appendix B's Diatoms rows \"Benthic diatoms\" and \"Epiphytic diatoms\" (source's own Diatoms functional group), separated from the broad Phytoplankton compartment as in the source. Aggregation statement: functional group pooling 2 source taxa (Benthic diatoms, Epiphytic diatoms) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 41.6,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Amphipod crustaceans (and related small crustacean amphipod rows as classified by the source's Functional group column). Functional group using Appendix B's \"Amphipoda\" grouping directly, pooling all amphipod species because their diets and degrees were grouped by the source into this guild; Antarctic krill is separated by its Euphausiidae taxonomic group. Source names pooled listed explicitly. Aggregation statement: functional group pooling 13 source taxa (Bovallia gigantea, Cheirimedon femoratus, Eurymera monticulosa, Gitanopsis antarctica, Gondogeneia antarctica, Hippomedon kergueleni, Hyperiids, Oradarea bidentata, Orchomene plebs, Paradexamine sp., Pontogeneiella sp., Prostebbingia gracilis, Waldeckia obesa) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.33 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "red-algae",
+      "displayName": "Red algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Red macroalgae (Rhodophyta). Functional group using Appendix B's own \"Red algae\" functional group (13 species rows in Appendix B, including Palmaria decipiens [spelt Palmaria dicipiens in Appendix B], Iridaea cordata, Plocamium cartilagineum and others), pooled by the source into one algal guild. Aggregation statement: functional group pooling 13 source taxa (Callophyllis atrosanguinea, Curdiea racovitzae, Georgiella confluens, Gigartina skottsbergii, Iridaea cordata, Myriogramme manginii, Neuroglossum delesseriae, Palmaria decipiens, Pantoneura plocamioides, Picconiella plumosa, Plocamium cartilagineum, Pyropia plocamiestris, Trematocarpus antarcticus) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 58.4,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-associated fishes. Functional group using Appendix B's \"Demersal fish\" functional group (nototheniids such as Notothenia coriiceps, Trematomus and Lepidonotothen species, icefish Chaenocephalus aceratus, harpagiferids, bathydraconids and myctophid Protomyctophum-linked rows from Appendix A), pooled into one fish guild per the source's own grouping. Aggregation statement: functional group pooling 8 source taxa (Chaenocephalus aceratus, Harpagifer antarcticus, Lepidonotothen nudifrons, Notothenia coriiceps, Notothenia rossii, Parachaenichthys charcoti, Trematomus bernacchi, Trematomus newnesi) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.89 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 54.1
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepod crustaceans. Functional group representing Appendix B's \"Copepoda\" row (Copepods compartment), pooled by the source and kept separate from its broad Zooplankton compartment. Aggregation statement: functional group pooling 1 source taxa (Copepods) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 18.5,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "sponges",
+      "displayName": "Sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sponges pooled from Appendix B functional groups Demospongiae and Hexactinellida (glass sponges), including the Rossella sponge label(s) Rossella sp. / Rosella antartica that Appendix A lists with identical neighbour sets (unified as Rossella sp.) and Stylo-Myca * pair row in B \u2014 links here come from Appendix A species rows; pooled into one suspension-feeding sponge guild. Aggregation statement: functional group pooling 5 source taxa (Dendrilla antarctica, Haliclonidae, Mycale acerata, Rossella sp., Stylocordyla borealis) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 29.0,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.84,
+      "functionalRole": "intermediate-consumer",
+      "description": "Echinoderms (sea stars, brittle stars and sea urchins). Functional group using Appendix B's \"Echinodermata\" functional group (Ophionotus, Sterechinus, Odontaster, Perknaster, Diplasterias species), which mixes predator and grazer echinoderms because the source groups them into one echinoderm functional group. Aggregation statement: functional group pooling 7 source taxa (Diplasterias brucei, Odontaster meridionalis, Odontaster validus, Ophionotus victoriae, Perknaster aurorae, Perknaster fuscus antarcticus, Sterechinus neumayeri) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.84 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 52.8
+      }
+    },
+    {
+      "id": "antarctic-krill",
+      "displayName": "Antarctic krill",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Antarctic krill kept at species resolution from Appendix B's species-level row (Taxonomic group Euphausiidae), placed in its own species compartment rather than the Amphipoda functional group; pooled by source as one species. Species node measured at species resolution in Appendix A/B. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 39.5,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "isopods-mysids",
+      "displayName": "Isopods & mysids",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crustaceans pooled from Appendix B functional groups Isopoda (Glyptonotus antarcticus, Plakarthrium punctatissimum, Serolis sp.) and Malacostraca (Mysida) \u2014 both malacostracan crustacean groups \u2014 into one crustacean pool. Aggregation statement: functional group pooling 3 source taxa (Glyptonotus antarcticus, Mysida, Serolis sp.) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.44 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 42.4
+      }
+    },
+    {
+      "id": "cnidarians",
+      "displayName": "Cnidarians",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cnidarians pooled from Appendix B functional groups Cnidaria (Hydrozoa and sea anemone Urticinopsis antarctica) and Pennatulacea (sea pen Malacobelemnon daytoni) into one sessile polyp guild. Aggregation statement: functional group pooling 3 source taxa (Hydrozoa, Malacobelemnon daytoni, Urticinopsis antarctica) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.61 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 46.9
+      }
+    },
+    {
+      "id": "green-algae",
+      "displayName": "Green macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Green macroalgae. Functional group using Appendix B's \"Green algae\" functional group (Monostroma hariotii, Lambia antarctica, Urospora penicilliformis, Ulothrix sp.), pooled by the source as a producer guild. Aggregation statement: functional group pooling 4 source taxa (Lambia antarctica, Monostroma hariotii, Ulothrix sp., Urospora penicilliformis) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 75.2,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bivalve molluscs. Functional group using Appendix B's \"Bivalvia\" functional group (Laternula elliptica and bivalve rows from Appendix A), pooled by the source. Aggregation statement: functional group pooling 1 source taxa (Laternula elliptica) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "annelid-worms",
+      "displayName": "Polychaete & oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Annelid worms pooled from Appendix B functional groups Polychaeta (Nereidae rows) and Oligochaeta (Oligochaetes) into one worm guild. Aggregation statement: functional group pooling 1 source taxa (Nereidae) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 60.5,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cephalopods (squid and octopus). Functional group using Appendix B's \"Cephalopoda\" functional group, which pools \"Squids\" and \"Octopus sp.\" together as one cephalopod compartment. Aggregation statement: functional group pooling 2 source taxa (Octopus sp., Squids) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 3.44 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "nemertean-worms",
+      "displayName": "Ribbon worms (Nemertea)",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Nemertean (ribbon) worms. Functional group representing Appendix B's \"Nemertea\" row (Parborlasia corrugatus) \u2014 a single species row grouped by source as its own functional group, described here as a functional-group compartment per source classification. Aggregation statement: functional group pooling 1 source taxa (Parborlasia corrugatus) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 3.24 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 50.0,
+        "y": 63.2
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton (unicellular planktonic algae). Functional group for Appendix B's \"Phytoplankton\" pool row, separate from the Diatoms rows as classified by the source. Aggregation statement: functional group pooling 1 source taxa (Phytoplankton) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 1.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 92.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "priapulid-worms",
+      "displayName": "Priapulid worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Priapulid (priapus) worms. Functional group for Appendix B's \"Priapulida\" row (Priapulids), pooled by source. Aggregation statement: functional group pooling 1 source taxa (Priapulids) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 71.0,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "salps",
+      "displayName": "Salps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Salps (tunicate plankton grazers). Functional group representing Appendix B's \"Salpida\" row (Salpidae), pooled by the source. Aggregation statement: functional group pooling 1 source taxa (Salpidae) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 81.5,
+        "y": 31.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "General zooplankton pool. Functional group for Appendix B's \"Zooplankton\" functional group row, which the source uses as a pooled plankton compartment rather than a single species. Aggregation statement: functional group pooling 1 source taxa (Zooplankton) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
+      "layout": {
+        "x": 92.0,
+        "y": 31.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amphipods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "isopods-mysids",
+      "qualitative": true
+    },
+    {
+      "prey": "annelid-worms",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "annelid-worms",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "annelid-worms",
+      "predator": "isopods-mysids",
+      "qualitative": true
+    },
+    {
+      "prey": "annelid-worms",
+      "predator": "priapulid-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-algae",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-algae",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-algae",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "bryozoans-ascidians",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bryozoans-ascidians",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cnidarians",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "isopods-mysids",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-necromass",
+      "predator": "sponges",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "priapulid-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "sponges",
+      "qualitative": true
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gastropods",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gastropods",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "gastropods",
+      "predator": "nemertean-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "green-algae",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "green-algae",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "isopods-mysids",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "isopods-mysids",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "isopods-mysids",
+      "predator": "nemertean-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bryozoans-ascidians",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "red-algae",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "red-algae",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "red-algae",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "demersal-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "echinoderms",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "gastropods",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "nemertean-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bryozoans-ascidians",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cnidarians",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "salps",
+      "qualitative": true
+    }
+  ]
+}

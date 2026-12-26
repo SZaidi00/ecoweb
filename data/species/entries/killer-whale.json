@@ -2,11 +2,8 @@
   "slug": "killer-whale",
   "name": "Killer whale",
   "kind": "functional-group",
-  "description": "Transient orca. Aggregation statement: Kept 1:1 as one source functional group (group_seq 1, label \"Transient orca\", the mammal-eating killer whale ecotype; taxon_descr not populated in deposit). Trophic level 5.097 is the official EcoBase balanced-model TL verbatim (rounded 3 d.p.). metrics.biomass = 0.0006 t/km\u00b2 wet weight (source group standing biomass). Diet weights are Q=B\u00d7Q/B-weighted averages of source diet proportions rounded to 6 d.p.; emitted cross-pool weights sum to 1.000000 (omitted within-pool/self-loop share 0.000000, external Import diet_imp share 0.000000; raw weights never renormalized).",
-  "sourceWeb": "aleutian-islands-1963",
-  "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Orcinus_orca"
-  },
+  "description": "Killer whales \u2014 apex predators modelled as a small standing stock preying on seals, birds, squid and fishes (base-model Appendix A.2 and Table 4 diet derivation). Aggregation statement: Matches the model's single Killer whales functional group (#2) at source resolution (Table A1/A2). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Penguins (25.0%), Other mesopelagic fishes (23.0%), Large deep-sea demersal fishes (23.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Reported biomass (metrics.biomass) = 9e-06 t km\u207b\u00b2 (standing biomass) (Subramaniam et al. (2020) Front. Mar. Sci. 7:641 Appendix Table A1, B column \u2014 source group value). Trophic level: published Table A1 Trophic level (5.3 in Data Sheet 1), kept verbatim.",
+  "sourceWeb": "kerguelen-plateau",
   "notes": [
     "Transient orca is the mammal-eating ecotype of killer whale (Orcinus orca) \u2014 a documented subset of the broader killer whale species nodes \u2014 overlapping resolution, not a separate species."
   ],
@@ -48,6 +45,15 @@
       }
     },
     {
+      "web": "kerguelen-plateau",
+      "webName": "Kerguelen Plateau",
+      "biome": "marine",
+      "node": "killer-whales",
+      "displayName": "Killer whales",
+      "kind": "functional-group",
+      "trophicLevel": 5.3
+    },
+    {
       "web": "weddell-sea",
       "webName": "Weddell Sea",
       "biome": "marine",
@@ -58,6 +64,15 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Killer_whale"
       }
+    },
+    {
+      "web": "western-antarctic-peninsula",
+      "webName": "Western Antarctic Peninsula (late 1990s baseline)",
+      "biome": "marine",
+      "node": "killer-whale",
+      "displayName": "Killer whale",
+      "kind": "species",
+      "trophicLevel": 4.723
     }
   ]
 }
