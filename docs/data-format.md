@@ -70,7 +70,7 @@ No additional top-level properties are allowed.
 | `functionalRole` | enum | yes | `producer`, `detritus`, `primary-consumer`, `intermediate-consumer`, or `top-consumer`. |
 | `description` | string | yes | Plain-language description. **Must include an aggregation statement when `kind` is not `"species"`** (see below). |
 | `externalLinks` | object | no | Optional `wikipedia` and/or `iNaturalist` absolute URLs for curious readers. No other keys. |
-| `alsoKnownAs` | string[] | no | Alternate display names for this node (e.g. `"Dogfish"` for a node displayed as "Small Shark"). Used by the species-index generator for exact-name grouping across webs. Curator-asserted only — never auto-generated. |
+| `alsoKnownAs` | string[] | no | Alternate display names for this node (e.g. `"Dogfish"` for a node displayed as "Small Shark"). Used by the species-index generator for exact-name grouping across webs. A name must describe the **whole** node: never list one member of a mixed pool (e.g. `"Copepods"` on a node pooling copepods, krill and fish larvae), because that merges the node into the wrong species page. Curator-asserted only — never auto-generated. |
 | `metrics` | object | no | Optional quantitative research metrics, kept clearly separate from the core structure: `biomass`, `respiration`, `import`, `export` (all numbers). Only include values the source actually reports, and state the units in the node's `description`. Never fabricate; omit the object when the source has none. |
 | `layout` | object | yes | Layout hint: `{ "x": 0–100, "y": 0–100 }` in the normalized coordinate space (see below). |
 
@@ -164,7 +164,13 @@ Run it with `npm run validate:data` (or `python3 scripts/pipeline/validate.py`; 
 - dangling edge references (`prey`/`predator` id matches no node)
 - duplicate node ids
 - non-species nodes whose description lacks an aggregation statement (the regex above)
+- an edge with weight 0 — leave the edge out, and mention the trace share in `licenseNote` if it matters
+- a predator whose weights sum to more than 1.03 — usually prey counted twice, two alternative diets added together, or a predator pool summed instead of averaged
+- a node at trophic level 1 whose `functionalRole` is not `producer` or `detritus`
+- a `licenseNote` that says "all N edges" when the web has a different number
 - `index.json` entries that are malformed, duplicated, missing a web file, or that mismatch the file's meta or node count; web files not registered in the index
+
+The diet-sum and trophic-level rules accept reviewed cases listed in `KNOWN_EXCEPTIONS` in `validate.py`. Each needs a reason, is printed as a warning on every run, and must be removed once the web is fixed. Never add one just to make a run pass.
 
 **Warnings** (printed, exit code stays 0):
 

@@ -16,6 +16,10 @@ from pathlib import Path
 import pytest
 
 PIPELINE_DIR = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PIPELINE_DIR))
+
+from validate import KNOWN_EXCEPTIONS  # noqa: E402
+
 VALIDATE_PY = PIPELINE_DIR / "validate.py"
 BUILD_INDEX_PY = PIPELINE_DIR / "build_index.py"
 CONVERT_PY = PIPELINE_DIR / "convert_template.py"
@@ -77,6 +81,65 @@ def test_warnings_do_not_fail_the_run() -> None:
     assert "isolated" in result.stdout
     assert "trophic-level inversion" in result.stdout
     assert "warning" in result.stdout
+
+
+def _validate_changed_web(tmp_path: Path, change) -> subprocess.CompletedProcess[str]:
+    """Apply ``change`` to the valid fixture and validate the result."""
+    web = json.loads((FIXTURES / "valid.web.json").read_text(encoding="utf-8"))
+    change(web)
+    path = tmp_path / "changed.web.json"
+    path.write_text(json.dumps(web), encoding="utf-8")
+    return run_validate(str(path))
+
+
+def _add_prey(web: dict, weight: float) -> None:
+    web["edges"].append({"prey": "small-shark", "predator": "zooplankton", "weight": weight})
+
+
+def test_zero_weight_is_rejected(tmp_path: Path) -> None:
+    result = _validate_changed_web(tmp_path, lambda web: _add_prey(web, 0))
+    assert result.returncode == 1
+    assert "weight is 0" in result.stdout
+
+
+def test_diet_above_one_whole_diet_is_rejected(tmp_path: Path) -> None:
+    result = _validate_changed_web(tmp_path, lambda web: _add_prey(web, 0.9))
+    assert result.returncode == 1
+    assert "diet weights sum to 1.800" in result.stdout
+
+
+def test_diet_sum_allows_rounding(tmp_path: Path) -> None:
+    result = _validate_changed_web(tmp_path, lambda web: _add_prey(web, 0.13))
+    assert result.returncode == 0, result.stdout
+
+
+def test_consumer_at_trophic_level_one_is_rejected(tmp_path: Path) -> None:
+    def change(web: dict) -> None:
+        web["nodes"][0]["functionalRole"] = "primary-consumer"
+
+    result = _validate_changed_web(tmp_path, change)
+    assert result.returncode == 1
+    assert "trophic level 1 but functionalRole" in result.stdout
+
+
+@pytest.mark.parametrize(
+    ("note", "code"),
+    [
+        ("All 3 retained edges are weighted.", 1),
+        ("All 2 retained edges are weighted.", 0),
+        ("Read from all 5,068 links in the source.", 0),
+    ],
+)
+def test_edge_count_in_license_note_must_match(tmp_path: Path, note: str, code: int) -> None:
+    result = _validate_changed_web(tmp_path, lambda web: web["meta"].update(licenseNote=note))
+    assert result.returncode == code, result.stdout
+
+
+def test_every_known_exception_is_still_needed() -> None:
+    """A fixed web must lose its exception, so the list cannot go stale."""
+    result = run_validate()
+    assert result.returncode == 0, result.stdout[-2000:]
+    assert result.stdout.count("known exception") == len(KNOWN_EXCEPTIONS)
 
 
 def _copy_valid_web(webs_dir: Path) -> dict:

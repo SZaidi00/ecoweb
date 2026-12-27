@@ -15,6 +15,7 @@
 
 ### For new ecosystem webs additionally
 
+- [ ] [Region checklist](https://github.com/SZaidi00/ecoweb/blob/main/docs/region-checklist.md) completed
 - [ ] `npm run build:index` committed
 - [ ] Node count ≤ 25; every non-species node states its aggregation
 - [ ] Every edge weight traceable to a citation; unverifiable edges are `qualitative`

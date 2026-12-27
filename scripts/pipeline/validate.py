@@ -18,6 +18,11 @@ Hard-fail rules (exit 1):
     * duplicate node ids
     * non-species nodes whose description lacks an aggregation statement
       (see AGGREGATION_RE below; documented in docs/data-format.md)
+    * a weight of exactly 0 (omit the edge instead)
+    * a predator whose weights sum to more than MAX_DIET_SUM
+    * a node at trophic level 1 that is not a producer or detritus
+    * a licenseNote that says "all N edges" when N is not the web's edge count
+      (the diet-sum and trophic-level rules allow KNOWN_EXCEPTIONS)
     * index.json entries that are malformed or do not match the actual
       web files (id/file name, name, biome, location, provenance, tagline,
       nodeCount)
@@ -83,6 +88,43 @@ AGGREGATION_RULE = (
 )
 
 
+# Diet shares are fractions of one diet, so they cannot add up to much more
+# than 1. The margin covers rounding in the source and in our pooling.
+MAX_DIET_SUM = 1.03
+
+BASAL_ROLES = {"producer", "detritus"}
+
+# "All 169 retained edges ..." — only wording that describes this web's own
+# edges. "Links" and unlisted words usually describe the source's raw matrix.
+EDGE_COUNT_RE = re.compile(
+    r"\ball (\d[\d,]*) (?:(?:retained|emitted|aggregated|shipped) )?edges\b", re.IGNORECASE
+)
+
+# Reviewed cases that break a rule on purpose or are still being checked
+# against the source. Key: (rule, web id, node id). Each one is printed as a
+# warning on every run. Add one only with a reason a reader can check.
+KNOWN_EXCEPTIONS: dict[tuple[str, str, str], str] = {
+    ("diet-sum", "chantuto-panzacola", "snappers"): (
+        "UNRESOLVED: 1.032 as recorded from the source's Table 4, but EcoBase "
+        "model 745 has no Macrobrachium in this diet; re-check the printed table"
+    ),
+    ("diet-sum", "laramie-basin-saline-wetlands", "caddisfly-larvae"): (
+        "UNRESOLVED: described shares add up to 110%; re-check Lovvorn 2023, "
+        "Appendix Table A1"
+    ),
+    ("basal-role", "bridge-brook-lake", "fish-eggs"): (
+        "animal eggs that do not feed; the source records no prey"
+    ),
+    ("basal-role", "chatham-rise", "bacteria"): "the source fixes bacteria at level 1",
+    ("basal-role", "herschel-island-tundra", "arthropods"): (
+        "consumers whose own diet the source does not record"
+    ),
+    ("basal-role", "otago-harbour-intertidal", "bacteria"): (
+        "heterotrophs whose own diet the source does not record"
+    ),
+}
+
+
 def load_schema(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -115,6 +157,17 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
             f"nodes: {len(nodes)} nodes exceed the curated {MAX_NODES}-node ceiling"
         )
 
+    meta = data.get("meta")
+    meta = meta if isinstance(meta, dict) else {}
+    web_id = meta.get("id")
+
+    def fail_unless_excepted(rule: str, node_id: str, message: str) -> None:
+        reason = KNOWN_EXCEPTIONS.get((rule, web_id, node_id))
+        if reason is None:
+            errors.append(message)
+        else:
+            warnings.append(f"known exception — {message} [{reason}]")
+
     node_ids: list[str] = []
     trophic_levels: dict[str, float] = {}
     for node in nodes:
@@ -128,6 +181,15 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
             level = node.get("trophicLevel")
             if isinstance(level, (int, float)):
                 trophic_levels[node_id] = float(level)
+                # --- Hard fail: only producers and detritus sit at level 1 ---
+                role = node.get("functionalRole")
+                if level == 1 and role not in BASAL_ROLES:
+                    fail_unless_excepted(
+                        "basal-role",
+                        node_id,
+                        f"node '{node_id}': trophic level 1 but functionalRole is "
+                        f"'{role}' — expected producer or detritus",
+                    )
 
         # --- Hard fail: aggregation statement on non-species nodes ---
         if node.get("kind") in ("functional-group", "life-stage-group"):
@@ -140,6 +202,7 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
 
     known_ids = set(node_ids)
     connected_ids: set[str] = set()
+    diet_sums: dict[str, float] = {}
 
     for edge in edges:
         if not isinstance(edge, dict):
@@ -159,6 +222,16 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                 continue
         connected_ids.update(id for id in (prey, predator) if id in known_ids)
 
+        # --- Hard fail: zero-weight edges ---
+        weight = edge.get("weight")
+        if isinstance(weight, (int, float)) and not isinstance(weight, bool):
+            if weight == 0:
+                errors.append(
+                    f"edge {prey} -> {predator}: weight is 0 — omit the edge and say "
+                    f"so in licenseNote if the source lists a trace share"
+                )
+            diet_sums[predator] = diet_sums.get(predator, 0.0) + weight
+
         # --- Warn: trophic-level inversions ---
         prey_level = trophic_levels.get(prey)
         predator_level = trophic_levels.get(predator)
@@ -168,6 +241,26 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                     f"edge {prey} -> {predator}: trophic-level inversion "
                     f"(predator level {predator_level} < prey level {prey_level}); "
                     f"legitimate for e.g. detritivory — please confirm intent"
+                )
+
+    # --- Hard fail: a diet cannot add up to more than one whole diet ---
+    for predator, total in diet_sums.items():
+        if round(total, 6) > MAX_DIET_SUM:
+            fail_unless_excepted(
+                "diet-sum",
+                predator,
+                f"node '{predator}': diet weights sum to {total:.3f} (limit "
+                f"{MAX_DIET_SUM}) — check for prey counted twice, two alternative "
+                f"diets added together, or a predator pool summed instead of averaged",
+            )
+
+    # --- Hard fail: edge count stated in the notes ---
+    license_note = meta.get("licenseNote")
+    if isinstance(license_note, str):
+        for match in EDGE_COUNT_RE.finditer(license_note):
+            if int(match[1].replace(",", "")) != len(edges):
+                errors.append(
+                    f"licenseNote says '{match[0]}' but the web has {len(edges)} edges"
                 )
 
     # --- Warn: isolated nodes ---
