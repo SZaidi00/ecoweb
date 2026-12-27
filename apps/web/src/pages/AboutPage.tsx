@@ -565,6 +565,11 @@ const webSources = [
     href: 'https://mangal.io/api/v2/network/1488',
     note: 'Rayner, Pusey, Pearson & Godfrey 2010, Marine and Freshwater Research 61(8):909–917, DOI 10.1071/MF09202; Mangal network 1488 downloaded via Mangal API. 66 source records (32 fish consumers and 34 prey items from gut-content and isotope study) pooled along fish family/order guilds and prey taxonomy into 24 functional-group/species nodes with 82 qualitative links (100% qualitative presence/absence; generic Fish prey pool kept separate from named fish species).',
   },
+  {
+    name: 'Tasmanian Seamounts Marine Reserve',
+    href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/407_407_Tasmanian_Seamounts_Marine_Reserve_(1992).json',
+    note: 'Bulman, Butler & Condie 2002 report to CSIRO Marine Research, Environment Australia and FRDC, A trophodynamic model for the Tasmanian Seamounts Marine Reserve (1992–1996 baseline; orange roughy and cold-water corals); balanced 25-group diet matrix of EcoBase #407 (dissemination_allow=true; official EcoBase host timed out globally on 2026-12-26, so official SOAP responses were obtained from the pinned GlobalPPREstimation mirror and cross-checked against AquaNet\'s graphml export and balanced trophic levels). All 25 groups kept 1:1 with 110 weighted diet-share links (114 positive cells minus 4 cannibalism self-loops; external Import shares of 0.20, 0.50 and 0.20 for pelagic sharks, tunas/billfishes and large pelagic fishes omitted without renormalisation); official balanced trophic levels and biomass (t/km² wet weight).',
+  },
 ]
 
 function ArrowUpRightIcon() {

@@ -1,0 +1,949 @@
+{
+  "meta": {
+    "id": "tasmanian-seamounts",
+    "name": "Tasmanian Seamounts Marine Reserve",
+    "location": "Tasmanian Seamounts Marine Reserve, off southern Tasmania, Australia",
+    "biome": "marine",
+    "lat": -44.4,
+    "lng": 147.2,
+    "provenance": "empirical",
+    "tagline": "Detritus loss collapses seamount corals; zooplankton loss cascades through squid to sharks and tunas",
+    "citations": [
+      "Bulman, C.M., Butler, A.J. & Condie, S. (2002). A trophodynamic model for the Tasmanian Seamounts Marine Reserve: links between pelagic and deepwater ecosystems. Report to CSIRO Marine Research, Environment Australia and the Fisheries Research and Development Corporation. CSIRO Marine Research, Hobart (Ecopath model #407: modelled period 1992–1996, area 370 km², depth 1000–2000 m).",
+      "EcoBase model #407 — Tasmanian Seamounts Marine Reserve (depositor Cathy Bulman; dissemination_allow=true; whole_food_web=true). Official registry card: https://ecobase.ecopath.org/php/protect/base_model.php?model=407 ; official SOAP endpoints: https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=407 and soap-client_output.php?no_model=407 . Live host unreachable at Stage 3 (2026-12-26); official SOAP responses obtained verbatim from public GitHub mirror idocarmel1/GlobalPPREstimation pinned at commit 7b2989fa2afce05130a198f67901d94c48cf7eec (common_reference_data/ecobase/models/407_407_Tasmanian_Seamounts_Marine_Reserve_(1992).json, sha256 42f165e259cb1d884004e2fddf0d2ccbacee8d7809cd95d383af213e422a953f, plus source_data/model_diet_datas.json, source_data/model_datas.json and source_data/model_metadatas.json)."
+    ],
+    "sourceUrl": "https://raw.githubusercontent.com/idocarmel1/GlobalPPREstimation/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/407_407_Tasmanian_Seamounts_Marine_Reserve_(1992).json",
+    "licenseNote": "Provenance, attribution and Stage-3 access route. Source is ONE balanced Ecopath model (Bulman, Butler & Condie 2002 agency report; EcoBase model #407, model_year 1992, model_period 4 = 1992–1996 per Stage-2 live card, area 370 km², depth 1000–2000 m, currency_units=WetWeight; report cited by the grey-literature citability precedent of shipped east-bass-strait and north-west-shelf). Provenance badge is 'empirical' because every node, link weight, biomass and trophic level comes from this single published model, not multiple independent studies. Copyright in the underlying report rests with CSIRO/authors; model parameters and diet fractions are facts extracted from the publicly disseminated EcoBase deposit (dissemination_allow=true) and cited with full attribution.\n\nMatrix access (closing Stage-2/Stage-3 gate). Verified spec verified/aus-tasmania-alps.md confirmed EcoBase #407 card (25 groups, 1 fleet) but left the diet matrix unopened; the card offered no download button and the legacy soap-client URL returned 'File not found' (Stage 2 omitted the /webser/ path segment used by the official web service). At Stage 3 on 2026-12-26 the correct official endpoints (https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=407 and https://ecobase.ecopath.org/php/soap-client.php?no_model=407) timed out on TCP connect, and ecobase.ecopath.org (194.167.76.139:443) also timed out from three external check-host.net probes (Stockholm, Istanbul, Kyiv) and from a remote fetch service — i.e. a live-host/server outage, not a paywall or permission denial. Internet Archive had no snapshots of the soap-client URLs, and the 2002 report PDF was not located open online (Bulman, Butler & Condie 2002 report citation verified; Google Books id SD0FtwAACAAJ metadata only). Official SOAP XML responses (parsed to JSON via xmltodict by the documented scraper in that repo's fetch_models_data.ipynb) were therefore obtained from the public GitHub mirror idocarmel1/GlobalPPREstimation at pinned commit 7b2989fa2afce05130a198f67901d94c48cf7eec — the exact mirror and commit already used for shipped port-phillip-bay, aleutian-islands-1963 and moreton-bay. Files and SHA-256 checksums: common_reference_data/ecobase/models/407_407_Tasmanian_Seamounts_Marine_Reserve_(1992).json (55,717 bytes, sha256 42f165e259cb1d884004e2fddf0d2ccbacee8d7809cd95d383af213e422a953f; parsed object verified == entry '407' of common_reference_data/ecobase/source_data/model_diet_datas.json, sha256 0291588b98c858fcab00a3e2e8acfb3f015ce0685514e40fc6238831fc849b3b), balanced output parameters/TLs from source_data/model_datas.json (2,517,977 bytes, sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d), metadata from source_data/model_metadatas.json (sha256 d4565656be940d04acbf539c0fb92a90916bb6e99d0735eea5c114980347a06d). Companion input-biomass values in the input JSON (full float precision) are used for metrics.biomass; they agree with model_datas.json balanced output biomass to its 6-decimal print precision (e.g. group 15: 3.59265351 vs 3.592654).\n\nIndependent cross-checks and link checksum. Model metadata geographic_extent is 'BOX(147 -44.5,147.4 -44.3)' — pin lat/lng (-44.4, 147.2) is that box's centre (EcoBase model area 370 km²). Every consumer column satisfies sum(proportion) + diet_imp = 1 within 5e-4: 20 of the 23 consumers sum to 1.0 within 1e-6 (three of those carrying float32-printed diet_imp values such as 0.199999973), and the other three show print/rounding sums of 0.99993 (group 6 Roughy), 1.00046 (group 7 Warty oreo) and 0.99996 (group 10 Benthopelagic fish) — kept verbatim, never renormalized. All diet_descr lists were identical across two separately fetched mirror snapshots (per-model file vs model_diet_datas.json bulk dump). Independent cross-check against AquaNet's graphml export of the same model (davtorre/AquaNet, dataset/Tasmanian Seamounts Marine Reserve (1992).graphml): all 25 AquaNet v_Biomass values match our XML biomass within 1e-5, all 25 AquaNet trophic_level values match the official soap-client_output.php tl values to 4 decimal places, and AquaNet's 138 directed edges (source = prey, target = predator) contain all 110 of our off-diagonal feeding links plus the exact 4 cannibalism self-loops plus 24 flow-to-detritus arrows (groups 1–24 pointing into detritus #25, which are mortality/waste flows rather than diet items). This also closes Stage 1's unverified '114 links' note: the XML matrix has exactly 114 positive proportion cells = 110 off-diagonal feeding links + 4 diagonal cannibalism cells.\n\nEdges and weights. 110 weighted edges (100% weighted, 0 qualitative edges; all weights are verbatim float(x['proportion']) XML diet fractions with full float precision, never rounded or renormalized). Edge direction in our JSON is prey → predator ('prey' is eaten by 'predator'); XML diet_descr belongs to each predator group (column predator, entry prey_seq) and orientation was verified both by TL recursion and by AquaNet edge direction. Omitted per house convention: (1) 4 cannibalism self-loops — group 12 Shallow migratory small fish 0.06, group 14 Non-migratory small fish 0.05, group 17 Epibenthos 0.05, group 23 Zooplankton 0.10; (2) external diet Import (diet_imp) for the 3 groups importing food from outside the 370 km² domain — group 1 Pelagic sharks 0.2 (in-web weights sum 0.8), group 2 Tunas billfishes 0.5 (in-web weights sum 0.5), group 9 Lge pelagic fishes 0.199999973 (in-web weights sum ~0.8); and (3) zero-proportion cells in diet_descr (15 zero entries: one each in 14 consumer groups plus one placeholder in Phytoplankton #24; Detritus #25 has no diet entries at all). Disclosed source quirks kept verbatim: Pelagic sharks has small 0.045 Detritus and 0.045 Zooplankton diet cells alongside Large squid 0.51 and Large pelagic fishes 0.2; the model's internal description notes 'detritus @ 100 t' (so Detritus metrics.biomass = 100 is a fixed author setting) and 'ee of megabenthos set @ 0.8' (balanced output ee for megabenthos group 19 is 0.8, and detritus ee is computed as 0.5351543). All 25 nodes have at least one edge (0 isolated).\n\nNode granularity and provenance honesty. The source model already has exactly 25 groups, so all 25 groups are mapped 1:1 to 25 nodes with zero merges and zero splits. Every node has kind='functional-group' (including group 6 Roughy, displayed as Orange roughy because Stage 1, the companion Bulman thesis and the seamount fishery literature identify the roughy compartment as orange roughy — kept kind='functional-group' as in the shipped Chatham Rise web because the group's XML taxon_descr species list is empty). No species lists were invented; taxon membership is stated only to the extent given by the group label and model domain context, and every node description carries an explicit aggregation statement. External Import shares are disclosed per node, and in cascade mode the app's simulateRemoval normalizes each consumer's losses over its documented in-web intake.\n\nTrophic levels and inversions. Published balanced TLs from official soap-client_output.php are used verbatim at 2 decimals (never recomputed from the reduced web). Check of the full unreduced matrix with Ecopath's recursion TL_i = 1 + sum_j DC_ij * TL_j + diet_imp * 1.0 (basal groups 24–25 fixed at TL 1, self-loops included) matches 22 of 25 published balanced TLs to ≤0.0016 (21 to <0.00005; Warty oreo differs by 0.0016 due to its 1.00046 diet sum). The 3 exceptions are exactly the 3 Import-consuming groups (Pelagic sharks naive 3.9335 vs balanced 4.5129; Tunas billfishes 3.2934 vs 4.7480; Large pelagic fishes 3.5351 vs 3.9189) because EcoBase assigns external imported food a higher effective trophic level than 1 (implied external prey TL ≈ 3.90 for pelagic sharks and tunas, ≈ 2.92 for large pelagic fishes). On the drawn web with 2-dp TLs there are 9 trophic-level inversions, all source-inherent omnivory/scavenging links kept for trophic honesty: Orange roughy (4.36) eaten by Scavengers (3.22); Benthopelagic fishes (3.54) eaten by Scavengers (3.22); Non-migratory small fishes (4.0) eaten by Scavengers (3.22); Large squid (3.7) eaten by Scavengers (3.22); Benthopelagic fishes (3.54) eaten by Other oreos (3.43); Large squid (3.7) eaten by Other oreos (3.43); Benthopelagic fishes (3.54) eaten by Benthic fishes (3.25); Small squid (3.38) eaten by Shallow migratory small fishes (3.18); Non-migratory small fishes (4.0) eaten by Small squid (3.38).\n\nLayout hints and cascade sanity. node.layout stores curated deterministic seed coordinates in normalized 0–100 space (y band hints 5/27/50/73/95 matching the app's five canonical trophic bands — band 1 Producers & detritus: 2 nodes; band 2 Primary consumers: 6; band 3 Mid-level consumers: 7; band 4 Upper-level consumers: 5; band 5 Apex predators: 5 — with initial x spread ordered by trophic level and source group number); the renderer refines positions via 24 deterministic barycenter sweeps on band-center y. Production simulateRemoval checks: removing Detritus collapses 4 nodes (corals, epibenthos and infauna in wave 1; benthic fishes in wave 2) across a 3-wave ripple; removing Zooplankton collapses 5 nodes (deep and shallow migratory small fishes in wave 1; large squid, non-migratory small fishes and small squid in wave 2) across 3 waves, leaving orange roughy, warty oreo, tunas and pelagic sharks severely stressed in wave 3. Removing Orange roughy itself collapses 0 nodes and releases 9 prey nodes in this pre-fishing balanced model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "pelagic-sharks",
+      "displayName": "Pelagic sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.51,
+      "functionalRole": "top-consumer",
+      "description": "Open-water sharks preying mainly on large squid and large pelagic fishes over the seamounts. Aggregation statement: Matches source functional group #1 (source label \"Pelagic sharks\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Large squid (51.0%), Large pelagic fishes (20.0%), Zooplankton (4.5%); drawn in-web weights sum to 0.8000 and are kept verbatim without renormalization. Omitted non-edge items: external diet Import share 0.200000 from outside the model domain omitted per atlas convention. Standing biomass (metrics.biomass) = 0.04267 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.51 is the official balanced EcoBase trophic level (4.512875) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.04267
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "tunas-billfishes",
+      "displayName": "Tunas and billfishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.75,
+      "functionalRole": "top-consumer",
+      "description": "Migratory tunas and billfishes visiting the seamount waters, eating squid and pelagic fishes. Aggregation statement: Matches source functional group #2 (source label \"Tunas  billfishes\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Large squid (27.0%), Large pelagic fishes (21.0%), Zooplankton (0.8%); drawn in-web weights sum to 0.5000 and are kept verbatim without renormalization. Omitted non-edge items: external diet Import share 0.500000 from outside the model domain omitted per atlas convention. Standing biomass (metrics.biomass) = 0.02675 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.75 is the official balanced EcoBase trophic level (4.747952) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.02675
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "demersal-sharks",
+      "displayName": "Demersal sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.47,
+      "functionalRole": "top-consumer",
+      "description": "Deep-sea bottom-associated sharks hunting small and benthopelagic fishes near the seamount slopes. Aggregation statement: Matches source functional group #3 (source label \"Demersal sharks\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Deep migratory small fishes (40.6%), Benthopelagic fishes (31.1%), Non-migratory small fishes (24.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 0.6 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.47 is the official balanced EcoBase trophic level (4.47368) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.6
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "scavengers",
+      "displayName": "Scavengers",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Deep-sea carrion feeders eating detritus and carcasses alongside small fishes and crustaceans. Aggregation statement: Matches source functional group #4 (source label \"Scavengers\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Detritus (52.0%), Non-migratory small fishes (24.6%), Benthopelagic fishes (10.3%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 25 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.22 is the official balanced EcoBase trophic level (3.21995) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 25.0
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "alepocephalids",
+      "displayName": "Alepocephalids",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Deep-sea slickheads (alepocephalid fishes) feeding overwhelmingly on gelatinous zooplankton. Aggregation statement: Matches source functional group #5 (source label \"Alepocephalids\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Gelatinous zooplankton (98.4%), Deep migratory small fishes (1.0%), Corals (0.3%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 0.19 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.29 is the official balanced EcoBase trophic level (3.286995) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.19
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "orange-roughy",
+      "displayName": "Orange roughy",
+      "kind": "functional-group",
+      "trophicLevel": 4.36,
+      "functionalRole": "top-consumer",
+      "description": "Orange roughy functional compartment (the deep-sea seamount trawl target, Hoplostethus atlanticus) preying on small fishes, crustaceans and squid. Aggregation statement: Matches source functional group #6 (source label \"Roughy\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Non-migratory small fishes (31.5%), Benthopelagic fishes (23.3%), Pelagic crustaceans (18.3%); drawn in-web weights sum to 0.9999 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 10 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.36 is the official balanced EcoBase trophic level (4.363902) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 10.0
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "warty-oreo",
+      "displayName": "Warty oreo",
+      "kind": "functional-group",
+      "trophicLevel": 4.44,
+      "functionalRole": "top-consumer",
+      "description": "Warty oreo deep-sea fish compartment preying on non-migratory small fishes, megabenthos and small squid. Aggregation statement: Matches source functional group #7 (source label \"Warty oreo\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Non-migratory small fishes (47.7%), Megabenthos (21.0%), Small squid (16.7%); drawn in-web weights sum to 1.0005 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 0.006 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.44 is the official balanced EcoBase trophic level (4.441177) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.006
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 95
+      }
+    },
+    {
+      "id": "other-oreos",
+      "displayName": "Other oreos",
+      "kind": "functional-group",
+      "trophicLevel": 3.43,
+      "functionalRole": "intermediate-consumer",
+      "description": "Oreo dories other than warty oreo, feeding mainly on gelatinous zooplankton with squid and benthic prey. Aggregation statement: Matches source functional group #8 (source label \"Other oreos\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Gelatinous zooplankton (79.0%), Large squid (7.3%), Megabenthos (7.3%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 30 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.43 is the official balanced EcoBase trophic level (3.433117) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 30.0
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "large-pelagic-fishes",
+      "displayName": "Large pelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Large open-water fishes eating gelatinous zooplankton, deep migratory small fish and benthopelagic fish. Aggregation statement: Matches source functional group #9 (source label \"Lge pelagic fishes\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Gelatinous zooplankton (26.6%), Deep migratory small fishes (26.0%), Benthopelagic fishes (13.4%); drawn in-web weights sum to 0.8000 and are kept verbatim without renormalization. Omitted non-edge items: external diet Import share 0.200000 from outside the model domain omitted per atlas convention. Standing biomass (metrics.biomass) = 0.3034883 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.92 is the official balanced EcoBase trophic level (3.918863) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 0.3034883
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "benthopelagic-fishes",
+      "displayName": "Benthopelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes living just above the seafloor, eating benthic and pelagic invertebrates and zooplankton. Aggregation statement: Matches source functional group #10 (source label \"Benthopelagic fish\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (30.3%), Megabenthos (23.2%), Pelagic crustaceans (12.8%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 12 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.54 is the official balanced EcoBase trophic level (3.54086) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 12.0
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "benthic-fishes",
+      "displayName": "Benthic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-dwelling fishes eating infauna and epibenthos. Aggregation statement: Matches source functional group #11 (source label \"Benthic fish\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Infauna (43.5%), Epibenthos (43.0%), Megabenthos (8.7%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 3.3 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.25 is the official balanced EcoBase trophic level (3.252676) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 3.3
+      },
+      "layout": {
+        "x": 60.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "shallow-migratory-small-fishes",
+      "displayName": "Shallow migratory small fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes making shallower migratory excursions, feeding mainly on zooplankton. Aggregation statement: Matches source functional group #12 (source label \"Shallow migratory small fish\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (93.0%), Pelagic crustaceans (0.8%), Small squid (0.2%); drawn in-web weights sum to 0.9400 and are kept verbatim without renormalization. Omitted non-edge items: cannibalism self-loop 0.06 omitted per atlas convention. Standing biomass (metrics.biomass) = 29 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.18 is the official balanced EcoBase trophic level (3.180476) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 29.0
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "deep-migratory-small-fishes",
+      "displayName": "Deep migratory small fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes making deep migratory excursions, feeding mainly on zooplankton. Aggregation statement: Matches source functional group #13 (source label \"Deep migratory small fish\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (90.0%), Shallow migratory small fishes (5.0%), Pelagic crustaceans (5.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 40 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.18 is the official balanced EcoBase trophic level (3.181246) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 40.0
+      },
+      "layout": {
+        "x": 39.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "non-migratory-small-fishes",
+      "displayName": "Non-migratory small fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Small fishes staying over the seamounts rather than migrating vertically, eating other small fishes and crustaceans. Aggregation statement: Matches source functional group #14 (source label \"Non-migratory small fish\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Deep migratory small fishes (34.7%), Shallow migratory small fishes (32.0%), Zooplankton (18.0%); drawn in-web weights sum to 0.9500 and are kept verbatim without renormalization. Omitted non-edge items: cannibalism self-loop 0.05 omitted per atlas convention. Standing biomass (metrics.biomass) = 32 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 4.0 is the official balanced EcoBase trophic level (3.999641) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 32.0
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "large-squid",
+      "displayName": "Large squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large squid preying on small migratory fishes, crustaceans and smaller squid. Aggregation statement: Matches source functional group #15 (source label \"Lge squid\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (40.0%), Shallow migratory small fishes (30.0%), Deep migratory small fishes (10.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 3.59265351 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.7 is the official balanced EcoBase trophic level (3.699074) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 3.59265351
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "small-squid",
+      "displayName": "Small squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small squid eating zooplankton, pelagic crustaceans and small fishes. Aggregation statement: Matches source functional group #16 (source label \"Small squid\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (65.0%), Pelagic crustaceans (20.0%), Shallow migratory small fishes (5.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 2.767264 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 3.38 is the official balanced EcoBase trophic level (3.379179) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 2.767264
+      },
+      "layout": {
+        "x": 81.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "epibenthos",
+      "displayName": "Epibenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.34,
+      "functionalRole": "primary-consumer",
+      "description": "Animals living on the seafloor surface, with a detritus-heavy diet plus zooplankton and smaller bottom animals. Aggregation statement: Matches source functional group #17 (source label \"Epibenthos\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Detritus (70.0%), Zooplankton (20.0%), Infauna (5.0%); drawn in-web weights sum to 0.9500 and are kept verbatim without renormalization. Omitted non-edge items: cannibalism self-loop 0.05 omitted per atlas convention. Standing biomass (metrics.biomass) = 8.016362 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.34 is the official balanced EcoBase trophic level (2.339181) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 8.016362
+      },
+      "layout": {
+        "x": 68.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "infauna",
+      "displayName": "Infauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Burrowing seafloor animals modelled as feeding entirely on detritus. Aggregation statement: Matches source functional group #18 (source label \"Infauna\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Detritus (100.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 16.0538883 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.0 is the official balanced EcoBase trophic level (2) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 16.0538883
+      },
+      "layout": {
+        "x": 20.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "megabenthos",
+      "displayName": "Megabenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large bottom-dwelling invertebrates eating zooplankton, infauna, detritus and epibenthos. Aggregation statement: Matches source functional group #19 (source label \"Megabenthos\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Zooplankton (35.0%), Infauna (30.0%), Detritus (30.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 6.49165535 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.76 is the official balanced EcoBase trophic level (2.755848) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 6.49165535
+      },
+      "layout": {
+        "x": 18.5,
+        "y": 50
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Corals",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Cold-water benthic corals of the seamounts (vulnerable to bottom trawling), modelled as feeding on detritus and zooplankton. Aggregation statement: Matches source functional group #20 (source label \"Corals\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Detritus (80.0%), Zooplankton (20.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 2.25 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.22 is the official balanced EcoBase trophic level (2.222222) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 2.25
+      },
+      "layout": {
+        "x": 44.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "gelatinous-zooplankton",
+      "displayName": "Gelatinous zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.28,
+      "functionalRole": "primary-consumer",
+      "description": "Jellyfish and other gelatinous plankton eating phytoplankton, zooplankton and detritus. Aggregation statement: Matches source functional group #21 (source label \"Gelatinous zooplankton\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Phytoplankton (50.0%), Zooplankton (25.0%), Detritus (25.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 8 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.28 is the official balanced EcoBase trophic level (2.277778) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 8.0
+      },
+      "layout": {
+        "x": 56.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "pelagic-crustaceans",
+      "displayName": "Pelagic crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "primary-consumer",
+      "description": "Open-water crustaceans eating phytoplankton and zooplankton. Aggregation statement: Matches source functional group #22 (source label \"Pelagic crustaceans\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Phytoplankton (60.0%), Zooplankton (40.0%); drawn in-web weights sum to 1.0000 and are kept verbatim without renormalization. Standing biomass (metrics.biomass) = 5 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.44 is the official balanced EcoBase trophic level (2.444444) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 5.0
+      },
+      "layout": {
+        "x": 80.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "General zooplankton compartment eating phytoplankton and detritus. Aggregation statement: Matches source functional group #23 (source label \"Zooplankton\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Largest documented in-web diet shares: Phytoplankton (60.0%), Detritus (30.0%); drawn in-web weights sum to 0.9000 and are kept verbatim without renormalization. Omitted non-edge items: cannibalism self-loop 0.10 omitted per atlas convention. Standing biomass (metrics.biomass) = 14 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 2.11 is the official balanced EcoBase trophic level (2.111111) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 14.0
+      },
+      "layout": {
+        "x": 32.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Photosynthetic plankton — the primary producer base of the seamount pelagic food web. Aggregation statement: Matches source functional group #24 (source label \"Phytoplankton\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Basal compartment (no consumer diet column in the matrix). Standing biomass (metrics.biomass) = 17 t/km² wet weight from EcoBase #407 balanced group parameters. Trophic level 1.0 is the official balanced EcoBase trophic level (1) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 17.0
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter pool receiving dead matter and waste and feeding benthic deposit feeders and scavengers. Aggregation statement: Matches source functional group #25 (source label \"Detritus\") 1:1 at model resolution — a functional group pooling the taxa Bulman et al. (2002) modelled together in this compartment. EcoBase's taxon_descr field is empty for this group, so no finer species split or unverified species list is asserted. Basal compartment (no consumer diet column in the matrix). Standing biomass (metrics.biomass) = 100 t/km² wet weight from EcoBase #407 balanced group parameters (author-set baseline value of 100 t/km² per the model's internal notes). Trophic level 1.0 is the official balanced EcoBase trophic level (1) rounded to 2 decimals.",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "large-pelagic-fishes",
+      "predator": "pelagic-sharks",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-squid",
+      "predator": "pelagic-sharks",
+      "weight": 0.51
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-sharks",
+      "weight": 0.045
+    },
+    {
+      "prey": "detritus",
+      "predator": "pelagic-sharks",
+      "weight": 0.045
+    },
+    {
+      "prey": "large-pelagic-fishes",
+      "predator": "tunas-billfishes",
+      "weight": 0.21
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "tunas-billfishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "tunas-billfishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "large-squid",
+      "predator": "tunas-billfishes",
+      "weight": 0.27
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "tunas-billfishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "tunas-billfishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "tunas-billfishes",
+      "weight": 0.008
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "demersal-sharks",
+      "weight": 0.311
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "demersal-sharks",
+      "weight": 0.406
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "demersal-sharks",
+      "weight": 0.24
+    },
+    {
+      "prey": "large-squid",
+      "predator": "demersal-sharks",
+      "weight": 0.018
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "demersal-sharks",
+      "weight": 0.023
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "orange-roughy",
+      "predator": "scavengers",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "scavengers",
+      "weight": 0.103
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "scavengers",
+      "weight": 0.027
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "scavengers",
+      "weight": 0.246
+    },
+    {
+      "prey": "large-squid",
+      "predator": "scavengers",
+      "weight": 0.041
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "scavengers",
+      "weight": 0.004
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "scavengers",
+      "weight": 0.007
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "scavengers",
+      "weight": 0.042
+    },
+    {
+      "prey": "detritus",
+      "predator": "scavengers",
+      "weight": 0.52
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "alepocephalids",
+      "weight": 0.0100001572
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "alepocephalids",
+      "weight": 0.001734144
+    },
+    {
+      "prey": "corals",
+      "predator": "alepocephalids",
+      "weight": 0.00299951
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "alepocephalids",
+      "weight": 0.9838392
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "alepocephalids",
+      "weight": 0.001429156
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "orange-roughy",
+      "weight": 0.23298949
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "orange-roughy",
+      "weight": 0.124994367
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "orange-roughy",
+      "weight": 0.3149858
+    },
+    {
+      "prey": "small-squid",
+      "predator": "orange-roughy",
+      "weight": 0.075
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "orange-roughy",
+      "weight": 0.009588316
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "orange-roughy",
+      "weight": 0.0487427
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "orange-roughy",
+      "weight": 0.008527655
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "orange-roughy",
+      "weight": 0.1831592
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "orange-roughy",
+      "weight": 0.00194653
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "warty-oreo",
+      "weight": 0.0520531
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "warty-oreo",
+      "weight": 0.476927042
+    },
+    {
+      "prey": "small-squid",
+      "predator": "warty-oreo",
+      "weight": 0.1666
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "warty-oreo",
+      "weight": 0.0145687982
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "warty-oreo",
+      "weight": 0.209767923
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "warty-oreo",
+      "weight": 0.01434116
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "warty-oreo",
+      "weight": 0.06620456
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "other-oreos",
+      "weight": 0.00497265
+    },
+    {
+      "prey": "large-squid",
+      "predator": "other-oreos",
+      "weight": 0.07339449
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "other-oreos",
+      "weight": 0.07339449
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "other-oreos",
+      "weight": 0.790307
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "other-oreos",
+      "weight": 0.05793138
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.134
+    },
+    {
+      "prey": "shallow-migratory-small-fishes",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.116
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.26
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.266
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.024
+    },
+    {
+      "prey": "benthic-fishes",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.06800925
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.104014143
+    },
+    {
+      "prey": "small-squid",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.0150020393
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.120016314
+    },
+    {
+      "prey": "infauna",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.0100013595
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.232031539
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.020002719
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.128017411
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthopelagic-fishes",
+      "weight": 0.302864045
+    },
+    {
+      "prey": "benthopelagic-fishes",
+      "predator": "benthic-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "benthic-fishes",
+      "weight": 0.43
+    },
+    {
+      "prey": "infauna",
+      "predator": "benthic-fishes",
+      "weight": 0.435
+    },
+    {
+      "prey": "megabenthos",
+      "predator": "benthic-fishes",
+      "weight": 0.087
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "benthic-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-squid",
+      "predator": "shallow-migratory-small-fishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "shallow-migratory-small-fishes",
+      "weight": 0.008
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shallow-migratory-small-fishes",
+      "weight": 0.93
+    },
+    {
+      "prey": "shallow-migratory-small-fishes",
+      "predator": "deep-migratory-small-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "deep-migratory-small-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "deep-migratory-small-fishes",
+      "weight": 0.9
+    },
+    {
+      "prey": "shallow-migratory-small-fishes",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.32
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.347
+    },
+    {
+      "prey": "small-squid",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "gelatinous-zooplankton",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "non-migratory-small-fishes",
+      "weight": 0.18
+    },
+    {
+      "prey": "shallow-migratory-small-fishes",
+      "predator": "large-squid",
+      "weight": 0.3
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "large-squid",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-squid",
+      "predator": "large-squid",
+      "weight": 0.1
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "large-squid",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-squid",
+      "weight": 0.4
+    },
+    {
+      "prey": "shallow-migratory-small-fishes",
+      "predator": "small-squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "deep-migratory-small-fishes",
+      "predator": "small-squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "non-migratory-small-fishes",
+      "predator": "small-squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-crustaceans",
+      "predator": "small-squid",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-squid",
+      "weight": 0.65
+    },
+    {
+      "prey": "infauna",
+      "predator": "epibenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "epibenthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "epibenthos",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "infauna",
+      "weight": 1.0
+    },
+    {
+      "prey": "epibenthos",
+      "predator": "megabenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "infauna",
+      "predator": "megabenthos",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "megabenthos",
+      "weight": 0.35
+    },
+    {
+      "prey": "detritus",
+      "predator": "megabenthos",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals",
+      "weight": 0.8
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "gelatinous-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-crustaceans",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pelagic-crustaceans",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.3
+    }
+  ]
+}
