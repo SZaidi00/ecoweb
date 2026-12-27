@@ -1,0 +1,1221 @@
+{
+  "meta": {
+    "id": "port-phillip-bay",
+    "name": "Port Phillip Bay",
+    "location": "Port Phillip Bay, Victoria, Australia",
+    "biome": "estuary",
+    "lat": -38.0843,
+    "lng": 144.7523,
+    "provenance": "empirical",
+    "tagline": "Sharks anchor policy trade-offs in this model of Melbourne’s Port Phillip Bay",
+    "citations": [
+      "Fulton, B. & Smith, T. (2002). Ecosim Case Study: Port Phillip Bay, Australia. In T. Pitcher & K. Cochrane (eds), The Use of Ecosystem Models to Investigate Multispecies Management Strategies for Capture Fisheries. Fisheries Centre Research Reports 10(2): 83–93. Open book PDF: https://www.seaaroundus.org/doc/publications/books-and-reports/2002/Pitcher-et-al-Ecosystem-Models.pdf (chapter PDF pp. 86–96; Table 1 groups/parameters PDF pp. 88–89, Table 2 fisheries PDF pp. 90–91, Figure 1 flow schematic PDF p. 86)",
+      "EcoBase model #431: Fulton, E.A. — Port Phillip Bay Ecopath model (modelled period 1994–1995; model_year 1994; 34 groups; area 1,930 km2; dissemination_allow=true). Official endpoints: https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=431 and registry https://ecobase.ecopath.org/. Obtained at Stage 3 from pinned public GitHub mirror idocarmel1/GlobalPPREstimation @ 7b2989fa2afce05130a198f67901d94c48cf7eec (common_reference_data/ecobase/models/431_431_Port_Phillip_Bay_(1994).json and common_reference_data/ecobase/source_data/{model_diet_datas.json, model_datas.json, model_metadatas.json})."
+    ],
+    "sourceUrl": "https://raw.githubusercontent.com/idocarmel1/GlobalPPREstimation/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/431_431_Port_Phillip_Bay_%281994%29.json",
+    "licenseNote": "Model and source verification: candidate port-phillip-bay-ewe (EcoBase 431, Fulton & Smith 2002). Stage 2 verified live registry card facts: model \"Port Phillip Bay\", author Fulton E.A., 34 Ecopath groups, 8 fleets, modelled period 1994–1995, 1,930 km2, bay/fjord, reference to Pitcher & Cochrane pp. 83–93. At Stage 3 on 2026-12-26 both official EcoBase hosts (sirs.agrocampus-ouest.fr and ecobase.ecopath.org, both resolving to 194.167.76.139) timed out on TCP connect to ports 443 and 80 across repeated curl (IPv4 and default) and HTTP-fetch attempts, and the Internet Archive had zero captures of soap-client.php?no_model=431. The open publisher book PDF (FCRR 10(2), fetched HTTP 200 from seaaroundus.org) was read in full: it prints Table 1 basic parameters, Table 2 fishery settings and Figure 1 schematic whose caption explicitly states \"Actual flows, such as that due to consumption, are omitted here for clarity\", and no diet matrix. The complete machine-readable EcoBase 431 model was therefore obtained from the pinned public GitHub mirror idocarmel1/GlobalPPREstimation at commit 7b2989fa2afce05130a198f67901d94c48cf7eec — the same mirror family and commit used in prior Stage-3 house builds when official EcoBase timed out. Model JSON sha256 = 822b3f05d7fdb3d11f8d8f19667968eda44b7248f1e283a609d9d8a5a85d98d5 (96,675 B). Mirror provenance and cross-checks performed at Stage 3: (1) model_metadatas.json[\"431\"] matches every Stage-2 live registry fact verbatim: model_number 431, model_name \"Port Phillip Bay\", country Australia, area 1930, ecosystem_type bay/fjord, currency_units WetWeight, num_group 34, model_year 1994, author Fulton E.A., reference \"Fulton E.A.,Smith T.(2002). Ecosim Case Study: Port Phillip Bay, Australia The Use of Ecosystem Models to Investigate Multispecies Management Strategies for Capture Fisheries. pp 83-93. In Pitcher T.,Cochrane K.\", dissemination_allow \"true\", geographic_extent BOX(144.338939929964 -38.39513620330901, 145.16573916478 -37.77347751737391). (2) Three mirror files (models/431_...json, source_data/model_diet_datas.json[\"431\"], and research/discard_sensitivity_expanded_2026_09_10/inputs/corpus/EwE_jsons/431_...json) were compared and have 0 diet mismatches across all 34 groups. (3) Mapping is strictly by numeric group_seq, never array order (JSON group array is scrambled: first element is group_seq 14 Seagrass). (4) Cross-checked against open FCRR 10(2) PDF: mirror biomass_habitat_area matches printed Table 1 habitat-area B values exactly to 3 decimals on checked groups (Phytoplankton 7.617, Small zooplankton 6.477, Large zooplankton 9.974, Deposit Feeders 69.948, Scallops and mussels 4.922, Filter Feeders 73.511, Other Grazers 2.249, Scavengers 9.326, Seagrass 2.591, Clupeoids 2.85); domain biomass (biomass = biomass_habitat_area x habitat_area) matches Figure 1 box labels (e.g. Phytoplankton B~7.6 and P = B x P/B = 7.61658 x 250 = 1904.145 vs printed P 1904.1; Seagrass B~0.3 and P 6.2; Detritus B~14,770.8). Matrix accounting and Stage-2 \"299 links\" resolution: 34 groups = 29 consumers (pp=0; groups 2–12 and 16–33) + 4 producers (pp=1; groups 1 Phytoplankton, 13 Microphytobenthos, 14 Seagrass, 15 Macroalgae) + 1 detritus (pp=2; group 34 Detritus). The per-group diet_descr holds exactly 1 placeholder proportion=\"0\" entry for each of the 5 non-consumer groups; all proportion=0 entries were discarded and never treated as edges. Exactly 299 positive-proportion cells exist across the matrix: 15 diagonal self-loops + 284 off-diagonal positive links (closing Stage-2 unverified \"299 links\": 299 positive diet cells including cannibalism self-loops). All 29 consumer columns satisfy sum(positive diet proportions) + diet_imp = 1.000000 within 1.24e-7; 28 of 29 consumers have diet_imp = 0, while Birds (group 32) has diet_imp = 0.105210416. Group 34 Detritus also carries a diet_imp field of 0.101462491 — this is the detritus pool external import parameter, not a consumer diet; no Detritus consumer edges are drawn from it, and detritus as prey is retained with real detritivory weights (e.g. Deposit Feeders 97.8%, Scavengers 70.7% of diet). Official balanced TLs come from source_data/model_datas.json[\"431\"] group tl matched by group_seq. Exact linear solve (I - DC^T) TL = 1 + import x TL_import with basal/detritus TL = 1 and Import TL = 1 reproduces official tl to within 1.19e-6 on ALL 28 non-Birds consumers (self-loops included in the linear system); only Birds differs (official 3.641839 vs 3.470373 with Import TL = 1), explained by external imported diet having higher effective TL (implied import TL from published TLs ~2.62). Rights/licensing: EcoBase model metadata declares dissemination_allow=true and reference to Fulton & Smith (2002); the FCRR report PDF is openly hosted by the Sea Around Us/UBC Fisheries Centre archive; mirror repository copies EcoBase data for research (no separate CC licence statement found in mirror tree for EcoBase dumps — attribution and citation to Fulton & Smith 2002 and EcoBase #431 required). Facts/numbers transcribed with full attribution. Aggregation (34 -> 25 nodes, zero group splits, exact partition covering all group_seq 1–34 once): phytoplankton <- source groups [1]; microphytobenthos <- source groups [13]; seagrass <- source groups [14]; macroalgae <- source groups [15]; detritus <- source groups [34]; zooplankton <- source groups [2, 3]; deposit-feeders <- source groups [4]; scallops-mussels <- source groups [5]; filter-feeders <- source groups [6]; benthic-invertebrate-predators <- source groups [7, 8]; southern-rock-lobster <- source groups [9]; grazing-invertebrates <- source groups [10, 11]; scavengers <- source groups [12]; clupeoids <- source groups [16]; snapper <- source groups [17, 18]; flatfish <- source groups [19, 20]; king-george-whiting <- source groups [21, 22]; piscivorous-fish <- source groups [23, 24]; mullet-garfish <- source groups [25, 26]; other-demersal-fish <- source groups [27]; cephalopods <- source groups [28, 29]; rays <- source groups [30]; sharks <- source groups [31]; birds <- source groups [32]; marine-mammals <- source groups [33]. Five juvenile-containing stage/guild merges (snapper 17+18, flatfish 19+20, King George Whiting 21+22 and piscivores 23+24 as life-stage-group pools of juvenile+adult cohorts; mullet 25+26 pooled with source group 26 Mullet and Garfish as functional-group) and guild merges follow the model's own size/stage and feeding guild structure; no taxon was split and no link invented. Weight provenance: all weights from EcoBase #431 positive diet proportions only. Unmerged predator weights on pooled prey pools are exact sums of member prey proportions; merged predator weights on pooled prey are Q = B x Q/B consumption-weighted means (Q_k = domain biomass B x Q/B, using domain biomass from mirror which equals habitat-weighted domain biomass), rounded to 6 decimals and NEVER renormalised. Diagonal self-loops (15 cells, proportions: group 2: 0.1, 3: 0.0800000057, 8: 0.00901624, 17: 0.0009990012, 18: 0.0229977015, 19: 0.0181079786, 20: 0.009997873, 23: 0.065, 24: 0.06099141, 27: 0.005001476, 28: 0.0114819836, 29: 0.00505591324, 30: 0.00100153964, 31: 0.0209978987, 32: 0.006012024 — chapter p. 84 explains zooplankton and piscivore cannibalism remained >5% due to lack of cohort data) and all within-pool links after pooling are omitted as self-edges, as is the external Import diet row (non-zero only for consumer group 32 Birds: 10.521% of diet, leaving 89.479% in-web sum; Import omitted without renormalisation and disclosed via node description and metrics.import). Per-node emitted rounded sums, omitted Import and within-pool percentages are in node descriptions. Trophic levels: 1:1 compartments use official balanced tl rounded to 2 decimals (basal producers and detritus = 1); merged pools use Q-weighted mean of constituent official TLs rounded to 2 decimals. 21 emitted edges have predator TL < prey TL and are kept as validator warnings (source omnivory, pooled diets and Q-weighted TL crossovers; official matrix itself is internally consistent per TL solve above). Exact inverted pairs (prey TL -> predator TL): Southern rock lobster (TL 3.19) -> Benthic invertebrate predators (TL 2.87) | Cephalopods (calamari & other cephalopods) (TL 3.65) -> Birds (TL 3.64) | Piscivorous fish (TL 4.24) -> Birds (TL 3.64) | Zooplankton (TL 2.22) -> Filter feeders (TL 2.08) | Cephalopods (calamari & other cephalopods) (TL 3.65) -> Flatfish (TL 3.32) | King George Whiting (TL 3.47) -> Flatfish (TL 3.32) | Snapper (TL 3.5) -> Flatfish (TL 3.32) | Piscivorous fish (TL 4.24) -> Marine mammals (TL 4.2) | Benthic invertebrate predators (TL 2.87) -> Mullet & garfish (TL 2.39) | Cephalopods (calamari & other cephalopods) (TL 3.65) -> Other demersal fish (TL 3.24) | Flatfish (TL 3.32) -> Other demersal fish (TL 3.24) | King George Whiting (TL 3.47) -> Other demersal fish (TL 3.24) | Rays (TL 3.35) -> Other demersal fish (TL 3.24) | Snapper (TL 3.5) -> Other demersal fish (TL 3.24) | Cephalopods (calamari & other cephalopods) (TL 3.65) -> Rays (TL 3.35) | King George Whiting (TL 3.47) -> Rays (TL 3.35) | Piscivorous fish (TL 4.24) -> Rays (TL 3.35) | Snapper (TL 3.5) -> Rays (TL 3.35) | Benthic invertebrate predators (TL 2.87) -> Scavengers (TL 2.25) | Cephalopods (calamari & other cephalopods) (TL 3.65) -> Snapper (TL 3.5) | Piscivorous fish (TL 4.24) -> Snapper (TL 3.5). Metrics: metrics.biomass = domain-area biomass in t/km2 wet weight (mirror group biomass summed on merged pools; source currency_units = WetWeight). Source/model caveats disclosed: FCRR p. 84 states initial calculations used nitrogen biomass converted to wet weight via wet weight = 100 x N; initial model year 1995 with data from 1992–96 and especially 1994–95 used where overlap was best (chapter General Introduction/Model text); Table 1 Notes document parameter changes during balancing (biomass halved for plankton/abalone or pilchards, Q/B or B changed for most groups — e.g. Deposit Feeders B decreased 40%, Filter Feeders B 73.511 in habitat before habitat fraction 0.85). Model group name typo \"Other cepahalopods\" (group 29) is corrected to \"Other cephalopods\" in display text with verbatim spelling quoted. FCRR chapter text mentions seven fishing fleets while Stage-2 live EcoBase card listed 8 — fleets are external to the 34 ecological groups and not included as nodes here, discrepancy noted only for completeness. Map pin: (-38.0843, 144.7523) is the centre of the model geographic_extent bounding box from EcoBase #431 metadata (box 144.33894–145.16574 E, 38.39514–37.77348 S), placed in central Port Phillip Bay water. Layout: per-node layout.x and layout.y are curated deterministic hints (y increases with trophicLevel; x seeds within-band ordering), refined by the app renderer.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter pool of the bay. Source group 34 Detritus (pp = 2) kept 1:1 at trophic level 1 and treated as prey for deposit feeders, scavengers, zooplankton and other consumers. Trophic level (1.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 14766.84 t/km2 wet weight (domain biomass from EcoBase #431). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Functional group representing source compartment 34 (Detritus) 1:1 as measured in the model.",
+      "metrics": {
+        "biomass": 14766.84
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Suspended primary producers of Port Phillip Bay. Source group 1 Phytoplankton kept 1:1; primary producer at trophic level 1. Trophic level (1.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 7.61658 t/km2 wet weight (domain biomass from EcoBase #431). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Functional group representing source compartment 1 (Phytoplankton) 1:1 as measured in the model.",
+      "metrics": {
+        "biomass": 7.61658
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "microphytobenthos",
+      "displayName": "Microphytobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic microalgae of sediments and shallows. Source group 13 Microphytobenthos kept 1:1; primary producer at trophic level 1. Trophic level (1.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 18.13472 t/km2 wet weight (domain biomass from EcoBase #431). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Functional group representing source compartment 13 (Microphytobenthos) 1:1 as measured in the model.",
+      "metrics": {
+        "biomass": 18.13472
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Attached macroalgae (kelp and other seaweeds) on reef and rocky substrates. Source group 15 Macroalgae kept 1:1; primary producer at trophic level 1. Trophic level (1.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 18.13472 t/km2 wet weight (domain biomass from EcoBase #431). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Functional group representing source compartment 15 (Macroalgae) 1:1 as measured in the model.",
+      "metrics": {
+        "biomass": 18.13472
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "seagrass",
+      "displayName": "Seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seagrass beds of Port Phillip Bay, important both as food and as juvenile fish habitat. Source group 14 Seagrass kept 1:1 at trophic level 1; the chapter also models a seagrass mediation effect on juvenile King George Whiting (not an edge in the diet matrix). Trophic level (1.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 0.25907 t/km2 wet weight (domain biomass from EcoBase #431). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Functional group representing source compartment 14 (Seagrass) 1:1 as measured in the model.",
+      "metrics": {
+        "biomass": 0.25907
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "deposit-feeders",
+      "displayName": "Deposit feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sediment-ingesting invertebrates. Functional group representing source compartment 4 Deposit Feeders 1:1 (Table 1 Notes: deposit feeders; model diet is 97.8% detritus by in-web share), a major detritus pathway into the bay food web. Trophic level (2.0) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 58.40658 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 0.999999 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 58.40658
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 31.2
+      }
+    },
+    {
+      "id": "scavengers",
+      "displayName": "Scavengers",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom scavenging invertebrates. Functional group representing source compartment 12 Scavengers 1:1; source diet is about 70% detritus plus microphytobenthos, deposit feeders and infaunal predators. Trophic level (2.25) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 3.73057 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 3.73057
+      },
+      "layout": {
+        "x": 22.0,
+        "y": 37.7
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Crustacean zooplankton size pools. Functional group pooling source groups 2 Small zooplankton and 3 Large zooplankton into one zooplankton resource because their diets and predators overlap (phytoplankton is 90% of small zooplankton and 62% of large zooplankton in-web diets) and the chapter notes cannibalism was high in zooplankton. Trophic level (2.22) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 16.45078 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.810244 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 18.976%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 16.45078
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 37.0
+      }
+    },
+    {
+      "id": "filter-feeders",
+      "displayName": "Filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.08,
+      "functionalRole": "primary-consumer",
+      "description": "Non-target suspension-feeding invertebrates. Functional group representing source compartment 6 Filter Feeders 1:1; Table 1 Notes describe non-commercial filter feeders including oysters, eating phytoplankton, detritus and microphytobenthos. Trophic level (2.08) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 62.48435 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 62.48435
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "scallops-mussels",
+      "displayName": "Scallops & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.38,
+      "functionalRole": "primary-consumer",
+      "description": "Commercial bivalves harvested in the bay (scallop dredging closed shortly before/around the model period; cultured blue mussels noted in the chapter). Functional group representing source compartment 5 Scallops and mussels 1:1 (Table 1 Notes: scallops and mussels; wild scallops were declining in balance adjustments). Trophic level (2.38) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 4.10987 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 4.10987
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 41.1
+      }
+    },
+    {
+      "id": "grazing-invertebrates",
+      "displayName": "Grazing invertebrates (abalone & other grazers)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Macroalgae- and seagrass-grazing invertebrates. Functional group pooling source groups 10 Abalone (green and black lip abalone per Table 1 Notes) and 11 Other Grazers (urchins and other grazing invertebrates) because both graze macroalgae and microphytobenthos (with some seagrass) at trophic level 2. Trophic level (2.0) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 1.15823 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 1.15823
+      },
+      "layout": {
+        "x": 78.0,
+        "y": 31.2
+      }
+    },
+    {
+      "id": "mullet-garfish",
+      "displayName": "Mullet & garfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.39,
+      "functionalRole": "primary-consumer",
+      "description": "Mullet and garfish functional group. Functional group pooling source compartment 25 Juvenile Mullet with compartment 26 Mullet and Garfish (which the source had already pooled mullet and garfish in); both are low-trophic-level plant-, algae- and detritus-eating fishes. Trophic level (2.39) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 0.75019 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.75019
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 41.4
+      }
+    },
+    {
+      "id": "benthic-invertebrate-predators",
+      "displayName": "Benthic invertebrate predators",
+      "kind": "functional-group",
+      "trophicLevel": 2.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "Invertebrate predators of sediment and bottom surface. Functional group pooling source groups 7 Inf. Predators (infaunal predators) and 8 Epi. Predators (epifaunal predators) into one benthic-predator guild feeding on deposit feeders, filter feeders, scavengers and macroalgae. Trophic level (2.87) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 6.37513 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.994905 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 0.509%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 6.37513
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 54.0
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.32,
+      "functionalRole": "top-consumer",
+      "description": "Flatfish across juvenile and adult stages. Life-stage-group aggregation pooling source compartments 19 Juvenile Flatfish and 20 Flatfish (cohort-split life stages of the modelled flatfish pool) with diets dominated by deposit feeders, scavengers and other benthic invertebrates. Trophic level (3.32) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 3.45272 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.963547 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 3.645%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Life-stage aggregation of juvenile and adult source cohorts measured separately in the model.",
+      "metrics": {
+        "biomass": 3.45272
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 65.8
+      }
+    },
+    {
+      "id": "other-demersal-fish",
+      "displayName": "Other demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Remaining bottom-associated fishes of the bay. Functional group representing source compartment 27 Other demersals 1:1 (a broad residual demersal fish group with 23 recorded positive diet items led by deposit feeders, filter feeders, scavengers and infaunal predators). Trophic level (3.24) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 4.7275 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 0.994998 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 0.5%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 4.7275
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 63.7
+      }
+    },
+    {
+      "id": "clupeoids",
+      "displayName": "Clupeoids",
+      "kind": "functional-group",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small pelagic schooling fish. Functional group representing source compartment 16 Clupeoids 1:1; Table 1 Notes specify pilchards, anchovy and sprat, and their in-web diet is dominated by zooplankton (large zooplankton 84.1%, small zooplankton 10.6%). Trophic level (3.23) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 2.84974 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 2.84974
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 63.4
+      }
+    },
+    {
+      "id": "southern-rock-lobster",
+      "displayName": "Southern rock lobster",
+      "kind": "functional-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Southern rock lobster fishery target. Functional group representing source compartment 9 Sth Rock Lobster 1:1; source diet is mainly filter feeders, deposit feeders and scavengers. In the source model its biomass is small (0.025 t/km2 domain biomass). Trophic level (3.19) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 0.02516 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.000001 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.02516
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 62.4
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "top-consumer",
+      "description": "Rays of Port Phillip Bay. Functional group representing source compartment 30 Rays 1:1 (multi-species ray pool; source diet led by deposit feeders at about 55.5% plus clupeoids and invertebrate prey). Trophic level (3.35) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 5.54922 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 0.998998 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 0.1%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 5.54922
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 66.5
+      }
+    },
+    {
+      "id": "snapper",
+      "displayName": "Snapper",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Snapper across juvenile and adult stages. Life-stage-group aggregation pooling source compartments 17 Juvenile Snapper and 18 Snapper (cohort-split life stages of the same modelled snapper stock); juvenile and adult diets differ (juveniles eat mainly large zooplankton, adults mainly benthic invertebrates), so the pooled diet is consumption-weighted. Life-stage aggregation of juvenile and adult source cohorts measured separately in the model. Trophic level (3.5) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 0.59119 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.978987 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 2.101%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.59119
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods (calamari & other cephalopods)",
+      "kind": "functional-group",
+      "trophicLevel": 3.65,
+      "functionalRole": "top-consumer",
+      "description": "Squid and other cephalopods. Functional group pooling source groups 28 Southern calamari and 29 Other cepahalopods [source spelling] (displayed here as Other cephalopods; also consumed by marine mammals and birds) into one cephalopod predator/prey pool feeding on benthic invertebrates, small fish and other invertebrates. Trophic level (3.65) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 0.68806 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.955482 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 4.452%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.68806
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 74.4
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "Fish- and invertebrate-eating seabirds/shorebirds of the bay. Functional group representing source compartment 32 Birds 1:1; source diet mixes clupeoids, filter feeders, deposit feeders, invertebrate predators and other demersal fish, with 10.52% dietary import from outside the model. Trophic level (3.64) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 1.01814 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 0.888778 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: external Import (EcoBase diet_imp) 10.521% (also recorded in metrics.import as a diet fraction) and within-pool/cannibalism 0.601%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 1.01814,
+        "import": 0.10521
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 74.1
+      }
+    },
+    {
+      "id": "king-george-whiting",
+      "displayName": "King George Whiting",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "top-consumer",
+      "description": "King George Whiting across juvenile and adult stages. Life-stage-group aggregation pooling source compartments 21 Juvenile KG Whiting and 22 KG Whiting; both feed heavily on infaunal predators and deposit feeders, and the source chapter highlights seagrass importance to juveniles. Life-stage aggregation of juvenile and adult source cohorts measured separately in the model. Trophic level (3.47) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 0.20725 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.20725
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 69.7
+      }
+    },
+    {
+      "id": "marine-mammals",
+      "displayName": "Marine mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Marine mammals (seals/dolphins pool of the model). Functional group representing source compartment 33 Marine mammals 1:1 (multi-species top predator group) eating cephalopods, scavengers, clupeoids and fish groups at trophic level 4.20. Trophic level (4.2) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 0.01969 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.01969,
+        "import": 0.10521
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 88.8
+      }
+    },
+    {
+      "id": "piscivorous-fish",
+      "displayName": "Piscivorous fish",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.24,
+      "functionalRole": "top-consumer",
+      "description": "Generalist fish-eating fishes. Life-stage-group aggregation pooling source compartments 23 Juvenile Piscivores and 24 Piscivores (cohort-split piscivore guilds eating clupeoids and other demersal fish); source cannibalism in this guild (>5% before balancing) is partly absorbed by pooling. Life-stage aggregation of juvenile and adult source cohorts measured separately in the model. Trophic level (4.24) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 0.61554 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.918525 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 8.147%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.61554
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 89.9
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.29,
+      "functionalRole": "top-consumer",
+      "description": "Apex predators and flagship indicator group of the chapter. Functional group representing source compartment 31 Sharks 1:1 (multi-species shark group; the chapter states the three policy trade-off outcomes are characterised by the state of the shark component, and sharks reach high trophic level in this model). Trophic level (4.29) is the published official balanced EcoBase tl rounded to 2 decimals. Biomass metric: 0.09155 t/km2 wet weight (domain biomass from EcoBase #431). Emitted weighted edges sum to 0.979005 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 2.1%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy).",
+      "metrics": {
+        "biomass": 0.09155
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 91.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "deposit-feeders",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.444161
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.360669
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.000614
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.170606
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.004358
+    },
+    {
+      "prey": "scavengers",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.014301
+    },
+    {
+      "prey": "seagrass",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 6.1e-05
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 1.2e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-invertebrate-predators",
+      "weight": 0.000123
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "birds",
+      "weight": 0.171343
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "birds",
+      "weight": 0.034068
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "birds",
+      "weight": 0.170341
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "birds",
+      "weight": 0.137275
+    },
+    {
+      "prey": "detritus",
+      "predator": "birds",
+      "weight": 0.053106
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "birds",
+      "weight": 0.170341
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "birds",
+      "weight": 0.002004
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "birds",
+      "weight": 0.069138
+    },
+    {
+      "prey": "piscivorous-fish",
+      "predator": "birds",
+      "weight": 0.033066
+    },
+    {
+      "prey": "scavengers",
+      "predator": "birds",
+      "weight": 0.033066
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "birds",
+      "weight": 0.01503
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "cephalopods",
+      "weight": 0.173499
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "cephalopods",
+      "weight": 0.042426
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "cephalopods",
+      "weight": 0.248566
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "cephalopods",
+      "weight": 0.01248
+    },
+    {
+      "prey": "flatfish",
+      "predator": "cephalopods",
+      "weight": 0.119746
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "cephalopods",
+      "weight": 0.004022
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "cephalopods",
+      "weight": 0.005621
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "cephalopods",
+      "weight": 0.002013
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "cephalopods",
+      "weight": 0.006324
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.063671
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "cephalopods",
+      "weight": 0.028036
+    },
+    {
+      "prey": "scavengers",
+      "predator": "cephalopods",
+      "weight": 0.234285
+    },
+    {
+      "prey": "snapper",
+      "predator": "cephalopods",
+      "weight": 0.005729
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "cephalopods",
+      "weight": 3e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.009034
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "clupeoids",
+      "weight": 0.053149
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "clupeoids",
+      "weight": 0.946851
+    },
+    {
+      "prey": "detritus",
+      "predator": "deposit-feeders",
+      "weight": 0.978471
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "deposit-feeders",
+      "weight": 0.010764
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "deposit-feeders",
+      "weight": 0.010764
+    },
+    {
+      "prey": "detritus",
+      "predator": "filter-feeders",
+      "weight": 0.149055
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "filter-feeders",
+      "weight": 0.053126
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "filter-feeders",
+      "weight": 0.73474
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeders",
+      "weight": 0.063079
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "flatfish",
+      "weight": 0.11323
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "flatfish",
+      "weight": 0.003031
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "flatfish",
+      "weight": 0.022533
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "flatfish",
+      "weight": 0.400957
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "flatfish",
+      "weight": 0.079291
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "flatfish",
+      "weight": 9.9e-05
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "flatfish",
+      "weight": 0.001004
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "flatfish",
+      "weight": 0.001501
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "flatfish",
+      "weight": 0.043261
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "flatfish",
+      "weight": 0.02039
+    },
+    {
+      "prey": "scavengers",
+      "predator": "flatfish",
+      "weight": 0.274156
+    },
+    {
+      "prey": "seagrass",
+      "predator": "flatfish",
+      "weight": 5.4e-05
+    },
+    {
+      "prey": "snapper",
+      "predator": "flatfish",
+      "weight": 0.00399
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "flatfish",
+      "weight": 5e-05
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazing-invertebrates",
+      "weight": 0.038301
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "grazing-invertebrates",
+      "weight": 0.635098
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "grazing-invertebrates",
+      "weight": 0.214902
+    },
+    {
+      "prey": "seagrass",
+      "predator": "grazing-invertebrates",
+      "weight": 0.111699
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "king-george-whiting",
+      "weight": 0.545954
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "king-george-whiting",
+      "weight": 0.454046
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "marine-mammals",
+      "weight": 0.017681
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "marine-mammals",
+      "weight": 0.182014
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "marine-mammals",
+      "weight": 0.124809
+    },
+    {
+      "prey": "flatfish",
+      "predator": "marine-mammals",
+      "weight": 0.037759
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "marine-mammals",
+      "weight": 0.00204
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "marine-mammals",
+      "weight": 0.079409
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "marine-mammals",
+      "weight": 0.043683
+    },
+    {
+      "prey": "piscivorous-fish",
+      "predator": "marine-mammals",
+      "weight": 0.155953
+    },
+    {
+      "prey": "rays",
+      "predator": "marine-mammals",
+      "weight": 0.008996
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "marine-mammals",
+      "weight": 0.02
+    },
+    {
+      "prey": "scavengers",
+      "predator": "marine-mammals",
+      "weight": 0.171997
+    },
+    {
+      "prey": "snapper",
+      "predator": "marine-mammals",
+      "weight": 0.101575
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "marine-mammals",
+      "weight": 0.054084
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "mullet-garfish",
+      "weight": 0.109945
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullet-garfish",
+      "weight": 0.011958
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "mullet-garfish",
+      "weight": 0.303347
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "mullet-garfish",
+      "weight": 0.202186
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mullet-garfish",
+      "weight": 0.026982
+    },
+    {
+      "prey": "seagrass",
+      "predator": "mullet-garfish",
+      "weight": 0.203278
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mullet-garfish",
+      "weight": 0.142304
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "other-demersal-fish",
+      "weight": 0.167991
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-demersal-fish",
+      "weight": 0.001996
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "other-demersal-fish",
+      "weight": 0.37788
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "other-demersal-fish",
+      "weight": 0.213368
+    },
+    {
+      "prey": "flatfish",
+      "predator": "other-demersal-fish",
+      "weight": 0.001497
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "other-demersal-fish",
+      "weight": 0.012966
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "other-demersal-fish",
+      "weight": 0.00015
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "other-demersal-fish",
+      "weight": 0.001994
+    },
+    {
+      "prey": "rays",
+      "predator": "other-demersal-fish",
+      "weight": 0.000999
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "other-demersal-fish",
+      "weight": 0.020006
+    },
+    {
+      "prey": "scavengers",
+      "predator": "other-demersal-fish",
+      "weight": 0.193057
+    },
+    {
+      "prey": "seagrass",
+      "predator": "other-demersal-fish",
+      "weight": 0.000997
+    },
+    {
+      "prey": "snapper",
+      "predator": "other-demersal-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "other-demersal-fish",
+      "weight": 0.0001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-demersal-fish",
+      "weight": 0.000997
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "piscivorous-fish",
+      "weight": 0.332673
+    },
+    {
+      "prey": "flatfish",
+      "predator": "piscivorous-fish",
+      "weight": 0.016353
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "piscivorous-fish",
+      "weight": 0.002023
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "piscivorous-fish",
+      "weight": 0.025094
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "piscivorous-fish",
+      "weight": 0.436922
+    },
+    {
+      "prey": "snapper",
+      "predator": "piscivorous-fish",
+      "weight": 0.027815
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "piscivorous-fish",
+      "weight": 0.077645
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "rays",
+      "weight": 0.147101
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "rays",
+      "weight": 0.002003
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "rays",
+      "weight": 0.094017
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "rays",
+      "weight": 0.554853
+    },
+    {
+      "prey": "detritus",
+      "predator": "rays",
+      "weight": 0.0002
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "rays",
+      "weight": 0.069106
+    },
+    {
+      "prey": "flatfish",
+      "predator": "rays",
+      "weight": 0.017026
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "rays",
+      "weight": 0.017026
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "rays",
+      "weight": 0.0002
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "rays",
+      "weight": 0.001002
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "rays",
+      "weight": 0.002003
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "rays",
+      "weight": 0.024037
+    },
+    {
+      "prey": "piscivorous-fish",
+      "predator": "rays",
+      "weight": 0.002003
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "rays",
+      "weight": 0.03001
+    },
+    {
+      "prey": "scavengers",
+      "predator": "rays",
+      "weight": 0.035006
+    },
+    {
+      "prey": "seagrass",
+      "predator": "rays",
+      "weight": 0.001002
+    },
+    {
+      "prey": "snapper",
+      "predator": "rays",
+      "weight": 0.002003
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "rays",
+      "weight": 0.0004
+    },
+    {
+      "prey": "detritus",
+      "predator": "scallops-mussels",
+      "weight": 0.065975
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "scallops-mussels",
+      "weight": 0.098485
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "scallops-mussels",
+      "weight": 0.492813
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "scallops-mussels",
+      "weight": 0.342727
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "scavengers",
+      "weight": 0.081918
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "scavengers",
+      "weight": 0.101898
+    },
+    {
+      "prey": "detritus",
+      "predator": "scavengers",
+      "weight": 0.707293
+    },
+    {
+      "prey": "microphytobenthos",
+      "predator": "scavengers",
+      "weight": 0.108891
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "sharks",
+      "weight": 0.459954
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "sharks",
+      "weight": 0.042996
+    },
+    {
+      "prey": "flatfish",
+      "predator": "sharks",
+      "weight": 0.173983
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "sharks",
+      "weight": 0.043996
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "sharks",
+      "weight": 0.063994
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "sharks",
+      "weight": 0.042996
+    },
+    {
+      "prey": "piscivorous-fish",
+      "predator": "sharks",
+      "weight": 0.063994
+    },
+    {
+      "prey": "rays",
+      "predator": "sharks",
+      "weight": 0.020998
+    },
+    {
+      "prey": "snapper",
+      "predator": "sharks",
+      "weight": 0.063994
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "sharks",
+      "weight": 0.0001
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "snapper",
+      "weight": 0.178204
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "snapper",
+      "weight": 0.001889
+    },
+    {
+      "prey": "clupeoids",
+      "predator": "snapper",
+      "weight": 0.030537
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "snapper",
+      "weight": 0.176276
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "snapper",
+      "weight": 0.019114
+    },
+    {
+      "prey": "flatfish",
+      "predator": "snapper",
+      "weight": 0.021013
+    },
+    {
+      "prey": "king-george-whiting",
+      "predator": "snapper",
+      "weight": 0.001444
+    },
+    {
+      "prey": "mullet-garfish",
+      "predator": "snapper",
+      "weight": 0.001444
+    },
+    {
+      "prey": "other-demersal-fish",
+      "predator": "snapper",
+      "weight": 0.047362
+    },
+    {
+      "prey": "piscivorous-fish",
+      "predator": "snapper",
+      "weight": 0.009449
+    },
+    {
+      "prey": "scavengers",
+      "predator": "snapper",
+      "weight": 0.061794
+    },
+    {
+      "prey": "southern-rock-lobster",
+      "predator": "snapper",
+      "weight": 4.5e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "snapper",
+      "weight": 0.430416
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "southern-rock-lobster",
+      "weight": 0.083042
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "southern-rock-lobster",
+      "weight": 0.28014
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "southern-rock-lobster",
+      "weight": 0.315158
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "southern-rock-lobster",
+      "weight": 0.006503
+    },
+    {
+      "prey": "scallops-mussels",
+      "predator": "southern-rock-lobster",
+      "weight": 0.075038
+    },
+    {
+      "prey": "scavengers",
+      "predator": "southern-rock-lobster",
+      "weight": 0.24012
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.049864
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.76038
+    }
+  ]
+}

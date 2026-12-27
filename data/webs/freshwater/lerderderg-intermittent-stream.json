@@ -1,0 +1,525 @@
+{
+  "meta": {
+    "id": "lerderderg-intermittent-stream",
+    "name": "Lerderderg River (Site A, May 1985)",
+    "location": "Lerderderg River, Site A (Bacchus Marsh, Victoria, Australia)",
+    "biome": "freshwater",
+    "lat": -37.615317,
+    "lng": 144.281862,
+    "provenance": "empirical",
+    "tagline": "Midge larvae and beetle predators link detritus and diatoms in an intermittent river",
+    "citations": [
+      "Closs, G.P. & Lake, P.S. (1994). Spatial and Temporal Variation in the Structure of an Intermittent-Stream Food Web. Ecological Monographs 64(1): 1–21. https://doi.org/10.2307/2937053. Machine-readable network: Mangal ecological network database, dataset 48 closs_1994, network 1089 (closs_1994_19850501_1089, Site A, sampled 1985-05-01), https://mangal.io/api/v2/network/1089 (nodes: https://mangal.io/api/v2/node?network_id=1089; interactions: https://mangal.io/api/v2/interaction?network_id=1089)."
+    ],
+    "sourceUrl": "https://mangal.io/api/v2/network/1089",
+    "licenseNote": "Scope and snapshot identity: candidate lerderderg-intermittent-stream-webs covers eight Mangal networks 1089–1096 from Closs & Lake (1994). Verified Stage-3 notes explicitly permit picking a single site x date web and name 1089/1090 (21 nodes, 50 links) as needing no pooling. We ship Mangal network 1089 ONLY — Lerderderg River Site A sampled 1985-05-01 (date field 1985-05-01T00:00:00.000Z; description verbatim \"Food web of the Lerderderg River site A\"), coordinates lat -37.615317, lng 144.281862 taken verbatim from Mangal network geom GeoJSON coordinates [144.281862, -37.615317] (Bacchus Marsh area, Victoria — just outside the Murray–Darling basin proper, as Stage 1 scope note stated). All 21 Mangal compartments are kept strictly 1:1 (zero merges and zero splits), 50 unique directed links, 0 self-loops, 0 duplicate pairs, 0 isolated nodes. Meta name explicitly carries \"(Site A, May 1985)\" so readers never mistake one snapshot for the whole seasonal study. Citation/reference verification: Mangal dataset 48 (name closs_1994, description \"Food web of australian interminttent-stream\" [sic], ref_id 49) reference record 49 gives doi 10.2307/2937053, first_author g. p. closs, year 1994, title Spatial and Temporal Variation in the Structure of an Intermittent-Stream Food Web, journal Ecological Monographs, volume 64, number 1, pages 1–21 — matching Stage-2 verified citation. Paper abstract (retrieved via OpenAlex for DOI 10.2307/2937053) read verbatim for seasonal framing: sites A/B/C lie ~1.5 km apart along the river and differ in width and length of the summer low-streamflow period; three webs per site were compiled for four times of year in the paper (Mangal holds three dates per site A/B and two for C — do not claim four in deposit); the abstract states \"The number of species increased dramatically as the period of constant streamflow lengthened\" and \"The proportion of predators in the community increased slightly by the end of the year, suggesting that recolonization of the community by predators lags behind that of detritivores\", with detritivores dominating species and individuals. CRITICAL honesty correction to looser Stage-1 phrasing: this single 1985-05-01 snapshot is NOT itself a contracted summer pool web; the contraction/recolonization trajectory belongs to the multi-date paper (Mangal Site A nodes go 21 in May to 27 in Sep to 32 in Dec, consistent with increasing richness as flow persists). Description/licenseNote present only the May snapshot structure and cite the seasonal trajectory as context. Link direction, weights and Mangal type labels: every interaction row has direction \"directed\", node_from = consumer/predator and node_to = resource/prey (verified by ecology and types: detritivore rows run from Tubificidae/Naididae/etc. to Amorphous detritus; predation rows run from Necterosoma penicillatus adult to Lumbricidae/Tubificidae/Chironomus and from Macrocyclops albidus to Eucyclops sp.), method = \"observation\", attr_id 1 with attribute.name = \"presence/absence\" and value = 1. No diet fractions, flows or quantitative strengths exist in the deposit — therefore all 50 edges use qualitative: true and none carry invented weights. Source Mangal type counts on the 50 rows: detritivore: 12, herbivory: 13, predation: 13, scavenger: 12. Note the deposit systematically assigns type \"detritivore\" to links onto Amorphous detritus and type \"scavenger\" to links onto Dead cellular plant material (so plant-litter feeding is labelled scavenger by the uploader); because schema edges carry only qualitative existence (not interaction-type tags), no type labels are mapped into weights and this naming quirk is disclosed. Some snail/caddisfly grazing links onto algae are labelled predation or herbivory in Mangal (e.g. Ferrissia->Tabellaria type predation); direction consumer->resource is unaffected. Taxon naming and kind rules: display names come from Mangal original_name (not Mangal taxonomy table). Mangal auto-linked taxonomy records contain clear mis-tags (e.g. node \"Algae spp.\" original_name has taxonomy name \"Archanara algae\"; \"Necterosoma penicillatus - adult (Chironomidae - Dytiscidae)\" pairs a dytiscid beetle with a chironomid family tag; in other Lerderderg networks Riekoperla stoneflies carry \"Pisces\" tags) — these linked taxonomy names/IDs were never used for labels or grouping. Parenthetical source group tags in original_name are omitted from displayName and quoted verbatim on the affected nodes. kind = species only for 4 binomial-resolved taxa in original_name (Physastra gibbosa, Triplectides truncatus, Triplectides ciuskeus, Macrocyclops albidus); Necterosoma penicillatus is kind = life-stage-group because the source compartment is the adult stage alone; remaining 16 compartments are genus/subfamily/family/mixed-algae/detritus categories set to functional-group with explicit aggregation/rank statements and why no further split is made. Necterosoma penicillatus, Paramerina sp. and Macrocyclops albidus are apex/sink consumers of this invertebrate web (no predators recorded in 1089); this is a benthic macroinvertebrate/algae/detritus web without fish, amphibians or birds because those were not compartments of the source Mangal network. Trophic levels: not reported by Closs & Lake or Mangal; computed by curator from the qualitative adjacency DAG (producers and detritus fixed at TL 1; consumer TL = 1 + mean food TL solved exactly on this acyclic graph). Result is a clean 3-tier web: 6 basal nodes at TL 1, 12 primary consumers at TL 2.0 (all their recorded foods are basal TL 1), and 3 predators at TL 3.0 (Paramerina sp., Necterosoma penicillatus adult, Macrocyclops albidus), with 0 trophic-level inversions and 0 isolated nodes. Cascade sanity (production simulateRemoval): removing Chironomus sp. collapses Paramerina sp. (100% of its single recorded prey link) and stresses Necterosoma penicillatus (1 of 5 recorded prey links lost); removing Eucyclops sp. collapses Macrocyclops albidus (its single recorded prey). Removing Amorphous detritus or Dead cellular plant material stresses several detritivores (50% diet share for two-link detritivores -> severe stress) but causes 0 secondary collapses — modest cascade behaviour consistent with Stage-1/2 story assessment, reported honestly. Rights: Mangal v2 API serves network 1089, its nodes and interactions publicly without authentication (public: true); Mangal network records carry no separate CC licence field (attribute unit records are Mangal platform metadata, CC0-style platform boilerplate not claimed for study data). Original data copyright belongs to Closs & Lake / Ecological Society of America (1994); redistribution here is factual binary interaction records with full citation to Closs & Lake (1994) and Mangal network 1089. Layout: per-node layout.x and layout.y are curated deterministic hints (y increases with trophicLevel; x seeds within-band ordering), refined by the app renderer.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "tetraedron-sp",
+      "displayName": "Tetraedron sp. (green algae)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Colonial green alga Tetraedron recorded at genus level (source label Tetraedron sp.). Functional group representing source taxon Tetraedron sp. (Mangal node 13923) as a producer functional group because species were not resolved; basal producer at trophic level 1. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 8.0,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tabellaria-sp",
+      "displayName": "Tabellaria sp. (diatom)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Freshwater pennate diatom recorded at genus level (source label Tabellaria sp.). Functional group representing source taxon Tabellaria sp. (Mangal node 13924) as a producer functional group; basal algal producer at trophic level 1 and food for grazers. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 24.8,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "navicula-sp",
+      "displayName": "Navicula sp. (diatom)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pennate diatom recorded at genus level (source label Navicula sp.). Functional group representing source taxon Navicula sp. (Mangal node 13925) as a producer functional group; basal algal producer at trophic level 1 grazed by snails, midges and caddisflies. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 41.6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "algae-spp",
+      "displayName": "Algae spp. (mixed other algae)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Other benthic algae pooled by the source under Algae spp. Functional group representing source category Algae spp. (Mangal node 13926) without splitting into unmeasured species; basal producer at trophic level 1, eaten by Chironomus larvae. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 58.4,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "amorphous-detritus",
+      "displayName": "Amorphous detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine non-living organic particles in the streambed. Functional group representing the source detritus category Amorphous detritus (Mangal node 13921) 1:1; producer-free basal pool at trophic level 1, eaten by many primary consumers. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 75.2,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dead-plant-material",
+      "displayName": "Dead cellular plant material",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Unprocessed plant litter and detrital fragments. Functional group representing the source detritus category Dead cellular plant material (Mangal node 13922) 1:1; basal detrital pool at trophic level 1, distinct in the source from amorphous detritus. Trophic level 1.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 92.0,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "ferrissia-sp",
+      "displayName": "Ferrissia sp. (limpets)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Freshwater snail/limpets of genus Ferrissia (Ancylidae-type planorboid gastropods) recorded at genus level. Functional group representing source taxon Ferrissia sp. (Mollusca - Gastropoda) (Mangal node 13909); grazes diatoms (Tetraedron, Tabellaria, Navicula recorded as food in Mangal) and detritus/plant material. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 8.0,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "angrobia-sp",
+      "displayName": "Angrobia sp. (gastropods)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small freshwater snails of genus Angrobia (hydrobiid-type gastropods) recorded at genus level. Functional group representing source taxon Angrobia sp. (Mollusca - Gastropoda) (Mangal node 13910) as recorded; feeds on detritus, plant material and algae per Mangal links. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 15.64,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "physastra-gibbosa",
+      "displayName": "Physastra gibbosa",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Freshwater physid/bladder snail Physastra gibbosa, resolved to species in the source label Physastra gibbosa (Mollusca - Gastropoda) (Mangal node 13911) and kept 1:1 at species granularity. Feeds on detritus, dead plant material and algae per source links. Kept 1:1 with source node; trophic level 2.0 computed from source links. All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 23.27,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "chironomus-larvae",
+      "displayName": "Chironomus sp. (midge larvae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midge larvae of genus Chironomus. Functional group representing source taxon Chironomus sp. (Diptera - Chironomidae) (Mangal node 13912) at genus rank; feeds on detritus, plant material and algae and is a key prey for predatory invertebrates (Paramerina and Necterosoma). Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 30.91,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "helicopsychidae-larvae",
+      "displayName": "Helicopsychidae (case-building caddisfly)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snail-case-making caddisfly larvae of family Helicopsychidae. Functional group representing source taxon Helicopsychidae sp. (Trichoptera) (Mangal node 13917) at family rank; grazes diatoms and feeds on detritus/plant material. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 38.55,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "triplectides-truncatus",
+      "displayName": "Triplectides truncatus (larva)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisfly larva of species Triplectides truncatus (Leptoceridae), resolved to species in source label Triplectides truncatus (Trichoptera - Leptoceridae) (Mangal node 13915) and kept 1:1. Feeds on detritus, dead plant material and algae per recorded links. Kept 1:1 with source node; trophic level 2.0 computed from source links. All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 46.18,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "tubificidae-worms",
+      "displayName": "Tubificidae (tubificid worms)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom-dwelling oligochaete worms of family Tubificidae. Functional group representing source taxon Tubificidae sp. (Oligochaeta) (Mangal node 13906) at the family rank measured because species were not resolved; feeds on amorphous detritus and dead plant material. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 53.82,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "naididae-worms",
+      "displayName": "Naididae (naidid worms)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small aquatic oligochaete worms of family Naididae. Functional group representing source taxon Naididae sp. (Oligochaeta) (Mangal node 13907) at the family rank measured; feeds on amorphous detritus and dead plant material and is eaten by the beetle Necterosoma penicillatus. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 61.45,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "lumbricidae-worms",
+      "displayName": "Lumbricidae (earthworms)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Oligochaete worms of family Lumbricidae recorded in the stream web. Functional group representing source taxon Lumbricidae sp. (Oligochaeta) (Mangal node 13908) at the family rank measured; detritus/plant-litter feeder preyed on by Necterosoma penicillatus. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 69.09,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "orthocladiinae-larvae",
+      "displayName": "Orthocladiinae sp. 1 (midge larvae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Orthoclad midge larvae recorded as Orthocladiinae sp. 1. Functional group representing source taxon Orthocladiinae sp. 1 (Chironomidae) (Mangal node 13914) at subfamily/morphospecies rank; feeds on amorphous detritus and dead plant material and is eaten by Necterosoma penicillatus. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 76.73,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "triplectides-ciuskeus",
+      "displayName": "Triplectides ciuskeus (larva)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisfly larva of species Triplectides ciuskeus (Leptoceridae), resolved to species in source label Triplectides ciuskeus (Trichoptera - Leptoceridae) (Mangal node 13916) and kept 1:1. Recorded food links are amorphous detritus and dead plant material. Kept 1:1 with source node; trophic level 2.0 computed from source links. All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 84.36,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "eucyclops-sp",
+      "displayName": "Eucyclops sp. (copepod)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Freshwater cyclopoid copepod of genus Eucyclops recorded at genus level. Functional group representing source taxon Eucyclops sp. (Copepoda) (Mangal node 13919); recorded food links in network 1089 are amorphous detritus and dead plant material (trophic level 2.0), and it is the sole recorded prey of Macrocyclops albidus. Trophic level 2.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 92.0,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "paramerina-larvae",
+      "displayName": "Paramerina sp. (predatory midge larvae)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Predatory non-biting midge larvae (Tanypodinae) of genus Paramerina. Functional group representing source taxon Paramerina sp. (Diptera - Chironomidae) (Mangal node 13913) at genus rank; its only recorded food link in Mangal network 1089 is Chironomus sp., giving it trophic level 3.0. Trophic level 3.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 8.0,
+        "y": 88.0
+      }
+    },
+    {
+      "id": "macrocyclops-albidus",
+      "displayName": "Macrocyclops albidus (copepod)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Cyclopoid copepod Macrocyclops albidus, resolved to species in source label Macrocyclops albidus (Copepoda) (Mangal node 13920) and kept 1:1 at species granularity. Its only recorded food link in Mangal network 1089 is Eucyclops sp., giving it trophic level 3.0. Kept 1:1 with source node; trophic level 3.0 computed from source links. All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 50.0,
+        "y": 88.0
+      }
+    },
+    {
+      "id": "necterosoma-adult",
+      "displayName": "Necterosoma penicillatus (adult)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Adult diving beetle Necterosoma penicillatus (Dytiscidae). Life-stage-group compartment representing only the adult stage recorded by the source (original Mangal label \"Necterosoma penicillatus - adult (Chironomidae - Dytiscidae)\", Mangal node 13918) as one life-stage aggregation without pooling larvae or other beetles; preys on oligochaete worms and chironomid larvae at trophic level 3.0. Trophic level 3.0 computed by curator from source link structure (basal = 1, consumer = 1 + mean food TL). All feeding links from Mangal are binary presence/absence observations, so every edge involving this node is qualitative. Original source: Closs & Lake (1994) Mangal dataset closs_1994 network 1089.",
+      "layout": {
+        "x": 92.0,
+        "y": 88.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amorphous-detritus",
+      "predator": "angrobia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "angrobia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "angrobia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "angrobia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "angrobia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "algae-spp",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "chironomus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "eucyclops-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "eucyclops-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "ferrissia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "ferrissia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "ferrissia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "ferrissia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "ferrissia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "helicopsychidae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "helicopsychidae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "helicopsychidae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "helicopsychidae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "helicopsychidae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "lumbricidae-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "lumbricidae-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "eucyclops-sp",
+      "predator": "macrocyclops-albidus",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "naididae-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "naididae-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomus-larvae",
+      "predator": "necterosoma-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "lumbricidae-worms",
+      "predator": "necterosoma-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "naididae-worms",
+      "predator": "necterosoma-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "orthocladiinae-larvae",
+      "predator": "necterosoma-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "tubificidae-worms",
+      "predator": "necterosoma-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "orthocladiinae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "orthocladiinae-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomus-larvae",
+      "predator": "paramerina-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "physastra-gibbosa",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "physastra-gibbosa",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "physastra-gibbosa",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "physastra-gibbosa",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "physastra-gibbosa",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "triplectides-ciuskeus",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "triplectides-ciuskeus",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "triplectides-truncatus",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "triplectides-truncatus",
+      "qualitative": true
+    },
+    {
+      "prey": "navicula-sp",
+      "predator": "triplectides-truncatus",
+      "qualitative": true
+    },
+    {
+      "prey": "tabellaria-sp",
+      "predator": "triplectides-truncatus",
+      "qualitative": true
+    },
+    {
+      "prey": "tetraedron-sp",
+      "predator": "triplectides-truncatus",
+      "qualitative": true
+    },
+    {
+      "prey": "amorphous-detritus",
+      "predator": "tubificidae-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-plant-material",
+      "predator": "tubificidae-worms",
+      "qualitative": true
+    }
+  ]
+}

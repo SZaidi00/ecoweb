@@ -540,6 +540,21 @@ const webSources = [
     href: 'https://doi.org/10.5281/zenodo.11242668',
     note: 'Saito et al. 2024, Journal of Animal Ecology 93(8):1022–1035, Zenodo 11242668 (CC BY 4.0); qualitative union of fish gut-content links (Original data) and literature input links (For_Ecodiet) across 5 rainforest headwater stretches, 25 nodes (8 species incl. literature-only Hoplias, 17 functional groups), authors taxonomic generalisations disclosed; posterior 61/307 matrix and weights are not in the open deposit.',
   },
+  {
+    name: 'Coorong South Lagoon',
+    href: 'https://goyderinstitute.org/wp-content/uploads/2023/06/goyder_trs_22-11_ecosystems_models_food_web_coorong.pdf',
+    note: 'Goldsworthy et al. 2022, Goyder Institute Technical Report 22/11 (open agency report, Crown copyright); Appendix C South Lagoon Ecopath diet matrix (44 consumer columns summing with Import to 1.000) and Table 4 balanced parameters, 48 groups pooled by model guilds to 25 nodes with 151 weighted edges. Baseline year 1984–85; external Import row and cannibalism/within-pool links omitted without renormalisation.',
+  },
+  {
+    name: 'Port Phillip Bay',
+    href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/431_431_Port_Phillip_Bay_(1994).json',
+    note: 'Fulton & Smith 2002, Fisheries Centre Research Reports 10(2):83–93 (open book PDF at seaaroundus.org); balanced 34-group diet matrix of EcoBase #431 (dissemination_allow=true, official live host timed out, obtained from pinned GlobalPPREstimation mirror and cross-checked against Table 1 and Figure 1 of the open report). 299 positive cells = 15 self-loops + 284 links; pooled to 25 nodes with 164 weighted edges, Import and cannibalism omitted without renormalisation.',
+  },
+  {
+    name: 'Lerderderg River (Site A, May 1985)',
+    href: 'https://mangal.io/api/v2/network/1089',
+    note: 'Closs & Lake 1994, Ecological Monographs 64(1):1–21, DOI 10.2307/2937053; Mangal network 1089 (dataset closs_1994, Site A, 1985-05-01) downloaded via Mangal API. All 21 source compartments kept 1:1 with 50 qualitative links (Mangal rows are binary presence/absence observations; node_from is consumer, node_to is resource).',
+  },
 ]
 
 function ArrowUpRightIcon() {

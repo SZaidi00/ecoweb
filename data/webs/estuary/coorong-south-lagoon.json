@@ -1,0 +1,1153 @@
+{
+  "meta": {
+    "id": "coorong-south-lagoon",
+    "name": "Coorong South Lagoon",
+    "location": "South Lagoon of the Coorong, Murray mouth, South Australia, Australia",
+    "biome": "estuary",
+    "lat": -35.97,
+    "lng": 139.43,
+    "provenance": "empirical",
+    "tagline": "In the hypersaline Coorong, Ruppia beds and yelloweye mullet underpin waterbirds and Mulloway",
+    "citations": [
+      "Goldsworthy, S., Baring, R., Giatas, G., Nitschke, J., Bucater, L. & Ye, Q. (2022). Ecosystem models to inform the development of strategies to restore a functioning South Lagoon food web in the Coorong. Goyder Institute for Water Research Technical Report Series No. 22/11, ISSN 1839-2725. https://goyderinstitute.org/wp-content/uploads/2023/06/goyder_trs_22-11_ecosystems_models_food_web_coorong.pdf (Appendix C South Lagoon diet matrix, report pp. 112–113 = PDF pp. 114–115; Table 1 groups/key taxa pp. 19–21; Table 4 final balanced South Lagoon parameters report p. 27 = PDF p. 27; §2.1–2.2 model domain, groups, diets and Import pp. 16–18; §3.2 South Lagoon balancing p. 28; Appendix A group data sources and caveats pp. 61–109)"
+    ],
+    "sourceUrl": "https://goyderinstitute.org/wp-content/uploads/2023/06/goyder_trs_22-11_ecosystems_models_food_web_coorong.pdf",
+    "licenseNote": "Scope and model identity: ships the South Lagoon Ecopath model from Goyder TR 22/11 (one of the two models in verified candidate coorong-ewe; Stage-3 verified note explicitly left choice between South Lagoon and North Coorong to curation, and South Lagoon carries the Ruppia/hypersaline restoration story). Model domain is the South Lagoon south of Parnka Point (Hells Gate channel), domain area 105 km2 (§2.1, PDF p. 18), initial/baseline model year 1984–85 (§2.1 and §2.2); meta.name, location and id identify South Lagoon only, not the North Coorong model. Rights: copyright page (PDF p. 2) states Copyright (c) Crown in right of the State of South Australia, Department for Environment and Water, the South Australian Research and Development Institute, Flinders University, The University of Adelaide; report is openly downloadable and no Creative Commons licence is stated, so factual matrix/parameter values are transcribed with full attribution and reuse requires citing Goldsworthy et al. (2022). Matrix location and orientation: Appendix C (PDF pp. 114–115) has prey as rows (groups 1–48), predators as columns (groups 1–44 only — consumer groups), plus row 49 Import and a printed Total check row of 1 in every consumer column. Basal non-consumers 45 Filamentous algae, 46 Phytoplankton, 47 Macrophytes and 48 Detritus (all Table 4 TL = 1.00) have no diet columns in Appendix C, so they appear only as prey rows. Extracted by exact ruled cell-boundary x-intervals and row y-anchors with pdfplumber character positions (not whitespace-splitting, which merges touching decimals such as 0.0207820.0179820.028042 and truncates scientific notation such as 1.19E-05) and cross-checked visually against 130-dpi renders of both pages and Appendix C column header labels. Every one of the 44 consumer columns satisfies in-web sum + Import = 1.000000 within 0.000002 (range 0.999998–1.000002). Orientation and group-number alignment verified independently: Ecopath TL recursion (basal TL = 1, Import treated at TL = 1) reproduces 41 of 44 published Table 4 consumer TLs within 0.05 (max residual 0.0387 among those 41); the three larger residuals are exactly the high-Import bird groups 1 Raptors (Import 0.371067; calc 3.366 vs published 4.17), 9 Migratory shorebirds M-L bill (Import 0.5; calc 2.499 vs 3.00) and 10 Migratory shorebirds S bill (Import 0.5; calc 2.423 vs 2.85) whose external imported prey carry higher effective trophic level than 1 (published Table 4 TLs are kept verbatim, never overwritten by recursion). Label harmonisation: group 26 is Australian salmon in Table 1, Aust salmon in Table 4 and Pelagic mesopredator in Appendix C; Appendix A (PDF p. 92) heading Western Australian Salmon states the group consists of Western Australian salmon (Arripis truttaceus), so node displayName is Western Australian salmon with all source labels disclosed. Appendix C abbreviation labels M/S/L (e.g. S demersal zoobenthivore) and matrix typo Other muglids are expanded/corrected to Table 1 names (Small demersal..., Other mugilids) in descriptions; source group numbers and weights are unchanged. Aggregation (48 -> 25 pools, zero group splits, exact bijection partition: every source compartment 1–48 assigned to exactly one node): macrophytes <- SL groups [47]; phytoplankton <- SL groups [46]; filamentous-algae <- SL groups [45]; detritus <- SL groups [48]; benthic-annelids <- SL groups [37, 38, 39]; bentho-pelagic-crustaceans <- SL groups [40]; insect-larvae-pupae <- SL groups [41]; benthic-molluscs <- SL groups [42, 43]; zooplankton <- SL groups [44]; grazing-waterfowl <- SL groups [15, 17, 18]; diving-filter-ducks <- SL groups [14, 16]; shorebirds-waders <- SL groups [9, 10, 11, 12, 13]; herons-ibis-spoonbills <- SL groups [6, 7, 8]; gulls-terns <- SL groups [4, 5]; cormorants-grebes <- SL groups [3]; australian-pelican <- SL groups [2]; raptors <- SL groups [1]; small-forage-fish <- SL groups [30, 33]; omnivorous-estuarine-fish <- SL groups [31, 34, 35, 36]; yelloweye-mullet <- SL groups [29]; demersal-piscivore-fish <- SL groups [23, 27, 28, 32]; zoobenthivore-piscivore-fish <- SL groups [21, 24, 25]; sharks-rays <- SL groups [19, 20]; mulloway <- SL groups [22]; western-australian-salmon <- SL groups [26]. All non-species pools carry explicit aggregation statements naming source groups and reasons; kind=species is used only for the four 1:1 single-taxon compartments Australian pelican (2), Yelloweye mullet (29, Aldrichetta forsteri per Appendix A), Western Australian salmon (26, Arripis truttaceus per Appendix A) and Mulloway (22, Argyrosomus japonicus per §2.2/Appendix A); Australian pelican and Yelloweye mullet display names follow source common names (all size classes of yelloweye mullet are pooled by the source per Appendix A). Weight provenance and pooling rule: every edge weight derives solely from Appendix C diet fractions. For an unmerged consumer pool, weight on a pooled prey pool is the exact sum of Appendix C prey fractions on member prey groups. For a merged consumer pool, member predator diets are weighted by consumption Q_k = B_k x (Q/B)_k from Table 4 final balanced domain biomass B and final balanced Q/B (parenthesised initial values excluded; final Q/B for groups 40 and 41 are 12.00 and 20.00 per §3.2 prose verbatim), i.e. weight(P <- R) = sum_{k in P} Q_k * sum_{i in R} DC_{k,i} / sum_{k in P} Q_k, which equals the true diet share of the pooled consumer; weights are rounded to 6 decimals and NEVER renormalised. Nine non-zero source diagonal (cannibalism) cells exist (groups 22: 0.034644, 23: 0.05, 24: 0.112397, 25: 0.021421, 30: 1.28E-05, 32: 0.00977, 37: 0.1, 40: 0.01, 41: 0.1); self-loops and all within-pool links after pooling are omitted as self-edges, and Appendix C row 49 Import is omitted as an external dietary-import row (proportion consumed outside the model domain per §2.2, including freshwater fish species not surviving in estuary and time spent feeding outside domain by migratory/nomadic birds) — per-node omitted Import shares, within-pool shares and emitted rounded weight sums are stated in node descriptions. Trophic levels and inversions: unmerged nodes use Table 4 published TLs verbatim; merged consumer nodes use Q-weighted mean of constituent published Table 4 TLs rounded to 2 decimals; basal producers/detritus are TL 1. 13 emitted edges have predator TL < prey TL and are kept with validator warnings (inversions arise from source omnivory/intraguild predation, high-Import bird diets and pooled guild TL crossovers). Exact inverted pairs: Benthic annelids (TL 2.23) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Demersal piscivore fish & black bream (TL 3.2) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Insect larvae & pupae (TL 2.22) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Small forage fish (hardyhead & sandy sprat) (TL 3.05) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Yelloweye mullet (TL 2.55) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Zoobenthivore-piscivore fish (TL 3.2) -> Grazing waterfowl (dabbling ducks, coots & swans) (TL 2.1) | Demersal piscivore fish & black bream (TL 3.2) -> Herons, ibis & spoonbills (TL 3.14) | Zoobenthivore-piscivore fish (TL 3.2) -> Herons, ibis & spoonbills (TL 3.14) | Benthic annelids (TL 2.23) -> Insect larvae & pupae (TL 2.22) | Western Australian salmon (TL 3.79) -> Mulloway (TL 3.53) | Small forage fish (hardyhead & sandy sprat) (TL 3.05) -> Shorebirds & waders (TL 2.95) | Small forage fish (hardyhead & sandy sprat) (TL 3.05) -> Yelloweye mullet (TL 2.55) | Western Australian salmon (TL 3.79) -> Zoobenthivore-piscivore fish (TL 3.2). Metrics and baseline-model provenance caveats: metrics.biomass is Table 4 domain biomass B (column BIOMASS TKM-2 = habitat-area biomass x habitat fraction, in t km-2 wet-weight basis; summed on merges). This is a 1984–85 baseline mass-balance model, NOT a modern survey: §3.2 and Appendix A disclose that initial empirical biomasses of groups 30 Smallmouth hardyhead, 31, 32 and 33 Sandy sprat were replaced by model-estimated biomass (EE set to 0.95) during balancing; Yelloweye mullet biomass was not field-measured and is Ecopath-estimated (Appendix A); most invertebrate group biomasses are model-estimated 1984–85 values often orders of magnitude above 2020–21 field samples, and groups 37 Benthic annelids, 39 Ficopomatus and 43 Subtidal benthic molluscs were NOT recorded present in South Lagoon in 2020–21 (§3.2); Detritus B = 200 t/km2 is model-estimated (Appendix A); Phytoplankton starting B = 15 t/km2 was adopted from similar estuaries because local biomass was unknown; Macrophytes B = 5 t/km2 and Filamentous algae B = 5 t/km2 came from 2021 samples used as starting estimates; some producer P/B values were drawn from non-Coorong models (Macrophytes initial P/B from a Gulf of Mexico/Baja model and adjusted during balancing, Filamentous algae from Chile coast, Phytoplankton from Mondego estuary per Appendix A). §2.2 explicitly states that North Coorong and South Lagoon diet matrices were largely the same because available dietary data could not be resolved between the two lagoons, with SL modified only by reallocating prey from NC-only groups absent in SL to similar SL taxa; bird Q/B and P/B derive from bioenergetic and allometric models, and many fish/invertebrate diets were compiled from published Coorong/regional studies (Appendix A). Provenance badge empirical reflects one published Ecopath model parameterisation with these disclosed literature/model inputs. Fishing fleets (6 SL fleets in report) and fisheries landings/discards are not nodes in Appendix C; discards enter Detritus per Appendix A. Map pin: (-35.97, 139.43) is a representative point inside the South Lagoon water channel south of Parnka Point read from the report Figure 4 domain map (PDF p. 18; tick calibration 139°0'0\"E–139°30'0\"E and 35°30'0\"S–36°0'0\"S), disclosed as representative of the South Lagoon model domain rather than a point given numerically in text. Layout: per-node layout.x and layout.y are curated deterministic hints (y increases with trophicLevel; x seeds within-band ordering), refined by the app renderer.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living organic matter pool. Appendix A defines compartment 48 Detritus as benthic detritus within sediments plus fishery discards, and Appendix C lists it as a prey row only (no detritus consumer diet column). Functional group representing source compartment 48 (Detritus) 1:1 as measured in the model. Trophic level is published Table 4 TL verbatim. Biomass metric: 200.0 t/km2 (domain biomass B from Table 4). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 200.0
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Suspended microscopic algae. Source compartment 46 Phytoplankton (Table 1 key taxon diatoms; Appendix A also notes dinoflagellates) is a basal non-consumer group in Appendix C. Functional group representing source compartment 46 (Phytoplankton) 1:1 as measured in the model. Trophic level is published Table 4 TL verbatim. Biomass metric: 15.0 t/km2 (domain biomass B from Table 4). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 15.0
+      },
+      "layout": {
+        "x": 36.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Filamentous macroalgae, listed in Appendix A as Cladophora and Ulva. Source compartment 45 Filamentous algae is a basal non-consumer group in Appendix C. Functional group representing source compartment 45 (Filamentous algae) 1:1 as measured in the model. Trophic level is published Table 4 TL verbatim. Biomass metric: 5.0 t/km2 (domain biomass B from Table 4). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 5.0
+      },
+      "layout": {
+        "x": 64.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "macrophytes",
+      "displayName": "Macrophytes (Ruppia)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seagrass pool of the hypersaline lagoon. Source compartment 47 Macrophytes has key taxon Ruppia tuberosa in Table 1, and Appendix A states the Macrophytes group comprises the seagrass genus Ruppia (Ruppia spp.) as its major contributor. Functional group representing source compartment 47 (Macrophytes) 1:1 as measured in the model. Trophic level is published Table 4 TL verbatim. Biomass metric: 5.0 t/km2 (domain biomass B from Table 4). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 5.0
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "benthic-annelids",
+      "displayName": "Benthic annelids",
+      "kind": "functional-group",
+      "trophicLevel": 2.23,
+      "functionalRole": "primary-consumer",
+      "description": "Segmented worms on the lagoon floor. Functional group pooling source groups 37 Benthic annelids (nereids, phyllodocids, nephtyids and other worms), 38 Benthic deposit-feeding annelids (capitellids, oligochaetes) and 39 Ficopomatus (the tube-dwelling polychaete Ficopomatus enigmaticus) into one annelid prey guild so worm-eating predators share a common resource node. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 37.09219 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.873135 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 12.687% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 37.09219
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 39.1
+      }
+    },
+    {
+      "id": "benthic-molluscs",
+      "displayName": "Benthic molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small bottom molluscs. Functional group pooling source groups 42 Benthic micro-molluscs (Arthritica, Salinator fragilis, hydrobiids) and 43 Subtidal benthic molluscs (Tellina, Spisula, Hiatula) because both are small benthic mollusc prey guilds differing mainly in size and subtidal habitat. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 7.00544 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 7.00544
+      },
+      "layout": {
+        "x": 18.5,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "bentho-pelagic-crustaceans",
+      "displayName": "Bentho-pelagic crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Small bottom-dwelling and water-column crustaceans (amphipods and mysids named in Table 1). Functional group representing source compartment 40 1:1, a central invertebrate prey base for waterbirds and demersal fish. Trophic level is published Table 4 TL verbatim. Biomass metric: 55.65259 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 0.99 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 1.0% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 55.65259
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 33.0
+      }
+    },
+    {
+      "id": "insect-larvae-pupae",
+      "displayName": "Insect larvae & pupae",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Immature aquatic insects (Table 1 lists chironomids, other dipterans, hemipterans and other insects). Functional group representing source compartment 41 1:1; key prey for shorebirds, ducks and small fish. Trophic level is published Table 4 TL verbatim. Biomass metric: 13.17915 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 0.9 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 10.0% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 13.17915
+      },
+      "layout": {
+        "x": 39.5,
+        "y": 38.9
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting aquatic animals and pelagic larvae (Table 1 lists calanoid, harpacticoid and cyclopid copepods, daphniids, bosminids, macroinvertebrate larvae and rotifers). Functional group representing source compartment 44 1:1; primary consumer feeding on phytoplankton (80% of source diet) and detritus (20%). Trophic level is published Table 4 TL verbatim. Biomass metric: 6.6858 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 6.6858
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 32.8
+      }
+    },
+    {
+      "id": "grazing-waterfowl",
+      "displayName": "Grazing waterfowl (dabbling ducks, coots & swans)",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Plant- and algae-eating waterfowl. Functional group pooling source groups 15 Dabbling ducks (teal, Pacific black duck, mallard, shelduck, wood duck), 17 Coots (Eurasian coot) and 18 Swans (black swan), whose source diets are 90.1%, 91.4% and 64.3% Macrophytes respectively (swans take another 35.6% filamentous algae). Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.39329 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.999985 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.39329
+      },
+      "layout": {
+        "x": 60.5,
+        "y": 35.5
+      }
+    },
+    {
+      "id": "omnivorous-estuarine-fish",
+      "displayName": "Omnivorous estuarine fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.29,
+      "functionalRole": "primary-consumer",
+      "description": "Low-trophic-level omnivorous and plant/algae-feeding estuarine fishes. Functional group pooling source groups 31 Small demersal omnivore/zoobenthivore (gobies and Tasmanian blenny), 34 Garfish (river and southern garfish), 35 Other mugilids (sea mullet, goldspot mullet) and 36 Bony herring (bony herring) because all combine filamentous algae, macrophytes, detritus and/or zooplankton in their diets. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 6.50496 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 6.50496
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "yelloweye-mullet",
+      "displayName": "Yelloweye mullet",
+      "kind": "species",
+      "trophicLevel": 2.55,
+      "functionalRole": "intermediate-consumer",
+      "description": "Estuarine mullet that feeds on detritus, filamentous algae, phytoplankton and small invertebrates. Single-taxon source compartment 29 Yelloweye mullet kept 1:1 (Appendix A identifies it as Aldrichetta forsteri, all size classes pooled by the source) and modelled as a single taxon per §2.2; it is the principal prey of mulloway and a key prey of pelicans and raptors. Trophic level is published Table 4 TL verbatim. Biomass metric: 35.77641 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 35.77641
+      },
+      "layout": {
+        "x": 81.5,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "diving-filter-ducks",
+      "displayName": "Diving & filter-feeding ducks",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "primary-consumer",
+      "description": "Diving and filter-feeding ducks. Functional group pooling source groups 14 Diving ducks (hardhead, musk duck, blue-billed duck) and 16 Filter-feeding ducks (Australasian shoveler, pink-eared duck); both combine macrophytes (58.5% and 51.5% of source diets) with aquatic invertebrates. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.0005 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.974927 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: external Import 2.507% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.0005
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "small-forage-fish",
+      "displayName": "Small forage fish (hardyhead & sandy sprat)",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling forage fishes. Functional group pooling source groups 30 Smallmouth hardyhead (single taxon smallmouth hardyhead; eats crustaceans, zooplankton and insect larvae) and 33 Sandy sprat (sandy sprat; eats 69% zooplankton and 31% crustaceans) because both are small fish prey for gulls, salmon and predatory fish. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 16.78483 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.999986 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 16.78483
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 61.9
+      }
+    },
+    {
+      "id": "shorebirds-waders",
+      "displayName": "Shorebirds & waders",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "All five source shorebird and wader guilds. Functional group pooling groups 9 and 10 migratory shorebirds (medium-long bill and short bill), 11 large non-migratory waders (stilts, avocet), 12 small non-migratory shorebirds (plovers, dotterels) and 13 Oystercatchers, which feed on benthic worms, molluscs, crustaceans, insects and macrophytes. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.05182 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.742689 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: external Import 25.731% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.05182
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 59.1
+      }
+    },
+    {
+      "id": "herons-ibis-spoonbills",
+      "displayName": "Herons, ibis & spoonbills",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Wading crustacean-eating birds. Functional group pooling source groups 6 Egrets & herons, 7 Ibis and 8 Spoonbills because their source diets are near-identical (diet cosine 0.94–0.99; 83.5%, 83.2% and 74.8% bentho-pelagic crustaceans plus small demersal fish). Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.00218 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.00218
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 64.4
+      }
+    },
+    {
+      "id": "cormorants-grebes",
+      "displayName": "Cormorants & grebes",
+      "kind": "functional-group",
+      "trophicLevel": 3.36,
+      "functionalRole": "top-consumer",
+      "description": "Diving fish- and invertebrate-eating waterbirds. Functional group representing source compartment 3 Cormorants & grebes 1:1 (Table 1 lists five cormorant species and three grebe species); source diet mixes insect larvae/pupae, small fish, micro-molluscs and crustaceans. Trophic level is published Table 4 TL verbatim. Biomass metric: 0.05686 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 1.0 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.05686
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "demersal-piscivore-fish",
+      "displayName": "Demersal piscivore fish & black bream",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-associated crustacean-, worm- and fish-eating fishes. Functional group pooling source groups 23 Medium marine demersal piscivore (gurnard perches, reef ocean perch, gurnard and flatheads), 27 Black bream, 28 Flounder (greenback and longsnout flounder) and 32 Small demersal zoobenthivore (congolli, gobies), all feeding mainly on benthic crustaceans, annelids and molluscs. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 2.24007 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.986134 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 1.387% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 2.24007
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "zoobenthivore-piscivore-fish",
+      "displayName": "Zoobenthivore-piscivore fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mixed bottom-invertebrate and fish eaters across the source size series. Functional group pooling source groups 21 Medium zoobenthivore/piscivore (Australian herring, silver trevally and related fishes), 24 Small demersal zoobenthivore/piscivore (gudgeons and sandfishes) and 25 Large zoobenthivore/piscivore (key taxon snapper), which all eat mainly bentho-pelagic crustaceans plus small fish. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 7.97804 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.889755 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 11.024% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 7.97804
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks, rays & skates",
+      "kind": "functional-group",
+      "trophicLevel": 3.59,
+      "functionalRole": "top-consumer",
+      "description": "Cartilaginous fishes of the model. Functional group merging source groups 19 Sharks (bronze whaler and gummy sharks, TL 4.11) and 20 Rays & skates (southern eagle ray, TL 3.06) — exactly the two chondrichthyan groups identified in the report (§2.2) — into one elasmobranch node; weights average both groups consumption-weighted. Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.01189 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.957557 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: external Import 1.571% and within-pool/cannibalism 2.673% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.01189
+      },
+      "layout": {
+        "x": 8.0,
+        "y": 76.9
+      }
+    },
+    {
+      "id": "gulls-terns",
+      "displayName": "Gulls & terns",
+      "kind": "functional-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Surface-feeding fish-eating birds. Functional group pooling source groups 4 Terns (crested, whiskered, Caspian and fairy terns, eating small forage fish and garfish) and 5 Gulls (silver and Pacific gulls, which take 97.1% small forage fish, chiefly smallmouth hardyhead, in the source diet). Trophic level is the consumption (Q = B x Q/B) weighted mean of constituent Table 4 TLs. Biomass metric: 0.03857 t/km2 (sum of constituent domain biomasses B from Table 4). Emitted weighted edges sum to 0.999999 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.03857
+      },
+      "layout": {
+        "x": 24.8,
+        "y": 86.1
+      }
+    },
+    {
+      "id": "western-australian-salmon",
+      "displayName": "Western Australian salmon",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Pelagic schooling predator (Arripis truttaceus). Single-species source compartment 26 kept 1:1: labelled Australian salmon in Table 1 (key taxon Western Australian salmon), Aust salmon in Table 4 and Pelagic mesopredator in Appendix C, while Appendix A states the group consists of Western Australian salmon (Arripis truttaceus). Source diet is dominated by small forage fish (smallmouth hardyhead 41.9%, yelloweye mullet 20.1%, sandy sprat 19.9% of in-web diet). Trophic level is published Table 4 TL verbatim. Biomass metric: 1.00025 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 1.000001 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 1.00025
+      },
+      "layout": {
+        "x": 41.6,
+        "y": 82.5
+      }
+    },
+    {
+      "id": "mulloway",
+      "displayName": "Mulloway",
+      "kind": "species",
+      "trophicLevel": 3.53,
+      "functionalRole": "top-consumer",
+      "description": "Large migratory predatory fish (Argyrosomus japonicus, Appendix A p. 89; §2.2 single-taxon commercial target). Source compartment 22 Mulloway kept 1:1; its source diet is 69.8% yelloweye mullet plus crustaceans and small fish, making it tightly linked to forage-mullet abundance. Trophic level is published Table 4 TL verbatim. Biomass metric: 22.18147 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 0.965356 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 3.464% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 22.18147
+      },
+      "layout": {
+        "x": 58.4,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "australian-pelican",
+      "displayName": "Australian pelican",
+      "kind": "species",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Iconic fish-eating waterbird of the Coorong. Single-taxon source compartment 2 Australian pelican kept 1:1 (Table 1 key taxon Australian pelican); in the model its diet is dominated by yelloweye mullet (58.3% in-web share) and mulloway (34.9%). Trophic level is published Table 4 TL verbatim. Biomass metric: 0.35215 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 0.999999 of unrounded pooled diet (emitted weights rounded to 6 decimals). Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.35215
+      },
+      "layout": {
+        "x": 75.2,
+        "y": 85.8
+      }
+    },
+    {
+      "id": "raptors",
+      "displayName": "Raptors",
+      "kind": "functional-group",
+      "trophicLevel": 4.17,
+      "functionalRole": "top-consumer",
+      "description": "Fish- and waterbird-hunting birds of prey. Functional group representing source compartment 1 Raptors 1:1 (Table 1 key taxa white-bellied sea eagle, whistling kite and swamp harrier); high in-web predation on yelloweye mullet, Western Australian salmon and terns. Trophic level is published Table 4 TL verbatim. Biomass metric: 0.0001 t/km2 (domain biomass B from Table 4). Emitted weighted edges sum to 0.628931 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: external Import 37.107% of diet. Diet-weight provenance: Goldsworthy et al. (2022) Appendix C South Lagoon diet matrix (PDF pp. 114–115).",
+      "metrics": {
+        "biomass": 0.0001
+      },
+      "layout": {
+        "x": 92.0,
+        "y": 93.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "australian-pelican",
+      "weight": 0.035546
+    },
+    {
+      "prey": "mulloway",
+      "predator": "australian-pelican",
+      "weight": 0.348527
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "australian-pelican",
+      "weight": 0.021305
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "australian-pelican",
+      "weight": 0.583254
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "australian-pelican",
+      "weight": 0.011367
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "benthic-annelids",
+      "weight": 0.012687
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "benthic-annelids",
+      "weight": 0.050746
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-annelids",
+      "weight": 0.435283
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "benthic-annelids",
+      "weight": 0.012687
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-annelids",
+      "weight": 0.35539
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-annelids",
+      "weight": 0.006343
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-molluscs",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-molluscs",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "bentho-pelagic-crustaceans",
+      "weight": 0.37
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "bentho-pelagic-crustaceans",
+      "weight": 0.16
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "bentho-pelagic-crustaceans",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bentho-pelagic-crustaceans",
+      "weight": 0.31
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "cormorants-grebes",
+      "weight": 0.170874
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "cormorants-grebes",
+      "weight": 0.170539
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "cormorants-grebes",
+      "weight": 0.013746
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "cormorants-grebes",
+      "weight": 0.007931
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "cormorants-grebes",
+      "weight": 0.340678
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "cormorants-grebes",
+      "weight": 0.003965
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "cormorants-grebes",
+      "weight": 0.022175
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "cormorants-grebes",
+      "weight": 0.183357
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "cormorants-grebes",
+      "weight": 0.041584
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "cormorants-grebes",
+      "weight": 0.045151
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.320301
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.025031
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.482646
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.015126
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.001351
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.000322
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.039053
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.014844
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.084193
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.00103
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.000152
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-piscivore-fish",
+      "weight": 0.002085
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "diving-filter-ducks",
+      "weight": 0.151022
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "diving-filter-ducks",
+      "weight": 0.123502
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "diving-filter-ducks",
+      "weight": 0.007751
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "diving-filter-ducks",
+      "weight": 0.120222
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "diving-filter-ducks",
+      "weight": 0.564002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "diving-filter-ducks",
+      "weight": 0.008427
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "grazing-waterfowl",
+      "weight": 0.003693
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "grazing-waterfowl",
+      "weight": 0.003101
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "grazing-waterfowl",
+      "weight": 0.014996
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "grazing-waterfowl",
+      "weight": 0.011341
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "grazing-waterfowl",
+      "weight": 0.039131
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "grazing-waterfowl",
+      "weight": 0.031053
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "grazing-waterfowl",
+      "weight": 0.888141
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "grazing-waterfowl",
+      "weight": 0.008315
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "grazing-waterfowl",
+      "weight": 3e-05
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "grazing-waterfowl",
+      "weight": 1.1e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "grazing-waterfowl",
+      "weight": 0.000173
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "gulls-terns",
+      "weight": 0.001967
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "gulls-terns",
+      "weight": 0.002136
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "gulls-terns",
+      "weight": 0.189222
+    },
+    {
+      "prey": "sharks-rays",
+      "predator": "gulls-terns",
+      "weight": 0.000556
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "gulls-terns",
+      "weight": 0.553128
+    },
+    {
+      "prey": "western-australian-salmon",
+      "predator": "gulls-terns",
+      "weight": 0.063875
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "gulls-terns",
+      "weight": 0.036257
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "gulls-terns",
+      "weight": 0.149724
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gulls-terns",
+      "weight": 0.003135
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "herons-ibis-spoonbills",
+      "weight": 1.7e-05
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "herons-ibis-spoonbills",
+      "weight": 0.831111
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "herons-ibis-spoonbills",
+      "weight": 0.049785
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "herons-ibis-spoonbills",
+      "weight": 0.100963
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "herons-ibis-spoonbills",
+      "weight": 0.018124
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "insect-larvae-pupae",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "insect-larvae-pupae",
+      "weight": 0.6
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "insect-larvae-pupae",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "insect-larvae-pupae",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "mulloway",
+      "weight": 0.000244
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "mulloway",
+      "weight": 0.124892
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "mulloway",
+      "weight": 0.005918
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "mulloway",
+      "weight": 0.005494
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "mulloway",
+      "weight": 0.055797
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "mulloway",
+      "weight": 0.073157
+    },
+    {
+      "prey": "western-australian-salmon",
+      "predator": "mulloway",
+      "weight": 0.001611
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "mulloway",
+      "weight": 0.698243
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.028743
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.003249
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.027761
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.221562
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.312366
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.168879
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.018198
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivorous-estuarine-fish",
+      "weight": 0.219243
+    },
+    {
+      "prey": "cormorants-grebes",
+      "predator": "raptors",
+      "weight": 0.027275
+    },
+    {
+      "prey": "grazing-waterfowl",
+      "predator": "raptors",
+      "weight": 0.081823
+    },
+    {
+      "prey": "gulls-terns",
+      "predator": "raptors",
+      "weight": 0.122735
+    },
+    {
+      "prey": "western-australian-salmon",
+      "predator": "raptors",
+      "weight": 0.198549
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "raptors",
+      "weight": 0.198549
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "sharks-rays",
+      "weight": 0.120512
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "sharks-rays",
+      "weight": 0.19356
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "sharks-rays",
+      "weight": 0.250555
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "sharks-rays",
+      "weight": 0.210257
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "sharks-rays",
+      "weight": 0.009952
+    },
+    {
+      "prey": "mulloway",
+      "predator": "sharks-rays",
+      "weight": 0.006823
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "sharks-rays",
+      "weight": 0.033284
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "sharks-rays",
+      "weight": 0.001264
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "sharks-rays",
+      "weight": 0.009108
+    },
+    {
+      "prey": "zoobenthivore-piscivore-fish",
+      "predator": "sharks-rays",
+      "weight": 0.122243
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "shorebirds-waders",
+      "weight": 0.031639
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "shorebirds-waders",
+      "weight": 0.068922
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "shorebirds-waders",
+      "weight": 0.015227
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "shorebirds-waders",
+      "weight": 5.2e-05
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "shorebirds-waders",
+      "weight": 0.240998
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "shorebirds-waders",
+      "weight": 0.242467
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "shorebirds-waders",
+      "weight": 0.143293
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shorebirds-waders",
+      "weight": 9.2e-05
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "small-forage-fish",
+      "weight": 0.061914
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "small-forage-fish",
+      "weight": 0.655185
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "small-forage-fish",
+      "weight": 0.124342
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-forage-fish",
+      "weight": 0.158545
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "western-australian-salmon",
+      "weight": 0.003652
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "western-australian-salmon",
+      "weight": 0.034794
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "western-australian-salmon",
+      "weight": 0.062171
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "western-australian-salmon",
+      "weight": 0.003947
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "western-australian-salmon",
+      "weight": 1.6e-05
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "western-australian-salmon",
+      "weight": 0.000175
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "western-australian-salmon",
+      "weight": 0.074895
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "western-australian-salmon",
+      "weight": 0.617612
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "western-australian-salmon",
+      "weight": 0.200857
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "western-australian-salmon",
+      "weight": 0.001882
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "yelloweye-mullet",
+      "weight": 0.20372
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "yelloweye-mullet",
+      "weight": 0.037363
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "yelloweye-mullet",
+      "weight": 0.140873
+    },
+    {
+      "prey": "detritus",
+      "predator": "yelloweye-mullet",
+      "weight": 0.242995
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "yelloweye-mullet",
+      "weight": 0.145912
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "yelloweye-mullet",
+      "weight": 0.01455
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "yelloweye-mullet",
+      "weight": 0.12307
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "yelloweye-mullet",
+      "weight": 0.019675
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "yelloweye-mullet",
+      "weight": 0.071842
+    },
+    {
+      "prey": "benthic-annelids",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.017062
+    },
+    {
+      "prey": "benthic-molluscs",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.115775
+    },
+    {
+      "prey": "bentho-pelagic-crustaceans",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.546433
+    },
+    {
+      "prey": "demersal-piscivore-fish",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.002627
+    },
+    {
+      "prey": "detritus",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.010458
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.001172
+    },
+    {
+      "prey": "insect-larvae-pupae",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.082301
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.006362
+    },
+    {
+      "prey": "omnivorous-estuarine-fish",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.002816
+    },
+    {
+      "prey": "small-forage-fish",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.040798
+    },
+    {
+      "prey": "western-australian-salmon",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.001803
+    },
+    {
+      "prey": "yelloweye-mullet",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 2.1e-05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "zoobenthivore-piscivore-fish",
+      "weight": 0.062127
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.8
+    }
+  ]
+}
