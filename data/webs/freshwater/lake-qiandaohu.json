@@ -1,0 +1,483 @@
+{
+  "meta": {
+    "id": "lake-qiandaohu",
+    "name": "Lake Qiandaohu",
+    "location": "Lake Qiandaohu, Chun'an County, Zhejiang, China",
+    "biome": "freshwater",
+    "lat": 29.6,
+    "lng": 118.91,
+    "provenance": "empirical",
+    "tagline": "Stocked silver and bighead carp anchor a deep reservoir where detritus loss collapses 2 groups",
+    "citations": [
+      "Liu, Q.-G., Chen, Y., Li, J.-L. & Chen, L.-Q. (2007). The food web structure and ecosystem properties of a filter-feeding carps dominated deep reservoir ecosystem. Ecological Modelling 203(3–4): 279–289. https://doi.org/10.1016/j.ecolmodel.2006.11.028 (primary Ecopath study; closed access, abstract verified via RePEc; matrix accessed via Mangal network 1473)",
+      "Mangal ecological interactions database: dataset 101 'liu_et_al_2007' (reference 100), network 1473 'liu_et_al_2007_20040101_1473' (16 nodes, 50 diet-composition interactions as deposited), https://mangal.io/api/v2/network/1473; nodes https://mangal.io/api/v2/node?network_id=1473&count=1000 and interactions https://mangal.io/api/v2/interaction?network_id=1473&count=1000 (retrieved 2026-12-27)",
+      "Poisot, T., Baiser, B., Dunne, J.A., Kéfi, S., Massol, F., Mouquet, N., Romanuk, T.N., Stouffer, D.B., Wood, S.A. & Gravel, D. (2016). mangal – making ecological network analysis simple. Ecography 39(4): 384–390. https://doi.org/10.1111/ecog.00976 (Mangal database citation; software paper, not a source of diet weights)"
+    ],
+    "sourceUrl": "https://mangal.io/api/v2/network/1473",
+    "licenseNote": "Source & attribution/licence: diet matrix and compartment names obtained 2026-12-27 from the public Mangal ecological interactions database API v2 (https://mangal.io), dataset 101 'liu_et_al_2007' (description: 'Biotic interactions and diet composition based on an Ecopath model in Lake Qiandaohu, Chun’an County, Zhejiang Province, China'), network 1473 'liu_et_al_2007_20040101_1473' (public=true, all_interactions=false, Mangal date field 2004-01-01, reference id 100 DOI 10.1016/j.ecolmodel.2006.11.028). Fetched https://mangal.io/api/v2/node?network_id=1473&count=1000 (5476 bytes, sha256 e8a1f5536703c47ed69b16ac28b926fd92a4451752cb8d12982a249a5c656bea; 16 nodes; identical sha256 to pull without count param) and https://mangal.io/api/v2/interaction?network_id=1473&count=1000 (50 interactions, all network_id=1473, attr_id=26 'diet composition' [unitless proportions of consumer diet], method='field observation, laboratory analysis and model'; identical 50 interaction ids and values to pull without count param). Network metadata snapshot sha256 34ee5149b964489b924f14f8ac5611ceeba7adba57edd2ccb89964003b4c1e2e; dataset metadata sha256 8ee48ca791719653f8a206f81d106c0b8aa2a0123d759da7c3c8719c29f13436; reference metadata sha256 2ed7fc4a24e33d9ad21351aed2647178615a309fd840907038c7660240ce6113. Mangal's public API and site do not state a specific Creative Commons data licence for this dataset (the mangal-app/mangal-api software licences are MIT); Mangal policy is open database reuse with attribution. Original study Liu, Q.-G., Chen, Y., Li, J.-L. & Chen, L.-Q. (2007), 'The food web structure and ecosystem properties of a filter-feeding carps dominated deep reservoir ecosystem', Ecological Modelling 203(3-4):279-289, DOI 10.1016/j.ecolmodel.2006.11.028 is subscription/closed access (Crossref license = Elsevier TDM userlicense 1.0 only, not CC BY; doi.org opened to Elsevier linkinghub PII S030438000600603X). Both Liu et al. (2007) and Mangal (network 1473 / dataset 101, plus database paper Poisot et al. 2016 Ecography 39:384-390, DOI 10.1111/ecog.00976 — DOI opened via doi.org with 302 to Wiley journal URL (Wiley landing returned 403 bot-challenge to automated curl; Crossref metadata matched all 10 authors, title, Ecography 39(4):384-390 and 2016 print year)) are cited. No copyrighted paper prose is reproduced beyond short compartment labels and abstract facts. Matrix verification status: the Elsevier PDF was NOT obtained (closed), so the matrix and group compositions were NOT cross-checked page-by-page against print tables; Stage 2 verified the Mangal matrix live via API, its consumer sums and citation/abstract. Abstract (read verbatim via RePEc https://ideas.repec.org/a/eee/ecomod/v203y2007i3p279-289.html) confirms: Ecopath model of Lake Qiandaohu, a stock-enhanced large deep Chinese reservoir dominated by silver carp (Hypophthalmichthys molitrix) and bighead carp (Aristichthys nobilis) in its pelagic community; seven trophic levels with flows mainly through the first four TLs; bulged intermediate trophic level contrary to wasp-waist; high TE (>50%) from TL I to II, detritus-TL II flow loop/short cut, lowest TE 2.5% from TL II to III; high CI/SOI/FCI/FML and high Pp/R, Pp/B (immature but highly productive, high stability features). Direction & weight convention: in Mangal interactions node_from = consumer/predator and node_to = prey/resource (verified biologically: Silver carp <- Phyoplankton 0.75, Bighead carp <- Zooplankton 0.95, and all 13 consumer node_from sums = 1.000 before self-loop removal). JSON edges map prey = node_to, predator = node_from, weight = diet share. Granularity (salmon rule): 16 Mangal nodes mapped 1:1 to 16 JSON nodes — zero cross-group merging, zero species splits (12 kind=functional-group nodes each with an explicit aggregation statement, 4 kind=species nodes). Node kind & taxonomic-rank choices: 4 single-species compartments are kind=species — Silver carp (Hypophthalmichthys molitrix), Bighead carp (Hypophthalmichthys nobilis; synonym Aristichthys nobilis in paper), Common carp (Cyprinus carpio), and Yellowcheek carp (Elopichthys bambusa; genus Elopichthys is monotypic per Wikipedia and Mangal maps it to species E. bambusa). The other 12 are kind=functional-group: Xenocypris and Sinibrama are genus-rank taxa in Mangal; Erythroculter and Pseudolaubuca carry genus-level original_name strings (Mangal taxonomy maps them to Culter alburnus and Pseudolaubuca sinensis respectively, but closed Table 1 prevents confirming single-species exclusivity, so genus labels are kept as functional groups); Mollusk maps to phylum Mollusca; Shrimp maps to Caridea; Other fish, Zooplankton, Phyoplankton [cleaned display Phytoplankton], Meiobenthos, Benthic producer and Detritus are broad guild/community/non-living pools. Edges & self-loops: source has 50 positive off-or-on-diagonal weighted cells (33 predation + 9 herbivory + 8 detritivore by Mangal type). Two self-loops are omitted per house convention: Erythroculter->Erythroculter 0.082 (type predation, cannibalism) and Zooplankton->Zooplankton 0.02 (typed predation in Mangal despite being a zooplankton self-loop — label quirk disclosed). Result: 48 off-diagonal weighted edges (0% qualitative, 0 omitted non-self links, no weight rounds to zero; minimum emitted weight 0.007625 = Other fish in Erythroculter after renormalization). Only the 2 consumers whose self-loops were removed are renormalized: Erythroculter remaining 8 shares divided by 0.918 (emitted weights Pseudolaubuca 0.032680, Bighead carp 0.318083, Silver carp 0.124183, Xenocypris 0.084967, Sinibrama 0.255991, Other fish 0.007625, Caridean shrimp 0.163399, Common carp 0.013072, sum = 1.000000); Zooplankton remaining 2 shares divided by 0.98 (Phytoplankton 0.693878, Detritus 0.306122, sum = 1.000000). The other 11 consumers (38 edges) keep exact source values; all 13 consumer diet sums equal 1.000000 (checked in JSON). One diet per consumer: single 2004 Ecopath model snapshot from Mangal (one model, not alternative seasonal/scenario diets summed). Diet provenance limit: Mangal interaction method string is 'field observation, laboratory analysis and model'; exact diet-composition compilation details (gut contents vs literature vs balancing adjustments) are in the closed PDF and are not independently verified beyond the Mangal attribute definition ('Proportions of the consumer diets made up by the prey'). Trophic levels: Mangal network 1473 exposes NO per-group trophic levels and NO biomass/production/consumption parameters — node payloads carry only id, original_name, node_level, taxonomy and timestamps (no B, P/B, Q/B or EE attributes). Therefore metrics.biomass and other numeric metrics are omitted (never invented) and node trophicLevel is computed, not read from print. TLs computed by Ecopath/Lindeman effective trophic-level recursion TL_c = 1 + sum_p w_pc * TL_p with Phytoplankton, Benthic producer and Detritus fixed at TL = 1.00 on the 48-edge renormalized matrix; iteration converged to <1e-12 and JSON rounds to 2 d.p. (max rounding difference 0.00327). Exact TLs: Yellowcheek carp 3.8503, Erythroculter 3.5067, Pseudolaubuca 3.2790, Common carp 3.0125, Bighead carp 2.9500, Other fish 2.6500, Sinibrama 2.3500, Caridean shrimp 2.2500, Silver carp 2.1000, Xenocypris 2.0200, Mollusk 2.0000, Zooplankton 2.0000, Meiobenthos 2.0000, Detritus 1.0000, Phytoplankton 1.0000, Benthic producer 1.0000. 0 trophic-level inversions on shipped JSON TLs. The abstract's 'seven trophic levels' describes the paper's trophic-flow/Lindeman chain depth (flows primarily through first four TLs), not the maximum consumer effective trophic level here (Yellowcheek carp 3.8503); print TL values in the closed paper could not be compared. functionalRole convention (disclosed curator rule matching Danjiangkou): producers and detritus at TL 1 (producer / detritus); consumers TL < 2.3 primary-consumer (includes omnivores/herbivore-detritivores Silver carp 2.10, Caridean shrimp 2.25, Xenocypris 2.02 and benthivores Mollusk/Meiobenthos 2.00, Zooplankton 2.00); 2.3 <= TL < 3.0 intermediate-consumer (Sinibrama 2.35, Other fish 2.65, planktivorous Bighead carp 2.95); TL >= 3.0 top-consumer (Common carp 3.01 — benthic carnivore here, Pseudolaubuca 3.28, Erythroculter 3.51, Yellowcheek carp 3.85). Provenance badge: empirical = one published Ecopath model (Liu et al. 2007) accessed via its single Mangal deposition, not links curated from multiple studies (consistent with repo convention for single-study Mangal/Ecopath imports). Label & species-index hygiene: Mangal typo 'Phyoplankton' corrected to 'Phytoplankton'. 'Shrimp' (Caridea pool) displayed as 'Caridean shrimp' without alsoKnownAs 'Shrimp' so it does not auto-merge with 5 generic marine 'Shrimp' pages of unchecked taxon scope. 'Erythroculter' kept as display name (not 'Culter' or 'Culter alburnus') to avoid merging with Danjiangkou's 4-species Culter pool; no synonyms.json entry asserted between them (potential taxonomic overlap via C. alburnus is disclosed here only). 'Xenocypris' (genus) kept distinct from Danjiangkou's 'Xenocypridines' (subfamily pool). AlsoKnownAs values on Silver carp, Bighead carp, Common carp and Yellowcheek carp name the whole species node only (scientific binomials / synonyms, never one member of a mixed pool). Common-name & family checks (external reference only, not edge data): Wikipedia REST summaries checked 2026-12-27 — Elopichthys bambusa = yellowcheek/kanyu, monospecific genus in Xenocyprididae (East Asian minnows/sharpbellies); Culter alburnus = topmouth culter (Xenocyprididae); Silver carp = Hypophthalmichthys molitrix; Bighead carp = Hypophthalmichthys nobilis (abstract's Aristichthys nobilis is synonym); Common carp = Cyprinus carpio. External Wikipedia links added on the 4 species nodes. Geography & basin disclosure: Mangal network geom is Polygon spanning 118.566667–119.25 E and 29.366667–29.833333 N; description states Lake Qiandaohu, Chun'an County, Zhejiang Province, China. Pin 29.6 N, 118.91 E is the centre of that polygon (exact centre 29.6, 118.908333). Biome freshwater (reservoir). Basin caveat: Lake Qiandaohu is an artificial Xin'an River reservoir whose outlet joins the Qiantang River (Hangzhou Bay), OUTSIDE the Yangtze drainage basin proper; it was researched in the China–Yangtze regional sweep (qiandao-lake-ecopath, Tier 2 verified corrected) and is implemented here to complete that region's verified queue, ~816 km southeast of Danjiangkou Reservoir. Thematic overlap with Danjiangkou (both subtropical East-China deep reservoirs with stocked silver/bighead carp) is disclosed. Paper context & management story (abstract): silver and bighead carp were stocked/enhanced in Lake Qiandaohu and dominate its pelagic community, producing a 'bulged intermediate trophic level' (unlike a marine wasp-waist), very low TL II→III transfer efficiency (2.5%) and a strong detritus–TL II recycling loop associated with high cycling/connectance indices. Cascade sanity (production TypeScript simulateRemoval run on the finished 16-node / 48-edge JSON graph, default thresholds; structural diet dependency, NOT an Ecosim population-dynamic simulation — the paper's abstract reports ecosystem-property/TE/MTI-style structural properties, not a simulated node-removal experiment): removing Detritus -> 2 collapsed (Meiobenthos (100%); Common carp (75%)) and 6 severe (Xenocypris (30%); Sinibrama (50%); Caridean shrimp (45%); Zooplankton (30.6%); Mollusk (40%); Other fish (35%)) over 3 waves; removing Zooplankton -> 2 collapsed (Pseudolaubuca (80%); Bighead carp (95%)) and 1 severe (Erythroculter (31.8%)) over 3 waves; removing Phytoplankton -> 1 collapsed (Silver carp (75%)) and 1 severe (Zooplankton (69.4%)) over 2 waves. By contrast removing apex Yellowcheek carp causes 0 loss states (8 prey released), matching the paper's high omnivory/connectance and bulged-bottom-up structure rather than top-down keystone collapse. Species-index joins verified on generated data/species/entries after running build:species-index (7 of 16 nodes join multi-web pages; data/species/synonyms.json not modified): Bighead carp -> bighead-carp (2 webs: Danjiangkou + this one; identical display name, both H. nobilis = A. nobilis); Silver carp -> silver-carp (2 webs: Danjiangkou + this one; identical display name, both H. molitrix); Common carp -> common-carp (2 webs: Danjiangkou + this one; identical display name, both Cyprinus carpio compartments — Danjiangkou node is 99.29% C. carpio + 0.71% mirror-carp variety C. carpio var. specularis, same species); Detritus -> detritus (73 webs, identical display name; broad non-living organic-matter pool page also holding pre-existing variants Detritus & bacteria, Detritus (POM), Detritus POM & biofilm, Leaf litter & soil detritus); Phytoplankton -> phytoplankton (75 webs, identical display name, phytoplankton producer pools); Zooplankton -> zooplankton (47 webs, identical display name, zooplankton pools); and ONE page joined under a different page title — Meiobenthos -> meiofauna page titled Meiofauna (13 webs): bridged via pre-existing Baltic Sea Meiozoobenthos node curator alsoKnownAs [Meiobenthos, Meiofauna], with pre-existing exact Meiobenthos nodes on bamboung, gironde-estuary and sene-gambian-shelf; Meiobenthos/Meiofauna/Meiozoobenthos are size-class names for the same small sediment-dwelling benthic invertebrate guild, so the overlap is confirmed, with disclosed page-level heterogeneity that one pre-existing Ythan-estuary occurrence (Meiofauna & insect larvae) additionally pools insect larvae. The other 9 nodes (Benthic producer, Caridean shrimp, Erythroculter, Mollusk, Other fish, Pseudolaubuca, Sinibrama, Xenocypris, Yellowcheek carp) form single-web pages and join nothing else. Layout: deterministic trophic-level y = 12 + (TL-1)*76/2.85 in normalized 0-100 coordinates (y increases with trophic level, verified minimum pairwise node spacing >= 9 units) with hand-tuned x positions recorded in node.layout.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "erythroculter",
+      "displayName": "Erythroculter",
+      "kind": "functional-group",
+      "trophicLevel": 3.51,
+      "functionalRole": "top-consumer",
+      "description": "Piscivorous East Asian minnow compartment labelled 'Erythroculter' in the source matrix. Functional group named for the source's genus label because the closed paper's group-composition table could not be checked to confirm single-species exclusivity; Mangal taxonomy maps this node to topmouth culter (Culter alburnus, NCBI 194366). Diet is dominated by Bighead carp and Sinibrama after omitting the 8.2% cannibalism self-loop. Not labelled 'Culter' so it does not merge with Danjiangkou's four-species Culter pool. Trophic level 3.51 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 3.5067, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 8 prey): Bighead carp 31.81%, Sinibrama 25.6%, Caridean shrimp 16.34%. Eaten by 1 model compartment(s): Yellowcheek carp.",
+      "layout": {
+        "x": 44,
+        "y": 78.93
+      }
+    },
+    {
+      "id": "pseudolaubuca",
+      "displayName": "Pseudolaubuca",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "top-consumer",
+      "description": "Zooplanktivorous/piscivorous fish compartment labelled 'Pseudolaubuca' in the source matrix. Functional group named for the source's genus label because the closed paper's composition table was unavailable; Mangal taxonomy maps this node to Pseudolaubuca sinensis (NCBI 172914). Feeds heavily on Zooplankton (56% pre-renormalization source share). Trophic level 3.28 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 3.2790, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 5 prey): Zooplankton 56%, Bighead carp 24%, Silver carp 10%. Eaten by 2 model compartment(s): Erythroculter, Yellowcheek carp.",
+      "layout": {
+        "x": 74,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "bighead-carp",
+      "displayName": "Bighead carp",
+      "kind": "species",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "Filter-feeding planktivore Hypophthalmichthys nobilis (called Aristichthys nobilis in the Liu et al. 2007 abstract and paper), one of the two stocked filter-feeding carps highlighted in the paper. Single-species compartment per source label and Mangal species-rank taxonomy (Hypophthalmichthys nobilis, NCBI 7965); its model diet is 95% Zooplankton, 3% Phytoplankton and 2% Detritus. A key target of Lake Qiandaohu's stock-enhancement management. Trophic level 2.95 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.9500, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Zooplankton 95%, Phytoplankton 3%, Detritus 2%. Eaten by 3 model compartment(s): Erythroculter, Pseudolaubuca, Yellowcheek carp.",
+      "layout": {
+        "x": 56,
+        "y": 64.0
+      },
+      "alsoKnownAs": [
+        "Hypophthalmichthys nobilis",
+        "Aristichthys nobilis"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Bighead_carp"
+      }
+    },
+    {
+      "id": "silver-carp",
+      "displayName": "Silver carp",
+      "kind": "species",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Filter-feeding herbivore Hypophthalmichthys molitrix, the other stocked filter-feeding carp emphasized in the paper. Single-species compartment per source label and Mangal species-rank taxonomy (Hypophthalmichthys molitrix, NCBI 13095); model diet is 75% Phytoplankton, 15% Detritus and 10% Zooplankton. Abstract reports high TL I→II transfer efficiency (>50%) into this bulged low-trophic-level fish biomass. Trophic level 2.10 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.1000, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Phytoplankton 75%, Detritus 15%, Zooplankton 10%. Eaten by 3 model compartment(s): Erythroculter, Pseudolaubuca, Yellowcheek carp.",
+      "layout": {
+        "x": 62,
+        "y": 41.33
+      },
+      "alsoKnownAs": [
+        "Hypophthalmichthys molitrix"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Silver_carp"
+      }
+    },
+    {
+      "id": "common-carp",
+      "displayName": "Common carp",
+      "kind": "species",
+      "trophicLevel": 3.01,
+      "functionalRole": "top-consumer",
+      "description": "Benthivorous omnivore Cyprinus carpio. Single-species compartment per source label and Mangal species-rank taxonomy (Cyprinus carpio, NCBI 7962); in this model its diet is 75% Meiobenthos, 20% Mollusk and 5% Caridean shrimp (source label 'Shrimp'). On the open Mangal matrix this group is a benthic carnivore rather than a detritus grazer, and Meiobenthos removal collapses it (75% diet lost). Trophic level 3.01 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 3.0125, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Meiobenthos 75%, Mollusk 20%, Caridean shrimp 5%. Eaten by 2 model compartment(s): Erythroculter, Yellowcheek carp.",
+      "layout": {
+        "x": 20,
+        "y": 65.6
+      },
+      "alsoKnownAs": [
+        "Cyprinus carpio"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Common_carp"
+      }
+    },
+    {
+      "id": "xenocypris",
+      "displayName": "Xenocypris",
+      "kind": "functional-group",
+      "trophicLevel": 2.02,
+      "functionalRole": "primary-consumer",
+      "description": "Herbivorous/detritivorous East Asian minnows labelled 'Xenocypris'. Functional group pooling genus-level taxa because Mangal taxonomy ranks this node at genus Xenocypris (NCBI 70544) and the source label is the genus name. Diet is 68% Benthic producer, 30% Detritus and 2% Meiobenthos. Kept distinct from Danjiangkou's broader 'Xenocypridines' subfamily pool. Trophic level 2.02 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.0200, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Benthic producer 68%, Detritus 30%, Meiobenthos 2%. Eaten by 2 model compartment(s): Erythroculter, Yellowcheek carp.",
+      "layout": {
+        "x": 12,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "sinibrama",
+      "displayName": "Sinibrama",
+      "kind": "functional-group",
+      "trophicLevel": 2.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous freshwater breams labelled 'Sinibrama'. Functional group pooling genus-level taxa because Mangal taxonomy ranks this node at genus Sinibrama (NCBI 194370) and the source label is the genus name. Diet is 50% Benthic producer, 35% Meiobenthos and 15% Detritus; Erythroculter eats it (23.5% pre-renormalization share). Trophic level 2.35 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.3500, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Benthic producer 50%, Meiobenthos 35%, Detritus 15%. Eaten by 2 model compartment(s): Erythroculter, Yellowcheek carp.",
+      "layout": {
+        "x": 24,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "other-fish",
+      "displayName": "Other fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Unspecified remaining fishes of the reservoir not assigned to the other named fish compartments. Functional group pooling an unclassified mixture of fish species because the source model groups them together as 'Other fish' (Mangal carries no species-level taxon mapping). Diet is 35% Meiobenthos, 35% Benthic producer and 30% Mollusk. Trophic level 2.65 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.6500, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Meiobenthos 35%, Benthic producer 35%, Mollusk 30%. Eaten by 3 model compartment(s): Erythroculter, Pseudolaubuca, Yellowcheek carp.",
+      "layout": {
+        "x": 80,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "caridean-shrimp",
+      "displayName": "Caridean shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Caridean shrimps labelled 'Shrimp' in the source matrix and mapped by Mangal taxonomy to Caridea (NCBI 6694). Functional group pooling caridean shrimp taxa because the source measures them as one shrimp compartment. Diet is 55% Benthic producer (herbivory), 25% Meiobenthos and 20% Detritus. Displayed as 'Caridean shrimp' rather than generic 'Shrimp' to avoid merging with marine shrimp pools whose exact taxon scope differs. Trophic level 2.25 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.2500, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Benthic producer 55%, Meiobenthos 25%, Detritus 20%. Eaten by 3 model compartment(s): Common carp, Erythroculter, Pseudolaubuca.",
+      "layout": {
+        "x": 34,
+        "y": 45.33
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Reservoir zooplankton community (crustacean and other zooplankton grazers). Functional group pooling zooplankton taxa because the source model measures them together as one 'Zooplankton' compartment. After omitting the 2% self-loop, diet is 69.3878% Phytoplankton (0.68/0.98) and 30.6122% Detritus (0.30/0.98). Major prey of Bighead carp (95% diet) and Pseudolaubuca (56% diet); Zooplankton removal collapses both. Trophic level 2.00 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.0000, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 2 prey): Phytoplankton 69.39%, Detritus 30.61%. Eaten by 3 model compartment(s): Bighead carp, Pseudolaubuca, Silver carp.",
+      "layout": {
+        "x": 46,
+        "y": 38.67
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Primary-producing phytoplankton of Lake Qiandaohu. Functional group pooling phytoplankton taxa because the source measures them together as one basal compartment (Mangal node string misspelled 'Phyoplankton' [sic]; display name corrected here). Sole basal resource for Zooplankton (69.3878% of diet) and dominant diet item of Silver carp (75%); Phytoplankton removal collapses Silver carp (75%) and severely reduces Zooplankton (69.4%). Trophic level 1.00 (basal producer/detritus = 1; Mangal prints no per-group TL). Eaten by 4 model compartment(s): Bighead carp, Mollusk, Silver carp, Zooplankton.",
+      "layout": {
+        "x": 50,
+        "y": 12.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Non-living particulate organic detritus pool. Functional group aggregating detrital organic matter because the source Ecopath model treats detritus as one basal non-living compartment (trophic level 1 by convention). Consumed by detritivorous compartments including Zooplankton, Meiobenthos and Mollusk (exact consumer list computed below); paper abstract highlights a detritus–TL II flow loop/short cut. Removing Detritus in the structural model collapses Meiobenthos (100% diet lost) and Common carp (75%) and causes 6 severe losses. Trophic level 1.00 (basal producer/detritus = 1; Mangal prints no per-group TL). Eaten by 8 model compartment(s): Bighead carp, Caridean shrimp, Meiobenthos, Mollusk, Silver carp, Sinibrama, Xenocypris, Zooplankton.",
+      "layout": {
+        "x": 86,
+        "y": 12.0
+      }
+    },
+    {
+      "id": "mollusk",
+      "displayName": "Mollusk",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Lake molluscs (snails, mussels and other Mollusca). Functional group pooling mollusc taxa because Mangal maps this node to phylum Mollusca (NCBI 6447) and the source compartment is a broad 'Mollusk' group. Diet is 45% Benthic producer, 40% Detritus and 15% Phytoplankton. Eaten by Common carp (20% diet) and Other fish (30% diet). Trophic level 2.00 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.0000, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Benthic producer 45%, Detritus 40%, Phytoplankton 15%. Eaten by 2 model compartment(s): Common carp, Other fish.",
+      "layout": {
+        "x": 76,
+        "y": 38.67
+      }
+    },
+    {
+      "id": "meiobenthos",
+      "displayName": "Meiobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Meiobenthic bottom invertebrates (small benthic invertebrates retained between macrobenthos and microbenthos size classes). Functional group pooling meiobenthic taxa because the source model aggregates them into one 'Meiobenthos' compartment. Its entire model diet is Detritus (100% detritivore share), and Detritus removal collapses it (100% diet lost), which in turn collapses Common carp (75% of Common carp diet). Trophic level 2.00 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.0000, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 1 prey): Detritus 100%. Eaten by 5 model compartment(s): Caridean shrimp, Common carp, Other fish, Sinibrama, Xenocypris.",
+      "layout": {
+        "x": 24,
+        "y": 38.67
+      }
+    },
+    {
+      "id": "benthic-producer",
+      "displayName": "Benthic producer",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic primary producers (attached bottom algae/macrophytes and periphyton producers). Functional group pooling benthic producer taxa because the source measures them as one basal 'Benthic producer' compartment (trophic level 1). Eaten by Mollusk (45%), Caridean shrimp (55%), Xenocypris (68%), Sinibrama (50%) and Other fish (35%); its removal causes 5 severe losses. Trophic level 1.00 (basal producer/detritus = 1; Mangal prints no per-group TL). Eaten by 5 model compartment(s): Caridean shrimp, Mollusk, Other fish, Sinibrama, Xenocypris.",
+      "layout": {
+        "x": 14,
+        "y": 12.0
+      }
+    },
+    {
+      "id": "yellowcheek-carp",
+      "displayName": "Yellowcheek carp",
+      "kind": "species",
+      "trophicLevel": 3.85,
+      "functionalRole": "top-consumer",
+      "description": "Yellowcheek carp Elopichthys bambusa (common name 'yellowcheek', also kanyu), a large piscivorous East Asian minnow of family Xenocyprididae. Single-species node: Elopichthys is a monotypic genus whose only species is E. bambusa (Wikipedia species article verified 2026-12-27), source label is 'Elopichthys', and Mangal taxonomy maps it to Elopichthys bambusa (species rank, NCBI 238031). Apex consumer of this model (highest effective trophic level, 3.8503); diet spans 8 fish prey with Erythroculter (37%) and Sinibrama (22%) largest. Trophic level 3.85 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 3.8503, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 8 prey): Erythroculter 37%, Sinibrama 22%, Bighead carp 16%. Eaten by 0 model compartment(s).",
+      "layout": {
+        "x": 60,
+        "y": 88.0
+      },
+      "alsoKnownAs": [
+        "Elopichthys bambusa",
+        "Yellowcheek"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Elopichthys_bambusa"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "bighead-carp",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bighead-carp",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bighead-carp",
+      "weight": 0.95
+    },
+    {
+      "prey": "benthic-producer",
+      "predator": "caridean-shrimp",
+      "weight": 0.55
+    },
+    {
+      "prey": "detritus",
+      "predator": "caridean-shrimp",
+      "weight": 0.2
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "caridean-shrimp",
+      "weight": 0.25
+    },
+    {
+      "prey": "caridean-shrimp",
+      "predator": "common-carp",
+      "weight": 0.05
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "common-carp",
+      "weight": 0.75
+    },
+    {
+      "prey": "mollusk",
+      "predator": "common-carp",
+      "weight": 0.2
+    },
+    {
+      "prey": "bighead-carp",
+      "predator": "erythroculter",
+      "weight": 0.318083
+    },
+    {
+      "prey": "caridean-shrimp",
+      "predator": "erythroculter",
+      "weight": 0.163399
+    },
+    {
+      "prey": "common-carp",
+      "predator": "erythroculter",
+      "weight": 0.013072
+    },
+    {
+      "prey": "other-fish",
+      "predator": "erythroculter",
+      "weight": 0.007625
+    },
+    {
+      "prey": "pseudolaubuca",
+      "predator": "erythroculter",
+      "weight": 0.03268
+    },
+    {
+      "prey": "silver-carp",
+      "predator": "erythroculter",
+      "weight": 0.124183
+    },
+    {
+      "prey": "sinibrama",
+      "predator": "erythroculter",
+      "weight": 0.255991
+    },
+    {
+      "prey": "xenocypris",
+      "predator": "erythroculter",
+      "weight": 0.084967
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiobenthos",
+      "weight": 1.0
+    },
+    {
+      "prey": "benthic-producer",
+      "predator": "mollusk",
+      "weight": 0.45
+    },
+    {
+      "prey": "detritus",
+      "predator": "mollusk",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mollusk",
+      "weight": 0.15
+    },
+    {
+      "prey": "benthic-producer",
+      "predator": "other-fish",
+      "weight": 0.35
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "other-fish",
+      "weight": 0.35
+    },
+    {
+      "prey": "mollusk",
+      "predator": "other-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "bighead-carp",
+      "predator": "pseudolaubuca",
+      "weight": 0.24
+    },
+    {
+      "prey": "caridean-shrimp",
+      "predator": "pseudolaubuca",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-fish",
+      "predator": "pseudolaubuca",
+      "weight": 0.04
+    },
+    {
+      "prey": "silver-carp",
+      "predator": "pseudolaubuca",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pseudolaubuca",
+      "weight": 0.56
+    },
+    {
+      "prey": "detritus",
+      "predator": "silver-carp",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "silver-carp",
+      "weight": 0.75
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "silver-carp",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-producer",
+      "predator": "sinibrama",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "sinibrama",
+      "weight": 0.15
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "sinibrama",
+      "weight": 0.35
+    },
+    {
+      "prey": "benthic-producer",
+      "predator": "xenocypris",
+      "weight": 0.68
+    },
+    {
+      "prey": "detritus",
+      "predator": "xenocypris",
+      "weight": 0.3
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "xenocypris",
+      "weight": 0.02
+    },
+    {
+      "prey": "bighead-carp",
+      "predator": "yellowcheek-carp",
+      "weight": 0.16
+    },
+    {
+      "prey": "common-carp",
+      "predator": "yellowcheek-carp",
+      "weight": 0.012
+    },
+    {
+      "prey": "erythroculter",
+      "predator": "yellowcheek-carp",
+      "weight": 0.37
+    },
+    {
+      "prey": "other-fish",
+      "predator": "yellowcheek-carp",
+      "weight": 0.008
+    },
+    {
+      "prey": "pseudolaubuca",
+      "predator": "yellowcheek-carp",
+      "weight": 0.025
+    },
+    {
+      "prey": "silver-carp",
+      "predator": "yellowcheek-carp",
+      "weight": 0.13
+    },
+    {
+      "prey": "sinibrama",
+      "predator": "yellowcheek-carp",
+      "weight": 0.22
+    },
+    {
+      "prey": "xenocypris",
+      "predator": "yellowcheek-carp",
+      "weight": 0.075
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.306122
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.693878
+    }
+  ]
+}

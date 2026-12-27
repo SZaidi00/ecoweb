@@ -670,6 +670,11 @@ const webSources = [
     href: 'https://doi.org/10.3390/fishes10110576',
     note: 'Huang et al. 2025, Fishes 10(11):576 (open access, CC BY 4.0); 2022–2023 Ecopath model of the South-to-North Water Diversion Middle Route source reservoir. Table 2 diet matrix and Table 3 parameters, 22 groups kept 1:1 at source resolution with 114 weighted diet-share edges (0% qualitative, no self-loops); columns 6 and 7 (printed cell sum 1.045 vs printed Sum 1.000) proportionally renormalised to 1.000. Weights are simmr stable-isotope estimates validated/corrected with stomach data and balancing, not raw gut fractions.',
   },
+  {
+    name: 'Lake Qiandaohu',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2006.11.028',
+    note: 'Liu, Chen, Li & Chen 2007, Ecological Modelling 203(3–4):279–289 (closed access; matrix obtained via Mangal ecological interactions database, dataset 101 / network 1473, https://mangal.io/api/v2/network/1473). 16 compartments kept 1:1 with 48 weighted diet-share edges after omitting 2 cannibalism/self-loop links and renormalising their 2 consumers; trophic levels computed from the Mangal diet matrix (Mangal publishes no per-group TLs or biomass).',
+  },
 ]
 
 function ArrowUpRightIcon() {
