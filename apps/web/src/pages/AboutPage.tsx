@@ -685,6 +685,11 @@ const webSources = [
     href: 'https://doi.org/10.3354/aei00430',
     note: 'Zhao et al. 2022, Aquaculture Environment Interactions 14:147–161 (open CC BY 4.0 publisher PDF and supplement); Ecopath model of bivalve aquaculture carrying capacity (24 groups kept 1:1, printed Table 1 trophic levels and biomass, 90 weighted edges after omitting 7 cannibalism self-loops and 10 "<1%" trace cells and renormalising integer shares to 1.000 per diet; literature-assembled diets and mixed biomass sources disclosed).',
   },
+  {
+    name: 'Great Slave Lake',
+    href: 'https://publications.gc.ca/collections/collection_2015/mpo-dfo/Fs97-6-3138-eng.pdf',
+    note: 'Janjua & Tallman 2015, Canadian Technical Report of Fisheries and Aquatic Sciences 3138 (open Government of Canada PDF, Crown copyright; no DOI). Mass-balanced whole-lake Ecopath model (snapshot ~1985–1995, preliminary results; 19 groups kept 1:1 as 9 species and 10 functional-group nodes, Table 2 TL and biomass verbatim). Table 3 gives 77 weighted diet-share edges (0% qualitative) after omitting 3 self-loops (pike 0.01, walleye 0.05, zooplankton 0.10) and external Import without renormalization (grayling 0.37, chub 0.20, pike 0.02, lake trout 0.01); diets compiled from lake literature and slightly adjusted to balance.',
+  },
 ]
 
 function ArrowUpRightIcon() {
