@@ -655,6 +655,11 @@ const webSources = [
     href: 'https://doi.org/10.1371/journal.pone.0200066',
     note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066; single cold-water pool PP2I3 (Pointe-au-Père) via GATEWAy v1.0 (CC BY 4.0, DOI 10.25829/idiv.283-3-756; composite badge — literature-compiled diets, methodology blank). 23 source taxa built 1:1 with zero merges/splits; 86 unique non-self qualitative links after omitting 7 self-loops (links mapped consumer→resource reversed to prey→predator); curator structural prey-averaged trophic levels.',
   },
+  {
+    name: 'White River Sphagnum Fen Soil',
+    href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
+    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
+  },
 ]
 
 function ArrowUpRightIcon() {
