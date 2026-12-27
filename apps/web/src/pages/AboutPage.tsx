@@ -635,6 +635,26 @@ const webSources = [
     href: 'https://networks.skewed.de/net/gateway_foodwebs',
     note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (doi:10.1038/nclimate2168; links synthesized from field/literature diets, composite badge) via GATEWAy v1.0 component Herschel (Brose 2018, CC BY 4.0); 23 source nodes 1:1 with 55 qualitative links (no aggregation), arthropods TL-1 quirk from 0 recorded diet links.',
   },
+  {
+    name: 'Eastern Scotian Shelf 1980–1985',
+    href: 'https://publications.gc.ca/collections/collection_2012/mpo-dfo/Fs97-6-2520-eng.pdf',
+    note: 'Bundy 2004, Can. Tech. Rep. Fish. Aquat. Sci. 2520 (open PDF); pre-collapse 1980–1985 snapshot from Table 59 Final Diet Input (all 1,480 cells cross-checked against mass-balanced EcoBase #40 deposit via pinned GlobalPPREstimation mirror, live EcoBase timed out; dissemination_allow=true). 39 groups pooled to 25 functional groups along source stanzas/guilds, 245 weighted diet-share edges; 14 cannibalism self-loops, 9 within-pool cross-links and external Import (up to 41.8% on Trans. Pels) omitted without renormalisation; official balanced TLs (Table 61-verified) and standing biomass (t/km² wet weight).',
+  },
+  {
+    name: 'Newfoundland–Labrador Shelf 2J3KL (1985–1987)',
+    href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/655_655_Canada,_Grand_Banks_of_Newfoundland_(1985).json',
+    note: 'Bundy 2002, Fisheries Centre Research Reports 10(1):13–21 (DOI 10.14288/1.0074796); canonical balanced diet matrix of EcoBase #655 (dissemination_allow=true, obtained from pinned GlobalPPREstimation mirror because live EcoBase timed out and UBC PDF stream bot-challenged; field-identical to model_diet_datas.json). 31 groups / 278 raw positive cells (269 off-diagonal + 9 self-loops), 0 Import; 31→25 pooling to 25 functional-group nodes with 189 weighted diet-share edges (Q = B×Q/B-weighted consumer merges, not renormalised); official balanced TLs (recursion-verified to <1e-6) and biomass (t/km² wet weight).',
+  },
+  {
+    name: 'Northern Gulf of St. Lawrence 1985–1987',
+    href: 'https://publications.gc.ca/collections/collection_2012/mpo-dfo/Fs97-6-2497-eng.pdf',
+    note: 'Morissette et al. 2003, Can. Tech. Rep. Fish. Aquat. Sci. 2497 (open PDF for group list/period, Table 1 pp. 7–8); matrix = canonical mass-balanced EcoBase #116 deposit via pinned GlobalPPREstimation mirror (dissemination_allow=true, not report Tables 2–17 Mean/Min/Max/Est variants and not EcoBase #462). 32 groups / 277 raw positive cells (267 off-diagonal + 10 self-loops), 0 Import; pooled to 25 functional-group nodes (four seal species and cod size stanzas kept separate) with 177 weighted diet-share edges; official balanced TLs (recursion-verified) and biomass (t/km² wet weight).',
+  },
+  {
+    name: 'St. Lawrence Tide Pool PP2I3 (Pointe-au-Père)',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066; single cold-water pool PP2I3 (Pointe-au-Père) via GATEWAy v1.0 (CC BY 4.0, DOI 10.25829/idiv.283-3-756; composite badge — literature-compiled diets, methodology blank). 23 source taxa built 1:1 with zero merges/splits; 86 unique non-self qualitative links after omitting 7 self-loops (links mapped consumer→resource reversed to prey→predator); curator structural prey-averaged trophic levels.',
+  },
 ]
 
 function ArrowUpRightIcon() {
