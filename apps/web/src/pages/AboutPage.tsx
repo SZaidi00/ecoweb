@@ -665,6 +665,11 @@ const webSources = [
     href: 'https://doi.org/10.14288/1.0074894',
     note: 'Cheung 2007 UBC PhD thesis (repository Issued 2011); EcoBase model #410 (1970s baseline, dissemination_allow=true, obtained from pinned GlobalPPREstimation mirror commit da23a5c2 because live EcoBase timed out). 38 groups pooled to 25 functional-group nodes with zero group splits (9 guild/stanza merges + 16 1:1 compartments) and 225 weighted diet-share edges (0% qualitative; all positive source weights incl. trace cells kept, rounded 6 d.p.). 16 cannibalism self-loops and 20 within-pool cross-links omitted without renormalisation (per-node emitted sums disclosed; all diet_imp=0); Q = B×Q/B consumption weighting for merged diets and official balanced TLs (recursion-matched to 0.00063); wet-weight biomass t/km²; verbatim source label quirks (Pinnipeds 35, Demesral fish) disclosed.',
   },
+  {
+    name: 'Danjiangkou Reservoir',
+    href: 'https://doi.org/10.3390/fishes10110576',
+    note: 'Huang et al. 2025, Fishes 10(11):576 (open access, CC BY 4.0); 2022–2023 Ecopath model of the South-to-North Water Diversion Middle Route source reservoir. Table 2 diet matrix and Table 3 parameters, 22 groups kept 1:1 at source resolution with 114 weighted diet-share edges (0% qualitative, no self-loops); columns 6 and 7 (printed cell sum 1.045 vs printed Sum 1.000) proportionally renormalised to 1.000. Weights are simmr stable-isotope estimates validated/corrected with stomach data and balancing, not raw gut fractions.',
+  },
 ]
 
 function ArrowUpRightIcon() {
