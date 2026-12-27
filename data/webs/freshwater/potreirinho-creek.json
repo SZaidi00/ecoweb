@@ -1,0 +1,824 @@
+{
+  "meta": {
+    "id": "potreirinho-creek",
+    "name": "Potreirinho Creek",
+    "location": "Potreirinho Creek, Itatinga district, São Paulo, Brazil (Mangal network 1530 point 23.05°S, 48.6333°W)",
+    "biome": "freshwater",
+    "lat": -23.05,
+    "lng": -48.633333,
+    "provenance": "empirical",
+    "tagline": "Detritus fuels an Atlantic Forest stream web tied together by omnivorous catfishes",
+    "citations": [
+      "Motta, R.L. & Uieda, V.S. (2005). Food web structure in a tropical stream ecosystem. Austral Ecology 30(1): 58–73. https://doi.org/10.1111/j.1442-9993.2005.01424.x",
+      "Motta, R.L. & Uieda, V.S. dataset in Mangal ecological network database: dataset 145 'motta_uieda_2005', network 1530 ('Food web structure of a tropical stream (Potreirinho Creek), Itatinga district, south-eastern Brazil', geom Point [-48.633333333333, -23.05]), https://mangal.io/api/v2/network/1530 (nodes https://mangal.io/api/v2/node?network_id=1530&count=1000; interactions https://mangal.io/api/v2/interaction?network_id=1530&count=1000, retrieved 2026-12-27)."
+    ],
+    "sourceUrl": "https://mangal.io/api/v2/network/1530",
+    "licenseNote": "Source & attribution: Mangal ecological network database, network 1530 (dataset 145 'motta_uieda_2005', public=true, network date 1997-08-01, method on all interactions 'gut content and literature'), original publication Motta, R.L. & Uieda, V.S. (2005) 'Food web structure in a tropical stream ecosystem', Austral Ecology 30(1):58–73, DOI 10.1111/j.1442-9993.2005.01424.x. Data attributed per Mangal/author reuse terms with full citation (Mangal database open API; no CC waiver stated on API record, so standard scholarly attribution applies). All 106 node records (/api/v2/node?network_id=1530&count=1000) and all 310 interaction records (/api/v2/interaction?network_id=1530&count=1000; Content-Range items 0-309/310) were downloaded in full on 2026-12-27. Full 310-row interaction-type tally = 167 predation, 75 herbivory, 68 detritivore — this CONFIRMS Stage-1's original 167/75/68 split and corrects the Stage-2 spot-check note (160/72/78), which mis-tallied paginated responses; all links are binary (value=1, attribute 'presence/absence') so the split difference changes no edge weights (all edges qualitative). Direction verified from herbivory/predation rows: node_from = consumer (predator), node_to = resource (prey), mapped to our predator/prey respectively. Aggregation 106 source labels → 25 nodes: zero source labels split, every label mapped to exactly 1 node (5 fish labels kept as 1:1 nodes incl. genus-level Hisonotus sp.; remaining 101 invertebrate/basal labels grouped into 20 guild/basal pools). Exact link reconciliation: 310 raw interaction rows = 7 rows internal to pooled groups (omitted; source had 0 cannibalism self-loops and 0 duplicate pairs) + 303 raw cross-group rows, which deduplicate to 100 unique cross-group edges (0 isolated nodes). Motta & Uieda abstract (checked via OpenAlex record) describes three subwebs (planktonic, epiphytic, benthic) plus fish species forming a highly omnivorous, detritus-based conglomerate web connected mainly by fish foraging — our guild grouping and species-level fish nodes follow that framing; source full text was closed-access (OpenAlex is_oa=false), matrix used is the verified Mangal deposit. Trophic levels are curator prey-averaged estimates from pooled binary links (producers/detritus = 1.0, zero-prey allochthonous/basal items fixed at 2.0; consumers TL = 1 + mean prey TL iterated to convergence), NOT values reported by Motta & Uieda. Trophic-level inversions (2) retained verbatim from source omnivory links (curator prey-averaged TLs): Water mites, hydroids & heliozoans (TL 3.17) -> Omnivorous–predatory midge larvae (TL 2.92); Flatworms (Turbellaria) (TL 3.40) -> Omnivorous–predatory midge larvae (TL 2.92). Taxonomic hygiene: display names and descriptions follow Mangal original_name verbatim labels (including 'Ababesmya karelia', 'Castoraeshna', 'Aphyla', and trailing space in 'Tropisternus '); Mangal's attached taxonomy.name/rank fields are noisy (e.g. algae mapped to 'Archanara algae') and were not used to rename taxa. Layout seeds y monotonically from trophic level (5–93 range) with curated within-band x ordering stored explicitly in node.layout. Structural cascade sanity (app simulateRemoval logic, qualitative edges equal-share diet): removing Imparfinis mirini collapses 1 consumer (Hoplias malabaricus) in wave 1 (loses 100% of documented diet) and releases prey nodes; removing Organic matter (detritus) severely stresses 6 detritivore/grazer groups in wave 1 (30–70% loss) without collapsing them — consistent with the study's high-omnivory buffering finding.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "organic-matter",
+      "displayName": "Organic matter (detritus)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter and detritus pool (\"Organic matter\" in source), the detrital base of Potreirinho Creek, supporting 68 raw detritivore links. Kept as one non-living detritus pool, fixed at trophic level 1.0. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Organic matter' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 13 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). Detritus pool fixed at trophic level 1.0.",
+      "layout": {
+        "x": 8.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "unicellular-algae",
+      "displayName": "Unicellular algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Unicellular (microphytoplankton/epilithic unicellular) algae, source label \"Unicellular algae\" — a collective algal food category in the source, grazed by 31 raw consumer labels. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Unicellular algae' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 10 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 37.3,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Filamentous benthic/epiphytic algae, source label \"Filamentous algae\" — a distinct collective algal food pool in the source, also grazed by 31 raw consumer labels. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Filamentous algae' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 10 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 66.7,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "vascular-hydrophytes",
+      "displayName": "Aquatic macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Rooted vascular aquatic macrophytes, source label \"Vascular hydrophytes\" (eaten by 13 raw consumer labels). Motta & Uieda (2005) highlight macrophyte substrate as the habitat supporting the more complex epiphytic subweb. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Vascular hydrophytes' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 7 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 96.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "terrestrial-insects",
+      "displayName": "Terrestrial insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Allochthonous terrestrial insects falling into the stream (\"Terrestrial insects\" in source), eaten by four consumers via predation links. No diet links of its own are recorded in the matrix, so treated as a basal allochthonous input with fixed curator trophic level 2.0. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Terrestrial insects' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 4 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 96.0,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "amoebae-ciliates-rotifers",
+      "displayName": "Amoebae, ciliates & rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Micro-grazer microfauna guild combining testate amoebae, the peritrich ciliate Vorticella and rotifers. All consume algae/detritus in the source (herbivory and detritivore link types only, no predation) and are heavily preyed upon by flatworms and small invertebrate predators. Aggregation statement: functional group pooling 19 source labels (Arcella, Bdelloidea, Centropyxis, Cephalodella, Cyphoderia, Difflugia, Euchanis, Euglypha, Heleopera, Keratella, Lecane, Lepadella, Leusquereusia, Monommata, Nebella, Ploesoma, Quadrulella, Trinema, Vorticella) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 4 food source node(s) and 8 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 8.0,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "cladocerans",
+      "displayName": "Cladocerans (Alona & Chydorus)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Chydorid water-flea genera Alona and Chydorus — algae-grazing micro-crustaceans feeding on filamentous/unicellular algae. Aggregation statement: functional group pooling 2 source labels (Alona, Chydorus) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 3 food source node(s) and 3 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 37.3,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "amphipods-and-ostracods",
+      "displayName": "Amphipods & ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic/epiphytic micro-crustaceans Amphipoda and Ostracoda (seed shrimp), omnivore–grazer feeders on organic matter, macrophytes and small protozoa. Aggregation statement: functional group pooling 2 source labels (Amphipoda, Ostracoda) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 3 food source node(s) and 4 consumer node(s). Trophic level 2.33 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 44.3
+      }
+    },
+    {
+      "id": "cyclopoid-copepods",
+      "displayName": "Cyclopoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cyclopoid copepod genera Paracyclops and Eucyclops, predatory micro-crustaceans whose source links are dominated by predation on microfauna. Aggregation statement: functional group pooling 2 source labels (Eucyclops, Paracyclops) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 2 food source node(s) and 5 consumer node(s). Trophic level 2.50 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 49.3
+      }
+    },
+    {
+      "id": "turbellaria",
+      "displayName": "Flatworms (Turbellaria)",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Free-living flatworms (class Turbellaria in source) — a single taxonomic predator group eating 25 raw microfauna labels (amoebae, heliozoans, rotifers, micro-crustaceans and Vorticella); only recorded predator is Ablabesmyia (in the omnivorous midge pool). Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Turbellaria' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 5 food source node(s) and 1 consumer node(s). Trophic level 3.40 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "micro-predators",
+      "displayName": "Water mites, hydroids & heliozoans",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small benthic/epiphytic micro-predators pooled across water mites (Acarina, eating rotifers and Oligochaeta), colonial hydroids (Hydrozoa, eating micro-crustaceans) and predatory heliozoans (Heliozoa, eating micro-crustaceans). Aggregation statement: functional group pooling 3 source labels (Acarina, Heliozoa, Hydrozoa) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 5 food source node(s) and 6 consumer node(s). Trophic level 3.17 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 69.1
+      }
+    },
+    {
+      "id": "midge-det",
+      "displayName": "Detritivore–grazer midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Chironomidae (non-biting midge) larvae with zero predation links in the source — their recorded links are detritivory and/or herbivory on organic matter and algae. Aggregation statement: functional group pooling 24 source labels (Chironomini, Constempellina, Corynoneura, Cricotopus sp. 1, Goldichironomus, Limnophyes, Metriocnemus, Nanocladius, Nimbocera paulensis, Parametriocnemus, Phaenopsectra, Polypedilum, Polypedilum (Tripoudura), Procladius, Rheotanytarsus, Saetheria sp. 1, Saetheria sp. 2, Stenochironomus, Tanytarsini Genus A, Tanytarsini Genus B, Tanytarsini Genus D, Thienemaniella sp3, Tribellos sp. 1, Xestochironomus) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 3 food source node(s) and 6 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 22.7,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "midge-pred",
+      "displayName": "Omnivorous–predatory midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.92,
+      "functionalRole": "intermediate-consumer",
+      "description": "Chironomidae larvae carrying at least one predation link in the source: Ablabesmya (source spelling \"Ababesmya karelia\"), Cryptochironomus, Cricotopus sp. 2, Paratendipes, Pentaneura and Polypedilum gr. Fallax. Aggregation statement: functional group pooling 6 source labels (Ababesmya karelia, Cricotopus sp. 2, Cryptochironomus, Paratendipes, Pentaneura, Polypedilum gr. Fallax) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 12 food source node(s) and 3 consumer node(s). Trophic level 2.92 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 61.7
+      }
+    },
+    {
+      "id": "odonata-nymphs",
+      "displayName": "Dragonfly & damselfly nymphs",
+      "kind": "functional-group",
+      "trophicLevel": 3.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "Odonata nymph guild (Aphyla, Castoraeshna, Cordulidae, Enallagma, Hetaerina, Libellulidae, Megapodogrionidae sp1, Megapodogrionidae sp2, Progomphus — source spellings Castoraeshna and Aphyla kept verbatim); all nine have only predation links in the source. Aggregation statement: functional group pooling 9 source labels (Aphyla, Castoraeshna, Cordulidae, Enallagma, Hetaerina, Libellulidae, Megapodogrionidae sp1, Megapodogrionidae sp2, Progomphus) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 8 food source node(s) and 0 consumer node(s). Trophic level 3.37 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 75.0
+      }
+    },
+    {
+      "id": "ept-larvae",
+      "displayName": "EPT larvae (mayflies, stoneflies & caddisflies)",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Canonical stream EPT insect guild: mayfly Baetis (Ephemeroptera), stonefly Tupiperla (Plecoptera) and caddisflies Leptonema, Oecetis, Petrophyla sp1, Petrophyla sp2 and Phylloicus (Trichoptera), dominated by grazer/shredder herbivory and detritivory links. Aggregation statement: functional group pooling 7 source labels (Baetis, Leptonema, Oecetis, Petrophyla sp1, Petrophyla sp2, Phylloicus, Tupiperla) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 5 food source node(s) and 4 consumer node(s). Trophic level 2.20 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 8.0,
+        "y": 40.4
+      }
+    },
+    {
+      "id": "aquatic-beetles-bugs",
+      "displayName": "Aquatic beetles & water bugs",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Aquatic Coleoptera and water-bug (Hemiptera) labels: Dryops, Gyretes (adult), Gyretes (larvae), Heterelmis (larvae), Hydrophilus, Hydrotassa, Laccophilus, Limnocoris, Megadytes (larvae) and Tropisternus (source label has a trailing space). Several were sampled as fish-prey or detritivore items with few/no diet links of their own in the source (Laccophilus and Limnocoris have 0 recorded prey links). Aggregation statement: functional group pooling 10 source labels (Dryops, Gyretes (adult), Gyretes (larvae), Heterelmis (larvae), Hydrophilus, Hydrotassa, Laccophilus, Limnocoris, Megadytes (larvae), Tropisternus) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 5 food source node(s) and 5 consumer node(s). Trophic level 2.20 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 96.0,
+        "y": 40.4
+      }
+    },
+    {
+      "id": "worms-nematodes-leeches",
+      "displayName": "Worms, nematodes & leeches",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Soft-bodied worm taxa Oligochaeta, Nematoda and Hirudinea (leeches), each linked to organic matter by a source-typed detritivore link (Hirudinea typed detritivore is retained exactly as deposited). Aggregation statement: functional group pooling 3 source labels (Hirudinea, Nematoda, Oligochaeta) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 3 food source node(s) and 6 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 52.0,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "other-dipteran-larvae",
+      "displayName": "Other fly larvae (non-chironomid)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-chironomid true-fly (Diptera) larvae: blackflies Simuliidae, Ceratopogonidae sp. 1 and sp. 2, Brachycera, crane-fly Hexatoma and Dixella — herbivore/detritivore links only in source. Aggregation statement: functional group pooling 6 source labels (Brachycera, Ceratopogonidae sp. 1, Ceratopogonidae sp. 2, Dixella, Hexatoma, Simuliidae) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 4 food source node(s) and 4 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 66.7,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "collembola",
+      "displayName": "Collembola",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Springtails (order Collembola), micro-arthropods grazing algae and organic matter on stream substrates; no predators recorded on them in this matrix. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Collembola' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 3 food source node(s) and 0 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 81.3,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "astyanax-scabripinnis",
+      "displayName": "Astyanax scabripinnis",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Characid fish Astyanax scabripinnis (an omnivorous tetra with 17 raw prey links, part of the fish group Motta & Uieda identify as linking stream compartments). Kept 1:1 at species resolution with source label 'Astyanax scabripinnis' (no pooling with other species). In this web it has 7 food source node(s) and 0 consumer node(s). Trophic level 3.20 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 70.0
+      }
+    },
+    {
+      "id": "characidium-schubarti",
+      "displayName": "Characidium schubarti",
+      "kind": "species",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Darter characid Characidium schubarti — benthic omnivorous fish with 12 raw prey links, kept unmerged at species resolution. Kept 1:1 at species resolution with source label 'Characidium schubarti' (no pooling with other species). In this web it has 6 food source node(s) and 0 consumer node(s). Trophic level 3.42 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 76.5
+      }
+    },
+    {
+      "id": "geophagus-brasiliensis",
+      "displayName": "Geophagus brasiliensis",
+      "kind": "species",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pearl cichlid Geophagus brasiliensis — benthivorous/omnivorous cichlid with 12 raw prey links, kept unmerged at species resolution. Kept 1:1 at species resolution with source label 'Geophagus brasiliensis' (no pooling with other species). In this web it has 7 food source node(s) and 0 consumer node(s). Trophic level 3.31 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 73.2
+      }
+    },
+    {
+      "id": "hisonotus-sp",
+      "displayName": "Hisonotus sp.",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Loricariid catfish identified only to genus (\"Hisonotus sp.\" in source). Kept at unresolved genus level — never split into species without species-level diet data; source records 2 herbivory, 1 detritivore and 2 predation links. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Hisonotus sp.' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 4 food source node(s) and 0 consumer node(s). Trophic level 2.25 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 41.9
+      }
+    },
+    {
+      "id": "imparfinis-mirini",
+      "displayName": "Imparfinis mirini",
+      "kind": "species",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "Heptapterid catfish Imparfinis mirini — central omnivorous hub fish with 23 raw prey links spanning organic matter, macrophytes, terrestrial insects, worms, micro-crustaceans, caddisflies and midges. Its single recorded predator in the source is Hoplias malabaricus. Kept 1:1 at species resolution with source label 'Imparfinis mirini' (no pooling with other species). In this web it has 10 food source node(s) and 1 consumer node(s). Trophic level 2.98 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 63.5
+      }
+    },
+    {
+      "id": "hoplias-malabaricus",
+      "displayName": "Hoplias malabaricus",
+      "kind": "species",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Trahira (wolf fish) Hoplias malabaricus — apex predator of this web, highest trophic level (3.98). Its only recorded prey in Mangal 1530 is the catfish Imparfinis mirini, so removing Imparfinis mirini cuts 100% of its documented diet. Kept 1:1 at species resolution with source label 'Hoplias malabaricus' (no pooling with other species). In this web it has 1 food source node(s) and 0 consumer node(s). Trophic level 3.98 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 93.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "amphipods-and-ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "hisonotus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae-ciliates-rotifers",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-ostracods",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-ostracods",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-ostracods",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-ostracods",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles-bugs",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles-bugs",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles-bugs",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles-bugs",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "aquatic-beetles-bugs",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-larvae",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-larvae",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-larvae",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "ept-larvae",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "amoebae-ciliates-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "aquatic-beetles-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "collembola",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "ept-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "hisonotus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "midge-det",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "other-dipteran-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "worms-nematodes-leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "imparfinis-mirini",
+      "predator": "hoplias-malabaricus",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "micro-predators",
+      "predator": "turbellaria",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-det",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-pred",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-pred",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-pred",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "amoebae-ciliates-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "amphipods-and-ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "aquatic-beetles-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "collembola",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "ept-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "hisonotus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "midge-det",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "other-dipteran-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-matter",
+      "predator": "worms-nematodes-leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "other-dipteran-larvae",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "other-dipteran-larvae",
+      "predator": "characidium-schubarti",
+      "qualitative": true
+    },
+    {
+      "prey": "other-dipteran-larvae",
+      "predator": "geophagus-brasiliensis",
+      "qualitative": true
+    },
+    {
+      "prey": "other-dipteran-larvae",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "aquatic-beetles-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "turbellaria",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "amoebae-ciliates-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "aquatic-beetles-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "collembola",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "ept-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "hisonotus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "midge-det",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "other-dipteran-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "unicellular-algae",
+      "predator": "worms-nematodes-leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "amoebae-ciliates-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "amphipods-and-ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "aquatic-beetles-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "ept-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "vascular-hydrophytes",
+      "predator": "other-dipteran-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "astyanax-scabripinnis",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "ept-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "imparfinis-mirini",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "micro-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "midge-pred",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-nematodes-leeches",
+      "predator": "odonata-nymphs",
+      "qualitative": true
+    }
+  ]
+}

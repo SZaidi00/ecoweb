@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "id": "sao-paulo-tide-pool-cgp3",
+    "name": "São Paulo Tide Pool CGP3",
+    "location": "Intertidal rock pool CGP3, São Sebastião coast (Brazil-SP site A area), São Paulo, Brazil",
+    "biome": "marine",
+    "lat": -23.825912,
+    "lng": -45.421779,
+    "provenance": "empirical",
+    "tagline": "Phytoplankton loss cascades three waves to collapse eight consumers in this tide pool",
+    "citations": [
+      "Mendonça, V., Madeira, C., Dias, M., Vermandele, F., Archambault, P., Dissanayake, A., Canning-Clode, J., Flores, A.A.V., Silva, A. & Vinagre, C. (2018). What's in a tide pool? Just as much food web network complexity as in large open ecosystems. PLOS ONE 13(7): e0200066. https://doi.org/10.1371/journal.pone.0200066",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; pool CGP3 from file 283_2_FoodWebDataBase_2018_12_10.csv via pinned GloBI mirror commit c89ac44d03decc76d59908d74e2a5ff6d3cd618d, cross-checked 1:1 with https://networks.skewed.de/net/gateway_foodwebs).",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0200066",
+    "licenseNote": "Single-pool scope: pool CGP3 ONLY (the largest of the 18 São Paulo tide pools claimed at research stage: 31 taxa / 103 links, re-derived and confirmed exactly from GATEWAy). GATEWAy coordinates for CGP3 are -23.825912, -45.421779 (used as web lat/lng verbatim) — about 0.6 km from paper site A São Sebastião point (23°49′26″S, 45°25′38″W) and far from site B Ubatuba (23°28′01″S, 45°03′36″W). Pool code CGP3 kept verbatim because open paper text/S1 Table do not expand pool codes per beach. CGP3 raw counts: 31 distinct taxon labels, 103 unique consumer→resource rows (54 predacious, 49 herbivorous; 0 parallel duplicate rows, 0 cross-pool edges, 0 isolated taxa). Curated reduction 31 → 24 nodes (zero labels split; green macroalgae 2→1, brown macroalgae 2→1, filter-feeding bivalves 2→1, amphipods+tanaids 2→1, 3 shrimps→1, 2 swimming crabs→1 — all other labels kept 1:1): 4 cannibalism self-loops omitted (Zooplankton, Polychaeta, Palaemon northropi, Eurypanopeus abreviatus; per house convention, not renormalized because links are qualitative), 0 non-self intra-group links, and 99 raw cross-group rows deduplicating to 59 unique qualitative edges (all 100% qualitative: true, 0% weighted; 0 isolated nodes). Trophic-level inversions (5) retained verbatim from source omnivory links (curator prey-averaged TLs): Eurypanopeus abreviatus (TL 3.50) -> Bathygobius soporator (TL 3.25); Odontesthes argentinensis (TL 3.44) -> Clibanarius vittatus (TL 2.74); Polychaetes (Polychaeta) (TL 3.00) -> Shrimps (Litopenaeus, Palaemon & Alpheus) (TL 2.79); Swimming crabs (Callinectes & Cronius) (TL 4.25) -> Bathygobius soporator (TL 3.25); Swimming crabs (Callinectes & Cronius) (TL 4.25) -> Bunodosoma cangicum (TL 4.19). Data source & license: GATEWAy v1.0 (Brose 2018, https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0; compilation framework Brose et al. 2019, Nature Ecology & Evolution 3(6):919–927, doi:10.1038/s41559-019-0899-x), original study Mendonça et al. (2018) PLOS ONE 13(7):e0200066 (doi:10.1371/journal.pone.0200066, open access CC BY 4.0). Matrix extracted verbatim from the original iDiv deposit file 283_2_FoodWebDataBase_2018_12_10.csv (as mirrored gzipped in globalbioticinteractions/brose-gateway at pinned commit c89ac44d03decc76d59908d74e2a5ff6d3cd618d — current idata.idiv.de URL 404s as of 2026-12-27) AND independently cross-checked 100% cell-identical against Netzschleuder mirror https://networks.skewed.de/net/gateway_foodwebs (nodes.csv, edges.csv): both sources give the identical 18 'Brasil (SP)' components totaling 352 taxa and 916 links (all rows link.citation = 'Mendonca et al. (2018)', link.methodology = NA/empty, unweighted). Direction in GATEWAy verified: con.taxonomy (edge # source) = consumer/predator and res.taxonomy (target) = resource/prey, mapped to our predator/prey. Links were compiled by Mendonça et al. from published species diets (paper S1 Text) for organisms sampled in each pool — literature-compiled qualitative links, not gut-content diet percentages; link types are interaction.type 'predacious' or 'herbivorous'. Per verified Stage-3 rule, NO pools are merged across sites and NO links are borrowed from other pools. Important GATEWAy vs paper discrepancy (disclosed, never patched by invention): (a) GATEWAy's 18 SP components contain NO Detritus node or detritus-resource links at all, whereas Mendonça et al. Table 2 lists Detritus among the top-3 connected resources in 18/18 Brazil-SP pools; (b) GATEWAy per-pool raw graphs have 11–31 taxa and 17–103 links per pool (SP totals 352 taxa / 916 links), whereas paper Table 1 reports trophic-species S = 10–26, L/S = 3.0–7.0 and C = 0.13–0.24; merging taxa with identical off-diagonal prey and predator sets on GATEWAy gives S = 7–24 and L/S = 1.25–2.4, so GATEWAy component files do not numerically reproduce the paper's Network3D trophic-species summary. We ship the deposited GATEWAy matrix verbatim (never reconstruct missing Detritus links from summary statistics and never re-merge into trophic species), and use empirical provenance because each file is one pool from one published study dataset. S1 Table gives only regional pool-characteristic ranges (not per-pool beach names for pool codes), so pool codes are cited verbatim without guessing expanded beach names. Trophic levels are curator prey-averaged estimates from the pooled binary graph (producers fixed at 1.0; consumers with 0 recorded prey fixed at 2.0; consumers TL = 1 + mean prey TL), NOT study-reported values — literature-compiled omnivory (e.g. fish/hermit crabs eating macroalgae and animals alike) creates a few small trophic-level inversions, retained verbatim as source links and disclosed. Pool pin coordinates come verbatim from GATEWAy latitude/longitude fields for that exact pool. Layout seeds y monotonically from curator trophic level with curated within-band x order in node.layout. Cascade sanity (app simulateRemoval logic, equal-share qualitative diets): removing phytoplankton collapses 8 consumers across waves 1–3 (wave 1: 2 collapsed; wave 2: 4 collapsed; wave 3: 2 collapsed) and produces severe stress on further consumers by wave 4; removing zooplankton also cascades multiple waves (4 secondary extinctions). ",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton pool, GATEWAy label \"PhytoP\" (source common-name field contains typo \"PhytoPlamcton\") — explicitly pooled as one group by Mendonça et al. because algal diets are unresolved to species. Fixed at trophic level 1.0. GATEWAy SP deposit contains no Detritus node, so detrital pathways are absent from this graph rather than invented. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'PhytoP' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 3 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 8.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "green-macroalgae",
+      "displayName": "Green macroalgae (Ulva & Caulerpa)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Green macroalgae pool merging two green algal species labels Ulva lactuca (sea lettuce) and Caulerpa racemosa — following the paper's own macroalgal aggregation convention (\"macroalgae (aggregated into large groups: red, brown and green macroalgae)\") and fitting the 25-node budget. Both share the identical 9 grazers in raw CGP3. Fixed at trophic level 1.0. Aggregation statement: functional group pooling 2 source labels (Caulerpa racemosa, Ulva lactuca) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 0 food source node(s) and 6 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 30.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "brown-macroalgae",
+      "displayName": "Brown macroalgae (Padina & Dictyota)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Brown macroalgae pool merging two brown algal genus labels Padina sp. and Dictyota sp — following the paper's brown-macroalgae aggregation convention and fitting the 25-node budget. Both share the identical 9 grazers in raw CGP3. Fixed at trophic level 1.0. Aggregation statement: functional group pooling 2 source labels (Dictyota sp, Padina sp.) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 0 food source node(s) and 6 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 52.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "acanthophora-spicifera",
+      "displayName": "Acanthophora spicifera",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Red macroalga Acanthophora spicifera (spiny red seaweed) — kept unmerged as a species node per the paper's separate red-macroalgae group, though in raw CGP3 its 9 grazers are the same 9 consumer taxa that eat green/brown macroalgae. Fixed at trophic level 1.0. Kept 1:1 at species resolution with source label 'Acanthophora spicifera' (no pooling with other species). In this web it has 0 food source node(s) and 6 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'primary producer'.",
+      "layout": {
+        "x": 74.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "lithophyllum",
+      "displayName": "Lithophyllum (crustose coralline algae)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Crustose coralline red algae, GATEWAy label \"Lithophyllum\" (metabolic type primary producer). Kept separate from other macroalgae because it is a hard calcareous crust grazed only by the chiton Ischnochiton striolatus in this pool. Fixed at trophic level 1.0. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Lithophyllum' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 1 consumer node(s). Trophic level 1.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 96.0,
+        "y": 5.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton pool (\"Zooplankton\" in source) — planktonic animals pooled by the study because predator diets resolve them only as a group. Its only off-diagonal food source in GATEWAy is phytoplankton (one cannibalism self-loop omitted). Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Zooplankton' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 1 food source node(s) and 6 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 30.0,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods (Copepoda)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Copepods (source label Copepoda, taxonomic level NA in deposit) — small crustaceans eating phytoplankton and zooplankton in source (phytoplankton link typed herbivorous, zooplankton link typed predacious). Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Copepoda' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 2 food source node(s) and 2 consumer node(s). Trophic level 2.50 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'NA', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 45.6
+      }
+    },
+    {
+      "id": "filter-feeding-bivalves",
+      "displayName": "Filter-feeding bivalves (oyster & ark clam)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Two suspension/filter-feeding bivalves — Crassostrea virginica (source label verbatim, not substituted with a Brazilian congener) and Barbatia candida (white-bearded ark clam). Both feed only on zooplankton in raw matrix and share suspension-feeding guild. Role primary-consumer by plankton-filtering guild; prey-averaged TL 3.0 reflects zooplankton prey. Aggregation statement: functional group pooling 2 source labels (Barbatia candida, Crassostrea virginica) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 1 food source node(s) and 2 consumer node(s). Trophic level 3.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 8.0,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "amphipods-and-tanaids",
+      "displayName": "Amphipods & tanaids",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Peracarid small crustaceans Gammaridae (amphipod family) and Tanaidacea (tanaid order): in raw CGP3 both have the identical off-diagonal diet (five non-Lithophyllum macroalgae + zooplankton) and overlapping consumers, forming one micro-crustacean grazer guild. Aggregation statement: functional group pooling 2 source labels (Gammaridae, Tanaidacea) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 4 food source node(s) and 4 consumer node(s). Trophic level 2.25 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes (Polychaeta)",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Polychaete annelid worms (class Polychaeta) — small benthic worms recorded feeding on zooplankton (plus one cannibal self-loop omitted) and eaten by six consumer taxa in pool CGP3. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Polychaeta' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 1 food source node(s) and 4 consumer node(s). Trophic level 3.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'class', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 52.0,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "nematodes",
+      "displayName": "Nematodes (Nematoda)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Roundworms (Nematoda) — source group label with zero recorded diet links in GATEWAy and exactly one consumer (Bathygobius soporator). Treated as a basal prey item with curator-assigned trophic level 2.0. Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Nematoda' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 0 food source node(s) and 1 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 8.0,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "hymeniacidon-heliophila",
+      "displayName": "Hymeniacidon heliophila",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sun sponge Hymeniacidon heliophila (source common name \"Sun Sponge\") — filter-feeding sponge whose only recorded food link is phytoplankton. Kept 1:1 at species resolution with source label 'Hymeniacidon heliophila' (no pooling with other species). In this web it has 1 food source node(s) and 0 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 52.0,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "holothuria-grisea",
+      "displayName": "Holothuria grisea",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Gray sea cucumber Holothuria grisea (deposit-feeding holothurian) — species node recorded feeding only on zooplankton in GATEWAy and having no predators in this pool matrix; deposit/detritus diet links are absent from GATEWAy because Detritus is missing. Kept 1:1 at species resolution with source label 'Holothuria grisea' (no pooling with other species). In this web it has 1 food source node(s) and 0 consumer node(s). Trophic level 3.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 96.0,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "ischnochiton-striolatus",
+      "displayName": "Ischnochiton striolatus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Chiton Ischnochiton striolatus — grazing mollusc species node feeding on macroalgae and Lithophyllum crustose algae in source matrix. Kept 1:1 at species resolution with source label 'Ischnochiton striolatus' (no pooling with other species). In this web it has 4 food source node(s) and 2 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 96.0,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "tegula-viridula",
+      "displayName": "Tegula viridula",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Top snail Tegula viridula — herbivorous marine gastropod species node grazing macroalgae. Kept 1:1 at species resolution with source label 'Tegula viridula' (no pooling with other species). In this web it has 3 food source node(s) and 1 consumer node(s). Trophic level 2.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 74.0,
+        "y": 32.1
+      }
+    },
+    {
+      "id": "morula-nodulosa",
+      "displayName": "Morula nodulosa",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Rock snail Morula nodulosa — predatory neogastropod species node whose sole off-diagonal food link is Polychaeta (so losing Polychaeta costs it 100% of documented diet), eaten by Bunodosoma cangicum. Kept 1:1 at species resolution with source label 'Morula nodulosa' (no pooling with other species). In this web it has 1 food source node(s) and 1 consumer node(s). Trophic level 4.00 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 86.2
+      }
+    },
+    {
+      "id": "bunodosoma-cangicum",
+      "displayName": "Bunodosoma cangicum",
+      "kind": "species",
+      "trophicLevel": 4.19,
+      "functionalRole": "top-consumer",
+      "description": "Sea anemone Bunodosoma cangicum — top consumer of pool CGP3 in source matrix, consuming 14 prey labels (fishes, crabs, hermit crabs, shrimps, chiton, snails and other invertebrates) with no recorded predators. Kept 1:1 at species resolution with source label 'Bunodosoma cangicum' (no pooling with other species). In this web it has 11 food source node(s) and 0 consumer node(s). Trophic level 4.19 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 91.4
+      }
+    },
+    {
+      "id": "clibanarius-vittatus",
+      "displayName": "Clibanarius vittatus",
+      "kind": "species",
+      "trophicLevel": 2.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hermit crab Clibanarius vittatus — species node with 8 off-diagonal food links (five macroalgae, Gammaridae, Tanaidacea and Odontesthes argentinensis in source). Kept 1:1 at species resolution with source label 'Clibanarius vittatus' (no pooling with other species). In this web it has 5 food source node(s) and 1 consumer node(s). Trophic level 2.74 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 52.1
+      }
+    },
+    {
+      "id": "pagurus-sp",
+      "displayName": "Pagurus sp.",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hermit crab genus pool \"Pagurus sp.\" (taxonomy_level genus) — kept as its own node distinct from Clibanarius vittatus because its recorded diet differs (Bathygobius soporator, Odontesthes argentinensis and Palaemon northropi). Aggregation statement: functional group representing the source's collective/unresolved taxon label 'Pagurus sp.' (1 source label), pooled because the study did not resolve its feeding links to individual species. In this web it has 3 food source node(s) and 1 consumer node(s). Trophic level 4.16 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'genus', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 90.6
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps (Litopenaeus, Palaemon & Alpheus)",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tide-pool decapod shrimp guild pooling three species labels — Litopenaeus schmitti, Palaemon northropi and Alpheus formosus (snapping shrimp) — with overlapping macroalgal/micro-crustacean diets; all three are eaten by Bunodosoma cangicum. One cannibal self-loop on Palaemon northropi omitted. Aggregation statement: functional group pooling 3 source labels (Alpheus formosus, Litopenaeus schmitti, Palaemon northropi) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 6 food source node(s) and 2 consumer node(s). Trophic level 2.79 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "eurypanopeus-abreviatus",
+      "displayName": "Eurypanopeus abreviatus",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mud crab (source label \"Eurypanopeus abreviatus\", spelling verbatim as deposited — standard spelling abbreviatus). Species-level crab node eating bivalves and chiton (plus one cannibal self-loop omitted) and preyed on by Bathygobius soporator and Bunodosoma cangicum. Kept 1:1 at species resolution with source label 'Eurypanopeus abreviatus' (no pooling with other species). In this web it has 2 food source node(s) and 2 consumer node(s). Trophic level 3.50 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'invertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 72.7
+      }
+    },
+    {
+      "id": "swimming-crabs",
+      "displayName": "Swimming crabs (Callinectes & Cronius)",
+      "kind": "functional-group",
+      "trophicLevel": 4.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Portunid swimming crabs Callinectes sapidus (blue crab) and Cronius ruber: in raw CGP3 both have the identical single recorded prey link to Bathygobius soporator (frillfin goby) and the same predators. Links kept verbatim as literature-compiled by source even where ecologically surprising. Aggregation statement: functional group pooling 2 source labels (Callinectes sapidus, Cronius ruber) into one node because their feeding links overlap at this guild/group level and our curated ceiling is 25 nodes. In this web it has 1 food source node(s) and 2 consumer node(s). Trophic level 4.25 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). ",
+      "layout": {
+        "x": 50.0,
+        "y": 93.0
+      }
+    },
+    {
+      "id": "bathygobius-soporator",
+      "displayName": "Bathygobius soporator",
+      "kind": "species",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Frillfin goby Bathygobius soporator — highly omnivorous fish consumer eating 12 raw resources (macroalgae, Polychaeta, Nematoda, crustaceans and crabs); Mendonça et al. (2018) identify Bathygobius soporator as one of Brazil-SP most-connected fish taxa. Kept 1:1 at species resolution with source label 'Bathygobius soporator' (no pooling with other species). In this web it has 8 food source node(s) and 3 consumer node(s). Trophic level 3.25 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'ectotherm vertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 65.9
+      }
+    },
+    {
+      "id": "odontesthes-argentinensis",
+      "displayName": "Odontesthes argentinensis",
+      "kind": "species",
+      "trophicLevel": 3.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Silverside fish Odontesthes argentinensis — plankton/micro-crustacean eating fish (Copepoda, Gammaridae, Polychaeta, Tanaidacea, Zooplankton) also preyed on by invertebrates in this matrix. Kept 1:1 at species resolution with source label 'Odontesthes argentinensis' (no pooling with other species). In this web it has 4 food source node(s) and 3 consumer node(s). Trophic level 3.44 is a curator prey-averaged estimate from binary links (producers/detritus fixed at 1.0), not a study-reported value. Every link involving this node is qualitative (unweighted source link; strength unquantified). GATEWAy taxonomy_level = 'species', metabolic_type = 'ectotherm vertebrate'.",
+      "layout": {
+        "x": 50.0,
+        "y": 71.1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "amphipods-and-tanaids",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "clibanarius-vittatus",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "ischnochiton-striolatus",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthophora-spicifera",
+      "predator": "tegula-viridula",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-tanaids",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-tanaids",
+      "predator": "clibanarius-vittatus",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-tanaids",
+      "predator": "odontesthes-argentinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods-and-tanaids",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "bathygobius-soporator",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "bathygobius-soporator",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "bathygobius-soporator",
+      "predator": "swimming-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "amphipods-and-tanaids",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "clibanarius-vittatus",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "ischnochiton-striolatus",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-macroalgae",
+      "predator": "tegula-viridula",
+      "qualitative": true
+    },
+    {
+      "prey": "clibanarius-vittatus",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "odontesthes-argentinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "eurypanopeus-abreviatus",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "eurypanopeus-abreviatus",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "filter-feeding-bivalves",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "filter-feeding-bivalves",
+      "predator": "eurypanopeus-abreviatus",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "amphipods-and-tanaids",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "clibanarius-vittatus",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "ischnochiton-striolatus",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "green-macroalgae",
+      "predator": "tegula-viridula",
+      "qualitative": true
+    },
+    {
+      "prey": "ischnochiton-striolatus",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "ischnochiton-striolatus",
+      "predator": "eurypanopeus-abreviatus",
+      "qualitative": true
+    },
+    {
+      "prey": "lithophyllum",
+      "predator": "ischnochiton-striolatus",
+      "qualitative": true
+    },
+    {
+      "prey": "morula-nodulosa",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "nematodes",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "odontesthes-argentinensis",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "odontesthes-argentinensis",
+      "predator": "clibanarius-vittatus",
+      "qualitative": true
+    },
+    {
+      "prey": "odontesthes-argentinensis",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "pagurus-sp",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "hymeniacidon-heliophila",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "morula-nodulosa",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "odontesthes-argentinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "shrimps",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "swimming-crabs",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "swimming-crabs",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "tegula-viridula",
+      "predator": "bunodosoma-cangicum",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "amphipods-and-tanaids",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeding-bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "holothuria-grisea",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "odontesthes-argentinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "polychaetes",
+      "qualitative": true
+    }
+  ]
+}

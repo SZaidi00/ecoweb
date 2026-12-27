@@ -580,6 +580,21 @@ const webSources = [
     href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/189_189_North_Brazil_(1970).json',
     note: 'Wolff, Koch & Isaac 2000, Estuarine, Coastal and Shelf Science 50(6):789–803 (DOI 10.1006/ecss.2000.0611); 19-compartment Ecopath model of EcoBase #189 "North Brazil" (1970–1990, dissemination_allow=true; official EcoBase host timed out on 2026-12-27, so the official record was obtained from the pinned GlobalPPREstimation mirror, diet-verified against model_diet_datas.json and cross-checked against the original published diet matrix reprinted as Table 2 p. 75 of Wolff 2006, Rev. Biol. Trop. 54(Supl. 1):69–86, open PDF). 19 compartments kept 1:1 with 71 weighted diet-share edges (74 positive cells minus 3 cannibalism self-loops, not renormalised; Import = 0). EcoBase #189 was autobalanced (EE>1 in Mammals and Birds); it matches Table 2\'s 70 off-diagonal links plus 1 autobalancer-added Birds→Mammals link and small mammal/bird weight adjustments — all disclosed in the web licenseNote and node descriptions. Official balanced trophic levels (2 d.p.) and domain biomass (t/km² wet weight, omitted for placeholder Detritus B); 6 omnivory trophic-level inversions retained and documented.',
   },
+  {
+    name: 'Potreirinho Creek',
+    href: 'https://mangal.io/api/v2/network/1530',
+    note: 'Motta & Uieda 2005, Austral Ecology 30(1): 58–73; qualitative gut-content/literature web via Mangal network 1530.',
+  },
+  {
+    name: 'São Paulo Tide Pool CGP3',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7): e0200066; pool CGP3 via GATEWAy v1.0 (CC BY 4.0), qualitative links.',
+  },
+  {
+    name: 'Ubatuba Tide Pool PGUBP3',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7): e0200066; pool PGUBP3 via GATEWAy v1.0 (CC BY 4.0), qualitative links.',
+  },
 ]
 
 function ArrowUpRightIcon() {
