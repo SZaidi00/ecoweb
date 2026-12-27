@@ -73,7 +73,7 @@
 - **PMC12334362 identity claim verified:** Europe PMC query `PMCID:PMC12334362` returns PMID 40785994, *"New Approaches to Assess Food Web Stability in Aquatic Ecosystems: A Case Study on Baiyangdian Lake"*, *Ecology and Evolution* (2025) — confirms Stage 1's note that this record is Baiyangdian, not Chaohu. (The "already rejected at 12 groups" cross-reference was not re-audited beyond identity.)
 - **Database / URL infrastructure alerts (outside ledger scope, flagged for future agents):**
   - `api.mangal.io` DNS resolution fails; live API base is **`https://mangal.io/api/v2`**. Endpoints verified working: `/network/{id}`, `/dataset/{id}`, `/reference/{ref_id}`, `/node?network_id={id}`, `/interaction?network_id={id}`. Do **not** use `/network/{id}/nodes` (404 Cannot GET) or `?network=` filter on `/interaction` (filter silently ignored — returns cross-network rows).
-  - `ecobase.org` was reported lapsed in an earlier Stage-2 verdict (`verified/china-yellow-sea-bohai.md`); search indexing now points to **`ecobase.ecopath.org`** (PHP paths under `/php/protect/base_model.php`). Only observed via search snippet for model 572 — test live before citing as working.
+  - `ecobase.org` was reported lapsed in an earlier Stage-2 verdict (`implemented/verified/china-yellow-sea-bohai.md`); search indexing now points to **`ecobase.ecopath.org`** (PHP paths under `/php/protect/base_model.php`). Only observed via search snippet for model 572 — test live before citing as working.
 
 ## Repo context check
 
