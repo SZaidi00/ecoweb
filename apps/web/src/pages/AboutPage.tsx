@@ -615,6 +615,11 @@ const webSources = [
     href: 'https://doi.org/10.1371/journal.pone.0200066',
     note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066 (links compiled from published diets in S1 Text; composite badge) via GATEWAy v1.0 (CC BY 4.0); single pool GJBP1 (40 taxa, 12 self-loops omitted) collapsed to its 25 trophic species with 123 qualitative edges — zero novel links and zero cross-group link loss.',
   },
+  {
+    name: 'Bridge Brook Lake',
+    href: 'https://mangal.io/api/v2/network/1222',
+    note: 'Havens 1992, Science 257(5073):1107–1109 (links literature-assigned presence/absence, unquantified) via open Mangal dataset 15, network 1222 (sampled 1984-06-01, pin 43.6, -74.6625); 75 source taxa pooled to 24 taxonomic/functional guild nodes with 96 qualitative edges (11 within-pool links omitted: 5 self-loops and 6 cross-member cyclopoid links).',
+  },
 ]
 
 function ArrowUpRightIcon() {

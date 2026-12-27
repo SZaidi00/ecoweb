@@ -1,6 +1,6 @@
 # Verification — Bridge Brook Lake, Adirondacks NY (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/bridge-brook-lake-research.md` (moved from `researched/bridge-brook-lake.md`) · **Ledger row:** `bridge-brook-lake` (Part B1 revisit)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/bridge-brook-lake-research.md` (moved to `implemented/researched/` at Stage 3 archival) (moved from `researched/bridge-brook-lake.md`) · **Ledger row:** `bridge-brook-lake` (Part B1 revisit)
 
 **Outcome:** **1 Tier 2 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Matrix obtained and parsed directly; all hard gates pass; access upgraded **ASSUMED → VERIFIED**. Score **8 → Tier 2** stands. **No `blocked` rows.**
 
@@ -64,3 +64,15 @@ Collapsing on identical (prey set, predator set) gives **25 trophic species / 10
 ## Missed-candidate pointers
 
 **None.** The 49 companion Adirondack lake webs in Mangal 1216–1265 were already identified and ledgered by Agent A's earlier sweep (`adirondack-havens-lake-webs`, appendix alternates); Netzschleuder has no Bridge Brook/Havens entry under those names (checked `/api/nets`), so Mangal 1222 is the canonical machine-readable copy.
+
+
+---
+
+## Stage-3 outcome (2026-12-27) — IMPLEMENTED
+
+- **Web shipped:** `data/webs/freshwater/bridge-brook-lake.json` (meta.id `bridge-brook-lake`, biome `freshwater`, pin `43.6, -74.6625`, provenance `empirical`). Registered in `data/webs/index.json`, species index regenerated (`data/species/`), citation added to About page `webSources` (`apps/web/src/pages/AboutPage.tsx`, linking `https://mangal.io/api/v2/network/1222`).
+- **Matrix re-obtained & verified live 2026-12-27:** Mangal node download 30,484 B sha256 `1e4235bb6618a32b2009bd11bcac88b1099a0528042449032ac86aeb06a1bb78` (byte-identical to Stage-2 record); interactions 362,773 B with 553 unique interaction IDs and 553 unique `(node_from, node_to)` pairs, type split 335/216/2, `method: literature` on 553/553. Single-shot `count=1000` used.
+- **Build:** exact 24-pool partition from this spec implemented (75/75 `original_name` strings matched once each — zero missing, zero extra). 11 within-pool raw links omitted (5 raw self-loops + 6 cross-member links inside cyclopoids); 553 raw links → 542 cross-pool instances → 96 unique non-self qualitative edges, 100% qualitative, 0 isolated nodes. Independent 25-trophic-species check reproduced on downloaded bytes (25 TS, 107 TS links incl. 3 self-loops = 104 non-self).
+- **Trophic levels & layout:** source reports none; fixed-point prey-mean recursion on the 24-pool web converged in 18 iterations to brook trout 3.94, golden shiner 3.36, pumpkinseed 3.28, common shiner 3.09, cyclopoids 3.05, Leptodora 3.01, creek chub 2.99, fish fry 2.90, Asplanchna 2.50, calanoids 2.30, primary consumers 2.00, and 9 basal pools 1.00 (fish eggs TL 1.0 recursion rule disclosed). 5 omnivory-loop TL inversions on rounded TLs (all from Leptodora↔cyclopoid mutual predation, beyond the single Leptodora–cyclopoid pair highlighted in Stage 2) documented in `licenseNote`. Deterministic barycenter layout seeded by guild `layout.x` hints; visual check clean across 5 bands (band 5 empty since brook trout TL 3.94 sits in band 4).
+- **Validation & tests:** `npm run validate:data` PASS (117 webs, exit 0; only the 5 disclosed inversion warnings on this web); `npm run test:pipeline` 23 passed (incl. deliberately-broken fixture); `npm test` all suites pass; `npm run build` passes. Production `@foodweb/cascade` `simulateRemoval` and headless Chrome E2E (25/25 checks, 0 page/console errors) confirm: removing Cryptomonads & nanoflagellates collapses Copepod nauplii and Microphagous rotifers in wave 1, ending with 2 collapsed / 4 severe / 7 stressed final loss states over 2 waves; removing Benthic detritus collapses Benthic detritivorous fish (wave 1) and stresses brook trout (wave 2, 16.67%); removing Daphnia shows the UI's "No species collapsed." message; brook trout removal releases 6 prey groups with 0 collapses.
+- **Ledger & archive:** `ECOSYSTEMS.md` row `bridge-brook-lake` → `implemented` with paths updated. No other actionable `verified` rows exist for this single-candidate region file → both files moved to `implemented/verified/bridge-brook-lake.md` and `implemented/researched/bridge-brook-lake-research.md`.
