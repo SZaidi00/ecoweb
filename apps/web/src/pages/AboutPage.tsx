@@ -625,6 +625,11 @@ const webSources = [
     href: 'https://github.com/cran/cheddar/blob/master/data/pHWebs.RData',
     note: 'Layer, Riede, Hildrew & Woodward 2010, Advances in Ecological Research 42:265–299 (links from gut contents plus literature and taxonomic-similarity inference, unquantified; composite badge); pHWebs$Broadstone via cheddar (BSD-2-Clause), 25 source taxa losslessly pooled to 18 nodes with 86 qualitative edges (6 cannibalism self-loops omitted).',
   },
+  {
+    name: 'Upper Peirce Reservoir (Singapore)',
+    href: 'https://doi.org/10.3897/bdj.10.e86192',
+    note: 'Wilkinson et al. 2022, Biodiversity Data Journal 10:e86192 (CC BY 4.0); Reservoir 6 predation matrix from publisher Supplementary material 2, 22 nodes at source resolution with 101 weighted edges (0% qualitative). Weights are simmr isotope-mixing-model posterior medians, pruned and renormalised — model estimates with odd plant-heavy fish diets disclosed, not direct gut-content fractions.',
+  },
 ]
 
 function ArrowUpRightIcon() {

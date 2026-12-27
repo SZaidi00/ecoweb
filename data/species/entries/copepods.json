@@ -2,11 +2,8 @@
   "slug": "copepods",
   "name": "Copepods",
   "kind": "functional-group",
-  "description": "The animal plankton that shuttle energy from algae to fish: 18 copepod species (the big Calanus helgolandicus and Metridia lucens down to Oithona and the harpacticoids Thalestris, Diosaccus, Zaus and Tigriopus), two water-flea-like cladocerans (Evadne nordmanni, Podon intermedius), two gelatinous appendicularians (Oikopleura dioica, Fritillaria borealis) that filter phytoplankton on mucus houses, and the source's 'Fish eggs/larvae' node \u2014 drifting eggs and baby fish treated by the source as plankton-stage prey. Functional group pooling 23 source taxa, all planktonic filter feeders or plankton-stage resources sharing the same predators. This is the web's great energy-transfer node: 15 groups eat it, including sprat, herring, mackerel, basking shark, wrasse, flatfish and the sea anemones. Removing it collapses most of the fish web. Trophic level 2.26. Trophic level 2.26 (prey-averaged over the aggregated web).",
-  "sourceWeb": "lough-hyne",
-  "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
-  },
+  "description": "Small crustacean zooplankton (subclass Copepoda). Functional group pooling copepod taxa (rotifers and cladocerans are not in this matrix compartment: the matrix label is explicitly 'copepoda') at subclass resolution. Source label note: Metadata.csv Taxa code is 'zooplankton', renamed 'copepoda' in the matrix; Methods II notes Copepoda was difficult to isolate for SIA and given a sample-size exception. Model weights come from Reservoir 6 Predation Matrix.csv (prey share of this consumer's diet; emitted in-web weights sum to 1.000000), computed as simmr isotope-mixing-model posterior medians pruned at (1/N)*0.25 and renormalised \u2014 not raw gut-content percentages. Food sources (4): Phytoplankton 28.7%, Benthic algae 27.4%, Riparian plants 26.7%, Riparian grasses 17.1%. Eaten by 7 consumer(s) in the matrix. Trophic level 2.00 is computed from the published matrix by the linear food-chain recursion (producers = 1; the method behind NetIndices::TrophInd in the authors' script) and rounded to 2 decimals; the paper prints no TL table.",
+  "sourceWeb": "upper-peirce-reservoir",
   "notes": [
     "Both nodes are explicitly the same three species - Calanus glacialis, C. hyperboreus and C. finmarchicus; the Hudson Bay node also pools smaller copepod kin."
   ],
@@ -100,6 +97,15 @@
       "displayName": "Plankton",
       "kind": "functional-group",
       "trophicLevel": 1.0
+    },
+    {
+      "web": "upper-peirce-reservoir",
+      "webName": "Upper Peirce Reservoir",
+      "biome": "freshwater",
+      "node": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
     },
     {
       "web": "weddell-sea",
