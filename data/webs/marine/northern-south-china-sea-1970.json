@@ -1,0 +1,1524 @@
+{
+  "meta": {
+    "id": "northern-south-china-sea-1970",
+    "name": "Northern South China Sea Continental Shelf (1970s)",
+    "location": "Northern South China Sea continental shelf from Beibu Gulf / Viet Nam coast to Guangdong, Hong Kong and southern Fujian (China, Viet Nam)",
+    "biome": "marine",
+    "lat": 22.517,
+    "lng": 114.094,
+    "provenance": "empirical",
+    "tagline": "1970s baseline: 15 of 17 studied taxa later fell over 70% in 15 years as demersal dominance shifted to pelagics",
+    "citations": [
+      "Cheung, W. L. (2007; repository Issued date 2011). Vulnerability of marine fishes to fishing: from global overview to the northern South China Sea. PhD thesis, University of British Columbia. DOI: https://doi.org/10.14288/1.0074894 (UBC cIRcle handle https://circle.ubc.ca/handle/2429/31272; abstract verified via DataCite API: 1970s and 2000s Ecopath-with-Ecosim reconstructions of the northern South China Sea, relative abundance of 15 of 17 studied taxa declining by over 70% in 15 years, shift from demersal- to pelagic-dominated).",
+      "EcoBase model #410 ('North South of China Sea', author Cheung, W.W.L., reference 'Cheung W.L.(2007). Vulnerability of marine fishes to fishing: from global overview to the Northern South China Sea', model_year 1970 = 1970s baseline, 38 functional groups, dissemination_allow = true, currency_units WetWeight). Machine-readable diet matrix and parameters obtained at curation from the verbatim EcoBase deposit in public GitHub mirror idocarmel1/GlobalPPREstimation pinned at commit da23a5c29a954cef03003c54f5a140f1ad485950: models/410_410_North_South_of_China_Sea_(1970).json (https://github.com/idocarmel1/GlobalPPREstimation/blob/da23a5c29a954cef03003c54f5a140f1ad485950/common_reference_data/ecobase/models/410_410_North_South_of_China_Sea_(1970).json; sha256 40f04add766be9f2462e2d7c7ad8840e4a89a7855e3da102b66fd3ec6414718b, byte-identical to Stage-2 verified download) and balanced outputs source_data/model_datas.json entry '410' (https://github.com/idocarmel1/GlobalPPREstimation/blob/da23a5c29a954cef03003c54f5a140f1ad485950/common_reference_data/ecobase/source_data/model_datas.json; file sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d; metadata from source_data/model_metadatas.json entry '410'). Official EcoBase endpoints (timed out / unreachable during curation 2026-12-24 and 2026-12-27): https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=410 and https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client_output.php?no_model=410"
+    ],
+    "sourceUrl": "https://doi.org/10.14288/1.0074894",
+    "licenseNote": "Single-snapshot empirical Ecopath model: 1970s baseline parameterisation ONLY of the northern South China Sea (NSCS) continental shelf (model_year='1970' denotes the 1970s baseline per thesis abstract; thesis twin 2000s model is not part of this web and is not deposited as EcoBase #410). Provenance 'empirical' follows house single-Ecopath-model precedent; inputs are assembled from literature/databases and balance-adjusted in EwE (XML description is only '; 11/20/2006 6:23:52 PM', many groups carry ee_input=true or balance-adjusted B/PB values, so diets are modelled rather than one local gut-survey dataset). Matrix provenance & access: live EcoBase hosts timed out, so official deposit #410 was taken from GitHub mirror idocarmel1/GlobalPPREstimation at pinned commit da23a5c29a954cef03003c54f5a140f1ad485950 (group JSON sha256 40f04add766be9f2462e2d7c7ad8840e4a89a7855e3da102b66fd3ec6414718b, matched Stage-2 hash exactly; model_datas.json sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d). Groups were mapped by group_seq and prey_seq (model_datas list order is alphabetical, NOT group_seq order). Raw link accounting (independently re-verified): 456 raw diet entries = 434 positive proportion cells (418 off-diagonal + 16 diagonal cannibalism self-loops) + 22 zero placeholders; all 38 diet_imp=0 (no external Import row); all 35 consumer columns (groups 3–37, i.e. all except non-consuming basal groups 1 Phytoplanktons, 2 Benthic producers, 38 Detritus) sum to 0.99990–1.00029 (float sums 0.9998989–1.0002913); every group is preyed on by at least one group. Trace-weight policy (explicit decision per Stage-2 caveat): all positive weights were KEPT, including all 42 raw cells <0.001 (minimum raw proportion 1.099e-6). After pooling and rounding to 6 decimal places, all emitted weights remain >0 (minimum emitted weight 2e-06, and 19 emitted edges have weight <0.001); only rounded-to-zero entries would be dropped and none dropped beyond those that became zero through pooling. Omission policy: 16 diagonal self-loops and all within-pool cross-predation created by merging are omitted WITHOUT renormalizing and are never drawn as self-loop edges; per-node emitted sums and exact omitted self / within-pool percentages are stated in each consumer node's description. All 15 positive detritus-row cells carry detritus_fate='1' in XML and are retained as genuine detritivory links (per gulf-of-thailand house precedent). Aggregation (38 -> 25 nodes, zero group splits, all 25 kind='functional-group', verifier's tested 9 merge sets plus 16 unmerged 1:1 groups): merges = [13,14,15] Threadfin bream + Bigeyes + Lizard fish; [16,17] Juv + Adult hairtail; [18,28] Pomfret + Melon seed (Q consumption share ~20% group 18 / ~80% group 28; exact values in node description); [19,20] Snappers + Adult groupers; [21,22,23] Croakers (<30cm, Juv large croakers, 30+cm — 3-way stage split merged); [24,25,26] Demersal fish (source labels verbatim include typo '24 Demesral fish (less than 30 cm)', '25 Juv demersal fish (30+cm)' and '26 Adult demersal fish (30+cm)' — merged and disclosed, not silently corrected into a different stage scheme); [29,30,31] Pelagic fish (<30cm, Juvenile large pelagic fish, 30+cm); [32,33] Demersal + Pelagic sharks and rays; [35,36] Other mammals + group 35 'Pinnipeds'. Pinnipeds (group 35, omitted in Stage-1 summary and restored by Stage 2) is an odd verbatim source label for this shelf and is disclosed explicitly in the Marine mammals description rather than merged silently or interpreted as a particular seal species. Other verbatim source labels cleaned only in displayName and quoted verbatim in descriptions: 'Phytoplanktons' -> Phytoplankton, 'Zooplanktons' -> Zooplankton, 'Non-ceph molluscs' -> Non-cephalopod molluscs, 'Seaturtles' -> Sea turtles. taxon_descr is None/empty for ALL 38 groups, so no species lists were invented and all 25 nodes are functional-group (merged pools span size stanzas). Weight math: for an unmerged consumer on an unmerged prey, weight = exact XML proportion rounded to 6 d.p.; on a merged prey pool, weight = exact sum of member proportions (Q-weighted trivially since predator is one group); for a merged consumer pool, weight = sum over member consumers g of (Q_g / sum_pool Q) * sum of DC[pg,g] over pg in prey pool with Q_g = B_g * Q/B_g (gross food consumption t/km²/yr), rounded to 6 d.p. and never renormalized to sum to 1. Unweighted simple averaging was not used. Raw result: 434 positive cells -> omitted diagonal/self 16 and cross-member within-pool cells, cross-pool instances collapse to 225 unique weighted directed edges (0 qualitative, 0 self-loops, 0 isolated nodes). Trophic levels: unmerged consumers use official balanced model_datas.json tl (rounded to 2 d.p.); merged consumers use the Q=B×Q/B-weighted mean of member official balanced TLs (rounded to 2 d.p.); basal groups 1, 2, 38 = 1.0. Independent Ecopath TL recursion (TL_c = 1 + sum_prey DC * TL_prey, basal 1 fixed at 1) on the unpooled raw matrix matches official model_datas TLs within 0.00064 (max diff 0.00063) across all 38 groups (official TL range 2.00–4.15, highest = 35 Pinnipeds at 4.1497). Official TLs are NOT recomputed on the omitted-self-loop/omitted-within-pool pooled graph (which would read slightly low). Warnings disclosed: 34 emitted edges have predator trophicLevel < prey trophicLevel (validator warnings only). These are genuine source omnivory plus size-stanza pooling — e.g. omnivorous/lower-TL Sea turtles (pooled TL 2.98, 40% benthic producers, 24% zooplankton, but ~10% demersal fish and small shares of cephalopods/hairtail), Sessile & other invertebrates (TL 2.6, 60% zooplankton + 40% detritus) eaten by Echinoderms (10%), Non-cephalopod molluscs (1%), Crabs (1%) and Benthic crustaceans (0.1%) — genuine source omnivory in compartment diets, small trace shares of higher-TL fish prey in omnivorous fish diets, and juvenile/merged-pool predation (e.g. Sharks & rays TL 3.60 eating a 0.8% share of pooled Snappers & groupers TL 3.77 and a 4e-6 trace of Marine mammals TL 4.00). Geography & metadata corrections (Stage-2 verified): metadata geographic_extent = BOX(106.16022050699 17.124546464391, 122.027697564613 27.9101423562622), spanning the whole northern SCS continental shelf from the Beibu/Viet Nam side to the southern Taiwan Strait / southern Fujian — broader than only Hong Kong/Guangdong. Map pin 22.517, 114.094 is the box centre near the Guangdong / Hong Kong–Macau sector. Metadata area='1' is an EcoBase placeholder/normalized field and is NOT reported as a 1 km² study area. Standing biomass metrics.biomass are model wet-weight t/km² (input biomass equals balanced model_datas biomass for all 38 groups) summed over merged members. Reuse requires citing Cheung (2007) PhD thesis (DOI 10.14288/1.0074894) and EcoBase model #410.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton. Functional group matching EcoBase model #410 compartment 1 ('Phytoplanktons') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Basal compartment — consumes nothing in the model (its own diet column is empty); it is a food source for consumers. Standing biomass is 323.0 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 323.0
+      },
+      "layout": {
+        "x": 26,
+        "y": 6
+      }
+    },
+    {
+      "id": "benthic-producers",
+      "displayName": "Benthic producers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Benthic producers. Functional group matching EcoBase model #410 compartment 2 ('Benthic producers') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Basal compartment — consumes nothing in the model (its own diet column is empty); it is a food source for consumers. Standing biomass is 153.0 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 153.0
+      },
+      "layout": {
+        "x": 62,
+        "y": 7
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton. Functional group matching EcoBase model #410 compartment 3 ('Zooplanktons') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Phytoplankton 70.0%, Detritus 30.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 33.8 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 33.8
+      },
+      "layout": {
+        "x": 30,
+        "y": 33
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Jellyfish. Functional group matching EcoBase model #410 compartment 4 ('Jellyfish') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Zooplankton 90.0%. Omitted without renormalization: 10.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 0.146017 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.146017
+      },
+      "layout": {
+        "x": 76,
+        "y": 67
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Polychaetes. Functional group matching EcoBase model #410 compartment 5 ('Polychaetes') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Detritus 100.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Its entire modelled diet is Detritus (100%, source detritus_fate=1). Standing biomass is 3.435637 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 3.435637
+      },
+      "layout": {
+        "x": 66,
+        "y": 32
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Echinoderms. Functional group matching EcoBase model #410 compartment 6 ('Echinoderms') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Benthic producers 55.4%, Detritus 20.0%, Sessile and other invertebrates 10.0%, Non-cephalopod molluscs 5.6%, Polychaetes 2.2%. Omitted without renormalization: 5.90% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9410 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 3.065 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 3.065
+      },
+      "layout": {
+        "x": 82,
+        "y": 44
+      }
+    },
+    {
+      "id": "benthic-crustaceans",
+      "displayName": "Benthic crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Benthic crustaceans. Functional group matching EcoBase model #410 compartment 7 ('Benthic crustaceans') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Detritus 59.4%, Benthic producers 15.1%, Non-cephalopod molluscs 8.0%, Phytoplankton 7.0%, Polychaetes 5.4%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 2.649 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 2.649
+      },
+      "layout": {
+        "x": 38,
+        "y": 42
+      }
+    },
+    {
+      "id": "non-cephalopod-molluscs",
+      "displayName": "Non-cephalopod molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Non-cephalopod molluscs. Functional group matching EcoBase model #410 compartment 8 ('Non-ceph molluscs') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Detritus 60.9%, Benthic producers 15.1%, Polychaetes 10.0%, Phytoplankton 7.0%, Zooplankton 5.0%. Omitted without renormalization: 1.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9900 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 13.747 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 13.747
+      },
+      "layout": {
+        "x": 16,
+        "y": 40
+      }
+    },
+    {
+      "id": "sessile-other-invertebrates",
+      "displayName": "Sessile and other invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sessile and other invertebrates. Functional group matching EcoBase model #410 compartment 9 ('Sessile/other invertebrates') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Zooplankton 60.0%, Detritus 40.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 3.114 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 3.114
+      },
+      "layout": {
+        "x": 72,
+        "y": 53
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.31,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimps. Functional group matching EcoBase model #410 compartment 10 ('Shrimps') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Detritus 53.4%, Zooplankton 19.3%, Benthic producers 12.5%, Polychaetes 12.1%, Phytoplankton 2.7%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 0.425453 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.425453
+      },
+      "layout": {
+        "x": 60,
+        "y": 43
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabs. Functional group matching EcoBase model #410 compartment 11 ('Crabs') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Detritus 33.0%, Polychaetes 24.0%, Benthic producers 20.0%, Non-cephalopod molluscs 14.0%, Shrimps 5.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 0.751149 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.751149
+      },
+      "layout": {
+        "x": 24,
+        "y": 49
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cephalopods. Functional group matching EcoBase model #410 compartment 12 ('Cephalopods') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Zooplankton 46.6%, Pelagic fish 15.6%, Benthic crustaceans 12.5%, Non-cephalopod molluscs 6.8%, Echinoderms 6.2%. Omitted without renormalization: 4.30% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9570 of the modelled diet (raw modelled column sum 0.99999). Standing biomass is 0.468801 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.468801
+      },
+      "layout": {
+        "x": 20,
+        "y": 74
+      }
+    },
+    {
+      "id": "threadfin-bigeyes-lizardfish",
+      "displayName": "Threadfin bream, bigeyes & lizardfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Threadfin bream, bigeyes & lizardfish. Functional group pooling source compartments 13 'Threadfin bream (Nemipterids)'; 14 'Bigeyes (Priacanthids)'; 15 'Lizard fish (Synodontids)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Non-cephalopod molluscs 24.1%, Demersal fish 17.1%, Zooplankton 15.9%, Polychaetes 13.0%, Benthic crustaceans 11.8%. Omitted without renormalization: 2.39% cross-member within-pool predation (prey inside this same merged pool) and 0.33% cannibalism self-loops, so emitted in-web weights sum to 0.9728 of the modelled diet (pool Q-weighted raw column sum 1.00000). Standing biomass is 1.658 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 1.658
+      },
+      "layout": {
+        "x": 76,
+        "y": 76
+      }
+    },
+    {
+      "id": "hairtail",
+      "displayName": "Hairtail",
+      "kind": "functional-group",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Hairtail. Functional group pooling source compartments 16 'Juv Hairtail (Trichiurids)'; 17 'Adult hairtail (Trichiurids)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Demersal fish 20.2%, Pelagic fish 14.3%, Cephalopods 13.4%, Benthopelagic fish 13.1%, Croakers 9.2%. Omitted without renormalization: 0.37% cross-member within-pool predation (prey inside this same merged pool) and 1.00% cannibalism self-loops, so emitted in-web weights sum to 0.9863 of the modelled diet (pool Q-weighted raw column sum 1.00000). Standing biomass is 0.076622 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.076622
+      },
+      "layout": {
+        "x": 34,
+        "y": 92
+      }
+    },
+    {
+      "id": "pomfret-melon-seed",
+      "displayName": "Pomfret & melon seed",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pomfret & melon seed. Functional group pooling source compartments 18 'Pomfret (Stromateids)'; 28 'Melon seed' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Zooplankton 82.0%, Jellyfish 6.1%, Polychaetes 3.6%, Sessile and other invertebrates 2.0%, Phytoplankton 1.8%. Omitted without renormalization: 0.27% cross-member within-pool predation (prey inside this same merged pool) and 0.09% cannibalism self-loops, so emitted in-web weights sum to 0.9964 of the modelled diet (pool Q-weighted raw column sum 1.00000). Source group 28 'Melon seed' is a verbatim source label (not expanded into a species name); group 28 contributes 87.2% of pooled Q=B×Q/B consumption weight and group 18 'Pomfret (Stromateids)' contributes 12.8% (their separate raw diets differ: group 18 includes 47.8% jellyfish, group 28 is mainly zooplankton-eating, so pooling blends those source diets by consumption weight). Standing biomass is 0.178943 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.178943
+      },
+      "layout": {
+        "x": 52,
+        "y": 68
+      }
+    },
+    {
+      "id": "snappers-groupers",
+      "displayName": "Snappers & groupers",
+      "kind": "functional-group",
+      "trophicLevel": 3.77,
+      "functionalRole": "top-consumer",
+      "description": "Snappers & groupers. Functional group pooling source compartments 19 'Snappers'; 20 'Adult groupers' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Demersal fish 57.5%, Benthic crustaceans 14.4%, Crabs 7.7%, Shrimps 7.3%, Cephalopods 5.6%. Omitted without renormalization: 0.30% cross-member within-pool predation (prey inside this same merged pool) and 0.06% cannibalism self-loops, so emitted in-web weights sum to 0.9964 of the modelled diet (pool Q-weighted raw column sum 1.00000). Standing biomass is 0.054007 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.054007
+      },
+      "layout": {
+        "x": 80,
+        "y": 87
+      }
+    },
+    {
+      "id": "croakers",
+      "displayName": "Croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Croakers. Functional group pooling source compartments 21 'Croakers (less than 30cm)'; 22 'Juv large croakers'; 23 'Croakers (30+cm)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Zooplankton 29.9%, Benthic crustaceans 22.2%, Shrimps 10.9%, Demersal fish 10.2%, Benthopelagic fish 8.5%. Omitted without renormalization: 1.63% cross-member within-pool predation (prey inside this same merged pool) and 0.00% cannibalism self-loops, so emitted in-web weights sum to 0.9837 of the modelled diet (pool Q-weighted raw column sum 0.99993). Standing biomass is 0.426493 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.426493
+      },
+      "layout": {
+        "x": 48,
+        "y": 75
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Demersal fish. Functional group pooling source compartments 24 'Demesral fish (less than 30 cm)'; 25 'Juv demersal fish (30+cm)'; 26 'Adult demersal fish (30+cm)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Zooplankton 30.0%, Benthic crustaceans 23.5%, Non-cephalopod molluscs 11.7%, Detritus 9.1%, Polychaetes 8.7%. Omitted without renormalization: 1.20% cross-member within-pool predation (prey inside this same merged pool) and 2.18% cannibalism self-loops, so emitted in-web weights sum to 0.9661 of the modelled diet (pool Q-weighted raw column sum 0.99999). Standing biomass is 1.847463 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 1.847463
+      },
+      "layout": {
+        "x": 30,
+        "y": 66
+      }
+    },
+    {
+      "id": "benthopelagic-fish",
+      "displayName": "Benthopelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "Benthopelagic fish. Functional group matching EcoBase model #410 compartment 27 ('Benthopelagic fish') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Zooplankton 41.3%, Phytoplankton 14.6%, Benthic producers 14.6%, Pelagic fish 8.6%, Crabs 6.8%. Omitted without renormalization: 0.90% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9913 of the modelled diet (raw modelled column sum 1.00029). Standing biomass is 0.515545 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.515545
+      },
+      "layout": {
+        "x": 22,
+        "y": 60
+      }
+    },
+    {
+      "id": "pelagic-fish",
+      "displayName": "Pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.86,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pelagic fish. Functional group pooling source compartments 29 'Pelagic fish (less than 30cm)'; 30 'Juvenile large pelagic fish'; 31 'Pelagic fish (30+cm)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Zooplankton 56.2%, Phytoplankton 15.7%, Detritus 7.1%, Non-cephalopod molluscs 5.5%, Crabs 2.3%. Omitted without renormalization: 3.83% cross-member within-pool predation (prey inside this same merged pool) and 1.10% cannibalism self-loops, so emitted in-web weights sum to 0.9507 of the modelled diet (pool Q-weighted raw column sum 0.99999). Standing biomass is 1.311118 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 1.311118
+      },
+      "layout": {
+        "x": 56,
+        "y": 62
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Sharks & rays. Functional group pooling source compartments 32 'Demersal sharks and rays'; 33 'Pelagic sharks and rays' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Benthic crustaceans 28.1%, Demersal fish 15.3%, Non-cephalopod molluscs 9.1%, Benthopelagic fish 8.8%, Pelagic fish 7.7%. Omitted without renormalization: 0.00% cross-member within-pool predation (prey inside this same merged pool) and 0.98% cannibalism self-loops, so emitted in-web weights sum to 0.9903 of the modelled diet (pool Q-weighted raw column sum 1.00010). Standing biomass is 0.068412 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.068412
+      },
+      "layout": {
+        "x": 52,
+        "y": 83
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.52,
+      "functionalRole": "top-consumer",
+      "description": "Seabirds. Functional group matching EcoBase model #410 compartment 34 ('Seabirds') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Pelagic fish 35.0%, Polychaetes 15.3%, Non-cephalopod molluscs 10.0%, Benthic producers 8.8%, Croakers 8.4%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 0.9999 of the modelled diet (raw modelled column sum 0.99992). Its diet includes a 0.002 (0.2%) detritus share flagged in the source as detritus_fate=1, retained as genuine source detritivory. Standing biomass is 0.002198 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.002198
+      },
+      "layout": {
+        "x": 16,
+        "y": 80
+      }
+    },
+    {
+      "id": "marine-mammals",
+      "displayName": "Marine mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Marine mammals. Functional group pooling source compartments 35 'Pinnipeds'; 36 'Other mammals' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Source group 35 'Pinnipeds' is retained under this clean display name with its exact label disclosed here rather than silently dropped or split: its label is odd for the northern South China Sea shelf, and its tiny standing biomass (0.0046 t/km², TL 4.15) contributes 29.0% of the pooled Q=B×Q/B consumption weight (group 36 'Other mammals', TL 3.94, contributes 71.0%). Main in-web foods (unrenormalized diet shares): Pelagic fish 32.7%, Demersal fish 15.2%, Cephalopods 13.5%, Benthopelagic fish 12.0%, Croakers 8.7%. Emitted in-web weights sum to 1.0000 of the modelled diet (raw column sum 1.00000; tiny rounding difference only). Standing biomass is 0.0204 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.0204
+      },
+      "layout": {
+        "x": 68,
+        "y": 95
+      }
+    },
+    {
+      "id": "sea-turtles",
+      "displayName": "Sea turtles",
+      "kind": "functional-group",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea turtles. Functional group matching EcoBase model #410 compartment 37 ('Seaturtles') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Benthic producers 40.0%, Zooplankton 23.8%, Demersal fish 9.8%, Pelagic fish 6.7%, Hairtail 5.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 0.0002 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 0.0002
+      },
+      "layout": {
+        "x": 86,
+        "y": 64
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Functional group matching EcoBase model #410 compartment 38 ('Detritus') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Basal compartment — consumes nothing in the model (its own diet column is empty); it is a food source for consumers. Standing biomass is 100.0 t/km² wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 88,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-producers",
+      "predator": "benthic-crustaceans",
+      "weight": 0.151
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-crustaceans",
+      "weight": 0.594
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "benthic-crustaceans",
+      "weight": 0.08
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-crustaceans",
+      "weight": 0.07
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "benthic-crustaceans",
+      "weight": 0.054
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "benthic-crustaceans",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-crustaceans",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "benthopelagic-fish",
+      "weight": 0.048544
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "benthopelagic-fish",
+      "weight": 0.145631
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "benthopelagic-fish",
+      "weight": 0.005825
+    },
+    {
+      "prey": "crabs",
+      "predator": "benthopelagic-fish",
+      "weight": 0.067961
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthopelagic-fish",
+      "weight": 0.029126
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "benthopelagic-fish",
+      "weight": 0.019417
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "benthopelagic-fish",
+      "weight": 0.086408
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthopelagic-fish",
+      "weight": 0.145631
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "benthopelagic-fish",
+      "weight": 0.029126
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "benthopelagic-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthopelagic-fish",
+      "weight": 0.412621
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.125066
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.013
+    },
+    {
+      "prey": "crabs",
+      "predator": "cephalopods",
+      "weight": 0.050027
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "cephalopods",
+      "weight": 5e-05
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "cephalopods",
+      "weight": 0.062033
+    },
+    {
+      "prey": "hairtail",
+      "predator": "cephalopods",
+      "weight": 0.0001
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "cephalopods",
+      "weight": 0.068036
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.156183
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "cephalopods",
+      "weight": 0.011005
+    },
+    {
+      "prey": "shrimps",
+      "predator": "cephalopods",
+      "weight": 0.005003
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "cephalopods",
+      "weight": 2e-05
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "cephalopods",
+      "weight": 0.0002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.466247
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "crabs",
+      "weight": 0.02
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "crabs",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.33
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "crabs",
+      "weight": 0.14
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "crabs",
+      "weight": 0.24
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "shrimps",
+      "predator": "crabs",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "croakers",
+      "weight": 0.222023
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "croakers",
+      "weight": 0.085269
+    },
+    {
+      "prey": "crabs",
+      "predator": "croakers",
+      "weight": 0.001001
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "croakers",
+      "weight": 0.10221
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "croakers",
+      "weight": 0.03653
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "croakers",
+      "weight": 0.001049
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "croakers",
+      "weight": 0.007137
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "croakers",
+      "weight": 0.049879
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "croakers",
+      "weight": 0.061599
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "croakers",
+      "weight": 0.005702
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "croakers",
+      "weight": 0.00174
+    },
+    {
+      "prey": "shrimps",
+      "predator": "croakers",
+      "weight": 0.108647
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "croakers",
+      "weight": 0.001573
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "croakers",
+      "weight": 0.29932
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "demersal-fish",
+      "weight": 0.234688
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "demersal-fish",
+      "weight": 0.028447
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "demersal-fish",
+      "weight": 0.015199
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "demersal-fish",
+      "weight": 0.004694
+    },
+    {
+      "prey": "crabs",
+      "predator": "demersal-fish",
+      "weight": 0.021957
+    },
+    {
+      "prey": "croakers",
+      "predator": "demersal-fish",
+      "weight": 0.002205
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-fish",
+      "weight": 0.091344
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "demersal-fish",
+      "weight": 0.002685
+    },
+    {
+      "prey": "hairtail",
+      "predator": "demersal-fish",
+      "weight": 0.000526
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "demersal-fish",
+      "weight": 0.008586
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "demersal-fish",
+      "weight": 0.116688
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "demersal-fish",
+      "weight": 0.001044
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "demersal-fish",
+      "weight": 0.012327
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "demersal-fish",
+      "weight": 0.086941
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "demersal-fish",
+      "weight": 0.000925
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "demersal-fish",
+      "weight": 0.011809
+    },
+    {
+      "prey": "shrimps",
+      "predator": "demersal-fish",
+      "weight": 0.023831
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "demersal-fish",
+      "weight": 0.000688
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "demersal-fish",
+      "weight": 0.001578
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-fish",
+      "weight": 0.299946
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "echinoderms",
+      "weight": 0.003
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "echinoderms",
+      "weight": 0.554
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.2
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "echinoderms",
+      "weight": 0.056
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "echinoderms",
+      "weight": 0.003
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "echinoderms",
+      "weight": 0.022
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "echinoderms",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "echinoderms",
+      "weight": 0.003
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "hairtail",
+      "weight": 0.023295
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "hairtail",
+      "weight": 0.131287
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "hairtail",
+      "weight": 0.133553
+    },
+    {
+      "prey": "crabs",
+      "predator": "hairtail",
+      "weight": 0.006835
+    },
+    {
+      "prey": "croakers",
+      "predator": "hairtail",
+      "weight": 0.091525
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "hairtail",
+      "weight": 0.20151
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "hairtail",
+      "weight": 0.009496
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "hairtail",
+      "weight": 0.142732
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "hairtail",
+      "weight": 0.005065
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "hairtail",
+      "weight": 0.006065
+    },
+    {
+      "prey": "shrimps",
+      "predator": "hairtail",
+      "weight": 0.076589
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "hairtail",
+      "weight": 0.075964
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hairtail",
+      "weight": 0.082416
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.9
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "marine-mammals",
+      "weight": 0.119947
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "marine-mammals",
+      "weight": 0.135098
+    },
+    {
+      "prey": "crabs",
+      "predator": "marine-mammals",
+      "weight": 7.1e-05
+    },
+    {
+      "prey": "croakers",
+      "predator": "marine-mammals",
+      "weight": 0.087146
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "marine-mammals",
+      "weight": 0.15215
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "marine-mammals",
+      "weight": 0.024841
+    },
+    {
+      "prey": "hairtail",
+      "predator": "marine-mammals",
+      "weight": 0.011356
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "marine-mammals",
+      "weight": 0.024841
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "marine-mammals",
+      "weight": 0.327064
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "marine-mammals",
+      "weight": 0.068136
+    },
+    {
+      "prey": "shrimps",
+      "predator": "marine-mammals",
+      "weight": 0.011023
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "marine-mammals",
+      "weight": 0.004258
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "marine-mammals",
+      "weight": 0.031229
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "marine-mammals",
+      "weight": 0.002839
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.151
+    },
+    {
+      "prey": "detritus",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.609
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.07
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.1
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "non-cephalopod-molluscs",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "pelagic-fish",
+      "weight": 0.009369
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "pelagic-fish",
+      "weight": 0.008392
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "pelagic-fish",
+      "weight": 0.017465
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pelagic-fish",
+      "weight": 0.003973
+    },
+    {
+      "prey": "crabs",
+      "predator": "pelagic-fish",
+      "weight": 0.023118
+    },
+    {
+      "prey": "croakers",
+      "predator": "pelagic-fish",
+      "weight": 0.000335
+    },
+    {
+      "prey": "detritus",
+      "predator": "pelagic-fish",
+      "weight": 0.07094
+    },
+    {
+      "prey": "hairtail",
+      "predator": "pelagic-fish",
+      "weight": 0.000162
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "pelagic-fish",
+      "weight": 0.054544
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pelagic-fish",
+      "weight": 0.157112
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "pelagic-fish",
+      "weight": 0.016515
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "pelagic-fish",
+      "weight": 0.003396
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "pelagic-fish",
+      "weight": 0.003754
+    },
+    {
+      "prey": "shrimps",
+      "predator": "pelagic-fish",
+      "weight": 0.019878
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-fish",
+      "weight": 0.561737
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes",
+      "weight": 1.0
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.000257
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.009513
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.017589
+    },
+    {
+      "prey": "crabs",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.003079
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.002615
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.000257
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.061314
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.00295
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.005181
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.017846
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.035691
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.019641
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pomfret-melon-seed",
+      "weight": 0.820453
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "sea-turtles",
+      "weight": 0.011005
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "sea-turtles",
+      "weight": 0.400183
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "sea-turtles",
+      "weight": 0.04302
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sea-turtles",
+      "weight": 0.018008
+    },
+    {
+      "prey": "crabs",
+      "predator": "sea-turtles",
+      "weight": 0.011005
+    },
+    {
+      "prey": "croakers",
+      "predator": "sea-turtles",
+      "weight": 0.004044
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sea-turtles",
+      "weight": 0.098045
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "sea-turtles",
+      "weight": 0.011005
+    },
+    {
+      "prey": "hairtail",
+      "predator": "sea-turtles",
+      "weight": 0.050023
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "sea-turtles",
+      "weight": 0.011005
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "sea-turtles",
+      "weight": 0.066941
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sea-turtles",
+      "weight": 0.00046
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "sea-turtles",
+      "weight": 0.016007
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sea-turtles",
+      "weight": 0.009004
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "sea-turtles",
+      "weight": 0.001221
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "sea-turtles",
+      "weight": 0.010915
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-turtles",
+      "weight": 0.238109
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "seabirds",
+      "weight": 0.014014
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "seabirds",
+      "weight": 0.088088
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.076
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "seabirds",
+      "weight": 0.084084
+    },
+    {
+      "prey": "crabs",
+      "predator": "seabirds",
+      "weight": 0.001001
+    },
+    {
+      "prey": "croakers",
+      "predator": "seabirds",
+      "weight": 0.084084
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.002002
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "seabirds",
+      "weight": 0.002002
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "seabirds",
+      "weight": 0.1001
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.35035
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "seabirds",
+      "weight": 0.153153
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "seabirds",
+      "weight": 0.008
+    },
+    {
+      "prey": "shrimps",
+      "predator": "seabirds",
+      "weight": 0.035035
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.002002
+    },
+    {
+      "prey": "detritus",
+      "predator": "sessile-other-invertebrates",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sessile-other-invertebrates",
+      "weight": 0.6
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "sharks-rays",
+      "weight": 0.28085
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "sharks-rays",
+      "weight": 0.087692
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks-rays",
+      "weight": 0.043582
+    },
+    {
+      "prey": "crabs",
+      "predator": "sharks-rays",
+      "weight": 0.04112
+    },
+    {
+      "prey": "croakers",
+      "predator": "sharks-rays",
+      "weight": 0.021693
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks-rays",
+      "weight": 0.153116
+    },
+    {
+      "prey": "hairtail",
+      "predator": "sharks-rays",
+      "weight": 0.00036
+    },
+    {
+      "prey": "marine-mammals",
+      "predator": "sharks-rays",
+      "weight": 4e-06
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "sharks-rays",
+      "weight": 0.090988
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "sharks-rays",
+      "weight": 0.07744
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "sharks-rays",
+      "weight": 0.022311
+    },
+    {
+      "prey": "seabirds",
+      "predator": "sharks-rays",
+      "weight": 2e-06
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sharks-rays",
+      "weight": 0.05486
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "sharks-rays",
+      "weight": 0.008188
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "sharks-rays",
+      "weight": 0.040121
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharks-rays",
+      "weight": 0.067961
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "shrimps",
+      "weight": 0.124938
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.533733
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps",
+      "weight": 0.027486
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "shrimps",
+      "weight": 0.12094
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.192904
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "snappers-groupers",
+      "weight": 0.144486
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "snappers-groupers",
+      "weight": 0.055532
+    },
+    {
+      "prey": "crabs",
+      "predator": "snappers-groupers",
+      "weight": 0.077374
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "snappers-groupers",
+      "weight": 0.575431
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "snappers-groupers",
+      "weight": 0.047193
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "snappers-groupers",
+      "weight": 0.003404
+    },
+    {
+      "prey": "shrimps",
+      "predator": "snappers-groupers",
+      "weight": 0.072545
+    },
+    {
+      "prey": "threadfin-bigeyes-lizardfish",
+      "predator": "snappers-groupers",
+      "weight": 0.003403
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "snappers-groupers",
+      "weight": 0.017013
+    },
+    {
+      "prey": "benthic-crustaceans",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.118479
+    },
+    {
+      "prey": "benthopelagic-fish",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.009264
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.00702
+    },
+    {
+      "prey": "crabs",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.036448
+    },
+    {
+      "prey": "croakers",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.029889
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.170973
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.018529
+    },
+    {
+      "prey": "non-cephalopod-molluscs",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.241117
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.025187
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.009264
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.129505
+    },
+    {
+      "prey": "pomfret-melon-seed",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.000618
+    },
+    {
+      "prey": "sessile-other-invertebrates",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.00079
+    },
+    {
+      "prey": "shrimps",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.016694
+    },
+    {
+      "prey": "snappers-groupers",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.000119
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "threadfin-bigeyes-lizardfish",
+      "weight": 0.158947
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.7
+    }
+  ]
+}

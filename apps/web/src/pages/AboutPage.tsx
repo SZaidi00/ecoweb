@@ -660,6 +660,11 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
     note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
   },
+  {
+    name: 'Northern South China Sea Continental Shelf (1970s)',
+    href: 'https://doi.org/10.14288/1.0074894',
+    note: 'Cheung 2007 UBC PhD thesis (repository Issued 2011); EcoBase model #410 (1970s baseline, dissemination_allow=true, obtained from pinned GlobalPPREstimation mirror commit da23a5c2 because live EcoBase timed out). 38 groups pooled to 25 functional-group nodes with zero group splits (9 guild/stanza merges + 16 1:1 compartments) and 225 weighted diet-share edges (0% qualitative; all positive source weights incl. trace cells kept, rounded 6 d.p.). 16 cannibalism self-loops and 20 within-pool cross-links omitted without renormalisation (per-node emitted sums disclosed; all diet_imp=0); Q = B×Q/B consumption weighting for merged diets and official balanced TLs (recursion-matched to 0.00063); wet-weight biomass t/km²; verbatim source label quirks (Pinnipeds 35, Demesral fish) disclosed.',
+  },
 ]
 
 function ArrowUpRightIcon() {

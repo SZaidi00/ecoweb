@@ -2,8 +2,8 @@
   "slug": "sea-turtles",
   "name": "Sea turtles",
   "kind": "functional-group",
-  "description": "Sea turtles. Functional group pooling the two sea turtle species in ESM Table S1 (Chelonia mydas and Eretmochelys imbricata, verified in Stage 2), measured as one model compartment. Their pooled omnivorous model diet (benthic macro- and microinvertebrates, macroalgae and algal turf) reflects the mix of green and hawksbill turtle feeding. Adult ontogenetic phase. Nothing in the model preys on turtles (EE = 0). Trophic level 2.80 is the official balanced EcoBase tl (unrounded 2.8048). Biomass metric: 0.022 t/km\u00b2 wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic macroinvertebrates 35.0%, Benthic microinvertebrates 25.0%, Digenea simplex 20.0%, Algal turf 10.0%, Cephalopods 5.0%, Detritus 5.0% (sum 1.000).",
-  "sourceWeb": "rocas-atoll-reef",
+  "description": "Sea turtles. Functional group matching EcoBase model #410 compartment 37 ('Seaturtles') one-to-one, with no species split or cross-guild merge. It is a functional group pooled by the source study itself (it combined the taxa it measured together into this compartment, so granularity equals what the source measured). The deposit leaves taxon_descr empty, so no species list is inferred. Main in-web foods (unrenormalized diet shares): Benthic producers 40.0%, Zooplankton 23.8%, Demersal fish 9.8%, Pelagic fish 6.7%, Hairtail 5.0%. Omitted without renormalization: 0.00% cannibalism self-loop (diagonal self-predation is never drawn as a self-loop edge), so emitted in-web weights sum to 1.0000 of the modelled diet (raw modelled column sum 1.00000). Standing biomass is 0.0002 t/km\u00b2 wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+  "sourceWeb": "northern-south-china-sea-1970",
   "occurrences": [
     {
       "web": "gazi-bay",
@@ -16,6 +16,15 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Green_sea_turtle"
       }
+    },
+    {
+      "web": "northern-south-china-sea-1970",
+      "webName": "Northern South China Sea Continental Shelf (1970s)",
+      "biome": "marine",
+      "node": "sea-turtles",
+      "displayName": "Sea turtles",
+      "kind": "functional-group",
+      "trophicLevel": 2.98
     },
     {
       "web": "rocas-atoll-reef",
