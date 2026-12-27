@@ -675,6 +675,11 @@ const webSources = [
     href: 'https://doi.org/10.1016/j.ecolmodel.2006.11.028',
     note: 'Liu, Chen, Li & Chen 2007, Ecological Modelling 203(3–4):279–289 (closed access; matrix obtained via Mangal ecological interactions database, dataset 101 / network 1473, https://mangal.io/api/v2/network/1473). 16 compartments kept 1:1 with 48 weighted diet-share edges after omitting 2 cannibalism/self-loop links and renormalising their 2 consumers; trophic levels computed from the Mangal diet matrix (Mangal publishes no per-group TLs or biomass).',
   },
+  {
+    name: 'River Cam Fish Community',
+    href: 'https://doi.org/10.2307/1604',
+    note: 'Hartley 1948, Journal of Animal Ecology 17(1):1–14 (closed print; matrix via Mangal network 1520, dataset 136, https://mangal.io/api/v2/network/1520). 22 source categories kept 1:1 (8 fish species nodes, 14 genus/family/order or source-pooled functional groups) with 48 qualitative field-observation and gut-content links (100% qualitative); empirical badge; Mangal false taxon links on common fish names disregarded and structural TLs computed.',
+  },
 ]
 
 function ArrowUpRightIcon() {
