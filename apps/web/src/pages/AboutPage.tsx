@@ -630,6 +630,11 @@ const webSources = [
     href: 'https://doi.org/10.3897/bdj.10.e86192',
     note: 'Wilkinson et al. 2022, Biodiversity Data Journal 10:e86192 (CC BY 4.0); Reservoir 6 predation matrix from publisher Supplementary material 2, 22 nodes at source resolution with 101 weighted edges (0% qualitative). Weights are simmr isotope-mixing-model posterior medians, pruned and renormalised — model estimates with odd plant-heavy fish diets disclosed, not direct gut-content fractions.',
   },
+  {
+    name: 'Herschel Island Tundra',
+    href: 'https://networks.skewed.de/net/gateway_foodwebs',
+    note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (doi:10.1038/nclimate2168; links synthesized from field/literature diets, composite badge) via GATEWAy v1.0 component Herschel (Brose 2018, CC BY 4.0); 23 source nodes 1:1 with 55 qualitative links (no aggregation), arthropods TL-1 quirk from 0 recorded diet links.',
+  },
 ]
 
 function ArrowUpRightIcon() {
