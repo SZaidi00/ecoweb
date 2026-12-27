@@ -1,0 +1,785 @@
+{
+  "meta": {
+    "id": "broadstone-stream",
+    "name": "Broadstone Stream",
+    "location": "Broadstone Stream, Ashdown Forest, East Sussex, England",
+    "biome": "freshwater",
+    "lat": 51.08178,
+    "lng": 0.05307,
+    "provenance": "composite",
+    "tagline": "Acidification recovery let dragonflies and brown trout recolonise — rewiring an acid stream food web",
+    "citations": [
+      "Layer, K., Riede, J.O., Hildrew, A.G. & Woodward, G. (2010). Food Web Structure and Stability in 20 Streams Across a Wide pH Gradient. Advances in Ecological Research 42: 265–299. https://doi.org/10.1016/B978-0-12-381363-3.00005-8",
+      "Layer, K., Hildrew, A.G. & Woodward, G. (2013). Grazing and detritivory in 20 stream food webs across a broad pH gradient. Oecologia 171: 459–471. https://doi.org/10.1007/s00442-012-2421-x",
+      "Layer, K., Hildrew, A.G., Jenkins, G.B., Riede, J.O., Rossiter, S.J., Townsend, C.R. & Woodward, G. (2011). Long-Term Dynamics of a Well-Characterised Food Web. Advances in Ecological Research 44: 69–117. https://doi.org/10.1016/B978-0-12-374794-5.00002-X",
+      "Woodward, G. & Hildrew, A.G. (2001). Invasion of a stream food web by a new top predator. Journal of Animal Ecology 70(2): 273–288. https://doi.org/10.1111/j.1365-2656.2001.00497.x",
+      "Woodward, G. & Hildrew, A.G. (2002). Differential vulnerability of prey to an invading top predator: integrating field surveys and laboratory experiments. Ecological Entomology 27: 732–744. https://doi.org/10.1046/j.1365-2311.2002.00462.x",
+      "Hildrew, A.G., Townsend, C.R. & Hasham, N. (1985). The predatory Chironomidae of an iron-rich stream: feeding ecology and food web structure. Ecological Entomology 10: 403–413. https://doi.org/10.1111/j.1365-2311.1985.tb00738.x"
+    ],
+    "sourceUrl": "https://github.com/cran/cheddar/blob/master/data/pHWebs.RData",
+    "licenseNote": "Machine-readable matrix read programmatically with Python rdata 1.1.0 from pHWebs$Broadstone in data/pHWebs.RData (CRAN package cheddar v0.1-640; https://github.com/cran/cheddar/blob/master/data/pHWebs.RData; 13,953 bytes, SHA-256 cd1ed36a190c3477c57a1b82375b78d2d73f9c549bac49d6e62aaf6fe674164c; BSD_2_clause license, Copyright 2014–2016 Lawrence Hudson, Dan Reuman and Rob Emerson). Primary web citation: Layer, Riede, Hildrew & Woodward (2010), Advances in Ecological Research 42:265–299, DOI 10.1016/B978-0-12-381363-3.00005-8 (site code BRO, pH 5.5; dataset lat/long 51.08, 0.053, refined pin 51.08178, 0.05307 from Layer et al. 2013 Oecologia 171:459–471 Table 1). PROVENANCE & LINK EVIDENCE: provenance is \"composite\" and all 86 edges are qualitative (qualitative: true) because the binary links in pHWebs are a compiled web, not pure single-survey direct observation and not quantified diet flows. Per the open methods of the companion 20-stream paper (Layer, Hildrew & Woodward 2013, Oecologia 171:459–471, DOI 10.1007/s00442-012-2421-x, PMC3548098), primary-consumer feeding links came from direct gut-contents analysis (GCA), whereas for other consumers probable missing feeding links were inferred from published dietary literature, species interactions observed directly within the study systems, or taxonomic similarity. No interaction strengths or diet percentages are supplied in pHWebs$Broadstone, so no edge weights are invented. AGGREGATION & OMISSIONS: raw matrix = 25 nodes / 178 unique resource→consumer rows including 6 cannibalism self-loops (Cordulegaster boltonii, Plectrocnemia conspersa, Salmo trutta, Sialis fuliginosa, Siphonoperla torrentium, Tanypodinae undet.). All 6 cannibalism self-loops are omitted from rendered edges per atlas convention (noted in node descriptions), giving 172 raw non-self links. Two verified lossless pools — six diatom taxa → benthic-diatoms (identical 14 raw consumers each) and three Simuliidae entries → blackflies (identical resources and 6 predators each) — reduce the web to exactly 18 nodes and 86 cross-pool links (92 links if self-loops were counted; 0 within-pool non-self links were collapsed or lost). Taxon-resolution kinds: 7 single-species nodes, 10 functional-group nodes (CPOM, FPOM, benthic-diatoms, blackflies, unresolved family/subfamily/genus taxa) and 1 life-stage-group (Limnius volckmari Lv., larvae only). TROPHIC LEVELS & INVERSIONS: cheddar pHWebs does not supply a trophic-level column; trophicLevel here is a structural curator estimate (TL = 1 + mean prey TL solved iteratively to convergence, basal CPOM/FPOM/diatoms fixed at 1.0, rounded to 2 decimals). 8 minor trophic-level inversions arise from omnivory and mutual predation among generalists (plus Cordulegaster's slightly higher TL than trout): Golden-ringed dragonfly (3.55) eaten by Plectrocnemia conspersa (3.39); Golden-ringed dragonfly (3.55) eaten by Brown trout (3.52); Golden-ringed dragonfly (3.55) eaten by Sialis fuliginosa (3.23); Plectrocnemia conspersa (3.39) eaten by Sialis fuliginosa (3.23); Plectrocnemia conspersa (3.39) eaten by Tanypodinae midges (3.08); Sialis fuliginosa (3.23) eaten by Biting midges (Ceratopogonidae) (2.74); Sialis fuliginosa (3.23) eaten by Tanypodinae midges (3.08); Siphonoperla torrentium (3.22) eaten by Tanypodinae midges (3.08). STORY & CASCADE CAVEAT: sequential predator invasions as acidity ameliorated — golden-ringed dragonfly (Cordulegaster boltonii) in the mid-1990s (Woodward & Hildrew 2001, 2002), then brown trout (Salmo trutta) recolonising as pH rose (Layer et al. 2011) — rewired top-down pressure, but broad generalism makes topological removal cascades flat. Both Stage-2 binary starvation checks and the atlas qualitative cascade model give 0 secondary extinctions when removing Cordulegaster or brown trout alone; removing benthic-diatoms collapses Pisidium sp. in the app model because Pisidium's sole pooled basal link is to diatoms. The separate 1974 pre-invasion web (Hildrew et al. 1985; Mangal network 1470, 24 nodes / 91 links, gut-content predation, coordinates 51.0982, 0.0092) uses different taxon resolution and is cited only as historical narrative context, never spliced into these nodes.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "benthic-diatoms",
+      "displayName": "Benthic diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Silica-shelled benthic algae forming the grazed algal film on stream stones. Functional group pooling all six producer taxa in the source — Eunotia exigua, Eunotia rhomboidea, Tabellaria flocculosa, Eunotia incisa, Diatom sp.1 and Diatom sp.2 — because all six have the identical set of 14 raw consumers in the source matrix (12 consumers after merging the three blackfly taxa), making this aggregation lossless for consumer links. Basal trophic level 1.00. Combined standing biomass (metrics.biomass, mg/m²) is 0.002487 mg/m², computed as the sum of source M×N across the six pooled diatom rows; source mean individual body mass M and density N are reported per taxon in cheddar. In the curated 18-node web it consumes 0 prey groups and is eaten by 12 predator groups. Structural trophic level 1.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 88,
+        "y": 6.0
+      },
+      "metrics": {
+        "biomass": 0.002487
+      }
+    },
+    {
+      "id": "cpom",
+      "displayName": "Coarse particulate organic matter (CPOM)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Coarse dead plant detritus and leaf litter on the stream bed. Functional group for the source's single unresolved basal pool labelled \"CPOM\" (category field blank, body mass M and density N = NaN); pooled as dead organic particles because detritus was not resolved to species. Basal trophic level 1.00. Source M and N are NaN for this detritus pool, so no biomass metric is attached. In the curated 18-node web it consumes 0 prey groups and is eaten by 8 predator groups. Structural trophic level 1.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 12,
+        "y": 6.0
+      },
+      "alsoKnownAs": [
+        "CPOM",
+        "Coarse particulate organic matter"
+      ]
+    },
+    {
+      "id": "fpom",
+      "displayName": "Fine particulate organic matter (FPOM)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine organic particles suspended or deposited on the stream bed, available to filter-feeders and grazers. Functional group for the source's single unresolved basal pool labelled \"FPOM\" (category field blank, body mass M and density N = NaN); pooled as fine dead organic particles because detritus was not resolved to species. Basal trophic level 1.00. Source M and N are NaN for this detritus pool, so no biomass metric is attached. In the curated 18-node web it consumes 0 prey groups and is eaten by 10 predator groups. Structural trophic level 1.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 50,
+        "y": 6.0
+      },
+      "alsoKnownAs": [
+        "FPOM",
+        "Fine particulate organic matter"
+      ]
+    },
+    {
+      "id": "blackflies",
+      "displayName": "Blackflies (Simuliidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Filter-feeding blackfly larvae on submerged surfaces. Functional group pooling the source's three Simuliidae entries — \"Simuliidae gra\", \"Simuliidae grb\" and \"Simuliidae undet.\" — because all three eat the same six diatom taxa and FPOM and share the same six predators, so pooling is lossless in both directions. Basal resources are benthic diatoms and FPOM. Combined standing biomass (metrics.biomass, mg/m²) is 30.31 mg/m², computed as the sum of source M×N across the three pooled Simuliidae rows; source mean individual body mass M and density N are reported per row in cheddar. In the curated 18-node web it consumes 2 prey groups and is eaten by 6 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 80,
+        "y": 35.3
+      },
+      "alsoKnownAs": [
+        "Simuliidae",
+        "Blackflies"
+      ],
+      "metrics": {
+        "biomass": 30.3085
+      }
+    },
+    {
+      "id": "chironomidae",
+      "displayName": "Chironomid midges (unresolved)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midges recorded only as unidentified Chironomidae (\"Chironomidae undet.\"). Functional group aggregating all locally unresolved chironomid specimens because the source did not split them into species. Grazes benthic diatoms and both detritus pools (CPOM and FPOM), and is one of the most widely shared prey nodes in the web. Source body mass M = 0.09595 mg and density N = 67.2 m⁻² (M×N standing biomass = 6.448 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 7 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 8,
+        "y": 35.3
+      },
+      "alsoKnownAs": [
+        "Chironomidae",
+        "Chironomidae undet."
+      ],
+      "metrics": {
+        "biomass": 6.448
+      }
+    },
+    {
+      "id": "tipulidae",
+      "displayName": "Crane flies (Tipulidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crane-fly larvae recorded only to family level (\"Tipulidae undet.\"). Functional group aggregating all locally unresolved Tipulidae specimens because species identities were not determined. Feeds on benthic diatoms, CPOM and FPOM and is eaten by five consumers including Cordulegaster boltonii and brown trout. Source body mass M = 0.4602 mg and density N = 1.6 m⁻² (M×N standing biomass = 0.7363 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 5 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 68,
+        "y": 35.3
+      },
+      "alsoKnownAs": [
+        "Tipulidae",
+        "Tipulidae undet."
+      ],
+      "metrics": {
+        "biomass": 0.7363
+      }
+    },
+    {
+      "id": "leuctra-nigra",
+      "displayName": "Leuctra nigra",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small stonefly (Leuctridae) resolved to species in the source (\"Leuctra nigra\"). Feeds on benthic diatoms, CPOM and FPOM and is an important prey item for six consumers, including the invading dragonfly Cordulegaster boltonii, Plectrocnemia conspersa, Sialis fuliginosa and brown trout. Source body mass M = 0.3897 mg and density N = 147.2 m⁻² (M×N standing biomass = 57.358 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 6 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 20,
+        "y": 35.3
+      },
+      "metrics": {
+        "biomass": 57.358
+      }
+    },
+    {
+      "id": "limnius-volckmari-larvae",
+      "displayName": "Limnius volckmari larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of the riffle beetle Limnius volckmari. Life-stage aggregation of the source's single stage-specific entry \"Limnius volckmari Lv.\" (\"Lv.\" = larva; other pHWebs streams separately record \"Limnius volckmari Ad.\" adults), kept at larval resolution because only larvae were measured at Broadstone in this matrix. Feeds on benthic diatoms, CPOM and FPOM and has no recorded predators in this matrix (one of two non-basal consumers with zero predators, alongside brown trout). Source body mass M = 0.3617 mg and density N = 1.6 m⁻² (M×N standing biomass = 0.5788 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 0 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 32,
+        "y": 35.3
+      },
+      "alsoKnownAs": [
+        "Limnius volckmari Lv."
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Limnius_volckmari"
+      },
+      "metrics": {
+        "biomass": 0.5788
+      }
+    },
+    {
+      "id": "nemurella-pictetii",
+      "displayName": "Nemurella pictetii",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small winter stonefly (Nemouridae) resolved to species in the source under the spelling \"Nemurella pictetii\" (spelled \"Nemurella picteti\" in the separate 1974 Mangal web 1470). Feeds on benthic diatoms, CPOM and FPOM and is eaten by six consumers including Cordulegaster boltonii and brown trout. Source body mass M = 0.5565 mg and density N = 28.8 m⁻² (M×N standing biomass = 16.0267 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 6 predator groups. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 44,
+        "y": 35.3
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Nemurella_pictetii"
+      },
+      "metrics": {
+        "biomass": 16.0267
+      }
+    },
+    {
+      "id": "pisidium",
+      "displayName": "Pisidium sp.",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small pea mussels (bivalves) identified only to genus (\"Pisidium sp.\"). Functional group pooling all locally unresolved Pisidium individuals because the study did not resolve species. In this matrix its sole food link is to benthic diatoms, and its sole predator is brown trout — so trout removal directly releases it from documented predation, while removing benthic diatoms collapses it in the app's qualitative model. Source body mass M = 0.3258 mg and density N = 3.2 m⁻² (M×N standing biomass = 1.0427 mg/m² in metrics.biomass). In the curated 18-node web it consumes 1 prey group and is eaten by 1 predator group. Structural trophic level 2.00 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 56,
+        "y": 35.3
+      },
+      "alsoKnownAs": [
+        "Pisidium",
+        "Pisidium sp. (pea mussel)"
+      ],
+      "metrics": {
+        "biomass": 1.0427
+      }
+    },
+    {
+      "id": "halesus-radiatus",
+      "displayName": "Halesus radiatus",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "An omnivorous caddisfly larva (Limnephilidae) resolved to species in the source (\"Halesus radiatus\"). Eats three basal resources (benthic diatoms, CPOM and FPOM) plus chironomid larvae — omnivory that places its structural trophic level slightly above strict grazers — and is preyed upon by Plectrocnemia conspersa and brown trout. Source body mass M = 4.252 mg and density N = 4.8 m⁻² (M×N standing biomass = 20.4117 mg/m² in metrics.biomass). In the curated 18-node web it consumes 4 prey groups and is eaten by 2 predator groups. Structural trophic level 2.25 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 92,
+        "y": 42.7
+      },
+      "metrics": {
+        "biomass": 20.4117
+      }
+    },
+    {
+      "id": "ceratopogonidae",
+      "displayName": "Biting midges (Ceratopogonidae)",
+      "kind": "functional-group",
+      "trophicLevel": 2.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Biting midges recorded only to family level (\"Ceratopogonidae undet.\"). Functional group aggregating all locally unresolved Ceratopogonidae specimens in the study, which the source did not identify to species; pooling stays at the exact family resolution measured. Omnivorous in this matrix, eating benthic diatoms and FPOM as well as Sialis fuliginosa (a reciprocal predation link — Sialis also eats Ceratopogonidae). Source body mass M = 0.119 mg and density N = 4.8 m⁻² (M×N standing biomass = 0.5711 mg/m² in metrics.biomass). In the curated 18-node web it consumes 3 prey groups and is eaten by 2 predator groups. Structural trophic level 2.74 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 12,
+        "y": 57.0
+      },
+      "alsoKnownAs": [
+        "Ceratopogonidae",
+        "Ceratopogonidae undet."
+      ],
+      "metrics": {
+        "biomass": 0.5711
+      }
+    },
+    {
+      "id": "tanypodinae",
+      "displayName": "Tanypodinae midges",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory non-biting midge larvae of the subfamily Tanypodinae, recorded only as \"Tanypodinae undet.\" Functional group aggregating all locally unresolved Tanypodinae specimens because the study did not identify them to species. Eats eleven pooled prey nodes (chironomids, mayflies/stoneflies, other invertebrates and basal diatoms/CPOM/FPOM) and is involved in mutual-predation links with Sialis fuliginosa and Plectrocnemia conspersa. Source body mass M = 0.2457 mg and density N = 422.4 m⁻² (M×N standing biomass = 103.801 mg/m² in metrics.biomass). In the curated 18-node web it consumes 11 prey groups and is eaten by 5 predator groups. Structural trophic level 3.08 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 32,
+        "y": 67.0
+      },
+      "alsoKnownAs": [
+        "Tanypodinae",
+        "Tanypodinae undet."
+      ],
+      "metrics": {
+        "biomass": 103.8012
+      }
+    },
+    {
+      "id": "siphonoperla-torrentium",
+      "displayName": "Siphonoperla torrentium",
+      "kind": "species",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "A predatory stonefly (Chloroperlidae) resolved to species in the source (\"Siphonoperla torrentium\"). Feeds on five prey nodes (chironomids, Leuctra nigra, Nemurella pictetii, Tanypodinae undet. and blackflies) and is eaten by Cordulegaster boltonii, Plectrocnemia conspersa, Sialis fuliginosa and Tanypodinae undet. Source body mass M = 0.2914 mg and density N = 1.6 m⁻² (M×N standing biomass = 0.4663 mg/m² in metrics.biomass). In the curated 18-node web it consumes 5 prey groups and is eaten by 4 predator groups. Structural trophic level 3.22 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 52,
+        "y": 71.1
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Siphonoperla_torrentium"
+      },
+      "metrics": {
+        "biomass": 0.4663
+      }
+    },
+    {
+      "id": "sialis-fuliginosa",
+      "displayName": "Sialis fuliginosa",
+      "kind": "species",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "An alderfly resolved to species in the source (\"Sialis fuliginosa\"). One of the broadest generalists in the matrix, consuming thirteen pooled prey nodes spanning detritus (CPOM, FPOM), benthic diatoms and ten invertebrate prey groups (including reciprocal predation with Ceratopogonidae, Plectrocnemia conspersa and Tanypodinae undet.). Cannibalism is recorded in the source and omitted as a self-loop. Source body mass M = 2.396 mg and density N = 4.8 m⁻² (M×N standing biomass = 11.4995 mg/m² in metrics.biomass). In the curated 18-node web it consumes 13 prey groups and is eaten by 5 predator groups. Structural trophic level 3.23 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 72,
+        "y": 71.4
+      },
+      "alsoKnownAs": [
+        "Alderfly"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sialis_fuliginosa"
+      },
+      "metrics": {
+        "biomass": 11.4995
+      }
+    },
+    {
+      "id": "plectrocnemia-conspersa",
+      "displayName": "Plectrocnemia conspersa",
+      "kind": "species",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "A net-spinning predatory caddisfly (Polycentropodidae) resolved to species in the source (\"Plectrocnemia conspersa\"). A broad generalist eating eleven prey nodes — ten invertebrate prey groups (including blackflies) plus benthic diatoms — and also a prey item for Cordulegaster boltonii, brown trout, Sialis fuliginosa and Tanypodinae undet., producing several mutual-predation loops in the source. Source body mass M = 1.268 mg and density N = 9.6 m⁻² (M×N standing biomass = 12.1718 mg/m² in metrics.biomass). In the curated 18-node web it consumes 11 prey groups and is eaten by 4 predator groups. Structural trophic level 3.39 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 90,
+        "y": 76.1
+      },
+      "metrics": {
+        "biomass": 12.1718
+      }
+    },
+    {
+      "id": "salmo-trutta",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.52,
+      "functionalRole": "top-consumer",
+      "description": "Brown trout, the sole true top predator in this matrix (its only consumer edge is a cannibalism self-loop, omitted here) and the only fish present. Source values are the estimated round parameters M = 3250 mg body mass and N = 0.03 m⁻² density (standing biomass M×N = 97.5 mg/m²), distinct from the quadrat-counted invertebrates. Trout previously excluded by low pH recolonised Broadstone as acidity ameliorated (Layer et al. 2011) and here eats 12 pooled prey groups, including Cordulegaster boltonii. It is the sole predator of Pisidium sp. in this web, so removing trout releases Pisidium rather than collapsing prey populations. Source body mass M = 3250 mg and density N = 0.03 m⁻² (M×N standing biomass = 97.5 mg/m² in metrics.biomass). In the curated 18-node web it consumes 12 prey groups and is eaten by 0 predator groups. Structural trophic level 3.52 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 35,
+        "y": 79.9
+      },
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Salmo_trutta"
+      },
+      "metrics": {
+        "biomass": 97.5
+      }
+    },
+    {
+      "id": "cordulegaster-boltonii",
+      "displayName": "Golden-ringed dragonfly",
+      "kind": "species",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of the golden-ringed dragonfly, a large, extremely polyphagous invertebrate predator that invaded Broadstone Stream in the mid-1990s (Woodward & Hildrew 2002). Kept as a single species node at the source's resolution (\"Cordulegaster boltonii\"). In this matrix it eats nine prey groups (including blackflies, chironomids, mayflies, stoneflies and caddisflies) and is itself eaten non-cannibalistically by brown trout, Plectrocnemia conspersa and Sialis fuliginosa (plus a cannibalism self-loop omitted here). Removing it alone causes 0 secondary extinctions in the binary matrix and 0 collapses in the atlas qualitative model, illustrating prey release rather than trophic collapse. Source body mass M = 2.776 mg and density N = 12.8 m⁻² (M×N standing biomass = 35.5364 mg/m² in metrics.biomass). In the curated 18-node web it consumes 9 prey groups and is eaten by 3 predator groups. Structural trophic level 3.55 (equal-weight prey-averaging on curated links, basal producers and detritus fixed at 1.0; curator calculation).",
+      "layout": {
+        "x": 65,
+        "y": 80.8
+      },
+      "alsoKnownAs": [
+        "Cordulegaster boltonii",
+        "Golden-ringed dragonfly (larva)"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cordulegaster_boltonii"
+      },
+      "metrics": {
+        "biomass": 35.5364
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-diatoms",
+      "predator": "blackflies",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "ceratopogonidae",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "chironomidae",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "halesus-radiatus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "leuctra-nigra",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "limnius-volckmari-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "nemurella-pictetii",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "pisidium",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "tipulidae",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "siphonoperla-torrentium",
+      "qualitative": true
+    },
+    {
+      "prey": "blackflies",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "ceratopogonidae",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "ceratopogonidae",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "halesus-radiatus",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "siphonoperla-torrentium",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomidae",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "cordulegaster-boltonii",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "cordulegaster-boltonii",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "cordulegaster-boltonii",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "chironomidae",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "halesus-radiatus",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "leuctra-nigra",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "limnius-volckmari-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "nemurella-pictetii",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "cpom",
+      "predator": "tipulidae",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "blackflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "ceratopogonidae",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "chironomidae",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "halesus-radiatus",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "leuctra-nigra",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "limnius-volckmari-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "nemurella-pictetii",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "fpom",
+      "predator": "tipulidae",
+      "qualitative": true
+    },
+    {
+      "prey": "halesus-radiatus",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "halesus-radiatus",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "siphonoperla-torrentium",
+      "qualitative": true
+    },
+    {
+      "prey": "leuctra-nigra",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "siphonoperla-torrentium",
+      "qualitative": true
+    },
+    {
+      "prey": "nemurella-pictetii",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "pisidium",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-conspersa",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-conspersa",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-conspersa",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-conspersa",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "sialis-fuliginosa",
+      "predator": "ceratopogonidae",
+      "qualitative": true
+    },
+    {
+      "prey": "sialis-fuliginosa",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "sialis-fuliginosa",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "sialis-fuliginosa",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "sialis-fuliginosa",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonoperla-torrentium",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonoperla-torrentium",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonoperla-torrentium",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonoperla-torrentium",
+      "predator": "tanypodinae",
+      "qualitative": true
+    },
+    {
+      "prey": "tanypodinae",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "tanypodinae",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "tanypodinae",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "tanypodinae",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "tanypodinae",
+      "predator": "siphonoperla-torrentium",
+      "qualitative": true
+    },
+    {
+      "prey": "tipulidae",
+      "predator": "cordulegaster-boltonii",
+      "qualitative": true
+    },
+    {
+      "prey": "tipulidae",
+      "predator": "plectrocnemia-conspersa",
+      "qualitative": true
+    },
+    {
+      "prey": "tipulidae",
+      "predator": "salmo-trutta",
+      "qualitative": true
+    },
+    {
+      "prey": "tipulidae",
+      "predator": "sialis-fuliginosa",
+      "qualitative": true
+    },
+    {
+      "prey": "tipulidae",
+      "predator": "tanypodinae",
+      "qualitative": true
+    }
+  ]
+}

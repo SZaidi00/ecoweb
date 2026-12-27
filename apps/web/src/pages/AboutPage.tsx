@@ -620,6 +620,11 @@ const webSources = [
     href: 'https://mangal.io/api/v2/network/1222',
     note: 'Havens 1992, Science 257(5073):1107–1109 (links literature-assigned presence/absence, unquantified) via open Mangal dataset 15, network 1222 (sampled 1984-06-01, pin 43.6, -74.6625); 75 source taxa pooled to 24 taxonomic/functional guild nodes with 96 qualitative edges (11 within-pool links omitted: 5 self-loops and 6 cross-member cyclopoid links).',
   },
+  {
+    name: 'Broadstone Stream',
+    href: 'https://github.com/cran/cheddar/blob/master/data/pHWebs.RData',
+    note: 'Layer, Riede, Hildrew & Woodward 2010, Advances in Ecological Research 42:265–299 (links from gut contents plus literature and taxonomic-similarity inference, unquantified; composite badge); pHWebs$Broadstone via cheddar (BSD-2-Clause), 25 source taxa losslessly pooled to 18 nodes with 86 qualitative edges (6 cannibalism self-loops omitted).',
+  },
 ]
 
 function ArrowUpRightIcon() {
