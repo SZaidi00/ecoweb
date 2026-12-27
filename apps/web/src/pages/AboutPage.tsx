@@ -72,7 +72,7 @@ const webSources = [
   },
   {
     name: 'Weddell Sea',
-    href: 'https://doi.org/10.1016/B978-0-12-386475-8.00005-1',
+    href: 'https://doi.org/10.1016/B978-0-12-386475-8.00005-8',
     note: 'Jacob et al. 2011, Advances in Ecological Research; curated composite.',
   },
   {
@@ -511,7 +511,7 @@ const webSources = [
     note: 'Paine 1980, Journal of Animal Ecology 49(3):666–685; via Mangal network 1486 (Torch Bay, SE Alaska), 26 nodes / 45 links reduced to 25 nodes / 43 qualitative links by merging the two diet-identical Thais groups.',
   },
   {
-    name: 'Grand Caricaie Marsh (Unmown Cladietum)',
+    name: 'Grande Cariçaie Marsh (Unmown Cladietum)',
     href: 'https://grande-caricaie.ch/data/pdf/doc_neuch_these_foodwebecology_cattin_2004.pdf',
     note: 'Cattin Blandenier 2004, PhD thesis, Université de Neuchâtel (open thesis PDF via Grande Cariçaie portal); CC1 unmown Cladietum marisci web, season 1 (Appendix 3.4 matrix with Appendix 3.1 species list and Appendix 3.3 dry biomass), 166 taxa and 2,082 binary links including basal plants, mosses and litter, cross-checked against the CC BY 4.0 GATEWAy v1.0 consumer layer ClControl1 (1,666 consumer links; Brose 2018, doi:10.25829/idiv.283-3-756); pooled to 25 guilds, all 110 edges qualitative.',
   },

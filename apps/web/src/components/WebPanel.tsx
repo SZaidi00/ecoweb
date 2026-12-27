@@ -31,7 +31,7 @@ export function WebPanel({
   web: EcosystemWeb
   onEnterCascadeMode: () => void
 }) {
-  // The example must genuinely pool several species: life-stage groups are one
+  // The example must be a group of organisms: life-stage groups are one
   // species, and detritus pools are not species at all.
   const pooledNode = web.nodes.find(
     (node) => node.kind === 'functional-group' && node.functionalRole !== 'detritus',
@@ -49,14 +49,15 @@ export function WebPanel({
         {web.meta.tagline}.{' '}
         {pooledNode ? (
           <>
-            Nodes are <strong className="font-semibold text-ink">functional groups</strong> — for
-            example, “{pooledNode.displayName}” pools several species, exactly as the source study
-            measured them.
+            Some nodes are <strong className="font-semibold text-ink">functional groups</strong> — for
+            example, “{pooledNode.displayName}” stands for a group rather than a single species. Groups
+            follow the source study, sometimes merged further to keep the web readable; each group’s
+            description says what it pools.
           </>
         ) : (
           <>
-            Nodes represent species and groups exactly as the source study measured them — we never
-            invent resolution the data doesn’t have.
+            Nodes follow the species and groups in the source study — we never invent resolution the
+            data doesn’t have.
           </>
         )}{' '}
         {hasWeightedEdges ? (

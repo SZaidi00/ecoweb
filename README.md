@@ -6,13 +6,13 @@ An open-source, interactive web app that lets a general audience explore real-wo
 
 ## Features
 
-- **An atlas of real ecosystems** — nine curated food webs across five biomes (marine, estuary, freshwater, grassland, wetland), pole to equator, each built from published empirical studies with full citations and a provenance badge.
+- **An atlas of real ecosystems** — 116 curated food webs across eight biomes (marine, estuary, freshwater, wetland, forest, grassland, desert, tundra), pole to equator, each built from published studies with full citations and a provenance badge.
 - **Species Focus View** — select any species to light up its direct prey and predators while the rest of the web dims; trace dependencies down to the producers.
 - **Cascade Mode** — remove a species and watch a staggered ripple of effects through the web: who starves, who struggles, who is released. Clearly labeled as structural dependency, not population prediction.
-- **Honest science** — nodes are functional groups exactly as the source studies measured them (the "Salmon" node pools five Pacific salmon species; we never invent resolution the data doesn't have). Edges with unquantified strength are drawn dashed.
+- **Honest science** — nodes follow the groups the source studies measured (the "Salmon" node pools five Pacific salmon species), sometimes merged further to stay within 25 nodes, and each group says what it pools. We never invent resolution the data doesn't have. Edges with unquantified strength are drawn dashed.
 - **Legible by design** — every web is capped at 25 nodes, laid out deterministically by trophic level, with depth delivered through zoom layers (Biome → Ecosystem → Species), not density.
 
-**Latest addition — Tapajós River, Brazilian Amazon** (Capitani et al. 2021, *Regional Environmental Change*): a 24-node, fully weighted web from a published Ecopath model of the lower Tapajós, where the flooded forest feeds the river's flagship fish (tambaqui, arapaima, giant catfishes) and removing the forest node replays the paper's deforestation scenario. One caveat: the paper's own trophic-level table is paywalled, so this web's trophic levels were **recomputed from the published diet matrix** after pooling rather than copied from the paper — the method is documented in the web's `meta.licenseNote`.
+**Featured web — Tapajós River, Brazilian Amazon** (Capitani et al. 2021, *Regional Environmental Change*): a 24-node, fully weighted web from a published Ecopath model of the lower Tapajós, where the flooded forest feeds the river's flagship fish (tambaqui, arapaima, giant catfishes) and removing the forest node replays the paper's deforestation scenario. One caveat: the paper's own trophic-level table is paywalled, so this web's trophic levels were **recomputed from the published diet matrix** after pooling rather than copied from the paper — the method is documented in the web's `meta.licenseNote`.
 
 ## Quick Start
 
@@ -53,7 +53,7 @@ React 18 · TypeScript · Vite · PixiJS v8 (WebGL, Canvas2D fallback) · Tailwi
 
 ## Roadmap
 
-- More curated ecosystems (tundra, temperate forest and others are "coming soon" slots today — contributions welcome)
+- More curated ecosystems (contributions welcome)
 - Methodology and data-format improvements driven by contributor feedback
 - Longer term, an optional API (`apps/api`) — deliberately out of scope for the static MVP
 
