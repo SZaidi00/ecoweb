@@ -1,0 +1,851 @@
+{
+  "meta": {
+    "id": "yellow-river-estuary",
+    "name": "Yellow River Estuary",
+    "location": "Yellow River Estuary and adjacent Laizhou Bay, Shandong, China",
+    "biome": "estuary",
+    "lat": 37.7,
+    "lng": 119.4,
+    "provenance": "empirical",
+    "tagline": "Farmed bivalves compete with zooplankton for food, capping model farm biomass near 62 t/km²",
+    "citations": [
+      "Zhao, Q., Huang, H., Zhu, Y., Cao, M., Zhao, L., Hong, X. & Chu, J. (2022). Analysing ecological carrying capacity of bivalve aquaculture within the Yellow River Estuary ecoregion through mass-balance modelling. Aquaculture Environment Interactions 14: 147–161. https://doi.org/10.3354/aei00430"
+    ],
+    "sourceUrl": "https://doi.org/10.3354/aei00430",
+    "licenseNote": "Data source: Zhao, Q., Huang, H., Zhu, Y., Cao, M., Zhao, L., Hong, X. & Chu, J. (2022), 'Analysing ecological carrying capacity of bivalve aquaculture within the Yellow River Estuary ecoregion through mass-balance modelling', Aquaculture Environment Interactions 14: 147–161, DOI 10.3354/aei00430 (open CC BY 4.0; publisher PDF https://www.int-res.com/articles/aei2022/14/q014p147.pdf and open Supplement q014p147_supp.pdf). All 24 nodes map 1:1 to Table 1/Table 2 groups 1–24 (no pooling or splitting added; 22 functional-group nodes plus 2 single-species nodes per Suppl. Table S1: #1 Scomberomorus niphonius and #12 Oratosquilla oratoria; #5 Filter-feeding sharks kept as the source's functional group though S1 lists only Cetorhinus maximus). Every trophicLevel is Table 1's printed TL verbatim, and every metrics.biomass is Table 1 B in t km⁻² dry weight (base state, not Table 4 carrying-capacity B). All 90 weighted edges come from Table 2 (p. 151) predator columns, with weights traceable to each source column (column j = Table 1 group j's diet). Salmon-rule convention for Table 2's inequalities and self-loops (no invented weights): Table 2's 107 non-zero cells = 100 off-diagonal cells (90 integer % + 10 '<1') + 7 diagonal self-loops. We omitted the 7 cannibalism self-loops first — group 6 Demersal nekton-feeding fish 7%, #13 Shrimps 13%, #14 Crabs 2%, #15 Gastropods 1%, #18 Echinoderms 6%, #19 Carnivorous polychaetes 5%, and #20 Other polychaetes '<1%' — then omitted the 10 '<1%' off-diagonal trace cells without assigning them numeric values: prey 10 Cephalopods in predator 12 Japanese mantis shrimp; prey 12 Japanese mantis shrimp in predator 14 Crabs; prey 13 Shrimps in predator 20 Other polychaetes; prey 14 Crabs in predator 20 Other polychaetes; prey 19 Carnivorous polychaetes in predator 18 Echinoderms; prey 19 Carnivorous polychaetes in predator 20 Other polychaetes; prey 20 Other polychaetes in predator 15 Gastropods; prey 21 Other zoobenthos in predator 18 Echinoderms; prey 21 Other zoobenthos in predator 20 Other polychaetes; prey 23 Phytoplankton in predator 20 Other polychaetes. Remaining published integer percentages in each consumer column were proportionally renormalized to sum to 1.0, rounded to 3 decimals with any rounding residual applied to the largest weight so every shipped diet sums to exactly 1.000. 14 columns already had kept integer sum 100 (weights unchanged except ÷100); the 8 renormalized columns and their kept integer sums were: #6 Demersal nekton-feeding fish (kept integer sum 94, divisor 94/100); #12 Japanese mantis shrimp (kept integer sum 99, divisor 99/100); #13 Shrimps (kept integer sum 88, divisor 88/100); #14 Crabs (kept integer sum 99, divisor 99/100); #15 Gastropods (kept integer sum 99, divisor 99/100); #18 Echinoderms (kept integer sum 95, divisor 95/100); #19 Carnivorous polychaetes (kept integer sum 95, divisor 95/100); #20 Other polychaetes (kept integer sum 99, divisor 99/100). Disclosed consequences and source quirks: (a) Table 2 caption says columns sum to 100%, but raw integer entries sum to 101 in cols 6 and 13, 99 in col 12, and 99–101 alongside '<1' cells in cols 14, 15, 18, 19, 20; col 20 alone had five '<1' off-diagonal traces plus a '<1' self-loop (its two kept integer weights 3% zooplankton and 96% detritus become 0.030 and 0.970). (b) Because Table 1 TLs are used verbatim while self-loops are omitted from edges, recomputing Ecopath TL recursion on the shipped matrix diverges from Table 1 by up to 0.171 (largest shift at group 13 (Shrimps) computed 3.299 vs printed 3.47; retaining self-loops with '<1' = 0.115% in the raw matrix reproduces all 24 Table 1 TLs within 0.0098, confirming the transcription). The web has 14 trophic-level inversions from these source-inherent TL/diet mismatches. (c) Provenance empirical follows house convention for a single published Ecopath model, but inputs are mixed and not all local: P/B, Q/B and DC (§2.3, p. 152) were assembled largely from literature and earlier models (Yang 2001a,b; Xue 2005; Zhang 2007, 2012, 2018; Tong et al. 2000; Cheung 2007; Cheng et al. 2009; Lin et al. 2013, 2018; Han et al. 2017, 2018; Tang & Zhong 1990; Su & Tang 2002) rather than one local stomach survey, producing ecologically odd shares (#1 mackerel 44% zooplankton, #15 gastropods 82% zooplankton, #11 Alpheus 43% mantis shrimp, #19 carnivorous polychaetes 73% zooplankton, #12 mantis shrimp 71% echinoderms; §2.3 states cultured bivalve prey was set equal to wild bivalves, which matches Table 2 cols 16 and 17 at 20/30/50%). (d) Biomass provenance (§2.3 pp. 150–152): groups 1–8, 10, 13–14 B from Zhu et al. (2020) dynamic bioclimate envelope model (Sea Around Us/FishBase/SeaLifeBase/OBIS; authors warn it may not capture Yellow River Estuary specifics), groups 9, 11–12, 15–16, 18–23 B from a 2016 in situ trawl/grab survey, cultured bivalve B from 2017 production statistics, detritus B/import from Lin et al. (2015, 2018) 2012–2014 models; Table 1 BA blank for #17 and #24 and FF printed for only 8 groups (#1, #2, #4, #12, #13, #14, #16, #22) — blanks left empty, never invented (Table 3 supplies base/scenario cultured-bivalve landings 54.3 and 353.2 t km⁻² yr⁻¹). (e) Four groups have no predators (rows 1, 3, 5, 17 all blank: Scomberomorus niphonius, Carnivorous sharks, Filter-feeding sharks, Cultured bivalves — #17 deliberately so in model setup); apex sharks and mackerel have tiny model biomass, so cascades run mainly through zooplankton, phytoplankton, detritus and bivalves rather than classic shark top-down control. (f) Seagrass and kelp were explicitly excluded (turbidity, p. 149); bacteria, seabirds and marine mammals are absent. (g) Pin 37.7 N, 119.4 E lies inside the study box (37°8′–38°15′ N, 118°45′–120°15′ E, 12,000 km² shallow shelf around the Yellow River estuary and adjacent Laizhou Bay; Shandong Yellow River Delta National Nature Reserve Ramsar site, p. 148). Pedigree index 0.758 (measure of fit 5.319, p. 154). Balanced-model statistics (total throughput 6210 t km⁻² yr⁻¹, Finn cycling index 4.5%) are for the full Ecopath model including cannibalism loops. functionalRole thresholds used by curator: producer/detritus at TL 1, primary-consumer at TL ≤ 2.2, intermediate-consumer at 2.2 < TL < 3.5, top-consumer at TL ≥ 3.5. Model scenarios are ecological mass-balance limits, not social carrying capacity or observed harvest recommendations (paper separates these, p. 148). Data curated from CC BY 4.0 tables with attribution; reuse must cite Zhao et al. (2022).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "scomberomorus-niphonius",
+      "displayName": "Japanese Spanish mackerel",
+      "kind": "species",
+      "trophicLevel": 3.57,
+      "functionalRole": "top-consumer",
+      "description": "Single-species group in the source model (Suppl. Table S1 lists only Scomberomorus niphonius). Printed Table 1 trophic level 3.57; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.002 t/km²). Raw Table 2 diet: Zooplankton 44%, Pelagic omnivorous fish 27%, Shrimps 16%, Demersal nekton-feeding fish 8%, Pelagic planktivorous fish 4%, Demersal omnivorous fish 1%. Top predator in name but not diet-driven: no group eats it (row 1 empty) and its model biomass is very small.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 58,
+        "y": 70.1
+      },
+      "alsoKnownAs": [
+        "Scomberomorus niphonius"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Japanese_Spanish_mackerel"
+      }
+    },
+    {
+      "id": "pelagic-omnivorous-fish",
+      "displayName": "Pelagic omnivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 2 taxa measured together by the source study (Suppl. Table S1: Auxis rochei, Scomber japonicus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.69; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.003 t/km²). Raw Table 2 diet: Detritus 58%, Other zoobenthos 19%, Pelagic planktivorous fish 15%, Carnivorous polychaetes 5%, Cephalopods 3%. A detritus-heavy pelagic diet that does not include zooplankton, making it one of six consumer columns without a direct zooplankton link.",
+      "metrics": {
+        "biomass": 0.003
+      },
+      "layout": {
+        "x": 90,
+        "y": 48.1
+      }
+    },
+    {
+      "id": "carnivorous-sharks",
+      "displayName": "Carnivorous sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.45,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling 3 taxa measured together by the source study (Suppl. Table S1: Sphyrna zygaena, Alopias vulpinus, Mustelus manazo), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 4.45; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (2.2e-06 t/km²). Raw Table 2 diet: Cephalopods 80%, Pelagic planktivorous fish 10%, Crabs 4%, Other zoobenthos 4%, Shrimps 2%. Highest printed trophic level in the model (4.45), but Table 1 gives it tiny model biomass and EE = 0.00; row 3 is empty so nothing preys on it.",
+      "metrics": {
+        "biomass": 2.2e-06
+      },
+      "layout": {
+        "x": 56,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "pelagic-planktivorous-fish",
+      "displayName": "Pelagic planktivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 9 taxa measured together by the source study (Suppl. Table S1: Konosirus punctatus, Ilisha elongata, Sardinops sagax, Clupea pallasii, Trachurus japonicus, Engraulis japonicus, Thryssa kammalensis, Setipinna taty, Ammodytes personatus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.01; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.13 t/km²). Raw Table 2 diet: Zooplankton 83%, Other zoobenthos 17%. Small pelagic fish pool dominated by zooplankton in the source diet.",
+      "metrics": {
+        "biomass": 0.13
+      },
+      "layout": {
+        "x": 66,
+        "y": 56.1
+      }
+    },
+    {
+      "id": "filter-feeding-sharks",
+      "displayName": "Filter-feeding sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 1 taxa measured together by the source study (Suppl. Table S1: Cetorhinus maximus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (1.2e-05 t/km²). Raw Table 2 diet: Zooplankton 100%. Table S1 lists only the basking shark (Cetorhinus maximus) for this group, kept here as the source's 'Filter-feeding sharks' functional group; Table 1 EE = 0.58 and biomass is tiny.",
+      "metrics": {
+        "biomass": 1.2e-05
+      },
+      "layout": {
+        "x": 48,
+        "y": 55.9
+      }
+    },
+    {
+      "id": "demersal-nekton-feeding-fish",
+      "displayName": "Demersal nekton-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 6 taxa measured together by the source study (Suppl. Table S1: Cynoglossus joyneri, Trichiurus lepturus, Thunnus albacares, Lateolabrax japonicus, Platycephalus indicus, Acanthopagrus schlegelii), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.18; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.18 t/km²). Raw Table 2 diet: Zooplankton 74%, Other zoobenthos 10%, Pelagic planktivorous fish 9%, Demersal nekton-feeding fish 7% (self-cannibalism, omitted), Demersal benthos-feeding fish 1%. Demersal fish pool whose modelled diet is dominated by zooplankton; cannibalism self-loop omitted per convention.",
+      "metrics": {
+        "biomass": 0.18
+      },
+      "layout": {
+        "x": 78,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "demersal-omnivorous-fish",
+      "displayName": "Demersal omnivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling 7 taxa measured together by the source study (Suppl. Table S1: Gadus macrocephalus, Theragra chalcogramma, Conger conger, Pleurogrammus azonus, Netuma thalassina, Argyrosomus argentatus, Platichthys stellatus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.64; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.04 t/km²). Raw Table 2 diet: Zooplankton 55%, Shrimps 40%, Pelagic planktivorous fish 5%. Demersal omnivorous fish pool; Table 1 EE is 0.00 and printed TL is 3.64 despite a zooplankton-heavy diet.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 48,
+        "y": 71.8
+      }
+    },
+    {
+      "id": "demersal-benthos-feeding-fish",
+      "displayName": "Demersal benthos-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 7 taxa measured together by the source study (Suppl. Table S1: Cynoglossus semilaevis, Takifugu vermicularis, Sebastes schlegelii, Pseudopleuronectes herzensteini, Diplogrammus goramensis, Johnius belangerii, Sillago sihama), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.24; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.02 t/km²). Raw Table 2 diet: Echinoderms 70%, Zooplankton 14%, Pelagic planktivorous fish 9%, Shrimps 4%, Other zoobenthos 3%. Demersal benthos-feeding fish pool whose source diet is dominated by echinoderms.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 14,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "gobies",
+      "displayName": "Gobies",
+      "kind": "functional-group",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling 7 taxa measured together by the source study (Suppl. Table S1: Synechogobius ommaturus, Acanthogobius ommaturus, Odontamblyopus rubicundus, Synechogobius hasta, Chaeturichthys stigmatias, Tridentiger trigonocephalus, Ctenotrypauchen microcephalus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.91; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.1 t/km²). Raw Table 2 diet: Shrimps 43%, Other zoobenthos 25%, Crabs 12%, Pelagic planktivorous fish 10%, Wild bivalves 10%. Goby pool with printed TL 3.91 and an invertebrate-heavy diet; it does not eat zooplankton directly in Table 2.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 86,
+        "y": 78.5
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling 4 taxa measured together by the source study (Suppl. Table S1: Octopus ocellatus, Octopus variabilis, Sepiola birostrata, Todarodes pacificus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.58; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.03 t/km²). Raw Table 2 diet: Zooplankton 50%, Shrimps 22%, Other zoobenthos 15%, Snapping shrimp (Alpheus) 13%. Cephalopod pool (two Octopus species, Sepiola birostrata and Todarodes pacificus in Table S1); raw Table 2 diet combines zooplankton, shrimps and other benthic crustaceans/prey.",
+      "metrics": {
+        "biomass": 0.03
+      },
+      "layout": {
+        "x": 74,
+        "y": 70.3
+      }
+    },
+    {
+      "id": "alpheus",
+      "displayName": "Snapping shrimp (Alpheus)",
+      "kind": "functional-group",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling 2 taxa measured together by the source study (Suppl. Table S1: Alpheus japonicus, Alpheus distinguendus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.97; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.01 t/km²). Raw Table 2 diet: Japanese mantis shrimp 43%, Wild bivalves 19%, Gastropods 12%, Other polychaetes 11%, Shrimps 7%, Crabs 7%, Carnivorous polychaetes 1%. Functional group of two snapping shrimp species (Alpheus japonicus and Alpheus distinguendus) pooled by the source. Its high printed TL (3.97, third highest after sharks and gobies) reflects a literature diet dominated by mantis shrimp and bivalves.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 12,
+        "y": 80.0
+      },
+      "alsoKnownAs": [
+        "Alpheus"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Alpheus_(shrimp)"
+      }
+    },
+    {
+      "id": "oratosquilla-oratoria",
+      "displayName": "Japanese mantis shrimp",
+      "kind": "species",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-species group in the source model (Suppl. Table S1 lists only Oratosquilla oratoria). Printed Table 1 trophic level 3.41; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.14 t/km²). Raw Table 2 diet: Cephalopods <1% trace, omitted, Echinoderms 71%, Shrimps 8%, Crabs 8%, Wild bivalves 7%, Gobies 4%, Demersal benthos-feeding fish 1%. Single-species group (Oratosquilla oratoria). Its printed Table 1 TL (3.41) is lower than Shrimps (3.47) and Snapping shrimp (3.97), reflecting a diet dominated by echinoderms.",
+      "metrics": {
+        "biomass": 0.14
+      },
+      "layout": {
+        "x": 36,
+        "y": 66.1
+      },
+      "alsoKnownAs": [
+        "Oratosquilla oratoria"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Oratosquilla_oratoria"
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 10 taxa measured together by the source study (Suppl. Table S1: Fenneropenaeus chinensis, Marsupenaeus japonicus, Metapenaeus joyneri, Penaeidae sp., Leptochela gracilis Stimpson, Latreutes anoplonyx, Ogyrides orientalis, Exopalaemon carinicauda, Trachysalambria curvirostris, Nihonotrypaea japonica), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.47; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (1 t/km²). Raw Table 2 diet: Zooplankton 50%, Shrimps 13% (self-cannibalism, omitted), Crabs 11%, Gastropods 6%, Wild bivalves 6%, Carnivorous polychaetes 5%, Other polychaetes 5%, Other zoobenthos 5%. Shrimp pool with Table 1 EE 0.99 and printed TL 3.47 (higher than mantis shrimp 3.41); 13% self-cannibalism omitted from edges.",
+      "metrics": {
+        "biomass": 1.0
+      },
+      "layout": {
+        "x": 22,
+        "y": 67.6
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 8 taxa measured together by the source study (Suppl. Table S1: Portunus trituberculatus, Philyra acutidens, Typhlocarcinops canaliculata Rathbun, Pyrhila pisum, Matuta planipes, Eucrata crenata de Haan, Dorippe japonica, Charybdis japoncia), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.26; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (1.4 t/km²). Raw Table 2 diet: Japanese mantis shrimp <1% trace, omitted, Echinoderms 43%, Zooplankton 35%, Shrimps 11%, Wild bivalves 9%, Crabs 2% (self-cannibalism, omitted), Gastropods 1%. Crab pool with modelled diet led by echinoderms and zooplankton; Table 1 FF 0.25 t/km²/yr.",
+      "metrics": {
+        "biomass": 1.4
+      },
+      "layout": {
+        "x": 40,
+        "y": 62.3
+      }
+    },
+    {
+      "id": "gastropods",
+      "displayName": "Gastropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 10 taxa measured together by the source study (Suppl. Table S1: Neverita didyma, Neverita ampla, Nassarius succinctus, Nassarius variciferus, Rapana venosa, Thais clavigera, Bullacta exarata, Nassarius semiplicatus, Ringicula  doliaris Gould, Decorifera matusimana), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.98; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.36 t/km²). Raw Table 2 diet: Other polychaetes <1% trace, omitted, Zooplankton 82%, Wild bivalves 10%, Detritus 6%, Gastropods 1% (self-cannibalism, omitted), Carnivorous polychaetes 1%. Gastropod pool with an unusual literature diet dominated by zooplankton (a source caveat disclosed in Stage 2 verification); printed Table 1 EE is 1.00.",
+      "metrics": {
+        "biomass": 0.36
+      },
+      "layout": {
+        "x": 30,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "wild-bivalves",
+      "displayName": "Wild bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling 13 taxa measured together by the source study (Suppl. Table S1: Crassostrea gigas, Scapharca subcrenata, Perna viridis, Solen grandis Dunker, Mactra sachalinensis, Meretrix lusoria, Nucula nipponica, Felaniella usta, Yoldia similis Kuroda et Habe, Moerella iridescens, Theora fragilis, Endopleura lubrica, Mya arenaria Linnaeus), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.2; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (1.2 t/km²). Raw Table 2 diet: Detritus 50%, Phytoplankton 30%, Zooplankton 20%. Wild bivalve functional group (oysters, ark clams, mussels and other bivalves in Table S1); its printed diet (detritus 50%, phytoplankton 30%, zooplankton 20%) was assigned identically to cultured bivalves (§2.3 p. 152).",
+      "metrics": {
+        "biomass": 1.2
+      },
+      "layout": {
+        "x": 76,
+        "y": 35.9
+      }
+    },
+    {
+      "id": "cultured-bivalves",
+      "displayName": "Cultured bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling farmed oysters, scallops, clams and mussels, which Suppl. Table S1 names by these four common taxon categories rather than species binomials; kept as the source's single cultured-bivalve compartment. Printed Table 1 trophic level 2.2; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (13.3 t/km²). Raw Table 2 diet: Detritus 50%, Phytoplankton 30%, Zooplankton 20%. Cultured oysters, scallops, clams and mussels pooled into one farmed-bivalve group. Modelled with no predators (row 17 empty, a deliberate model assumption to mimic managed farms, p. 152) and sharing wild bivalves' diet. Base biomass 13.3 t/km²; §3.2 and Table 3 estimate ecological carrying capacity at 62.0 t/km² (last balancing row 4.659× → 61.965 t/km², first failure at 4.660× → 61.982 t/km² with zooplankton EE = 1.000057), with landings 54.3 t/km²/yr at base and 353.2–353.3 t/km²/yr at capacity. Table 1 leaves BA and FF blank for this group; Table 3 supplies scenario landings. Scenario output, not an observed safe-harvest recommendation.",
+      "metrics": {
+        "biomass": 13.3
+      },
+      "layout": {
+        "x": 90,
+        "y": 35.9
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling 4 taxa measured together by the source study (Suppl. Table S1: Echinocardium cordatum, Protankyra bidentata, Amphioplus japonicus Matsumoto., Luidia quinaria), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.12; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (9.3 t/km²). Raw Table 2 diet: Carnivorous polychaetes <1% trace, omitted, Other zoobenthos <1% trace, omitted, Detritus 72%, Phytoplankton 18%, Echinoderms 6% (self-cannibalism, omitted), Zooplankton 4%, Gastropods 1%. Echinoderm pool (heart urchin, sea cucumbers, brittle star and starfish in Table S1) with a detritus- and phytoplankton-dominated diet plus cannibalism.",
+      "metrics": {
+        "biomass": 9.3
+      },
+      "layout": {
+        "x": 62,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "carnivorous-polychaetes",
+      "displayName": "Carnivorous polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling 12 taxa measured together by the source study (Suppl. Table S1: Aglaophamus sinensis, Anaitides papillosa Uschakov et Wu, Glycera chirori Izuka, Glycinde gurjanovae Uschakov et Wu, Goniada japonica Izuka, Lumbrinereis longiforlia, Lumbrineris cruzensis Hartman, Nephtys caeca, Nephtys oligobranchia Southern, Ophiodromus angustifrons, Paralacydonia paradoxa Fauvel, Sthenolepis japonica), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 3.24; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.33 t/km²). Raw Table 2 diet: Zooplankton 73%, Shrimps 10%, Other polychaetes 10%, Carnivorous polychaetes 5% (self-cannibalism, omitted), Crabs 2%. Predatory polychaete worm functional group whose source diet is dominated by zooplankton — an odd literature share disclosed in verification.",
+      "metrics": {
+        "biomass": 0.33
+      },
+      "layout": {
+        "x": 26,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "other-polychaetes",
+      "displayName": "Other polychaetes",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling 20 taxa measured together by the source study (Suppl. Table S1: Ancistrosyllis hanaokai Kitamori, Spio martinensis, Sabellidae sp., Amaeana occidentalis, Aricidea fragilis Webster, Cirriformia tentaculata, Euclymene lombricoides, Heteromastus filiforms, Laonice cirrata, Linopherus ambigua, Notomastus latericeus Sars, Paramphicteis angustifolia, Paraprionospio pinnata, Pherusa cf. bengalensis, Pista cristata, Poecilochaetus serpens, Scoloplos rubra, Sternaspis sculata, Terebellides stroemii, Tharyx multifilis Moore), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.05; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.36 t/km²). Raw Table 2 diet: Shrimps <1% trace, omitted, Crabs <1% trace, omitted, Carnivorous polychaetes <1% trace, omitted, Other polychaetes <1% trace (self, omitted), Other zoobenthos <1% trace, omitted, Phytoplankton <1% trace, omitted, Detritus 96%, Zooplankton 3%. Other polychaete worm functional group; its raw diet is almost pure detritus (96%) plus 3% zooplankton and five '<1' off-diagonal traces (plus '<1' self-loop) omitted without invented weights.",
+      "metrics": {
+        "biomass": 0.36
+      },
+      "layout": {
+        "x": 24,
+        "y": 32.2
+      }
+    },
+    {
+      "id": "other-zoobenthos",
+      "displayName": "Other zoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling 12 taxa measured together by the source study (Suppl. Table S1: Eriopisella sechellensis, Ampelisca brevicornis, Ampelisca bocki, Ampelisca cyclops Walker, Oedicerotidae sp., Ampithoe volida Smith, Iphinoe tenera Lomakina, Eocuma lata calman, Paranthura japonica, Cirolana japonensis Richardson, Corophium acherusicum, Paranthura japonica Richardson), kept unmerged because the model measured diet and parameters at this grouping. Printed Table 1 trophic level 2.03; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (0.3 t/km²). Raw Table 2 diet: Detritus 93%, Phytoplankton 4%, Zooplankton 3%. Other zoobenthos functional group of small crustaceans and other benthic invertebrates (amphipods, isopods and others in Table S1); detritus-dominated diet.",
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 10,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling all zooplankton species into one compartment, because the model accounted for zooplankton collectively (§2.2). Printed Table 1 trophic level 2; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (10.9 t/km²). Raw Table 2 diet: Phytoplankton 80%, Detritus 20%. All zooplankton species pooled into one functional group (§2.2; Table S1 lists no species breakdown). Central to the carrying-capacity story: a diet item of 16 of the 22 consumer groups (only #2, #3, #9, #11, #12 and itself do not eat it), eats 80% phytoplankton and 20% detritus, and is the first group to exceed EE = 1 (1.000057) when cultured bivalve biomass expands (Table 3).",
+      "metrics": {
+        "biomass": 10.9
+      },
+      "layout": {
+        "x": 50,
+        "y": 30.9
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling phytoplankton producers into one primary-producer compartment, as measured by the source model. Printed Table 1 trophic level 1; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (34.1 t/km²). Basal non-consumer compartment (no predator column in Table 2). Phytoplankton producer pool (biomass estimated from chlorophyll-a in the 2016 survey, §2.3); grazed by zooplankton and bivalves. Table 1 BA is −0.56 t/km²/yr.",
+      "metrics": {
+        "biomass": 34.1
+      },
+      "layout": {
+        "x": 32,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling non-living organic detritus into a single detritus compartment, as measured by the source model. Printed Table 1 trophic level 1; reported biomass (metrics.biomass) is Table 1 B in t/km² dry weight (34.3 t/km²). Non-living detritus pool (no consumer diet column in Table 2; exported via EE 0.16 and detritus import). Non-living organic detritus pool (Table 1 TL 1.00; S1 lists no species). B and detritus import came from Lin et al. (2015, 2018) models of 2012–2014 surveys (§2.3); feeds detritivores directly and via bivalves.",
+      "metrics": {
+        "biomass": 34.3
+      },
+      "layout": {
+        "x": 68,
+        "y": 6.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "pelagic-omnivorous-fish",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.27
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.04
+    },
+    {
+      "prey": "demersal-nekton-feeding-fish",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.08
+    },
+    {
+      "prey": "demersal-omnivorous-fish",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.01
+    },
+    {
+      "prey": "shrimps",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.16
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "scomberomorus-niphonius",
+      "weight": 0.44
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "pelagic-omnivorous-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pelagic-omnivorous-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "carnivorous-polychaetes",
+      "predator": "pelagic-omnivorous-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "pelagic-omnivorous-fish",
+      "weight": 0.19
+    },
+    {
+      "prey": "detritus",
+      "predator": "pelagic-omnivorous-fish",
+      "weight": 0.58
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "carnivorous-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "carnivorous-sharks",
+      "weight": 0.8
+    },
+    {
+      "prey": "shrimps",
+      "predator": "carnivorous-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "crabs",
+      "predator": "carnivorous-sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "carnivorous-sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.17
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-planktivorous-fish",
+      "weight": 0.83
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeding-sharks",
+      "weight": 1.0
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "demersal-nekton-feeding-fish",
+      "weight": 0.096
+    },
+    {
+      "prey": "demersal-benthos-feeding-fish",
+      "predator": "demersal-nekton-feeding-fish",
+      "weight": 0.011
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "demersal-nekton-feeding-fish",
+      "weight": 0.106
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-nekton-feeding-fish",
+      "weight": 0.787
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "demersal-omnivorous-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "demersal-omnivorous-fish",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-omnivorous-fish",
+      "weight": 0.55
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "demersal-benthos-feeding-fish",
+      "weight": 0.09
+    },
+    {
+      "prey": "shrimps",
+      "predator": "demersal-benthos-feeding-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "demersal-benthos-feeding-fish",
+      "weight": 0.7
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "demersal-benthos-feeding-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-benthos-feeding-fish",
+      "weight": 0.14
+    },
+    {
+      "prey": "pelagic-planktivorous-fish",
+      "predator": "gobies",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "gobies",
+      "weight": 0.43
+    },
+    {
+      "prey": "crabs",
+      "predator": "gobies",
+      "weight": 0.12
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "gobies",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "gobies",
+      "weight": 0.25
+    },
+    {
+      "prey": "alpheus",
+      "predator": "cephalopods",
+      "weight": 0.13
+    },
+    {
+      "prey": "shrimps",
+      "predator": "cephalopods",
+      "weight": 0.22
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.5
+    },
+    {
+      "prey": "oratosquilla-oratoria",
+      "predator": "alpheus",
+      "weight": 0.43
+    },
+    {
+      "prey": "shrimps",
+      "predator": "alpheus",
+      "weight": 0.07
+    },
+    {
+      "prey": "crabs",
+      "predator": "alpheus",
+      "weight": 0.07
+    },
+    {
+      "prey": "gastropods",
+      "predator": "alpheus",
+      "weight": 0.12
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "alpheus",
+      "weight": 0.19
+    },
+    {
+      "prey": "carnivorous-polychaetes",
+      "predator": "alpheus",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-polychaetes",
+      "predator": "alpheus",
+      "weight": 0.11
+    },
+    {
+      "prey": "demersal-benthos-feeding-fish",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.01
+    },
+    {
+      "prey": "gobies",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.04
+    },
+    {
+      "prey": "shrimps",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.081
+    },
+    {
+      "prey": "crabs",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.081
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.071
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "oratosquilla-oratoria",
+      "weight": 0.717
+    },
+    {
+      "prey": "crabs",
+      "predator": "shrimps",
+      "weight": 0.125
+    },
+    {
+      "prey": "gastropods",
+      "predator": "shrimps",
+      "weight": 0.068
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "shrimps",
+      "weight": 0.068
+    },
+    {
+      "prey": "carnivorous-polychaetes",
+      "predator": "shrimps",
+      "weight": 0.057
+    },
+    {
+      "prey": "other-polychaetes",
+      "predator": "shrimps",
+      "weight": 0.057
+    },
+    {
+      "prey": "other-zoobenthos",
+      "predator": "shrimps",
+      "weight": 0.057
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.568
+    },
+    {
+      "prey": "shrimps",
+      "predator": "crabs",
+      "weight": 0.111
+    },
+    {
+      "prey": "gastropods",
+      "predator": "crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "crabs",
+      "weight": 0.091
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crabs",
+      "weight": 0.434
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crabs",
+      "weight": 0.354
+    },
+    {
+      "prey": "wild-bivalves",
+      "predator": "gastropods",
+      "weight": 0.101
+    },
+    {
+      "prey": "carnivorous-polychaetes",
+      "predator": "gastropods",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gastropods",
+      "weight": 0.828
+    },
+    {
+      "prey": "detritus",
+      "predator": "gastropods",
+      "weight": 0.061
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "wild-bivalves",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "wild-bivalves",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "wild-bivalves",
+      "weight": 0.5
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cultured-bivalves",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cultured-bivalves",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "cultured-bivalves",
+      "weight": 0.5
+    },
+    {
+      "prey": "gastropods",
+      "predator": "echinoderms",
+      "weight": 0.011
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "echinoderms",
+      "weight": 0.042
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "echinoderms",
+      "weight": 0.189
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.758
+    },
+    {
+      "prey": "shrimps",
+      "predator": "carnivorous-polychaetes",
+      "weight": 0.105
+    },
+    {
+      "prey": "crabs",
+      "predator": "carnivorous-polychaetes",
+      "weight": 0.021
+    },
+    {
+      "prey": "other-polychaetes",
+      "predator": "carnivorous-polychaetes",
+      "weight": 0.105
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "carnivorous-polychaetes",
+      "weight": 0.769
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-polychaetes",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-polychaetes",
+      "weight": 0.97
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-zoobenthos",
+      "weight": 0.03
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-zoobenthos",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-zoobenthos",
+      "weight": 0.93
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.2
+    }
+  ]
+}

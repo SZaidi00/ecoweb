@@ -680,6 +680,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1604',
     note: 'Hartley 1948, Journal of Animal Ecology 17(1):1–14 (closed print; matrix via Mangal network 1520, dataset 136, https://mangal.io/api/v2/network/1520). 22 source categories kept 1:1 (8 fish species nodes, 14 genus/family/order or source-pooled functional groups) with 48 qualitative field-observation and gut-content links (100% qualitative); empirical badge; Mangal false taxon links on common fish names disregarded and structural TLs computed.',
   },
+  {
+    name: 'Yellow River Estuary',
+    href: 'https://doi.org/10.3354/aei00430',
+    note: 'Zhao et al. 2022, Aquaculture Environment Interactions 14:147–161 (open CC BY 4.0 publisher PDF and supplement); Ecopath model of bivalve aquaculture carrying capacity (24 groups kept 1:1, printed Table 1 trophic levels and biomass, 90 weighted edges after omitting 7 cannibalism self-loops and 10 "<1%" trace cells and renormalising integer shares to 1.000 per diet; literature-assembled diets and mixed biomass sources disclosed).',
+  },
 ]
 
 function ArrowUpRightIcon() {

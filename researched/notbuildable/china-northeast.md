@@ -3,7 +3,7 @@
 **Researched:** 2026-12-21 · **Part D row:** `china-northeast` (P2)
 **Verdict:** NOT BUILDABLE as swept. One appendix lead, `tanghe-reservoir-ecopath`, is open access, but its diet matrix is unpublished.
 
-**Scope:** the Amur/Heilong River, Zhalong wetland, Changbai Mountain forest and Xingkai/Khanka Lake. The search box was widened to lat 38 to 53.5, lon 115 to 135 to take in inland Liaoning, which no other row covers. The Bohai/Yellow Sea is already `verified/china-yellow-sea-bohai*`.
+**Scope:** the Amur/Heilong River, Zhalong wetland, Changbai Mountain forest and Xingkai/Khanka Lake. The search box was widened to lat 38 to 53.5, lon 115 to 135 to take in inland Liaoning, which no other row covers. The Bohai/Yellow Sea is already `implemented/verified/china-yellow-sea-bohai*`.
 
 ## Sweep log
 - **Web of Life, Mangal, GATEWAy, EcoBase** (box, plus keywords heilongjiang, jilin, liaoning, songhua, xingkai, khanka, changbai, tanghe, bohai, liao river, amur):

@@ -249,7 +249,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | Egypt: Red Sea, Mediterranean coast, Lower Nile | `researched/notbuildable/egypt-*`, `blocked/nile-lower-egypt*` |
 | Bahrain, Kuwait, Qatar, Saudi Arabia, Oman | `researched/notbuildable/*` |
 | Asia (continental first pass, shallow), Thailand, Malaysia (including Sabah & Sarawak), Nepal | `implemented/.../asia*`, `thailand*`, `verified/malaysia*`, `implemented/.../nepal*` |
-| China: Yellow Sea & Bohai | `verified/china-yellow-sea-bohai*` |
+| China: Yellow Sea & Bohai | `implemented/verified/china-yellow-sea-bohai*` |
 | Japan, South Korea, Pakistan, Uzbekistan, Russia (Baikal & southern Siberia only) | `researched/notbuildable/*` |
 | Turkey, Azerbaijan | `implemented/.../turkey*`, `azerbaijan*` |
 | Europe (continental first pass, shallow) | `implemented/.../europe*` |
