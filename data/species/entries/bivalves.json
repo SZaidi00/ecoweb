@@ -2,21 +2,9 @@
   "slug": "bivalves",
   "name": "Bivalves",
   "kind": "functional-group",
-  "description": "Bottom invertebrates pooled from three source compartments \u2014 Macrobenthos (#49; \u00a75.4 describes an aggregate of sessile epibenthos such as asteroids, ophiuroids and echinoids plus small mobile epifauna such as amphipods and small mysids), Megabenthos (#50; \u00a75.4 describes large mobile benthic fauna including crabs, bugs, benthic prawns, scallops, gastropods/bivalves and benthic cephalopods) and Polychaeta (#51, polychaete worms compartment). Aggregation statement: Pools source groups 49 (Macrobenthos), 50 (Megabenthos) and 51 (Polychaeta) into one benthic invertebrate guild to fit the 25-node ceiling while keeping pelagic prawns and zooplankton separate. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (41.3%), Zooplankton (30.6%), Primary producers (20.4%) (summed drawn in-web weights = 0.923; omitted within-node self-loop/cannibalism share = 0.0770). It is consumed by 11 drawn consumer node(s) (for example Jack mackerel, Ling, Other shelf demersal & reef fishes). Reported biomass (metrics.biomass) = 45.1322 t km\u207b\u00b2 (wet weight biomass per model area) (Bulman et al. (2006) FRDC 2002-028 Table 26, model-area Biomass (t/km\u00b2) column \u2014 summed across pooled source groups). Trophic level: Q = B x (Q/B) consumption-weighted mean of component groups' published Table 26 trophic levels, rounded to 2 decimals (B = model-area Biomass t/km\u00b2 column in Table 26).",
-  "sourceWeb": "east-bass-strait",
+  "description": "Bivalves \u2014 clams, cockles, mussels and other bivalves of the intertidal sediment (full member WorkingNames in meta.licenseNote). Aggregation statement: Pools 7 bivalve species/taxa (SpeciesIDs [49, 50, 51, 52, 53, 54, 98]) into one suspension/burrowing bivalve functional group because they share filter/deposit-feeding mollusc ecology and predator sets while fitting the 25-node ceiling. Consumer/resource links in: draws from 3 food/resource node(s) (Bacteria, Epipellic flora (benthic microalgae), Phytoplankton). Used as a resource by 9 consumer node(s) (Benthic-invertebrate-feeding fish, Carnivorous polychaetes, Crabs, shrimps & mantis shrimp, Gulls, terns & waterfowl, Other digenean trematodes (+4 more)). Trophic level 2.0: computed on the free-living food web as 1 + mean trophic level of linked free-living prey pools over predation-only resource links among the 20 free-living pools, iterated to convergence (29 iterations, max diff 6.20e-13 < 1e-12) with phytoplankton, epipellic flora, macroalgae/seagrass and bacteria fixed at TL 1.0; parasitism and transmission links are excluded from this free-living diet average so they do not distort consumer diet trophic levels.",
+  "sourceWeb": "otago-harbour-intertidal",
   "occurrences": [
-    {
-      "web": "aiguillon-cove",
-      "webName": "Aiguillon Cove",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
-      }
-    },
     {
       "web": "baffin-bay",
       "webName": "Baffin Bay",
@@ -25,36 +13,6 @@
       "displayName": "Bivalves",
       "kind": "functional-group",
       "trophicLevel": 2.18
-    },
-    {
-      "web": "baltic-sea",
-      "webName": "Baltic Sea (Baltic Proper)",
-      "biome": "marine",
-      "node": "meiozoobenthos",
-      "displayName": "Meiozoobenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Meiobenthos"
-      }
-    },
-    {
-      "web": "bamboung",
-      "webName": "Bamboung Bolong",
-      "biome": "estuary",
-      "node": "meiobenthos",
-      "displayName": "Meiobenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.101
-    },
-    {
-      "web": "barents-sea",
-      "webName": "Barents Sea",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.82
     },
     {
       "web": "beaufort-sea",
@@ -66,18 +24,6 @@
       "trophicLevel": 2.0
     },
     {
-      "web": "brouage-mudflat",
-      "webName": "Brouage Mudflat",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.53,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
-      }
-    },
-    {
       "web": "carretas-pereyra",
       "webName": "Carretas-Pereyra Lagoons",
       "biome": "estuary",
@@ -87,15 +33,6 @@
       "trophicLevel": 2.252
     },
     {
-      "web": "celtic-sea-shelf",
-      "webName": "Celtic Sea Shelf",
-      "biome": "marine",
-      "node": "benthic-filter-and-deposit-feeders",
-      "displayName": "Bottom filter & deposit feeders",
-      "kind": "functional-group",
-      "trophicLevel": 2.18
-    },
-    {
       "web": "chantuto-panzacola",
       "webName": "Chantuto-Panzacola Lagoons",
       "biome": "estuary",
@@ -103,15 +40,6 @@
       "displayName": "Bivalves",
       "kind": "functional-group",
       "trophicLevel": 2.253
-    },
-    {
-      "web": "chesapeake-bay",
-      "webName": "Chesapeake Bay",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.63
     },
     {
       "web": "culbin-sands-lagoon",
@@ -126,24 +54,6 @@
       }
     },
     {
-      "web": "east-bass-strait",
-      "webName": "East Bass Strait (1994 model)",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.43
-    },
-    {
-      "web": "eastern-bering-sea",
-      "webName": "Eastern Bering Sea",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.2
-    },
-    {
       "web": "eastern-chukchi-sea",
       "webName": "Eastern Chukchi Sea",
       "biome": "marine",
@@ -151,33 +61,6 @@
       "displayName": "Bivalves",
       "kind": "functional-group",
       "trophicLevel": 2.3
-    },
-    {
-      "web": "gazi-bay",
-      "webName": "Gazi Bay",
-      "biome": "estuary",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.42
-    },
-    {
-      "web": "gironde-estuary",
-      "webName": "Gironde Estuary",
-      "biome": "estuary",
-      "node": "meiobenthos",
-      "displayName": "Meiobenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.12
-    },
-    {
-      "web": "gironde-estuary",
-      "webName": "Gironde Estuary",
-      "biome": "estuary",
-      "node": "suprabenthos",
-      "displayName": "Suprabenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.03
     },
     {
       "web": "gom-seep-macrobenthos",
@@ -210,48 +93,6 @@
       "trophicLevel": 2.36
     },
     {
-      "web": "mae-klong-estuary",
-      "webName": "Mae Klong Estuary (2005\u20132006)",
-      "biome": "estuary",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.22,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Benthos"
-      }
-    },
-    {
-      "web": "mont-saint-michel-bay",
-      "webName": "Mont Saint Michel Bay",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
-      }
-    },
-    {
-      "web": "north-west-shelf",
-      "webName": "North West Shelf (late 1980s)",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.18
-    },
-    {
-      "web": "northern-benguela",
-      "webName": "Northern Benguela",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.441
-    },
-    {
       "web": "otago-harbour-intertidal",
       "webName": "Otago Harbour Intertidal Mudflats",
       "biome": "estuary",
@@ -259,15 +100,6 @@
       "displayName": "Bivalves",
       "kind": "functional-group",
       "trophicLevel": 2.0
-    },
-    {
-      "web": "otago-harbour-intertidal",
-      "webName": "Otago Harbour Intertidal Mudflats",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.73
     },
     {
       "web": "potter-cove",
@@ -291,42 +123,6 @@
       }
     },
     {
-      "web": "seine-southern-channel",
-      "webName": "Seine Estuary (Southern Channel)",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.1
-    },
-    {
-      "web": "seine-southern-channel",
-      "webName": "Seine Estuary (Southern Channel)",
-      "biome": "estuary",
-      "node": "suprabenthos",
-      "displayName": "Suprabenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.47
-    },
-    {
-      "web": "sene-gambian-shelf",
-      "webName": "Sene-Gambian Shelf",
-      "biome": "marine",
-      "node": "meiobenthos",
-      "displayName": "Meiobenthos",
-      "kind": "functional-group",
-      "trophicLevel": 2.1
-    },
-    {
-      "web": "southern-benguela",
-      "webName": "Southern Benguela",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.36
-    },
-    {
       "web": "upper-peirce-reservoir",
       "webName": "Upper Peirce Reservoir",
       "biome": "freshwater",
@@ -334,45 +130,6 @@
       "displayName": "Bivalves",
       "kind": "functional-group",
       "trophicLevel": 2.0
-    },
-    {
-      "web": "uvea-atoll",
-      "webName": "Uvea Atoll",
-      "biome": "marine",
-      "node": "meiofauna",
-      "displayName": "Meiofauna",
-      "kind": "functional-group",
-      "trophicLevel": 2.1
-    },
-    {
-      "web": "western-antarctic-peninsula",
-      "webName": "Western Antarctic Peninsula (late 1990s baseline)",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
-    },
-    {
-      "web": "western-bering-sea",
-      "webName": "Western Bering Sea",
-      "biome": "marine",
-      "node": "benthic-invertebrates",
-      "displayName": "Benthic invertebrates",
-      "kind": "functional-group",
-      "trophicLevel": 2.06
-    },
-    {
-      "web": "ythan-estuary",
-      "webName": "Ythan Estuary",
-      "biome": "estuary",
-      "node": "meiofauna",
-      "displayName": "Meiofauna & insect larvae",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Meiofauna"
-      }
     }
   ]
 }

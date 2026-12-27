@@ -53,7 +53,8 @@ The exact file format — every field, the salmon rule, the qualitative-edge pol
 3. Run `npm run validate:data` — fix every error; justify every warning in the PR description (e.g. trophic-level inversions from detritivory are fine, but say so).
 4. Run `npm run build:index` to regenerate `data/webs/index.json`.
 5. Hand-tune the per-node `layout` hints where crossings or labels suffer (this is expected content work — see the layout conventions in `docs/data-format.md`).
-6. Open a PR. Checklist:
+6. Work through the [region checklist](docs/region-checklist.md). It covers mistakes the validator cannot catch.
+7. Open a PR. Checklist:
    - [ ] `npm run validate:data` passes (warnings justified)
    - [ ] `npm run build:index` committed
    - [ ] Node count ≤ 25; every non-species node states its aggregation

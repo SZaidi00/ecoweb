@@ -257,14 +257,14 @@ export function WebPage() {
             }}
           />
 
-          <p className="pointer-events-none absolute left-1/2 top-4 -translate-x-1/2 whitespace-nowrap rounded-full border border-hairline bg-panel/90 px-4 py-2 text-xs text-inkSoft shadow-sm">
+          <p className="pointer-events-none absolute left-4 right-[260px] top-4 mx-auto w-fit rounded-2xl border border-hairline bg-panel/90 px-4 py-2 text-center text-xs text-inkSoft shadow-sm min-[1400px]:left-1/2 min-[1400px]:right-auto min-[1400px]:-translate-x-1/2 min-[1400px]:whitespace-nowrap">
             {hint}
           </p>
 
           {cascadePhase === 'arming' && (
             <p
               role="status"
-              className="absolute right-4 top-14 whitespace-nowrap rounded-full px-3.5 py-[7px] text-[11px] font-semibold tracking-[0.5px] text-panel shadow-md"
+              className="absolute right-4 top-[74px] whitespace-nowrap min-[1200px]:top-14 rounded-full px-3.5 py-[7px] text-[11px] font-semibold tracking-[0.5px] text-panel shadow-md"
               style={{ backgroundColor: colors.cascade.severe }}
             >
               CASCADE MODE — click a species to remove it · Esc to cancel

@@ -2,8 +2,11 @@
   "slug": "detritus",
   "name": "Detritus",
   "kind": "functional-group",
-  "description": "Water-column and benthic bacteria breaking down dissolved and particulate organic matter in the microbial loop (\u00a72.2) and consumed by protozoan and filter-feeding consumers. Aggregation statement: Pools source groups 44 (Bacteria_water) and 45 (Bacteria_benthic) into one microbial decomposer functional group to keep within 25 nodes while preserving water/benthic detritus links (within-pool detritus flows summed into this consumer's diet). Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Detritus (100.0%) (summed drawn in-web weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey node(s) drawn as qualitative dashed edges: Carcasses. It is consumed by 6 drawn consumer node(s) (for example Benthic grazers, Bivalves & sessile invertebrates, Gelatinous zooplankton). Reported biomass (metrics.biomass) = 1.85 gC m\u207b\u00b2 (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column \u2014 summed across pooled source groups). Trophic level: consumption-weighted mean (Q = B x Q/B, Table A9) of component source groups' structural matrix-inversion TLs (computed from Table A10), rounded to 2 decimals \u2014 Appendix 5 does not print model TLs.",
-  "sourceWeb": "hauraki-gulf",
+  "description": "Non-living organic matter and its bacterial decomposers: the source's four distinct detritus pools \u2014 dissolved organic matter (DOM, Node.ID 540), small detritus/POM/feces (Node.ID 541), carrion (Node.ID 542) and drift macroalgae (Node.ID 543) \u2014 plus bacteria (Node.ID 549), which the source codes as a detritivore consuming all four detritus pools. Aggregation statement: Functional group pooling the source's four detritus categories (DOM, small detritus/POM, carrion, drift algae) with bacteria (5 source nodes), following the atlas convention of combining detritus with its bacterial decomposers (pool TL 1.25, see below); the within-pool bacteria-consuming-detritus self-loop (4 source links) is omitted from drawn edges. Drift algae is especially important because urchins and abalone prefer it when live kelp is scarce. In the curated web it draws food from 0 node(s) and is eaten by 17 node(s). Trophic level 1.25: mean of the four zero-prey detritus pools (TL 1.00) and bacteria (TL 2.00, consuming those detritus pools) from the species-level recursion; sits in Band 1 at the detritus base of the web.",
+  "sourceWeb": "santa-barbara-kelp-forest",
+  "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
+  },
   "occurrences": [
     {
       "web": "aleutian-islands-1963",
@@ -147,15 +150,6 @@
       "trophicLevel": 1.0
     },
     {
-      "web": "chesapeake-bay",
-      "webName": "Chesapeake Bay",
-      "biome": "estuary",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
-    },
-    {
       "web": "coorong-south-lagoon",
       "webName": "Coorong South Lagoon",
       "biome": "estuary",
@@ -182,15 +176,6 @@
       "biome": "marine",
       "node": "detritus",
       "displayName": "Detritus",
-      "kind": "functional-group",
-      "trophicLevel": 1.0
-    },
-    {
-      "web": "east-bass-strait",
-      "webName": "East Bass Strait (1994 model)",
-      "biome": "marine",
-      "node": "discards",
-      "displayName": "Fishery discards",
       "kind": "functional-group",
       "trophicLevel": 1.0
     },
@@ -243,18 +228,6 @@
       "web": "golfo-dulce",
       "webName": "Golfo Dulce",
       "biome": "estuary",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Decomposer"
-      }
-    },
-    {
-      "web": "golfo-dulce",
-      "webName": "Golfo Dulce",
-      "biome": "estuary",
       "node": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
@@ -288,18 +261,6 @@
       "web": "hainich-beech-soil",
       "webName": "Hainich Beech Forest Soil",
       "biome": "terrestrial-forest",
-      "node": "bacteria",
-      "displayName": "Soil bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
-      }
-    },
-    {
-      "web": "hainich-beech-soil",
-      "webName": "Hainich Beech Forest Soil",
-      "biome": "terrestrial-forest",
       "node": "detritus",
       "displayName": "Leaf litter & soil detritus",
       "kind": "functional-group",
@@ -307,15 +268,6 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
       }
-    },
-    {
-      "web": "hauraki-gulf",
-      "webName": "Hauraki Gulf (baseline model)",
-      "biome": "marine",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
     },
     {
       "web": "hauraki-gulf",
@@ -345,15 +297,6 @@
       "trophicLevel": 1.0
     },
     {
-      "web": "hwange-plankton-metaweb",
-      "webName": "Hwange Savanna Waterholes",
-      "biome": "wetland",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
-    },
-    {
       "web": "itaipu-reservoir",
       "webName": "Itaipu Reservoir",
       "biome": "freshwater",
@@ -373,15 +316,6 @@
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Detritus"
       }
-    },
-    {
-      "web": "kerguelen-plateau",
-      "webName": "Kerguelen Plateau",
-      "biome": "marine",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
     },
     {
       "web": "laramie-basin-saline-wetlands",
@@ -453,29 +387,11 @@
       "trophicLevel": 1
     },
     {
-      "web": "moreton-bay",
-      "webName": "Moreton Bay",
-      "biome": "marine",
-      "node": "discards",
-      "displayName": "Fishery discards",
-      "kind": "functional-group",
-      "trophicLevel": 1
-    },
-    {
       "web": "mulgrave-river",
       "webName": "Mulgrave River",
       "biome": "freshwater",
       "node": "detritus",
       "displayName": "Detritus",
-      "kind": "functional-group",
-      "trophicLevel": 1.0
-    },
-    {
-      "web": "nepenthes-albomarginata-web",
-      "webName": "Nepenthes albomarginata Pitcher Web",
-      "biome": "terrestrial-forest",
-      "node": "bacteria",
-      "displayName": "Bacteria",
       "kind": "functional-group",
       "trophicLevel": 1.0
     },
@@ -537,15 +453,6 @@
       "trophicLevel": 1.0
     },
     {
-      "web": "otago-harbour-intertidal",
-      "webName": "Otago Harbour Intertidal Mudflats",
-      "biome": "estuary",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 1.0
-    },
-    {
       "web": "pearl-river-estuary",
       "webName": "Pearl River Estuary",
       "biome": "estuary",
@@ -573,18 +480,6 @@
       "trophicLevel": 1.0
     },
     {
-      "web": "rasca-forest-soil",
-      "webName": "R\u00e2\u015fca Beech Forest Soil",
-      "biome": "terrestrial-forest",
-      "node": "bacteria",
-      "displayName": "Soil bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Soil_microbiology"
-      }
-    },
-    {
       "web": "rio-de-la-plata",
       "webName": "R\u00edo de la Plata",
       "biome": "estuary",
@@ -597,18 +492,6 @@
       }
     },
     {
-      "web": "rio-de-la-plata",
-      "webName": "R\u00edo de la Plata",
-      "biome": "estuary",
-      "node": "fishery-discards",
-      "displayName": "Fishery discards",
-      "kind": "functional-group",
-      "trophicLevel": 1.0,
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Discards"
-      }
-    },
-    {
       "web": "rocas-atoll-reef",
       "webName": "Rocas Atoll Reef",
       "biome": "marine",
@@ -616,15 +499,6 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
-    },
-    {
-      "web": "ross-sea-shelf-web",
-      "webName": "Ross Sea continental shelf",
-      "biome": "marine",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
     },
     {
       "web": "san-jorge-gulf",
@@ -651,15 +525,6 @@
       "web": "seine-southern-channel",
       "webName": "Seine Estuary (Southern Channel)",
       "biome": "estuary",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
-    },
-    {
-      "web": "seine-southern-channel",
-      "webName": "Seine Estuary (Southern Channel)",
-      "biome": "estuary",
       "node": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
@@ -673,15 +538,6 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
-    },
-    {
-      "web": "shortgrass-prairie",
-      "webName": "Shortgrass Prairie",
-      "biome": "grassland",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
     },
     {
       "web": "shortgrass-prairie",
@@ -727,15 +583,6 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
-    },
-    {
-      "web": "taputeranga-reef",
-      "webName": "Taputeranga Marine Reserve (pre-reserve 2008)",
-      "biome": "marine",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.22
     },
     {
       "web": "taputeranga-reef",
@@ -829,15 +676,6 @@
       "displayName": "Detritus",
       "kind": "functional-group",
       "trophicLevel": 1.0
-    },
-    {
-      "web": "white-river-peatland-soils",
-      "webName": "White River Sphagnum Fen Soil",
-      "biome": "wetland",
-      "node": "bacteria",
-      "displayName": "Bacteria",
-      "kind": "functional-group",
-      "trophicLevel": 2.0
     },
     {
       "web": "ythan-estuary",
