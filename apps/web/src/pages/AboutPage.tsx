@@ -686,6 +686,11 @@ const webSources = [
     note: 'Zhao et al. 2022, Aquaculture Environment Interactions 14:147–161 (open CC BY 4.0 publisher PDF and supplement); Ecopath model of bivalve aquaculture carrying capacity (24 groups kept 1:1, printed Table 1 trophic levels and biomass, 90 weighted edges after omitting 7 cannibalism self-loops and 10 "<1%" trace cells and renormalising integer shares to 1.000 per diet; literature-assembled diets and mixed biomass sources disclosed).',
   },
   {
+    name: 'Great Slave Lake',
+    href: 'https://publications.gc.ca/collections/collection_2015/mpo-dfo/Fs97-6-3138-eng.pdf',
+    note: 'Janjua & Tallman 2015, Canadian Technical Report of Fisheries and Aquatic Sciences 3138 (open Government of Canada PDF, Crown copyright; no DOI). Mass-balanced whole-lake Ecopath model (snapshot ~1985–1995, preliminary results; 19 groups kept 1:1 as 9 species and 10 functional-group nodes, Table 2 TL and biomass verbatim). Table 3 gives 77 weighted diet-share edges (0% qualitative) after omitting 3 self-loops (pike 0.01, walleye 0.05, zooplankton 0.10) and external Import without renormalization (grayling 0.37, chub 0.20, pike 0.02, lake trout 0.01); diets compiled from lake literature and slightly adjusted to balance.',
+  },
+  {
     name: 'River Rheidol Main Stream',
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
