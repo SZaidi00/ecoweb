@@ -1,0 +1,571 @@
+{
+  "meta": {
+    "id": "moreton-bay",
+    "name": "Moreton Bay",
+    "location": "Moreton Bay, south-east Queensland, Australia (study area 27°01′S–27°50′S, 153°19′E–153°25′E; 1990 baseline model)",
+    "biome": "marine",
+    "lat": -27.425,
+    "lng": 153.367,
+    "provenance": "empirical",
+    "tagline": "Seagrass loss collapses the dugong food base in a bay of dolphins, sharks and trawl discards",
+    "citations": [
+      "Fondo, E.N., Chaloupka, M., Heymans, J.J. & Skilleter, G.A. (2015). Banning Fisheries Discards Abruptly Has a Negative Impact on the Population Dynamics of Charismatic Marine Megafauna. PLOS ONE 10(12): e0144543. https://doi.org/10.1371/journal.pone.0144543 (open access, CC BY 4.0). Functional groups Table B, diet data sources Table C, basic parameters/TLs/biomass Table D (MB1 with discards) and diet matrix Table E in S2 File (pone.0144543.s002, https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0144543.s002); discard composition Table A.",
+      "Fondo, E.N., Chaloupka, M., Heymans, J.J. & Skilleter, G.A. (2015). Moreton Bay Ecosystem Ecopath model (MB1, with discards, model year 1990), EcoBase model #730 (https://ecobase.ecopath.org/; 18 groups, dissemination allowed; machine-readable group/diet record cross-checked 1:1 against S2 Table E and Table D)."
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0144543",
+    "licenseNote": "Source & license: Fondo, E.N., Chaloupka, M., Heymans, J.J. & Skilleter, G.A. (2015) 'Banning Fisheries Discards Abruptly Has a Negative Impact on the Population Dynamics of Charismatic Marine Megafauna', PLOS ONE 10(12): e0144543 (https://doi.org/10.1371/journal.pone.0144543), published 2015-12-11, open access under CC BY 4.0. Model = Moreton Bay baseline Ecopath model WITH discards (MB1), model_year 1990 (EcoBase model #730 'Moreton Bay Ecosystem', reference identical to this paper, num_group=18, dissemination_allow=true).\n\nMatrix provenance & cross-checks: weights are the 1:1 source group diet fractions (predator columns 1–13, prey rows 1–18) obtained from the EcoBase #730 model record (cross-checked via the GlobalPPREstimation repository's faithful EcoBase #730 JSON export, common_reference_data/ecobase/models/730_730_Moreton_Bay_Ecosystem_(1990).json, because the live ecobase.ecopath.org host timed out from this network at Stage 3 on 2026-12-26) and independently transcribed from the publisher's open S2 supplement (pone.0144543.s002 PDF, https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0144543.s002) Table E by exact PDF word x-coordinates and verified visually on a page render. All 56 non-zero diet cells are IDENTICAL between the EcoBase record and the current publisher S2 PDF Table E (0 cell differences; 0 differences in Import row). Stage-2 verification had flagged 2 print-level discrepancies in S2 Table E (Pelagic fish missing Sand crabs 0.10 / carrying Detritus 0.05, and Omnivores sum 0.982); Stage 3's exact-coordinate and visual check shows those discrepancies do NOT appear in the current publisher PDF — Sand crabs 0.1 sits in Pelagic fish column 4, Detritus 0.05 sits in Demersal fish column 5, and Omnivores column 6 contains Pelagic fish 0.002 and Demersal fish 0.016 — so all 13 consumer columns satisfy sum(diet)+Import = 1.000 exactly (Turtles Import 0.20 with in-web 0.80; Prawns Import 0.15 with in-web 0.85; all other 11 consumers in-web sum 1.00). Group parameters (biomass B, P/B, Q/B, EE) in the EcoBase record match S2 Table D within printed rounding (only Dugong B is printed 0.0075 in Table D vs 0.00752 unrounded in the deposit; Table D printed values are used for metrics.biomass). Published Table D trophic levels are kept verbatim on all 18 nodes; Ecopath TL recursion on this matrix with Import treated at TL 1 reproduces all 18 Table D TLs within max 0.0049 (2-dp print rounding), confirming matrix orientation and consumer mapping.\n\nCuration & salmon rule: all 18 source functional groups are kept 1:1 (zero merges, zero splits, 18 nodes). kind=species on Dugong (#7, Table B component 'Dugong dugon'), Sand crab (#9, Table B component 'Portunus armatus'), Indo-Pacific bottlenose dolphin (#2, sole Table B component 'Indo-Pacific bottlenose dolphins', no Latin binomial printed) and Green sea turtle (#8, Table B component 'Green turtles'); the other 14 nodes are kind=functional-group with explicit Table B pooling statements. No species-level composition beyond Table B is asserted.\n\nEdges & omissions: 56 source non-zero diet cells minus 5 diagonal cannibalism self-loops omitted per house convention — Pelagic fish 0.04, Demersal fish 0.089, Omnivores 0.045, Macrobenthos 0.005, Zooplankton 0.10 — = 51 weighted diet-share edges (0% qualitative, all weights verbatim, none renormalized). External Import diet fractions are omitted as non-web external inputs (Turtles 0.20, Prawns 0.15); per-node emitted in-web sums and omitted shares are stated in each consumer's description. Discards and Detritus have no consumer columns (non-consumers) but are prey of 7 and 5 consumers respectively; no node is isolated.\n\nTrophic-level inversions: 2 source-inherent inversions in drawn edges (source omnivory: Omnivores consume small fish fractions of higher-TL pelagic/demersal fish): Pelagic fish (3.5) -> Omnivores (2.75); Demersal fish (3.44) -> Omnivores (2.75).\n\nScope & story framing: JSON represents the steady-state MB1 (1990 baseline, WITH discards) diet network only — NOT the MB2 without-discards model (S2 Tables F/G) and NOT an Ecosim time series. The paper's headline finding is from dynamic Ecosim scenarios run on this model family: an abrupt ban on fishery discards (Scenario 2) reduced scavenging seabird and dolphin biomass (paper abstract reports declines of 3–37% and 2–11% depending on group/vulnerability settings vs gradual reduction over 20 years) and drove the finfish/small-prawn Fishing-in-Balance / FCI index down. Discards are an explicit node here (19.2% of seabird diet, 15% of dolphin diet in MB1), so removing the Discards node in the structural cascade simulator tests dependency on fishery waste. Study pin (-27.425, 153.367) is the centre of the paper's stated study-area coordinates (27°01′S–27°50′S, 153°19′E–153°25′E); per verified spec the paper coordinates govern because the EcoBase XML area field is a placeholder ('1') and its XML bounding box (152.92, -27.5 to 153.24, -27.01) differs from the paper box. Layout hints: x seeds initial within-band order before the app's 24 deterministic barycenter sweeps; y = band hints (5/27/50/73/95 for the five TL bands).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-26"
+  },
+  "nodes": [
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Pooled by the source as one functional group (#1, \"Sea birds\" in Table B, \"Seabirds\" in Table D/E) combining silver gulls, cormorants and crested terns, with shorebirds included per the Table B footnote (Skilleter pers. comm., grouped with seabirds because the underlying data sources grouped them that way). Documented in-web diet shares: Pelagic fish (50.8%), Omnivores (30.0%), Fishery discards (19.2%) (emitted in-web weights sum to 1.000). Trophic level = 3.79 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.0051 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.0051
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 73
+      },
+      "alsoKnownAs": [
+        "Sea birds"
+      ]
+    },
+    {
+      "id": "bottlenose-dolphin",
+      "displayName": "Indo-Pacific bottlenose dolphin",
+      "kind": "species",
+      "trophicLevel": 3.96,
+      "functionalRole": "top-consumer",
+      "description": "Matches the source's single Dolphin group (#2, \"Dolphins\" in Table B/D/E): Table B lists its sole component as Indo-Pacific bottlenose dolphins (no Latin binomial is printed in Table B). No aggregation across dolphin species is made beyond the source's own group. Documented in-web diet shares: Pelagic fish (63.0%), Omnivores (22.0%), Fishery discards (15.0%) (emitted in-web weights sum to 1.000). Trophic level = 3.96 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.0918 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.0918
+      },
+      "layout": {
+        "x": 64.7,
+        "y": 73
+      },
+      "alsoKnownAs": [
+        "Indo-Pacific bottlenose dolphins"
+      ]
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.26,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling the sharks of Moreton Bay, modelled by the source as Carcharhinus spp. (#3; Table B prints \"Carcharhinus spp\") because genus-level diet data were combined in the study. Documented in-web diet shares: Pelagic fish (56.2%), Demersal fish (24.6%), Prawns (9.2%), Sand crab (8.0%), Fishery discards (2.0%) (emitted in-web weights sum to 1.000). Trophic level = 4.26 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.0366 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.0366
+      },
+      "layout": {
+        "x": 50,
+        "y": 95
+      }
+    },
+    {
+      "id": "pelagic-fish",
+      "displayName": "Pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling trevally, tuna, mackerel and whiting (Table B components), because the source combined these pelagic fish into one diet and biomass compartment (#4). Documented in-web diet shares: Zooplankton (60.0%), Demersal fish (12.1%), Jellyfish (11.2%), Sand crab (10.0%), Macroalgae (1.5%), Fishery discards (0.7%), Macrobenthos (0.5%) (emitted in-web weights sum to 0.960 after omitted within-group cannibalism self-loop 0.04). Trophic level = 3.5 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.43 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.43
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 73
+      }
+    },
+    {
+      "id": "demersal-fish",
+      "displayName": "Demersal fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling rays, cod, bream, snapper, tailor and flathead (Table B components), because the source modelled these bottom-associated fishes as one compartment (#5). Documented in-web diet shares: Prawns (38.1%), Macrobenthos (24.9%), Sand crab (23.0%), Detritus (5.0%), Fishery discards (0.1%) (emitted in-web weights sum to 0.911 after omitted within-group cannibalism self-loop 0.089). Trophic level = 3.44 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.39 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.39
+      },
+      "layout": {
+        "x": 35.3,
+        "y": 73
+      }
+    },
+    {
+      "id": "omnivores",
+      "displayName": "Omnivores",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling mullet and Siganus spp. (rabbitfishes) (Table B: \"Mullet and Siganus spp\"), named for their mixed plant/animal diet and combined by the source into compartment #6. Documented in-web diet shares: Macrobenthos (33.8%), Macroalgae (21.6%), Detritus (11.6%), Zooplankton (10.5%), Seagrass (10.0%), Phytoplankton (4.0%), Prawns (2.2%), Demersal fish (1.6%), Pelagic fish (0.2%) (emitted in-web weights sum to 0.955 after omitted within-group cannibalism self-loop 0.045). Trophic level = 2.75 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.2 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "dugong",
+      "displayName": "Dugong",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-species group (#7 \"Dugongs\" in Table B/D, whose sole Table B component is Dugong dugon); kept 1:1 with the source compartment with no pooling across species. Documented in-web diet shares: Seagrass (80.0%), Macroalgae (20.0%) (emitted in-web weights sum to 1.000). Trophic level = 2 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.0075 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.0075
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 27
+      },
+      "alsoKnownAs": [
+        "Dugong dugon"
+      ]
+    },
+    {
+      "id": "green-sea-turtle",
+      "displayName": "Green sea turtle",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-species group (#8 \"Turtles\" in Table B/D/E): Table B identifies the component as green turtles (common name; no Latin binomial printed). Kept 1:1 with the source compartment. Documented in-web diet shares: Seagrass (42.7%), Macroalgae (37.3%) (emitted in-web weights sum to 0.800 after omitted external Import share 0.2). Trophic level = 2 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.007 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.007
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 27
+      },
+      "alsoKnownAs": [
+        "Green turtles"
+      ]
+    },
+    {
+      "id": "sand-crab",
+      "displayName": "Sand crab",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-species group (#9 \"Sand crabs\" in Table B/D/E): Table B gives its component as Portunus armatus (sole species listed); the body text also refers broadly to portunid sand crabs as demersal scavengers. Documented in-web diet shares: Macrobenthos (36.0%), Detritus (28.2%), Zooplankton (20.0%), Prawns (14.0%), Fishery discards (1.8%) (emitted in-web weights sum to 1.000). Trophic level = 2.9 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.6 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.6
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 50
+      },
+      "alsoKnownAs": [
+        "Portunus armatus",
+        "Sand crabs"
+      ]
+    },
+    {
+      "id": "prawns",
+      "displayName": "Prawns",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling penaeid prawns (Table B: \"Penaeid prawns\") of Moreton Bay's trawl fishery, combined by the source into compartment #10 without species-level resolution. Documented in-web diet shares: Detritus (74.5%), Zooplankton (10.5%) (emitted in-web weights sum to 0.850 after omitted external Import share 0.15). Trophic level = 2.12 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.7 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.7
+      },
+      "layout": {
+        "x": 72.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling jellyfishes (Table B: \"Scyphozoa, Catostylus mosaicus\") — scyphozoan medusae represented by C. mosaicus — because the source treated them as one bloom-forming compartment (#11). Documented in-web diet shares: Zooplankton (100.0%) (emitted in-web weights sum to 1.000). Trophic level = 3.11 (published S2 Table D). Reported standing biomass (metrics.biomass) = 1.075 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 1.075
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 50
+      }
+    },
+    {
+      "id": "macrobenthos",
+      "displayName": "Macrobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling other crabs, mantis shrimps, annelids, gastropods and echinoderms (Table B components; i.e. benthic invertebrates other than the separate sand crab and prawn compartments), combined by the source as compartment #12. Documented in-web diet shares: Zooplankton (40.0%), Detritus (29.0%), Seagrass (10.0%), Macroalgae (10.0%), Phytoplankton (9.5%), Fishery discards (1.0%) (emitted in-web weights sum to 0.995 after omitted within-group cannibalism self-loop 0.005). Trophic level = 2.45 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.8 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 0.8
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group matching the source's single Zooplankton compartment (#13; Table B component \"Zooplankton\"), which aggregates zooplankton taxa collectively in the model. Documented in-web diet shares: Phytoplankton (90.0%) (emitted in-web weights sum to 0.900 after omitted within-group cannibalism self-loop 0.1). Trophic level = 2.11 (published S2 Table D). Reported standing biomass (metrics.biomass) = 6.42 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 6.42
+      },
+      "layout": {
+        "x": 28.0,
+        "y": 27
+      }
+    },
+    {
+      "id": "seagrass",
+      "displayName": "Seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Functional group matching the source's single Seagrass producer compartment (#14; Table B \"Seagrasses\", component \"Seagrasses\"), pooling the bay's seagrass species collectively. This compartment is not a consumer in the model (no diet column). Trophic level = 1 (published S2 Table D). Reported standing biomass (metrics.biomass) = 16 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 16
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 5
+      },
+      "alsoKnownAs": [
+        "Seagrasses"
+      ]
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Functional group matching the source's single Macroalgae producer compartment (#15), pooling benthic macroalgae collectively because the model did not resolve them to species. This compartment is not a consumer in the model (no diet column). Trophic level = 1 (published S2 Table D). Reported standing biomass (metrics.biomass) = 25.91 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 25.91
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "producer",
+      "description": "Functional group matching the source's single Phytoplankton producer compartment (#16), pooling phytoplankton taxa collectively as a basal production source. This compartment is not a consumer in the model (no diet column). Trophic level = 1 (published S2 Table D). Reported standing biomass (metrics.biomass) = 11.3 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 11.3
+      },
+      "layout": {
+        "x": 72.0,
+        "y": 5
+      }
+    },
+    {
+      "id": "discards",
+      "displayName": "Fishery discards",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "detritus",
+      "description": "Non-living detrital-role functional group (#17 \"Discards\" in Table B/D/E) pooling trawl bycatch returned to the sea; Table A gives their composition by weight as 52% crustaceans, 18% echinoderms, 15% elasmobranchs, 8% teleost fish, 3% cephalopods and 4% others. Modelled at published trophic level 1. This compartment is not a consumer in the model (no diet column). Trophic level = 1 (published S2 Table D). Reported standing biomass (metrics.biomass) = 2 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 2
+      },
+      "layout": {
+        "x": 28.0,
+        "y": 5
+      },
+      "alsoKnownAs": [
+        "Discards"
+      ]
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1,
+      "functionalRole": "detritus",
+      "description": "Non-living functional group (#18 \"Detritus\" in Table B/D/E) representing dead organic matter and excreta in the source model, kept as its own basal pool distinct from fishery discards. Modelled at trophic level 1. This compartment is not a consumer in the model (no diet column). Trophic level = 1 (published S2 Table D). Reported standing biomass (metrics.biomass) = 3.836 t/km² (S2 Table D).",
+      "metrics": {
+        "biomass": 3.836
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.508
+    },
+    {
+      "prey": "omnivores",
+      "predator": "seabirds",
+      "weight": 0.3
+    },
+    {
+      "prey": "discards",
+      "predator": "seabirds",
+      "weight": 0.192
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.63
+    },
+    {
+      "prey": "omnivores",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.22
+    },
+    {
+      "prey": "discards",
+      "predator": "bottlenose-dolphin",
+      "weight": 0.15
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "sharks",
+      "weight": 0.562
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "sharks",
+      "weight": 0.246
+    },
+    {
+      "prey": "sand-crab",
+      "predator": "sharks",
+      "weight": 0.08
+    },
+    {
+      "prey": "prawns",
+      "predator": "sharks",
+      "weight": 0.092
+    },
+    {
+      "prey": "discards",
+      "predator": "sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "pelagic-fish",
+      "weight": 0.121
+    },
+    {
+      "prey": "sand-crab",
+      "predator": "pelagic-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "pelagic-fish",
+      "weight": 0.112
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "pelagic-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pelagic-fish",
+      "weight": 0.6
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "pelagic-fish",
+      "weight": 0.015
+    },
+    {
+      "prey": "discards",
+      "predator": "pelagic-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "sand-crab",
+      "predator": "demersal-fish",
+      "weight": 0.23
+    },
+    {
+      "prey": "prawns",
+      "predator": "demersal-fish",
+      "weight": 0.381
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "demersal-fish",
+      "weight": 0.249
+    },
+    {
+      "prey": "discards",
+      "predator": "demersal-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "demersal-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-fish",
+      "predator": "omnivores",
+      "weight": 0.002
+    },
+    {
+      "prey": "demersal-fish",
+      "predator": "omnivores",
+      "weight": 0.016
+    },
+    {
+      "prey": "prawns",
+      "predator": "omnivores",
+      "weight": 0.022
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "omnivores",
+      "weight": 0.338
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivores",
+      "weight": 0.105
+    },
+    {
+      "prey": "seagrass",
+      "predator": "omnivores",
+      "weight": 0.1
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "omnivores",
+      "weight": 0.216
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivores",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivores",
+      "weight": 0.116
+    },
+    {
+      "prey": "seagrass",
+      "predator": "dugong",
+      "weight": 0.8
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "dugong",
+      "weight": 0.2
+    },
+    {
+      "prey": "seagrass",
+      "predator": "green-sea-turtle",
+      "weight": 0.427
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "green-sea-turtle",
+      "weight": 0.373
+    },
+    {
+      "prey": "prawns",
+      "predator": "sand-crab",
+      "weight": 0.14
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sand-crab",
+      "weight": 0.36
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sand-crab",
+      "weight": 0.2
+    },
+    {
+      "prey": "discards",
+      "predator": "sand-crab",
+      "weight": 0.018
+    },
+    {
+      "prey": "detritus",
+      "predator": "sand-crab",
+      "weight": 0.282
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "prawns",
+      "weight": 0.105
+    },
+    {
+      "prey": "detritus",
+      "predator": "prawns",
+      "weight": 0.745
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jellyfish",
+      "weight": 1.0
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "macrobenthos",
+      "weight": 0.4
+    },
+    {
+      "prey": "seagrass",
+      "predator": "macrobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "macrobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrobenthos",
+      "weight": 0.095
+    },
+    {
+      "prey": "discards",
+      "predator": "macrobenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrobenthos",
+      "weight": 0.29
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.9
+    }
+  ]
+}

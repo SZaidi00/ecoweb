@@ -555,6 +555,16 @@ const webSources = [
     href: 'https://mangal.io/api/v2/network/1089',
     note: 'Closs & Lake 1994, Ecological Monographs 64(1):1–21, DOI 10.2307/2937053; Mangal network 1089 (dataset closs_1994, Site A, 1985-05-01) downloaded via Mangal API. All 21 source compartments kept 1:1 with 50 qualitative links (Mangal rows are binary presence/absence observations; node_from is consumer, node_to is resource).',
   },
+  {
+    name: 'Moreton Bay (1990 baseline)',
+    href: 'https://doi.org/10.1371/journal.pone.0144543',
+    note: 'Fondo, Chaloupka, Heymans & Skilleter 2015, PLOS ONE 10(12):e0144543 (open access, CC BY 4.0); S2 supplement Tables B, D and E and EcoBase #730 (1990 MB1 model with discards, cross-checked 1:1 via EcoBase record mirror). 18 functional groups kept 1:1 with 51 weighted diet-share edges (5 cannibalism self-loops and external Import shares of 0.20 for turtles and 0.15 for prawns omitted without renormalisation); published Table D trophic levels and biomasses.',
+  },
+  {
+    name: 'Mulgrave River (Wet Tropics)',
+    href: 'https://mangal.io/api/v2/network/1488',
+    note: 'Rayner, Pusey, Pearson & Godfrey 2010, Marine and Freshwater Research 61(8):909–917, DOI 10.1071/MF09202; Mangal network 1488 downloaded via Mangal API. 66 source records (32 fish consumers and 34 prey items from gut-content and isotope study) pooled along fish family/order guilds and prey taxonomy into 24 functional-group/species nodes with 82 qualitative links (100% qualitative presence/absence; generic Fish prey pool kept separate from named fish species).',
+  },
 ]
 
 function ArrowUpRightIcon() {
