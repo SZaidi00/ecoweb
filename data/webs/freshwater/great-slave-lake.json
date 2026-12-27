@@ -1,0 +1,723 @@
+{
+  "meta": {
+    "id": "great-slave-lake",
+    "name": "Great Slave Lake",
+    "location": "Great Slave Lake, Northwest Territories, Canada",
+    "biome": "freshwater",
+    "lat": 61.6,
+    "lng": -114.0,
+    "provenance": "empirical",
+    "tagline": "19-group Ecopath model of North America's deepest lake: pike and burbot outrank lake trout as keystones",
+    "citations": [
+      "Janjua, M.Y. & Tallman, R.F. (2015). A mass-balanced Ecopath model of Great Slave Lake to support an ecosystem approach to fisheries management: Preliminary Results. Canadian Technical Report of Fisheries and Aquatic Sciences 3138: vi + 32 p. Fisheries and Oceans Canada, Winnipeg, MB. Cat. No. Fs97-6/3138E-PDF, ISBN 978-0-660-03206-4, ISSN 1488-5379. https://publications.gc.ca/collections/collection_2015/mpo-dfo/Fs97-6-3138-eng.pdf"
+    ],
+    "sourceUrl": "https://publications.gc.ca/collections/collection_2015/mpo-dfo/Fs97-6-3138-eng.pdf",
+    "licenseNote": "Source & rights: Canadian Crown copyright © Her Majesty the Queen in Right of Canada 2015; open PDF on publications.gc.ca (catalogue 9.802679). Report states no DOI (ISBN 978-0-660-03206-4); verified PDF is 1,161,111 bytes with sha256 c48139703c5f22d29e7bde4867bdd9362e033ed033d24ce6512c972e2025bd01. Factual table values transcribed with full attribution; reuse requires citing Janjua & Tallman (2015). No DOIs cited, so none to resolve; primary PDF URL opened and checksum verified.\nMatrix location & extraction: Table 3 (printed p. 25 / PDF p. 33) balanced diet matrix (prey rows 1–19, predator columns 1–17, Import row 20, Sum row 21); all weights come directly from Table 3 diet proportions (dimensionless 0–1 fractions). Every weighted edge claim traces to Table 3 column for its predator group (per-node descriptions list the exact column and prey shares). All 357 body cells (21 rows × 17 cols) were extracted and cross-checked between pdftotext -bbox cell coordinates and pdftotext -layout output (0 discrepancies), and Table 2 TL and biomass B cross-checked from printed p. 24 (PDF p. 32).\nGranularity & edge accounting: 19 model functional groups kept strictly 1:1 into 19 nodes (9 single-species groups as species — Table 1 defines Mysids as Mysis relicta alone — and 10 mixed/taxon/guild pools as functional-group with aggregation statements). No groups merged or split, so 0 cross-group links were absorbed by pooling and no prey share is double counted. Source block has 80 strictly positive cells (81 non-dash including one rounded 0.00 at Amphipods row 16 × Inconnu col 3, omitted as a non-edge). From the 80 positive cells, 3 diagonal self-loops are omitted per repo convention: Pike×Pike 0.01, Walleye×Walleye 0.05, and Zooplankton×Zooplankton 0.10 (mixed-pool omnivory/cannibalism). Result: 77 weighted edges (100% weighted, 0 qualitative edges, so no dashed links). All weights are verbatim printed shares; none renormalized or invented.\nImport row handling (Stage-3 decision required by verified spec): external Import (row 20) is omitted without renormalization, matching house Ecopath convention (e.g. sitios-novos-reservoir), rather than modelled as an extra node outside the source's 19 groups. Import is non-zero in four predator columns: Lake trout 0.01, Pike 0.02, Arctic grayling 0.37, Chub 0.20 (0.00 elsewhere). Consequently emitted diet sums are not renormalized to 1: they range from 0.63 to 1.01 across 17 consumers. Specifically: Arctic grayling 0.63 (37% external Import omitted), Chub 0.80 (20% Import omitted), Zooplankton 0.90 (10% self-loop omitted), Walleye 0.97 (5% self-loop omitted), Pike 0.97 (2% Import + 1% self-loop omitted from printed column sum 1.00), Lake trout 0.99 (1% Import omitted from printed column sum 1.00), Ciscoes 0.99 and Lake whitefish 0.99 (2-decimal rounding; printed Sum row 1.00), Sculpins 1.01 (2-decimal rounding, below 1.03 limit; printed Sum row 1.00), and the remaining 8 consumers exactly 1.00. Individual printed column sums over rows 1–20 including Import are 0.99 (cols 6 Ciscoes and 8 Lake whitefish), 1.00 (13 cols), 1.01 (col 7 Sculpins) and 1.02 (col 4 Walleye) — Stage 2 bbox-verified rounding, not misalignment.\nTrophic levels & metrics: trophicLevel and metrics.biomass use balanced Table 2 values verbatim (TL 1.0–4.1; B in t/km² wet weight). Table 2 states bold values were calculated by the Ecopath model, and Table 1 marks Sculpins, Chub and Other fish biomasses as estimated by Ecopath (Mysids and Zooplankton biomasses derived from EE = 0.90 minimum-biomass assumptions per §4.4). Official balanced TLs are kept instead of naive recursion values: a linear recursion with Import pinned to TL 1 gives TLs lower on high-import groups (e.g. Arctic grayling 2.63 vs 3.0, Chub 2.70 vs 2.9) because EwE routes import/detritus flows internally. No TL inversions exist among the 77 emitted edges.\nProvenance & caveats: empirical badge per verified spec — one published agency Ecopath model (EwE 6.2, snapshot approximately 1985–1995 built from data mostly from the 1980s–1990s, §4), though Table 3 diets were compiled by the authors from multiple published lake diet studies (Table 1: Rawson 1951, Vander Zanden & Rasmussen 1996, Little et al. 1998, Stewart et al. 2007a/b, Moore 1977, Kitchell et al. 2000, etc.) and adjusted slightly to mass-balance (§4.3), and the report is explicitly labelled 'Preliminary Results' (no later peer-reviewed version of this matrix was found by Stage 2). Source label discrepancies disclosed on affected nodes: Gammarus limnaeus (Table 1) vs G. lacustris (§4.1) in Amphipods; Myoxocephalus thompsonii (Table 1) vs M. quadricornis (§4.1) for sculpins; least cisco C. sardinella listed under both Ciscoes and Other fish in Table 1. Map pin (61.6, -114.0) is the representative central-lake coordinate from verified research. Provenance of schema fields: curator label is AI-assisted curation (no human review claimed).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "lake-trout",
+      "displayName": "Lake trout",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Lake trout (Salvelinus namaycush), model group 1, a single-species group kept 1:1. The report notes established lake trout morphotypes in the lake but did not split them for lack of morph-specific diet and abundance data (§4.1). Apex piscivore in this model; its mixed-trophic-impact keystoneness was low compared with pike and burbot (§5.3). Biomass metric: 0.038 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 4.1 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 1 emitted diet weights (9 weighted links, sum 0.99): Ciscoes 0.50, Sculpins 0.10, Lake whitefish 0.09, Arctic grayling 0.01, Round whitefish 0.01, Other fish 0.20, Mysis relicta 0.03, Amphipods 0.04, Other benthos 0.01. Omitted per repo convention without renormalization: external Import share 0.01.",
+      "metrics": {
+        "biomass": 0.038
+      },
+      "layout": {
+        "x": 50,
+        "y": 94
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lake_trout"
+      }
+    },
+    {
+      "id": "northern-pike",
+      "displayName": "Northern pike",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Northern pike (Esox lucius), model group 2 (Table 2/3 label \"Pike\"), a single-species group kept 1:1. Top piscivore; the report identifies pike and burbot as the main keystone species by Libralato keystoneness (§5.3). Biomass metric: 0.089 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 4.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 2 emitted diet weights (11 weighted links, sum 0.97): Walleye 0.01, Burbot 0.01, Ciscoes 0.05, Lake whitefish 0.12, Arctic grayling 0.01, Round whitefish 0.01, Suckers 0.10, Chub 0.01, Other fish 0.55, Amphipods 0.05, Other benthos 0.05. Omitted per repo convention without renormalization: cannibalism/self-loop share 0.01, external Import share 0.02.",
+      "metrics": {
+        "biomass": 0.089
+      },
+      "layout": {
+        "x": 28,
+        "y": 88
+      },
+      "alsoKnownAs": [
+        "Pike"
+      ],
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Northern_pike"
+      }
+    },
+    {
+      "id": "inconnu",
+      "displayName": "Inconnu",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Inconnu (Stenodus leucichthys per Table 1), model group 3, a single-species group kept 1:1. Piscivorous apex fish and one of the five commercially important species (§1.1). Its Amphipods cell prints as rounded 0.00 (Table 3 row 16, col 3) and is omitted as a non-edge, not treated as a feeding link. Biomass metric: 0.01 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 4.1 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 3 emitted diet weights (6 weighted links, sum 1.00): Ciscoes 0.30, Sculpins 0.05, Lake whitefish 0.23, Suckers 0.10, Other fish 0.30, Other benthos 0.02.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 85,
+        "y": 94
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Inconnu"
+      }
+    },
+    {
+      "id": "walleye",
+      "displayName": "Walleye",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Walleye (Sander vitreus), model group 4, a single-species group kept 1:1. Apex piscivore concentrated in the West Basin with high modelled ecological efficiency (EE 0.900, Table 2). Biomass metric: 0.007 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 4.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 4 emitted diet weights (8 weighted links, sum 0.97): Northern pike 0.05, Burbot 0.03, Ciscoes 0.05, Lake whitefish 0.05, Suckers 0.10, Other fish 0.49, Amphipods 0.10, Other benthos 0.10. Omitted per repo convention without renormalization: cannibalism/self-loop share 0.05.",
+      "metrics": {
+        "biomass": 0.007
+      },
+      "layout": {
+        "x": 72,
+        "y": 88
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Walleye"
+      }
+    },
+    {
+      "id": "burbot",
+      "displayName": "Burbot",
+      "kind": "species",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Burbot (Lota lota), model group 5, a single-species group kept 1:1. Generalist piscivore/zoobenthivore that the report identifies together with pike as a main keystone species of Great Slave Lake (§5.3). Biomass metric: 0.132 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.8 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 5 emitted diet weights (8 weighted links, sum 1.00): Ciscoes 0.10, Sculpins 0.23, Lake whitefish 0.11, Suckers 0.11, Other fish 0.10, Mysis relicta 0.23, Amphipods 0.06, Other benthos 0.06.",
+      "metrics": {
+        "biomass": 0.132
+      },
+      "layout": {
+        "x": 46,
+        "y": 79
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Burbot"
+      }
+    },
+    {
+      "id": "ciscoes",
+      "displayName": "Ciscoes",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ciscoes (Table 1 \"Mostly Coregonus artedi, least cisco C. sardinella\"). Functional group pooling cisco species/forms because the model measured them as one group without separating lake cisco morphotypes (§4.1). Planktivorous forage fish central to the diets of all five top predators. Biomass metric: 0.258 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.2 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 6 emitted diet weights (4 weighted links, sum 0.99): Mysis relicta 0.28, Zooplankton 0.60, Amphipods 0.01, Other benthos 0.10.",
+      "metrics": {
+        "biomass": 0.258
+      },
+      "layout": {
+        "x": 68,
+        "y": 70
+      }
+    },
+    {
+      "id": "sculpins",
+      "displayName": "Sculpins",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sculpins (Table 3 row label \"Sculpin\", Table 2 label \"Sculpins\"). Functional group pooling benthic sculpins listed in Table 1 as slimy sculpin Cottus cognatus, spoonhead sculpin Cottus ricei and deepwater sculpin Myoxocephalus thompsonii (§4.1 instead names Myoxocephalus quadricornis for sculpins, a source-internal naming discrepancy). Kept as the source's pooled group because diets were not resolved per sculpin species. Biomass metric: 0.223 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.1 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 7 emitted diet weights (4 weighted links, sum 1.01): Mysis relicta 0.17, Zooplankton 0.07, Amphipods 0.44, Other benthos 0.33.",
+      "metrics": {
+        "biomass": 0.223
+      },
+      "layout": {
+        "x": 42,
+        "y": 65
+      }
+    },
+    {
+      "id": "lake-whitefish",
+      "displayName": "Lake whitefish",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Lake whitefish (Coregonus clupeaformis), model group 8, a single-species group kept 1:1. The dominant commercial species of the lake (§1.1) and a benthic invertebrate feeder (0.37 amphipods plus 0.61 other benthos = 0.98 of its printed Table 3 diet). Biomass metric: 0.661 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 8 emitted diet weights (3 weighted links, sum 0.99): Mysis relicta 0.01, Amphipods 0.37, Other benthos 0.61.",
+      "metrics": {
+        "biomass": 0.661
+      },
+      "layout": {
+        "x": 58,
+        "y": 60
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Lake_whitefish"
+      }
+    },
+    {
+      "id": "arctic-grayling",
+      "displayName": "Arctic grayling",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Arctic grayling (Thymallus arcticus), model group 9, a single-species group kept 1:1. Benthivore of amphipods and other benthos in this model, with a large external diet Import share (0.37) omitted from in-web edges. Biomass metric: 0.006 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 9 emitted diet weights (2 weighted links, sum 0.63): Amphipods 0.42, Other benthos 0.21. Omitted per repo convention without renormalization: external Import share 0.37.",
+      "metrics": {
+        "biomass": 0.006
+      },
+      "layout": {
+        "x": 88,
+        "y": 60
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Arctic_grayling"
+      }
+    },
+    {
+      "id": "round-whitefish",
+      "displayName": "Round whitefish",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Round whitefish (Prosopium cylindraceum), model group 10, a single-species group kept 1:1. Almost exclusive benthos feeder in Table 3 (98% other benthos, 2% amphipods). Biomass metric: 0.008 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 10 emitted diet weights (2 weighted links, sum 1.00): Amphipods 0.02, Other benthos 0.98.",
+      "metrics": {
+        "biomass": 0.008
+      },
+      "layout": {
+        "x": 44,
+        "y": 60
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Round_whitefish"
+      }
+    },
+    {
+      "id": "suckers",
+      "displayName": "Suckers",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Suckers (Table 1 \"Mostly Catostomus catostomus\"). Functional group pooling sucker species dominated by longnose sucker, because the model did not resolve sucker species diets separately and \"mostly\" denotes a mixed taxon group. Bottom-feeding fish of amphipods and other benthos. Biomass metric: 0.25 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 11 emitted diet weights (5 weighted links, sum 1.00): Zooplankton 0.05, Amphipods 0.48, Other benthos 0.45, Phytoplankton 0.01, Detritus 0.01.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 28,
+        "y": 60
+      }
+    },
+    {
+      "id": "chub",
+      "displayName": "Chub",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Chub (Table 1 \"Mostly lake chub Couesius plumbeus\"). Functional group representing the lake chub-dominated cyprinid compartment because the source label is \"Mostly\" rather than a single confirmed species. Feeds mainly on other benthos (0.70) and primary production (0.10) in-web, with 0.20 external Import omitted. Biomass metric: 0.002 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 2.9 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 12 emitted diet weights (2 weighted links, sum 0.80): Other benthos 0.70, Phytoplankton 0.10. Omitted per repo convention without renormalization: external Import share 0.20.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 40,
+        "y": 51
+      }
+    },
+    {
+      "id": "other-fish",
+      "displayName": "Other fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other fish. Functional group pooling the report's residual forage-fish compartment — Table 1 lists ninespine stickleback (Pungitius pungitius), least cisco (C. sardinella), spottail shiner (Notropis hudsonius), emerald shiner (Notropis atherinoides, printed \"emrald\") and trout-perch (Percopsis omiscomaycus), and §4.1 also mentions other minnows — pooled because species-specific diets were unavailable. Table 1 also names C. sardinella under Ciscoes, a source grouping overlap disclosed here. Largest single prey item of pike (0.55) and walleye (0.49) in Table 3. Biomass metric: 0.182 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 3.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 13 emitted diet weights (5 weighted links, sum 1.00): Mysis relicta 0.07, Zooplankton 0.39, Amphipods 0.20, Other benthos 0.30, Phytoplankton 0.04.",
+      "metrics": {
+        "biomass": 0.182
+      },
+      "layout": {
+        "x": 74,
+        "y": 60
+      }
+    },
+    {
+      "id": "mysis-relicta",
+      "displayName": "Mysis relicta",
+      "kind": "species",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Mysids (opossum shrimp Mysis relicta), model group 14 (Table 2 label \"Mysids\"). Table 1 and §4.1 define this group by the single species Mysis relicta, so it is modelled at species kind and named Mysis relicta to avoid merging with multi-species marine mysid guilds; description label Mysids follows the report. Feeds on zooplankton (0.50), primary production (0.30) and detritus (0.20). Biomass metric: 0.619 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 2.6 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 14 emitted diet weights (3 weighted links, sum 1.00): Zooplankton 0.50, Phytoplankton 0.30, Detritus 0.20.",
+      "metrics": {
+        "biomass": 0.619
+      },
+      "layout": {
+        "x": 65,
+        "y": 43
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Mysis_relicta"
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Zooplankton. Functional group pooling crustacean zooplankton listed in Table 1 as Copepoda (Diaptomus sicilis, Diaptomus ashlandi), Cyclops (Bicuspidatus thomasi in the report's notation) and Cladocera (Daphnia longiremis), pooled because the model measured their diets collectively rather than per taxon. Grazes primarily on primary production (0.90 emitted); its 0.10 self-loop reflects modelled omnivory/cannibalism inside the mixed zooplankton pool and is omitted. Biomass metric: 1.465 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 2.1 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 15 emitted diet weights (1 weighted links, sum 0.90): Phytoplankton 0.90. Omitted per repo convention without renormalization: cannibalism/self-loop share 0.10.",
+      "metrics": {
+        "biomass": 1.465
+      },
+      "layout": {
+        "x": 75,
+        "y": 35
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Amphipods. Functional group pooling benthic amphipods listed in Table 1 as Pontoporeia affinis and Gammarus limnaeus (§4.1 names Gammarus lacustris and Pontoporeia affinis as making up almost 60% of total benthic fauna — Gammarus species name differs between Table 1 and §4.1, disclosed). Kept pooled because species diets were not separated. Detritus-based diet (0.90 detritus, 0.10 primary production) and a major prey of lake whitefish (0.37), sculpins (0.44), round whitefish, suckers, grayling and others. Biomass metric: 2.38 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 2.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 16 emitted diet weights (2 weighted links, sum 1.00): Phytoplankton 0.10, Detritus 0.90.",
+      "metrics": {
+        "biomass": 2.38
+      },
+      "layout": {
+        "x": 25,
+        "y": 30
+      }
+    },
+    {
+      "id": "other-benthos",
+      "displayName": "Other benthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Other benthos. Functional group pooling remaining benthic invertebrates listed in Table 1 as Chironomidae (mostly Spaniotoma), Gastropoda (Valvata sincera, Gyraulus parvus), Oligochaeta (Tubifex) and Sphaeriidae (Pisidium conventus, Pisidium subtruncatum), grouped together because non-amphipod benthos diets were modelled collectively. Detritus-based diet (0.80 detritus, 0.20 primary production) and the most widely used prey node (eaten by 13 predator groups). Biomass metric: 1.67 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 2.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 17 emitted diet weights (2 weighted links, sum 1.00): Phytoplankton 0.20, Detritus 0.80.",
+      "metrics": {
+        "biomass": 1.67
+      },
+      "layout": {
+        "x": 45,
+        "y": 30
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton (Table 2 group 18 label \"Primary Production\", Table 1 note \"Mostly phytoplankton\"). Functional group representing the model's single primary-production compartment, pooled because the study measured phytoplankton production as one box and §4.2 states that only phytoplankton was considered as a primary production source (macrophytes and periphyton contributions treated as negligible; chrysophytes, cryptophytes and diatoms dominate phytoplankton production per §1.1). Biomass metric: 8.2 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 1.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 18 emitted diet weights (0 weighted links, sum 0.00): .",
+      "metrics": {
+        "biomass": 8.2
+      },
+      "layout": {
+        "x": 68,
+        "y": 8
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Functional group representing the model's non-living organic matter pool (§4.5: dead matter, discards, dissolved and particulate organic matter, with detrital biomass estimated from primary production and euphotic depth via the Christensen & Pauly relationship); pooled as one non-living compartment because the model did not separate sediment and water-column detritus fractions. Consumed by amphipods, other benthos, mysids and suckers. Biomass metric: 1.1 t/km² (Table 2 balanced B; report snapshot approx. 1985–1995). Trophic level 1.0 is the balanced Table 2 TL verbatim. Verbatim Table 3 column 19 emitted diet weights (0 weighted links, sum 0.00): .",
+      "metrics": {
+        "biomass": 1.1
+      },
+      "layout": {
+        "x": 30,
+        "y": 8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "ciscoes",
+      "predator": "lake-trout",
+      "weight": 0.5
+    },
+    {
+      "prey": "sculpins",
+      "predator": "lake-trout",
+      "weight": 0.1
+    },
+    {
+      "prey": "lake-whitefish",
+      "predator": "lake-trout",
+      "weight": 0.09
+    },
+    {
+      "prey": "arctic-grayling",
+      "predator": "lake-trout",
+      "weight": 0.01
+    },
+    {
+      "prey": "round-whitefish",
+      "predator": "lake-trout",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-fish",
+      "predator": "lake-trout",
+      "weight": 0.2
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "lake-trout",
+      "weight": 0.03
+    },
+    {
+      "prey": "amphipods",
+      "predator": "lake-trout",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "lake-trout",
+      "weight": 0.01
+    },
+    {
+      "prey": "walleye",
+      "predator": "northern-pike",
+      "weight": 0.01
+    },
+    {
+      "prey": "burbot",
+      "predator": "northern-pike",
+      "weight": 0.01
+    },
+    {
+      "prey": "ciscoes",
+      "predator": "northern-pike",
+      "weight": 0.05
+    },
+    {
+      "prey": "lake-whitefish",
+      "predator": "northern-pike",
+      "weight": 0.12
+    },
+    {
+      "prey": "arctic-grayling",
+      "predator": "northern-pike",
+      "weight": 0.01
+    },
+    {
+      "prey": "round-whitefish",
+      "predator": "northern-pike",
+      "weight": 0.01
+    },
+    {
+      "prey": "suckers",
+      "predator": "northern-pike",
+      "weight": 0.1
+    },
+    {
+      "prey": "chub",
+      "predator": "northern-pike",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-fish",
+      "predator": "northern-pike",
+      "weight": 0.55
+    },
+    {
+      "prey": "amphipods",
+      "predator": "northern-pike",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "northern-pike",
+      "weight": 0.05
+    },
+    {
+      "prey": "ciscoes",
+      "predator": "inconnu",
+      "weight": 0.3
+    },
+    {
+      "prey": "sculpins",
+      "predator": "inconnu",
+      "weight": 0.05
+    },
+    {
+      "prey": "lake-whitefish",
+      "predator": "inconnu",
+      "weight": 0.23
+    },
+    {
+      "prey": "suckers",
+      "predator": "inconnu",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-fish",
+      "predator": "inconnu",
+      "weight": 0.3
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "inconnu",
+      "weight": 0.02
+    },
+    {
+      "prey": "northern-pike",
+      "predator": "walleye",
+      "weight": 0.05
+    },
+    {
+      "prey": "burbot",
+      "predator": "walleye",
+      "weight": 0.03
+    },
+    {
+      "prey": "ciscoes",
+      "predator": "walleye",
+      "weight": 0.05
+    },
+    {
+      "prey": "lake-whitefish",
+      "predator": "walleye",
+      "weight": 0.05
+    },
+    {
+      "prey": "suckers",
+      "predator": "walleye",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-fish",
+      "predator": "walleye",
+      "weight": 0.49
+    },
+    {
+      "prey": "amphipods",
+      "predator": "walleye",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "walleye",
+      "weight": 0.1
+    },
+    {
+      "prey": "ciscoes",
+      "predator": "burbot",
+      "weight": 0.1
+    },
+    {
+      "prey": "sculpins",
+      "predator": "burbot",
+      "weight": 0.23
+    },
+    {
+      "prey": "lake-whitefish",
+      "predator": "burbot",
+      "weight": 0.11
+    },
+    {
+      "prey": "suckers",
+      "predator": "burbot",
+      "weight": 0.11
+    },
+    {
+      "prey": "other-fish",
+      "predator": "burbot",
+      "weight": 0.1
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "burbot",
+      "weight": 0.23
+    },
+    {
+      "prey": "amphipods",
+      "predator": "burbot",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "burbot",
+      "weight": 0.06
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "ciscoes",
+      "weight": 0.28
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ciscoes",
+      "weight": 0.6
+    },
+    {
+      "prey": "amphipods",
+      "predator": "ciscoes",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "ciscoes",
+      "weight": 0.1
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "sculpins",
+      "weight": 0.17
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sculpins",
+      "weight": 0.07
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sculpins",
+      "weight": 0.44
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "sculpins",
+      "weight": 0.33
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "lake-whitefish",
+      "weight": 0.01
+    },
+    {
+      "prey": "amphipods",
+      "predator": "lake-whitefish",
+      "weight": 0.37
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "lake-whitefish",
+      "weight": 0.61
+    },
+    {
+      "prey": "amphipods",
+      "predator": "arctic-grayling",
+      "weight": 0.42
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "arctic-grayling",
+      "weight": 0.21
+    },
+    {
+      "prey": "amphipods",
+      "predator": "round-whitefish",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "round-whitefish",
+      "weight": 0.98
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "suckers",
+      "weight": 0.05
+    },
+    {
+      "prey": "amphipods",
+      "predator": "suckers",
+      "weight": 0.48
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "suckers",
+      "weight": 0.45
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "suckers",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "suckers",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "chub",
+      "weight": 0.7
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chub",
+      "weight": 0.1
+    },
+    {
+      "prey": "mysis-relicta",
+      "predator": "other-fish",
+      "weight": 0.07
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-fish",
+      "weight": 0.39
+    },
+    {
+      "prey": "amphipods",
+      "predator": "other-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "other-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mysis-relicta",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mysis-relicta",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "mysis-relicta",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "amphipods",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-benthos",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-benthos",
+      "weight": 0.8
+    }
+  ]
+}
