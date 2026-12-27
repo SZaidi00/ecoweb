@@ -1,0 +1,944 @@
+{
+  "meta": {
+    "id": "ceara-tide-pool-gjbp1",
+    "name": "Ceará Tide Pool GJBP1 (Guajirú)",
+    "location": "Rocky intertidal pool GJBP1, Guajirú (site B), Ceará coast, Brazil",
+    "biome": "marine",
+    "lat": -3.239132,
+    "lng": -39.228635,
+    "provenance": "composite",
+    "tagline": "Single rocky tide pool packs the food-web complexity of open-ocean ecosystems",
+    "citations": [
+      "Mendonça, V., Madeira, C., Dias, M., Vermandele, F., Archambault, P., Dissanayake, A., Canning-Clode, J., Flores, A.A.V., Silva, A. & Vinagre, C. (2018). What's in a tide pool? Just as much food web network complexity as in large open ecosystems. PLOS ONE 13(7): e0200066. https://doi.org/10.1371/journal.pone.0200066 (open access, CC BY 4.0)",
+      "Mendonça, V. et al. (2018). S1 Text: References used to establish feeding links between the taxa (open supplementary file https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0200066.s003; fetched and parsed HTTP 200, 67,448 bytes at Stage 3 — 374 cited diet-reference entries).",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; component GJBP1 via Netzschleuder gateway_foodwebs mirror https://networks.skewed.de/net/gateway_foodwebs/files/gateway_foodwebs.csv.zip).",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0200066",
+    "licenseNote": "Single-pool scope per verified Stage-3 rule: pool GJBP1 ONLY (Guajirú, paper site B; site A = Flecheiras FX pools — never union or average pools across rocks/sites). Pool code GJBP1 kept verbatim because paper text/S1 Table do not expand per-pool code suffixes beyond site B (Guajirú). Coordinates: exact GATEWAy pool fields for GJBP1, lat -3.239132, lng -39.228635 (GATEWAy location field = \"Brasil (CE)\", verified programmatically on all 40 nodes). Paper text prints Ceará latitudes with \"N\" (e.g. 3°13′04″N) — verified Stage-2 typo for South; GATEWAy negative latitudes are correct. Data provenance & why badge is composite: GATEWAy edge rows for GJBP1 carry citation = \"Mendonca et al. (2018)\" on 100% of rows and methodology = \"\" (blank) on 100% of rows (verified programmatically). Paper Methods states webs were \"compiled for each pool, based on published information on each species diet\" and open S1 Text supplies the diet bibliography (374 references parsed). Taxa were field-sampled in pool GJBP1, but feeding links were literature-compiled across published diets rather than measured by pool-specific gut-content diet fractions — hence provenance composite per verified spec (note: two São Paulo tide-pool files used empirical, but this build follows its explicit Stage-3 verified spec instruction for composite). Data type: qualitative binary herbivorous/predacious links, all 123 emitted edges qualitative: true (0% weighted). GATEWAy v1.0 licence CC BY 4.0 (Brose 2018); Mendonça et al. 2018 open access CC BY 4.0. Checksums on full bundle: gateway_foodwebs.csv.zip sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba, 19212 node rows and 222151 edge rows — exact match to verified spec. In GJBP1: 40 distinct taxon nodes (raw GATEWAy count exact match to Stage-2 table) and 379 link rows = 12 cannibalism self-loops omitted per house convention + 367 non-self directed links (121 predacious + 258 herbivorous over ALL 379 rows incl. self-loops). Trophic-species aggregation (40 → 25 nodes): taxa grouped by identical non-self prey AND non-self predator sets. Result: 25 trophic species = 22 singletons + 3 multi-taxon trophic pools (14 macroalgae taxa with identical 18-pool predator sets; Fissurella rosea + Eulithidium affine; Tegula viridula + Aplysia dactylomela). Verified programmatically: 0 non-uniform pool pairs (every pair of pools is linked either uniformly across all member combinations or not at all), 0 non-self within-group links, 367 non-self raw links collapse with multiplicities (min 1, max 28) onto exactly 123 unique cross-pool qualitative edges, with 0 taxa split and 0 isolated nodes after self-loop omission. Node kind & display naming: 6 kind=species nodes are exact binomial singletons (Bathygobius soporator, Haemulon parra, Hippolyte obliquimanus, Scartella cristata, Menippe nodifrons, Eriphia gonagra). All 19 other nodes are kind=functional-group with explicit aggregation statements — the 3 multi-taxon trophic pools, unresolved taxon labels (Polychaeta, Ostracoda, Gammaridae, Tanaidacea, Isopoda, Amphitoidae [GATEWAy spelling verbatim], genus sp. labels incl. Lysmata sp., Pagurus sp., Sphoeroides sp., etc.), and PhytoP (displayed Phytoplankton, alsoKnownAs PhytoP) and Zooplankton pools. Note GATEWAy tags Lysmata sp. taxonomy_level \"species\" despite being a \"sp.\" label — conservatively typed functional-group here. Community honesty: top invertebrates/polychaetes/crabs/snails dominate this pool (4 ectotherm vertebrates in raw 40 taxa — Bathygobius soporator goby, Haemulon parra grunt, Scartella cristata blenny, and Sphoeroides sp. puffer — 3 of them kept as species nodes and Sphoeroides sp. as genus pool). As verified spec warns, flagship vertebrate density is low. Disclosed metric difference vs paper Table 1 (never patched by inventing/pruning links): our pooled GJBP1 graph has S = 25 trophic species (inside paper Brazil-CE Table 1 range S = 11–26) and L = 123 qualitative cross-pool links, giving L/S = 4.92 (vs paper Brazil-CE Table 1 range L/S = 2.0–3.0, C = 0.19–0.33, graph TL = 1.90–2.41 computed by paper Network3D conventions). GATEWAy deposit matrices and paper summary tables do not reconcile numerically under simple link counts (same pattern documented for São Paulo GATEWAy pools); we ship GATEWAy adjacency verbatim without reconstructing unrecorded links (also GATEWAy GJBP1 has NO Detritus node — 0 detritus links added by invention). Trophic levels: curator-computed structural prey-averaged TLs from exact linear solve on the pooled binary graph (producers Phytoplankton & Tide-pool macroalgae fixed at 1.00; consumers T = 1 + mean prey T), NOT study-reported node TLs. Range 1.00–4.13. 11 trophic-level inversions from omnivory retained verbatim and reported by validator: Ostracoda (2.75) eats Polychaeta (3.25); Haemulon parra (4.09) eats Callinectes sp. (4.13); Bathygobius soporator (4.07) eats Callinectes sp. (4.13); Menippe nodifrons (4.02) eats Callinectes sp. (4.13); Sphoeroides sp. (4.05) eats Olivancillaria sp. (4.06); Eriphia gonagra (3.60) eats Odostomia sp. (3.63); Menippe nodifrons (4.02) eats Bathygobius soporator (4.07); Polychaeta (3.25) eats Isopoda (3.62); Gammaridae (2.91) eats Isopoda (3.62); Idotea (3.62) eats Amphitoidae (3.70); Isopoda (3.62) eats Amphitoidae (3.70). Mass-based metrics: GATEWAy nodes.csv reports individual organism body mass (mass_mean), NOT population standing biomass — omitted from metrics.biomass rather than mislabelled. Layout: y hints monotonic in trophicLevel and within-band x order seeded from curated order in node.layout.",
+    "curator": "Agent C (foodweb-implement)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group for the phytoplankton pool (GATEWAy label \"PhytoP\", renamed to plain-language display name Phytoplankton; PhytoP is pooled microalgal plankton measured as one primary-producer compartment in pool GJBP1 because grazers resolve phytoplankton collectively). Fixed at trophic level 1.00 as a primary producer. All links are qualitative literature-compiled links. Curator structural trophic level (unrounded 1.0000, emitted as 1.00): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 6.0,
+        "y": 6.0
+      },
+      "alsoKnownAs": [
+        "PhytoP"
+      ]
+    },
+    {
+      "id": "tide-pool-macroalgae",
+      "displayName": "Tide-pool macroalgae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group (trophic-species pool) aggregating 14 source taxa: Acanthophora spicifera, Bryopsis pennata, Caulerpa scalpelliformis, Centroceras clavulatum, Corallina sp., Dictyota sp., Gracilaria sp., Hypnea musciformis, Lithophyllum sp., Lobophora variegata, Padina gymnospora, Spatoglossum schroederi, Sphacelaria sp., Ulva lactuca. Pooled as ONE trophic species because all 14 taxa have identical non-self prey sets and identical non-self predator sets in pool GJBP1 of the deposited GATEWAy matrix — so grouping them creates zero new inter-group links and loses zero cross-group links. Taxon list: Acanthophora spicifera, Bryopsis pennata, Caulerpa scalpelliformis, Centroceras clavulatum, Corallina sp., Dictyota sp., Gracilaria sp., Hypnea musciformis, Lithophyllum sp., Lobophora variegata, Padina gymnospora, Spatoglossum schroederi, Sphacelaria sp., Ulva lactuca. Members belong to metabolic_type primary producer (mixed red, brown and green macroalgae grazed collectively as one algal resource guild by pool consumers; herbivore taxon resolution is not distinguished by consumers in this link set). Curator structural trophic level (unrounded 1.0000, emitted as 1.00): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 94.0,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "tedania-sp",
+      "displayName": "Tedania sp.",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Tedania sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 1-taxon prey niche and 2-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Tedania sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 2.0000, emitted as 2.00): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 6.0,
+        "y": 33.48
+      }
+    },
+    {
+      "id": "tegula-snail-sea-hare",
+      "displayName": "Tegula snail & sea hare",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group (trophic-species pool) aggregating 2 source taxa: Aplysia dactylomela, Tegula viridula. Pooled as ONE trophic species because these 2 species have identical non-self prey sets and identical non-self predator sets in pool GJBP1 of GATEWAy (Aplysia dactylomela, Tegula viridula), so trophic-species aggregation neither invents nor loses any cross-group feeding link. Curator structural trophic level (unrounded 2.0000, emitted as 2.00): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 28.0,
+        "y": 33.48
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group for the Zooplankton compartment (exact GATEWAy label \"Zooplankton\"), a pooled zooplankton guild measured as one node in pool GJBP1 because predators resolve zooplankton collectively (source taxonomy_level blank, metabolic_type invertebrate). Its 1 non-self prey pool is phytoplankton; it is consumed by many macroinvertebrate and fish predators. All links are qualitative literature-compiled links. Curator structural trophic level (unrounded 2.0000, emitted as 2.00): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 50.0,
+        "y": 33.48
+      }
+    },
+    {
+      "id": "fissurella-limpet-eulithidium-snail",
+      "displayName": "Fissurella limpet & Eulithidium snail",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group (trophic-species pool) aggregating 2 source taxa: Eulithidium affine, Fissurella rosea. Pooled as ONE trophic species because these 2 species have identical non-self prey sets and identical non-self predator sets in pool GJBP1 of GATEWAy (Eulithidium affine, Fissurella rosea), so trophic-species aggregation neither invents nor loses any cross-group feeding link. Curator structural trophic level (unrounded 2.5000, emitted as 2.50): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 72.0,
+        "y": 47.21
+      }
+    },
+    {
+      "id": "tanaidacea",
+      "displayName": "Tanaidacea",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Tanaidacea\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 15-taxon prey niche and 8-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'unrecorded'), so its constituent species are pooled/unresolved in the study itself; Tanaidacea taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 2.5000, emitted as 2.50): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 94.0,
+        "y": 47.21
+      }
+    },
+    {
+      "id": "hippolyte-obliquimanus",
+      "displayName": "Hippolyte obliquimanus",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Unmerged single-taxon species compartment for Hippolyte obliquimanus (GATEWAy taxonomy_level = species, metabolic_type = invertebrate; source label \"Hippolyte obliquimanus\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 16 source taxa; eaten by 2 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 2.6667, emitted as 2.67): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 6.0,
+        "y": 51.88
+      }
+    },
+    {
+      "id": "ostracoda",
+      "displayName": "Ostracoda",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Ostracoda\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 16-taxon prey niche and 4-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'class'), so its constituent species are pooled/unresolved in the study itself; Ostracoda taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 2.7513, emitted as 2.75): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 35.33,
+        "y": 54.08
+      }
+    },
+    {
+      "id": "gammaridae",
+      "displayName": "Gammaridae",
+      "kind": "functional-group",
+      "trophicLevel": 2.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Gammaridae\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 17-taxon prey niche and 10-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'family'), so its constituent species are pooled/unresolved in the study itself; Gammaridae taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 2.9053, emitted as 2.91): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 64.67,
+        "y": 58.48
+      }
+    },
+    {
+      "id": "polychaeta",
+      "displayName": "Polychaeta",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Polychaeta\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 21-taxon prey niche and 8-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'class'), so its constituent species are pooled/unresolved in the study itself; Polychaeta taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.2540, emitted as 3.25): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 94.0,
+        "y": 67.82
+      }
+    },
+    {
+      "id": "eriphia-gonagra",
+      "displayName": "Eriphia gonagra",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Unmerged single-taxon species compartment for Eriphia gonagra (GATEWAy taxonomy_level = species, metabolic_type = invertebrate; source label \"Eriphia gonagra\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 18 source taxa; eaten by 2 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 3.5952, emitted as 3.60): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 6.0,
+        "y": 77.44
+      }
+    },
+    {
+      "id": "idotea",
+      "displayName": "Idotea",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Idotea\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 19-taxon prey niche and 9-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Idotea taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.6211, emitted as 3.62): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 12.77,
+        "y": 77.99
+      }
+    },
+    {
+      "id": "isopoda",
+      "displayName": "Isopoda",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Isopoda\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 19-taxon prey niche and 9-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'order'), so its constituent species are pooled/unresolved in the study itself; Isopoda taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.6211, emitted as 3.62): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 19.54,
+        "y": 77.99
+      }
+    },
+    {
+      "id": "odostomia-sp",
+      "displayName": "Odostomia sp.",
+      "kind": "functional-group",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Odostomia sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 2-taxon prey niche and 6-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Odostomia sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.6270, emitted as 3.63): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 26.31,
+        "y": 78.26
+      }
+    },
+    {
+      "id": "amphitoidae",
+      "displayName": "Amphitoidae",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Amphitoidae\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 20-taxon prey niche and 9-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'family'), so its constituent species are pooled/unresolved in the study itself; Amphitoidae taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.7002, emitted as 3.70): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 33.08,
+        "y": 80.19
+      }
+    },
+    {
+      "id": "lysmata-sp",
+      "displayName": "Lysmata sp.",
+      "kind": "functional-group",
+      "trophicLevel": 3.76,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Lysmata sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 8-taxon prey niche and 1-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'species'), so its constituent species are pooled/unresolved in the study itself; Lysmata sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 3.7624, emitted as 3.76): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 39.85,
+        "y": 81.83
+      }
+    },
+    {
+      "id": "scartella-cristata",
+      "displayName": "Scartella cristata",
+      "kind": "species",
+      "trophicLevel": 3.81,
+      "functionalRole": "top-consumer",
+      "description": "Unmerged single-taxon species compartment for Scartella cristata (GATEWAy taxonomy_level = species, metabolic_type = ectotherm vertebrate; source label \"Scartella cristata\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 17 source taxa; eaten by 0 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 3.8066, emitted as 3.81): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 46.62,
+        "y": 83.21
+      }
+    },
+    {
+      "id": "menippe-nodifrons",
+      "displayName": "Menippe nodifrons",
+      "kind": "species",
+      "trophicLevel": 4.02,
+      "functionalRole": "top-consumer",
+      "description": "Unmerged single-taxon species compartment for Menippe nodifrons (GATEWAy taxonomy_level = species, metabolic_type = invertebrate; source label \"Menippe nodifrons\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 22 source taxa; eaten by 2 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 4.0217, emitted as 4.02): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 53.38,
+        "y": 88.98
+      }
+    },
+    {
+      "id": "sphoeroides-sp",
+      "displayName": "Sphoeroides sp.",
+      "kind": "functional-group",
+      "trophicLevel": 4.05,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Sphoeroides sp.\" (1 source taxon index, metabolic_type ectotherm vertebrate), kept unmerged because its 5-taxon prey niche and 0-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Sphoeroides sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 4.0466, emitted as 4.05): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 60.15,
+        "y": 89.8
+      }
+    },
+    {
+      "id": "olivancillaria-sp",
+      "displayName": "Olivancillaria sp.",
+      "kind": "functional-group",
+      "trophicLevel": 4.06,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Olivancillaria sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 9-taxon prey niche and 1-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'unrecorded'), so its constituent species are pooled/unresolved in the study itself; Olivancillaria sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 4.0593, emitted as 4.06): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 66.92,
+        "y": 90.08
+      }
+    },
+    {
+      "id": "bathygobius-soporator",
+      "displayName": "Bathygobius soporator",
+      "kind": "species",
+      "trophicLevel": 4.07,
+      "functionalRole": "top-consumer",
+      "description": "Unmerged single-taxon species compartment for Bathygobius soporator (GATEWAy taxonomy_level = species, metabolic_type = ectotherm vertebrate; source label \"Bathygobius soporator\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 26 source taxa; eaten by 2 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 4.0715, emitted as 4.07): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 73.69,
+        "y": 90.35
+      }
+    },
+    {
+      "id": "haemulon-parra",
+      "displayName": "Haemulon parra",
+      "kind": "species",
+      "trophicLevel": 4.09,
+      "functionalRole": "top-consumer",
+      "description": "Unmerged single-taxon species compartment for Haemulon parra (GATEWAy taxonomy_level = species, metabolic_type = ectotherm vertebrate; source label \"Haemulon parra\"), kept at exact 1:1 species resolution in trophic pool GJBP1 of Guajirú (site B, Flecheiras–Guajirú Ceará comparison). Its feeding niche in this pool is distinct from every other trophic species (preys on 28 source taxa; eaten by 1 source consumers on non-self links). All feeding links involving it are qualitative binary herbivory/predation links compiled from published diet literature, with no diet percentages. Curator structural trophic level (unrounded 4.0874, emitted as 4.09): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 80.46,
+        "y": 90.9
+      }
+    },
+    {
+      "id": "pagurus-sp",
+      "displayName": "Pagurus sp.",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Pagurus sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 4-taxon prey niche and 0-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Pagurus sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 4.1220, emitted as 4.12): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 87.23,
+        "y": 91.73
+      }
+    },
+    {
+      "id": "callinectes-sp",
+      "displayName": "Callinectes sp.",
+      "kind": "functional-group",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Functional group representing the single GATEWAy source label \"Callinectes sp.\" (1 source taxon index, metabolic_type invertebrate), kept unmerged because its 25-taxon prey niche and 3-consumer predator niche in pool GJBP1 are unique among the 25 trophic species. This is a functional group / guild-level compartment rather than a species node because the source dataset records this compartment only as an unresolved higher-taxon/genus-level or collective label (taxonomy_level = 'genus'), so its constituent species are pooled/unresolved in the study itself; Callinectes sp. taxa are effectively pooled by the source's taxonomic resolution. All its links are unweighted qualitative literature-compiled links. Curator structural trophic level (unrounded 4.1261, emitted as 4.13): prey-averaged linear solution on the pooled binary graph with the two producer pools fixed at TL 1.00 (not a study-reported node TL; Mendonça et al. Table 1 reports graph-averaged TL indices, not per-node TLs). Trophic links: 100% qualitative.",
+      "layout": {
+        "x": 94.0,
+        "y": 92.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "zooplankton",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gammaridae",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "fissurella-limpet-eulithidium-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sphoeroides-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "odostomia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "tanaidacea",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hippolyte-obliquimanus",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ostracoda",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "tedania-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gammaridae",
+      "qualitative": true
+    },
+    {
+      "prey": "lysmata-sp",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracoda",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracoda",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracoda",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracoda",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "ostracoda",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "odostomia-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaeta",
+      "predator": "eriphia-gonagra",
+      "qualitative": true
+    },
+    {
+      "prey": "tedania-sp",
+      "predator": "hippolyte-obliquimanus",
+      "qualitative": true
+    },
+    {
+      "prey": "tedania-sp",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "gammaridae",
+      "predator": "scartella-cristata",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "sphoeroides-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "fissurella-limpet-eulithidium-snail",
+      "predator": "eriphia-gonagra",
+      "qualitative": true
+    },
+    {
+      "prey": "callinectes-sp",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "callinectes-sp",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "callinectes-sp",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "olivancillaria-sp",
+      "predator": "sphoeroides-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "sphoeroides-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "odostomia-sp",
+      "predator": "eriphia-gonagra",
+      "qualitative": true
+    },
+    {
+      "prey": "haemulon-parra",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "bathygobius-soporator",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "bathygobius-soporator",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "tanaidacea",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "scartella-cristata",
+      "qualitative": true
+    },
+    {
+      "prey": "idotea",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "gammaridae",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "isopoda",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "lysmata-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "olivancillaria-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "scartella-cristata",
+      "qualitative": true
+    },
+    {
+      "prey": "amphitoidae",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "hippolyte-obliquimanus",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "hippolyte-obliquimanus",
+      "predator": "pagurus-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "ostracoda",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "polychaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "gammaridae",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "fissurella-limpet-eulithidium-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "callinectes-sp",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "tanaidacea",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "idotea",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "isopoda",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "amphitoidae",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "hippolyte-obliquimanus",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "tegula-snail-sea-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "scartella-cristata",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    },
+    {
+      "prey": "tide-pool-macroalgae",
+      "predator": "eriphia-gonagra",
+      "qualitative": true
+    },
+    {
+      "prey": "menippe-nodifrons",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "menippe-nodifrons",
+      "predator": "bathygobius-soporator",
+      "qualitative": true
+    },
+    {
+      "prey": "eriphia-gonagra",
+      "predator": "haemulon-parra",
+      "qualitative": true
+    },
+    {
+      "prey": "eriphia-gonagra",
+      "predator": "menippe-nodifrons",
+      "qualitative": true
+    }
+  ]
+}

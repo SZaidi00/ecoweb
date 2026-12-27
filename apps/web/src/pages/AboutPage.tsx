@@ -595,6 +595,26 @@ const webSources = [
     href: 'https://doi.org/10.1371/journal.pone.0200066',
     note: 'Mendonça et al. 2018, PLOS ONE 13(7): e0200066; pool PGUBP3 via GATEWAy v1.0 (CC BY 4.0), qualitative links.',
   },
+  {
+    name: 'Rocas Atoll Reef (2012 baseline)',
+    href: 'https://doi.org/10.1007/s10021-021-00691-z',
+    note: 'Capitani et al. 2022, Ecosystems 25(4):843–857; balanced 2012 Ecopath model via EcoBase #758 (official-dump mirror; live EcoBase down at build time), 28 groups pooled to 25 nodes with consumption-weighted merges; 4 cannibalism self-loops and external Import (up to 60.3% for seabirds) omitted without renormalization.',
+  },
+  {
+    name: 'Sirinhaém River Estuary (2013)',
+    href: 'https://doi.org/10.1016/j.jmarsys.2018.02.007',
+    note: 'Lira et al. 2018, Journal of Marine Systems 182:31–45 (open Archimer AAM, Table 5 cross-checked against EcoBase #743); 25 functional groups at 1:1 model resolution, 153 weighted diet-share edges; one zooplankton self-loop and small snook/jack Import shares omitted without renormalization.',
+  },
+  {
+    name: 'Sítios Novos Reservoir (EcoBase #744 static model)',
+    href: 'https://doi.org/10.1007/s10750-017-3432-8',
+    note: 'Bezerra et al. 2018, Hydrobiologia 817(1):475–489 (open UFRN PDF for site/story); matrix from mass-balanced EcoBase #744 via official-dump mirror (31 groups, static 2011 snapshot without drought forcing time series), pooled to 25 nodes by merging Arapaima stanzas and juvenile/adult cohorts only; Import and one insect self-loop omitted without renormalization.',
+  },
+  {
+    name: 'Ceará Tide Pool GJBP1 (Guajirú)',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066 (links compiled from published diets in S1 Text; composite badge) via GATEWAy v1.0 (CC BY 4.0); single pool GJBP1 (40 taxa, 12 self-loops omitted) collapsed to its 25 trophic species with 123 qualitative edges — zero novel links and zero cross-group link loss.',
+  },
 ]
 
 function ArrowUpRightIcon() {

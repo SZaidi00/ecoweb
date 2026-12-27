@@ -1,0 +1,1067 @@
+{
+  "meta": {
+    "id": "sitios-novos-reservoir",
+    "name": "Sítios Novos Reservoir",
+    "location": "Sítios Novos Reservoir, semi-arid Caatinga domain, Ceará State, Brazil",
+    "biome": "freshwater",
+    "lat": -3.7721,
+    "lng": -38.9637,
+    "provenance": "empirical",
+    "tagline": "Drought and invasive tilapia and peacock bass reshape a detritus-based Caatinga reservoir",
+    "citations": [
+      "Bezerra, L.A.V., Angelini, R., Vitule, J.R.S., Coll, M. & Sánchez-Botero, J.I. (2018; online 2017-11-10). Food web changes associated with drought and invasive species in a tropical semiarid reservoir. Hydrobiologia 817(1): 475–489. https://doi.org/10.1007/s10750-017-3432-8 (Open full paper PDF via UFRN repository: https://repositorio.ufrn.br/server/api/core/bitstreams/71e0ac4c-188c-4935-b07d-f6d2f1825033/content).",
+      "EcoBase model #744 \"Sítios Novos reservoir\" (model_year 2011, model_period 1, dissemination_allow=true, author contact Bezerra LAV; matrix and balanced parameters obtained from official EcoBase XML soap-client.php?no_model=744 and soap-client_output.php?no_model=744 via official-dump mirror idocarmel1/GlobalPPREstimation @ 7b2989fa2afce05130a198f67901d94c48cf7eec because live EcoBase timed out HTTP 000 on 2026-12-27). https://github.com/idocarmel1/GlobalPPREstimation/tree/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase."
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s10750-017-3432-8",
+    "licenseNote": "Matrix & balanced outputs: EcoBase #744 (dissemination_allow=true), NEVER paper Table 1 or ESM Tables ESM1–ESM3 diets (which have broken printed column sums 0.7–1.6 in ESM3). Per-model mirror file models/744_744_Sítios_Novos_reservoir_(2011).json sha256 883b9706ba365f804605922598623268911d6377df9869b0a12d4a0e577b6917 and model_datas.json sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d verified byte-identical to Stage-2 verification. Live EcoBase host timed out on 2026-12-27 (15 s timeout, HTTP 000), continuing documented outage. Open paper PDF sha256 f222fd16460d92c835212280e536304b5cd71c53416fa84abd6eaba76c16a4d1 verified and used ONLY for site/story/species naming/native-endemic footnotes — its dry (30 groups), wet (31 groups) and main-text annual (34 groups vs ESM 28 groups) parameter tables differ from EcoBase 744 and were not mixed in. Group-definition disclosure (important human-review note): EcoBase 744 has the ESM-annual 28-group guild structure (1 Phytoplankton, Outros Invertebrados, plus separate shrimp/Insecta/Ostracoda and all 4 small-fish guilds Poecilia, Astyanax, L.piau, P.brevis) WITH Arapaima gigas expanded from 1 group into 4 stanzas (11–14), giving 31 groups in a reordered seq with its own mass-balanced parameters. Paper main text states 34 annual groups while ESM text/Table ESM3 state 28 — an internal paper inconsistency disclosed here; we build strictly from mass-balanced EcoBase 744. Static snapshot caveat: EcoBase 744 metadata description mentions drought forcing functions, but downloadable data hold ONE static 31-group Ecopath matrix (model_year 2011) with NO time series or forcing curves (paper ESM1 forcing curves are static EMF figure images). This web therefore simulates structural removal on the static matrix only; drought trajectories (2011–2015) are reported as study context, not modelled here. Pooling & weight rule (salmon-rule clean — 31 → 25 nodes, zero group splits, zero within-pool cross-links lost): only same-species/stage cohorts are merged — four Arapaima gigas stanzas {11,12,13,14} → one Arapaima gigas species node (28 groups), and juvenile+adult cohorts of Cichla {16,17} → Cichla spp. functional-group, Nile tilapia {18,19} → Oreochromis niloticus species node, and Atherinidae silversides {20,21} → Atherinidae functional-group. All other 19 groups kept 1:1 (total 25 nodes). None of the merged cohorts feeds on a cohort in the same merge, so 0 cross-group links are absorbed by merging. Weights: exact unmodified EcoBase proportion floats for unmerged consumers; Q=B×Q/B-weighted mean of cohort diet proportions rounded to 6 decimals for merged consumers, where Import is Q-weighted separately and omitted without renormalization (in-web emitted sums disclosed per node). Prey pools formed by merging cohorts take exact sums of constituent prey proportions for other predators. Link & omission summary: 176 positive source cells = 1 cannibalism self-loop (group 25 Insecta 0.05) + 175 off-diagonal cells. External Import diet_imp > 0 on 14 groups: Insecta 0.45 (largest; emitted in-web sum only 0.50 after self-loop too), Other Birds 0.30, Other Invertebrates 0.30, Shrimp 0.30, P. brevis 0.25, Caracara 0.20, Poecilia 0.20, Nile tilapia adult 0.15, Cichla adult 0.138, L. piau 0.10, A. bimaculatus 0.10, Arapaima stanza 1 0.10, Atherinidae adult 0.10, Nile tilapia juvenile 0.05. All Import omitted without renormalization. Taxon-label hygiene: group 20–21 A.brasiliensis = Atherinidae silversides (probable Atherinella brasiliensis per ESM UFRN 3526), NEVER Astyanax; Astyanax is group 10 A.bimaculatus (Astyanax aff. bimaculatus); Pescada = Plagioscion magdalenae per paper label; Camarão = shrimp; Outros Invertebrados = other invertebrates. Kind conventions: species for 12 single-species (or fully cohort-merged single-species) taxa; functional-group for genus/family/higher-taxa pools (Cichla spp., Atherinidae, Poecilia, birds/invertebrate/zooplankton/plankton pools, Insecta, Detritus, Phytoplankton) with explicit pooling reasons. Biomass metrics: EcoBase domain biomass in t/km² wet weight (paper Table 1 B unit t·km⁻²; habitat_area = 1 for all EcoBase 744 groups so pooled B sums exactly); values are EcoBase 744 balanced-model B and differ from rounded paper Table 1 prints — not mixed. Coordinates: pin (-3.7721, -38.9637) uses paper coordinates S03°46.3250′ W038°57.8220′ per verified spec, NOT EcoBase geographic_extent box centre (-3.706, -38.684) which sits ~30 km ENE of the real reservoir (OSM relation 5847569 Açude Sitios Novos polygon centroid ≈ -3.7973, -38.9698 independently confirms reservoir position; paper area 16.48 km², EcoBase rounds area to 16). Paper situates reservoir in dry/semi-arid tropical savanna Köppen BSh / Caatinga semi-arid domain in Ceará (40 km from coast).Programmatic emission checksum: 176 positive source cells = 1 diagonal self-loop(s) omitted + 175 off-diagonal source cells; 0 off-diagonal source cells absorbed inside merged pools; 175 remaining cross-pool source cells map onto 122 unique (prey pool, predator pool) pairs = exactly 122 emitted weighted edges. Official balanced trophic levels: EcoBase soap-client_output.php tl used verbatim (rounded 2 d.p.) on unmerged groups and Q-weighted official tl (2 d.p.) on merged pools per verified spec, which explicitly directed official tl over naive Import=TL1 recursion here. For transparency, an in-web renormalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p (self-loops included) matches 11/31 official TLs within 1e-5 and diverges on 20 groups (max abs diff 0.0904 on Insecta group 25) due to EwE internal Import/detritus routing not captured by naive recursion — official balanced TLs kept verbatim. Trophic-level inversions among emitted edges (predator TL < prey TL, all retained verbatim and reported by validator): 0. Production simulateRemoval cascade sanity: removing Detritus collapses 10 nodes across waves 1–2 (13 severe stresses) — structural echo of the study's detritus-based drought food web; removing Insects (Insecta) collapses 2 fish consumers in wave 1 (Astyanax bimaculatus and Poecilia rely on it for 80% and 60% of in-web diet); removing Peacock bass (Cichla spp.) releases 15 prey nodes in wave 1.",
+    "curator": "Agent C (foodweb-implement)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "great-egret",
+      "displayName": "Great egret",
+      "kind": "species",
+      "trophicLevel": 3.65,
+      "functionalRole": "top-consumer",
+      "description": "Ardea alba (great egret), single-species model group 1 in EcoBase 744. Fish-eating wading bird preying broadly on small and mid-sized fishes and shrimp. Trophic level 3.65 is the official balanced EcoBase tl (unrounded 3.6507). Biomass metric: 1.46 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Nile tilapia (Oreochromis niloticus) 25.5%, Peacock bass (Cichla spp.) 15.0%, Astyanax aff. bimaculatus 10.0%, Atherinidae silversides 10.0%, Shrimp (Camarão) 10.0%, Pescada (Plagioscion) 10.0%, Leporinus piau 5.0%, Prochilodus brevis 5.0%, Poecilia (livebearers) 5.0%, Insects (Insecta) 4.5% (sum 1.000).",
+      "layout": {
+        "x": 6.0,
+        "y": 87.68
+      },
+      "alsoKnownAs": [
+        "Ardea alba"
+      ],
+      "metrics": {
+        "biomass": 1.46
+      }
+    },
+    {
+      "id": "striated-heron",
+      "displayName": "Striated heron",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Butorides striata (striated heron; EcoBase group 2 prints \"Butorides Striata\" with capital S, paper Table 1 prints Butorides striata), single-species model group. Highest model trophic level in the reservoir (3.79). Trophic level 3.79 is the official balanced EcoBase tl (unrounded 3.7936). Biomass metric: 0.02 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Peacock bass (Cichla spp.) 30.0%, Atherinidae silversides 20.0%, Leporinus piau 10.0%, Nile tilapia (Oreochromis niloticus) 10.0%, Poecilia (livebearers) 10.0%, Prochilodus brevis 7.0%, Astyanax aff. bimaculatus 5.0%, Shrimp (Camarão) 5.0%, Pescada (Plagioscion) 3.0% (sum 1.000).",
+      "layout": {
+        "x": 28.0,
+        "y": 92.0
+      },
+      "alsoKnownAs": [
+        "Butorides striata"
+      ],
+      "metrics": {
+        "biomass": 0.02
+      }
+    },
+    {
+      "id": "crested-caracara",
+      "displayName": "Crested caracara",
+      "kind": "species",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caracara plancus (crested caracara), single-species model group 3. Omnivorous/scavenging raptor with 20% external Import omitted (in-web diet from invertebrates, invasive snail and detritus). Trophic level 2.75 is the official balanced EcoBase tl (unrounded 2.7512). Biomass metric: 0.15 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Other invertebrates (Outros Invertebrados) 30.0%, Detritus 20.0%, Melanoides tuberculata 20.0%, Insects (Insecta) 10.0% (sum 0.800). Omitted per house convention without renormalization: external diet Import 20.00%.",
+      "layout": {
+        "x": 6.0,
+        "y": 59.94
+      },
+      "alsoKnownAs": [
+        "Caracara plancus"
+      ],
+      "metrics": {
+        "biomass": 0.15
+      }
+    },
+    {
+      "id": "snowy-egret",
+      "displayName": "Snowy egret",
+      "kind": "species",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Egretta thula (snowy egret), single-species model group 4. Small-fish and shrimp predator at TL 3.67. Trophic level 3.67 is the official balanced EcoBase tl (unrounded 3.6678). Biomass metric: 0.2 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Atherinidae silversides 25.0%, Nile tilapia (Oreochromis niloticus) 20.0%, Peacock bass (Cichla spp.) 15.0%, Astyanax aff. bimaculatus 10.0%, Shrimp (Camarão) 10.0%, Insects (Insecta) 5.0%, Leporinus piau 5.0%, Prochilodus brevis 5.0%, Pescada (Plagioscion) 5.0% (sum 1.000).",
+      "layout": {
+        "x": 50.0,
+        "y": 88.3
+      },
+      "alsoKnownAs": [
+        "Egretta thula"
+      ],
+      "metrics": {
+        "biomass": 0.2
+      }
+    },
+    {
+      "id": "neotropic-cormorant",
+      "displayName": "Neotropic cormorant",
+      "kind": "species",
+      "trophicLevel": 3.69,
+      "functionalRole": "top-consumer",
+      "description": "Phalacrocorax brasilianus (Neotropic cormorant), single-species model group 5. Piscivorous waterbird at TL 3.69. Trophic level 3.69 is the official balanced EcoBase tl (unrounded 3.6926). Biomass metric: 0.04 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Nile tilapia (Oreochromis niloticus) 30.0%, Atherinidae silversides 20.0%, Astyanax aff. bimaculatus 10.0%, Peacock bass (Cichla spp.) 10.0%, Pescada (Plagioscion) 10.0%, Poecilia (livebearers) 10.0%, Leporinus piau 5.0%, Prochilodus brevis 5.0% (sum 1.000).",
+      "layout": {
+        "x": 72.0,
+        "y": 88.92
+      },
+      "alsoKnownAs": [
+        "Phalacrocorax brasilianus"
+      ],
+      "metrics": {
+        "biomass": 0.04
+      }
+    },
+    {
+      "id": "other-birds",
+      "displayName": "Other birds",
+      "kind": "functional-group",
+      "trophicLevel": 2.57,
+      "functionalRole": "intermediate-consumer",
+      "description": "Other birds. Functional group representing EcoBase group 6 \"Other Birds\" (paper Table 1 Other birds), pooling remaining reservoir bird species because the model measured them collectively. Carries 30% external diet Import (in-web emitted diet sum 0.70). Trophic level 2.57 is the official balanced EcoBase tl (unrounded 2.5728). Biomass metric: 1.73 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 30.0%, Melanoides tuberculata 15.0%, Other invertebrates (Outros Invertebrados) 15.0%, Insects (Insecta) 10.0% (sum 0.700). Omitted per house convention without renormalization: external diet Import 30.00%.",
+      "layout": {
+        "x": 6.0,
+        "y": 54.39
+      },
+      "metrics": {
+        "biomass": 1.73
+      }
+    },
+    {
+      "id": "pescada",
+      "displayName": "Pescada (Plagioscion)",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pescada — EcoBase group 7 label \"Pescada\", identified in paper Table 1 as Plagioscion magdalenae (PB 1.58 and QB 12.97 match verified Stage-2 check). Shrimp-dominated diet (60% shrimp Camarão, 20% insects, 10% ostracods, 10% detritus). Trophic level 2.90 is the official balanced EcoBase tl (unrounded 2.9019). Biomass metric: 2.9426 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Shrimp (Camarão) 60.0%, Insects (Insecta) 20.0%, Detritus 10.0%, Ostracods (Ostracoda) 10.0% (sum 1.000).",
+      "layout": {
+        "x": 23.6,
+        "y": 64.57
+      },
+      "alsoKnownAs": [
+        "Plagioscion magdalenae",
+        "Pescada"
+      ],
+      "metrics": {
+        "biomass": 2.9426
+      }
+    },
+    {
+      "id": "prochilodus-brevis",
+      "displayName": "Prochilodus brevis",
+      "kind": "species",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "Prochilodus brevis (EcoBase label \"P.brevis\"; paper Table 1 Prochilodus brevis, marked **Endemic to Brazil and native in the paper's framing — one of only two native/endemic fishes alongside Leporinus piau). Detritus- and phytoplankton-based native fish with 25% external diet Import omitted (in-web sum 0.75). Trophic level 2.07 is the official balanced EcoBase tl (unrounded 2.0667). Biomass metric: 2.7638 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 20.0%, Ostracods (Ostracoda) 5.0% (sum 0.750). Omitted per house convention without renormalization: external diet Import 25.00%.",
+      "layout": {
+        "x": 14.0,
+        "y": 38.98
+      },
+      "alsoKnownAs": [
+        "P. brevis",
+        "Curimba"
+      ],
+      "metrics": {
+        "biomass": 2.7638
+      }
+    },
+    {
+      "id": "leporinus-piau",
+      "displayName": "Leporinus piau",
+      "kind": "species",
+      "trophicLevel": 2.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "Leporinus piau (EcoBase label \"L.piau\"; paper Table 1 Leporinus piau, marked **Endemic to Brazil — the second native/endemic fish identified by the study whose biomass responded strongly to invaders and water-volume variation). Omnivore/detritivore diet with 10% external Import omitted (in-web sum 0.90). Trophic level 2.56 is the official balanced EcoBase tl (unrounded 2.5577). Biomass metric: 1.5486 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 20.0%, Insects (Insecta) 20.0%, Melanoides tuberculata 20.0%, Phytoplankton 20.0%, Other invertebrates (Outros Invertebrados) 10.0% (sum 0.900). Omitted per house convention without renormalization: external diet Import 10.00%.",
+      "layout": {
+        "x": 22.0,
+        "y": 54.09
+      },
+      "alsoKnownAs": [
+        "L. piau"
+      ],
+      "metrics": {
+        "biomass": 1.5486
+      }
+    },
+    {
+      "id": "astyanax-bimaculatus",
+      "displayName": "Astyanax aff. bimaculatus",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Astyanax aff. bimaculatus (EcoBase label \"A.bimaculatus\", group_seq 10; paper Table 1 Astyanax aff. bimaculatus). Characin fish feeding 80% on Insecta and 10% on detritus in the model, plus 10% external Import omitted. Kept strictly distinct from the Atherinidae silverside groups 20–21. Trophic level 2.90 is the official balanced EcoBase tl (unrounded 2.8974). Biomass metric: 0.8183 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Insects (Insecta) 80.0%, Detritus 10.0% (sum 0.900). Omitted per house convention without renormalization: external diet Import 10.00%.",
+      "layout": {
+        "x": 41.2,
+        "y": 64.57
+      },
+      "alsoKnownAs": [
+        "A.bimaculatus",
+        "A. bimaculatus"
+      ],
+      "metrics": {
+        "biomass": 0.8183
+      }
+    },
+    {
+      "id": "arapaima-gigas",
+      "displayName": "Arapaima gigas (pirarucu)",
+      "kind": "species",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Arapaima gigas (pirarucu). Species group pooling all four life-stage stanzas of the species in EcoBase 744 — groups 11 A. gigas 1, 12 A.gigas 2, 13 A. gigas 3 and 14 A. gigas 4 — back into one species node, matching the paper's own single-group treatment (paper Table 1 Arapaima gigas). Merged with Q=B×Q/B-weighted diets and Q-weighted official TL. Cohorts feed on none of the other Arapaima cohorts in the matrix, so merging loses zero cross-group links. Top piscivorous fish; cohort 1 has 10% Import (pooled Import share disclosed below). Trophic level 3.46 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 3.4576; source TLs 2.76, 3.61, 3.5, 3.5). Biomass metric: 1.2035 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Pescada (Plagioscion) 18.7%, Shrimp (Camarão) 14.4%, Nile tilapia (Oreochromis niloticus) 13.1%, Atherinidae silversides 10.6%, Other invertebrates (Outros Invertebrados) 10.0%, Astyanax aff. bimaculatus 10.0%, Leporinus piau 8.7%, Prochilodus brevis 8.7%, Melanoides tuberculata 1.3%, Phytoplankton 1.3%, Insects (Insecta) 1.3%, Detritus 0.7%, Poecilia (livebearers) 0.6% (sum 0.993). Omitted per house convention without renormalization: external diet Import 0.66%.",
+      "layout": {
+        "x": 94.0,
+        "y": 81.83
+      },
+      "alsoKnownAs": [
+        "Arapaima gigas",
+        "Pirarucu"
+      ],
+      "metrics": {
+        "biomass": 1.2035
+      }
+    },
+    {
+      "id": "poecilia",
+      "displayName": "Poecilia (livebearers)",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Poecilia. Functional group representing model group 15 \"Poecilia\" (paper Table 1 Poecilia sp., a poeciliid livebearer guild), unresolved to species by the source and therefore pooled at genus level. Feeds mainly on insects (60%) and detritus (20%), with 20% external Import omitted. Trophic level 2.76 is the official balanced EcoBase tl (unrounded 2.7572). Biomass metric: 2.1359 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Insects (Insecta) 60.0%, Detritus 20.0% (sum 0.800). Omitted per house convention without renormalization: external diet Import 20.00%.",
+      "layout": {
+        "x": 58.8,
+        "y": 60.25
+      },
+      "metrics": {
+        "biomass": 2.1359
+      }
+    },
+    {
+      "id": "peacock-bass-cichla",
+      "displayName": "Peacock bass (Cichla spp.)",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "functionalRole": "top-consumer",
+      "description": "Peacock bass. Functional group pooling juvenile and adult cohorts of Cichla from EcoBase groups 16 \"Cichla sp. adulto\" and 17 \"Cichla sp. juvenil\" (paper Table 1 labels Cichla spp. juvenile / adult — plural species unresolved to a single species, hence functional-group). Invasive peacock bass is highlighted by the study as a top fish keystone/MTI predator driving native-fish declines. Adult+juvenile diets pooled Q-weighted; neither cohort preys on the other in the source matrix. External Import pooled from adult 13.8% and juvenile 0% and omitted without renormalization. Trophic level 3.21 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 3.2069; source TLs 3.39, 2.87). Biomass metric: 1.3337 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Insects (Insecta) 18.5%, Nile tilapia (Oreochromis niloticus) 12.9%, Other invertebrates (Outros Invertebrados) 11.5%, Shrimp (Camarão) 10.0%, Atherinidae silversides 7.1%, Astyanax aff. bimaculatus 6.4%, Poecilia (livebearers) 6.4%, Detritus 6.0%, Phytoplankton 3.5%, Copepods (Copepoda) 3.4%, Pescada (Plagioscion) 3.2%, Rotifers (Rotifera) 1.6%, Ostracods (Ostracoda) 0.3%, Melanoides tuberculata 0.2%, Cladocerans (Cladocera) 0.0% (sum 0.911). Omitted per house convention without renormalization: external diet Import 8.89%.",
+      "layout": {
+        "x": 76.4,
+        "y": 74.12
+      },
+      "alsoKnownAs": [
+        "Cichla",
+        "Cichla spp.",
+        "Peacock bass"
+      ],
+      "metrics": {
+        "biomass": 1.3337
+      }
+    },
+    {
+      "id": "nile-tilapia",
+      "displayName": "Nile tilapia (Oreochromis niloticus)",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Oreochromis niloticus (Nile tilapia). Species group pooling both model life stages — EcoBase groups 18 \"O.niloticus adulto\" and 19 \"O.niloticus juvenil\" (paper Table 1 O. niloticus juvenile / adult) — into one species, since no other tilapia species is in the model and neither cohort eats the other. Flagship non-native invader of the study (\"benthification\" and low-TL dominance). Detritus and phytoplankton diet plus invertebrates; Q-weighted pooled Import omitted without renormalization. Trophic level 2.50 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 2.5025; source TLs 2.53, 2.45). Biomass metric: 4.1853 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Detritus 25.0%, Melanoides tuberculata 19.8%, Phytoplankton 19.3%, Ostracods (Ostracoda) 10.6%, Insects (Insecta) 6.1%, Other invertebrates (Outros Invertebrados) 4.7%, Shrimp (Camarão) 2.4%, Rotifers (Rotifera) 0.7% (sum 0.886). Omitted per house convention without renormalization: external diet Import 11.41%.",
+      "layout": {
+        "x": 30.0,
+        "y": 52.24
+      },
+      "alsoKnownAs": [
+        "Oreochromis niloticus",
+        "Tilapia",
+        "Nile tilapia"
+      ],
+      "metrics": {
+        "biomass": 4.1853
+      }
+    },
+    {
+      "id": "atherinidae-silversides",
+      "displayName": "Atherinidae silversides",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Atherinidae silversides. Functional group pooling EcoBase groups 20 \"A.brasiliensis adulto\" and 21 \"A.brasiliensis juvenil\", which verified Stage 2 established are the Atherinidae silverside family cohorts (paper labels group Atherinidae juvenile / adult; ESM identifies specimens as probably Atherinella brasiliensis, UFRN collection 3526) — NOT Astyanax (Astyanax is group 10). Family-level cohorts pooled because paper Table 1 names them Atherinidae rather than a confirmed species. Juvenile and adult diets have identical prey groups (insect-dominated); Q-weighted pooled Import omitted. Trophic level 2.89 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 2.8897; source TLs 2.91, 2.84). Biomass metric: 2.0055 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Insects (Insecta) 21.0%, Ostracods (Ostracoda) 14.0%, Other invertebrates (Outros Invertebrados) 13.4%, Detritus 9.3%, Poecilia (livebearers) 8.4%, Phytoplankton 7.7%, Copepods (Copepoda) 6.4%, Melanoides tuberculata 4.7%, Cladocerans (Cladocera) 4.0%, Shrimp (Camarão) 3.7%, Rotifers (Rotifera) 0.2% (sum 0.928). Omitted per house convention without renormalization: external diet Import 7.25%.",
+      "layout": {
+        "x": 94.0,
+        "y": 64.26
+      },
+      "alsoKnownAs": [
+        "Atherinidae"
+      ],
+      "metrics": {
+        "biomass": 2.0055
+      }
+    },
+    {
+      "id": "other-invertebrates",
+      "displayName": "Other invertebrates (Outros Invertebrados)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Other invertebrates. Functional group representing EcoBase group 22 \"Outros Invertebrados\" (Portuguese for other invertebrates; paper ESM merged invertebrate pool), pooling diverse macroinvertebrate taxa not separated into shrimp, Melanoides, insects or ostracods in this deposit. Omnivorous/detrital diet (20% phytoplankton, 50% detritus in-web; 30% external Import omitted). Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 5.03 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 20.0% (sum 0.700). Omitted per house convention without renormalization: external diet Import 30.00%.",
+      "layout": {
+        "x": 38.0,
+        "y": 36.82
+      },
+      "alsoKnownAs": [
+        "Outros Invertebrados"
+      ],
+      "metrics": {
+        "biomass": 5.03
+      }
+    },
+    {
+      "id": "melanoides-tuberculata",
+      "displayName": "Melanoides tuberculata",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Melanoides tuberculata (invasive red-rim melania snail; EcoBase label \"M. tuberculata\", group 23). High-biomass invasive benthic snail (B = 17.1765 t/km² in EcoBase 744), detritus-dominated diet (90% detritus, 10% phytoplankton). Highlighted by the study among non-native invaders dominating nutrient cycling during drought. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 17.1765 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 90.0%, Phytoplankton 10.0% (sum 1.000).",
+      "layout": {
+        "x": 46.0,
+        "y": 36.82
+      },
+      "alsoKnownAs": [
+        "M. tuberculata",
+        "Invasive snail"
+      ],
+      "metrics": {
+        "biomass": 17.1765
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Shrimp (Camarão)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimp. Functional group representing EcoBase group 24 \"Camarão\" (Portuguese for shrimp; paper Shrimp compartment), pooling freshwater shrimp taxa unresolved below shrimp guild in the model. Detritus- and phytoplankton-based (20% phytoplankton, 50% detritus in-web; 30% external Import omitted). Key prey of Pescada (60% of diet) and birds. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 1.4131 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 20.0% (sum 0.700). Omitted per house convention without renormalization: external diet Import 30.00%.",
+      "layout": {
+        "x": 54.0,
+        "y": 36.82
+      },
+      "alsoKnownAs": [
+        "Camarão",
+        "Shrimp"
+      ],
+      "metrics": {
+        "biomass": 1.4131
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects (Insecta)",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Insects. Functional group representing model group 25 \"Insecta\", pooling aquatic and terrestrial insects eaten by reservoir fishes because the source did not resolve species-level diets. Very large external terrestrial subsidy: Import = 45% of diet, and in-web emitted weights are only 50% detritus after also omitting the 5% cannibalism self-loop (emitted sum 0.50). Major food of Astyanax (80% diet), Poecilia (60%), peacock bass and Arapaima cohort 1. Trophic level 2.01 is the official balanced EcoBase tl (unrounded 2.0096). Biomass metric: 9.1932 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0% (sum 0.500). Omitted per house convention without renormalization: external diet Import 45.00%, cannibalism self-loop share 5.000%.",
+      "layout": {
+        "x": 62.0,
+        "y": 37.13
+      },
+      "metrics": {
+        "biomass": 9.1932
+      }
+    },
+    {
+      "id": "ostracods",
+      "displayName": "Ostracods (Ostracoda)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Ostracods. Functional group representing model group 26 \"Ostracoda\" (paper lists Ostracoda under macroinvertebrates), pooling seed-shrimp crustaceans collectively. Detrital-microalgal diet of 50% phytoplankton and 50% detritus (TL 2.00). Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 3.47 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 50.0% (sum 1.000).",
+      "layout": {
+        "x": 70.0,
+        "y": 36.82
+      },
+      "metrics": {
+        "biomass": 3.47
+      }
+    },
+    {
+      "id": "cladocerans",
+      "displayName": "Cladocerans (Cladocera)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Cladocerans (water fleas). Functional group representing model zooplankton group 27 \"Cladocera\", pooling cladoceran microcrustaceans collectively. Diet 50% phytoplankton and 50% detritus; TL 2.00 official balanced value. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 0.1321 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 50.0% (sum 1.000).",
+      "layout": {
+        "x": 78.0,
+        "y": 36.82
+      },
+      "metrics": {
+        "biomass": 0.1321
+      }
+    },
+    {
+      "id": "rotifers",
+      "displayName": "Rotifers (Rotifera)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Rotifers. Functional group representing model zooplankton group 28 \"Rotifera\", pooling rotifer taxa collectively. Diet 50% phytoplankton and 50% detritus; TL 2.00 official balanced value. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 0.1462 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 50.0% (sum 1.000).",
+      "layout": {
+        "x": 86.0,
+        "y": 36.82
+      },
+      "metrics": {
+        "biomass": 0.1462
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods (Copepoda)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods. Functional group representing model zooplankton group 29 \"Copepoda\", pooling copepod crustaceans collectively. Diet 50% phytoplankton and 50% detritus; TL 2.00 official balanced value. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 0.1603 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 50.0%, Phytoplankton 50.0% (sum 1.000).",
+      "layout": {
+        "x": 94.0,
+        "y": 36.82
+      },
+      "metrics": {
+        "biomass": 0.1603
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Phytoplankton. Functional group representing EcoBase group 30 \"Phytoplankton\" — a single phytoplankton producer pool in this deposit (merging the dry/wet paper models' three phytoplankton phyla Bacillariophyta, Chlorophyta and Cyanophyta per ESM-annual structure, as documented in Stage 2). TL 1.00 producer, base of zooplankton, tilapia and native detritivore/herbivore food chains. Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 11.486 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "layout": {
+        "x": 6.0,
+        "y": 6.0
+      },
+      "metrics": {
+        "biomass": 11.486
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Detritus. Functional group representing the non-living particulate organic matter pool (group 31, TL 1.00). Central to the study's drought finding: \"Nutrient cycling was dependent on invaders, while the trophic structure was detritus based during the drought\". Heavy direct detritivory from P. brevis (50% of in-web diet), Insecta (50%), M. tuberculata (90%), shrimp and tilapia. Trophic level 1.00 (detritus compartment, official balanced EcoBase tl). Biomass metric: 21 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "layout": {
+        "x": 94.0,
+        "y": 6.0
+      },
+      "metrics": {
+        "biomass": 21.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "arapaima-gigas",
+      "weight": 0.099503
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "arapaima-gigas",
+      "weight": 0.106056
+    },
+    {
+      "prey": "detritus",
+      "predator": "arapaima-gigas",
+      "weight": 0.006552
+    },
+    {
+      "prey": "insects",
+      "predator": "arapaima-gigas",
+      "weight": 0.012608
+    },
+    {
+      "prey": "leporinus-piau",
+      "predator": "arapaima-gigas",
+      "weight": 0.087392
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "arapaima-gigas",
+      "weight": 0.013104
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "arapaima-gigas",
+      "weight": 0.131088
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "arapaima-gigas",
+      "weight": 0.1
+    },
+    {
+      "prey": "pescada",
+      "predator": "arapaima-gigas",
+      "weight": 0.186896
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "arapaima-gigas",
+      "weight": 0.013104
+    },
+    {
+      "prey": "poecilia",
+      "predator": "arapaima-gigas",
+      "weight": 0.006056
+    },
+    {
+      "prey": "prochilodus-brevis",
+      "predator": "arapaima-gigas",
+      "weight": 0.087392
+    },
+    {
+      "prey": "shrimp",
+      "predator": "arapaima-gigas",
+      "weight": 0.143696
+    },
+    {
+      "prey": "detritus",
+      "predator": "astyanax-bimaculatus",
+      "weight": 0.1
+    },
+    {
+      "prey": "insects",
+      "predator": "astyanax-bimaculatus",
+      "weight": 0.8
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "atherinidae-silversides",
+      "weight": 0.04
+    },
+    {
+      "prey": "copepods",
+      "predator": "atherinidae-silversides",
+      "weight": 0.063759
+    },
+    {
+      "prey": "detritus",
+      "predator": "atherinidae-silversides",
+      "weight": 0.092752
+    },
+    {
+      "prey": "insects",
+      "predator": "atherinidae-silversides",
+      "weight": 0.209885
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "atherinidae-silversides",
+      "weight": 0.046792
+    },
+    {
+      "prey": "ostracods",
+      "predator": "atherinidae-silversides",
+      "weight": 0.140067
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "atherinidae-silversides",
+      "weight": 0.134067
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "atherinidae-silversides",
+      "weight": 0.076703
+    },
+    {
+      "prey": "poecilia",
+      "predator": "atherinidae-silversides",
+      "weight": 0.08404
+    },
+    {
+      "prey": "rotifers",
+      "predator": "atherinidae-silversides",
+      "weight": 0.0025
+    },
+    {
+      "prey": "shrimp",
+      "predator": "atherinidae-silversides",
+      "weight": 0.036953
+    },
+    {
+      "prey": "detritus",
+      "predator": "cladocerans",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cladocerans",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "crested-caracara",
+      "weight": 0.2
+    },
+    {
+      "prey": "insects",
+      "predator": "crested-caracara",
+      "weight": 0.1
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "crested-caracara",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "crested-caracara",
+      "weight": 0.3
+    },
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "great-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "great-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "insects",
+      "predator": "great-egret",
+      "weight": 0.045
+    },
+    {
+      "prey": "leporinus-piau",
+      "predator": "great-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "great-egret",
+      "weight": 0.255
+    },
+    {
+      "prey": "peacock-bass-cichla",
+      "predator": "great-egret",
+      "weight": 0.15
+    },
+    {
+      "prey": "pescada",
+      "predator": "great-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "poecilia",
+      "predator": "great-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "prochilodus-brevis",
+      "predator": "great-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimp",
+      "predator": "great-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "insects",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "leporinus-piau",
+      "weight": 0.2
+    },
+    {
+      "prey": "insects",
+      "predator": "leporinus-piau",
+      "weight": 0.2
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "leporinus-piau",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "leporinus-piau",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "leporinus-piau",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "melanoides-tuberculata",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "melanoides-tuberculata",
+      "weight": 0.1
+    },
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "neotropic-cormorant",
+      "weight": 0.1
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "neotropic-cormorant",
+      "weight": 0.2
+    },
+    {
+      "prey": "leporinus-piau",
+      "predator": "neotropic-cormorant",
+      "weight": 0.05
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "neotropic-cormorant",
+      "weight": 0.3
+    },
+    {
+      "prey": "peacock-bass-cichla",
+      "predator": "neotropic-cormorant",
+      "weight": 0.1
+    },
+    {
+      "prey": "pescada",
+      "predator": "neotropic-cormorant",
+      "weight": 0.1
+    },
+    {
+      "prey": "poecilia",
+      "predator": "neotropic-cormorant",
+      "weight": 0.1
+    },
+    {
+      "prey": "prochilodus-brevis",
+      "predator": "neotropic-cormorant",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "nile-tilapia",
+      "weight": 0.25
+    },
+    {
+      "prey": "insects",
+      "predator": "nile-tilapia",
+      "weight": 0.061029
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "nile-tilapia",
+      "weight": 0.197686
+    },
+    {
+      "prey": "ostracods",
+      "predator": "nile-tilapia",
+      "weight": 0.10641
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "nile-tilapia",
+      "weight": 0.04667
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nile-tilapia",
+      "weight": 0.19308
+    },
+    {
+      "prey": "rotifers",
+      "predator": "nile-tilapia",
+      "weight": 0.006667
+    },
+    {
+      "prey": "shrimp",
+      "predator": "nile-tilapia",
+      "weight": 0.024358
+    },
+    {
+      "prey": "detritus",
+      "predator": "ostracods",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ostracods",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-birds",
+      "weight": 0.3
+    },
+    {
+      "prey": "insects",
+      "predator": "other-birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "other-birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "other-birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-invertebrates",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-invertebrates",
+      "weight": 0.2
+    },
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.064447
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.070891
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.000356
+    },
+    {
+      "prey": "copepods",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.033645
+    },
+    {
+      "prey": "detritus",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.059744
+    },
+    {
+      "prey": "insects",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.184522
+    },
+    {
+      "prey": "melanoides-tuberculata",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.001852
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.128893
+    },
+    {
+      "prey": "ostracods",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.003446
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.115063
+    },
+    {
+      "prey": "pescada",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.032223
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.035433
+    },
+    {
+      "prey": "poecilia",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.064447
+    },
+    {
+      "prey": "rotifers",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.016112
+    },
+    {
+      "prey": "shrimp",
+      "predator": "peacock-bass-cichla",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "pescada",
+      "weight": 0.1
+    },
+    {
+      "prey": "insects",
+      "predator": "pescada",
+      "weight": 0.2
+    },
+    {
+      "prey": "ostracods",
+      "predator": "pescada",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimp",
+      "predator": "pescada",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "poecilia",
+      "weight": 0.2
+    },
+    {
+      "prey": "insects",
+      "predator": "poecilia",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "prochilodus-brevis",
+      "weight": 0.5
+    },
+    {
+      "prey": "ostracods",
+      "predator": "prochilodus-brevis",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "prochilodus-brevis",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "rotifers",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "rotifers",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimp",
+      "weight": 0.2
+    },
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "snowy-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "snowy-egret",
+      "weight": 0.25
+    },
+    {
+      "prey": "insects",
+      "predator": "snowy-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "leporinus-piau",
+      "predator": "snowy-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "snowy-egret",
+      "weight": 0.2
+    },
+    {
+      "prey": "peacock-bass-cichla",
+      "predator": "snowy-egret",
+      "weight": 0.15
+    },
+    {
+      "prey": "pescada",
+      "predator": "snowy-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "prochilodus-brevis",
+      "predator": "snowy-egret",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimp",
+      "predator": "snowy-egret",
+      "weight": 0.1
+    },
+    {
+      "prey": "astyanax-bimaculatus",
+      "predator": "striated-heron",
+      "weight": 0.05
+    },
+    {
+      "prey": "atherinidae-silversides",
+      "predator": "striated-heron",
+      "weight": 0.2
+    },
+    {
+      "prey": "leporinus-piau",
+      "predator": "striated-heron",
+      "weight": 0.1
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "striated-heron",
+      "weight": 0.1
+    },
+    {
+      "prey": "peacock-bass-cichla",
+      "predator": "striated-heron",
+      "weight": 0.3
+    },
+    {
+      "prey": "pescada",
+      "predator": "striated-heron",
+      "weight": 0.03
+    },
+    {
+      "prey": "poecilia",
+      "predator": "striated-heron",
+      "weight": 0.1
+    },
+    {
+      "prey": "prochilodus-brevis",
+      "predator": "striated-heron",
+      "weight": 0.07
+    },
+    {
+      "prey": "shrimp",
+      "predator": "striated-heron",
+      "weight": 0.05
+    }
+  ]
+}
