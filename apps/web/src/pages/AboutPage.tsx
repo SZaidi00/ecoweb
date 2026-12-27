@@ -570,6 +570,11 @@ const webSources = [
     href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/407_407_Tasmanian_Seamounts_Marine_Reserve_(1992).json',
     note: 'Bulman, Butler & Condie 2002 report to CSIRO Marine Research, Environment Australia and FRDC, A trophodynamic model for the Tasmanian Seamounts Marine Reserve (1992–1996 baseline; orange roughy and cold-water corals); balanced 25-group diet matrix of EcoBase #407 (dissemination_allow=true; official EcoBase host timed out globally on 2026-12-26, so official SOAP responses were obtained from the pinned GlobalPPREstimation mirror and cross-checked against AquaNet\'s graphml export and balanced trophic levels). All 25 groups kept 1:1 with 110 weighted diet-share links (114 positive cells minus 4 cannibalism self-loops; external Import shares of 0.20, 0.50 and 0.20 for pelagic sharks, tunas/billfishes and large pelagic fishes omitted without renormalisation); official balanced trophic levels and biomass (t/km² wet weight).',
   },
+  {
+    name: 'Tasmanian Waters',
+    href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/703_703_Tasmanian_waters_(1993).json',
+    note: 'Watson et al. 2013, Ecological Modelling 264:115-129 (DOI 10.1016/j.ecolmodel.2012.05.008; open author PDF at ecomarres.com/downloads/CERF.pdf); balanced 47-group diet matrix of EcoBase #703 (dissemination_allow=true; official EcoBase host timed out on 2026-12-26, so official SOAP-derived JSON was obtained from the pinned GlobalPPREstimation mirror, object-identical to model_diet_datas.json and cross-checked against Table 1 TLs/biomasses and Table 4 flow totals of the paper). 47 groups pooled along source guilds to 25 functional-group nodes with 144 weighted diet-share edges (334 positive cells = 321 off-diagonal links + 13 self-loops; within-pool and external Import shares omitted without renormalisation, Q = B×Q/B-weighted merges); official balanced trophic levels (Q-weighted on merges) and area-averaged biomass (t/km² wet weight).',
+  },
 ]
 
 function ArrowUpRightIcon() {
