@@ -1,6 +1,6 @@
 # Verification — Broadstone Stream, Ashdown Forest, England (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/broadstone-stream-research.md` (moved from `researched/broadstone-stream.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Woodward & Hildrew 2001 and Hildrew et al. 1985 citations only; no matrix opened then).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/broadstone-stream-research.md` (moved from `researched/broadstone-stream.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Woodward & Hildrew 2001 and Hildrew et al. 1985 citations only; no matrix opened then).
 
 ## Verdict table
 

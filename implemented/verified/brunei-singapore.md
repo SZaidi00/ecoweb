@@ -1,6 +1,6 @@
 # Verification — Brunei & Singapore (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/brunei-singapore-research.md` (moved from `researched/brunei-singapore.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/brunei-singapore-research.md` (moved from `researched/brunei-singapore.md`)
 **Ledger rows checked:** `singapore-reservoir-6-web` (Tier 2) and `brunei-shelf-ecopath` (Stage-1 rejected). Both rows existed in `ECOSYSTEMS.md` matching the research file.
 
 ## Verdict table
@@ -43,6 +43,10 @@ None new to investigate. (The paper's Dryad deposit `10.5061/dryad.jsxksn088` al
 
 ## Ledger outcome
 
-- `singapore-reservoir-6-web`: Stage-2 `Verified` column → `verified (spot check; corrected)`; `Researched` column path → `verified/brunei-singapore-research.md`; verdict file `verified/brunei-singapore.md`. Tier stays 2 (score 10).
-- `brunei-shelf-ecopath`: Stage-2 `Verified` column → rejection confirmed; `Researched` column path → `verified/brunei-singapore-research.md`. No `blocked` row (13 groups < 15 hard-gate failure).
-- Conveyor: ≥1 `verified` candidate survived → research file moved to `verified/brunei-singapore-research.md` (not `blocked/`).
+- `singapore-reservoir-6-web`: Stage-2 `Verified` column → `verified (spot check; corrected)`; `Researched` column path → `implemented/researched/brunei-singapore-research.md`; verdict file `implemented/verified/brunei-singapore.md` (archived after Stage 3). Tier stays 2 (score 10).
+- `brunei-shelf-ecopath`: Stage-2 `Verified` column → rejection confirmed; `Researched` column path → `implemented/researched/brunei-singapore-research.md`. No `blocked` row (13 groups < 15 hard-gate failure).
+- Conveyor: ≥1 `verified` candidate survived → research file moved to `implemented/researched/brunei-singapore-research.md` (not `blocked/`).
+
+## Stage 3 outcome (2026-12-27)
+
+- `singapore-reservoir-6-web` → **implemented** as `data/webs/freshwater/upper-peirce-reservoir.json` (22 nodes, 101 weighted edges, `empirical` badge with full simmr model-weight and odd-diet disclosures in `licenseNote`/node descriptions). Both region files archived here (`implemented/verified/` and `implemented/researched/`) because no actionable `verified` rows remain (`brunei-shelf-ecopath` is a confirmed rejection).

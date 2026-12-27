@@ -615,6 +615,56 @@ const webSources = [
     href: 'https://doi.org/10.1371/journal.pone.0200066',
     note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066 (links compiled from published diets in S1 Text; composite badge) via GATEWAy v1.0 (CC BY 4.0); single pool GJBP1 (40 taxa, 12 self-loops omitted) collapsed to its 25 trophic species with 123 qualitative edges — zero novel links and zero cross-group link loss.',
   },
+  {
+    name: 'Bridge Brook Lake',
+    href: 'https://mangal.io/api/v2/network/1222',
+    note: 'Havens 1992, Science 257(5073):1107–1109 (links literature-assigned presence/absence, unquantified) via open Mangal dataset 15, network 1222 (sampled 1984-06-01, pin 43.6, -74.6625); 75 source taxa pooled to 24 taxonomic/functional guild nodes with 96 qualitative edges (11 within-pool links omitted: 5 self-loops and 6 cross-member cyclopoid links).',
+  },
+  {
+    name: 'Broadstone Stream',
+    href: 'https://github.com/cran/cheddar/blob/master/data/pHWebs.RData',
+    note: 'Layer, Riede, Hildrew & Woodward 2010, Advances in Ecological Research 42:265–299 (links from gut contents plus literature and taxonomic-similarity inference, unquantified; composite badge); pHWebs$Broadstone via cheddar (BSD-2-Clause), 25 source taxa losslessly pooled to 18 nodes with 86 qualitative edges (6 cannibalism self-loops omitted).',
+  },
+  {
+    name: 'Upper Peirce Reservoir (Singapore)',
+    href: 'https://doi.org/10.3897/bdj.10.e86192',
+    note: 'Wilkinson et al. 2022, Biodiversity Data Journal 10:e86192 (CC BY 4.0); Reservoir 6 predation matrix from publisher Supplementary material 2, 22 nodes at source resolution with 101 weighted edges (0% qualitative). Weights are simmr isotope-mixing-model posterior medians, pruned and renormalised — model estimates with odd plant-heavy fish diets disclosed, not direct gut-content fractions.',
+  },
+  {
+    name: 'Herschel Island Tundra',
+    href: 'https://networks.skewed.de/net/gateway_foodwebs',
+    note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (doi:10.1038/nclimate2168; links synthesized from field/literature diets, composite badge) via GATEWAy v1.0 component Herschel (Brose 2018, CC BY 4.0); 23 source nodes 1:1 with 55 qualitative links (no aggregation), arthropods TL-1 quirk from 0 recorded diet links.',
+  },
+  {
+    name: 'Eastern Scotian Shelf 1980–1985',
+    href: 'https://publications.gc.ca/collections/collection_2012/mpo-dfo/Fs97-6-2520-eng.pdf',
+    note: 'Bundy 2004, Can. Tech. Rep. Fish. Aquat. Sci. 2520 (open PDF); pre-collapse 1980–1985 snapshot from Table 59 Final Diet Input (all 1,480 cells cross-checked against mass-balanced EcoBase #40 deposit via pinned GlobalPPREstimation mirror, live EcoBase timed out; dissemination_allow=true). 39 groups pooled to 25 functional groups along source stanzas/guilds, 245 weighted diet-share edges; 14 cannibalism self-loops, 9 within-pool cross-links and external Import (up to 41.8% on Trans. Pels) omitted without renormalisation; official balanced TLs (Table 61-verified) and standing biomass (t/km² wet weight).',
+  },
+  {
+    name: 'Newfoundland–Labrador Shelf 2J3KL (1985–1987)',
+    href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/655_655_Canada,_Grand_Banks_of_Newfoundland_(1985).json',
+    note: 'Bundy 2002, Fisheries Centre Research Reports 10(1):13–21 (DOI 10.14288/1.0074796); canonical balanced diet matrix of EcoBase #655 (dissemination_allow=true, obtained from pinned GlobalPPREstimation mirror because live EcoBase timed out and UBC PDF stream bot-challenged; field-identical to model_diet_datas.json). 31 groups / 278 raw positive cells (269 off-diagonal + 9 self-loops), 0 Import; 31→25 pooling to 25 functional-group nodes with 189 weighted diet-share edges (Q = B×Q/B-weighted consumer merges, not renormalised); official balanced TLs (recursion-verified to <1e-6) and biomass (t/km² wet weight).',
+  },
+  {
+    name: 'Northern Gulf of St. Lawrence 1985–1987',
+    href: 'https://publications.gc.ca/collections/collection_2012/mpo-dfo/Fs97-6-2497-eng.pdf',
+    note: 'Morissette et al. 2003, Can. Tech. Rep. Fish. Aquat. Sci. 2497 (open PDF for group list/period, Table 1 pp. 7–8); matrix = canonical mass-balanced EcoBase #116 deposit via pinned GlobalPPREstimation mirror (dissemination_allow=true, not report Tables 2–17 Mean/Min/Max/Est variants and not EcoBase #462). 32 groups / 277 raw positive cells (267 off-diagonal + 10 self-loops), 0 Import; pooled to 25 functional-group nodes (four seal species and cod size stanzas kept separate) with 177 weighted diet-share edges; official balanced TLs (recursion-verified) and biomass (t/km² wet weight).',
+  },
+  {
+    name: 'St. Lawrence Tide Pool PP2I3 (Pointe-au-Père)',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066; single cold-water pool PP2I3 (Pointe-au-Père) via GATEWAy v1.0 (CC BY 4.0, DOI 10.25829/idiv.283-3-756; composite badge — literature-compiled diets, methodology blank). 23 source taxa built 1:1 with zero merges/splits; 86 unique non-self qualitative links after omitting 7 self-loops (links mapped consumer→resource reversed to prey→predator); curator structural prey-averaged trophic levels.',
+  },
+  {
+    name: 'White River Sphagnum Fen Soil',
+    href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
+    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
+  },
+  {
+    name: 'Northern South China Sea Continental Shelf (1970s)',
+    href: 'https://doi.org/10.14288/1.0074894',
+    note: 'Cheung 2007 UBC PhD thesis (repository Issued 2011); EcoBase model #410 (1970s baseline, dissemination_allow=true, obtained from pinned GlobalPPREstimation mirror commit da23a5c2 because live EcoBase timed out). 38 groups pooled to 25 functional-group nodes with zero group splits (9 guild/stanza merges + 16 1:1 compartments) and 225 weighted diet-share edges (0% qualitative; all positive source weights incl. trace cells kept, rounded 6 d.p.). 16 cannibalism self-loops and 20 within-pool cross-links omitted without renormalisation (per-node emitted sums disclosed; all diet_imp=0); Q = B×Q/B consumption weighting for merged diets and official balanced TLs (recursion-matched to 0.00063); wet-weight biomass t/km²; verbatim source label quirks (Pinnipeds 35, Demesral fish) disclosed.',
+  },
 ]
 
 function ArrowUpRightIcon() {

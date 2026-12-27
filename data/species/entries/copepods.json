@@ -2,8 +2,8 @@
   "slug": "copepods",
   "name": "Copepods",
   "kind": "functional-group",
-  "description": "Copepod crustaceans. Functional group representing Appendix B's \"Copepoda\" row (Copepods compartment), pooled by the source and kept separate from its broad Zooplankton compartment. Aggregation statement: functional group pooling 1 source taxa (Copepods) because the source Appendix B Functional group classification (and, for selected merges, the merges stated above) groups them together. Trophic level 2.00 is computed from the curated qualitative links by prey-averaging (producers and detritus fixed at TL 1, with published Appendix B mean TL used only for consumer pools that have no cross-pool diet records in Appendix A). Feeding evidence in raw Appendix A: gut content 147 rows, in vitro observation 100, in situ observation 55 and 7 untagged rows.",
-  "sourceWeb": "potter-cove",
+  "description": "Small crustacean zooplankton (subclass Copepoda). Functional group pooling copepod taxa (rotifers and cladocerans are not in this matrix compartment: the matrix label is explicitly 'copepoda') at subclass resolution. Source label note: Metadata.csv Taxa code is 'zooplankton', renamed 'copepoda' in the matrix; Methods II notes Copepoda was difficult to isolate for SIA and given a sample-size exception. Model weights come from Reservoir 6 Predation Matrix.csv (prey share of this consumer's diet; emitted in-web weights sum to 1.000000), computed as simmr isotope-mixing-model posterior medians pruned at (1/N)*0.25 and renormalised \u2014 not raw gut-content percentages. Food sources (4): Phytoplankton 28.7%, Benthic algae 27.4%, Riparian plants 26.7%, Riparian grasses 17.1%. Eaten by 7 consumer(s) in the matrix. Trophic level 2.00 is computed from the published matrix by the linear food-chain recursion (producers = 1; the method behind NetIndices::TrophInd in the authors' script) and rounded to 2 decimals; the paper prints no TL table.",
+  "sourceWeb": "upper-peirce-reservoir",
   "notes": [
     "Both nodes are explicitly the same three species - Calanus glacialis, C. hyperboreus and C. finmarchicus; the Hudson Bay node also pools smaller copepod kin."
   ],
@@ -72,6 +72,15 @@
       "web": "potter-cove",
       "webName": "Potter Cove",
       "biome": "marine",
+      "node": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
+    {
+      "web": "upper-peirce-reservoir",
+      "webName": "Upper Peirce Reservoir",
+      "biome": "freshwater",
       "node": "copepods",
       "displayName": "Copepods",
       "kind": "functional-group",

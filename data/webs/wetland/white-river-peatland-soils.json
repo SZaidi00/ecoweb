@@ -1,0 +1,475 @@
+{
+  "meta": {
+    "id": "white-river-peatland-soils",
+    "name": "White River Sphagnum Fen Soil",
+    "location": "Sphagnum-dominated fen near White River, Ontario, Canada",
+    "biome": "wetland",
+    "lat": 48.35,
+    "lng": -85.35,
+    "provenance": "empirical",
+    "tagline": "Losing fungi collapses 11 soil groups in three waves in this boreal peatland's hidden web",
+    "citations": [
+      "Barreto, C., Buchkowski, R.W. & Lindo, Z. (2024). Restructuring of soil food webs reduces carbon storage potential in boreal peatlands. Soil Biology and Biochemistry 193: 109413. https://doi.org/10.1016/j.soilbio.2024.109413 (primary study; open Supplementary Information Tables S1–S4 at https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx — Table S4 Sphagnum fen – Control carbon flux matrix for all 36 edge weights and Table S1 Sphagnum Control standing biomasses for all 18 nodes; Table S2 preferences and Table S3 parameters cross-checked).",
+      "Potapov, A.M., Beaulieu, F., Birkhofer, K. et al. (2022). Feeding habits and multifunctional classification of soil-associated consumers from protists to vertebrates. Biological Reviews 97: 1057–1117. https://doi.org/10.1111/brv.12832 (feeding-habit and preference framework cited in Table S2 footnote).",
+      "Hunt, H.W., Coleman, D.C., Ingham, E.R. et al. (1987). The detrital food web in a shortgrass prairie. Biology and Fertility of Soils 3: 57–68; de Ruiter, P.C., Van Veen, J.A., Moore, J.C., Brussaard, L. & Hunt, H.W. (1993). Calculation of nitrogen mineralization in soil food webs. Plant & Soil 157: 263–273; Moore, J.C. & de Ruiter, P.C. (2012). Energetic Food Webs. Oxford University Press (physiological parameter sources cited by Table S3 footnote)."
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.soilbio.2024.109413",
+    "licenseNote": "Single scenario of one site (Sphagnum-dominated fen, Control un-warmed treatment) from Barreto, Buchkowski & Lindo (2024), Soil Biology and Biochemistry 193:109413. Empirical model synthesis: node biomasses are site-measured (allometry- and conversion-factor-derived from field sampling) and reported in g C/m² in Table S1 (Sphagnum-dominated fen, Control temperature column; all 18 values present and non-missing in this scenario), whereas feeding links/preferences come from literature plus Potapov et al. (2022) — NOT pairwise field observations at the plots — and carbon fluxes are model-simulated. Provenance badge is 'empirical' (single study at one site, per Stage-2 'empirical model synthesis' spec; schema enum has no separate model-synthesis value). Matrix source: publisher Supplementary Information 1-s2.0-S0038071724001020-mmc1.docx (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx; 5,002,085 bytes, MD5 1cf05f09517b3adf023e2ec7aafbfded), Table S4 'Sphagnum fen – Control' modeled carbon flux matrix in g C/m²/yr. The six Table S4 matrices are embedded EMF vector images (word/media/image4.emf–image9.emf; image4.emf mapped via document.xml rId10 directly after the 'Sphagnum fen – Control' caption); cells were extracted programmatically from EMR_EXTTEXTOUTW vector text records using exact character-center column alignment (max center residual 2.0 units vs 54-unit column pitch; all 18×18 cells present per matrix; no OCR). Orientation verified: rows = consumers (left axis label 'Consumer'), columns = resources ('Resource'), so edge prey = column resource and predator = row consumer. Low-quality detritus and High-quality detritus rows are all zero (basal pools; detrital input enters via mortality d and external litter, and living aboveground plants are not nodes in this 18-node model — none added). Weights: 36 strictly positive off-diagonal cells (zero diagonal self-loops) become 36 weighted edges, weight = consumer's flux from that prey divided by the sum of its positive fluxes across all 18 resources (i.e. modeled diet share of carbon intake; row sums rounded to 6 decimal places all equal exactly 1.000000, minimum weight 0.000012 so no positive flux rounds to zero; never renormalized afterwards). Source citation for every weight: Table S4 Sphagnum fen – Control row predator, column prey. Table S2 vs Table S4 discrepancy fully disclosed: Table S2 is a static preference matrix (printed values 1, 0.5, 0.7, 0.3 — feeding preferences relative to prey availability, NOT diet shares summing to 1 per consumer; its caption omits 0.5 though 0.5 appears three times on the Omnivorous Nematoda row over NemPre, NemBac and NemFun, gridSpan=1 verified). Using Table S2 numbers as weights or equal shares would misstate modeled diets, and S2's printed rows also disagree with the model's realized Control fluxes in Table S4. The 13 S2 links with zero S4 Sphagnum Control flux are (consumer<-prey, S2 preference): Pseudo<-NemPre (1.0), Pseudo<-NemBac (1.0), Pseudo<-NemFun (1.0), Pseudo<-NemOmn (1.0), Zerco<-Spider (1.0), Zerco<-Pseudo (1.0), Zerco<-FunPro (1.0), Zerco<-Astig (1.0), Zerco<-OribEdi (1.0), Zerco<-Coll (1.0), NemOmn<-NemPre (0.5), NemOmn<-NemBac (0.5), NemOmn<-NemFun (0.5). The 11 positive S4 flux links absent from S2 are (consumer<-prey): Pseudo<-FunPro, Pseudo<-Astig, Pseudo<-OribEdi, Pseudo<-Coll, Predmite<-FunPro, Predmite<-Astig, Predmite<-OribEdi, Zerco<-NemPre, Zerco<-NemBac, Zerco<-NemFun, Zerco<-NemOmn. In particular Table S2's printed Pseudo and Zerco rows appear transposed/shuffled relative to model behavior (S2 Zerco eating spiders/pseudoscorpions/mites — the Stage-2 Note 3 quirk — and zero nematodes, vs S4 Zerco eating only nematodes). Rather than silently rerouting S2 links, this web takes its edges and diet weights entirely from ONE authoritative scenario table, Table S4 Sphagnum Control, and documents both S2 differences here and in affected node descriptions. Also in S4 Control, Spider, Pseudo and Predmite share identical relative diet shares (87.42% OribEdi, 8.13% FunPro, 4.41% Coll, 0.04% Astig) because all three carry preference 1 on the same four prey and flux scales with prey biomass. Biomass caveats per Stage 2: LowDet and HighDet have identical printed biomass (135,707 g C/m²) in Sphagnum fen across all scenarios because total peat carbon was split evenly by assumption — kept verbatim, distinguished by site-measured C:N (57.25 vs 18.81). Warming scenarios and the Carex fen (where biomass cells are '-' or 0.00000 for some nodes) were not merged in. Trophic levels are NOT printed by the source (Table S3 gives d/a/p/C:N, not TLs); computed here by Ecopath prey-averaged recursion TL_j = 1 + sum_i(w_ij*TL_i) with LowDet/HighDet fixed at TL 1 and consumer weights summing to 1, rounded to 2 decimals (range 1.00–4.13; 0 trophic-level inversions). metrics.biomass units: g C/m² standing carbon biomass as printed in Table S1. Pin coordinate conflict (Stage-2 Note 1): literature prints 48°21'N 84°20'W in most citations vs 48°21'N 85°21'W in Dieleman 2014 / Barreto 2021 Syst. Appl. Acarol.; Figure S1 is a schematic plot-layout diagram with no geographic coordinates. Used Stage-2 fallback (48.35, -85.35) and flag conflict: White River town lies at ~48.58, -85.27 and fens are described ~40 km SW, consistent with ~85.3°W rather than 84°20'W (which would sit ~70 km east of White River). License & reuse: article published CC BY-NC-ND per publisher record; underlying data facts (biomass, fluxes, parameters) transcribed with full attribution — cite Barreto, Buchkowski & Lindo (2024) doi:10.1016/j.soilbio.2024.109413, Potapov et al. (2022) doi:10.1111/brv.12832, and Table S3 physiological parameter sources Hunt et al. (1987), de Ruiter et al. (1993) and Moore & de Ruiter (2012). Simulator note: removal simulation models structural dependency (equal-share substitution is not applied because all edges are weighted), not population dynamics or carbon-storage rate predictions.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "spiders",
+      "displayName": "Spiders",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Ground-dwelling spiders (Araneae) collected by Tullgren funnel extraction from fen peat cores. Functional group pooling all spider species sampled at the site because the model assigned diets at the trophic-group level; body sizes were measured on pooled individuals using spider length–mass allometry. In this Sphagnum Control web, spiders are top predators with no modeled consumers, eating mainly Edible Oribatida (87.4% of modeled carbon intake). Functional group kept 1:1 with source code \"Spider\" (Table S1 label \"Spiders\"), not merged or split. Standing biomass: 0.51504 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 4, death rate d = 0.5, assimilation a = 60%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.51504
+      },
+      "layout": {
+        "x": 16,
+        "y": 86.62
+      }
+    },
+    {
+      "id": "pseudoscorpions",
+      "displayName": "Pseudoscorpions",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Soil pseudoscorpions (Pseudoscorpiones). Functional group pooling all pseudoscorpion individuals collected at the site into the source's single Pseudoscorpions compartment because diets were assigned per trophic group; body mass estimated from pooled measurements using the Höfer and Ott (2009) equation. Eats mites and springtails in the modeled Control fluxes, with Edible Oribatida contributing 87.4% of intake. (Note: Table S2's printed Pseudo row lists nematodes, but the realized Table S4 Sphagnum Control flux matrix models it feeding on the same mite/springtail guild as spiders; this web uses Table S4.) Functional group kept 1:1 with source code \"Pseudo\" (Table S1 label \"Pseudoscorpions\"), not merged or split. Standing biomass: 0.00368 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 4, death rate d = 0.5, assimilation a = 60%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.00368
+      },
+      "layout": {
+        "x": 52,
+        "y": 86.62
+      }
+    },
+    {
+      "id": "arthropod-feeding-mites",
+      "displayName": "Arthropod-feeding mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Predatory arthropod-feeding mesostigmatid mites (Mesostigmata, excluding Zerconidae). Functional group pooling predatory mesostigmatid morphotypes (body size averaged across about 10 arthropod-feeding morphotypes) because the source separated Mesostigmata into arthropod predators versus nematode specialists. In Sphagnum Control it feeds on Edible Oribatida (87.4%), fungivorous prostigmatid mites (8.1%), Collembola (4.4%) and trace astigmatid mites. (Table S2 printed only a Collembola link on this row; Table S4 realized fluxes supply the full diet used here.) Functional group kept 1:1 with source code \"Predmite\" (Table S1 label \"Arthropod-feeding mites\"), not merged or split. Standing biomass: 0.00233 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.84, assimilation a = 60%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.00233
+      },
+      "layout": {
+        "x": 35,
+        "y": 86.62
+      }
+    },
+    {
+      "id": "nematode-feeding-mites",
+      "displayName": "Nematode-feeding mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Nematode-specialist mites of family Zerconidae (Zerco). Functional group pooling Zerconidae species because the source treated nematode-specialist mesostigmatids as one trophic group; body-size estimates drew on about 10 arthropod-feeding morphotypes and 3 species-level Zerconidae identifications, one of which (Parazercon radiatus) was 98% dominant in its sample set. In Sphagnum Control fluxes it eats fungivorous nematodes (64.8%), omnivorous nematodes (18.4%), predatory nematodes (12.0%) and bacterivorous nematodes (4.8%). (Table S2's printed Zerco row anomalously lists spiders, mites and springtails with no nematodes — flagged at Stage 2 — whereas Table S4's realized model fluxes feed it on nematodes as its name and model grouping intend.) Functional group kept 1:1 with source code \"Zerco\" (Table S1 label \"Nematode-feeding mites\"), not merged or split. Standing biomass: 0.00021 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.84, assimilation a = 90%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.00021
+      },
+      "layout": {
+        "x": 76,
+        "y": 90.12
+      }
+    },
+    {
+      "id": "fungivorous-prostigmata",
+      "displayName": "Fungivorous Prostigmata",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fungivorous mites of the order Prostigmata (FunPro). Functional group pooling fungivorous prostigmatid mites (body size averaged over about 20 morphospecies) because the source classified Prostigmata by feeding habit into fungivores and predators and modeled only the fungivorous group. Feeds entirely on Fungi (100% of modeled carbon intake) and is eaten by spiders, pseudoscorpions and arthropod-feeding mites. Functional group kept 1:1 with source code \"FunPro\" (Table S1 label \"Fungivorous Prostigmata\"), not merged or split. Standing biomass: 0.00158 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.84, assimilation a = 50%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.00158
+      },
+      "layout": {
+        "x": 8,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "astigmata-mites",
+      "displayName": "Astigmata",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Mites of the order Astigmata (Astig). Functional group pooling all astigmatid mites sampled into one taxonomic trophic group because the source modeled Astigmata as one order-level guild; low site abundance meant body size was measured on a single pooled group rather than species-by-species. Feeds 100% on Fungi and is a minor prey item of spiders, pseudoscorpions and arthropod-feeding mites. Functional group kept 1:1 with source code \"Astig\" (Table S1 label \"Astigmata\"), not merged or split. Standing biomass: 1e-05 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.84, assimilation a = 50%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 1e-05
+      },
+      "layout": {
+        "x": 38,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "edible-oribatid-mites",
+      "displayName": "Edible Oribatida",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Oribatid mites classed by the authors as edible/palatable to predators (OribEdi). Functional group pooling the source's \"edible\" oribatid species set — oribatids were identified to species level at each site, then grouped into Edible versus Non-edible Oribatida compartments because predator avoidance/palatability differed and diets were modeled per group. Fungivorous (100% Fungi in S4) and the single most important prey base of the three larger predatory arthropod guilds (87.4% of their intake each). Functional group kept 1:1 with source code \"OribEdi\" (Table S1 label \"Edible Oribatida\"), not merged or split. Standing biomass: 0.01695 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.2, assimilation a = 50%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.01695
+      },
+      "layout": {
+        "x": 18,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "non-edible-oribatid-mites",
+      "displayName": "Non-edible Oribatida",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Oribatid mites classed by the authors as non-edible to the modeled predators (OribNEdi). Functional group pooling the source's \"non-edible\" oribatid species set, kept separate from Edible Oribatida because palatability to predators differed. Feeds on Fungi (100%), and receives zero predatory carbon flux from all consumers in Table S4 — its carbon returns to detritus through mortality (Table S3 death rate d = 1.2 yr⁻¹, matching the 300-day lifespan used in SI). Functional group kept 1:1 with source code \"OribNEdi\" (Table S1 label \"Non-edible Oribatida\"), not merged or split. Standing biomass: 0.01857 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.2, assimilation a = 50%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.01857
+      },
+      "layout": {
+        "x": 28,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "collembola-springtails",
+      "displayName": "Collembola",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Springtails (Collembola). Functional group pooling 30 springtail morphotypes across five families (Hypogastruridae, Onychiuridae, Isotomidae, Entomobryidae and Sminthuridae) because the source modeled springtails as one trophic group, applying family-specific length–weight allometries. Feeds on Fungi (100%) and is a minor prey item (4.4% of intake) of spiders, pseudoscorpions and arthropod-feeding mites. Functional group kept 1:1 with source code \"Coll\" (Table S1 label \"Collembola\"), not merged or split. Standing biomass: 0.00085 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 8, death rate d = 1.84, assimilation a = 50%, production efficiency p = 35%.",
+      "metrics": {
+        "biomass": 0.00085
+      },
+      "layout": {
+        "x": 48,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "predatory-nematodes",
+      "displayName": "Predatory Nematoda",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Predaceous nematodes (NemPre). Functional group pooling predatory nematode taxa assigned by mouthpart morphology (following Tarjan et al. 1977 and Bongers 1994) because the model resolved nematodes by feeding group rather than genus. In Sphagnum Control Table S4 fluxes its diet is >99.9% Protists with tiny modeled fluxes from bacterivorous, fungivorous and omnivorous nematodes (trace shares below 0.02%); eaten by nematode-feeding mites. Functional group kept 1:1 with source code \"NemPre\" (Table S1 label \"Predatory Nematoda\"), not merged or split. Standing biomass: 8e-05 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 10, death rate d = 1.6, assimilation a = 50%, production efficiency p = 37%.",
+      "metrics": {
+        "biomass": 8e-05
+      },
+      "layout": {
+        "x": 90,
+        "y": 86.62
+      }
+    },
+    {
+      "id": "bacterivorous-nematodes",
+      "displayName": "Bacterivorous Nematoda",
+      "kind": "functional-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bacterial-feeding nematodes (NemBac). Functional group pooling bacterivorous nematode taxa because the model grouped taxa by mouthpart feeding type per the source's four nematode guilds. Feeds mainly on Bacteria (81.1% of modeled carbon intake) plus Protists (18.9%) in Sphagnum Control, and is consumed by nematode-feeding mites and predatory nematodes. Functional group kept 1:1 with source code \"NemBac\" (Table S1 label \"Bacterivorous Nematoda\"), not merged or split. Standing biomass: 3e-05 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 10, death rate d = 4.36, assimilation a = 60%, production efficiency p = 37%.",
+      "metrics": {
+        "biomass": 3e-05
+      },
+      "layout": {
+        "x": 92,
+        "y": 64.86
+      }
+    },
+    {
+      "id": "fungivorous-nematodes",
+      "displayName": "Fungivorous Nematoda",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fungal-feeding nematodes (NemFun). Functional group pooling fungivorous nematode taxa because the model grouped taxa by mouthpart feeding type into the source's fungivorous nematode compartment. Feeds entirely on Fungi (100% of modeled carbon intake) and is the main prey (64.8% share) of nematode-feeding mites, and also eaten by predatory nematodes. Functional group kept 1:1 with source code \"NemFun\" (Table S1 label \"Fungivorous Nematoda\"), not merged or split. Standing biomass: 0.00044 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 10, death rate d = 1.92, assimilation a = 38%, production efficiency p = 37%.",
+      "metrics": {
+        "biomass": 0.00044
+      },
+      "layout": {
+        "x": 60,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "omnivorous-nematodes",
+      "displayName": "Omnivorous Nematoda",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Omnivorous nematodes (NemOmn). Functional group pooling nematodes with mixed feeding habits because the model grouped taxa by mouthpart feeding type into one omnivore compartment. In Sphagnum Control its realized Table S4 diet is Fungi (85.8%), Bacteria (11.5%) and Protists (2.7%); the 0.5 feeding preferences printed in Table S2 on other nematodes yield zero realized flux on those nematode prey in this scenario. Eaten by nematode-feeding mites and predatory nematodes. Functional group kept 1:1 with source code \"NemOmn\" (Table S1 label \"Omnivorous Nematoda\"), not merged or split. Standing biomass: 0.00012 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 10, death rate d = 2.68, assimilation a = 60%, production efficiency p = 37%.",
+      "metrics": {
+        "biomass": 0.00012
+      },
+      "layout": {
+        "x": 82,
+        "y": 60.56
+      }
+    },
+    {
+      "id": "protists",
+      "displayName": "Protists",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Heterotrophic soil protists (Protist). Functional group pooling protist taxa as the source's single microbial-protist compartment because protists were modeled as one broad trophic group (biomass estimated from protist body-mass estimates in Jassey et al. 2015 using Weisse et al. 1990 conversion factors, rather than species-level counts). Feeds entirely on Bacteria (100% of modeled carbon intake) and links the bacterial channel to bacterivorous, omnivorous and predatory nematodes. Functional group kept 1:1 with source code \"Protist\" (Table S1 label \"Protists\"), not merged or split. Standing biomass: 2.59 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 7, death rate d = 6, assimilation a = 95%, production efficiency p = 40%.",
+      "metrics": {
+        "biomass": 2.59
+      },
+      "layout": {
+        "x": 72,
+        "y": 59.75
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Heterotrophic peat bacteria (Bact). Functional group pooling all bacterial taxa into one decomposer compartment because the model used broad microbial PLFA groups rather than species (assigned through phospholipid fatty acid, PLFA, analysis per SI). Consumes Low-quality detritus (30%) and High-quality detritus (70% of modeled carbon intake) and is grazed by bacterivorous and omnivorous nematodes and protists. Biomass is large and comparatively stable across warming scenarios in the source model. Functional group kept 1:1 with source code \"Bact\" (Table S1 label \"Bacteria\"), not merged or split. Standing biomass: 10.94 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 4, death rate d = 6, assimilation a = 100%, production efficiency p = 30%.",
+      "metrics": {
+        "biomass": 10.94
+      },
+      "layout": {
+        "x": 68,
+        "y": 32.88
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Saprotrophic peat fungi (Fungi). Functional group pooling fungal taxa into one decomposer compartment because the model used broad microbial PLFA groups rather than species (PLFA analysis per SI). Decomposes Low-quality detritus (70%) and High-quality detritus (30% of modeled carbon intake) and is the web's central basal hub: seven consumer groups eat fungi in Sphagnum Control. The paper highlights fungal biomass loss under warming in this fungal-dominated Sphagnum site. Functional group kept 1:1 with source code \"Fungi\" (Table S1 label \"Fungi\"), not merged or split. Standing biomass: 81.21 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 10, death rate d = 1.2, assimilation a = 100%, production efficiency p = 30%.",
+      "metrics": {
+        "biomass": 81.21
+      },
+      "layout": {
+        "x": 32,
+        "y": 32.88
+      }
+    },
+    {
+      "id": "low-quality-detritus",
+      "displayName": "Low-quality detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Refractory, nitrogen-poor peat organic matter (LowDet; C:N ratio 57.25 from site measurements in Table S3). Functional group representing one of the source's two basal detritus compartments, which pool dead organic matter by chemical quality because decomposers show strong detrital-quality preferences. Receives dead unconsumed biomass via source death rates (SI ¶74) and is eaten by Fungi (70% preference share) and Bacteria (30%). Standing biomass 135,707 g C/m² equals high-quality detritus because the source split total peat C evenly between quality pools (a modeling assumption, not a measurement of two identical pools). Functional group kept 1:1 with source code \"LowDet\" (Table S1 label \"Low-quality detritus\"), not merged or split. Standing biomass: 135707 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 57.25, death rate d = 0, assimilation a = 100%, production efficiency p = 100%.",
+      "metrics": {
+        "biomass": 135707.0
+      },
+      "layout": {
+        "x": 32,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "high-quality-detritus",
+      "displayName": "High-quality detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Labile, nitrogen-rich peat organic matter (HighDet; C:N ratio 18.81 from site measurements in Table S3). Functional group representing the source's second basal detritus compartment, separated from low-quality detritus because decomposers respond to its lower C:N and higher decomposability. Eaten by Bacteria (70% preference share) and Fungi (30%). Its standing biomass (135,707 g C/m²) is printed identically to Low-quality detritus as a source modeling assumption (total peat C split equally); aboveground living plants are outside the source's 18-node belowground matrix and are not added here. Functional group kept 1:1 with source code \"HighDet\" (Table S1 label \"High-quality detritus\"), not merged or split. Standing biomass: 135707 g C/m² (Table S1 Sphagnum Control); Table S3 C:N = 18.81, death rate d = 0, assimilation a = 100%, production efficiency p = 100%.",
+      "metrics": {
+        "biomass": 135707.0
+      },
+      "layout": {
+        "x": 68,
+        "y": 6.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "fungivorous-prostigmata",
+      "predator": "spiders",
+      "weight": 0.08132
+    },
+    {
+      "prey": "astigmata-mites",
+      "predator": "spiders",
+      "weight": 0.000383
+    },
+    {
+      "prey": "edible-oribatid-mites",
+      "predator": "spiders",
+      "weight": 0.874212
+    },
+    {
+      "prey": "collembola-springtails",
+      "predator": "spiders",
+      "weight": 0.044085
+    },
+    {
+      "prey": "fungivorous-prostigmata",
+      "predator": "pseudoscorpions",
+      "weight": 0.081019
+    },
+    {
+      "prey": "astigmata-mites",
+      "predator": "pseudoscorpions",
+      "weight": 0.000388
+    },
+    {
+      "prey": "edible-oribatid-mites",
+      "predator": "pseudoscorpions",
+      "weight": 0.87409
+    },
+    {
+      "prey": "collembola-springtails",
+      "predator": "pseudoscorpions",
+      "weight": 0.044503
+    },
+    {
+      "prey": "fungivorous-prostigmata",
+      "predator": "arthropod-feeding-mites",
+      "weight": 0.081302
+    },
+    {
+      "prey": "astigmata-mites",
+      "predator": "arthropod-feeding-mites",
+      "weight": 0.000382
+    },
+    {
+      "prey": "edible-oribatid-mites",
+      "predator": "arthropod-feeding-mites",
+      "weight": 0.874237
+    },
+    {
+      "prey": "collembola-springtails",
+      "predator": "arthropod-feeding-mites",
+      "weight": 0.044079
+    },
+    {
+      "prey": "predatory-nematodes",
+      "predator": "nematode-feeding-mites",
+      "weight": 0.12
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "nematode-feeding-mites",
+      "weight": 0.048
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "nematode-feeding-mites",
+      "weight": 0.648
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "nematode-feeding-mites",
+      "weight": 0.184
+    },
+    {
+      "prey": "fungi",
+      "predator": "fungivorous-prostigmata",
+      "weight": 1.0
+    },
+    {
+      "prey": "fungi",
+      "predator": "astigmata-mites",
+      "weight": 1.0
+    },
+    {
+      "prey": "fungi",
+      "predator": "edible-oribatid-mites",
+      "weight": 1.0
+    },
+    {
+      "prey": "fungi",
+      "predator": "non-edible-oribatid-mites",
+      "weight": 1.0
+    },
+    {
+      "prey": "fungi",
+      "predator": "collembola-springtails",
+      "weight": 1.0
+    },
+    {
+      "prey": "bacterivorous-nematodes",
+      "predator": "predatory-nematodes",
+      "weight": 1.2e-05
+    },
+    {
+      "prey": "fungivorous-nematodes",
+      "predator": "predatory-nematodes",
+      "weight": 0.00017
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predatory-nematodes",
+      "weight": 4.8e-05
+    },
+    {
+      "prey": "protists",
+      "predator": "predatory-nematodes",
+      "weight": 0.99977
+    },
+    {
+      "prey": "protists",
+      "predator": "bacterivorous-nematodes",
+      "weight": 0.188889
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bacterivorous-nematodes",
+      "weight": 0.811111
+    },
+    {
+      "prey": "fungi",
+      "predator": "fungivorous-nematodes",
+      "weight": 1.0
+    },
+    {
+      "prey": "protists",
+      "predator": "omnivorous-nematodes",
+      "weight": 0.027392
+    },
+    {
+      "prey": "bacteria",
+      "predator": "omnivorous-nematodes",
+      "weight": 0.115125
+    },
+    {
+      "prey": "fungi",
+      "predator": "omnivorous-nematodes",
+      "weight": 0.857483
+    },
+    {
+      "prey": "bacteria",
+      "predator": "protists",
+      "weight": 1.0
+    },
+    {
+      "prey": "low-quality-detritus",
+      "predator": "bacteria",
+      "weight": 0.300015
+    },
+    {
+      "prey": "high-quality-detritus",
+      "predator": "bacteria",
+      "weight": 0.699985
+    },
+    {
+      "prey": "low-quality-detritus",
+      "predator": "fungi",
+      "weight": 0.700029
+    },
+    {
+      "prey": "high-quality-detritus",
+      "predator": "fungi",
+      "weight": 0.299971
+    }
+  ]
+}

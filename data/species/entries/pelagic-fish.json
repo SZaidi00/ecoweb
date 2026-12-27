@@ -2,8 +2,8 @@
   "slug": "pelagic-fish",
   "name": "Pelagic fish",
   "kind": "functional-group",
-  "description": "Functional group pooling trevally, tuna, mackerel and whiting (Table B components), because the source combined these pelagic fish into one diet and biomass compartment (#4). Documented in-web diet shares: Zooplankton (60.0%), Demersal fish (12.1%), Jellyfish (11.2%), Sand crab (10.0%), Macroalgae (1.5%), Fishery discards (0.7%), Macrobenthos (0.5%) (emitted in-web weights sum to 0.960 after omitted within-group cannibalism self-loop 0.04). Trophic level = 3.5 (published S2 Table D). Reported standing biomass (metrics.biomass) = 0.43 t/km\u00b2 (S2 Table D).",
-  "sourceWeb": "moreton-bay",
+  "description": "Pelagic fish. Functional group pooling source compartments 29 'Pelagic fish (less than 30cm)'; 30 'Juvenile large pelagic fish'; 31 'Pelagic fish (30+cm)' (verbatim labels, including any source spelling/stage quirks), because the 38-group Ecopath deposit exceeds the 25-node curated ceiling and these compartments belong to the same source fish/invertebrate guild or size-stanza series; no group was split and no species were invented (taxon_descr is empty in the deposit). Main in-web foods (unrenormalized diet shares): Zooplankton 56.2%, Phytoplankton 15.7%, Detritus 7.1%, Non-cephalopod molluscs 5.5%, Crabs 2.3%. Omitted without renormalization: 3.83% cross-member within-pool predation (prey inside this same merged pool) and 1.10% cannibalism self-loops, so emitted in-web weights sum to 0.9507 of the modelled diet (pool Q-weighted raw column sum 0.99999). Standing biomass is 1.311118 t/km\u00b2 wet weight (metrics.biomass, summed over pooled compartments from the model deposit).",
+  "sourceWeb": "northern-south-china-sea-1970",
   "occurrences": [
     {
       "web": "moreton-bay",
@@ -13,6 +13,15 @@
       "displayName": "Pelagic fish",
       "kind": "functional-group",
       "trophicLevel": 3.5
+    },
+    {
+      "web": "northern-south-china-sea-1970",
+      "webName": "Northern South China Sea Continental Shelf (1970s)",
+      "biome": "marine",
+      "node": "pelagic-fish",
+      "displayName": "Pelagic fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.86
     }
   ]
 }

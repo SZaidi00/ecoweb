@@ -6,7 +6,7 @@ An open-source, interactive web app that lets a general audience explore real-wo
 
 ## Features
 
-- **An atlas of real ecosystems** — 116 curated food webs across eight biomes (marine, estuary, freshwater, wetland, forest, grassland, desert, tundra), pole to equator, each built from published studies with full citations and a provenance badge.
+- **An atlas of real ecosystems** — more than 100 curated food webs across eight biomes (marine, estuary, freshwater, wetland, forest, grassland, desert, tundra), pole to equator, each built from published studies with full citations and a provenance badge.
 - **Species Focus View** — select any species to light up its direct prey and predators while the rest of the web dims; trace dependencies down to the producers.
 - **Cascade Mode** — remove a species and watch a staggered ripple of effects through the web: who starves, who struggles, who is released. Clearly labeled as structural dependency, not population prediction.
 - **Honest science** — nodes follow the groups the source studies measured (the "Salmon" node pools five Pacific salmon species), sometimes merged further to stay within 25 nodes, and each group says what it pools. We never invent resolution the data doesn't have. Edges with unquantified strength are drawn dashed.

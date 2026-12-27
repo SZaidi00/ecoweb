@@ -1,0 +1,1386 @@
+{
+  "meta": {
+    "id": "newfoundland-labrador-shelf-1985",
+    "name": "Newfoundland–Labrador Shelf 2J3KL (1985–1987)",
+    "location": "NAFO divisions 2J3KL: Labrador and northeast Newfoundland shelf, Canada",
+    "biome": "marine",
+    "lat": 49.5,
+    "lng": -52.5,
+    "provenance": "empirical",
+    "tagline": "NAFO 2J3KL shelf in 1985–87, before the 1992 moratorium: capelin stock 16.1 t/km² feeds cod and seals",
+    "citations": [
+      "Bundy, A. (2002). Adaptation of a Newfoundland-Labrador Ecopath model for 1985–1987 in statistical area 2J3KLNO to the area 2J3KL. Pp. 13–21 in Pitcher, T.J., Vasconcellos, M., Heymans, S.J.J., Brignall, C. & Haggan, N. (eds), Information supporting past and present ecosystem models of Northern British Columbia and the Newfoundland shelf. Fisheries Centre Research Reports 10(1): 13–21 (volume 116 p.), University of British Columbia, Vancouver. UBC cIRcle item: https://open.library.ubc.ca/solrdv/cIRcle/collections/52383/items/1.0074796 (volume DOI 10.14288/1.0074796).",
+      "EcoBase model #655 (\"Canada, Grand Banks of Newfoundland\", depositor A. Bundy, model_year 1985, model_period 3, num_group 31, area 367,542 km², dissemination_allow = true). Official deposit JSON from public cache mirror idocarmel1/GlobalPPREstimation pinned at commit 7b2989fa2afce05130a198f67901d94c48cf7eec: https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/655_655_Canada,_Grand_Banks_of_Newfoundland_(1985).json and source_data/model_datas.json (balanced TLs; live EcoBase timed out and UBC PDF stream bot-challenged at curation on 2026-12-27)."
+    ],
+    "sourceUrl": "https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/655_655_Canada,_Grand_Banks_of_Newfoundland_(1985).json",
+    "licenseNote": "Empirical Ecopath model snapshot: EcoBase #655, mid-1980s (1985–1987) NAFO 2J3KL (2J3KLNO model lineage re-parameterised to area 2J3KL), NOT the Grand Banks alone (2J3KL spans southern Labrador through northeast Newfoundland shelf; label follows Stage-2 geography correction). Matrix access & provenance (Stage 3, 2026-12-27 — resolves Stage-2 unverified matrix gate): live EcoBase XML/SOAP hosts timed out on TCP connect and UBC cIRcle PDF stream returned an Akamai bot-challenge HTML page, so the canonical official EcoBase #655 deposit JSON was obtained from public GitHub mirror idocarmel1/GlobalPPREstimation pinned at commit 7b2989fa2afce05130a198f67901d94c48cf7eec (models/655_655_Canada,_Grand_Banks_of_Newfoundland_(1985).json, 88,915 B, sha256 711ae628d7f7544dba06f500f90695f419aa43c20df4345a4e3326763401c070, verified field-identical by group_seq to entry \"655\" of source_data/model_diet_datas.json [sha256 0291588b…]; metadata from model_metadatas.json [sha256 d4565656…] verbatim reference: \"Bundy A.(2002). Adaptation of a Newfoundland-Labrador Ecopath model for 1985-1987 in statistical area 2J3KLNO to the area 2J3KL Information supporting past and present ecosystem models of Northern British Columbia and the Newfoundland shelf. pp 13-21. In Pitcher T.,Vasconcellos M.,Heymans S.J.J.,Brignall C.,Haggan N.\", model_name=\"Canada, Grand Banks of Newfoundland\", num_group=\"31\", model_year=\"1985\", model_period=\"3\", area=\"367542\", currency_units=\"WetWeight\", whole_food_web=\"true\", dissemination_allow=\"true\", geographic_extent BOX(-60.774193 46, -42 55.333333) — map pin 49.5, -52.5 lies inside the box on the NE Newfoundland/Grand Banks shelf; description field verbatim notes \"This is the 1985-1987 2J3KLNO (3rd balance) model re-parameterised for 2J3KL. Whales are reduced to 60% of the 2J3KLNO biomass.\"). Model JSON group array order is shuffled and diet_descr wraps either a list or single dict (PHP JSON encoding) — mapped strictly by integer group_seq and diet_descr.diet. Stage-1 group count and link count independently re-counted for the first time in Stage 3: exactly 31 groups and 278 positive raw diet cells = 269 off-diagonal positive cells + 9 diagonal self-loops. Stage 1's \"278 links\" thus equals all positive cells including self-loops. All 29 consumer compartments have raw diet sums 1.0000 and diet_imp (external Import) = 0 on EVERY group; groups 30 Phytoplankton (pp=1) and 31 Detritus (pp=2) are the two non-consumer basal groups (zero diet). After 31→25 pooling: 4 off-diagonal raw cells become within-pool links and 9 self-loops are omitted (13 raw cells on omitted self/within destinations); the 265 remaining cross-pool raw positive cells collapse to 189 unique weighted edges (0 qualitative, 0 isolated). House edge-weight conventions: exact proportion for unmerged→unmerged (6 d.p.); sum of exact proportions on member prey groups for unmerged consumer→merged prey pool; Q=B×Q/B consumption-weighted average of member raw diet vectors for merged consumer pools (Q in t/km²/yr wet weight; all merged pools have valid positive Q/B); displayed weights never renormalized. Self-loops and within-pool links omitted (no Import exists); per-consumer omitted within-pool/cannibalism share and resulting in-web sum stated in node descriptions. Trophic levels: official balanced TLs from source_data/model_datas.json (sha256 4842104a…) — verified on this exact model by solving the linear Trophic Level recursion TL_j = 1 + sum_i(DC_ij × TL_i) over raw diet vectors with self-loops and Detritus included (basal 30 & 31 fixed at 1.0): converges to model_datas.tl with max absolute error 9.2e-7 across all 31 groups. Merged consumers use Q-weighted mean of member official TLs rounded to 2 d.p.; basal 1.00. 22 emitted edges have predator TL < prey TL (omnivory/detritivory on higher-TL invertebrates and pool averaging; warnings only). Aggregation (31→25): all 25 nodes functional-group. Cod size stanzas (5 Cod >35cm and 6 Cod ≤35 cm) kept SEPARATE (core cod-size structure), forage species (Capelin, Sand lance, Arctic cod) and Shrimp / Large crustacea kept 1:1, and four seal/mammal/bird top compartments (Whales, Harp seals, Hooded seals, Seabirds) kept 1:1. Six merges: two same-species size-stanza merges (Greenland halibut 7+8, American plaice 9+10), plus four explicitly labelled curator guild merges (demersal feeders 14+15, echinoderms+molluscs 24+25 [lossless 100% detritus consumer diets], polychaetes+other benthic invertebrates 26+27 [lossless 100% detritus diets], zooplankton 28+29). Constituent species lists per functional compartment are not published in the XML taxon_descr for all compartments (never invented). Reuse: EcoBase #655 metadata dissemination_allow=\"true\"; cite Bundy (2002) FCRR 10(1) chapter and EcoBase model #655 (and Pitcher et al. 2002 volume). UBC volume metadata DOI 10.14288/1.0074796 (Stage-2 verified).",
+    "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "whales",
+      "displayName": "Whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.11,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 1 (\"Whales\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 54.5%, Zooplankton (large & small) 25.5%, Piscivorous small pelagics 10.2%, Sand lance 5.8%, among 7 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.11 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.146 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.146
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 79.4
+      }
+    },
+    {
+      "id": "harp-seals",
+      "displayName": "Harp seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.4,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 2 (\"Harp Seals\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 31.9%, Arctic cod 21.9%, Sand lance 9.5%, Greenland halibut (>40 & ≤40 cm) 8.6%, among 17 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.40 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.2482 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.2482
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Harp_seal"
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 86.2
+      }
+    },
+    {
+      "id": "hooded-seals",
+      "displayName": "Hooded seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.73,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 3 (\"Hooded Seals\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Greenland halibut (>40 & ≤40 cm) 37.9%, Flounders 16.3%, Planktivorous small pelagics 14.7%, Demersal feeders (large & small) 12%, among 9 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.73 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.0457 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.0457
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Hooded_seal"
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 4 (\"Seabirds\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 70%, Zooplankton (large & small) 11.6%, Arctic cod 6%, Sand lance 5%, among 11 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.20 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.012 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.012
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Seabird"
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 81.5
+      }
+    },
+    {
+      "id": "large-cod",
+      "displayName": "Cod > 35 cm",
+      "kind": "functional-group",
+      "trophicLevel": 4.17,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 5 (\"Cod > 35cm\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 68.4%, Zooplankton (large & small) 4.8%, Shrimp 4.2%, Large crustacea 4.2%, among 17 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.17 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 2.5724 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 2.5724
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "small-cod",
+      "displayName": "Cod ≤ 35 cm",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 6 (\"Cod <= 35 cm\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 42.9%, Zooplankton (large & small) 19.3%, Polychaetes & other benthic invertebrates 15.6%, Shrimp 7.9%, among 15 in-web food pools in total. Omissions without renormalization: 0.70% omitted as cannibalism (source self-loop), so displayed in-web diet weights sum to 0.9930 of total diet. Trophic level 3.86 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.363 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.363
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
+      },
+      "layout": {
+        "x": 79.3,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "greenland-halibut",
+      "displayName": "Greenland halibut (>40 & ≤40 cm)",
+      "kind": "functional-group",
+      "trophicLevel": 4.29,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling source compartments 7, 8 (\"G.halibut>40cm\"; \"G.halibut<=40cm\"). Pooled to merge the source's two Greenland halibut size stanzas (7: >40 cm, 8: ≤40 cm) of one species, Greenland halibut (Reinhardtius hippoglossoides), into one compartment to meet the 25-node ceiling. Main modelled foods (unrenormalized diet shares): Capelin 76.5%, Arctic cod 4.6%, Redfish 3.9%, Planktivorous small pelagics 2.8%, among 17 in-web food pools in total. Omissions without renormalization: 2.40% omitted as cannibalism and cross-feeding inside the pooled node, so displayed in-web diet weights sum to 0.9760 of total diet. Trophic level 4.29 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 1.28 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 1.28
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Greenland_halibut"
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 83.6
+      }
+    },
+    {
+      "id": "american-plaice",
+      "displayName": "American plaice (>35 & ≤35 cm)",
+      "kind": "functional-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling source compartments 9, 10 (\"Aplaice>35cm\"; \"Aplaice<=35cm\"). Pooled to merge the source's two American plaice size stanzas (9: >35 cm, 10: ≤35 cm) of one species, American plaice (Hippoglossoides platessoides), into one compartment to meet the 25-node ceiling. Main modelled foods (unrenormalized diet shares): Capelin 42.3%, Echinoderms & molluscs 23.1%, Polychaetes & other benthic invertebrates 21.8%, Sand lance 5.2%, among 13 in-web food pools in total. Omissions without renormalization: 0.32% omitted as cannibalism and cross-feeding inside the pooled node, so displayed in-web diet weights sum to 0.9968 of total diet. Trophic level 3.67 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 1.625 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 1.625
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/American_plaice"
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 69.0
+      }
+    },
+    {
+      "id": "flounders",
+      "displayName": "Flounders",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 11 (\"Flounders\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Polychaetes & other benthic invertebrates 85.8%, Echinoderms & molluscs 8.8%, Demersal feeders (large & small) 2.1%, Shrimp 1.3%, among 8 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 3.05 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.458 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.458
+      },
+      "layout": {
+        "x": 35.3,
+        "y": 54.4
+      }
+    },
+    {
+      "id": "skates",
+      "displayName": "Skates",
+      "kind": "functional-group",
+      "trophicLevel": 4.09,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 12 (\"Skates\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Large crustacea 31.2%, Capelin 11.3%, Sand lance 11.3%, Demersal feeders (large & small) 11.1%, among 16 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.09 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.15 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.15
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Skate_(fish)"
+      },
+      "layout": {
+        "x": 64.7,
+        "y": 78.9
+      }
+    },
+    {
+      "id": "redfish",
+      "displayName": "Redfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.66,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 13 (\"Redfish\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 69.9%, Planktivorous small pelagics 24.6%, Shrimp 3.5%, Capelin 0.9%, among 7 in-web food pools in total. Omissions without renormalization: 0.70% omitted as cannibalism (source self-loop), so displayed in-web diet weights sum to 0.9930 of total diet. Trophic level 3.66 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 1.7339 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 1.7339
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 68.8
+      }
+    },
+    {
+      "id": "demersal-feeders",
+      "displayName": "Demersal feeders (large & small)",
+      "kind": "functional-group",
+      "trophicLevel": 3.15,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling source compartments 14, 15 (\"L.Dem.Feeders\"; \"S.Dem.Feeders\"). Curator guild merge of source compartments 14 (L.Dem.Feeders) and 15 (S.Dem.Feeders), the large and small demersal-feeding fish guilds of similar trophic level (3.28 and 3.11), needed for the 25-node ceiling. Main modelled foods (unrenormalized diet shares): Polychaetes & other benthic invertebrates 54.2%, Echinoderms & molluscs 22.8%, Zooplankton (large & small) 12.9%, Shrimp 3.3%, among 14 in-web food pools in total. Omissions without renormalization: 0.80% omitted as cannibalism and cross-feeding inside the pooled node, so displayed in-web diet weights sum to 0.9920 of total diet. Trophic level 3.15 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 3.2302 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 3.2302
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 56.7
+      }
+    },
+    {
+      "id": "capelin",
+      "displayName": "Capelin",
+      "kind": "functional-group",
+      "trophicLevel": 3.27,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 16 (\"Capelin\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 98%, Sand lance 1% (2 in-web food pools). Omissions without renormalization: 1.00% omitted as cannibalism (source self-loop), so displayed in-web diet weights sum to 0.9900 of total diet. Trophic level 3.27 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 16.0966 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 16.0966
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Capelin"
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 59.6
+      }
+    },
+    {
+      "id": "sand-lance",
+      "displayName": "Sand lance",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 17 (\"Sand lance\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 100% (1 in-web food pools). Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 3.20 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 1.722 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 1.722
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Sand_lance"
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 57.9
+      }
+    },
+    {
+      "id": "arctic-cod",
+      "displayName": "Arctic cod",
+      "kind": "functional-group",
+      "trophicLevel": 3.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 18 (\"Arctic cod\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 96%, Capelin 3.8% (2 in-web food pools). Omissions without renormalization: 0.20% omitted as cannibalism (source self-loop), so displayed in-web diet weights sum to 0.9980 of total diet. Trophic level 3.41 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 4.0313 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 4.0313
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Polar_cod"
+      },
+      "layout": {
+        "x": 28.0,
+        "y": 62.9
+      }
+    },
+    {
+      "id": "large-pelagic-feeders",
+      "displayName": "Large pelagic feeders",
+      "kind": "functional-group",
+      "trophicLevel": 4.24,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 19 (\"L.Pel.Feeders\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 30.7%, Piscivorous small pelagics 27.2%, Planktivorous small pelagics 18.7%, Capelin 14.5%, among 10 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.24 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.0242 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.0242
+      },
+      "layout": {
+        "x": 20.7,
+        "y": 82.4
+      }
+    },
+    {
+      "id": "piscivorous-small-pelagics",
+      "displayName": "Piscivorous small pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Source compartment 20 (\"Pisc. SPF\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Capelin 75.8%, Zooplankton (large & small) 18.5%, Planktivorous small pelagics 4.4%, Cod ≤ 35 cm 0.5%, among 7 in-web food pools in total. Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 4.13 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.993 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.993
+      },
+      "layout": {
+        "x": 35.3,
+        "y": 79.8
+      }
+    },
+    {
+      "id": "planktivorous-small-pelagics",
+      "displayName": "Planktivorous small pelagics",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 21 (\"Plankt. SPF\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Zooplankton (large & small) 94.5%, Polychaetes & other benthic invertebrates 5%, Shrimp 0.5% (3 in-web food pools). Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 3.30 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 3.4175 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 3.4175
+      },
+      "layout": {
+        "x": 72.0,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.46,
+      "functionalRole": "primary-consumer",
+      "description": "Source compartment 22 (\"Shrimp\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Detritus 52.5%, Zooplankton (large & small) 36%, Phytoplankton 8.5%, Polychaetes & other benthic invertebrates 3% (4 in-web food pools). Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 2.46 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 0.9976 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 0.9976
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Shrimp"
+      },
+      "layout": {
+        "x": 50,
+        "y": 40.4
+      }
+    },
+    {
+      "id": "large-crustacea",
+      "displayName": "Large crustacea",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Source compartment 23 (\"Large Crustacea\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Main modelled foods (unrenormalized diet shares): Echinoderms & molluscs 42%, Polychaetes & other benthic invertebrates 42%, Detritus 10%, Zooplankton (large & small) 3%, among 5 in-web food pools in total. Omissions without renormalization: 1.00% omitted as cannibalism (source self-loop), so displayed in-web diet weights sum to 0.9900 of total diet. Trophic level 2.93 = official balanced EcoBase trophic level (source_data/model_datas.json tl). Standing biomass is 1.9884 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 1.9884
+      },
+      "layout": {
+        "x": 64.7,
+        "y": 51.5
+      }
+    },
+    {
+      "id": "echinoderms-and-molluscs",
+      "displayName": "Echinoderms & molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source compartments 24, 25 (\"Echinoderms\"; \"Molluscs\"). Curator merge of source compartments 24 (Echinoderms) and 25 (Molluscs), two slow-moving benthic invertebrate prey groups that both feed exclusively on Detritus (100% detritus diet in the matrix), so their pooled consumer diet vector is lossless (100% Detritus); needed for the 25-node ceiling. Main modelled foods (unrenormalized diet shares): Detritus 100% (1 in-web food pools). Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 2.00 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 87.0 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 87.0
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 29.6
+      }
+    },
+    {
+      "id": "polychaetes-and-other-benthic-invertebrates",
+      "displayName": "Polychaetes & other benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source compartments 26, 27 (\"Polychaetes\"; \"O.Benthic Inver\"). Curator merge of source compartments 26 (Polychaetes) and 27 (O.Benthic Inver), two small benthic invertebrate compartments that both feed exclusively on Detritus (100% detritus diet in the matrix), making the merged consumer diet lossless (100% Detritus). Main modelled foods (unrenormalized diet shares): Detritus 100% (1 in-web food pools). Displayed in-web diet weights sum to 1.0000 (kept verbatim, never renormalized to 1). Trophic level 2.00 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 11.5 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 11.5
+      },
+      "layout": {
+        "x": 50.0,
+        "y": 29.6
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton (large & small)",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling source compartments 28, 29 (\"L.Zooplankton\"; \"S.Zooplankton\"). Curator merge of source compartments 28 (L.Zooplankton) and 29 (S.Zooplankton) into total zooplankton to meet the 25-node ceiling while preserving cod size classes, forage species and commercial shrimp/crustacea separately. Main modelled foods (unrenormalized diet shares): Phytoplankton 79.9%, Detritus 3.2% (2 in-web food pools). Omissions without renormalization: 16.92% omitted as cannibalism and cross-feeding inside the pooled node, so displayed in-web diet weights sum to 0.8308 of total diet. Trophic level 2.18 = Q-weighted mean of member official balanced trophic levels (Q = B×Q/B, t/km²/yr consumption). Standing biomass is 57.9801 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 57.9801
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Zooplankton"
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 33.8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Source compartment 30 (\"Phytoplankton\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Primary producer compartment at the base of the food web (phytoplankton biomass; no consumer diet links originate from it). Trophic level 1.00 = trophic level 1.00 (basal compartment). Standing biomass is 27.25 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 27.25
+      },
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Phytoplankton"
+      },
+      "layout": {
+        "x": 94.0,
+        "y": 6.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Source compartment 31 (\"Detritus\") of EcoBase model #655, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it groups the species/stanza measured together into this compartment), so node granularity equals what the source measured. Basal non-consumer compartment (no modelled diet as a predator; it is a food source for consumers). Trophic level 1.00 = trophic level 1.00 (basal compartment). Standing biomass is 389.0 t/km² wet weight (metrics.biomass, summed over pooled compartments).",
+      "metrics": {
+        "biomass": 389.0
+      },
+      "layout": {
+        "x": 6.0,
+        "y": 6.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "american-plaice",
+      "predator": "demersal-feeders",
+      "weight": 0.000207
+    },
+    {
+      "prey": "american-plaice",
+      "predator": "greenland-halibut",
+      "weight": 0.000145
+    },
+    {
+      "prey": "american-plaice",
+      "predator": "harp-seals",
+      "weight": 0.017879
+    },
+    {
+      "prey": "american-plaice",
+      "predator": "large-cod",
+      "weight": 0.011018
+    },
+    {
+      "prey": "american-plaice",
+      "predator": "skates",
+      "weight": 0.001002
+    },
+    {
+      "prey": "american-plaice",
+      "predator": "small-cod",
+      "weight": 0.000294
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "american-plaice",
+      "weight": 0.003678
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "demersal-feeders",
+      "weight": 0.007866
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "greenland-halibut",
+      "weight": 0.046221
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "harp-seals",
+      "weight": 0.218787
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "hooded-seals",
+      "weight": 0.013986
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "large-cod",
+      "weight": 0.025041
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "seabirds",
+      "weight": 0.06
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "skates",
+      "weight": 0.001002
+    },
+    {
+      "prey": "arctic-cod",
+      "predator": "small-cod",
+      "weight": 0.03195
+    },
+    {
+      "prey": "capelin",
+      "predator": "american-plaice",
+      "weight": 0.423029
+    },
+    {
+      "prey": "capelin",
+      "predator": "arctic-cod",
+      "weight": 0.038
+    },
+    {
+      "prey": "capelin",
+      "predator": "demersal-feeders",
+      "weight": 0.01981
+    },
+    {
+      "prey": "capelin",
+      "predator": "flounders",
+      "weight": 0.006
+    },
+    {
+      "prey": "capelin",
+      "predator": "greenland-halibut",
+      "weight": 0.764556
+    },
+    {
+      "prey": "capelin",
+      "predator": "harp-seals",
+      "weight": 0.31869
+    },
+    {
+      "prey": "capelin",
+      "predator": "hooded-seals",
+      "weight": 0.007992
+    },
+    {
+      "prey": "capelin",
+      "predator": "large-cod",
+      "weight": 0.684119
+    },
+    {
+      "prey": "capelin",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.144566
+    },
+    {
+      "prey": "capelin",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.75835
+    },
+    {
+      "prey": "capelin",
+      "predator": "redfish",
+      "weight": 0.0085
+    },
+    {
+      "prey": "capelin",
+      "predator": "seabirds",
+      "weight": 0.7
+    },
+    {
+      "prey": "capelin",
+      "predator": "skates",
+      "weight": 0.113226
+    },
+    {
+      "prey": "capelin",
+      "predator": "small-cod",
+      "weight": 0.429325
+    },
+    {
+      "prey": "capelin",
+      "predator": "whales",
+      "weight": 0.544962
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "american-plaice",
+      "weight": 0.009305
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "flounders",
+      "weight": 0.021
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "greenland-halibut",
+      "weight": 0.019502
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "harp-seals",
+      "weight": 0.046954
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "hooded-seals",
+      "weight": 0.11988
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "large-cod",
+      "weight": 0.039064
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.034895
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 2.5e-05
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "redfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "seabirds",
+      "weight": 0.016
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "skates",
+      "weight": 0.111222
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "small-cod",
+      "weight": 0.023962
+    },
+    {
+      "prey": "demersal-feeders",
+      "predator": "whales",
+      "weight": 0.015306
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms-and-molluscs",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-crustacea",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes-and-other-benthic-invertebrates",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.525
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.031928
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "american-plaice",
+      "weight": 0.230815
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "demersal-feeders",
+      "weight": 0.228071
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "flounders",
+      "weight": 0.088
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "greenland-halibut",
+      "weight": 6.5e-05
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "harp-seals",
+      "weight": 7.7e-05
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "large-cod",
+      "weight": 0.014023
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "large-crustacea",
+      "weight": 0.42
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "skates",
+      "weight": 0.019038
+    },
+    {
+      "prey": "echinoderms-and-molluscs",
+      "predator": "small-cod",
+      "weight": 0.005991
+    },
+    {
+      "prey": "flounders",
+      "predator": "american-plaice",
+      "weight": 4.8e-05
+    },
+    {
+      "prey": "flounders",
+      "predator": "greenland-halibut",
+      "weight": 0.00037
+    },
+    {
+      "prey": "flounders",
+      "predator": "harp-seals",
+      "weight": 0.006993
+    },
+    {
+      "prey": "flounders",
+      "predator": "hooded-seals",
+      "weight": 0.162837
+    },
+    {
+      "prey": "flounders",
+      "predator": "large-cod",
+      "weight": 0.000331
+    },
+    {
+      "prey": "flounders",
+      "predator": "skates",
+      "weight": 0.007014
+    },
+    {
+      "prey": "flounders",
+      "predator": "small-cod",
+      "weight": 1e-06
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "american-plaice",
+      "weight": 0.006317
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "harp-seals",
+      "weight": 0.085916
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "hooded-seals",
+      "weight": 0.378621
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "large-cod",
+      "weight": 0.007011
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "skates",
+      "weight": 0.001002
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "small-cod",
+      "weight": 0.001997
+    },
+    {
+      "prey": "large-cod",
+      "predator": "harp-seals",
+      "weight": 0.012987
+    },
+    {
+      "prey": "large-cod",
+      "predator": "hooded-seals",
+      "weight": 0.092907
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "american-plaice",
+      "weight": 0.021813
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "demersal-feeders",
+      "weight": 0.012603
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "flounders",
+      "weight": 0.001
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "greenland-halibut",
+      "weight": 1e-06
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "large-cod",
+      "weight": 0.042069
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "skates",
+      "weight": 0.311623
+    },
+    {
+      "prey": "large-crustacea",
+      "predator": "small-cod",
+      "weight": 0.021965
+    },
+    {
+      "prey": "large-pelagic-feeders",
+      "predator": "greenland-halibut",
+      "weight": 0.000283
+    },
+    {
+      "prey": "large-pelagic-feeders",
+      "predator": "harp-seals",
+      "weight": 0.000999
+    },
+    {
+      "prey": "large-pelagic-feeders",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimp",
+      "weight": 0.085
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.798851
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "demersal-feeders",
+      "weight": 0.001573
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "greenland-halibut",
+      "weight": 0.009385
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "harp-seals",
+      "weight": 0.05095
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "hooded-seals",
+      "weight": 0.027972
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "large-cod",
+      "weight": 0.002003
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.272183
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "seabirds",
+      "weight": 0.016
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "skates",
+      "weight": 0.058116
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "small-cod",
+      "weight": 0.004992
+    },
+    {
+      "prey": "piscivorous-small-pelagics",
+      "predator": "whales",
+      "weight": 0.101573
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "demersal-feeders",
+      "weight": 0.008219
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "greenland-halibut",
+      "weight": 0.028001
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "harp-seals",
+      "weight": 0.037963
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "hooded-seals",
+      "weight": 0.146853
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "large-cod",
+      "weight": 0.005008
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.187438
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.04402
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "redfish",
+      "weight": 0.2465
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "seabirds",
+      "weight": 0.029
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "skates",
+      "weight": 0.007014
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "small-cod",
+      "weight": 0.013978
+    },
+    {
+      "prey": "planktivorous-small-pelagics",
+      "predator": "whales",
+      "weight": 0.018282
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "american-plaice",
+      "weight": 0.218107
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "demersal-feeders",
+      "weight": 0.54242
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "flounders",
+      "weight": 0.858
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "greenland-halibut",
+      "weight": 0.003058
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "harp-seals",
+      "weight": 0.002997
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "large-cod",
+      "weight": 0.015025
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "large-crustacea",
+      "weight": 0.42
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.021934
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "planktivorous-small-pelagics",
+      "weight": 0.049975
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "shrimp",
+      "weight": 0.03
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "skates",
+      "weight": 0.093186
+    },
+    {
+      "prey": "polychaetes-and-other-benthic-invertebrates",
+      "predator": "small-cod",
+      "weight": 0.155755
+    },
+    {
+      "prey": "redfish",
+      "predator": "american-plaice",
+      "weight": 0.000733
+    },
+    {
+      "prey": "redfish",
+      "predator": "demersal-feeders",
+      "weight": 0.003658
+    },
+    {
+      "prey": "redfish",
+      "predator": "greenland-halibut",
+      "weight": 0.039134
+    },
+    {
+      "prey": "redfish",
+      "predator": "harp-seals",
+      "weight": 0.004995
+    },
+    {
+      "prey": "redfish",
+      "predator": "hooded-seals",
+      "weight": 0.048951
+    },
+    {
+      "prey": "redfish",
+      "predator": "large-cod",
+      "weight": 0.009015
+    },
+    {
+      "prey": "redfish",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.001994
+    },
+    {
+      "prey": "redfish",
+      "predator": "skates",
+      "weight": 0.086172
+    },
+    {
+      "prey": "redfish",
+      "predator": "small-cod",
+      "weight": 6.5e-05
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "american-plaice",
+      "weight": 0.051954
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "capelin",
+      "weight": 0.01
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "demersal-feeders",
+      "weight": 0.004951
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "flounders",
+      "weight": 0.006
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "greenland-halibut",
+      "weight": 0.00017
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "harp-seals",
+      "weight": 0.094908
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "large-cod",
+      "weight": 0.041067
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.015952
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.003001
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "redfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "skates",
+      "weight": 0.113226
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "small-cod",
+      "weight": 0.030951
+    },
+    {
+      "prey": "sand-lance",
+      "predator": "whales",
+      "weight": 0.058121
+    },
+    {
+      "prey": "shrimp",
+      "predator": "american-plaice",
+      "weight": 0.012331
+    },
+    {
+      "prey": "shrimp",
+      "predator": "demersal-feeders",
+      "weight": 0.033464
+    },
+    {
+      "prey": "shrimp",
+      "predator": "flounders",
+      "weight": 0.013
+    },
+    {
+      "prey": "shrimp",
+      "predator": "greenland-halibut",
+      "weight": 0.020822
+    },
+    {
+      "prey": "shrimp",
+      "predator": "harp-seals",
+      "weight": 0.035965
+    },
+    {
+      "prey": "shrimp",
+      "predator": "large-cod",
+      "weight": 0.042069
+    },
+    {
+      "prey": "shrimp",
+      "predator": "large-crustacea",
+      "weight": 0.02
+    },
+    {
+      "prey": "shrimp",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.011964
+    },
+    {
+      "prey": "shrimp",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.004515
+    },
+    {
+      "prey": "shrimp",
+      "predator": "planktivorous-small-pelagics",
+      "weight": 0.004998
+    },
+    {
+      "prey": "shrimp",
+      "predator": "redfish",
+      "weight": 0.035
+    },
+    {
+      "prey": "shrimp",
+      "predator": "seabirds",
+      "weight": 0.006
+    },
+    {
+      "prey": "shrimp",
+      "predator": "skates",
+      "weight": 0.022044
+    },
+    {
+      "prey": "shrimp",
+      "predator": "small-cod",
+      "weight": 0.078876
+    },
+    {
+      "prey": "skates",
+      "predator": "demersal-feeders",
+      "weight": 6.3e-05
+    },
+    {
+      "prey": "skates",
+      "predator": "greenland-halibut",
+      "weight": 0.000148
+    },
+    {
+      "prey": "skates",
+      "predator": "large-cod",
+      "weight": 9e-06
+    },
+    {
+      "prey": "small-cod",
+      "predator": "american-plaice",
+      "weight": 6.7e-05
+    },
+    {
+      "prey": "small-cod",
+      "predator": "demersal-feeders",
+      "weight": 0.000288
+    },
+    {
+      "prey": "small-cod",
+      "predator": "greenland-halibut",
+      "weight": 0.018987
+    },
+    {
+      "prey": "small-cod",
+      "predator": "harp-seals",
+      "weight": 0.033967
+    },
+    {
+      "prey": "small-cod",
+      "predator": "large-cod",
+      "weight": 0.015025
+    },
+    {
+      "prey": "small-cod",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.001994
+    },
+    {
+      "prey": "small-cod",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.005002
+    },
+    {
+      "prey": "small-cod",
+      "predator": "redfish",
+      "weight": 0.002
+    },
+    {
+      "prey": "small-cod",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-cod",
+      "predator": "skates",
+      "weight": 0.0501
+    },
+    {
+      "prey": "small-cod",
+      "predator": "whales",
+      "weight": 0.007207
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "american-plaice",
+      "weight": 0.018578
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "arctic-cod",
+      "weight": 0.96
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "capelin",
+      "weight": 0.98
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "demersal-feeders",
+      "weight": 0.128852
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flounders",
+      "weight": 0.007
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "greenland-halibut",
+      "weight": 0.025166
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "harp-seals",
+      "weight": 0.028972
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-cod",
+      "weight": 0.048103
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-crustacea",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-pelagic-feeders",
+      "weight": 0.307079
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "piscivorous-small-pelagics",
+      "weight": 0.185085
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "planktivorous-small-pelagics",
+      "weight": 0.945028
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "redfish",
+      "weight": 0.699
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sand-lance",
+      "weight": 1.0
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.116
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimp",
+      "weight": 0.36
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "skates",
+      "weight": 0.00501
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-cod",
+      "weight": 0.192908
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "whales",
+      "weight": 0.254549
+    }
+  ]
+}

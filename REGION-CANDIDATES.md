@@ -209,7 +209,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 
 | Candidate | New tier | Accessibility | File | Date |
 |---|---|---|---|---|
-| `bridge-brook-lake` | 2 | verified (Mangal 1222) | `verified/bridge-brook-lake-research.md` (Stage 2: `verified/bridge-brook-lake.md`) | 2026-12-21 |
+| `bridge-brook-lake` | 2 | verified (Mangal 1222); implemented 2026-12-27 | `implemented/researched/bridge-brook-lake-research.md` (Stage 2: `implemented/verified/bridge-brook-lake.md`) | 2026-12-21 |
 | `skipwith-pond` | 2 (story-risk) | verified (cheddar `SkipwithPond`) | `verified/skipwith-pond-research.md` (Stage 2: `verified/skipwith-pond.md`) | 2026-12-21 |
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
@@ -351,7 +351,7 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `china-yangtze` | Middle–lower Yangtze | Taihu, Poyang, Dongting, Chaohu, Three Gorges Reservoir, Yangtze estuary (2014 Ecopath) | freshwater, wetland | Lead in B4; `lake-baiyangdian` (N China) is in Part B | P2 | swept: verified/china-yangtze-research.md (2026-12-21; verified 2026-12-24 — Tier 1 danjiangkou-reservoir-ecopath verified (corrected); Tier 2 qiandao-lake-ecopath verified (corrected); 1 appendix record-only; 1 rejected confirmed) |
-| `china-south-china-sea` | South China shelf | Beibu Gulf (Ecopath 1960/1998), Daya Bay, Hainan, Hong Kong waters, Macau | marine | `pearl-river-estuary` is built; `xisha-islands` rejected (coral sweep) | P3 | verified: 1 Tier 2 verified (northern-south-china-sea-ecopath, EcoBase 410, corrected scope notes), 1 Tier 2 rejected/blocked (Dongzhaigang incomplete Table 2); see verified/china-south-china-sea.md (research: verified/china-south-china-sea-research.md, swept 2026-12-21, verified 2026-12-24) |
+| `china-south-china-sea` | South China shelf | Beibu Gulf (Ecopath 1960/1998), Daya Bay, Hainan, Hong Kong waters, Macau | marine | `pearl-river-estuary` is built; `xisha-islands` rejected (coral sweep) | P3 | implemented: 1 Tier 2 web shipped (northern-south-china-sea-ecopath → `data/webs/marine/northern-south-china-sea-1970.json`), 1 Tier 2 rejected/blocked (Dongzhaigang incomplete Table 2), 2 appendix confirmed record-only; archived at `implemented/researched/china-south-china-sea-research.md` & `implemented/verified/china-south-china-sea.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `china-tibetan-plateau` | Qinghai–Tibet Plateau | Qinghai Lake, Nam Co, Sanjiangyuan, alpine meadows | tundra (alpine), freshwater, grassland | Continental pass: one query, nothing found (weak negative) | P1 | swept: notbuildable (researched/notbuildable/china-tibetan-plateau.md, 2026-12-21; 1 low-priority local-retry) |
 | `china-north-steppe-desert` | Inner Mongolia, Gansu & Xinjiang | Xilingol steppe, Hulun Lake, Horqin sandy land, Taklamakan / Tarim tugai, Bosten Lake | grassland, desert | — | P1 | swept: notbuildable (researched/notbuildable/china-north-steppe-desert.md, 2026-12-21; no leads) |
 | `china-southwest` | Yunnan & Sichuan | Xishuangbanna rainforest, Wolong, Erhai, Dianchi, Fuxian Lake | terrestrial-forest, freshwater | — | P2 | swept: notbuildable (dianchi-lake-ecopath appendix, local-retry; no other leads) |
