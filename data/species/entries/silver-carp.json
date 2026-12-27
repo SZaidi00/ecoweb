@@ -2,8 +2,11 @@
   "slug": "silver-carp",
   "name": "Silver carp",
   "kind": "species",
-  "description": "Single-species node for silver carp Hypophthalmichthys molitrix (Table 1 lists this species alone for group 10). A native filter-feeding fish widely released for 'non-traditional biomanipulation' (bottom-up stock enhancement, \u00a71/\u00a74.1); model diet is 61% Phytoplankton with zooplankton and detritus making up the rest. Table 3 parameters: trophic level 2.28 (printed value used verbatim); standing biomass B = 0.731 t km-2 (mean of 2022\u20132023 field surveys), P/B = 1.5 yr-1, Q/B = 7.52 yr-1, ecotrophic efficiency EE = 0.43. Model diet emitted weights sum to 1.000000 across 5 prey sources (largest: Phytoplankton 61.00%, Detritus 12.00%, Microzooplankton 11.00%, Cladocera 9.00%). Consumed by 0 model group(s) in this web.",
-  "sourceWeb": "danjiangkou-reservoir",
+  "description": "Filter-feeding herbivore Hypophthalmichthys molitrix, the other stocked filter-feeding carp emphasized in the paper. Single-species compartment per source label and Mangal species-rank taxonomy (Hypophthalmichthys molitrix, NCBI 13095); model diet is 75% Phytoplankton, 15% Detritus and 10% Zooplankton. Abstract reports high TL I\u2192II transfer efficiency (>50%) into this bulged low-trophic-level fish biomass. Trophic level 2.10 (computed from the 48-edge Mangal diet matrix via Ecopath recursion TL = 1 + sum(w x TL_prey), exact 2.1000, rounded to 2 d.p.; Mangal prints no per-group TL). Emitted diet (100% across 3 prey): Phytoplankton 75%, Detritus 15%, Zooplankton 10%. Eaten by 3 model compartment(s): Erythroculter, Pseudolaubuca, Yellowcheek carp.",
+  "sourceWeb": "lake-qiandaohu",
+  "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Silver_carp"
+  },
   "occurrences": [
     {
       "web": "danjiangkou-reservoir",
@@ -13,6 +16,18 @@
       "displayName": "Silver carp",
       "kind": "species",
       "trophicLevel": 2.28
+    },
+    {
+      "web": "lake-qiandaohu",
+      "webName": "Lake Qiandaohu",
+      "biome": "freshwater",
+      "node": "silver-carp",
+      "displayName": "Silver carp",
+      "kind": "species",
+      "trophicLevel": 2.1,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Silver_carp"
+      }
     }
   ]
 }
