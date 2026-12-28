@@ -695,6 +695,16 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Yellowstone Thermal Spring',
+    href: 'https://doi.org/10.2307/1935046',
+    note: 'Collins, Mitchell & Wiegert 1976, Ecology 57(6):1221–1232 (paywalled; food web from the open Mangal network 1459, checked against web 203 of the GlobalWeb database). All 15 nodes and 43 qualitative links are kept. Links from brine fly eggs, pupae and adults to the mat are doubtful and are marked as such.',
+  },
+  {
+    name: 'Deep Creek (Curlew Valley)',
+    href: 'https://doi.org/10.2307/3225248',
+    note: 'Koslucher & Minshall 1973, Transactions of the American Microscopical Society 92(3):441–452 (paywalled; food web from the open Mangal network 1517, checked against web 207 of the GlobalWeb database). The 32 source nodes become 18 by pooling the diatoms, which turns 140 links into 53 qualitative ones. The map pin comes from Plate 1 of Baker 1974, Utah Department of Natural Resources Technical Publication 45.',
+  },
 ]
 
 function ArrowUpRightIcon() {
