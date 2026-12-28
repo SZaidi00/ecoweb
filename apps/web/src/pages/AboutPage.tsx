@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Lake Chad (1970–1972)',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Palomares, Horton & Moreau 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:153–158 (open WorldFish scan; no DOI). Ecopath II model of the whole lake in its normal phase before the 1973 drought. The 15 source groups are kept 1:1. Table 2, taken by the authors from Lauzanne 1983, gives 68 weighted diet links after leaving out 6 self-feeding cells. Fish biomasses are Ecopath estimates; trophic levels are calculated from the table.',
+  },
+  {
     name: 'Lake Victoria (Kenyan waters)',
     href: 'https://hdl.handle.net/20.500.12348/2905',
     note: 'Moreau, Ligtvoet & Palomares 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:144–152 (open WorldFish scan; no DOI). Ecopath II model of the 4,200 km² Kenyan sector, not the whole lake. The 16 source groups are kept 1:1. Table 2 gives 96 weighted diet links for 1985–86, after the Nile perch boom, leaving out 7 self-feeding cells. Diets come from earlier stomach-content studies; trophic levels are calculated from the table.',
