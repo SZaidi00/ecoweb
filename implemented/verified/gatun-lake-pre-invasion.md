@@ -1,6 +1,6 @@
 # Verification — Gatun Lake pre-invasion web, Panama (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/gatun-lake-pre-invasion-research.md` (moved from `researched/gatun-lake-pre-invasion.md`) · **Ledger row:** `gatun-lake-pre-invasion` (Part B1 revisit, Tier 1)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/gatun-lake-pre-invasion-research.md` (moved from `researched/gatun-lake-pre-invasion.md`) · **Ledger row:** `gatun-lake-pre-invasion` (Part B1 revisit, Tier 1)
 
 **Outcome:** **1 Tier 1 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Mangal matrix independently re-downloaded and byte-identical to Stage 1; access for the database matrix upgraded **ASSUMED → VERIFIED**. All §5 hard gates pass on the Mangal 17-node web. Score **14 → Tier 1** stands. Paper is paywalled (AAAS 403; OpenAlex `is_oa: false`), so full link-by-link comparison against the Fig. 3 arrow diagram was **not** completed — however, JSTOR's indexed full text of the Fig. 3 caption and species key was recovered and cross-checked against Mangal, surfacing material corrections Stage 3 must apply or disclose. **No `blocked` rows.**
 

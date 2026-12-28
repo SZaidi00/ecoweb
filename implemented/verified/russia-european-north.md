@@ -1,6 +1,6 @@
 # Verification — Russia European North (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/russia-european-north-research.md` (moved from `researched/russia-european-north.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/russia-european-north-research.md` (moved from `researched/russia-european-north.md`)
 **Region ledger row:** `ECOSYSTEMS.md` Part D `russia-european-north` exists; `REGION-CANDIDATES.md` Part D row `russia-european-north` updated to point at the verified paths. `ECOSYSTEMS.md` ledger had exactly 1 row for this region (`nenets-tundra-web`, Tier 1).
 
 ## Verdict table
