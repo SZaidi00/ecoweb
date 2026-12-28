@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "id": "lake-chad",
+    "name": "Lake Chad (1970–1972)",
+    "location": "Lake Chad, on the borders of Chad, Cameroon, Niger and Nigeria",
+    "biome": "freshwater",
+    "lat": 13.1,
+    "lng": 14.5,
+    "provenance": "composite",
+    "tagline": "The great Sahel lake just before the 1970s drought, when reeds and water plants outweighed all animal life",
+    "citations": [
+      "Palomares, M.L.D., Horton, K. & Moreau, J. (1993). An ECOPATH II model of the Lake Chad system. In: Christensen, V. & Pauly, D. (eds.), Trophic Models of Aquatic Ecosystems. ICLARM Conference Proceedings 26, pp. 153–158. ISBN 971-1022-84-2. https://hdl.handle.net/20.500.12348/2905",
+      "Lauzanne, L. (1983). Trophic relations of fishes in Lake Chad. In: Carmouze, J.P., Durand, J.R. & Lévêque, C. (eds.), Lake Chad: Ecology and Productivity of a Shallow Tropical Ecosystem. Monographiae Biologicae 53, pp. 489–518. https://doi.org/10.1007/978-94-009-7266-7_16 (diet source named by Table 2)"
+    ],
+    "sourceUrl": "https://hdl.handle.net/20.500.12348/2905",
+    "licenseNote": "Source & rights: open-access scan in the WorldFish repository (https://hdl.handle.net/20.500.12348/2905). The front matter prints no Creative Commons licence, so table values are transcribed as facts with full attribution. The chapter has no DOI. File used: PDF of 6,991,183 bytes, sha256 5b4da9358fd3b31b920f1008483d4808cb85618acb211f7af4b21666ba84b353.\nWhere the links come from: Table 2 (book p. 158, PDF p. 169), \"Feeding matrix of species groups in Lake Chad from Lauzanne (1983) in % (weight)\". Rows are prey and columns are predators. Each weight is the printed percentage divided by 100. The PDF has no text layer, so the table was read from page images; two separate readings agree on every cell.\nNodes: the 15 model groups are kept one to one. None was merged or split. The boxes labelled Alestes macrolepidotus and Sarotherodon galilaeus are marked as groups, because the text says each stands for several fishes with the same feeding habit.\nLinks: 68 weighted edges, none qualitative. 6 self-feeding cells are left out by house convention: Nile perch 1%, Medium-sized predatory fishes 1%, Small predatory fishes 1%, Benthic invertebrates 1%, Plant-associated insects 15%, Zooplankton 5%. Weights are not rescaled, so drawn diets add up to 0.85–1.00; the lowest is plant-associated insects.\nTrophic levels: calculated here as 1 plus the diet-weighted mean level of the prey, including self-feeding. They agree with where the source's Fig. 2 draws its boxes.\nBiomass: Table 1 (book p. 156), t/km². Table 1 lists the groups in a different order from Table 2, so values were matched by name. Bracketed values, which include every fish group, were estimated by Ecopath and not measured; only benthic invertebrates, zooplankton, phytoplankton and macrophytes come from field studies.\nPeriod: the model describes the \"normal\" lake before the 1973 drought. The methods give 1970–1972; the abstract gives 1969–1972. It does not describe the much smaller lake of later decades.\nProvenance: composite, because the published model combines earlier studies. Its diet table comes from one of them, on the lake's fishes (Lauzanne 1983), which was not opened here; the biomasses come from others.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "nile-perch",
+      "displayName": "Nile perch",
+      "kind": "species",
+      "trophicLevel": 3.57,
+      "functionalRole": "top-consumer",
+      "description": "The lake's top predator (Lates niloticus), native here, unlike in Lake Victoria. Nothing else in the model eats it, and over a third of its diet is the Sarotherodon galilaeus group. Biomass metric: 2.43 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Sarotherodon galilaeus group 35%, Medium-sized predatory fishes 20%, Benthivorous fishes 10%, Detritivorous fishes 10%, Zooplanktivorous fishes 10%, Small predatory fishes 5%, Alestes macrolepidotus group 5%, Freshwater shrimps 4%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.57 is calculated from the full Table 2 diet.",
+      "alsoKnownAs": [
+        "Lates niloticus"
+      ],
+      "metrics": {
+        "biomass": 2.43
+      },
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "medium-predatory-fishes",
+      "displayName": "Medium-sized predatory fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Mid-sized fish-eaters. Functional group pooling Bagrus catfishes and Hydrocynus tigerfishes, which the source models as one box. Biomass metric: 3 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Freshwater shrimps 25%, Zooplanktivorous fishes 24%, Small predatory fishes 10%, Detritivorous fishes 10%, Sarotherodon galilaeus group 10%, Alestes macrolepidotus group 5%, Benthivorous fishes 5%, Benthic invertebrates 5%, Plant-associated insects 5%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.46 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 3.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 90.3
+      }
+    },
+    {
+      "id": "small-predatory-fishes",
+      "displayName": "Small predatory fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Smaller predators that mix fish with insects. Functional group pooling the catfishes Eutropius and Schilbe, which the source models as one box. Biomass metric: 2.52 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Plant-associated insects 24%, Alestes macrolepidotus group 20%, Zooplanktivorous fishes 20%, Benthivorous fishes 10%, Sarotherodon galilaeus group 10%, Detritivorous fishes 5%, Freshwater shrimps 5%, Benthic invertebrates 5%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.46 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 2.52
+      },
+      "layout": {
+        "x": 74,
+        "y": 90.3
+      }
+    },
+    {
+      "id": "alestes-group",
+      "displayName": "Alestes macrolepidotus group",
+      "kind": "functional-group",
+      "trophicLevel": 2.36,
+      "functionalRole": "primary-consumer",
+      "description": "Fishes that live among water plants and swallow the algae growing on them. Functional group pooling these plant-associated species; the source names the box after Alestes macrolepidotus but says it includes others. Biomass metric: 3.63 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Macrophytes 70%, Plant-associated insects 20%, Detritus 5%, Freshwater shrimps 2.5%, Benthic invertebrates 2.5%. Trophic level 2.36 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 3.63
+      },
+      "layout": {
+        "x": 88,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "benthivorous-fishes",
+      "displayName": "Benthivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that feed on the lake bed, mostly on invertebrates. Functional group pooling Synodontis, Heterotis and Hyperopisus, as the source does. Biomass metric: 1.98 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Benthic invertebrates 70%, Macrophytes 20%, Freshwater shrimps 3%, Detritus 3%, Plant-associated insects 2%, Zooplankton 1%, Phytoplankton 1%. Trophic level 2.80 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 1.98
+      },
+      "layout": {
+        "x": 26,
+        "y": 68.2
+      }
+    },
+    {
+      "id": "detritivorous-fishes",
+      "displayName": "Detritivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Mud-feeding fishes living largely on dead organic matter. Functional group pooling Citharinus, Labeo and a genus printed as Oistichodus (a misprint for Distichodus), as the source does. Biomass metric: 2.12 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Detritus 85%, Benthic invertebrates 5%, Macrophytes 5%, Plant-associated insects 3%, Zooplankton 1%, Phytoplankton 1%. Trophic level 2.11 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 2.12
+      },
+      "layout": {
+        "x": 10,
+        "y": 45.1
+      }
+    },
+    {
+      "id": "zooplanktivorous-fishes",
+      "displayName": "Zooplanktivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Open-water fishes that feed mostly on zooplankton. Functional group pooling Alestes baremoze, Brachysynodontis and Hemisynodontis, as the source does. Biomass metric: 5.16 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Zooplankton 70%, Phytoplankton 15%, Detritus 10%, Macrophytes 5%. Trophic level 2.74 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 5.16
+      },
+      "layout": {
+        "x": 58,
+        "y": 66.2
+      }
+    },
+    {
+      "id": "sarotherodon-group",
+      "displayName": "Sarotherodon galilaeus group",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Algae-filtering tilapias, the largest single item in the Nile perch diet. Functional group pooling the lake's exclusive phytoplankton feeders; the source names the box after Sarotherodon galilaeus. Biomass metric: 5.25 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Phytoplankton 84%, Macrophytes 10%, Detritus 5%, Zooplankton 1%. Trophic level 2.01 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 5.25
+      },
+      "layout": {
+        "x": 68,
+        "y": 41.8
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Freshwater shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Freshwater shrimps and prawns living mostly on detritus. Functional group pooling Caridina and Macrobrachium, as the source does. They make up a quarter of the diet of medium-sized predatory fishes. Biomass metric: 2.89 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Detritus 88%, Zooplankton 10%, Phytoplankton 1%, Macrophytes 1%. Trophic level 2.11 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 2.89
+      },
+      "layout": {
+        "x": 22,
+        "y": 45.1
+      }
+    },
+    {
+      "id": "benthic-invertebrates",
+      "displayName": "Benthic invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Animals of the soft lake bed. Functional group pooling all bottom-living invertebrates, as the source does. It has the largest animal biomass in the model. Biomass metric: 18.6 t/km² (Table 1). Diet by weight, from Table 2: Detritus 95%, Plant-associated insects 1%, Zooplankton 1%, Phytoplankton 1%, Macrophytes 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.04 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 18.6
+      },
+      "layout": {
+        "x": 36,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Plant-associated insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.53,
+      "functionalRole": "intermediate-consumer",
+      "description": "Insects living on and around water plants. Functional group pooling them all, as the source does. The source assumes that the \"terrestrial insects\" recorded in fish stomachs belong to this group. Biomass metric: 9.3 t/km² (Table 1, estimated by Ecopath). Diet by weight, from Table 2: Detritus 30%, Macrophytes 25%, Zooplankton 19%, Benthic invertebrates 10%, Phytoplankton 1%. The table also gives 15% of feeding within the group itself, which is not drawn. Trophic level 2.53 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 9.3
+      },
+      "layout": {
+        "x": 84,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals that graze phytoplankton. Functional group pooling all zooplankton, which the source does not split further. Biomass metric: 3.4 t/km² (Table 1). Diet by weight, from Table 2: Phytoplankton 84%, Detritus 10%, Macrophytes 1%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.05 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 3.4
+      },
+      "layout": {
+        "x": 52,
+        "y": 43.1
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae, the main food of zooplankton and of the Sarotherodon galilaeus group. Functional group pooling all phytoplankton, which the source does not split further. Biomass metric: 2.25 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 2.25
+      },
+      "layout": {
+        "x": 60,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "macrophytes",
+      "displayName": "Macrophytes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The reeds and water plants that dominate the lake's living matter. Functional group pooling all large water plants, which the source does not split further. The model finds that animals eat little of it, so most of it ends up as detritus. Biomass metric: 2000 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 2000.0
+      },
+      "layout": {
+        "x": 86,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter, fed largely by decaying water plants. Functional group pooling all detritus, which the source models as one box. The source gives no biomass for it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "medium-predatory-fishes",
+      "predator": "nile-perch",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-predatory-fishes",
+      "predator": "nile-perch",
+      "weight": 0.05
+    },
+    {
+      "prey": "alestes-group",
+      "predator": "nile-perch",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthivorous-fishes",
+      "predator": "nile-perch",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritivorous-fishes",
+      "predator": "nile-perch",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplanktivorous-fishes",
+      "predator": "nile-perch",
+      "weight": 0.1
+    },
+    {
+      "prey": "sarotherodon-group",
+      "predator": "nile-perch",
+      "weight": 0.35
+    },
+    {
+      "prey": "shrimps",
+      "predator": "nile-perch",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-predatory-fishes",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "alestes-group",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthivorous-fishes",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritivorous-fishes",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplanktivorous-fishes",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "sarotherodon-group",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "medium-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "alestes-group",
+      "predator": "small-predatory-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "benthivorous-fishes",
+      "predator": "small-predatory-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritivorous-fishes",
+      "predator": "small-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplanktivorous-fishes",
+      "predator": "small-predatory-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "sarotherodon-group",
+      "predator": "small-predatory-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "small-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "small-predatory-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "small-predatory-fishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "shrimps",
+      "predator": "alestes-group",
+      "weight": 0.025
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "alestes-group",
+      "weight": 0.025
+    },
+    {
+      "prey": "insects",
+      "predator": "alestes-group",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "alestes-group",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "alestes-group",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimps",
+      "predator": "benthivorous-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "benthivorous-fishes",
+      "weight": 0.7
+    },
+    {
+      "prey": "insects",
+      "predator": "benthivorous-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "benthivorous-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthivorous-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "detritivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "insects",
+      "predator": "detritivorous-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "detritivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "detritivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "detritivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "detritivorous-fishes",
+      "weight": 0.85
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "zooplanktivorous-fishes",
+      "weight": 0.7
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplanktivorous-fishes",
+      "weight": 0.15
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "zooplanktivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplanktivorous-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sarotherodon-group",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sarotherodon-group",
+      "weight": 0.84
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "sarotherodon-group",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "sarotherodon-group",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "shrimps",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.88
+    },
+    {
+      "prey": "insects",
+      "predator": "benthic-invertebrates",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-invertebrates",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "benthic-invertebrates",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrates",
+      "weight": 0.95
+    },
+    {
+      "prey": "benthic-invertebrates",
+      "predator": "insects",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "insects",
+      "weight": 0.19
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "insects",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "insects",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "insects",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.84
+    },
+    {
+      "prey": "macrophytes",
+      "predator": "zooplankton",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.1
+    }
+  ]
+}

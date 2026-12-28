@@ -3,11 +3,11 @@ import type { Provenance } from '@foodweb/schema'
 const PROVENANCE_INFO: Record<Provenance, { label: string; description: string }> = {
   empirical: {
     label: 'Empirical study',
-    description: 'Comes from a single published investigation of one place.',
+    description: 'One published study measured these feeding links in this place.',
   },
   composite: {
     label: 'Curated composite',
-    description: 'Assembled and quality-checked from several published sources.',
+    description: 'Links or diets were gathered from several studies or from published literature.',
   },
 }
 
