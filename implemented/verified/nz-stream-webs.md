@@ -1,6 +1,6 @@
 # Verification — New Zealand stream webs (Dempsters Stream, Taieri catchment, Otago) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/nz-stream-webs-research.md` (moved from `researched/nz-stream-webs.md`) · **Previous record:** record-only confirmation in `implemented/verified/australia-oceania.md` (Thompson & Townsend 2003 citation + then-live Netzschleuder `fresh_webs`; matrix never opened). Stage 1 revisit ledger row: `ECOSYSTEMS.md:291` (Tier 2, `researched — researched/nz-stream-webs.md (revisit 2026-12-21)`).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/nz-stream-webs-research.md` (moved from `researched/nz-stream-webs.md`) · **Previous record:** record-only confirmation in `implemented/verified/australia-oceania.md` (Thompson & Townsend 2003 citation + then-live Netzschleuder `fresh_webs`; matrix never opened). Stage 1 revisit ledger row: `ECOSYSTEMS.md:291` (Tier 2, `researched — researched/nz-stream-webs.md (revisit 2026-12-21)`).
 
 ## Verdict table
 
