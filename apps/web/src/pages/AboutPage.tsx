@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Lake Võrtsjärv',
+    href: 'https://doi.org/10.1080/20442041.2022.2031813',
+    note: 'Bhele et al. 2022, Inland Waters 12(3):368–382 (paywalled; diet matrix from the open CC BY 4.0 supplement, figshare 10.6084/m9.figshare.19089959, Table S1). Ecopath model of a large shallow Estonian lake, 1983–2018. The 23 source groups are kept 1:1, including separate larva, juvenile and adult stages of pike and pikeperch, with 106 weighted diet links after leaving out 5 self-feeding cells. Trophic levels are calculated from the diets.',
+  },
 ]
 
 function ArrowUpRightIcon() {
