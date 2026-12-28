@@ -1,0 +1,419 @@
+{
+  "meta": {
+    "id": "lake-hayq",
+    "name": "Lake Hayq",
+    "location": "Lake Hayq, Amhara Region, Ethiopia",
+    "biome": "freshwater",
+    "lat": 11.345,
+    "lng": 39.711,
+    "provenance": "composite",
+    "tagline": "An Ethiopian highland lake where birds live on stocked tilapia and the only native fish eats plankton",
+    "citations": [
+      "Fetahi, T., Schagerl, M., Mengistou, S. & Libralato, S. (2011). Food web structure and trophic interactions of the tropical highland lake Hayq, Ethiopia. Ecological Modelling 222(3): 804–813. https://doi.org/10.1016/j.ecolmodel.2010.09.038",
+      "Fetahi, T. (2010). Plankton Communities and Ecology of Tropical Lakes Hayq and Awasa, Ethiopia. PhD dissertation, University of Vienna. https://phaidra.univie.ac.at/o:1267681 (Paper III, Table 5: same diet matrix)",
+      "Mangal ecological interactions database, network 1464 (fetahi_et_al_2011_20071001_1464). https://mangal.io/api/v2/network/1464 (digital copy of the matrix)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2010.09.038",
+    "licenseNote": "Source & rights: the paper is behind a paywall. The diet matrix comes from the open Mangal database (dataset 94, network 1464, https://mangal.io/api/v2/network/1464), which lists it as the paper's Ecopath diet composition. The author's open PhD thesis (PHAIDRA o:1267681, Paper III, Table 5) holds the same matrix.\nHow far it was checked: during verification, 16 non-zero cells and the zeros around them were compared with the thesis table, with no mismatch. The other 26 cells were not read against the printed table. Every diet in Mangal adds up to 1.00, except Nile tilapia at 1.01.\nReading direction: in this Mangal network \"node_from\" is the food and \"node_to\" is the consumer. Each weight is the Mangal value unchanged.\nNodes: the 15 model groups are kept one to one. None was merged or split.\nLinks: 41 weighted edges, none qualitative. One self-feeding cell is left out by house convention (zoobenthos, 8%). Weights are not rescaled, so the drawn zoobenthos diet adds up to 0.92. Nile tilapia adds up to 1.01 from rounding in the source.\nTrophic levels: calculated here as 1 plus the diet-weighted mean level of the prey, including self-feeding.\nNames: Mangal's automatic species matching is wrong for several groups (for example it files cladocerans under a lacewing-like insect and ciliates under a marine worm), so it is ignored. Fish species and their native or introduced status come from the thesis.\nSome links look odd but are in the source: bacteria are given 30% phytoplankton, and catfish are given no fish.\nPeriod and place: field data from October 2007 to May 2009. The lake lies at 2,030 m. The thesis prints the longitude as 39°57′E, which misses the lake; the pin uses Mangal's coordinates, which fall on it.\nProvenance: composite, because one published model combines several sources of diet data. Mangal gives its method as \"laboratory observation, literature and model\", so some diets were taken from literature or adjusted to balance the model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "fish-eating-birds",
+      "displayName": "Fish-eating waterbirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "top-consumer",
+      "description": "The lake's top predators, living mainly on tilapia. Functional group pooling all fish-eating birds, which the source models as one box without naming species. Diet: Nile tilapia 73%, Common carp 21%, Garra dembecha 6%. Trophic level 3.47 is calculated from the full diet.",
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "north-african-catfish",
+      "displayName": "North African catfish",
+      "kind": "species",
+      "trophicLevel": 3.37,
+      "functionalRole": "top-consumer",
+      "description": "The only fish native to the lake (Clarias gariepinus). In this model it eats no fish at all: over nine tenths of its diet is tiny drifting crustaceans. Diet: Cladocerans 36%, Thermocyclops copepods 30%, Mesocyclops copepods 26%, Zoobenthos 8%. Trophic level 3.37 is calculated from the full diet.",
+      "alsoKnownAs": [
+        "Clarias gariepinus"
+      ],
+      "layout": {
+        "x": 22,
+        "y": 90.5
+      }
+    },
+    {
+      "id": "nile-tilapia",
+      "displayName": "Nile tilapia",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A stocked fish (Oreochromis niloticus) and the main food of the lake's birds. Half of its diet is phytoplankton, so it links the algae to the top of the web in two steps. Diet: Phytoplankton 50%, Cladocerans 20%, Detritus 13%, Mesocyclops copepods 9%, Thermocyclops copepods 9%. Trophic level 2.50 is calculated from the full diet.",
+      "alsoKnownAs": [
+        "Oreochromis niloticus"
+      ],
+      "layout": {
+        "x": 54,
+        "y": 60.2
+      }
+    },
+    {
+      "id": "common-carp",
+      "displayName": "Common carp",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "An introduced fish (Cyprinus carpio) that eats algae, detritus and bottom animals. It was first released in nearby Lake Hardibo around 1980 and reached Hayq through a connecting river. Diet: Phytoplankton 36%, Detritus 29%, Zoobenthos 26%, Cladocerans 9%. Trophic level 2.40 is calculated from the full diet.",
+      "alsoKnownAs": [
+        "Cyprinus carpio"
+      ],
+      "layout": {
+        "x": 38,
+        "y": 56.7
+      }
+    },
+    {
+      "id": "garra-dembecha",
+      "displayName": "Garra dembecha",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small fish that eats mostly phytoplankton. Like the carp, it was introduced to nearby Lake Hardibo and reached Hayq through a connecting river. Diet: Phytoplankton 60%, Zoobenthos 17%, Thermocyclops copepods 13%, Detritus 10%. Trophic level 2.33 is calculated from the full diet.",
+      "layout": {
+        "x": 68,
+        "y": 54.3
+      }
+    },
+    {
+      "id": "zoobenthos",
+      "displayName": "Zoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Animals of the lake bed, feeding mainly on detritus. Functional group pooling all bottom-living invertebrates, which the source does not split further. Diet: Detritus 82%, Cladocerans 10%. The source also gives 8% of feeding within the group itself, which is not drawn. Trophic level 2.20 is calculated from the full diet.",
+      "layout": {
+        "x": 10,
+        "y": 49.8
+      }
+    },
+    {
+      "id": "mesocyclops",
+      "displayName": "Mesocyclops copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.36,
+      "functionalRole": "intermediate-consumer",
+      "description": "Predatory copepods that hunt other zooplankton. Functional group pooling Mesocyclops copepods, as the source does; the main species is M. aequatorialis. Diet: Rotifers 30%, Copepod nauplii 29%, Thermocyclops copepods 23%, Cladocerans 18%. Trophic level 3.36 is calculated from the full diet.",
+      "layout": {
+        "x": 72,
+        "y": 90.2
+      }
+    },
+    {
+      "id": "thermocyclops",
+      "displayName": "Thermocyclops copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small copepods that eat algae and detritus. Functional group pooling Thermocyclops copepods, as the source does; the main species is T. ethiopiensis. Diet: Detritus 51%, Phytoplankton 49%. Trophic level 2.00 is calculated from the full diet.",
+      "layout": {
+        "x": 30,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "cladocerans",
+      "displayName": "Cladocerans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Water fleas, which graze phytoplankton and feed the lake's fish. Functional group pooling all cladocerans, which the source does not split further. They are the catfish's largest food item. Diet: Phytoplankton 80%, Detritus 20%. Trophic level 2.00 is calculated from the full diet.",
+      "layout": {
+        "x": 58,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "copepod-nauplii",
+      "displayName": "Copepod nauplii",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.41,
+      "functionalRole": "primary-consumer",
+      "description": "Newly hatched copepods. Life-stage group of all copepod larvae, pooled because the source models them apart from the adults and does not split them by species. Diet: Phytoplankton 59%, Bacteria 41%. Trophic level 2.41 is calculated from the full diet.",
+      "layout": {
+        "x": 24,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "rotifers",
+      "displayName": "Rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Microscopic animals that eat bacteria, ciliates and algae. Functional group pooling all rotifers, which the source does not split further. Diet: Ciliates 36%, Bacteria 33%, Phytoplankton 31%. Trophic level 2.80 is calculated from the full diet.",
+      "layout": {
+        "x": 88,
+        "y": 70.7
+      }
+    },
+    {
+      "id": "ciliates",
+      "displayName": "Ciliates",
+      "kind": "functional-group",
+      "trophicLevel": 2.31,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled hunters that link bacteria to larger plankton. Functional group pooling all ciliates, which the source does not split further. Diet: Detritus 61%, Bacteria 24%, Phytoplankton 11%, Rotifers 4%. Trophic level 2.31 is calculated from the full diet.",
+      "layout": {
+        "x": 83,
+        "y": 53.6
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The base of the lake's microbial food chain. Functional group pooling all bacteria. The source treats them as feeders on detritus and phytoplankton, so they sit one level above the base. Diet: Detritus 70%, Phytoplankton 30%. Trophic level 2.00 is calculated from the full diet.",
+      "layout": {
+        "x": 92,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae, eaten by nine of the other groups. Functional group pooling all phytoplankton, which the source does not split further. Trophic level 1 by definition.",
+      "layout": {
+        "x": 66,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter in the water and on the lake bed. Functional group pooling all detritus, which the source models as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "nile-tilapia",
+      "predator": "fish-eating-birds",
+      "weight": 0.73
+    },
+    {
+      "prey": "common-carp",
+      "predator": "fish-eating-birds",
+      "weight": 0.21
+    },
+    {
+      "prey": "garra-dembecha",
+      "predator": "fish-eating-birds",
+      "weight": 0.06
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "north-african-catfish",
+      "weight": 0.08
+    },
+    {
+      "prey": "mesocyclops",
+      "predator": "north-african-catfish",
+      "weight": 0.26
+    },
+    {
+      "prey": "thermocyclops",
+      "predator": "north-african-catfish",
+      "weight": 0.3
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "north-african-catfish",
+      "weight": 0.36
+    },
+    {
+      "prey": "mesocyclops",
+      "predator": "nile-tilapia",
+      "weight": 0.09
+    },
+    {
+      "prey": "thermocyclops",
+      "predator": "nile-tilapia",
+      "weight": 0.09
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "nile-tilapia",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nile-tilapia",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "nile-tilapia",
+      "weight": 0.13
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "common-carp",
+      "weight": 0.26
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "common-carp",
+      "weight": 0.09
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "common-carp",
+      "weight": 0.36
+    },
+    {
+      "prey": "detritus",
+      "predator": "common-carp",
+      "weight": 0.29
+    },
+    {
+      "prey": "zoobenthos",
+      "predator": "garra-dembecha",
+      "weight": 0.17
+    },
+    {
+      "prey": "thermocyclops",
+      "predator": "garra-dembecha",
+      "weight": 0.13
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "garra-dembecha",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "garra-dembecha",
+      "weight": 0.1
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "zoobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "zoobenthos",
+      "weight": 0.82
+    },
+    {
+      "prey": "rotifers",
+      "predator": "mesocyclops",
+      "weight": 0.3
+    },
+    {
+      "prey": "thermocyclops",
+      "predator": "mesocyclops",
+      "weight": 0.23
+    },
+    {
+      "prey": "cladocerans",
+      "predator": "mesocyclops",
+      "weight": 0.18
+    },
+    {
+      "prey": "copepod-nauplii",
+      "predator": "mesocyclops",
+      "weight": 0.29
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "thermocyclops",
+      "weight": 0.49
+    },
+    {
+      "prey": "detritus",
+      "predator": "thermocyclops",
+      "weight": 0.51
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "cladocerans",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "cladocerans",
+      "weight": 0.2
+    },
+    {
+      "prey": "bacteria",
+      "predator": "copepod-nauplii",
+      "weight": 0.41
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepod-nauplii",
+      "weight": 0.59
+    },
+    {
+      "prey": "ciliates",
+      "predator": "rotifers",
+      "weight": 0.36
+    },
+    {
+      "prey": "bacteria",
+      "predator": "rotifers",
+      "weight": 0.33
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "rotifers",
+      "weight": 0.31
+    },
+    {
+      "prey": "rotifers",
+      "predator": "ciliates",
+      "weight": 0.04
+    },
+    {
+      "prey": "bacteria",
+      "predator": "ciliates",
+      "weight": 0.24
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ciliates",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "ciliates",
+      "weight": 0.61
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bacteria",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 0.7
+    }
+  ]
+}

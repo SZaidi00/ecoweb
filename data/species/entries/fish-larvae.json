@@ -1,9 +1,9 @@
 {
   "slug": "fish-larvae",
   "name": "Fish larvae",
-  "kind": "life-stage-group",
-  "description": "Larval stages of all Bay fishes. Life-stage group aggregated by the source because larvae could not be assigned to individual fish species in the diet data; they feed on zooplankton, and nothing in the published network consumes them. Reported biomass (metrics.biomass) is the annual mean in mgC/m2.",
-  "sourceWeb": "chesapeake-bay",
+  "kind": "functional-group",
+  "description": "Newly hatched fish that eat rotifers and small crustaceans. Functional group pooling all fish larvae, whatever the species, as the source study defines it. Eats: Small rotifers, Medium rotifers, Large rotifers, Asplanchna rotifers, Water fleas and calanoid copepods, Cyclopoid copepods. Trophic level 3.74 is calculated from the links, counting each food equally.",
+  "sourceWeb": "lake-constance-pelagic",
   "occurrences": [
     {
       "web": "chesapeake-bay",
@@ -13,6 +13,15 @@
       "displayName": "Fish larvae",
       "kind": "life-stage-group",
       "trophicLevel": 3.16
+    },
+    {
+      "web": "lake-constance-pelagic",
+      "webName": "Lake Constance (open water)",
+      "biome": "freshwater",
+      "node": "fish-larvae",
+      "displayName": "Fish larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.74
     }
   ]
 }
