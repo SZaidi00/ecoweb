@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Hengill Warm Stream',
+    href: 'https://doi.org/10.1016/B978-0-12-398315-2.00002-8',
+    note: 'O’Gorman et al. 2012, Advances in Ecological Research 47:81–176 (links from the CC BY 4.0 GATEWAy v1.0 database, stream IS8 in April 2009). 37 source nodes are shown as 17, because 21 diatoms with the same grazers are pooled, with 56 qualitative links. Composite badge, because many links were added from other studies.',
+  },
+  {
     name: 'Chihuahuan Rabbit Carrion',
     href: 'https://doi.org/10.2307/3671178',
     note: 'McKinnerney 1978, The Southwestern Naturalist 23(4):563–576 (paywalled; food web from the open Mangal network 1548, checked against web 193 of the GlobalWeb database). One carcass web is shown, White Sands on day 8, with all 21 nodes and 40 qualitative links. The paper’s abstract calls the feeding roles probable, so not every link was necessarily seen.',

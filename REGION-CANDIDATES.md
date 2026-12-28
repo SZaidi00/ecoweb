@@ -223,7 +223,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
-| `hengill-stream-webs` | 2 | verified (GATEWAy IS8 April 2009 37/216; Essex ERDR-00000186 also opened) | `verified/hengill-stream-webs-research.md` (Stage 2: `verified/hengill-stream-webs.md`) | 2026-12-21 |
+| `hengill-stream-webs` | 2 | verified (GATEWAy IS8 April 2009 37/216); implemented 2026-12-27 | `implemented/researched/hengill-stream-webs-research.md` (Stage 2: `implemented/verified/hengill-stream-webs.md`) | 2026-12-21 |
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
 | `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
