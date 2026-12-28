@@ -217,7 +217,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible — **local-retry** (bot challenge) | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
-| `lake-victoria` | 1 | assumed | `researched/lake-victoria.md` | 2026-12-21 |
+| `lake-victoria` | 1 | verified (Moreau et al. 1993 Table 2 transcribed); implemented 2026-12-27 | `implemented/researched/lake-victoria-research.md` (Stage 2: `implemented/verified/lake-victoria.md`) | 2026-12-21 |
 | `lake-malawi` | 2 | assumed — local-retry for weighted upgrade | `researched/lake-malawi.md` | 2026-12-21 |
 | `lake-tanganyika` | rejected (7 groups < 15) | assumed | `researched/notbuildable/lake-tanganyika.md` | 2026-12-21 |
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
@@ -232,9 +232,9 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
 | `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
-| `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
+| `lake-chad-ecopath` | 1 | verified (Palomares et al. 1993 Table 2 transcribed); implemented 2026-12-27 | `implemented/researched/lake-chad-ecopath-research.md` (Stage 2: `implemented/verified/lake-chad-ecopath.md`) | 2026-12-21 |
 | `lake-vortsjarv-ecopath` | 1 | verified (Table S1 open figshare docx); implemented 2026-12-27 | `implemented/researched/lake-vortsjarv-research.md` (Stage 2: `implemented/verified/lake-vortsjarv.md`) | 2026-12-21 |
-| `lake-hayq-ecopath` | 1 | verified (Mangal 1464 matrix live + reconciled vs open PHAIDRA thesis Table 5 / paper Table 4; access ASSUMED→VERIFIED; altitude 2030 m corrected — see Stage 2) | `verified/lake-hayq-ecopath-research.md` (Stage 2: `verified/lake-hayq-ecopath.md`) | 2026-12-21 |
+| `lake-hayq-ecopath` | 1 | verified (Mangal 1464 matrix reconciled with the open PHAIDRA thesis Table 5); implemented 2026-12-27 | `implemented/researched/lake-hayq-ecopath-research.md` (Stage 2: `implemented/verified/lake-hayq-ecopath.md`) | 2026-12-21 |
 | `lovinkhoeve-farming-soil` | appendix (access) | inaccessible — **local-retry** (Springer identity redirect) | `researched/notbuildable/lovinkhoeve-farming-soil.md` | 2026-12-21 |
 | `soest-pasture-microfauna` | 2 | assumed | `researched/soest-pasture-microfauna.md` | 2026-12-21 |
 
