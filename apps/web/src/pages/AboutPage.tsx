@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Øvre Heimdalsvatn',
+    href: 'https://doi.org/10.1111/j.1600-0587.1978.tb00965.x',
+    note: 'Larsson, Brittain, Lien, Lillehammer & Tangen 1978, Holarctic Ecology 1(2–3):304–320 (paywalled; food web from the open GlobalWeb database, web 126, checked against Mangal network 1522). 22 of the 27 source groups are shown with 39 qualitative links. Five groups with no recorded food are left out, and nine links with them. The source shows Procladius midge larvae eating only algae, which is odd for a predator; it is kept and disclosed.',
+  },
 ]
 
 function ArrowUpRightIcon() {

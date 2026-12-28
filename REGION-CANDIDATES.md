@@ -227,7 +227,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
 | `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
-| `ovre-heimdalsvatn` | 2 | verified (corrected) — GlobalWebDB `WEB126.csv` 27 compartments / 48 links verified (Mangal 31/80 is pool fan-out; merge pooled rows, drop 5 diet-less prey) | `verified/ovre-heimdalsvatn-research.md` (Stage 2: `verified/ovre-heimdalsvatn.md`) | 2026-12-21 |
+| `ovre-heimdalsvatn` | 2 | verified (corrected; GlobalWeb `WEB126.csv`, 27 groups / 48 links); implemented 2026-12-27 | `implemented/researched/ovre-heimdalsvatn-research.md` (Stage 2: `implemented/verified/ovre-heimdalsvatn.md`) | 2026-12-21 |
 | `gatun-lake-pre-invasion` | 1 | verified (Mangal 1511 matrix; paper Fig. 3 link endpoints unchecked — see Stage 2) | `verified/gatun-lake-pre-invasion-research.md` (Stage 2: `verified/gatun-lake-pre-invasion.md`) | 2026-12-21 |
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
