@@ -658,7 +658,7 @@ const webSources = [
   {
     name: 'White River Sphagnum Fen Soil',
     href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
-    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
+    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Composite badge, because the study combines site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
   },
   {
     name: 'Northern South China Sea Continental Shelf (1970s)',
@@ -699,6 +699,16 @@ const webSources = [
     name: 'Lake Hayq',
     href: 'https://doi.org/10.1016/j.ecolmodel.2010.09.038',
     note: 'Fetahi et al. 2011, Ecological Modelling 222(3):804–813 (paywalled; diet matrix from the open Mangal network 1464, partly checked against Table 5 of the first author’s open 2010 PhD thesis). Ecopath model of an Ethiopian highland lake, October 2007 to May 2009. The 15 source groups are kept 1:1 with 41 weighted diet links, leaving out one self-feeding cell. Trophic levels are calculated from the diets.',
+  },
+  {
+    name: 'Lake Chad (1970–1972)',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Palomares, Horton & Moreau 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:153–158 (open WorldFish scan; no DOI). Ecopath II model of the whole lake in its normal phase before the 1973 drought. The 15 source groups are kept 1:1. Table 2, taken by the authors from Lauzanne 1983, gives 68 weighted diet links after leaving out 6 self-feeding cells. Fish biomasses are Ecopath estimates; trophic levels are calculated from the table.',
+  },
+  {
+    name: 'Lake Victoria (Kenyan waters)',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Moreau, Ligtvoet & Palomares 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:144–152 (open WorldFish scan; no DOI). Ecopath II model of the 4,200 km² Kenyan sector, not the whole lake. The 16 source groups are kept 1:1. Table 2 gives 96 weighted diet links for 1985–86, after the Nile perch boom, leaving out 7 self-feeding cells. Diets come from earlier stomach-content studies; trophic levels are calculated from the table.',
   },
 ]
 
@@ -792,11 +802,12 @@ export function AboutPage() {
       <p className={bodyText}>
         Each web carries one of two provenance badges.{' '}
         <strong className="font-semibold text-ink">Empirical study</strong>{' '}
-        means the web comes from a single published investigation of one place.{' '}
+        means one published study measured the feeding links in that place.{' '}
         <strong className="font-semibold text-ink">Curated composite</strong>{' '}
-        means it was assembled from several sources — or, as with Râşca Beech
-        Forest Soil, from one study whose feeding links are reconstructed from
-        published trait and diet models rather than directly observed. Every web
+        means the links or diets were gathered from several studies or from
+        published literature, as in most ecosystem models, or were
+        reconstructed from published trait and diet models, as with Râşca Beech
+        Forest Soil. Every web
         also carries its full citations — open its info panel in the explorer to
         see exactly what to cite — and the Sources section below links to
         everything.
