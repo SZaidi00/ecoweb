@@ -1,6 +1,6 @@
 # Verification — Øvre Heimdalsvatn (`ovre-heimdalsvatn`)
 
-**Verified:** 2026-12-24 · **Stage:** 2 of 3 (foodweb-verify) · **Scope:** single Tier 2 revisit candidate from `researched/ovre-heimdalsvatn.md` (now `verified/ovre-heimdalsvatn-research.md`). Because it is the region's only candidate and Stage 1 explicitly owed a matrix cross-check, Stage 2 went beyond abstract spot-checking and traced Mangal's record back to its upstream GlobalWebDB matrix, obtained page 1 of the primary paper, and ran the repo's production cascade engine on the resulting topology.
+**Verified:** 2026-12-24 · **Stage:** 2 of 3 (foodweb-verify) · **Scope:** single Tier 2 revisit candidate from `researched/ovre-heimdalsvatn.md` (now `implemented/researched/ovre-heimdalsvatn-research.md`). Because it is the region's only candidate and Stage 1 explicitly owed a matrix cross-check, Stage 2 went beyond abstract spot-checking and traced Mangal's record back to its upstream GlobalWebDB matrix, obtained page 1 of the primary paper, and ran the repo's production cascade engine on the resulting topology.
 
 ## Verdict table
 
