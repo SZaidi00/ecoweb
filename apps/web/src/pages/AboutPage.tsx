@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Nenets Tundra',
+    href: 'https://doi.org/10.1038/nclimate2168',
+    note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, food web Nenetsky). The 24 source nodes are kept 1:1 with 71 qualitative links. Composite badge, as for the Herschel Island web from the same paper, because the study combined field records and diet literature. Three outdated or misprinted names are corrected, and arthropods have no recorded food in the source.',
+  },
+  {
     name: 'Gatun Lake (before peacock bass)',
     href: 'https://doi.org/10.1126/science.182.4111.449',
     note: 'Zaret & Paine 1973, Science 182(4111):449–455 (paywalled; food web from the open Mangal network 1511, checked against web 117 of the GlobalWeb database). The 17 Mangal nodes are kept 1:1 with 32 qualitative links, describing the lake before the introduced Cichla ocellaris arrived. Mangal splits three pooled boxes of the original figure into named members. One conflict is disclosed: the figure key calls Poecilia mexicana plant-eating, while both databases link it to insects.',
