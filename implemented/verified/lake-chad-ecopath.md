@@ -1,6 +1,6 @@
 # Lake Chad ECOPATH II model ("normal" period) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `verified/lake-chad-ecopath-research.md` (moved from `researched/lake-chad-ecopath.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-chad-ecopath-research.md` (moved from `researched/lake-chad-ecopath.md`)
 **Stance:** research treated as wrong until proven right. The open WorldFish ICLARM CP 26 scan was independently
 re-downloaded, byte- and SHA-256-verified, and Table 2 (scan has no text layer) transcribed independently from 250- and
 400-dpi renders with per-column sums and programmatic link/self-loop/isolation checks.

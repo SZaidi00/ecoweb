@@ -1,6 +1,6 @@
 # Stage 2 verification — Lake Hayq Ecopath model, Ethiopia
 
-**Verified:** 2026-12-24 · **Research file:** `verified/lake-hayq-ecopath-research.md` (moved from `researched/lake-hayq-ecopath.md`) · **Ledger row:** `lake-hayq-ecopath` (Part B1 revisit, Tier 1)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-hayq-ecopath-research.md` (moved from `researched/lake-hayq-ecopath.md`) · **Ledger row:** `lake-hayq-ecopath` (Part B1 revisit, Tier 1)
 
 **Outcome:** **1 Tier 1 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Mangal matrix independently re-downloaded live, and its diet values were reconciled against the author's open PhD thesis (PHAIDRA `o:1267681`, Paper III = manuscript of Fetahi et al. 2011; thesis Table 5 = published Table 4). **Data access upgraded `ASSUMED` → `VERIFIED`.** All §5 hard gates pass on the 15-node Mangal web (15 nodes is inside the 15–25 minimum). Score **13 → Tier 1** stands (data 3, story 3, geography 3, cost 3, recognition 1). **No `blocked` rows. No missed-candidate pointers.**
 

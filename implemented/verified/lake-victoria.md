@@ -1,6 +1,6 @@
 # Lake Victoria, Kenyan waters (Nyanza / Winam Gulf) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `verified/lake-victoria-research.md` (moved from `researched/lake-victoria.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-victoria-research.md` (moved from `researched/lake-victoria.md`)
 **Stance:** research treated as wrong until proven right. The primary WorldFish ICLARM CP 26 scan was independently
 re-downloaded, checksum-verified, and Table 2 was transcribed from 300- and 400-dpi renders with per-cell pixel-position
 and row-sum checks (PDF has no text layer).
