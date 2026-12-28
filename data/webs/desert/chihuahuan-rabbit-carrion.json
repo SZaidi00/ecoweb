@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "id": "chihuahuan-rabbit-carrion",
+    "name": "Chihuahuan Rabbit Carrion",
+    "location": "White Sands, New Mexico, USA",
+    "biome": "desert",
+    "lat": 32.3838,
+    "lng": -106.4966,
+    "provenance": "empirical",
+    "tagline": "One dead rabbit, eight days on: flies, beetles, ants and a coyote living off a desert carcass",
+    "citations": [
+      "McKinnerney, M. (1978). Carrion communities in the northern Chihuahuan Desert. The Southwestern Naturalist 23(4): 563–576. https://doi.org/10.2307/3671178",
+      "Mangal ecological interactions database, network 1548 (mckinnerney_1978_5). https://mangal.io/api/v2/network/1548 (digital copy of the food web)",
+      "GlobalWeb food web database, web 193 (rabbit carrion, day 8, White Sands). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/3671178",
+    "licenseNote": "Source & rights: the paper is behind a paywall. The links come from the open Mangal database (dataset 151, network 1548, https://mangal.io/api/v2/network/1548). Only the first page of the paper, with its abstract, was read.\nHow far it was checked: a second open copy, web 193 in the GlobalWeb database, was compared link by link and gives the same 40 links.\nWhich web: the paper covers 40 rabbit carcasses in three desert areas from May to August 1976, and the databases hold six of its food webs. This page shows one, White Sands on day 8, because it is the largest that fits the 25-node limit without merging. Webs from other days and sites were not mixed in.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 21 source nodes are kept one to one. None was merged or split. Three flies appear twice, as larvae and as adults.\nLinks: 40 qualitative edges (18 scavenging, 22 predation), none weighted, no self-feeding.\nCertainty: the paper’s abstract calls the feeding roles \"probable\", so not every link was necessarily seen happening. Mangal labels them field observations.\nNot recorded: Mangal marks the network as incomplete. Bacteria and fungi on the carcass are not included.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nCoyote: its only recorded food here is the carcass, so it sits at level 2 beside the scavenging insects.\nNames: T. nodosus and T. suberosus are expanded to Trox, following Trox scutellaris in the same list. Mangal’s automatic species matching is ignored; it files the blowfly under Musca.\nPin: Mangal’s point for White Sands.\nProvenance: empirical, because the links come from one field study.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "rabbit-carcass",
+      "displayName": "Rabbit carcass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "A dead rabbit after eight days in the desert, the start of every food chain here. Functional group treating the carcass as one resource, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "cochliomyia-macellaria-larvae",
+      "displayName": "Cochliomyia macellaria larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Maggots of a blowfly, feeding inside the carcass. Six predators eat them. Life-stage group of all larvae of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "sarcophaga-utilis-larvae",
+      "displayName": "Sarcophaga utilis larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Maggots of a flesh fly, feeding on the carcass. Six predators eat them. Life-stage group of all larvae of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 18,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "oxysarcodexia-ochripyga-larvae",
+      "displayName": "Oxysarcodexia ochripyga larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Maggots of a flesh fly, feeding on the carcass. Six predators eat them. Life-stage group of all larvae of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 25,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "cochliomyia-macellaria-adults",
+      "displayName": "Cochliomyia macellaria adults",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Adult blowflies at the carcass. They are the only adult flies recorded as prey here, caught by all four ants. Life-stage group of all adults of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 4,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "sarcophaga-utilis-adults",
+      "displayName": "Sarcophaga utilis adults",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Adult flesh flies at the carcass, with no recorded predator. Life-stage group of all adults of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 33,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "oxysarcodexia-ochripyga-adults",
+      "displayName": "Oxysarcodexia ochripyga adults",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Adult flesh flies at the carcass, with no recorded predator. Life-stage group of all adults of one species, pooled apart from its other stage because predators treat them differently. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 40,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "euxesta",
+      "displayName": "Euxesta flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small picture-winged flies that feed at the carcass. Functional group pooling the genus Euxesta, because the source gives no species name. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 47,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "coenosia",
+      "displayName": "Coenosia flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small flies recorded only as feeding at the carcass. Flies of this genus are usually hunters of other insects, but the source shows no prey for them. Functional group pooling the genus Coenosia, because the source gives no species name. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "dermestes-vulpinus",
+      "displayName": "Dermestes vulpinus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A hide beetle that eats drying skin and flesh. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 96,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "eleodes-hispilabris",
+      "displayName": "Eleodes hispilabris",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A desert darkling beetle that scavenges at the carcass. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 82,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "trox-scutellaris",
+      "displayName": "Trox scutellaris",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A hide beetle of the genus Trox, one of three on this carcass. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "trox-nodosus",
+      "displayName": "Trox nodosus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A hide beetle of the genus Trox. The source shortens its name to T. nodosus. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 75,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "trox-suberosus",
+      "displayName": "Trox suberosus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A hide beetle of the genus Trox. The source shortens its name to T. suberosus. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 89,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "coyote",
+      "displayName": "Coyote",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The only vertebrate in this web. A coyote can remove a small carcass before the insects have finished with it. Eats: Rabbit carcass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Canis latrans"
+      ],
+      "layout": {
+        "x": 61,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "solenopsis-xyloni",
+      "displayName": "Solenopsis xyloni",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "top-consumer",
+      "description": "The southern fire ant. It takes meat from the carcass and also catches maggots and adult blowflies. Eats: Rabbit carcass, Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae, Cochliomyia macellaria adults. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 8,
+        "y": 85.4
+      }
+    },
+    {
+      "id": "pogonomyrmex-apache",
+      "displayName": "Pogonomyrmex apache",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "top-consumer",
+      "description": "A harvester ant. It takes meat from the carcass and also catches maggots and adult blowflies. Eats: Rabbit carcass, Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae, Cochliomyia macellaria adults. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 20,
+        "y": 85.4
+      }
+    },
+    {
+      "id": "myrmecocystus-mimicus",
+      "displayName": "Myrmecocystus mimicus",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "top-consumer",
+      "description": "A honeypot ant. It takes meat from the carcass and also catches maggots and adult blowflies. Eats: Rabbit carcass, Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae, Cochliomyia macellaria adults. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 85.4
+      }
+    },
+    {
+      "id": "iridomyrmex-pruinosum",
+      "displayName": "Iridomyrmex pruinosum",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "top-consumer",
+      "description": "A small desert ant, named as in the source. It takes meat from the carcass and also catches maggots and adult blowflies. Eats: Rabbit carcass, Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae, Cochliomyia macellaria adults. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 85.4
+      }
+    },
+    {
+      "id": "saprinus-discoidalis",
+      "displayName": "Saprinus discoidalis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A hister beetle that comes to the carcass for the maggots, not the meat. Eats: Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 18,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "idiasta",
+      "displayName": "Idiasta wasps",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Small wasps recorded as attacking all three kinds of maggot. Wasps of this family normally lay eggs in their victims, so the link may be parasitism, although the database calls it predation. Functional group pooling the genus Idiasta, because the source gives no species name. Eats: Cochliomyia macellaria larvae, Sarcophaga utilis larvae, Oxysarcodexia ochripyga larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 34,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "rabbit-carcass",
+      "predator": "cochliomyia-macellaria-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "sarcophaga-utilis-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "oxysarcodexia-ochripyga-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "cochliomyia-macellaria-adults",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "sarcophaga-utilis-adults",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "oxysarcodexia-ochripyga-adults",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "euxesta",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "coenosia",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "dermestes-vulpinus",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "eleodes-hispilabris",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "trox-scutellaris",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "trox-nodosus",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "trox-suberosus",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "coyote",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "solenopsis-xyloni",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "solenopsis-xyloni",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "solenopsis-xyloni",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "solenopsis-xyloni",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-adults",
+      "predator": "solenopsis-xyloni",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "pogonomyrmex-apache",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "pogonomyrmex-apache",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "pogonomyrmex-apache",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "pogonomyrmex-apache",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-adults",
+      "predator": "pogonomyrmex-apache",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "myrmecocystus-mimicus",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "myrmecocystus-mimicus",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "myrmecocystus-mimicus",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "myrmecocystus-mimicus",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-adults",
+      "predator": "myrmecocystus-mimicus",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-carcass",
+      "predator": "iridomyrmex-pruinosum",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "iridomyrmex-pruinosum",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "iridomyrmex-pruinosum",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "iridomyrmex-pruinosum",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-adults",
+      "predator": "iridomyrmex-pruinosum",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "saprinus-discoidalis",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "saprinus-discoidalis",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "saprinus-discoidalis",
+      "qualitative": true
+    },
+    {
+      "prey": "cochliomyia-macellaria-larvae",
+      "predator": "idiasta",
+      "qualitative": true
+    },
+    {
+      "prey": "sarcophaga-utilis-larvae",
+      "predator": "idiasta",
+      "qualitative": true
+    },
+    {
+      "prey": "oxysarcodexia-ochripyga-larvae",
+      "predator": "idiasta",
+      "qualitative": true
+    }
+  ]
+}

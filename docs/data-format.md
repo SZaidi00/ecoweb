@@ -20,7 +20,7 @@ An edge either carries a `weight` taken **directly from the source** (the prey's
 
 ### Provenance
 
-Every web declares whether it is `"empirical"` (one published study measured this web) or `"composite"` (curated from multiple sources), with full citations and a source URL. There is no uncited data.
+Every web declares whether it is `"empirical"` (one published study measured this web) or `"composite"` (curated from multiple sources), with full citations and a source URL. If any link or diet came from other studies or from literature, as in most Ecopath models, the web is `"composite"`, even when one paper published it. There is no uncited data.
 
 ## File layout
 
@@ -51,7 +51,7 @@ No additional top-level properties are allowed.
 | `biome` | enum | yes | One of `marine`, `estuary`, `freshwater`, `terrestrial-forest`, `grassland`, `tundra`, `desert`, `wetland`. |
 | `lat` | number | yes | Latitude of a representative point, −90..90. For a future map view. |
 | `lng` | number | yes | Longitude of a representative point, −180..180. |
-| `provenance` | enum | yes | `empirical` (one published study) or `composite` (curated from multiple sources). |
+| `provenance` | enum | yes | `empirical` (one published study measured every link here) or `composite` (links or diets from several studies or literature). |
 | `tagline` | string | yes | One-line hook shown on browse cards (1–120 characters), e.g. "Home to one of the best-studied keystone cascades". |
 | `citations` | string[] | yes | Full citations for every source used. At least one; every edge weight must be traceable to one. |
 | `sourceUrl` | string (URL) | yes | URL of the primary source (paper, dataset, or data portal). Must be an absolute URL. |
