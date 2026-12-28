@@ -1,6 +1,6 @@
 # Verification — Lake Võrtsjärv Ecopath model, Estonia (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/lake-vortsjarv-research.md` (moved from `researched/lake-vortsjarv-ecopath.md`) · **Previous record:** appendix in `researched/notbuildable/estonia.md` (freshwater saturation at the time; saturation gate retired 2026-12-20). No prior Stage 2.
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-vortsjarv-research.md` (moved from `researched/lake-vortsjarv-ecopath.md`) · **Previous record:** appendix in `researched/notbuildable/estonia.md` (freshwater saturation at the time; saturation gate retired 2026-12-20). No prior Stage 2.
 
 ## Verdict table
 
