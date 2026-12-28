@@ -1,6 +1,6 @@
 # Verification — theme-parasite-inclusive (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/theme-parasite-inclusive-research.md`
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/theme-parasite-inclusive-research.md`
 
 ## Verdict table
 
