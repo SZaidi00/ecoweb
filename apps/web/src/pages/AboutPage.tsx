@@ -695,6 +695,31 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Del Mar Kelp Bed',
+    href: 'https://spo.nmfs.noaa.gov/content/ecology-and-natural-history-stand-giant-kelp-macrocystis-pyrifera-del-mar-california',
+    note: 'Rosenthal, Clarke & Dayton 1974, Fishery Bulletin 72(3):670–684 (open at NOAA; food web of Figure 9 from the open Mangal network 94, checked against web 43 of the open GlobalWeb database). All 21 source nodes are kept with 41 qualitative links.',
+  },
+  {
+    name: 'Elkhorn Slough',
+    href: 'https://doi.org/10.2307/2420105',
+    note: 'MacGinitie 1935, American Midland Naturalist 16(5):629–765. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 29 groups are pooled into 25 nodes with 46 links without weights.',
+  },
+  {
+    name: 'Sealab II Sand Bottom',
+    href: 'https://doi.org/10.1126/science.157.3795.1381',
+    note: 'Clarke, Flechsig & Grigg 1967, Science 157(3795):1381–1389. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 24 nodes and 42 links without weights. Composite badge, because the database does not say how each link was found.',
+  },
+  {
+    name: 'Monterey Bay Barnacle & Seaweed Belt',
+    href: 'https://repository.naturalis.nl/pub/504945/BEAU1965012148001.pdf',
+    note: 'Glynn 1965, Beaufortia 12(148):1–198 (CC BY 4.0). A digital copy in GlobalWeb was used and checked against the paper’s own diagram, which added 8 links. 37 groups are pooled into 25 nodes with 60 links without weights. Composite badge, because some links were reported by others or inferred.',
+  },
+  {
+    name: 'Carpinteria Salt Marsh',
+    href: 'https://doi.org/10.1890/10-1383.1',
+    note: 'Hechinger et al. 2011, Ecology 92(3):791. The links come from the open copy in Dunne et al. 2013, PLoS Biology 11(6):e1001579. 165 kinds are pooled into 25 nodes with 152 links without weights. Similar to the Bahía Falsa web from the same study. Composite badge, because many links come from literature or expert judgement.',
+  },
 ]
 
 function ArrowUpRightIcon() {
