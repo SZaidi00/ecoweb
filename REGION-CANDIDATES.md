@@ -217,7 +217,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible — **local-retry** (bot challenge) | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
-| `lake-victoria` | 1 | assumed | `researched/lake-victoria.md` | 2026-12-21 |
+| `lake-victoria` | 1 | verified (Moreau et al. 1993 Table 2 transcribed); implemented 2026-12-27 | `implemented/researched/lake-victoria-research.md` (Stage 2: `implemented/verified/lake-victoria.md`) | 2026-12-21 |
 | `lake-malawi` | 2 | assumed — local-retry for weighted upgrade | `researched/lake-malawi.md` | 2026-12-21 |
 | `lake-tanganyika` | rejected (7 groups < 15) | assumed | `researched/notbuildable/lake-tanganyika.md` | 2026-12-21 |
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
