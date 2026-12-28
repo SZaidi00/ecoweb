@@ -1,6 +1,6 @@
 # Verification — Hengill geothermal stream webs, SW Iceland (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/hengill-stream-webs-research.md` (moved from `researched/hengill-stream-webs.md`, Part B1 revisit 2026-12-21) · **Ledger row:** `hengill-stream-webs` (`ECOSYSTEMS.md:369`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/hengill-stream-webs-research.md` (moved from `researched/hengill-stream-webs.md`, Part B1 revisit 2026-12-21) · **Ledger row:** `hengill-stream-webs` (`ECOSYSTEMS.md:369`)
 
 **Outcome:** **1 Tier 2 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Matrix downloaded and parsed independently; all hard gates pass; access upgraded **ASSUMED → VERIFIED**. Verdict agrees with the earlier combined check in `verified/iceland.md` (which had left this revisit file in `researched/`). Score **11 → Tier 2** stands. **No `blocked` rows.**
 
