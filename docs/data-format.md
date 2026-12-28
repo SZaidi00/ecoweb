@@ -55,6 +55,7 @@ No additional top-level properties are allowed.
 | `tagline` | string | yes | One-line hook shown on browse cards (1–120 characters), e.g. "Home to one of the best-studied keystone cascades". |
 | `citations` | string[] | yes | Full citations for every source used. At least one; every edge weight must be traceable to one. |
 | `sourceUrl` | string (URL) | yes | URL of the primary source (paper, dataset, or data portal). Must be an absolute URL. |
+| `similarTo` | string[] | no | Ids of webs that this one closely repeats, e.g. from the same paper with nearly the same links but another place. The web page shows a "Similar to" tag with the other web’s name and a link. The tag stays hidden while the other web does not exist. |
 | `licenseNote` | string | yes | License/attribution note for the underlying data. |
 | `curator` | string | yes | Name or handle of the person who curated the web. |
 | `dateCurated` | string (date) | yes | ISO 8601 date (`YYYY-MM-DD`) the web was curated. |
