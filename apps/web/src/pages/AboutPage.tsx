@@ -695,6 +695,16 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Burgess Shale',
+    href: 'https://doi.org/10.1371/journal.pbio.0060102',
+    note: 'Dunne et al. 2008, PLoS Biology 6(4):e102 (CC BY). Links from Table S7. 142 fossil taxa are grouped into 25 nodes with 72 qualitative links. Composite badge, because the links were put together from many fossil studies and from living relatives.',
+  },
+  {
+    name: 'Chengjiang Fossil Seabed',
+    href: 'https://doi.org/10.1371/journal.pbio.0060102',
+    note: 'Dunne et al. 2008, PLoS Biology 6(4):e102 (CC BY). The species and link tables of the supplement were used. 85 kinds are pooled into 25 nodes with 65 links without weights. Similar to the Burgess Shale web from the same paper, but about 15 million years older. Composite badge, because the authors worked out the links from many fossil studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {
