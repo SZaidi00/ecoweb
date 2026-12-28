@@ -213,7 +213,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `skipwith-pond` | 2 (story-risk) | verified (cheddar `SkipwithPond`) | `verified/skipwith-pond-research.md` (Stage 2: `verified/skipwith-pond.md`) | 2026-12-21 |
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
-| `nz-stream-webs` | 2 | assumed | `researched/nz-stream-webs.md` | 2026-12-21 |
+| `nz-stream-webs` | 2 | verified (corrected; GATEWAy, Dempsters Stream 111/966); implemented 2026-12-27 | `implemented/researched/nz-stream-webs-research.md` (Stage 2: `implemented/verified/nz-stream-webs.md`) | 2026-12-21 |
 | `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible — **local-retry** (bot challenge) | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
