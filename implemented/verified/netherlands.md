@@ -1,6 +1,6 @@
 # Verification: Netherlands — terrestrial, freshwater, wetland, estuarine & Dutch coastal waters (Stage 2)
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/netherlands.md` (Stage-1 sweep dated 2026-11-23; moved on completion to `verified/netherlands-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/netherlands.md` (Stage-1 sweep dated 2026-11-23; moved on completion to `implemented/researched/netherlands-research.md`)
 **Stance:** research treated as wrong until proven right. All checks run fresh against live Crossref/OpenAlex/OpenAIRE/Semantic Scholar metadata, repository APIs and freshly downloaded primary PDFs/CSVs; nothing taken on faith from the research file. Two central claims of the Stage-1 sweep failed verification: the Neutel group-size range (actually **8–17** for Schiermonnikoog and **9–16** for Hulshorsterzand, with only 4 and 3 replicates respectively reaching 15 groups, not "12–19") and the Schiermonnikoog biome label (coastal **sand-dune** primary succession, **not** salt marsh/wetland). Holtkamp 2011's matrix is real and 21-group, but only **qualitative** links are source-obtainable (numeric `wij` preferences and calibrated microbial death rates are not printed). Wekerom's matrix remains unobtainable through all open routes tested.
 
 ## Ledger & scope cross-check

@@ -85,7 +85,7 @@ Stage 2 verification.
 | `vatnajokull-nunataks` | Iceland — glacier nunataks | 2 | — |
 | `schiermonnikoog-soil-succession` | Netherlands — coastal dune soil | 1 | verified (build at most one Neutel web) |
 | `hulshorsterzand-soil-succession` | Netherlands — dune / heathland soil | 1 | verified (alternative to Schiermonnikoog — near-duplicate topology) |
-| `ex-arable-heathland-succession` | Netherlands — restored heathland soil | 1 | verified |
+| `ex-arable-heathland-succession` | Netherlands — restored heathland soil | 1 | implemented 2026-12-28 |
 | `mondego-benthic` | Portugal — Mondego estuary | 1 | — |
 | `ria-de-aveiro` | Portugal — Ria de Aveiro lagoon | 1 | — |
 | `tagus-estuary` | Portugal — Tagus estuary | 1 | — |

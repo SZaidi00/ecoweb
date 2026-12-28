@@ -696,6 +696,21 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Schiermonnikoog Dune Soil',
+    href: 'https://doi.org/10.1038/nature06154',
+    note: 'Neutel et al. 2007, Nature 449(7162):599–602 (paywalled; links from Added Table 2 of the authors’ free data file). One sample from the oldest dune is shown. All 17 source groups are kept with 36 qualitative links. Composite badge, because the feeding links come from earlier studies.',
+  },
+  {
+    name: 'Dutch Heathland Soil',
+    href: 'https://edepot.wur.nl/161234',
+    note: 'Holtkamp et al. 2011, Soil Biology and Biochemistry 43(2):251–260. The feeding links come from the paper’s drawing of the soil food web. 21 nodes and 53 links without weights. Composite badge, because who eats whom follows general knowledge of each group.',
+  },
+  {
+    name: 'Hulshorsterzand Pine Forest Soil',
+    href: 'https://doi.org/10.1038/nature06154',
+    note: 'Neutel et al. 2007, Nature 449(7162):599–602. The feeding table in the authors’ free data file was used for one sample from the oldest stage. 16 nodes and 34 links without weights. Similar to the Schiermonnikoog web from the same paper. Composite badge, because the feeding relations come from earlier work.',
+  },
+  {
     name: 'Nepenthes ampullaria Pitcher Web',
     href: 'https://doi.org/10.1111/j.1365-2311.1985.tb00720.x',
     note: 'Beaver 1985, Ecological Entomology 10(3):241–248. The paper was not opened. 19 nodes and 55 links without weights come from the Mangal database. Similar to the Nepenthes albomarginata web from the same paper, but for another plant species. Composite badge, because every link comes from literature.',
