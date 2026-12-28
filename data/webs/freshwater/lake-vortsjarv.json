@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "id": "lake-vortsjarv",
+    "name": "Lake Võrtsjärv",
+    "location": "Lake Võrtsjärv, southern Estonia",
+    "biome": "freshwater",
+    "lat": 58.28,
+    "lng": 26.05,
+    "provenance": "composite",
+    "tagline": "A big, shallow Estonian lake where even the top fish depend on microscopic plankton and detritus",
+    "citations": [
+      "Bhele, U., Öğlü, B., Feldmann, T., Bernotas, P., Agasild, H., Zingel, P., Nõges, P., Nõges, T. & Cremona, F. (2022). Modelling how bottom-up and top-down processes control the major functional groups of biota in a large temperate shallow lake. Inland Waters 12(3): 368–382. https://doi.org/10.1080/20442041.2022.2031813",
+      "Bhele, U. et al. (2022). Supplementary material, Table S1 (diet composition). figshare. https://doi.org/10.6084/m9.figshare.19089959 (CC BY 4.0)"
+    ],
+    "sourceUrl": "https://doi.org/10.1080/20442041.2022.2031813",
+    "licenseNote": "Source & rights: diet matrix from the paper's open supplement on figshare (https://doi.org/10.6084/m9.figshare.19089959, CC BY 4.0), file tinw_a_2031813_sm5047.docx (16,265 bytes, sha256 bd439ee036f85230963e8717d0c71efe59c6d7d4fd8d5f4ccd45043f1ea11b57). The paper itself is behind a paywall and only its abstract was read.\nWhere the links come from: Table S1, \"Diet composition of all the consumers in Lake Võrtsjärv in Ecopath model\". Rows are prey and columns are predators. Each weight is the printed share, unchanged.\nNodes: the 23 model groups are kept one to one. None was merged or split.\nLinks: 106 weighted edges, none qualitative. 5 self-feeding cells are left out by house convention: Protozooplankton 18.9%, European perch 1%, Pikeperch larvae 2.5%, Pike larvae 2.4%, Juvenile pike 1.6%. One cell printed as 0.000 (white bream eaten by eel) is also left out.\nDiet totals: the printed columns add up to 0.97–1.01. Weights are not rescaled, so after leaving out self-feeding the drawn diets add up to 0.81–1.01; the lowest is protozooplankton.\nTrophic levels: the open files do not give them per group, so they are calculated here as 1 plus the diet-weighted mean level of the prey, including self-feeding.\nReading the diets: detritus and protozooplankton have large shares even in fish-eating fish (detritus is 28% of the adult pikeperch diet). These are the source's own values.\nScientific names: the supplement gives common names only; the Latin names of the fishes were added here.\nPeriod: the model covers 1983–2018, before the Amur sleeper became established. Other published versions of the model are not mixed in.\nProvenance: composite, because an Ecopath model combines data from several sources. Only the paper's abstract and supplement were read, and they do not say which study each diet came from. An Ecopath diet table is balanced to fit the model and is not a direct count of stomach contents.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "large-phytoplankton",
+      "displayName": "Large phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The larger drifting algae. Functional group pooling all phytoplankton in the source's large size class; the supplement does not list the species. Trophic level 1 by definition.",
+      "layout": {
+        "x": 34,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "small-phytoplankton",
+      "displayName": "Small phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smaller drifting algae. Functional group pooling all phytoplankton in the source's small size class; the supplement does not list the species. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "emergent-macrophytes",
+      "displayName": "Emergent water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Rooted plants that rise above the water. Functional group pooling all emergent macrophytes, which the source models as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 64,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "floating-macrophytes",
+      "displayName": "Floating water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants with leaves on the water surface. Functional group pooling all floating macrophytes, which the source models as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 78,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "submerged-macrophytes",
+      "displayName": "Submerged water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants that grow under water. Functional group pooling all submerged macrophytes, which the source models as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 92,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "protozooplankton",
+      "displayName": "Protozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.23,
+      "functionalRole": "primary-consumer",
+      "description": "Microscopic single-celled animals, the busiest hub of the web: every consumer except macrozoobenthos eats them, including the fish. Functional group pooling all protozooplankton, which the source models as one box. Diet from Table S1: Detritus 42%, Small phytoplankton 27.8%, Large phytoplankton 11.3%. The table also gives 18.9% of feeding within the group itself, which is not drawn. Trophic level 2.23 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 40,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "metazooplankton",
+      "displayName": "Metazooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.32,
+      "functionalRole": "primary-consumer",
+      "description": "The larger, many-celled drifting animals. Functional group pooling all metazooplankton, which the source models as one box. Diet from Table S1: Small phytoplankton 37.1%, Protozooplankton 25.8%, Detritus 25%, Large phytoplankton 12.5%. Trophic level 2.32 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 58,
+        "y": 54.1
+      }
+    },
+    {
+      "id": "macrozoobenthos",
+      "displayName": "Macrozoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Animals of the lake bed, and the only group here that eats water plants. The study found them crucial to the balance of the whole web. Functional group pooling all bottom-living macroinvertebrates, which the source models as one box. Diet from Table S1: Detritus 45%, Submerged water plants 16.3%, Small phytoplankton 14.6%, Emergent water plants 10.2%, Floating water plants 9.7%, Large phytoplankton 4.5%. Trophic level 2.00 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 84,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "ruffe",
+      "displayName": "Ruffe",
+      "kind": "species",
+      "trophicLevel": 2.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small bottom-feeding perch relative (Gymnocephalus cernua). It is the largest fish item in the diets of both adult pike and adult pikeperch. Diet from Table S1: Detritus 44%, Protozooplankton 30%, Macrozoobenthos 13%, Metazooplankton 11%. Trophic level 2.66 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Gymnocephalus cernua"
+      ],
+      "layout": {
+        "x": 22,
+        "y": 66.0
+      }
+    },
+    {
+      "id": "roach",
+      "displayName": "Roach",
+      "kind": "species",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "A common shoaling fish of the carp family (Rutilus rutilus) with a mixed diet. Diet from Table S1: Protozooplankton 66%, Metazooplankton 20%, Detritus 14%. Trophic level 3.08 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Rutilus rutilus"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 80.7
+      }
+    },
+    {
+      "id": "bleak",
+      "displayName": "Bleak",
+      "kind": "species",
+      "trophicLevel": 2.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silvery fish of the carp family (Alburnus alburnus) that feeds near the surface. Diet from Table S1: Protozooplankton 43%, Detritus 30%, Metazooplankton 22%, Macrozoobenthos 6%. Trophic level 2.87 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Alburnus alburnus"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 73.4
+      }
+    },
+    {
+      "id": "white-bream",
+      "displayName": "White bream",
+      "kind": "species",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "A deep-bodied fish of the carp family (Blicca bjoerkna). Diet from Table S1: Detritus 43%, Protozooplankton 26%, Metazooplankton 24%, Macrozoobenthos 4%. Trophic level 2.70 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Blicca bjoerkna"
+      ],
+      "layout": {
+        "x": 84,
+        "y": 67.4
+      }
+    },
+    {
+      "id": "bream",
+      "displayName": "Common bream",
+      "kind": "species",
+      "trophicLevel": 2.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large bottom-feeding fish of the carp family (Abramis brama), and one of the main fish eaten by adult pike and pikeperch. Diet from Table S1: Detritus 43%, Protozooplankton 25%, Metazooplankton 20%, Macrozoobenthos 12%. Trophic level 2.69 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Abramis brama"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 67.1
+      }
+    },
+    {
+      "id": "smelt",
+      "displayName": "Smelt",
+      "kind": "species",
+      "trophicLevel": 3.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small open-water fish (Osmerus eperlanus). Diet from Table S1: Protozooplankton 66%, Metazooplankton 20%, Detritus 13%. Trophic level 3.09 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Osmerus eperlanus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 81.1
+      }
+    },
+    {
+      "id": "perch",
+      "displayName": "European perch",
+      "kind": "species",
+      "trophicLevel": 3.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "A widespread predatory fish (Perca fluviatilis) that eats invertebrates and small fish. Diet from Table S1: Ruffe 32%, Protozooplankton 26.1%, Detritus 23%, Common bream 10.6%, Macrozoobenthos 2.9%, White bream 1.1%, Metazooplankton 1%, Roach 1%, Smelt 1%, Bleak 0.2%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.16 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Perca fluviatilis"
+      ],
+      "layout": {
+        "x": 17,
+        "y": 83.5
+      }
+    },
+    {
+      "id": "eel",
+      "displayName": "European eel",
+      "kind": "species",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "A long-lived migratory fish (Anguilla anguilla). It makes up about a tenth of the diet of both adult pike and adult pikeperch. Diet from Table S1: Ruffe 26.9%, Detritus 25%, Protozooplankton 21.4%, Macrozoobenthos 11%, Metazooplankton 9.7%, Common bream 2.1%, Roach 1.7%, Smelt 1%, Bleak 0.9%. Trophic level 3.06 is calculated from the full Table S1 diet.",
+      "alsoKnownAs": [
+        "Anguilla anguilla"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 80.0
+      }
+    },
+    {
+      "id": "pikeperch-larvae",
+      "displayName": "Pikeperch larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Newly hatched pikeperch (Sander lucioperca). Life-stage group of all larval pikeperch, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Protozooplankton 63.3%, Metazooplankton 34.2%. The table also gives 2.5% of feeding within the group itself, which is not drawn. Trophic level 3.29 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 39,
+        "y": 88.1
+      }
+    },
+    {
+      "id": "pikeperch-juveniles",
+      "displayName": "Juvenile pikeperch",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young pikeperch (Sander lucioperca) before maturity. Life-stage group of all juvenile pikeperch, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Ruffe 34.9%, Detritus 27%, Common bream 19.7%, Protozooplankton 6.8%, Smelt 4.1%, White bream 2.7%, Metazooplankton 1.4%, Macrozoobenthos 1.4%, Roach 1%, Bleak 0.5%, European perch 0.1%. Trophic level 3.20 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 28,
+        "y": 84.9
+      }
+    },
+    {
+      "id": "pikeperch-adults",
+      "displayName": "Adult pikeperch",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "Full-grown pikeperch (Sander lucioperca), one of the lake's two large fish-eaters. Life-stage group of all adult pikeperch, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Detritus 28%, Ruffe 23%, Common bream 17.6%, European eel 10%, Protozooplankton 8.1%, Metazooplankton 6%, Smelt 2%, White bream 1.9%, Macrozoobenthos 1.6%, Roach 1.5%, European perch 0.8%, Bleak 0.1%. Trophic level 3.20 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 61,
+        "y": 84.9
+      }
+    },
+    {
+      "id": "pike-larvae",
+      "displayName": "Pike larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.27,
+      "functionalRole": "intermediate-consumer",
+      "description": "Newly hatched pike (Esox lucius). Life-stage group of all larval pike, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Protozooplankton 78%, Metazooplankton 20%. The table also gives 2.4% of feeding within the group itself, which is not drawn. Trophic level 3.27 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 72,
+        "y": 87.4
+      }
+    },
+    {
+      "id": "pike-juveniles",
+      "displayName": "Juvenile pike",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young pike (Esox lucius) before maturity. Life-stage group of all juvenile pike, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Detritus 28%, Ruffe 20.4%, Common bream 19.2%, Protozooplankton 8%, Metazooplankton 8%, Smelt 6.3%, White bream 4.7%, European perch 1.6%, Roach 1%, Juvenile pikeperch 0.8%, Bleak 0.1%. The table also gives 1.6% of feeding within the group itself, which is not drawn. Trophic level 3.19 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 83,
+        "y": 84.6
+      }
+    },
+    {
+      "id": "pike-adults",
+      "displayName": "Adult pike",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Full-grown pike (Esox lucius), the top of the web: no other group eats them. Life-stage group of all adult pike, pooled as one box because the source models larvae, juveniles and adults separately. Diet from Table S1: Ruffe 27.3%, Common bream 23.4%, Detritus 15%, European eel 9.9%, Protozooplankton 6.3%, Metazooplankton 6.3%, Smelt 3.8%, Adult pikeperch 2.5%, White bream 1.4%, European perch 1.3%, Juvenile pike 1.3%, Roach 1.2%, Juvenile pikeperch 0.6%, Bleak 0.1%. Trophic level 3.46 is calculated from the full Table S1 diet.",
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter in the water and on the lake bed. It is in the diet of every consumer except the pikeperch and pike larvae. Functional group pooling all detritus, which the source models as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 14,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "large-phytoplankton",
+      "predator": "protozooplankton",
+      "weight": 0.113
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "protozooplankton",
+      "weight": 0.278
+    },
+    {
+      "prey": "detritus",
+      "predator": "protozooplankton",
+      "weight": 0.42
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "metazooplankton",
+      "weight": 0.125
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "metazooplankton",
+      "weight": 0.371
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "metazooplankton",
+      "weight": 0.258
+    },
+    {
+      "prey": "detritus",
+      "predator": "metazooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.045
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.146
+    },
+    {
+      "prey": "emergent-macrophytes",
+      "predator": "macrozoobenthos",
+      "weight": 0.102
+    },
+    {
+      "prey": "floating-macrophytes",
+      "predator": "macrozoobenthos",
+      "weight": 0.097
+    },
+    {
+      "prey": "submerged-macrophytes",
+      "predator": "macrozoobenthos",
+      "weight": 0.163
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrozoobenthos",
+      "weight": 0.45
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "ruffe",
+      "weight": 0.3
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "ruffe",
+      "weight": 0.11
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "ruffe",
+      "weight": 0.13
+    },
+    {
+      "prey": "detritus",
+      "predator": "ruffe",
+      "weight": 0.44
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "roach",
+      "weight": 0.66
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "roach",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "roach",
+      "weight": 0.14
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "bleak",
+      "weight": 0.43
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "bleak",
+      "weight": 0.22
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "bleak",
+      "weight": 0.06
+    },
+    {
+      "prey": "detritus",
+      "predator": "bleak",
+      "weight": 0.3
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "white-bream",
+      "weight": 0.26
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "white-bream",
+      "weight": 0.24
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "white-bream",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "white-bream",
+      "weight": 0.43
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "bream",
+      "weight": 0.25
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "bream",
+      "weight": 0.2
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "bream",
+      "weight": 0.12
+    },
+    {
+      "prey": "detritus",
+      "predator": "bream",
+      "weight": 0.43
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "smelt",
+      "weight": 0.66
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "smelt",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "smelt",
+      "weight": 0.13
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "perch",
+      "weight": 0.261
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "perch",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "perch",
+      "weight": 0.029
+    },
+    {
+      "prey": "ruffe",
+      "predator": "perch",
+      "weight": 0.32
+    },
+    {
+      "prey": "roach",
+      "predator": "perch",
+      "weight": 0.01
+    },
+    {
+      "prey": "bleak",
+      "predator": "perch",
+      "weight": 0.002
+    },
+    {
+      "prey": "white-bream",
+      "predator": "perch",
+      "weight": 0.011
+    },
+    {
+      "prey": "bream",
+      "predator": "perch",
+      "weight": 0.106
+    },
+    {
+      "prey": "smelt",
+      "predator": "perch",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "perch",
+      "weight": 0.23
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "eel",
+      "weight": 0.214
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "eel",
+      "weight": 0.097
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "eel",
+      "weight": 0.11
+    },
+    {
+      "prey": "ruffe",
+      "predator": "eel",
+      "weight": 0.269
+    },
+    {
+      "prey": "roach",
+      "predator": "eel",
+      "weight": 0.017
+    },
+    {
+      "prey": "bleak",
+      "predator": "eel",
+      "weight": 0.009
+    },
+    {
+      "prey": "bream",
+      "predator": "eel",
+      "weight": 0.021
+    },
+    {
+      "prey": "smelt",
+      "predator": "eel",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "eel",
+      "weight": 0.25
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pikeperch-larvae",
+      "weight": 0.633
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pikeperch-larvae",
+      "weight": 0.342
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.068
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.014
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.014
+    },
+    {
+      "prey": "ruffe",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.349
+    },
+    {
+      "prey": "roach",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.01
+    },
+    {
+      "prey": "bleak",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.005
+    },
+    {
+      "prey": "white-bream",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.027
+    },
+    {
+      "prey": "bream",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.197
+    },
+    {
+      "prey": "smelt",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.041
+    },
+    {
+      "prey": "perch",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "pikeperch-juveniles",
+      "weight": 0.27
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pikeperch-adults",
+      "weight": 0.081
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pikeperch-adults",
+      "weight": 0.06
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "pikeperch-adults",
+      "weight": 0.016
+    },
+    {
+      "prey": "ruffe",
+      "predator": "pikeperch-adults",
+      "weight": 0.23
+    },
+    {
+      "prey": "roach",
+      "predator": "pikeperch-adults",
+      "weight": 0.015
+    },
+    {
+      "prey": "bleak",
+      "predator": "pikeperch-adults",
+      "weight": 0.001
+    },
+    {
+      "prey": "white-bream",
+      "predator": "pikeperch-adults",
+      "weight": 0.019
+    },
+    {
+      "prey": "bream",
+      "predator": "pikeperch-adults",
+      "weight": 0.176
+    },
+    {
+      "prey": "smelt",
+      "predator": "pikeperch-adults",
+      "weight": 0.02
+    },
+    {
+      "prey": "perch",
+      "predator": "pikeperch-adults",
+      "weight": 0.008
+    },
+    {
+      "prey": "eel",
+      "predator": "pikeperch-adults",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "pikeperch-adults",
+      "weight": 0.28
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pike-larvae",
+      "weight": 0.78
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pike-larvae",
+      "weight": 0.2
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pike-juveniles",
+      "weight": 0.08
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pike-juveniles",
+      "weight": 0.08
+    },
+    {
+      "prey": "ruffe",
+      "predator": "pike-juveniles",
+      "weight": 0.204
+    },
+    {
+      "prey": "roach",
+      "predator": "pike-juveniles",
+      "weight": 0.01
+    },
+    {
+      "prey": "bleak",
+      "predator": "pike-juveniles",
+      "weight": 0.001
+    },
+    {
+      "prey": "white-bream",
+      "predator": "pike-juveniles",
+      "weight": 0.047
+    },
+    {
+      "prey": "bream",
+      "predator": "pike-juveniles",
+      "weight": 0.192
+    },
+    {
+      "prey": "smelt",
+      "predator": "pike-juveniles",
+      "weight": 0.063
+    },
+    {
+      "prey": "perch",
+      "predator": "pike-juveniles",
+      "weight": 0.016
+    },
+    {
+      "prey": "pikeperch-juveniles",
+      "predator": "pike-juveniles",
+      "weight": 0.008
+    },
+    {
+      "prey": "detritus",
+      "predator": "pike-juveniles",
+      "weight": 0.28
+    },
+    {
+      "prey": "protozooplankton",
+      "predator": "pike-adults",
+      "weight": 0.063
+    },
+    {
+      "prey": "metazooplankton",
+      "predator": "pike-adults",
+      "weight": 0.063
+    },
+    {
+      "prey": "ruffe",
+      "predator": "pike-adults",
+      "weight": 0.273
+    },
+    {
+      "prey": "roach",
+      "predator": "pike-adults",
+      "weight": 0.012
+    },
+    {
+      "prey": "bleak",
+      "predator": "pike-adults",
+      "weight": 0.001
+    },
+    {
+      "prey": "white-bream",
+      "predator": "pike-adults",
+      "weight": 0.014
+    },
+    {
+      "prey": "bream",
+      "predator": "pike-adults",
+      "weight": 0.234
+    },
+    {
+      "prey": "smelt",
+      "predator": "pike-adults",
+      "weight": 0.038
+    },
+    {
+      "prey": "perch",
+      "predator": "pike-adults",
+      "weight": 0.013
+    },
+    {
+      "prey": "eel",
+      "predator": "pike-adults",
+      "weight": 0.099
+    },
+    {
+      "prey": "pikeperch-juveniles",
+      "predator": "pike-adults",
+      "weight": 0.006
+    },
+    {
+      "prey": "pikeperch-adults",
+      "predator": "pike-adults",
+      "weight": 0.025
+    },
+    {
+      "prey": "pike-juveniles",
+      "predator": "pike-adults",
+      "weight": 0.013
+    },
+    {
+      "prey": "detritus",
+      "predator": "pike-adults",
+      "weight": 0.15
+    }
+  ]
+}
