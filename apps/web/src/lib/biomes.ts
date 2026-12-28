@@ -9,7 +9,7 @@ import type { Biome } from '@foodweb/schema'
 import { colors } from '@/theme/tokens'
 
 export interface BiomeInfo {
-  /** Display name, e.g. "Temperate forest". */
+  /** Display name, e.g. "Forest". */
   name: string
   /** Short card subtitle, e.g. "Lakes & rivers". */
   subtitle: string
@@ -42,7 +42,7 @@ export const BIOMES: Record<Biome, BiomeInfo> = {
     swatch: colors.muted,
   },
   'terrestrial-forest': {
-    name: 'Temperate forest',
+    name: 'Forest',
     subtitle: 'Woodlands & forest floors',
     description:
       'Forest webs layered from soil decomposers to canopy predators, with much of the action hidden in the leaf litter.',
