@@ -1,0 +1,698 @@
+{
+  "meta": {
+    "id": "nenets-tundra",
+    "name": "Nenets Tundra",
+    "location": "Nenets Autonomous Okrug, European Russia",
+    "biome": "tundra",
+    "lat": 68.2063,
+    "lng": 56.1034,
+    "provenance": "composite",
+    "tagline": "European Russia's Arctic tundra, where nine of ten predators hunt lemmings and only the brown bear does not",
+    "citations": [
+      "Legagneux, P., Gauthier, G., Lecomte, N., Schmidt, N.M., Reid, D., Cadieux, M.-C., Berteaux, D., Bêty, J., Krebs, C.J., Ims, R.A., Yoccoz, N.G., Morrison, R.I.G., Leroux, S.J., Loreau, M. & Gravel, D. (2014). Arctic ecosystem structure and functioning shaped by climate and herbivore body size. Nature Climate Change 4: 379–383. https://doi.org/10.1038/nclimate2168",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; food web 'Nenetsky', from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1038/nclimate2168",
+    "licenseNote": "Source & rights: the paper is behind a paywall. Its links are openly redistributed in the GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"Nenetsky\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: the 24 source nodes are kept one to one. None was merged or split.\nLinks: 71 qualitative edges (43 on animals, 28 on plants), none weighted, no self-feeding. The source records only that a link exists.\nArthropods: the source records four consumers of arthropods but nothing that they eat. No plant link is invented, and they are placed at trophic level 2 because they are animals.\nTrophic levels: the open files do not give them, so they are calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nNames corrected from the source: Stercocarius to Stercorarius (skuas); Ursus horribilis to Ursus arctos (brown bear); Lepus arcticus to Lepus timidus (mountain hare), because the printed North American hare does not live in European Russia. The links are unchanged.\nProvenance: composite. The study combined field records and diet literature for several Arctic sites, and the database leaves the method blank on every link. The Herschel Island web in this atlas comes from the same paper and has the same badge.\nPeriod and place: the database gives 2007–2009 and the coordinates used for the pin. Mean body masses in the database are not shown, because they are not biomass.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "mosses",
+      "displayName": "Mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Low, spongy ground cover. Functional group pooling all moss species, as the source does, with no finer split. Trophic level 1 by definition.",
+      "layout": {
+        "x": 10,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "lichens",
+      "displayName": "Lichens",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Slow-growing partnerships of fungi and algae that carpet the ground. Functional group pooling all lichen species, as the source does, with no finer split. Trophic level 1 by definition.",
+      "layout": {
+        "x": 30,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "sedges-and-grasses",
+      "displayName": "Sedges and grasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The grassy plants of the tundra. Functional group pooling all grasses and sedges, as the source does, with no finer split. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tundra-shrubs",
+      "displayName": "Tundra shrubs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Low woody plants such as dwarf willow and birch. Functional group pooling all shrub species, as the source does, with no finer split. Trophic level 1 by definition.",
+      "layout": {
+        "x": 70,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "forbs",
+      "displayName": "Forbs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Broad-leaved flowering plants. Functional group pooling all of them, as the source does, with no finer split. Trophic level 1 by definition.",
+      "layout": {
+        "x": 90,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "arthropods",
+      "displayName": "Arthropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects, spiders and their relatives, food for shorebirds, songbirds, ptarmigan and skuas. Functional group pooling all land arthropods, as the source does, with no finer split. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 86,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "lemmings",
+      "displayName": "Lemmings",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small rodents at the centre of the web: nine of its ten predators eat them. Functional group pooling all lemming species, as the source does, with no finer split. Eats: Mosses, Lichens, Sedges and grasses, Tundra shrubs, Forbs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "root-vole",
+      "displayName": "Root vole",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small grazing rodent (Microtus oeconomus), eaten alongside lemmings by most of the predators. Eats: Mosses, Lichens, Sedges and grasses, Tundra shrubs, Forbs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Microtus oeconomus"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "mountain-hare",
+      "displayName": "Mountain hare",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The hare of the Eurasian tundra (Lepus timidus). The source prints the North American name Lepus arcticus; see the data note. Eats: Mosses, Lichens, Sedges and grasses, Tundra shrubs, Forbs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lepus timidus"
+      ],
+      "layout": {
+        "x": 48,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "reindeer",
+      "displayName": "Reindeer",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The largest plant-eater in the web (Rangifer tarandus). Only wolverine and brown bear are recorded as eating it. Eats: Mosses, Lichens, Sedges and grasses, Tundra shrubs, Forbs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rangifer tarandus"
+      ],
+      "layout": {
+        "x": 60,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "waterfowl",
+      "displayName": "Waterfowl",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Geese, ducks and other water birds that graze tundra plants. Functional group pooling all waterfowl, as the source does, with no finer split. Eats: Mosses, Lichens, Sedges and grasses, Tundra shrubs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 73,
+        "y": 44.1
+      }
+    },
+    {
+      "id": "ptarmigans",
+      "displayName": "Ptarmigans",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Plump ground-living grouse that eat shrubs and arthropods. Functional group pooling the genus Lagopus, as the source does, with no finer split. Eats: Tundra shrubs, Arthropods. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 62.2
+      }
+    },
+    {
+      "id": "passerines",
+      "displayName": "Passerines",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small songbirds that eat plants and arthropods. Functional group pooling all passerine species, as the source does, with no finer split. Eats: Forbs, Arthropods. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 88,
+        "y": 62.2
+      }
+    },
+    {
+      "id": "shorebirds",
+      "displayName": "Shorebirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Wading birds that breed on the tundra. They live only on arthropods in this web, so they depend on a single food. Functional group pooling all shorebird species, as the source does, with no finer split. Eats: Arthropods. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 90,
+        "y": 80.3
+      }
+    },
+    {
+      "id": "brown-bear",
+      "displayName": "Brown bear",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "top-consumer",
+      "description": "An omnivore (Ursus arctos) that eats plants, hares and reindeer. The source prints the older name Ursus horribilis; see the data note. Eats: Tundra shrubs, Forbs, Mountain hare, Reindeer. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ursus arctos"
+      ],
+      "layout": {
+        "x": 56,
+        "y": 62.2
+      }
+    },
+    {
+      "id": "skuas",
+      "displayName": "Skuas",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "top-consumer",
+      "description": "Seabirds that hunt rodents, small birds and insects on land in summer. Functional group pooling the genus Stercorarius (printed as Stercocarius in the source), as the source does, with no finer split. Eats: Arthropods, Lemmings, Root vole, Passerines. Trophic level 3.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 62,
+        "y": 84.6
+      }
+    },
+    {
+      "id": "gulls",
+      "displayName": "Tundra gulls",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "top-consumer",
+      "description": "Opportunistic hunters of rodents, hares and birds. Functional group pooling the genus Larus, as the source does, with no finer split. Eats: Lemmings, Root vole, Mountain hare, Waterfowl, Ptarmigans. Trophic level 3.10 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 83.9
+      }
+    },
+    {
+      "id": "stoat",
+      "displayName": "Stoat",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A slender hunter (Mustela erminea) that eats only lemmings and voles in this web, which makes it the most specialised predator. Eats: Lemmings, Root vole. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Mustela erminea"
+      ],
+      "layout": {
+        "x": 8,
+        "y": 80.3
+      }
+    },
+    {
+      "id": "arctic-fox",
+      "displayName": "Arctic fox",
+      "kind": "species",
+      "trophicLevel": 3.29,
+      "functionalRole": "top-consumer",
+      "description": "The most generalist predator in the web (Vulpes lagopus), with seven recorded foods. Eats: Lemmings, Root vole, Mountain hare, Waterfowl, Ptarmigans, Passerines, Shorebirds. Trophic level 3.29 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Vulpes lagopus"
+      ],
+      "layout": {
+        "x": 28,
+        "y": 90.7
+      }
+    },
+    {
+      "id": "red-fox",
+      "displayName": "Red fox",
+      "kind": "species",
+      "trophicLevel": 3.25,
+      "functionalRole": "top-consumer",
+      "description": "A larger relative of the Arctic fox (Vulpes vulpes) with an almost identical diet here. Eats: Lemmings, Root vole, Mountain hare, Waterfowl, Passerines, Shorebirds. Trophic level 3.25 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Vulpes vulpes"
+      ],
+      "layout": {
+        "x": 40,
+        "y": 89.3
+      }
+    },
+    {
+      "id": "wolverine",
+      "displayName": "Wolverine",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A powerful hunter and scavenger (Gulo gulo) that eats lemmings, hares and reindeer in this web. Eats: Lemmings, Mountain hare, Reindeer. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gulo gulo"
+      ],
+      "layout": {
+        "x": 18,
+        "y": 80.3
+      }
+    },
+    {
+      "id": "rough-legged-hawk",
+      "displayName": "Rough-legged hawk",
+      "kind": "species",
+      "trophicLevel": 3.25,
+      "functionalRole": "top-consumer",
+      "description": "A bird of prey (Buteo lagopus) that hunts mainly small rodents. Eats: Lemmings, Root vole, Ptarmigans, Passerines. Trophic level 3.25 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Buteo lagopus"
+      ],
+      "layout": {
+        "x": 70,
+        "y": 89.3
+      }
+    },
+    {
+      "id": "falcons",
+      "displayName": "Falcons",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunting birds of open country. Functional group pooling the genus Falco, as the source does, with no finer split. Eats: Lemmings, Root vole, Ptarmigans, Shorebirds. Trophic level 3.38 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 90,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "snowy-owl",
+      "displayName": "Snowy owl",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "A white ground-nesting owl (Bubo scandiacus) that hunts lemmings, voles and ptarmigan. Eats: Lemmings, Root vole, Ptarmigans. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Bubo scandiacus"
+      ],
+      "layout": {
+        "x": 80,
+        "y": 86.4
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "mosses",
+      "predator": "lemmings",
+      "qualitative": true
+    },
+    {
+      "prey": "lichens",
+      "predator": "lemmings",
+      "qualitative": true
+    },
+    {
+      "prey": "sedges-and-grasses",
+      "predator": "lemmings",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "lemmings",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "lemmings",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "root-vole",
+      "qualitative": true
+    },
+    {
+      "prey": "lichens",
+      "predator": "root-vole",
+      "qualitative": true
+    },
+    {
+      "prey": "sedges-and-grasses",
+      "predator": "root-vole",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "root-vole",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "root-vole",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "mountain-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "lichens",
+      "predator": "mountain-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "sedges-and-grasses",
+      "predator": "mountain-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "mountain-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "mountain-hare",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "lichens",
+      "predator": "reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "sedges-and-grasses",
+      "predator": "reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "waterfowl",
+      "qualitative": true
+    },
+    {
+      "prey": "lichens",
+      "predator": "waterfowl",
+      "qualitative": true
+    },
+    {
+      "prey": "sedges-and-grasses",
+      "predator": "waterfowl",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "waterfowl",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "ptarmigans",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods",
+      "predator": "ptarmigans",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "passerines",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods",
+      "predator": "passerines",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "tundra-shrubs",
+      "predator": "brown-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "brown-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "mountain-hare",
+      "predator": "brown-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "reindeer",
+      "predator": "brown-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "arthropods",
+      "predator": "skuas",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "skuas",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "skuas",
+      "qualitative": true
+    },
+    {
+      "prey": "passerines",
+      "predator": "skuas",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "mountain-hare",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "waterfowl",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "ptarmigans",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "stoat",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "stoat",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "mountain-hare",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "waterfowl",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "ptarmigans",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "passerines",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "mountain-hare",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "waterfowl",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "passerines",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "red-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "wolverine",
+      "qualitative": true
+    },
+    {
+      "prey": "mountain-hare",
+      "predator": "wolverine",
+      "qualitative": true
+    },
+    {
+      "prey": "reindeer",
+      "predator": "wolverine",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "rough-legged-hawk",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "rough-legged-hawk",
+      "qualitative": true
+    },
+    {
+      "prey": "ptarmigans",
+      "predator": "rough-legged-hawk",
+      "qualitative": true
+    },
+    {
+      "prey": "passerines",
+      "predator": "rough-legged-hawk",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "falcons",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "falcons",
+      "qualitative": true
+    },
+    {
+      "prey": "ptarmigans",
+      "predator": "falcons",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "falcons",
+      "qualitative": true
+    },
+    {
+      "prey": "lemmings",
+      "predator": "snowy-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "root-vole",
+      "predator": "snowy-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "ptarmigans",
+      "predator": "snowy-owl",
+      "qualitative": true
+    }
+  ]
+}
