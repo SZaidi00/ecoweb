@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Lake Constance (open water)',
+    href: 'https://doi.org/10.18728/igb-fred-1135.0',
+    note: 'Gaedke 2026, FRED dataset 1135 (CC BY 4.0), the food web used in Boit, Martinez, Williams & Gaedke 2012, Ecology Letters 15(6):594–602. All 24 source groups and 107 qualitative links are kept as the dataset’s table records them. Group definitions come from Table 1 of Boit & Gaedke 2014, PLoS ONE 9(2):e90404 (CC BY). Bacteria are placed at level 2 because the source does not include the dead matter they live on.',
+  },
 ]
 
 function ArrowUpRightIcon() {

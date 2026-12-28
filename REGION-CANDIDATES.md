@@ -231,7 +231,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `gatun-lake-pre-invasion` | 1 | verified (Mangal 1511 matrix; paper Fig. 3 link endpoints unchecked — see Stage 2) | `verified/gatun-lake-pre-invasion-research.md` (Stage 2: `verified/gatun-lake-pre-invasion.md`) | 2026-12-21 |
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
 | `yahuarcaca-lake` | appendix (access) | inaccessible — **local-retry** (RECIA host bot challenge) | `researched/notbuildable/yahuarcaca-lake.md` | 2026-12-21 |
-| `lake-constance-pelagic` | 2 | assumed — **local-retry** for guild labels (Wiley) | `researched/lake-constance-pelagic.md` | 2026-12-21 |
+| `lake-constance-pelagic` | 2 | verified (corrected; FRED 1135 matrix, guild labels from Boit & Gaedke 2014); implemented 2026-12-27 | `implemented/researched/lake-constance-pelagic-research.md` (Stage 2: `implemented/verified/lake-constance-pelagic.md`) | 2026-12-21 |
 | `lake-chad-ecopath` | 1 | assumed | `researched/lake-chad-ecopath.md` | 2026-12-21 |
 | `lake-vortsjarv-ecopath` | 1 | verified (Table S1 open figshare docx, 106 off-diag links + 5 self-loops; data-access label corrected) | `verified/lake-vortsjarv-research.md` (Stage 2: `verified/lake-vortsjarv.md`) | 2026-12-21 |
 | `lake-hayq-ecopath` | 1 | verified (Mangal 1464 matrix live + reconciled vs open PHAIDRA thesis Table 5 / paper Table 4; access ASSUMED→VERIFIED; altitude 2030 m corrected — see Stage 2) | `verified/lake-hayq-ecopath-research.md` (Stage 2: `verified/lake-hayq-ecopath.md`) | 2026-12-21 |
