@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "id": "ovre-heimdalsvatn",
+    "name": "Øvre Heimdalsvatn",
+    "location": "Eastern Jotunheimen, Norway",
+    "biome": "freshwater",
+    "lat": 61.4231,
+    "lng": 8.8636,
+    "provenance": "composite",
+    "tagline": "A Norwegian mountain lake, iced over for more than half the year, where trout feed mostly from the bottom",
+    "citations": [
+      "Larsson, P., Brittain, J.E., Lien, L., Lillehammer, A. & Tangen, K. (1978). The lake ecosystem of Øvre Heimdalsvatn. Holarctic Ecology 1(2–3): 304–320. https://doi.org/10.1111/j.1600-0587.1978.tb00965.x",
+      "GlobalWeb food web database, web 126 (Øvre Heimdalsvatn Lake). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web, used here)",
+      "Mangal ecological interactions database, network 1522 (larsson_et_al_1978). https://mangal.io/api/v2/network/1522 (second digital copy, used for the location and for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1111/j.1600-0587.1978.tb00965.x",
+    "licenseNote": "Source & rights: the paper is behind a paywall. The links come from the open GlobalWeb database, web 126. Only the first page of the paper, with its abstract, was read, so the links have not been compared with the paper’s own figure.\nReading direction: in the GlobalWeb table each column is a consumer and each row is a food.\nNodes: the source has 27 groups; 22 are shown one to one. Five are left out because the source gives them no food: the stonefly Diura, the water beetle Platambus, the snail Lymnaea, the water flea Eurycercus and the rotifers.\nLinks: the source has 48. The 9 links that lead from the five missing groups are left out (Heterocope eats Rotatoria, brown trout eats Eurycercus, ducks eat Eurycercus, brown trout eats Lymnaea, ducks eat Lymnaea, brown trout eats Platambus, ducks eat Platambus, brown trout eats Diura, ducks eat Diura), which leaves 39. All are qualitative, because the source records only who eats whom. There is no self-feeding.\nOther copy: Mangal network 1522 lists 31 nodes and 80 links for the same web. It splits two pooled groups (dead matter with microbes, and attached algae) into six and repeats their links. The original pooling is used here.\nOdd record: Procladius midge larvae are normally predators, but the source shows them eating only attached algae. The record is kept and no other food was added.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nNames corrected from the database: Bosminia to Bosmina, Heteroscope to Heterocope.\nPin: Mangal’s point for the lake. The studies ran from 1969 to 1973.\nProvenance: composite, because Mangal describes the methods as gut contents and literature. One team studied the lake, but some links may not have been observed in this lake.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "detritus-and-microbes",
+      "displayName": "Detritus and microbes",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plant matter with the bacteria, fungi and single-celled animals living on it. It feeds ten kinds of animal, more than any other food in the lake. Functional group pooling all four parts, exactly as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 34,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae in the open water. Functional group pooling all species, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 62,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "attached-algae",
+      "displayName": "Attached algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae growing on plants, stones and mud. Functional group pooling the algae on plants and on the lake bed, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 86,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "water-plants",
+      "displayName": "Water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Large plants growing in the shallows. Functional group pooling all large water plants, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 10,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Gammarus",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Freshwater shrimps that eat dead matter and are the only animals recorded eating the living water plants. Functional group pooling the amphipod genus Gammarus, because the source stops at genus. Eats: Detritus and microbes, Water plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 4,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "nemoura",
+      "displayName": "Nemoura stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Stonefly larvae that shred dead plant matter on the lake bed. Functional group pooling the stonefly genus Nemoura, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 14,
+        "y": 40.2
+      }
+    },
+    {
+      "id": "leptophlebia",
+      "displayName": "Leptophlebia mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mayfly larvae that gather dead matter from the bottom. Functional group pooling the mayfly genus Leptophlebia, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 23,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "mystacides",
+      "displayName": "Mystacides caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Long-horned caddisflies whose larvae eat dead matter. Functional group pooling the caddisfly genus Mystacides, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 40.2
+      }
+    },
+    {
+      "id": "limnephilus",
+      "displayName": "Limnephilus caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Case-building caddisflies whose larvae eat dead matter. Functional group pooling the caddisfly genus Limnephilus, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "eiseniella",
+      "displayName": "Eiseniella worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Earthworms that live under water and eat dead matter in the mud. Functional group pooling the earthworm genus Eiseniella, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 40.2
+      }
+    },
+    {
+      "id": "tadpole-shrimp",
+      "displayName": "Tadpole shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A broad-shelled crustacean that eats dead matter and attached algae. Functional group pooling the tadpole shrimp genus Lepidurus, because the source stops at genus. Eats: Detritus and microbes, Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 78,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "holopedium",
+      "displayName": "Holopedium",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A water flea wrapped in a ball of jelly. It is the only open-water animal in the trout’s recorded diet. Functional group pooling the water flea genus Holopedium, because the source stops at genus. Eats: Detritus and microbes, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "bosmina",
+      "displayName": "Bosmina",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny water flea of the open water. Hydra is its only recorded predator. Functional group pooling the water flea genus Bosmina, because the source stops at genus. Eats: Detritus and microbes, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 69,
+        "y": 40.2
+      }
+    },
+    {
+      "id": "cyclops",
+      "displayName": "Cyclops",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small copepod, recorded here as eating only dead matter and microbes. Functional group pooling the copepod genus Cyclops, because the source stops at genus. Eats: Detritus and microbes. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 88,
+        "y": 40.2
+      }
+    },
+    {
+      "id": "procladius",
+      "displayName": "Procladius midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae recorded here as eating only attached algae. Procladius larvae are normally hunters, so this record is odd; it is kept because the source database shows nothing else. Functional group pooling the midge genus Procladius, because the source stops at genus. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 97,
+        "y": 33.2
+      }
+    },
+    {
+      "id": "heterocope",
+      "displayName": "Heterocope",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large copepod that eats algae and the smaller copepod Cyclops. Functional group pooling the copepod genus Heterocope, because the source stops at genus. Eats: Phytoplankton, Cyclops. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "megacyclops",
+      "displayName": "Megacyclops",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A large copepod with one recorded food, the smaller copepod Cyclops. Functional group pooling the copepod genus Megacyclops, because the source stops at genus. Eats: Cyclops. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "hydra",
+      "displayName": "Hydra",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A small stinging polyp, related to jellyfish, that catches water fleas. Functional group pooling the polyp genus Hydra, because the source stops at genus. Eats: Bosmina. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "brown-trout",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The lake’s main predator. It feeds mostly on bottom-living animals and leaves most of the plankton alone. Eats: Gammarus, Nemoura stoneflies, Leptophlebia mayflies, Mystacides caddisflies, Limnephilus caddisflies, Eiseniella worms, Tadpole shrimp, Holopedium, Procladius midges. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "ducks",
+      "displayName": "Ducks",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Waterbirds that eat the same small animals as the trout. Functional group pooling the duck family (Anatidae), because the source stops at family. Eats: Gammarus, Nemoura stoneflies, Leptophlebia mayflies, Mystacides caddisflies, Limnephilus caddisflies, Eiseniella worms, Tadpole shrimp, Holopedium, Procladius midges. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 46,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "mink",
+      "displayName": "Mink",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A small furred hunter, recorded as eating only trout. Functional group pooling the weasel genus Mustela, because the source gives only the genus and the word mink. Eats: Brown trout. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "people",
+      "displayName": "People",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "People who catch the lake’s trout. Functional group pooling everyone who fishes here. Eats: Brown trout. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 36,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "nemoura",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "leptophlebia",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "mystacides",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "limnephilus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "eiseniella",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "tadpole-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "attached-algae",
+      "predator": "tadpole-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "holopedium",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "holopedium",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "bosmina",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bosmina",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-and-microbes",
+      "predator": "cyclops",
+      "qualitative": true
+    },
+    {
+      "prey": "attached-algae",
+      "predator": "procladius",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "heterocope",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclops",
+      "predator": "heterocope",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclops",
+      "predator": "megacyclops",
+      "qualitative": true
+    },
+    {
+      "prey": "bosmina",
+      "predator": "hydra",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "nemoura",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "leptophlebia",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "mystacides",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "eiseniella",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpole-shrimp",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "holopedium",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "nemoura",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "leptophlebia",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "mystacides",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "eiseniella",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpole-shrimp",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "holopedium",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius",
+      "predator": "ducks",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-trout",
+      "predator": "mink",
+      "qualitative": true
+    },
+    {
+      "prey": "brown-trout",
+      "predator": "people",
+      "qualitative": true
+    }
+  ]
+}
