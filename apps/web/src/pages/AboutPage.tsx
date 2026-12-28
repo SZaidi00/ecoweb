@@ -658,7 +658,7 @@ const webSources = [
   {
     name: 'White River Sphagnum Fen Soil',
     href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
-    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
+    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Composite badge, because the study combines site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
   },
   {
     name: 'Northern South China Sea Continental Shelf (1970s)',
@@ -787,11 +787,12 @@ export function AboutPage() {
       <p className={bodyText}>
         Each web carries one of two provenance badges.{' '}
         <strong className="font-semibold text-ink">Empirical study</strong>{' '}
-        means the web comes from a single published investigation of one place.{' '}
+        means one published study measured the feeding links in that place.{' '}
         <strong className="font-semibold text-ink">Curated composite</strong>{' '}
-        means it was assembled from several sources — or, as with Râşca Beech
-        Forest Soil, from one study whose feeding links are reconstructed from
-        published trait and diet models rather than directly observed. Every web
+        means the links or diets were gathered from several studies or from
+        published literature, as in most ecosystem models, or were
+        reconstructed from published trait and diet models, as with Râşca Beech
+        Forest Soil. Every web
         also carries its full citations — open its info panel in the explorer to
         see exactly what to cite — and the Sources section below links to
         everything.
