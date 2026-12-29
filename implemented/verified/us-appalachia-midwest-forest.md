@@ -1,6 +1,6 @@
 # Appalachian & Midwest forests — Stage 2 verification
 
-**Verified:** 2026-12-25 · **Research file:** `verified/us-appalachia-midwest-forest-research.md` (moved from `researched/us-appalachia-midwest-forest.md`)
+**Verified:** 2026-12-25 · **Research file:** `implemented/researched/us-appalachia-midwest-forest-research.md` (moved from `researched/us-appalachia-midwest-forest.md`)
 **Stance:** research treated as wrong until proven right. Tier 2 spot check plus independent re-download and parsing of the Mangal matrix and a production-engine cascade test.
 
 ## Verdict table
