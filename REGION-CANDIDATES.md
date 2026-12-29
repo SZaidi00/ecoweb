@@ -225,7 +225,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
 | `hengill-stream-webs` | 2 | verified (GATEWAy IS8 April 2009 37/216); implemented 2026-12-27 | `implemented/researched/hengill-stream-webs-research.md` (Stage 2: `implemented/verified/hengill-stream-webs.md`) | 2026-12-21 |
 | `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
-| `gredos-alpine-lakes` | 2 | assumed | `researched/gredos-alpine-lakes.md` | 2026-12-21 |
+| `gredos-alpine-lakes` | 2 | verified (corrected; S3 Dataset, Laguna Grande 96/534); implemented 2026-12-27 | `implemented/researched/gredos-alpine-lakes-research.md` (Stage 2: `implemented/verified/gredos-alpine-lakes.md`) | 2026-12-21 |
 | `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
 | `ovre-heimdalsvatn` | 2 | verified (corrected; GlobalWeb `WEB126.csv`, 27 groups / 48 links); implemented 2026-12-27 | `implemented/researched/ovre-heimdalsvatn-research.md` (Stage 2: `implemented/verified/ovre-heimdalsvatn.md`) | 2026-12-21 |
 | `gatun-lake-pre-invasion` | 1 | verified (Mangal 1511 matrix, matches GlobalWeb web 117; paper Fig. 3 not viewed); implemented 2026-12-27 | `implemented/researched/gatun-lake-pre-invasion-research.md` (Stage 2: `implemented/verified/gatun-lake-pre-invasion.md`) | 2026-12-21 |

@@ -1,6 +1,6 @@
 # Verification — Sierra de Gredos high-mountain lakes, Central Spain (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/gredos-alpine-lakes-research.md` (moved from `researched/gredos-alpine-lakes.md`) · **Previous record:** record-only confirmation in `implemented/verified/spain.md` (citation only; supplements not re-downloaded then).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/gredos-alpine-lakes-research.md` (moved from `researched/gredos-alpine-lakes.md`) · **Previous record:** record-only confirmation in `implemented/verified/spain.md` (citation only; supplements not re-downloaded then).
 
 ## Verdict table
 
