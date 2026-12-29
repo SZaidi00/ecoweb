@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import type { EcosystemWeb } from '@foodweb/schema'
 
 import { ProvenanceBadge } from '@/components/ProvenanceBadge'
+import { SimilarWebsTag } from '@/components/SimilarWebsTag'
 
 const panelBox =
   'mb-3 rounded-xl border border-hairline bg-paper px-4 py-3.5 text-[13px] leading-relaxed text-inkSoft'
@@ -43,6 +44,7 @@ export function WebPanel({
       <p className="mb-4 flex items-center gap-2 text-[12.5px] text-muted">
         {web.meta.location} · <ProvenanceBadge provenance={web.meta.provenance} />
       </p>
+      {web.meta.similarTo && <SimilarWebsTag ids={web.meta.similarTo} />}
 
       <div className={panelBox}>
         <h3 className={panelHeading}>About this web</h3>
