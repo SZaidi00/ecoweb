@@ -695,6 +695,16 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Lake Ontario Offshore (2001–2005)',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2010.10.024',
+    note: 'Stewart & Sprules 2011, Ecological Modelling 222(3):692–708 (paywalled; food web from web 279 of the open GlobalWeb database, checked against Mangal network 1595). All 22 source groups are kept with 74 qualitative links. Composite badge, because the model was put together from many surveys and diet studies.',
+  },
+  {
+    name: 'Duffin Creek Riffle',
+    href: 'https://doi.org/10.2307/2963482',
+    note: 'Tavares-Cromar & Williams 1996, Ecological Monographs 66(1):91–113 (food web from web 280 of the open GlobalWeb database, checked against Mangal network 1581). The summary of seven visits is shown as 25 nodes with 100 qualitative links.',
+  },
 ]
 
 function ArrowUpRightIcon() {
