@@ -49,6 +49,11 @@ export interface WebMeta {
   citations: string[]
   /** URL of the primary source (paper, dataset, or data portal). */
   sourceUrl: string
+  /**
+   * Ids of webs that this one closely repeats (e.g. same paper, nearly the same
+   * links, other place). Shown as a "Similar to" tag with a link.
+   */
+  similarTo?: string[]
   /** License/attribution note for the underlying data. */
   licenseNote: string
   /** Name or handle of the curator. */
