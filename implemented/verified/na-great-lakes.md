@@ -1,6 +1,6 @@
 # Verification — Laurentian Great Lakes (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/na-great-lakes-research.md` (moved from `researched/na-great-lakes.md`) · **Ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 898–902 — all five existed as `researched — researched/na-great-lakes.md` and matched the research file's 1 Tier 1, 1 Tier 2, 2 appendix local-retry and 1 rejected candidate). **Already-built check:** 0 Great Lakes webs in `data/webs/`; `freshwater` currently has 4 webs (Little Rock Lake, Tuesday Lake, Itaipu Reservoir, Tapajós River).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/na-great-lakes-research.md` (moved from `researched/na-great-lakes.md`) · **Ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 898–902 — all five existed as `researched — researched/na-great-lakes.md` and matched the research file's 1 Tier 1, 1 Tier 2, 2 appendix local-retry and 1 rejected candidate). **Already-built check:** 0 Great Lakes webs in `data/webs/`; `freshwater` currently has 4 webs (Little Rock Lake, Tuesday Lake, Itaipu Reservoir, Tapajós River).
 
 ## Verdict table
 
@@ -52,8 +52,8 @@ Verified-safe fetch procedure used for every count in this file:
 
 ## Ledger and conveyor actions
 
-- `lake-ontario-offshore-web`: Verified → `verified (corrected) — verified/na-great-lakes.md ...`; Researched → `researched — verified/na-great-lakes-research.md`.
-- `duffin-creek-seasonal-webs`: Verified → `verified (spot check; corrected) — verified/na-great-lakes.md ...`; Researched → `researched — verified/na-great-lakes-research.md`.
-- `lake-erie-central-basin-ewe` and `lake-superior-ecopath-2001-2016`: Verified → `verified (appendix matrix verified; tier unchanged) — verified/na-great-lakes.md ...`; Researched → `researched — verified/na-great-lakes-research.md`. No `blocked` rows needed (neither is blocked from access in this environment).
-- `lake-ontario-ecopath-halfon`: Verified → `rejected (14 groups below floor; citation confirmed) — verified/na-great-lakes.md ...`; Researched → `researched — verified/na-great-lakes-research.md`.
+- `lake-ontario-offshore-web`: Verified → `verified (corrected) — implemented/verified/na-great-lakes.md ...`; Researched → `researched — implemented/researched/na-great-lakes-research.md`.
+- `duffin-creek-seasonal-webs`: Verified → `verified (spot check; corrected) — implemented/verified/na-great-lakes.md ...`; Researched → `researched — implemented/researched/na-great-lakes-research.md`.
+- `lake-erie-central-basin-ewe` and `lake-superior-ecopath-2001-2016`: Verified → `verified (appendix matrix verified; tier unchanged) — implemented/verified/na-great-lakes.md ...`; Researched → `researched — implemented/researched/na-great-lakes-research.md`. No `blocked` rows needed (neither is blocked from access in this environment).
+- `lake-ontario-ecopath-halfon`: Verified → `rejected (14 groups below floor; citation confirmed) — implemented/verified/na-great-lakes.md ...`; Researched → `researched — implemented/researched/na-great-lakes-research.md`.
 - No rejected-but-revisitable access rows, so no `blocked/` parking trigger. Both files live in `verified/`.
