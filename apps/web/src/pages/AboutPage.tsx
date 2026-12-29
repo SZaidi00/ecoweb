@@ -695,6 +695,36 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Upper Mississippi, Dam 19',
+    href: 'https://doi.org/10.2307/1933577',
+    note: 'Carlson 1968, Ecology 49(1):162–169 (paywalled; food web from the open Mangal network 1458, checked against web 67 of the open GlobalWeb database). All 21 source nodes are kept with 62 qualitative links. Composite badge, because the links come partly from literature.',
+  },
+  {
+    name: 'Kentucky Spring Brook',
+    href: 'https://doi.org/10.2307/1933425',
+    note: 'Minshall 1967, Ecology 48(1):139–149. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 24 nodes and 94 links without weights.',
+  },
+  {
+    name: 'Michigan Salamander Ponds',
+    href: 'https://doi.org/10.2307/1935707',
+    note: 'Wilbur 1972, Ecology 53(1):3–21. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 24 nodes and 107 links without weights. Composite badge, because some links come from literature.',
+  },
+  {
+    name: 'Lake Texoma Cove',
+    href: 'https://doi.org/10.1016/b978-0-12-547203-6.50018-9',
+    note: 'Patten, Egloff & Richardson 1975, a book chapter on a whole-cove model. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 20 nodes and 80 links without weights. Composite badge, because the source is a model by a large team.',
+  },
+  {
+    name: 'Linesville Creek',
+    href: 'https://doi.org/10.1080/03680770.1965.11895740',
+    note: 'Cummins, Coffman & Roff 1966, SIL Proceedings 16(2):627–638. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 35 groups are pooled into 19 nodes with 28 links without weights.',
+  },
+  {
+    name: 'Vilas County Temporary Ponds',
+    href: 'https://doi.org/10.1007/s004420050197',
+    note: 'Schneider 1997, Oecologia 110(4):567–575. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 79 groups are pooled into 25 nodes with 145 links without weights. Composite badge, because part of the links come from literature.',
+  },
 ]
 
 function ArrowUpRightIcon() {

@@ -1,9 +1,9 @@
 {
   "slug": "fish-larvae",
   "name": "Fish larvae",
-  "kind": "life-stage-group",
-  "description": "Larval stages of all Bay fishes. Life-stage group aggregated by the source because larvae could not be assigned to individual fish species in the diet data; they feed on zooplankton, and nothing in the published network consumes them. Reported biomass (metrics.biomass) is the annual mean in mgC/m2.",
-  "sourceWeb": "chesapeake-bay",
+  "kind": "functional-group",
+  "description": "Newly hatched fish of all kinds. Functional group pooling the larvae of every fish in the cove, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Underwater plants, Small lake zooplankton, Medium zooplankton. Trophic level 2.36 is calculated from the links, counting each food equally.",
+  "sourceWeb": "lake-texoma-cove-web",
   "occurrences": [
     {
       "web": "chesapeake-bay",
@@ -13,6 +13,15 @@
       "displayName": "Fish larvae",
       "kind": "life-stage-group",
       "trophicLevel": 3.16
+    },
+    {
+      "web": "lake-texoma-cove-web",
+      "webName": "Lake Texoma Cove",
+      "biome": "freshwater",
+      "node": "fish-larvae",
+      "displayName": "Fish larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.36
     }
   ]
 }
