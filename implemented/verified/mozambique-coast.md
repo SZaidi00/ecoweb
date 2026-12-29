@@ -1,6 +1,6 @@
 # Verification — Mozambique coast (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/mozambique-coast-research.md` (moved from `researched/mozambique-coast.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/mozambique-coast-research.md` (moved from `researched/mozambique-coast.md`)
 
 ## Verdict table
 
