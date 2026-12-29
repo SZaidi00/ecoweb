@@ -1,6 +1,6 @@
 # Nigeria & Benin — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `verified/nigeria-benin-research.md` (conveyed from `researched/`) · **Region row:** `nigeria-benin` (P2)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/nigeria-benin-research.md` (conveyed from `researched/`) · **Region row:** `nigeria-benin` (P2)
 
 ## Verdict table
 
