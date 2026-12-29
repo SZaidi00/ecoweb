@@ -696,6 +696,36 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Sapelo Island Salt Marsh',
+    href: 'https://doi.org/10.2307/1933451',
+    note: 'Teal 1962, Ecology 43(4):614–624 (paywalled; food web from the open Mangal network 3259, checked against web 5 of the open GlobalWeb database). All 20 source nodes are kept with 60 qualitative links. Composite badge, because the links come partly from literature.',
+  },
+  {
+    name: 'Long Island Estuary, 1967',
+    href: 'https://doi.org/10.1038/scientificamerican0367-24',
+    note: 'Woodwell 1967, Scientific American 216(3):24–31. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 24 nodes and 34 links without weights. Composite badge, because the links come from literature.',
+  },
+  {
+    name: 'Cape Ann Mudflat',
+    href: 'https://doi.org/10.2307/1948658',
+    note: 'Dexter 1947, Ecological Monographs 17(3):261–294. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 37 groups are pooled into 25 nodes with 88 links without weights.',
+  },
+  {
+    name: 'Pamlico River Estuary',
+    href: 'https://mangal.io/api/v2/network/28',
+    note: 'Copeland, Tenore & Horton 1974, a chapter in Coastal Ecological Systems of the United States, Vol. 2. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 18 nodes and 38 links without weights. Composite badge, because the source is a review.',
+  },
+  {
+    name: 'Barnegat Bay (1981)',
+    href: 'https://hdl.handle.net/10929/106907',
+    note: 'Vasslides, McCann & Jensen 2016, Barnegat Bay Year 3 report (New Jersey State Library). The same model is published in Vasslides et al. 2017, Estuaries and Coasts 40(2):604–616. The report prints the starting diets, not the final ones. 27 groups are pooled into 25 nodes with 102 weighted links. Composite badge, because many diets come from models of other bays.',
+  },
+  {
+    name: 'Gulf of Maine (1977–1986)',
+    href: 'http://www.seaaroundus.org/doc/publications/books-and-reports/2001/Guenette-et-al-Fisheries-impacts-on-North-Atlantic-ecosystems.pdf',
+    note: 'Heymans 2001, Fisheries Centre Research Reports 9(4):129–149. The chapter gives a diet for each group, mostly from before the model was balanced. 29 groups are pooled into 25 nodes with 142 weighted links. Composite badge, because many diets come from other seas or are assumptions.',
+  },
+  {
     name: 'Cape Flattery Rocky Shore',
     href: 'https://doi.org/10.2307/4220',
     note: 'Paine 1980, Journal of Animal Ecology 49(3):667–685 (paywalled; food web from the open Mangal network 1487, checked against web 53 of the open GlobalWeb database). 27 source nodes are shown as 25 with 39 qualitative links.',
