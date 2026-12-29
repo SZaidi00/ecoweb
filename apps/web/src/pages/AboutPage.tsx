@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Peri Lake in January',
+    href: 'https://doi.org/10.1002/ece3.3031',
+    note: 'Peralta-Maraver et al. 2017, Ecology and Evolution 7(13):4534–4542 (CC BY 4.0). Links from Appendix S2 for January. 97 source nodes are grouped into 25 with 143 qualitative links. Composite badge, because more than half of the links come from published diets.',
+  },
+  {
     name: 'Minneriya Reservoir',
     href: 'https://doi.org/10.33997/j.afs.2007.20.3.003',
     note: 'Weliange & Amarasinghe 2007, Asian Fisheries Science 20(3):257–270 (open). Diets from Table 3, by volume of gut contents. 28 fish species are shown as 13 groups, with 12 kinds of food and 89 weighted links. The study looked only at what fish eat.',

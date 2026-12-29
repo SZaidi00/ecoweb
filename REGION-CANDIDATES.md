@@ -487,7 +487,7 @@ were thematic too.
 
 | Slug | Theme | Why | Status |
 |---|---|---|---|
-| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first | swept: verified/theme-lakes-research.md (Tier 2 peri-lake-coastal-web); verified: verified/theme-lakes.md (Tier 2 peri-lake-coastal-web verified corrected, score 8 Tier 2 stands) |
+| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first | implemented: 1 web shipped (peri-lake-coastal-web → `data/webs/freshwater/peri-lake-coastal-web.json` [25 nodes, 143 qualitative edges]); archived at `implemented/researched/theme-lakes-research.md` & `implemented/verified/theme-lakes.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams | swept: blocked/theme-streams-rivers-research.md (Tier 2 dorset-drought-stream-webs rejected at Stage 2 — undirected-serialized edgelists; blocked pending authors' directed matrices) |
 | `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst | swept: researched/notbuildable/theme-caves-groundwater.md (no candidate; 1 appendix; Movile already ledgered) |
 | `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap | swept: researched/notbuildable/theme-alpine.md (no candidate; 1 appendix; high-himalaya and midtdalsbreen already ledgered) |
