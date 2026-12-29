@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Inhaca Island Tide Pool',
+    href: 'https://doi.org/10.1038/s41558-020-0698-z',
+    note: 'Gauzens et al. 2020, Nature Climate Change 10(3):264–269 (links from the CC BY 4.0 GATEWAy v1.0 database, pool F1P2). One of eight pools is shown. 48 source nodes become 25 without loss, with 43 qualitative links. Composite badge, because the diets were taken from published studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {
