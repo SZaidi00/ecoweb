@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "id": "yellowstone-thermal-spring",
+    "name": "Yellowstone Thermal Spring",
+    "location": "Yellowstone National Park, Wyoming, USA",
+    "biome": "freshwater",
+    "lat": 44.5669,
+    "lng": -110.8303,
+    "provenance": "empirical",
+    "tagline": "A food web built on a hot-spring microbial mat, where flies graze and mites, spiders and birds hunt",
+    "citations": [
+      "Collins, N.C., Mitchell, R. & Wiegert, R.G. (1976). Functional analysis of a thermal spring ecosystem, with an evaluation of the role of consumers. Ecology 57(6): 1221–1232. https://doi.org/10.2307/1935046",
+      "Mangal ecological interactions database, network 1459 (collins_et_al_1976_19720711_1459). https://mangal.io/api/v2/network/1459 (digital copy of the food web)",
+      "GlobalWeb food web database, webs 203 and 124 (Yellowstone thermal springs). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1935046",
+    "licenseNote": "Source & rights: the paper is behind a paywall. The links come from the open Mangal database (dataset 90, network 1459, https://mangal.io/api/v2/network/1459). Only the first page of the paper, with its abstract, was read.\nHow far it was checked: a second open copy, web 203 in the GlobalWeb database, was compared link by link and gives the same 43 links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 15 source nodes are kept one to one. None was merged or split. The brine fly Paracoenia turbida appears as four life stages because their predators differ.\nLinks: 43 qualitative edges (33 predation, 9 grazing, 1 parasitism), none weighted, no self-feeding.\nDoubtful links: the database shows brine fly eggs, pupae and adults feeding on the mat. Eggs and pupae do not feed. GlobalWeb also holds a simpler web from the same paper (web 124), in which only the larvae and the other herbivores eat the mat. The links are kept because both copies of the detailed web have them, and each affected node says so. When the mat is removed in cascade mode, the loss of eggs and pupae should be read as loss of their habitat.\nNot recorded: Mangal marks the network as incomplete, so predators of the birds and spiders, and any other food source, are missing.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nNames: Mangal's automatic species matching is ignored; it files Microcoelepis under a caddisfly genus. The database label \"arachnids\" is shown as spiders, the word used in the paper's abstract.\nPlace and date: the pin and the date (11 July 1972) are Mangal's. The paper describes alkaline spring outflows cooler than 40 °C.\nProvenance: empirical, because the links come from one field study with laboratory experiments.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "algal-bacterial-mat",
+      "displayName": "Algal-bacterial mat",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The living carpet that covers the spring bed and feeds everything else. Functional group pooling the blue-green algae (cyanobacteria) and bacteria of the mat, which the source treats as one layer. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "brine-fly-eggs",
+      "displayName": "Brine fly eggs",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Eggs of the brine fly Paracoenia turbida, laid inside the mat and hard for predators to reach. Life-stage group of all eggs of one species, pooled apart from its other stages because each stage has different predators. Eggs do not feed; the link to the mat is in the database and may only mean that the mat holds them. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 8,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "brine-fly-larvae",
+      "displayName": "Brine fly larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of the brine fly Paracoenia turbida, the main grazers of the mat. They eat all the algae within reach. Life-stage group of all larvae of one species, pooled apart from its other stages because each stage has different predators. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 18,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "brine-fly-pupae",
+      "displayName": "Brine fly pupae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Pupae of the brine fly Paracoenia turbida, eaten only by birds. Life-stage group of all pupae of one species, pooled apart from its other stages because each stage has different predators. Pupae do not feed; the link to the mat is in the database and may only mean that they develop on it. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "brine-fly-adults",
+      "displayName": "Brine fly adults",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Adults of the brine fly Paracoenia turbida, which live on the mat and lay eggs in it. Life-stage group of all adults of one species, pooled apart from its other stages because each stage has different predators. The database types their link to the water mite Partnuniella thermalis as parasitism. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "lamproscatella-dichaeta",
+      "displayName": "Lamproscatella dichaeta",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small shore fly that shares the mat with the brine fly. All five predators eat it. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 49,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "microcoelepis",
+      "displayName": "Microcoelepis",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small mat-feeding animal that the source lists by genus only. Functional group pooling whatever species of the genus were present. All five predators eat it. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "chironomid-midges",
+      "displayName": "Chironomid midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Non-biting midges on the mat. Functional group pooling all chironomids. The source does not name the species. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 71,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like crustaceans on the mat. Functional group pooling all amphipods. The source does not name the species. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 82,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "crane-flies",
+      "displayName": "Crane flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crane flies (Tipulidae) on the mat. Functional group pooling all tipulids. The source does not name the species. Eats: Algal-bacterial mat. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "partnuniella-thermalis",
+      "displayName": "Partnuniella thermalis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The spring's main predatory water mite. It eats brine fly eggs, and the paper concludes that its numbers are probably limited by how few eggs it can reach. It also attacks adult brine flies as a parasite. Eats: Brine fly eggs, Brine fly adults, Lamproscatella dichaeta, Microcoelepis, Chironomid midges, Amphipods, Crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 22,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "thermacarus-nevadensis",
+      "displayName": "Thermacarus nevadensis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A hot-spring water mite that eats brine fly eggs and larvae, along with the other small grazers. Eats: Brine fly eggs, Brine fly larvae, Lamproscatella dichaeta, Microcoelepis, Chironomid midges, Amphipods, Crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "tachytrechus-angustipennis",
+      "displayName": "Tachytrechus angustipennis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A predatory long-legged fly that hunts on the mat. Eats: Brine fly eggs, Brine fly larvae, Lamproscatella dichaeta, Microcoelepis, Chironomid midges, Amphipods, Crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "birds",
+      "displayName": "Birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Birds that feed at the spring. Functional group pooling all of them. The source does not name the species. They are the only predators of brine fly pupae. Eats: Brine fly larvae, Brine fly pupae, Lamproscatella dichaeta, Microcoelepis, Chironomid midges, Amphipods, Crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Spiders hunting on and beside the mat. Functional group pooling all arachnids other than the two water mites. The source does not name the species. Eats: Brine fly adults, Lamproscatella dichaeta, Microcoelepis, Chironomid midges, Amphipods, Crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 86,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "brine-fly-eggs",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "brine-fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "brine-fly-pupae",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "brine-fly-adults",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "lamproscatella-dichaeta",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "microcoelepis",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-bacterial-mat",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-eggs",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-adults",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "lamproscatella-dichaeta",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "microcoelepis",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "partnuniella-thermalis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-eggs",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-larvae",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "lamproscatella-dichaeta",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "microcoelepis",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "thermacarus-nevadensis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-eggs",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-larvae",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "lamproscatella-dichaeta",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "microcoelepis",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "tachytrechus-angustipennis",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-larvae",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-pupae",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "lamproscatella-dichaeta",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "microcoelepis",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "birds",
+      "qualitative": true
+    },
+    {
+      "prey": "brine-fly-adults",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "lamproscatella-dichaeta",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "microcoelepis",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "spiders",
+      "qualitative": true
+    }
+  ]
+}
