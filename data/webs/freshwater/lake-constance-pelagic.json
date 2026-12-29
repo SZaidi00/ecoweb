@@ -1,0 +1,848 @@
+{
+  "meta": {
+    "id": "lake-constance-pelagic",
+    "name": "Lake Constance (open water)",
+    "location": "Lake Constance, Germany, Austria & Switzerland",
+    "biome": "freshwater",
+    "lat": 47.7629,
+    "lng": 9.1302,
+    "provenance": "composite",
+    "tagline": "The open water of a deep Alpine lake, where most of the food web is too small to see",
+    "citations": [
+      "Gaedke, U. (2026). Lake Constance, Binary food web with 22 trophic guilds and their biomasses. IGB Leibniz-Institute of Freshwater Ecology and Inland Fisheries, FRED package 1135. https://doi.org/10.18728/igb-fred-1135.0 (source of every link)",
+      "Boit, A., Martinez, N.D., Williams, R.J. & Gaedke, U. (2012). Mechanistic theory and modelling of complex food-web dynamics in Lake Constance. Ecology Letters 15(6): 594–602. https://doi.org/10.1111/j.1461-0248.2012.01777.x",
+      "Boit, A. & Gaedke, U. (2014). Benchmarking successional progress in a quantitative food web. PLoS ONE 9(2): e90404. https://doi.org/10.1371/journal.pone.0090404 (group definitions, Table 1)"
+    ],
+    "sourceUrl": "https://doi.org/10.18728/igb-fred-1135.0",
+    "licenseNote": "Source & rights: the links come from the open FRED dataset 1135 (Gaedke, CC BY 4.0), file \"Binary_food_web_structure_community_matrix.xlsx\". Group names and descriptions come from Table 1 of Boit & Gaedke 2014 (PLoS ONE, CC BY). The paper the web belongs to, Boit et al. 2012, is behind a paywall and only its abstract was read.\nReading direction: in the table each row is a consumer and each column is a food.\nNodes: the 24 source groups are kept one to one. None was merged or split. The dataset’s title says 22 groups, but its table has 24, and so does the abstract of the 2012 paper.\nLinks: all 107 are qualitative, because the table records only who eats whom. The count matches the table’s own total and the 2012 abstract. There is no self-feeding in the table.\nDifferences between the published versions, all settled in favour of the table: the file’s summary column and the 2014 paper leave bacteria and picoplankton out of the medium rotifers’ diet, while the table includes them. The 2014 paper adds two foods for cyclopoid copepods, young water fleas and young cyclopoids, which the table does not have. The copies in Mangal (network 1596) and GlobalWeb (web 345) differ from the table in several algae and ciliate rows and were not used.\nBacteria: the source says they live on dissolved and dead organic matter but does not include that as a group. No group or link was invented for it. Bacteria are placed at level 2, one step above dead matter, because this site keeps level 1 for producers and dead matter. The source’s own scale puts dead matter at 0 and bacteria at 1.\nTrophic levels: apart from bacteria, calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nReading cascades: most groups have many recorded foods, so no single removal makes another group collapse. Removing algae does not affect bacteria here, although in the lake much of their food comes from algae.\nFish: the source does not name the species in each fish group, so none is given.\nPin: the Überlingen sampling station listed in the dataset.\nProvenance: composite, because Mangal gives the method as literature and model. One research group published the web, but not every link was observed directly.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "single-cell-algae",
+      "displayName": "Single-celled algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Small, easily eaten drifting algae, at the base of most food chains in the open lake. Functional group pooling all small single-celled algae, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 8,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "large-algae",
+      "displayName": "Large algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Bigger single cells and colonies, harder to eat than the small algae. Functional group pooling all large single-celled and colony-forming algae, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 20,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Thread-like blue-green and green algae that only a few specialised animals can eat. Functional group pooling all filamentous blue-green and green algae, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "diatoms-and-colonies",
+      "displayName": "Diatoms and colonial algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Glass-shelled diatoms and spiky or colony-forming algae. Functional group pooling all diatoms, colonies and filamentous or spiky algae of this edibility class, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 44,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tiny-round-algae",
+      "displayName": "Tiny round algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Very small round algae, among the best food for the lake’s small grazers. Functional group pooling all small coccal algae, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 56,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "picoplankton",
+      "displayName": "Picoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest plant-like cells in the lake, cyanobacteria far too small to see. Functional group pooling all autotrophic picoplankton, as the source study defines it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 68,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria that live on dissolved and dead organic matter, which the source does not include as a group. Their level is therefore set at 2, one step above dead matter. Functional group pooling all heterotrophic bacteria, as the source study defines it. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 84,
+        "y": 31.9
+      }
+    },
+    {
+      "id": "nanoflagellates",
+      "displayName": "Nanoflagellates",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled swimmers that eat bacteria and picoplankton. Functional group pooling all heterotrophic nanoflagellates, as the source study defines it. Eats: Picoplankton, Bacteria. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 92,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "small-ciliates-bacteria-eaters",
+      "displayName": "Small ciliates (bacteria-eaters)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny hair-covered single cells that eat only bacteria and picoplankton. Functional group pooling all small bacteria-eating ciliates, as the source study defines it. Eats: Picoplankton, Bacteria. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "small-ciliates-mixed",
+      "displayName": "Small ciliates (mixed diet)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Small ciliates that add algae and nanoflagellates to a diet of bacteria. Functional group pooling all small ciliates eating both bacteria and algae, as the source study defines it. Eats: Single-celled algae, Tiny round algae, Picoplankton, Bacteria, Nanoflagellates. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "medium-ciliates-wide-diet",
+      "displayName": "Medium ciliates (wider diet)",
+      "kind": "functional-group",
+      "trophicLevel": 2.38,
+      "functionalRole": "primary-consumer",
+      "description": "Mid-sized ciliates with four recorded foods, including the large algae. Functional group pooling all medium-sized plant-eating ciliates of the source’s third ciliate guild, as the source study defines it. Eats: Single-celled algae, Large algae, Tiny round algae, Nanoflagellates. Trophic level 2.38 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 19,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "medium-ciliates-narrow-diet",
+      "displayName": "Medium ciliates (narrower diet)",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Mid-sized ciliates with three recorded foods. Functional group pooling all medium-sized plant-eating ciliates of the source’s fourth ciliate guild, as the source study defines it. Eats: Single-celled algae, Tiny round algae, Nanoflagellates. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "large-ciliates",
+      "displayName": "Large ciliates",
+      "kind": "functional-group",
+      "trophicLevel": 2.73,
+      "functionalRole": "intermediate-consumer",
+      "description": "The biggest ciliates, which eat smaller ciliates as well as algae. Functional group pooling all larger omnivorous ciliates, as the source study defines it. Eats: Single-celled algae, Large algae, Diatoms and colonial algae, Tiny round algae, Nanoflagellates, Small ciliates (bacteria-eaters), Small ciliates (mixed diet), Medium ciliates (wider diet). Trophic level 2.73 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 42,
+        "y": 49.3
+      }
+    },
+    {
+      "id": "small-rotifers",
+      "displayName": "Small rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Small wheel animals that filter algae, bacteria and flagellates. Functional group pooling all small rotifers, as the source study defines it. Eats: Single-celled algae, Tiny round algae, Picoplankton, Bacteria, Nanoflagellates. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "medium-rotifers",
+      "displayName": "Medium rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "primary-consumer",
+      "description": "Mid-sized wheel animals with a wide diet. Functional group pooling all medium-sized rotifers, as the source study defines it. The source file’s own summary leaves out two of its foods, bacteria and picoplankton, that its table shows. Eats: Single-celled algae, Large algae, Filamentous algae, Diatoms and colonial algae, Tiny round algae, Picoplankton, Bacteria, Nanoflagellates, Small ciliates (bacteria-eaters). Trophic level 2.44 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 43,
+        "y": 42.4
+      }
+    },
+    {
+      "id": "large-rotifers",
+      "displayName": "Large rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 2.43,
+      "functionalRole": "primary-consumer",
+      "description": "Large wheel animals that eat algae, flagellates and small ciliates. Functional group pooling all large omnivorous rotifers, as the source study defines it. Eats: Single-celled algae, Large algae, Filamentous algae, Diatoms and colonial algae, Tiny round algae, Nanoflagellates, Small ciliates (bacteria-eaters). Trophic level 2.43 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 42.2
+      }
+    },
+    {
+      "id": "asplanchna",
+      "displayName": "Asplanchna rotifers",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large, sac-like rotifer that hunts other rotifers and ciliates. Functional group pooling all large meat-eating rotifers of the genus Asplanchna, as the source study defines it. Eats: Large algae, Filamentous algae, Diatoms and colonial algae, Nanoflagellates, Small ciliates (bacteria-eaters), Small ciliates (mixed diet), Medium ciliates (wider diet), Medium ciliates (narrower diet), Large ciliates, Small rotifers, Medium rotifers, Large rotifers. Trophic level 3.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 56,
+        "y": 58.6
+      }
+    },
+    {
+      "id": "water-fleas-and-calanoids",
+      "displayName": "Water fleas and calanoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "The main grazers of the open lake. They eat every group from algae to large rotifers, 16 in all, and link the microscopic world to the fish. Functional group pooling all water fleas and calanoid copepods that eat plants or a mixed diet, as the source study defines it. Eats: Single-celled algae, Large algae, Filamentous algae, Diatoms and colonial algae, Tiny round algae, Picoplankton, Bacteria, Nanoflagellates, Small ciliates (bacteria-eaters), Small ciliates (mixed diet), Medium ciliates (wider diet), Medium ciliates (narrower diet), Large ciliates, Small rotifers, Medium rotifers, Large rotifers. Trophic level 2.91 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 26,
+        "y": 53.6
+      }
+    },
+    {
+      "id": "cyclopoid-copepods",
+      "displayName": "Cyclopoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunting crustaceans that also eat algae. Functional group pooling all cyclopoid copepods, as the source study defines it. Eats: Single-celled algae, Large algae, Filamentous algae, Diatoms and colonial algae, Tiny round algae, Nanoflagellates, Small ciliates (bacteria-eaters), Small ciliates (mixed diet), Medium ciliates (wider diet), Medium ciliates (narrower diet), Large ciliates, Small rotifers, Medium rotifers, Large rotifers, Asplanchna rotifers. Trophic level 3.04 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 71,
+        "y": 56.7
+      }
+    },
+    {
+      "id": "predatory-water-fleas",
+      "displayName": "Predatory water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 4.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large glass-clear hunters that eat smaller crustaceans and Asplanchna. Functional group pooling all meat-eating water fleas of the genera Leptodora and Bythotrephes, as the source study defines it. Eats: Asplanchna rotifers, Water fleas and calanoid copepods. Trophic level 4.01 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 79.9
+      }
+    },
+    {
+      "id": "fish-larvae",
+      "displayName": "Fish larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Newly hatched fish that eat rotifers and small crustaceans. Functional group pooling all fish larvae, whatever the species, as the source study defines it. Eats: Small rotifers, Medium rotifers, Large rotifers, Asplanchna rotifers, Water fleas and calanoid copepods, Cyclopoid copepods. Trophic level 3.74 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 14,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "juvenile-fish",
+      "displayName": "Juvenile fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.32,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young fish that eat small crustaceans. Functional group pooling all juvenile fish, whatever the species, as the source study defines it. Eats: Water fleas and calanoid copepods, Cyclopoid copepods, Predatory water fleas. Trophic level 4.32 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 62,
+        "y": 87.3
+      }
+    },
+    {
+      "id": "planktivorous-fish",
+      "displayName": "Plankton-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.32,
+      "functionalRole": "top-consumer",
+      "description": "Adult fish that eat small crustaceans. Nothing in this web eats them. Functional group pooling all adult plankton-eating fish; it does not list the species, as the source study defines it. Eats: Water fleas and calanoid copepods, Cyclopoid copepods, Predatory water fleas. Trophic level 4.32 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 82,
+        "y": 87.3
+      }
+    },
+    {
+      "id": "piscivorous-fish",
+      "displayName": "Fish-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "Adult fish that eat fish larvae and young fish, and small crustaceans too. Functional group pooling all adult fish-eating fish; it does not list the species, as the source study defines it. Eats: Water fleas and calanoid copepods, Cyclopoid copepods, Predatory water fleas, Fish larvae, Juvenile fish. Trophic level 4.60 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 36,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "picoplankton",
+      "predator": "nanoflagellates",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "nanoflagellates",
+      "qualitative": true
+    },
+    {
+      "prey": "picoplankton",
+      "predator": "small-ciliates-bacteria-eaters",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-ciliates-bacteria-eaters",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "small-ciliates-mixed",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "small-ciliates-mixed",
+      "qualitative": true
+    },
+    {
+      "prey": "picoplankton",
+      "predator": "small-ciliates-mixed",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-ciliates-mixed",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "small-ciliates-mixed",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "medium-ciliates-wide-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "medium-ciliates-wide-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "medium-ciliates-wide-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "medium-ciliates-wide-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "medium-ciliates-narrow-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "medium-ciliates-narrow-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "medium-ciliates-narrow-diet",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-mixed",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-wide-diet",
+      "predator": "large-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "small-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "small-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "picoplankton",
+      "predator": "small-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "small-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "picoplankton",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "medium-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "large-rotifers",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-mixed",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-wide-diet",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-narrow-diet",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "large-ciliates",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "small-rotifers",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-rotifers",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "large-rotifers",
+      "predator": "asplanchna",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "picoplankton",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-mixed",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-wide-diet",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-narrow-diet",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "large-ciliates",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-rotifers",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-rotifers",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "large-rotifers",
+      "predator": "water-fleas-and-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "single-cell-algae",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "large-algae",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms-and-colonies",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-round-algae",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-bacteria-eaters",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "small-ciliates-mixed",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-wide-diet",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-ciliates-narrow-diet",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "large-ciliates",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "small-rotifers",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-rotifers",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "large-rotifers",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "asplanchna",
+      "predator": "cyclopoid-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "asplanchna",
+      "predator": "predatory-water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas-and-calanoids",
+      "predator": "predatory-water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "small-rotifers",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-rotifers",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "large-rotifers",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "asplanchna",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas-and-calanoids",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas-and-calanoids",
+      "predator": "juvenile-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "juvenile-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-water-fleas",
+      "predator": "juvenile-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas-and-calanoids",
+      "predator": "planktivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "planktivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-water-fleas",
+      "predator": "planktivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas-and-calanoids",
+      "predator": "piscivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoid-copepods",
+      "predator": "piscivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-water-fleas",
+      "predator": "piscivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "piscivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "juvenile-fish",
+      "predator": "piscivorous-fish",
+      "qualitative": true
+    }
+  ]
+}
