@@ -695,6 +695,26 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Cape Flattery Rocky Shore',
+    href: 'https://doi.org/10.2307/4220',
+    note: 'Paine 1980, Journal of Animal Ecology 49(3):667–685 (paywalled; food web from the open Mangal network 1487, checked against web 53 of the open GlobalWeb database). 27 source nodes are shown as 25 with 39 qualitative links.',
+  },
+  {
+    name: 'Northern California Current, 2003',
+    href: 'https://doi.org/10.1016/j.pocean.2012.02.002',
+    note: 'Ruzicka et al. 2012, Progress in Oceanography 102:19–41. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links and weights. 77 groups are pooled into 25 nodes with 228 weighted links. Composite badge, because the source is a model.',
+  },
+  {
+    name: 'Oregon & Washington Coast in the 1983 El Niño',
+    href: 'https://doi.org/10.3354/meps084101',
+    note: 'Brodeur & Pearcy 1992, Marine Ecology Progress Series 84:101–119. The diet tables of the paper were used. 25 nodes and 88 weighted links.',
+  },
+  {
+    name: 'Strait of Georgia (1950)',
+    href: 'https://www.seaaroundus.org/doc/publications/books-and-reports/2002/Pitcher-et-al-Ecosystem-Models.pdf',
+    note: 'Martell et al. 2002, Fisheries Centre Research Reports 10(2):16–23. 27 groups are pooled into 25 nodes with 142 weighted links. The model describes the year 1950. Composite badge, because the model’s diets come from many studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {
