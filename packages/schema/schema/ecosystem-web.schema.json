@@ -89,6 +89,12 @@
           "description": "URL of the primary source (paper, dataset, or data portal).",
           "format": "uri"
         },
+        "similarTo": {
+          "type": "array",
+          "description": "Ids of webs that this one closely repeats (e.g. same paper, nearly the same links, other place). Shown as a 'Similar to' tag with a link.",
+          "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "minItems": 1
+        },
         "licenseNote": {
           "type": "string",
           "description": "License/attribution note for the underlying data.",

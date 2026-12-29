@@ -1,0 +1,834 @@
+{
+  "meta": {
+    "id": "maine-forest-stream-web",
+    "name": "Martins Stream, Maine",
+    "location": "Maine, USA",
+    "biome": "freshwater",
+    "lat": 45.7091,
+    "lng": -68.859,
+    "provenance": "empirical",
+    "tagline": "A pine-forest stream in Maine that runs on fallen leaves, dead matter and insects dropping in from the trees",
+    "citations": [
+      "Thompson, R.M. & Townsend, C.R. (2003). Impacts on Stream Food Webs of Native and Exotic Forest: An Intercontinental Comparison. Ecology 84(1): 145–161. https://doi.org/10.1890/0012-9658(2003)084[0145:iosfwo]2.0.co;2",
+      "GlobalWeb food web database, web 215 (Martins stream, Maine). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Web of Life ecological networks database, network FW_011. https://www.web-of-life.es (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1890/0012-9658(2003)084[0145:iosfwo]2.0.co;2",
+    "licenseNote": "Source & rights: the paper is behind a paywall and was not read. The links come from web 215 (Martins stream, Maine) of the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb).\nHow far it was checked: a second open copy, Web of Life network FW_011, was compared link by link and gives the same 343 links. Its labels are less clear: it calls the most-used food \"Unidentified sp1\", which GlobalWeb shows to be unidentified detritus.\nWhich web: one stream in native pine forest. The study compares it with other streams in Maine, North Carolina and New Zealand, which were not mixed in.\nHow the diets were found: the source labels give the number of animals opened for each diet, at most 10 per kind. For 17 of the 57 animals it was only one or two (brook trout: 2). 6 animals were not opened and were given the diet of a similar one: Aelosoma from Antocha; an unnamed midge from Dicrotendipes; Cyrnellus from Polycentropus; the lumbriculid worm from Antocha; Ochthebius from the Hydrophilidae larva; adult Stenelmis from its larva.\nNodes: 105 source nodes become 25, to fit the page limit. Animals are grouped by family or order and by whether they hunt.\nLinks: 100 qualitative edges. 1 source link is lost because both animals fall in one group (Conchapelopia eating Larsia); the rest are repeats created by the merges. None is weighted.\nLand invertebrates: the source records no food for them, so they are placed at trophic level 2, because they are animals.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: the Web of Life point in Maine.\nProvenance: empirical, because the links come from one field study of this stream.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Stream detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter, eaten by 50 of the 57 animals in the source. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-plant-material",
+      "displayName": "Leaves & plant debris from land",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Leaves and other plant matter that falls in from the pine forest. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-invertebrates",
+      "displayName": "Land invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects and other small animals that fall into the stream from the forest. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 65,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The brown film of algae on the stones. Functional group pooling 34 source nodes, to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "green-and-red-algae",
+      "displayName": "Green & red algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Threads and single cells of green algae, plus one red alga. Functional group pooling 7 source nodes, to fit the page limit. The red alga, Batrachospermum, is recorded only in water pennies. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "blue-green-algae",
+      "displayName": "Blue-green algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Films of cyanobacteria on stones. Functional group pooling 4 source nodes, to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "brook-trout",
+      "displayName": "Brook trout",
+      "kind": "species",
+      "trophicLevel": 3.31,
+      "functionalRole": "top-consumer",
+      "description": "The top fish of the stream, native to Maine. It takes insects, worms, a small fish and animals that fall in from the forest. Eats: Stream detritus, Land invertebrates, Blacknose shiner, Small worms, Large hunting insect larvae, Net-spinning caddisflies, Riffle beetles & water pennies. Trophic level 3.31 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salvelinus fontinalis"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "blacknose-shiner",
+      "displayName": "Blacknose shiner",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small minnow with one of the widest diets here. It is the only fish recorded as prey. Eats: Stream detritus, Leaves & plant debris from land, Land invertebrates, Small worms, Chironomid larvae, Hunting midge larvae, Large hunting insect larvae, Leaf-shredding stoneflies, Net-spinning caddisflies, Riffle beetles & water pennies. Trophic level 3.10 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Notropis heterolepis"
+      ],
+      "layout": {
+        "x": 93,
+        "y": 86.2
+      }
+    },
+    {
+      "id": "longnose-dace",
+      "displayName": "Longnose dace",
+      "kind": "species",
+      "trophicLevel": 3.26,
+      "functionalRole": "top-consumer",
+      "description": "A small bottom-living fish of fast water that feeds on insect larvae. Eats: Land invertebrates, Chironomid larvae, Hunting midge larvae, Mayflies, Net-spinning caddisflies, Riffle beetles & water pennies. Trophic level 3.26 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhinichthys cataractae"
+      ],
+      "layout": {
+        "x": 34,
+        "y": 92.1
+      }
+    },
+    {
+      "id": "crayfish",
+      "displayName": "Crayfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crayfish, recorded here on plant matter and detritus only. Functional group pooling two source nodes (Orconectes virilis and Cambarus bartonii), to fit the page limit; their recorded foods are the same. Eats: Stream detritus, Leaves & plant debris from land. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "small-worms",
+      "displayName": "Small worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Thin freshwater worms that many hunters eat. Functional group pooling two source nodes (Aelosoma and an unnamed lumbriculid worm), to fit the page limit. Neither was opened: the source gives both the diet of a crane fly, Antocha saxicola. Eats: Stream detritus, Diatoms, Blue-green algae, Chironomid larvae. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 54.5
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges, eaten by most of the hunters. Functional group pooling 9 source nodes, to fit the page limit. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae, Blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "hunting-midge-larvae",
+      "displayName": "Hunting midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Midge larvae that hunt other midges. Functional group pooling two source nodes (Conchapelopia and Larsia), to fit the page limit. Eats: Stream detritus, Small worms, Chironomid larvae. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 73.2
+      }
+    },
+    {
+      "id": "crane-flies-and-biting-midges",
+      "displayName": "Crane flies & biting midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Fly larvae recorded here mostly on dead matter; one of them, Antocha, also ate algae and a midge larva. Functional group pooling 4 source nodes (the crane flies Antocha, Cryptolabis and Pseudolimnophila and the biting midge Probezzia), to fit the page limit. The hunting crane fly Hexatoma is kept with the large hunting larvae. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Blue-green algae, Chironomid larvae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 52.7
+      }
+    },
+    {
+      "id": "large-hunting-larvae",
+      "displayName": "Large hunting insect larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "top-consumer",
+      "description": "Big larvae that prowl the stream bed. Functional group pooling 4 source nodes (the dragonflies Boyeria and Ophiogomphus, the fishfly Chauliodes and the crane fly Hexatoma), to fit the page limit, because they hunt similar prey. Eats: Stream detritus, Land invertebrates, Small worms, Chironomid larvae, Mayflies, Leaf-shredding stoneflies, Net-spinning caddisflies. Trophic level 3.04 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 83.9
+      }
+    },
+    {
+      "id": "black-flies",
+      "displayName": "Black flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae that hold on in fast water and strain algae from it. Functional group for the genus Simulium, because the source gives no species name. Eats: Stream detritus, Diatoms, Green & red algae, Blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "mayflies",
+      "displayName": "Mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mayfly larvae that graze algae and dead matter. Functional group pooling 5 source nodes, to fit the page limit. Only Baetis is recorded as prey. The hunting mayfly Anepeorus is kept apart. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae, Blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "anepeorus-mayflies",
+      "displayName": "Anepeorus mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "top-consumer",
+      "description": "An unusual mayfly whose larvae hunt other insects. Functional group for the genus Anepeorus, because the source gives no species name. Eats: Stream detritus, Small worms, Chironomid larvae, Net-spinning caddisflies. Trophic level 3.01 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 82.8
+      }
+    },
+    {
+      "id": "leaf-shredding-stoneflies",
+      "displayName": "Leaf-shredding stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.21,
+      "functionalRole": "primary-consumer",
+      "description": "Stonefly larvae that chew fallen leaves. Functional group pooling two source nodes (Leuctra and Tallaperla), to fit the page limit. Only Tallaperla is recorded eating worms. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae, Blue-green algae, Small worms. Trophic level 2.21 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 53.0
+      }
+    },
+    {
+      "id": "hunting-stoneflies",
+      "displayName": "Hunting stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "top-consumer",
+      "description": "Stonefly larvae that hunt smaller animals. Functional group pooling 4 source nodes (Acroneuria, Alloperla, Haploperla and Suwallia), to fit the page limit. Eats: Stream detritus, Land invertebrates, Small worms, Chironomid larvae, Hunting midge larvae, Leaf-shredding stoneflies, Net-spinning caddisflies. Trophic level 3.14 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 87.7
+      }
+    },
+    {
+      "id": "net-spinning-caddisflies",
+      "displayName": "Net-spinning caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larvae that spin silk nets and eat whatever the current brings. Functional group pooling 6 source nodes, to fit the page limit. Most of the animal prey was found in one of them, Hydropsyche sparna. Eats: Stream detritus, Leaves & plant debris from land, Land invertebrates, Diatoms, Small worms, Chironomid larvae, Hunting midge larvae, Mayflies, Leaf-shredding stoneflies. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 75.0
+      }
+    },
+    {
+      "id": "other-caddisflies",
+      "displayName": "Other caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisfly larvae that spin no nets. Functional group pooling three source nodes (Rhyacophila, Glossosoma and Micrasema), to fit the page limit. Only Rhyacophila is recorded eating worms. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae, Small worms. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 89,
+        "y": 54.5
+      }
+    },
+    {
+      "id": "riffle-beetles-and-water-pennies",
+      "displayName": "Riffle beetles & water pennies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Beetles that scrape films off stones. Functional group pooling 5 source nodes, to fit the page limit. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "water-scavenger-beetles",
+      "displayName": "Water scavenger beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.62,
+      "functionalRole": "top-consumer",
+      "description": "Beetle larvae recorded eating worms. Functional group pooling two source nodes (an unnamed Hydrophilidae and Ochthebius), to fit the page limit. Ochthebius was not opened; the source gives it the diet of the other. Eats: Stream detritus, Small worms. Trophic level 2.62 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 68.3
+      }
+    },
+    {
+      "id": "snails-and-clams",
+      "displayName": "Snails & pea clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small molluscs of the stream bed. Functional group pooling two source nodes (the snail Gyraulus and the clam Sphaerium occidentale), to fit the page limit. Eats: Stream detritus, Leaves & plant debris from land, Diatoms, Green & red algae, Blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 45.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "blacknose-shiner",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "large-hunting-larvae",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetles-and-water-pennies",
+      "predator": "brook-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "large-hunting-larvae",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-shredding-stoneflies",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetles-and-water-pennies",
+      "predator": "blacknose-shiner",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "mayflies",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetles-and-water-pennies",
+      "predator": "longnose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "small-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "small-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "small-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "crane-flies-and-biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "crane-flies-and-biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "crane-flies-and-biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "crane-flies-and-biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "crane-flies-and-biting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "mayflies",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-shredding-stoneflies",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "large-hunting-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "black-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "black-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "black-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "black-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "anepeorus-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "anepeorus-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "anepeorus-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "anepeorus-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "leaf-shredding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-shredding-stoneflies",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mayflies",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-shredding-stoneflies",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "other-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "other-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "other-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "other-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "riffle-beetles-and-water-pennies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "riffle-beetles-and-water-pennies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "riffle-beetles-and-water-pennies",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "riffle-beetles-and-water-pennies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-worms",
+      "predator": "water-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails-and-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "land-plant-material",
+      "predator": "snails-and-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "snails-and-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "snails-and-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "snails-and-clams",
+      "qualitative": true
+    }
+  ]
+}
