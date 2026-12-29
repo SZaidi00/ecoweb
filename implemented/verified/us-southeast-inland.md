@@ -1,6 +1,6 @@
 # Verification — US Southeast inland (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/us-southeast-inland-research.md` (moved from `researched/us-southeast-inland.md`) · **Region ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 907–911 — all five existed and matched the research file's two Tier 2 and three appendix entries). **Prior Stage 2:** none. **Already-built check:** grep of `data/webs/` for `chassahowitzka`, `savely`, `duke forest`, `okeechobee`, `coweeta` → 0 hits.
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-southeast-inland-research.md` (moved from `researched/us-southeast-inland.md`) · **Region ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 907–911 — all five existed and matched the research file's two Tier 2 and three appendix entries). **Prior Stage 2:** none. **Already-built check:** grep of `data/webs/` for `chassahowitzka`, `savely`, `duke forest`, `okeechobee`, `coweeta` → 0 hits.
 
 ## Verdict table
 
