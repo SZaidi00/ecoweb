@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "id": "trelease-woods-bird-web",
+    "name": "Trelease Woods Summer Birds",
+    "location": "Near Urbana, Illinois, USA",
+    "biome": "terrestrial-forest",
+    "lat": 40.1335,
+    "lng": -88.1414,
+    "provenance": "empirical",
+    "tagline": "One summer in an elm and maple wood: what its songbirds and woodpeckers ate, and what the owl took",
+    "citations": [
+      "Twomey, A.C. (1945). The Bird Population of an Elm-Maple Forest with Special Reference to Aspection, Territorialism, and Coactions. Ecological Monographs 15(2): 173–205. https://doi.org/10.2307/1948602",
+      "GlobalWeb food web database, web 59 (Trelease woods, Illinois). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Mangal ecological interactions database, network 1506 (twomey_1945). https://mangal.io/api/v2/network/1506 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1948602",
+    "licenseNote": "Source & rights: the paper is behind a paywall and was not read. The links come from web 59 of the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb).\nHow far it was checked: a second open copy, Mangal network 1506, was compared link by link. It gives the same links once its own splits are undone: it turns three combined boxes of the source (sap and plant juices; roots, bark and wood; wood-borers and weevils) into seven.\nWhat it covers: summer only, and centred on the birds. Mangal marks it as incomplete. It is not a full food web of the forest: other studies list far more species from the same paper.\nNodes: 30 source boxes become 25, to fit the page limit. Five pairs are merged: Hemiptera with Homoptera, leaves with flowers, rabbit with fox squirrel, red-eyed vireo with yellowthroat, and titmouse with nuthatch. No pair eats each other, and each merged node says what its members have in common and where they differ.\nLinks: 54 qualitative edges from the 66 in the source; the difference is repeats created by the merges. None is weighted, and there is no self-feeding.\nOdd links kept as recorded: shrews with deer mice as their only prey, and deer mice with only roots, bark and wood.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: Trelease Woods, near Urbana. The databases give no coordinates.\nProvenance: empirical, because the links come from one field study of this wood.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "leaves-and-flowers",
+      "displayName": "Leaves & flowers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The fresh growth of the forest, food for insects, rabbits and squirrels. Functional group pooling two source boxes, leaves and flowers, to fit the page limit; only bees, wasps and ants are recorded at flowers. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "sap-and-plant-juices",
+      "displayName": "Sap & plant juices",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The liquids inside living plants, tapped by flies and true bugs. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "roots-bark-wood",
+      "displayName": "Roots, bark & wood",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The tough parts of trees and shrubs. Functional group pooling all three, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "acorns",
+      "displayName": "Acorns",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Oak nuts, recorded here only as food for the fox squirrel. Functional group pooling the acorns of all oaks, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dead-organic-material",
+      "displayName": "Dead organic material",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Leaf litter and other dead matter, recorded here only as food for beetles. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "moths-and-butterflies",
+      "displayName": "Moths & butterflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mainly caterpillars, a staple for breeding forest birds. Functional group pooling all Lepidoptera, as the source does. Eats: Leaves & flowers. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "flies",
+      "displayName": "Flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "True flies, eaten by more birds here than any other insects. Functional group pooling all Diptera, as the source does. Eats: Sap & plant juices. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "true-bugs",
+      "displayName": "True bugs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sap-suckers and leaf feeders such as leafhoppers and plant bugs. Functional group pooling two source boxes, Hemiptera and Homoptera, which are now treated as one insect order. Eats: Leaves & flowers, Sap & plant juices. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 17,
+        "y": 46.1
+      }
+    },
+    {
+      "id": "beetles",
+      "displayName": "Beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Beetles other than wood-borers and weevils. Functional group pooling all Coleoptera except those, as the source does. Eats: Dead organic material. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 83,
+        "y": 46.1
+      }
+    },
+    {
+      "id": "wood-borers-and-weevils",
+      "displayName": "Wood-borers & weevils",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects that live in or on wood and roots, dug out by birds that work on tree trunks. Functional group pooling both, as the source does. Eats: Roots, bark & wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "bees-wasps-ants",
+      "displayName": "Bees, wasps & ants",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects at leaves and flowers. Functional group pooling all Hymenoptera, as the source does. Eats: Leaves & flowers. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 39,
+        "y": 46.1
+      }
+    },
+    {
+      "id": "grasshoppers-and-crickets",
+      "displayName": "Grasshoppers & crickets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Leaf-eating insects of the forest floor and undergrowth. Functional group pooling all Orthoptera, as the source does. Eats: Leaves & flowers. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "deer-mice",
+      "displayName": "Deer mice",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small mice gnawing roots, bark and wood in this record. They are the food of owl, cat and shrew. Functional group pooling all deer mice, as the source does. Eats: Roots, bark & wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "rabbit-and-fox-squirrel",
+      "displayName": "Rabbit & fox squirrel",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The larger plant-eating mammals, both taken by the barred owl. Functional group pooling two source boxes, to fit the page limit: rabbit (leaves, roots, bark and wood) and fox squirrel (leaves and acorns). Eats: Leaves & flowers, Roots, bark & wood, Acorns. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 61,
+        "y": 46.1
+      }
+    },
+    {
+      "id": "arachnids",
+      "displayName": "Spiders & relatives",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunters, recorded here as feeding on flies. Functional group pooling all arachnids, as the source does. Eats: Flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "shrew",
+      "displayName": "Shrews",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny hunters of the leaf litter. The only prey recorded for them here is deer mice, although shrews also eat insects. Functional group pooling all shrews, as the source does. Eats: Deer mice. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "indigo-bunting",
+      "displayName": "Indigo bunting",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small songbird of woodland edges, taken here by both cat and owl. Eats: Flies, Beetles. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Passerina cyanea"
+      ],
+      "layout": {
+        "x": 59,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "crested-flycatcher",
+      "displayName": "Crested flycatcher",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hole-nesting bird that catches insects in the canopy (Myiarchus crinitus). It is the only bird here recorded as prey of a woodpecker. Eats: Moths & butterflies, Flies, True bugs, Grasshoppers & crickets, Spiders & relatives. Trophic level 3.20 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Great crested flycatcher",
+        "Myiarchus crinitus"
+      ],
+      "layout": {
+        "x": 31,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "downy-woodpecker",
+      "displayName": "Downy woodpecker",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The smallest woodpecker of these woods, and one of the owl’s recorded prey. Eats: Moths & butterflies, Flies, Beetles. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Dryobates pubescens"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "wood-thrush",
+      "displayName": "Wood thrush",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A songbird that feeds on insects of the forest floor. Nothing in this web is recorded eating it. Eats: Moths & butterflies, Flies, True bugs, Beetles, Bees, wasps & ants. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Hylocichla mustelina"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "vireo-and-yellowthroat",
+      "displayName": "Red-eyed vireo & common yellowthroat",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "Two small insect-eating songbirds. Functional group pooling two source boxes, to fit the page limit; their five recorded foods are exactly the same. The source calls the yellowthroat Maryland yellow-throat. Eats: Moths & butterflies, Flies, True bugs, Beetles, Spiders & relatives. Trophic level 3.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "titmouse-and-nuthatch",
+      "displayName": "Tufted titmouse & white-breasted nuthatch",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "top-consumer",
+      "description": "Two small birds that search bark and twigs. Functional group pooling two source boxes, to fit the page limit. Only the nuthatch is recorded eating wood-borers and weevils; only the titmouse eats grasshoppers, flies, beetles, and bees, wasps and ants. Eats: Flies, True bugs, Beetles, Wood-borers & weevils, Bees, wasps & ants, Grasshoppers & crickets, Spiders & relatives. Trophic level 3.14 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 78.8
+      }
+    },
+    {
+      "id": "red-headed-woodpecker",
+      "displayName": "Red-headed woodpecker",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "A woodpecker with a broad diet, recorded taking a crested flycatcher as well as insects. Eats: Moths & butterflies, Flies, Beetles, Wood-borers & weevils, Bees, wasps & ants, Crested flycatcher. Trophic level 3.20 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Melanerpes erythrocephalus"
+      ],
+      "layout": {
+        "x": 80,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "cat",
+      "displayName": "Cat",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Domestic cats that hunt in the wood, taking deer mice and indigo buntings. Eats: Deer mice, Indigo bunting. Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Domestic cat",
+        "Felis catus"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 90.7
+      }
+    },
+    {
+      "id": "barred-owl",
+      "displayName": "Barred owl",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "The top predator, the only one recorded taking rabbits, squirrels and shrews. Eats: Deer mice, Rabbit & fox squirrel, Shrews, Indigo bunting, Downy woodpecker. Trophic level 3.60 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Strix varia"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "leaves-and-flowers",
+      "predator": "moths-and-butterflies",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-and-plant-juices",
+      "predator": "flies",
+      "qualitative": true
+    },
+    {
+      "prey": "leaves-and-flowers",
+      "predator": "true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-and-plant-juices",
+      "predator": "true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-organic-material",
+      "predator": "beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-bark-wood",
+      "predator": "wood-borers-and-weevils",
+      "qualitative": true
+    },
+    {
+      "prey": "leaves-and-flowers",
+      "predator": "bees-wasps-ants",
+      "qualitative": true
+    },
+    {
+      "prey": "leaves-and-flowers",
+      "predator": "grasshoppers-and-crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-bark-wood",
+      "predator": "deer-mice",
+      "qualitative": true
+    },
+    {
+      "prey": "leaves-and-flowers",
+      "predator": "rabbit-and-fox-squirrel",
+      "qualitative": true
+    },
+    {
+      "prey": "roots-bark-wood",
+      "predator": "rabbit-and-fox-squirrel",
+      "qualitative": true
+    },
+    {
+      "prey": "acorns",
+      "predator": "rabbit-and-fox-squirrel",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "arachnids",
+      "qualitative": true
+    },
+    {
+      "prey": "deer-mice",
+      "predator": "shrew",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "indigo-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "indigo-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "moths-and-butterflies",
+      "predator": "crested-flycatcher",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "crested-flycatcher",
+      "qualitative": true
+    },
+    {
+      "prey": "true-bugs",
+      "predator": "crested-flycatcher",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-and-crickets",
+      "predator": "crested-flycatcher",
+      "qualitative": true
+    },
+    {
+      "prey": "arachnids",
+      "predator": "crested-flycatcher",
+      "qualitative": true
+    },
+    {
+      "prey": "moths-and-butterflies",
+      "predator": "downy-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "downy-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "downy-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "moths-and-butterflies",
+      "predator": "wood-thrush",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "wood-thrush",
+      "qualitative": true
+    },
+    {
+      "prey": "true-bugs",
+      "predator": "wood-thrush",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "wood-thrush",
+      "qualitative": true
+    },
+    {
+      "prey": "bees-wasps-ants",
+      "predator": "wood-thrush",
+      "qualitative": true
+    },
+    {
+      "prey": "moths-and-butterflies",
+      "predator": "vireo-and-yellowthroat",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "vireo-and-yellowthroat",
+      "qualitative": true
+    },
+    {
+      "prey": "true-bugs",
+      "predator": "vireo-and-yellowthroat",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "vireo-and-yellowthroat",
+      "qualitative": true
+    },
+    {
+      "prey": "arachnids",
+      "predator": "vireo-and-yellowthroat",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "true-bugs",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-borers-and-weevils",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "bees-wasps-ants",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "grasshoppers-and-crickets",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "arachnids",
+      "predator": "titmouse-and-nuthatch",
+      "qualitative": true
+    },
+    {
+      "prey": "moths-and-butterflies",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "beetles",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-borers-and-weevils",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "bees-wasps-ants",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "crested-flycatcher",
+      "predator": "red-headed-woodpecker",
+      "qualitative": true
+    },
+    {
+      "prey": "deer-mice",
+      "predator": "cat",
+      "qualitative": true
+    },
+    {
+      "prey": "indigo-bunting",
+      "predator": "cat",
+      "qualitative": true
+    },
+    {
+      "prey": "deer-mice",
+      "predator": "barred-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "rabbit-and-fox-squirrel",
+      "predator": "barred-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "shrew",
+      "predator": "barred-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "indigo-bunting",
+      "predator": "barred-owl",
+      "qualitative": true
+    },
+    {
+      "prey": "downy-woodpecker",
+      "predator": "barred-owl",
+      "qualitative": true
+    }
+  ]
+}
