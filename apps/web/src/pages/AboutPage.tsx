@@ -695,6 +695,16 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Thukela Mouth, KwaZulu-Natal Bight',
+    href: 'https://doi.org/10.1371/journal.pone.0210295',
+    note: 'Scharler & Ayers 2019, PLOS ONE 14(1):e0210295 (CC BY 4.0). Diets from S3 Table, which gives the starting values before the model was balanced. 32 model groups are shown as 25 nodes with 141 weighted links. Composite badge, because the diets were gathered from many studies.',
+  },
+  {
+    name: 'Knysna Estuary',
+    href: 'https://mangal.io/api/v2/network/924',
+    note: 'Day 1967, in Lauff (ed.), Estuaries, AAAS Publication 83, pp. 397–407 (not open; food web from the open Mangal network 924, checked against web 2 of the GlobalWeb database). All 15 source nodes are kept with 26 qualitative links.',
+  },
 ]
 
 function ArrowUpRightIcon() {
