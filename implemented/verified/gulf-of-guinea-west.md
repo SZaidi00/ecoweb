@@ -1,6 +1,6 @@
 # Gulf of Guinea West — Stage 2 verification
 
-**Verified:** 2026-12-23 · **Research file:** `verified/gulf-of-guinea-west-research.md` (conveyed from `researched/`) · **Region row:** `gulf-of-guinea-west` (P2)
+**Verified:** 2026-12-23 · **Research file:** `implemented/researched/gulf-of-guinea-west-research.md` (conveyed from `researched/`) · **Region row:** `gulf-of-guinea-west` (P2)
 
 ## Verdict table
 
