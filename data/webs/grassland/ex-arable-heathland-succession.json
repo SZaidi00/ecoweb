@@ -1,0 +1,603 @@
+{
+  "meta": {
+    "id": "ex-arable-heathland-succession",
+    "name": "Dutch Heathland Soil",
+    "location": "De Mossel, Veluwe, Netherlands",
+    "biome": "grassland",
+    "lat": 52.06,
+    "lng": 5.75,
+    "provenance": "composite",
+    "tagline": "Under the heather, 21 groups of soil life turn dead matter back into food for plants",
+    "citations": [
+      "Holtkamp, R., van der Wal, A., Kardol, P., van der Putten, W.H., de Ruiter, P.C. & Dekker, S.C. (2011). Modelling C and N mineralisation in soil food webs during secondary succession on ex-arable land. Soil Biology and Biochemistry 43(2): 251–260. https://doi.org/10.1016/j.soilbio.2010.10.004"
+    ],
+    "sourceUrl": "https://edepot.wur.nl/161234",
+    "licenseNote": "Source & rights: Holtkamp et al. (2011). The journal page may ask for payment. The authors’ university gives a free copy at https://edepot.wur.nl/161234.\nWhich soil: the paper compares three old farm fields, left alone for 2, 9 and 22 years, with a heathland that shows what they may become. One drawing (Fig. 1, page 254) gives the feeding links for all four. This page shows the heathland, because it is the only place where every group was found.\nNodes: the 21 source groups, one to one. Larger soil animals were not part of the study.\nLinks: 53 qualitative edges, none weighted. They were read by eye from the drawing, and then checked against the lines stored in the PDF file. The paper used feeding preferences to work out rates, but does not print them.\nBiomass: Table 1, page 253, heathland, in kilograms of carbon per hectare in the top 10 cm of soil.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally. The source counts dead matter and roots as level 0. Here they are level 1.\nPin: the heathland’s position to two decimals.\nBadge: composite. The groups and their weights were measured on the spot, but who eats whom follows general knowledge of each group.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "plant-roots",
+      "displayName": "Plant roots",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The living roots of heathers and other plants. Functional group pooling all of it, as the source does. Biomass metric: 8872 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 8872
+      },
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tough-dead-matter",
+      "displayName": "Tough dead matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The slow-rotting part of the soil, such as lignin from wood. It is the largest store in this soil. Functional group pooling all of it, called recalcitrant organic matter in the source. Biomass metric: 35785 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 35785
+      },
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "soft-dead-matter",
+      "displayName": "Soft dead matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The part that rots easily, such as cellulose. Functional group pooling all of it, called labile organic matter in the source. Biomass metric: 23193 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 23193
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "soluble-sugars",
+      "displayName": "Sugars dissolved in soil water",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Food that bacteria can use at once. Functional group pooling all of it, called water soluble sugars in the source. Biomass metric: 1908 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 1908
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Threads that break down dead matter and feed 6 other groups. Functional group pooling all of them, as the source does. Eats: Tough dead matter, Soft dead matter. Biomass metric: 56 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 56.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny recyclers of dead matter that feed 5 other groups. Functional group pooling all of them, as the source does. Eats: Soft dead matter, Sugars dissolved in soil water. Biomass metric: 46.2 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 46.2
+      },
+      "layout": {
+        "x": 54,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "potworms",
+      "displayName": "Potworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Small white relatives of earthworms. Functional group pooling all of them, called enchytraeids in the source. Eats: Tough dead matter, Soft dead matter, Sugars dissolved in soil water, Fungi, Bacteria. Biomass metric: 3.25 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 3.25
+      },
+      "layout": {
+        "x": 32,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "plant-parasitic-nematodes",
+      "displayName": "Root-eating nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Roundworms that feed on plant roots, the only eaters of roots in this web. Functional group pooling all of them, called plant-parasitic nematodes in the source. Eats: Plant roots. Biomass metric: 0.11 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.11
+      },
+      "layout": {
+        "x": 80,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "fungus-eating-nematodes",
+      "displayName": "Fungus-eating nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Roundworms that feed on fungal threads. Functional group pooling all of them, called fungivorous nematodes in the source. Eats: Fungi. Biomass metric: 0.07 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.07
+      },
+      "layout": {
+        "x": 79,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "bacteria-eating-nematodes",
+      "displayName": "Bacteria-eating nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Roundworms that graze on bacteria. Functional group pooling all of them, called bacterivorous nematodes in the source. Eats: Bacteria. Biomass metric: 0.28 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.28
+      },
+      "layout": {
+        "x": 94,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "fungus-eating-springtails",
+      "displayName": "Fungus-eating springtails",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny jumping animals that graze on fungi. Functional group pooling all of them, called fungivorous Collembola in the source. Eats: Fungi. Biomass metric: 0.76 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.76
+      },
+      "layout": {
+        "x": 21,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "young-moss-mites",
+      "displayName": "Young moss mites",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Life-stage group of the young of slow mites that eat fungi, pooled in one source group (fungivorous cryptostigmatic juvenile mites). Eats: Fungi. Biomass metric: 0.15 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 35,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "adult-moss-mites",
+      "displayName": "Adult moss mites",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Life-stage group of the adults of the same mites, pooled in one source group (fungivorous cryptostigmatic adult mites). The drawing shows nothing eating them, while the young are eaten. Eats: Fungi. Biomass metric: 0.92 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.92
+      },
+      "layout": {
+        "x": 6,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "other-fungus-eating-mites",
+      "displayName": "Other fungus-eating mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mites that eat fungi but are not moss mites. Functional group pooling all of them, called fungivorous non-cryptostigmatic mites in the source. Eats: Fungi. Biomass metric: 0.01 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 50,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "flagellates",
+      "displayName": "Soil flagellates",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled swimmers in the water between soil grains. They eat bacteria. Functional group pooling all of them, as the source does. Eats: Bacteria. Biomass metric: 0.11 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.11
+      },
+      "layout": {
+        "x": 65,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "amoebae",
+      "displayName": "Soil amoebae",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-celled hunters of bacteria and flagellates. Functional group pooling all of them, as the source does. Eats: Bacteria, Soil flagellates. Biomass metric: 0.22 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.22
+      },
+      "layout": {
+        "x": 32,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "omnivorous-nematodes",
+      "displayName": "Omnivorous nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Roundworms with a mixed diet of 6 kinds of food. Functional group pooling all of them, as the source does. Eats: Bacteria, Root-eating nematodes, Fungus-eating nematodes, Bacteria-eating nematodes, Soil flagellates, Soil amoebae. Biomass metric: 0.5 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.5
+      },
+      "layout": {
+        "x": 67,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "predatory-nematodes",
+      "displayName": "Predatory nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 3.83,
+      "functionalRole": "top-consumer",
+      "description": "Roundworms that hunt other roundworms. The drawing also has them eating potworms. Functional group pooling all of them, called predaceous nematodes in the source. Eats: Potworms, Root-eating nematodes, Fungus-eating nematodes, Bacteria-eating nematodes, Omnivorous nematodes. Biomass metric: 0.02 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 3.83 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 41,
+        "y": 82.2
+      }
+    },
+    {
+      "id": "nematode-eating-mites",
+      "displayName": "Nematode-eating mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Mites that live on roundworms. Functional group pooling all of them, called nematophagous mites in the source. Eats: Root-eating nematodes, Fungus-eating nematodes, Bacteria-eating nematodes, Omnivorous nematodes, Predatory nematodes. Biomass metric: 0.02 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 4.12 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 76,
+        "y": 89.8
+      }
+    },
+    {
+      "id": "predatory-springtails",
+      "displayName": "Predatory springtails",
+      "kind": "functional-group",
+      "trophicLevel": 4.07,
+      "functionalRole": "top-consumer",
+      "description": "Springtails that hunt. They are the smallest group in this soil by weight. Functional group pooling all of them, called predaceous Collembola in the source. Eats: Root-eating nematodes, Fungus-eating nematodes, Bacteria-eating nematodes, Fungus-eating springtails, Young moss mites, Other fungus-eating mites, Omnivorous nematodes, Predatory nematodes. Biomass metric: 0.001 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 4.07 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 24,
+        "y": 88.5
+      }
+    },
+    {
+      "id": "predatory-mites",
+      "displayName": "Predatory mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.28,
+      "functionalRole": "top-consumer",
+      "description": "The top hunters of this soil, eaten by nothing in this web. Functional group pooling all of them, called predaceous mites in the source. Eats: Root-eating nematodes, Fungus-eating nematodes, Bacteria-eating nematodes, Fungus-eating springtails, Young moss mites, Other fungus-eating mites, Omnivorous nematodes, Predatory nematodes, Nematode-eating mites, Predatory springtails. Biomass metric: 0.24 kg of carbon per hectare (Table 1 of the source, heathland). Trophic level 4.28 is calculated from the links, counting each food equally.",
+      "metrics": {
+        "biomass": 0.24
+      },
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "tough-dead-matter",
+      "predator": "fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "soft-dead-matter",
+      "predator": "fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "soft-dead-matter",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "soluble-sugars",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "tough-dead-matter",
+      "predator": "potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "soft-dead-matter",
+      "predator": "potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "soluble-sugars",
+      "predator": "potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-roots",
+      "predator": "plant-parasitic-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "fungus-eating-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bacteria-eating-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "fungus-eating-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "young-moss-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "adult-moss-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "other-fungus-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "flagellates",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "amoebae",
+      "qualitative": true
+    },
+    {
+      "prey": "flagellates",
+      "predator": "amoebae",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-parasitic-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria-eating-nematodes",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "flagellates",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "amoebae",
+      "predator": "omnivorous-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "potworms",
+      "predator": "predatory-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-parasitic-nematodes",
+      "predator": "predatory-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-nematodes",
+      "predator": "predatory-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria-eating-nematodes",
+      "predator": "predatory-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predatory-nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-parasitic-nematodes",
+      "predator": "nematode-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-nematodes",
+      "predator": "nematode-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria-eating-nematodes",
+      "predator": "nematode-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "nematode-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-nematodes",
+      "predator": "nematode-eating-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-parasitic-nematodes",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-nematodes",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria-eating-nematodes",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-springtails",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "young-moss-mites",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fungus-eating-mites",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-nematodes",
+      "predator": "predatory-springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-parasitic-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria-eating-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "fungus-eating-springtails",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "young-moss-mites",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fungus-eating-mites",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "omnivorous-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-nematodes",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "nematode-eating-mites",
+      "predator": "predatory-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "predatory-springtails",
+      "predator": "predatory-mites",
+      "qualitative": true
+    }
+  ]
+}
