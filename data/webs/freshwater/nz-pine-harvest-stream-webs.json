@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "id": "nz-pine-harvest-stream-webs",
+    "name": "Venlaw Stream After Logging",
+    "location": "Otago region, New Zealand (regional pin)",
+    "biome": "freshwater",
+    "lat": -45.13,
+    "lng": 169.5249,
+    "provenance": "empirical",
+    "tagline": "A stream one year after its pine forest was felled, living on dead leaves and debris, with brown trout on top",
+    "citations": [
+      "Thompson, R.M. & Townsend, C.R. (2004). Land‐use influences on New Zealand stream communities: Effects on species composition, functional organisation, and food‐web structure. New Zealand Journal of Marine and Freshwater Research 38(4): 595–608. https://doi.org/10.1080/00288330.2004.9517265",
+      "Mangal ecological interactions database, network 1569 (thompson_townsend_2004). https://mangal.io/api/v2/network/1569 (digital copy of the food web)",
+      "GlobalWeb food web database, web 236 (Venlaw stream, one year post harvest). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1080/00288330.2004.9517265",
+    "licenseNote": "Source & rights: the links come from the open Mangal database (dataset 157, network 1569, https://mangal.io/api/v2/network/1569). The paper itself was not read.\nHow far it was checked: a second open copy, web 236 in the GlobalWeb database, was compared. It has two more links, both for the stonefly Zelandoperla (to a diatom and to blue-green algae). They change nothing here, because other members of the same groups already have those links.\nWhich web: Venlaw stream one year after the pine trees around it were felled. The same study covers other streams and a second year, which were not mixed in. One web alone cannot show what felling changed.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 68 source nodes become 23, to fit the page limit. Trout, crayfish and a few others are kept apart; the rest are grouped by order and by whether they hunt.\nLinks: 64 qualitative edges. 1 self-feeding link (crayfish) is left out; the rest of the 169 are repeats created by the merges.\nNumbers in the source: each link carries a number from 1 to 5, a rough class for how many were found in the gut. It is not a share of the diet, so no weights are given.\nLand invertebrates and fungi: the source records no food for them, so they are placed at trophic level 2, because they are living consumers.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: regional only. The two databases give no coordinates, so the pin is the single point that the Web of Life database uses for all of these authors’ Otago streams. The real stream may be far from it.\nProvenance: empirical, because the links come from gut contents in one field study.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Stream detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter, found in 33 of the 39 animals with recorded food. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-material",
+      "displayName": "Leaves & plant debris",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Pieces of plants in the stream, almost as widely eaten as detritus. Functional group pooling all plant material, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Aquatic fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi growing on dead leaves and wood. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 6,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The brown film of algae on the stones. Functional group pooling 20 source nodes, to fit the page limit. One of them is labelled only \"frustv\", probably short for the diatom Frustulia. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "blue-green-algae",
+      "displayName": "Blue-green algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Films of cyanobacteria on the stones. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "green-and-red-algae",
+      "displayName": "Green & red algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Green algal cells and the red alga Audouinella. Functional group pooling two source nodes, to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-invertebrates",
+      "displayName": "Land invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects and other small animals that fall into the stream. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 79,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "brown-trout",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.27,
+      "functionalRole": "top-consumer",
+      "description": "The only fish recorded here, brought from Europe in the 1800s. Its stomachs held 19 kinds of prey. Eats: Land invertebrates, Deleatidium mayflies, Chironomid larvae, Crane flies, Plant-feeding stoneflies, Stenoperla prasina, Hydora riffle beetles, Grazing caddisflies, Hudsonema amabile, New Zealand mud snail, Freshwater amphipods. Trophic level 3.27 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "koura",
+      "displayName": "Southern kōura",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A native freshwater crayfish (Paranephrops zealandicus), recorded here on dead matter and plants. The source also records it eating its own kind, which is not drawn. Eats: Stream detritus, Leaves & plant debris. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Paranephrops zealandicus"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "deleatidium-mayflies",
+      "displayName": "Deleatidium mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Grazing mayflies, among the most common food of the trout. Functional group pooling two source nodes of one genus (Deleatidium lillii and Deleatidium spp.), to fit the page limit. The source records food only for the first and a predator only for the second. Eats: Leaves & plant debris, Aquatic fungi, Diatoms, Blue-green algae. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "sandfly-larvae",
+      "displayName": "Austrosimulium sandfly larvae",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of the New Zealand sandfly (Austrosimulium australense), which strain food from the current. Eats: Stream detritus, Leaves & plant debris, Diatoms, Land invertebrates. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges. Functional group pooling 10 source nodes, to fit the page limit. Eukiefferiella is listed twice in the database under two spellings. Eats: Stream detritus, Leaves & plant debris, Diatoms, Blue-green algae, Green & red algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "freshwater-worms",
+      "displayName": "Freshwater worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms of the stream bed, hunted by caddisflies. Functional group for one unnamed kind of Oligochaeta. Eats: Stream detritus, Leaves & plant debris, Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "crane-flies",
+      "displayName": "Crane flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Crane fly larvae living among stones and dead leaves. Functional group pooling three source nodes (Aphrophila, Paralimnophila and Rhabdomastix), to fit the page limit. Only Aphrophila is recorded grazing algae and eaten by trout. Eats: Stream detritus, Leaves & plant debris, Aquatic fungi, Diatoms, Blue-green algae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "plant-feeding-stoneflies",
+      "displayName": "Plant-feeding stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Stonefly larvae that eat dead leaves and algae. Functional group pooling 5 source nodes, to fit the page limit. Eats: Stream detritus, Leaves & plant debris, Aquatic fungi, Diatoms, Blue-green algae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "stenoperla-prasina",
+      "displayName": "Stenoperla prasina",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large green stonefly whose larvae hunt midges. The database prints the name as prasinia. Eats: Chironomid larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 83.8
+      }
+    },
+    {
+      "id": "hydora-beetles",
+      "displayName": "Hydora riffle beetles",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Small beetles that live on stones in fast water. Life-stage group of larvae and adults of one species, Hydora nitida, pooled here although the source keeps them apart. Only the larvae are recorded eating algae. Eats: Stream detritus, Leaves & plant debris, Aquatic fungi, Diatoms, Green & red algae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 53.5
+      }
+    },
+    {
+      "id": "grazing-caddisflies",
+      "displayName": "Grazing caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisfly larvae that live on dead matter. Functional group pooling 5 source nodes (Hydrobiosella, Oxyethira, Pycnocentrodes, Helicopsyche and Olinga), to fit the page limit. Eats: Stream detritus, Leaves & plant debris, Aquatic fungi. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 58.4
+      }
+    },
+    {
+      "id": "hudsonema-amabile",
+      "displayName": "Hudsonema amabile",
+      "kind": "species",
+      "trophicLevel": 2.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "A cased caddisfly that eats plants, algae and small larvae. The database prints the name as amabilis. Eats: Leaves & plant debris, Diatoms, Austrosimulium sandfly larvae, Chironomid larvae. Trophic level 2.56 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 67.1
+      }
+    },
+    {
+      "id": "hunting-caddisflies",
+      "displayName": "Hunting caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "top-consumer",
+      "description": "Caddisfly larvae that hunt worms and small larvae. Functional group pooling two source nodes (Costachorema and Psilochorema), to fit the page limit. Only worms are recorded for Psilochorema. Eats: Austrosimulium sandfly larvae, Chironomid larvae, Freshwater worms. Trophic level 3.08 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 86.8
+      }
+    },
+    {
+      "id": "mudsnail",
+      "displayName": "New Zealand mud snail",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny native snail (Potamopyrgus antipodarum) that has become an invader on other continents. Eats: Stream detritus, Leaves & plant debris, Aquatic fungi, Diatoms. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Potamopyrgus antipodarum"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "gyraulus-snails",
+      "displayName": "Gyraulus snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small flat-coiled snails. Functional group pooling two source nodes of one genus (Gyraulus corinna and an unnamed kind), to fit the page limit. Eats: Stream detritus, Leaves & plant debris, Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 45.9
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Freshwater amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like animals that eat dead leaves. Functional group pooling three source nodes (Paraleptamphopus, Paracalliope and one labelled only \"phrea\"), to fit the page limit. The last is probably the amphipod Phreatogammarus, and has the same food as the others. Eats: Stream detritus, Leaves & plant debris. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 45.9
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "land-invertebrates",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-feeding-stoneflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "stenoperla-prasina",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "hydora-beetles",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "hudsonema-amabile",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "sandfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "sandfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "sandfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "sandfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "crane-flies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-green-algae",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "stenoperla-prasina",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hydora-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "hydora-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "hydora-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "hydora-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "green-and-red-algae",
+      "predator": "hydora-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "hudsonema-amabile",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "hudsonema-amabile",
+      "qualitative": true
+    },
+    {
+      "prey": "sandfly-larvae",
+      "predator": "hudsonema-amabile",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hudsonema-amabile",
+      "qualitative": true
+    },
+    {
+      "prey": "sandfly-larvae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "gyraulus-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "gyraulus-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "gyraulus-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "amphipods",
+      "qualitative": true
+    }
+  ]
+}
