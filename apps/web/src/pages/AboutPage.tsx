@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Cape Peninsula Sandy Beaches',
+    href: 'https://hdl.handle.net/10520/AJA00382353_1153',
+    note: 'Brown 1964, South African Journal of Science 60(2):35–41 (paywalled; food web from the open Mangal network 1521, checked against web 74 of the GlobalWeb database). All 21 source boxes are kept with 35 qualitative links.',
+  },
 ]
 
 function ArrowUpRightIcon() {
