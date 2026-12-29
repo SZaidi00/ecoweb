@@ -658,7 +658,7 @@ const webSources = [
   {
     name: 'White River Sphagnum Fen Soil',
     href: 'https://doi.org/10.1016/j.soilbio.2024.109413',
-    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Empirical model synthesis: site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
+    note: 'Barreto, Buchkowski & Lindo 2024, Soil Biology and Biochemistry 193:109413; open publisher supplement Tables S1–S4 (https://ars.els-cdn.com/content/image/1-s2.0-S0038071724001020-mmc1.docx). Sphagnum fen Control scenario at 1:1 source resolution (18 functional groups: 16 trophic groups + 2 detritus pools) with 36 weighted diet-share edges from Table S4 Sphagnum Control modeled carbon fluxes (EMF vector text extracted by exact cell alignment); weights are flux-derived intake shares, not Table S2 feeding preferences. Composite badge, because the study combines site-measured biomasses, literature-assigned links and modeled fluxes (not pairwise plot observations); Table S2 row discrepancies and pin conflict disclosed.',
   },
   {
     name: 'Northern South China Sea Continental Shelf (1970s)',
@@ -699,6 +699,231 @@ const webSources = [
     name: 'Minneriya Reservoir',
     href: 'https://doi.org/10.33997/j.afs.2007.20.3.003',
     note: 'Weliange & Amarasinghe 2007, Asian Fisheries Science 20(3):257–270 (open). Diets from Table 3, by volume of gut contents. 28 fish species are shown as 13 groups, with 12 kinds of food and 89 weighted links. The study looked only at what fish eat.',
+  },
+  {
+    name: 'Thukela Mouth, KwaZulu-Natal Bight',
+    href: 'https://doi.org/10.1371/journal.pone.0210295',
+    note: 'Scharler & Ayers 2019, PLOS ONE 14(1):e0210295 (CC BY 4.0). Diets from S3 Table, which gives the starting values before the model was balanced. 32 model groups are shown as 25 nodes with 141 weighted links. Composite badge, because the diets were gathered from many studies.',
+  },
+  {
+    name: 'Knysna Estuary',
+    href: 'https://mangal.io/api/v2/network/924',
+    note: 'Day 1967, in Lauff (ed.), Estuaries, AAAS Publication 83, pp. 397–407 (not open; food web from the open Mangal network 924, checked against web 2 of the GlobalWeb database). All 15 source nodes are kept with 26 qualitative links.',
+  },
+  {
+    name: 'Lake Ontario Offshore (2001–2005)',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2010.10.024',
+    note: 'Stewart & Sprules 2011, Ecological Modelling 222(3):692–708 (paywalled; food web from web 279 of the open GlobalWeb database, checked against Mangal network 1595). All 22 source groups are kept with 74 qualitative links. Composite badge, because the model was put together from many surveys and diet studies.',
+  },
+  {
+    name: 'Duffin Creek Riffle',
+    href: 'https://doi.org/10.2307/2963482',
+    note: 'Tavares-Cromar & Williams 1996, Ecological Monographs 66(1):91–113 (food web from web 280 of the open GlobalWeb database, checked against Mangal network 1581). The summary of seven visits is shown as 25 nodes with 100 qualitative links.',
+  },
+  {
+    name: 'Chassahowitzka Spring River',
+    href: 'https://doi.org/10.1371/journal.pone.0219236',
+    note: 'Lauretta, Pine, Walters & Frazer 2019, PLOS ONE 14(12):e0219236 (CC0). Diets from Table 4. 29 model groups are shown as 25 nodes with 132 weighted links. Food taken in the Gulf is left out, about half the diet of the saltwater fishes. Composite badge, because the diets combine this river with other sources.',
+  },
+  {
+    name: 'Duke Forest Rotting Pine Log',
+    href: 'https://doi.org/10.2307/1943233',
+    note: 'Savely 1939, Ecological Monographs 9(3):321–385 (paywalled; food web from web 183 of the open GlobalWeb database, checked against Mangal network 1497). Pine logs dead for over three years are shown as 24 nodes with 27 qualitative links.',
+  },
+  {
+    name: 'Martins Stream, Maine',
+    href: 'https://doi.org/10.1890/0012-9658(2003)084[0145:iosfwo]2.0.co;2',
+    note: 'Thompson & Townsend 2003, Ecology 84(1):145–161 (paywalled; food web from web 215 of the open GlobalWeb database, checked against Web of Life network FW_011). Martins stream in Maine is shown as 25 nodes with 100 qualitative links. Some diets rest on one or two animals.',
+  },
+  {
+    name: 'Ithaca Cow Pat, Day One',
+    href: 'https://doi.org/10.2307/2424302',
+    note: 'Valiela 1974, The American Midland Naturalist 92(2):370–385 (paywalled; food web from web 200 of the open GlobalWeb database, checked against Mangal network 1507). Dung after one day is shown as 23 nodes with 49 qualitative links. Nine links marked as uncertain are left out.',
+  },
+  {
+    name: 'Laguna Grande de Gredos',
+    href: 'https://doi.org/10.1371/journal.pone.0143016',
+    note: 'Sánchez-Hernández, Cobo & Amundsen 2015, PLOS ONE 10(11):e0143016 (CC BY 4.0). One of three lakes is shown. 96 source nodes are grouped into 25 with 108 qualitative links. Composite badge, because the authors took the diets from published studies.',
+  },
+  {
+    name: 'Eritrean Red Sea Reefs',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2007.10.044',
+    note: 'Tsehaye & Nagelkerke 2008, Ecological Modelling 212(3–4):319–333 (paywalled; values from Chapter 5 of the open Wageningen thesis). Diets from Table 2. All 19 model groups are kept with 138 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Lesser Antilles Open Ocean',
+    href: 'https://www.fao.org/4/aj264e/aj264e.pdf',
+    note: 'Mohammed et al. 2008, FAO Technical Document 2 of project GCP/RLA/140/JPN (open). Diets from Table 3. 31 model groups are shown as 25 nodes with 171 weighted links. Food taken outside the area is left out, which is most of the diet for some whales. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Zuari Estuary',
+    href: 'https://eprints.cmfri.org.in/15543/',
+    note: 'Sreekanth et al. 2020, Indian Journal of Geo-Marine Sciences 49(5):774–789 (open at the CMFRI repository). Diets from Table 2. All 22 model groups are kept with 148 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Arabian Sea off Karnataka',
+    href: 'https://eprints.cmfri.org.in/6253/',
+    note: 'Mohamed & Zacharia 2009, Indian Journal of Marine Sciences 38(1):69–76. 24 nodes and 165 weighted links. In the printed diet table some rows have slipped sideways. 28 numbers were moved back one or two columns, and none was changed. Composite badge, because the source is a model and does not say where its diets come from.',
+  },
+  {
+    name: 'Ébrié Lagoon',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2006.03.016',
+    note: 'Villanueva et al. 2006, Ecological Modelling 197(3–4):461–477 (open author manuscript at Ifremer). Diets from Table 3. 42 model groups are shown as 25 nodes with 194 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Lake Nokoué',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2006.03.016',
+    note: 'Villanueva et al. 2006, Ecological Modelling 197(3–4):461–477 (open author manuscript at Ifremer). Diets from Table 4. 31 model groups are shown as 25 nodes with 181 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Venlaw Stream After Logging',
+    href: 'https://doi.org/10.1080/00288330.2004.9517265',
+    note: 'Thompson & Townsend 2004, New Zealand Journal of Marine and Freshwater Research 38(4):595–608 (food web from the open Mangal network 1569, checked against web 236 of GlobalWeb). 68 source nodes are grouped into 23 with 64 qualitative links. The map pin marks the region, not the stream itself.',
+  },
+  {
+    name: 'Inhaca Island Tide Pool',
+    href: 'https://doi.org/10.1038/s41558-020-0698-z',
+    note: 'Gauzens et al. 2020, Nature Climate Change 10(3):264–269 (links from the CC BY 4.0 GATEWAy v1.0 database, pool F1P2). One of eight pools is shown. 48 source nodes become 25 without loss, with 43 qualitative links. Composite badge, because the diets were taken from published studies.',
+  },
+  {
+    name: 'Trelease Woods Summer Birds',
+    href: 'https://doi.org/10.2307/1948602',
+    note: 'Twomey 1945, Ecological Monographs 15(2):173–205 (paywalled; food web from web 59 of the open GlobalWeb database, checked against Mangal network 1506). 30 source boxes are shown as 25 nodes with 54 qualitative links. It covers one summer and is centred on the birds.',
+  },
+  {
+    name: 'Cape Peninsula Sandy Beaches',
+    href: 'https://hdl.handle.net/10520/AJA00382353_1153',
+    note: 'Brown 1964, South African Journal of Science 60(2):35–41 (paywalled; food web from the open Mangal network 1521, checked against web 74 of the GlobalWeb database). All 21 source boxes are kept with 35 qualitative links.',
+  },
+  {
+    name: 'Del Mar Kelp Bed',
+    href: 'https://spo.nmfs.noaa.gov/content/ecology-and-natural-history-stand-giant-kelp-macrocystis-pyrifera-del-mar-california',
+    note: 'Rosenthal, Clarke & Dayton 1974, Fishery Bulletin 72(3):670–684 (open at NOAA; food web of Figure 9 from the open Mangal network 94, checked against web 43 of the open GlobalWeb database). All 21 source nodes are kept with 41 qualitative links.',
+  },
+  {
+    name: 'Elkhorn Slough',
+    href: 'https://doi.org/10.2307/2420105',
+    note: 'MacGinitie 1935, American Midland Naturalist 16(5):629–765. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 29 groups are pooled into 25 nodes with 46 links without weights.',
+  },
+  {
+    name: 'Sealab II Sand Bottom',
+    href: 'https://doi.org/10.1126/science.157.3795.1381',
+    note: 'Clarke, Flechsig & Grigg 1967, Science 157(3795):1381–1389. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 24 nodes and 42 links without weights. Composite badge, because the database does not say how each link was found.',
+  },
+  {
+    name: 'Monterey Bay Barnacle & Seaweed Belt',
+    href: 'https://repository.naturalis.nl/pub/504945/BEAU1965012148001.pdf',
+    note: 'Glynn 1965, Beaufortia 12(148):1–198 (CC BY 4.0). A digital copy in GlobalWeb was used and checked against the paper’s own diagram, which added 8 links. 37 groups are pooled into 25 nodes with 60 links without weights. Composite badge, because some links were reported by others or inferred.',
+  },
+  {
+    name: 'Carpinteria Salt Marsh',
+    href: 'https://doi.org/10.1890/10-1383.1',
+    note: 'Hechinger et al. 2011, Ecology 92(3):791. The links come from the open copy in Dunne et al. 2013, PLoS Biology 11(6):e1001579. 165 kinds are pooled into 25 nodes with 152 links without weights. Similar to the Bahía Falsa web from the same study. Composite badge, because many links come from literature or expert judgement.',
+  },
+  {
+    name: 'Burgess Shale',
+    href: 'https://doi.org/10.1371/journal.pbio.0060102',
+    note: 'Dunne et al. 2008, PLoS Biology 6(4):e102 (CC BY). Links from Table S7. 142 fossil taxa are grouped into 25 nodes with 72 qualitative links. Composite badge, because the links were put together from many fossil studies and from living relatives.',
+  },
+  {
+    name: 'Chengjiang Fossil Seabed',
+    href: 'https://doi.org/10.1371/journal.pbio.0060102',
+    note: 'Dunne et al. 2008, PLoS Biology 6(4):e102 (CC BY). The species and link tables of the supplement were used. 85 kinds are pooled into 25 nodes with 65 links without weights. Similar to the Burgess Shale web from the same paper, but about 15 million years older. Composite badge, because the authors worked out the links from many fossil studies.',
+  },
+  {
+    name: 'Schiermonnikoog Dune Soil',
+    href: 'https://doi.org/10.1038/nature06154',
+    note: 'Neutel et al. 2007, Nature 449(7162):599–602 (paywalled; links from Added Table 2 of the authors’ free data file). One sample from the oldest dune is shown. All 17 source groups are kept with 36 qualitative links. Composite badge, because the feeding links come from earlier studies.',
+  },
+  {
+    name: 'Dutch Heathland Soil',
+    href: 'https://edepot.wur.nl/161234',
+    note: 'Holtkamp et al. 2011, Soil Biology and Biochemistry 43(2):251–260. The feeding links come from the paper’s drawing of the soil food web. 21 nodes and 53 links without weights. Composite badge, because who eats whom follows general knowledge of each group.',
+  },
+  {
+    name: 'Hulshorsterzand Pine Forest Soil',
+    href: 'https://doi.org/10.1038/nature06154',
+    note: 'Neutel et al. 2007, Nature 449(7162):599–602. The feeding table in the authors’ free data file was used for one sample from the oldest stage. 16 nodes and 34 links without weights. Similar to the Schiermonnikoog web from the same paper. Composite badge, because the feeding relations come from earlier work.',
+  },
+  {
+    name: 'Nepenthes ampullaria Pitcher Web',
+    href: 'https://doi.org/10.1111/j.1365-2311.1985.tb00720.x',
+    note: 'Beaver 1985, Ecological Entomology 10(3):241–248. The paper was not opened. 19 nodes and 55 links without weights come from the Mangal database. Similar to the Nepenthes albomarginata web from the same paper, but for another plant species. Composite badge, because every link comes from literature.',
+  },
+  {
+    name: 'Bahía Falsa, San Quintín',
+    href: 'https://doi.org/10.1890/10-1383.1',
+    note: 'Hechinger et al. 2011, Ecology 92(3):791, in the version of Dunne et al. 2013, PLoS Biology 11(6):e1001579 (workbook CC0 on Zenodo, record 4987955). 119 free-living kinds and 52 parasites are grouped into 25 nodes with 140 qualitative links. Composite badge, because sampling was filled in with published records.',
+  },
+  {
+    name: 'Dempsters Stream',
+    href: 'https://doi.org/10.1046/j.1461-0248.1998.00039.x',
+    note: 'Townsend et al. 1998, Ecology Letters 1(3):200–209 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, checked against web 226 of GlobalWeb). One of ten streams is shown. 111 source nodes are grouped into 25 with 131 qualitative links.',
+  },
+  {
+    name: 'Yamal Tundra',
+    href: 'https://doi.org/10.1038/nclimate2168',
+    note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, food web Yamal). All 22 source nodes are kept with 64 qualitative links. The same paper gave the Nenets Tundra web, and this one is a subset of it. Composite badge, because the study combined field records and diet literature.',
+  },
+  {
+    name: 'Hengill Warm Stream',
+    href: 'https://doi.org/10.1016/B978-0-12-398315-2.00002-8',
+    note: 'O’Gorman et al. 2012, Advances in Ecological Research 47:81–176 (links from the CC BY 4.0 GATEWAy v1.0 database, stream IS8 in April 2009). 37 source nodes are shown as 17, because 21 diatoms with the same grazers are pooled, with 56 qualitative links. Composite badge, because many links were added from other studies.',
+  },
+  {
+    name: 'Chihuahuan Rabbit Carrion',
+    href: 'https://doi.org/10.2307/3671178',
+    note: 'McKinnerney 1978, The Southwestern Naturalist 23(4):563–576 (paywalled; food web from the open Mangal network 1548, checked against web 193 of the GlobalWeb database). One carcass web is shown, White Sands on day 8, with all 21 nodes and 40 qualitative links. The paper’s abstract calls the feeding roles probable, so not every link was necessarily seen.',
+  },
+  {
+    name: 'Lake Constance (open water)',
+    href: 'https://doi.org/10.18728/igb-fred-1135.0',
+    note: 'Gaedke 2026, FRED dataset 1135 (CC BY 4.0), the food web used in Boit, Martinez, Williams & Gaedke 2012, Ecology Letters 15(6):594–602. All 24 source groups and 107 qualitative links are kept as the dataset’s table records them. Group definitions come from Table 1 of Boit & Gaedke 2014, PLoS ONE 9(2):e90404 (CC BY). Bacteria are placed at level 2 because the source does not include the dead matter they live on.',
+  },
+  {
+    name: 'Øvre Heimdalsvatn',
+    href: 'https://doi.org/10.1111/j.1600-0587.1978.tb00965.x',
+    note: 'Larsson, Brittain, Lien, Lillehammer & Tangen 1978, Holarctic Ecology 1(2–3):304–320 (paywalled; food web from the open GlobalWeb database, web 126, checked against Mangal network 1522). 22 of the 27 source groups are shown with 39 qualitative links. Five groups with no recorded food are left out, and nine links with them. The source shows Procladius midge larvae eating only algae, which is odd for a predator; it is kept and disclosed.',
+  },
+  {
+    name: 'Yellowstone Thermal Spring',
+    href: 'https://doi.org/10.2307/1935046',
+    note: 'Collins, Mitchell & Wiegert 1976, Ecology 57(6):1221–1232 (paywalled; food web from the open Mangal network 1459, checked against web 203 of the GlobalWeb database). All 15 nodes and 43 qualitative links are kept. Links from brine fly eggs, pupae and adults to the mat are doubtful and are marked as such.',
+  },
+  {
+    name: 'Deep Creek (Curlew Valley)',
+    href: 'https://doi.org/10.2307/3225248',
+    note: 'Koslucher & Minshall 1973, Transactions of the American Microscopical Society 92(3):441–452 (paywalled; food web from the open Mangal network 1517, checked against web 207 of the GlobalWeb database). The 32 source nodes become 18 by pooling the diatoms, which turns 140 links into 53 qualitative ones. The map pin comes from Plate 1 of Baker 1974, Utah Department of Natural Resources Technical Publication 45.',
+  },
+  {
+    name: 'Nenets Tundra',
+    href: 'https://doi.org/10.1038/nclimate2168',
+    note: 'Legagneux et al. 2014, Nature Climate Change 4:379–383 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, food web Nenetsky). The 24 source nodes are kept 1:1 with 71 qualitative links. Composite badge, as for the Herschel Island web from the same paper, because the study combined field records and diet literature. Three outdated or misprinted names are corrected, and arthropods have no recorded food in the source.',
+  },
+  {
+    name: 'Gatun Lake (before peacock bass)',
+    href: 'https://doi.org/10.1126/science.182.4111.449',
+    note: 'Zaret & Paine 1973, Science 182(4111):449–455 (paywalled; food web from the open Mangal network 1511, checked against web 117 of the GlobalWeb database). The 17 Mangal nodes are kept 1:1 with 32 qualitative links, describing the lake before the introduced Cichla ocellaris arrived. Mangal splits three pooled boxes of the original figure into named members. One conflict is disclosed: the figure key calls Poecilia mexicana plant-eating, while both databases link it to insects.',
+  },
+  {
+    name: 'Lake Võrtsjärv',
+    href: 'https://doi.org/10.1080/20442041.2022.2031813',
+    note: 'Bhele et al. 2022, Inland Waters 12(3):368–382 (paywalled; diet matrix from the open CC BY 4.0 supplement, figshare 10.6084/m9.figshare.19089959, Table S1). Ecopath model of a large shallow Estonian lake, 1983–2018. The 23 source groups are kept 1:1, including separate larva, juvenile and adult stages of pike and pikeperch, with 106 weighted diet links after leaving out 5 self-feeding cells. Trophic levels are calculated from the diets.',
+  },
+  {
+    name: 'Lake Hayq',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2010.09.038',
+    note: 'Fetahi et al. 2011, Ecological Modelling 222(3):804–813 (paywalled; diet matrix from the open Mangal network 1464, partly checked against Table 5 of the first author’s open 2010 PhD thesis). Ecopath model of an Ethiopian highland lake, October 2007 to May 2009. The 15 source groups are kept 1:1 with 41 weighted diet links, leaving out one self-feeding cell. Trophic levels are calculated from the diets.',
+  },
+  {
+    name: 'Lake Chad (1970–1972)',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Palomares, Horton & Moreau 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:153–158 (open WorldFish scan; no DOI). Ecopath II model of the whole lake in its normal phase before the 1973 drought. The 15 source groups are kept 1:1. Table 2, taken by the authors from Lauzanne 1983, gives 68 weighted diet links after leaving out 6 self-feeding cells. Fish biomasses are Ecopath estimates; trophic levels are calculated from the table.',
+  },
+  {
+    name: 'Lake Victoria (Kenyan waters)',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Moreau, Ligtvoet & Palomares 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:144–152 (open WorldFish scan; no DOI). Ecopath II model of the 4,200 km² Kenyan sector, not the whole lake. The 16 source groups are kept 1:1. Table 2 gives 96 weighted diet links for 1985–86, after the Nile perch boom, leaving out 7 self-feeding cells. Diets come from earlier stomach-content studies; trophic levels are calculated from the table.',
   },
 ]
 
@@ -792,11 +1017,12 @@ export function AboutPage() {
       <p className={bodyText}>
         Each web carries one of two provenance badges.{' '}
         <strong className="font-semibold text-ink">Empirical study</strong>{' '}
-        means the web comes from a single published investigation of one place.{' '}
+        means one published study measured the feeding links in that place.{' '}
         <strong className="font-semibold text-ink">Curated composite</strong>{' '}
-        means it was assembled from several sources — or, as with Râşca Beech
-        Forest Soil, from one study whose feeding links are reconstructed from
-        published trait and diet models rather than directly observed. Every web
+        means the links or diets were gathered from several studies or from
+        published literature, as in most ecosystem models, or were
+        reconstructed from published trait and diet models, as with Râşca Beech
+        Forest Soil. Every web
         also carries its full citations — open its info panel in the explorer to
         see exactly what to cite — and the Sources section below links to
         everything.
