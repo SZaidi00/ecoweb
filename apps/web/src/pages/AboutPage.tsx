@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Laguna Grande de Gredos',
+    href: 'https://doi.org/10.1371/journal.pone.0143016',
+    note: 'Sánchez-Hernández, Cobo & Amundsen 2015, PLOS ONE 10(11):e0143016 (CC BY 4.0). One of three lakes is shown. 96 source nodes are grouped into 25 with 108 qualitative links. Composite badge, because the authors took the diets from published studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {
