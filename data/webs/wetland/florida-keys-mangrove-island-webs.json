@@ -1,0 +1,797 @@
+{
+  "meta": {
+    "id": "florida-keys-mangrove-island-webs",
+    "name": "Florida Keys Mangrove Island E2",
+    "location": "Mangrove island E2, Florida Keys, Florida, USA",
+    "biome": "wetland",
+    "lat": 24.6776,
+    "lng": -81.6876,
+    "provenance": "composite",
+    "tagline": "Scientists once cleared tiny mangrove islands like this of insects, then watched life come back",
+    "citations": [
+      "Piechnik, D.A., Lawler, S.P. & Martinez, N.D. (2008). Food-web assembly during a classic biogeographic study: species’ “trophic breadth” corresponds to colonization order. Oikos 117(5): 665–674. https://doi.org/10.1111/j.0030-1299.2008.15915.x",
+      "Simberloff, D.S. & Wilson, E.O. (1969). Experimental zoogeography of islands: the colonization of empty islands. Ecology 50(2): 278–296. https://doi.org/10.2307/1934856 (the island experiment)",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1111/j.0030-1299.2008.15915.x",
+    "licenseNote": "Source & rights: Piechnik, Lawler & Martinez (2008) and Simberloff & Wilson (1969) are behind paywalls and were not read beyond their summaries. The links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"FloridaIslandE2\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nWhich web: island E2, one of five island webs in the database. The others were not mixed in.\nHow far it was checked: no second copy was found, so the table was read twice by separate scripts and compared.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: 59 source groups become 25. The groups were chosen by the curator, by kind of animal and way of feeding; what each holds is written on its page.\nLinks: the database has 298. 2 are a group eating its own kind and 9 fall between members of the same node; both are left out. The rest merge into 91 qualitative edges, none weighted. A link is drawn if any member of one node eats any member of the other. Mites feeding on birds are kept as feeding links.\nThe experiment: in the 1960s Simberloff and Wilson killed all the insects and other small land animals on small mangrove islands with a poison gas and followed their return. The database does not say if this web is from before or after that.\nBroad diets: Piechnik and co-authors worked out who eats whom from books, papers and experts, so the web shows what could eat what. The birds and the snake have very wide diets.\nTrophic levels: worked out on the full web of 59 groups, as 1 plus the mean level of the foods, counting each food equally, then averaged over the members of each node.\nPin: the position given in the database.\nBadge: composite, because the database gives \"published account, expert\" as the method for every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "red-mangrove",
+      "displayName": "Red mangrove",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The tree that makes the island (Rhizophora mangle). It stands in the sea on arching roots. 24 kinds of animal eat it in the source. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Rhizophora mangle"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "algae",
+      "displayName": "Algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae growing on roots and bark. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead leaves, wood and other dead matter. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi that live on dead matter. Functional group pooling all of it, as the source does. Eats: Detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "caterpillars",
+      "displayName": "Caterpillars & moths",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling six source groups whose caterpillars eat mangrove here, among them Phocides batabano, the mangrove skipper butterfly. Eats: Red mangrove. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 94,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "wood-borers",
+      "displayName": "Wood-boring beetles & termites",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling five source groups that eat mangrove wood: four beetles (Pseudoacalles, Styloleptus, Chrysobothris and Tricorynus) and the termite Neotermes castaneus. Eats: Red mangrove. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 50,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "sap-suckers-bees",
+      "displayName": "Whiteflies, plant bugs & bees",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling five source groups that feed only on mangrove here: two whiteflies, a plant bug, a leafhopper and bees. Eats: Red mangrove. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 6,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "crickets-cockroach",
+      "displayName": "Crickets & cockroach",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups: the crickets Cyrtoxipha and Tafalisca lurida, and the cockroach Latiblattella. Eats: Red mangrove, Detritus. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 21,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "ants",
+      "displayName": "Ants",
+      "kind": "functional-group",
+      "trophicLevel": 2.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling four named ants. Xenomyrmex eats termites, Pseudomyrmex eats bark lice, and the others eat mangrove and dead matter here. Eats: Red mangrove, Detritus, Wood-boring beetles & termites, Bark lice. Trophic level 2.46 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 50,
+        "y": 42.0
+      }
+    },
+    {
+      "id": "bark-lice",
+      "displayName": "Bark lice",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny insects that graze on algae, fungi and dead matter. Functional group pooling four source groups. They are drawn together because the source gives them the same food and the same predators. Eats: Algae, Detritus, Fungi. Trophic level 2.33 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 28,
+        "y": 39.0
+      }
+    },
+    {
+      "id": "springtails",
+      "displayName": "Seashore springtails",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups, Anurida maritima and Axelsonia littoralis. They are drawn together because the source gives them the same food and the same predators. Eats: Algae, Detritus, Fungi. Trophic level 2.33 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 72,
+        "y": 39.0
+      }
+    },
+    {
+      "id": "moss-mites",
+      "displayName": "Moss mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Slow, armoured mites that eat dead matter. Functional group pooling two source groups, Scheloribates and Galumna. They are drawn together because the source gives them the same food and the same predators. Eats: Detritus. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 79,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "hunting-mites",
+      "displayName": "Hunting mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.39,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: Bdella, Veigaia and Amblyseius. Eats: Seashore springtails, Moss mites, Bird mites, Small beetles, Water striders & shore bugs, Sea slater. Trophic level 4.39 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 68,
+        "y": 87.0
+      }
+    },
+    {
+      "id": "bird-mites",
+      "displayName": "Bird mites",
+      "kind": "functional-group",
+      "trophicLevel": 4.69,
+      "functionalRole": "top-consumer",
+      "description": "Mites that suck the blood of birds, here the cormorant and the pelican. Functional group pooling two source groups, Ornithonyssus bursa and Pellonyssus. They are drawn together because the source gives them the same food and the same predators. Eats: Cormorant & brown pelican. Trophic level 4.69 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "small-beetles",
+      "displayName": "Small beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling five source groups: rove beetles and two tiny beetles that live on dead matter or fungi, and two ground beetles that hunt caterpillars. Eats: Detritus, Fungi, Caterpillars & moths. Trophic level 2.80 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 68,
+        "y": 50.0
+      }
+    },
+    {
+      "id": "shore-bugs",
+      "displayName": "Water striders & shore bugs",
+      "kind": "functional-group",
+      "trophicLevel": 3.78,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups of hunting bugs at the water’s edge, Trochopus plumbeus and Pentacora sphacelata. Eats: Detritus, Seashore springtails, Hunting mites, Small beetles, Sea slater, Mangrove periwinkle, Mangrove tree crab, Dragonflies & damselflies. Trophic level 3.78 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 54,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "sea-slater",
+      "displayName": "Sea slater",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A fast relative of woodlice that lives by the water (Ligia exotica). It eats dead matter. Eats: Detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Ligia exotica"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 31.3
+      }
+    },
+    {
+      "id": "mangrove-periwinkle",
+      "displayName": "Mangrove periwinkle",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "A snail that climbs mangrove trunks (Littorina angulifera, now placed in Littoraria). Eats: Red mangrove, Algae, Fungi. Trophic level 2.33 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Littorina angulifera",
+        "Littoraria angulifera"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 39.0
+      }
+    },
+    {
+      "id": "mangrove-tree-crab",
+      "displayName": "Mangrove tree crab",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "A small crab that climbs trees and eats mangrove leaves (Aratus pisonii). Eats: Red mangrove, Detritus, Caterpillars & moths. Trophic level 2.33 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Aratus pisonii"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 39.0
+      }
+    },
+    {
+      "id": "dragonflies",
+      "displayName": "Dragonflies & damselflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.95,
+      "functionalRole": "top-consumer",
+      "description": "Fast flying hunters. Functional group pooling the order Odonata, as the source does. Eats: Seashore springtails, Hunting mites, Small beetles, Water striders & shore bugs, Sea slater. Trophic level 3.95 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 76.8
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.43,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, the jumping spider Hentzia palmarum and Aysha velox. Hentzia hunts 22 kinds of prey in the source. Eats: Caterpillars & moths, Wood-boring beetles & termites, Whiteflies, plant bugs & bees, Ants, Small beetles, Water striders & shore bugs. Trophic level 3.43 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 63,
+        "y": 64.6
+      }
+    },
+    {
+      "id": "water-snake",
+      "displayName": "Water snake",
+      "kind": "functional-group",
+      "trophicLevel": 4.03,
+      "functionalRole": "top-consumer",
+      "description": "A snake with a wide diet of small animals here. Functional group for the genus Natrix, an older name for the water snakes now called Nerodia, because the source gives no species name. Eats: Seashore springtails, Hunting mites, Small beetles, Water striders & shore bugs, Sea slater, Dragonflies & damselflies. Trophic level 4.03 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "blackbird-warbler",
+      "displayName": "Red-winged blackbird & warblers",
+      "kind": "functional-group",
+      "trophicLevel": 3.59,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, the red-winged blackbird and warblers of the genus Dendroica, now placed in Setophaga. Their diets are almost the same in the source. Eats: Red mangrove, Caterpillars & moths, Wood-boring beetles & termites, Whiteflies, plant bugs & bees, Crickets & cockroach, Ants, Bark lice, Seashore springtails, Moss mites, Hunting mites, Bird mites, Small beetles, Water striders & shore bugs, Sea slater, Mangrove periwinkle, Dragonflies & damselflies, Spiders. Trophic level 3.59 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 37,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "green-heron",
+      "displayName": "Green heron",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "A small heron (Butorides virescens) that eats the water snake, snails, crickets and other small animals here. The source holds no fish, its main food elsewhere. Eats: Whiteflies, plant bugs & bees, Crickets & cockroach, Water striders & shore bugs, Mangrove periwinkle, Dragonflies & damselflies, Water snake. Trophic level 3.79 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Butorides virescens"
+      ],
+      "layout": {
+        "x": 27,
+        "y": 73.0
+      }
+    },
+    {
+      "id": "cormorant-pelican",
+      "displayName": "Cormorant & brown pelican",
+      "kind": "functional-group",
+      "trophicLevel": 3.69,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, the double-crested cormorant and the pelican. Both live mainly on fish, but the source holds no fish and gives them only small animals of the island. Eats: Seashore springtails, Hunting mites, Small beetles, Water striders & shore bugs, Sea slater, Mangrove periwinkle, Mangrove tree crab, Dragonflies & damselflies, Water snake. Trophic level 3.69 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 80,
+        "y": 70.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "caterpillars",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "wood-borers",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "sap-suckers-bees",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "crickets-cockroach",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "crickets-cockroach",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-borers",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "bark-lice",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "moss-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "bird-mites",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "hunting-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "cormorant-pelican",
+      "predator": "bird-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "small-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "small-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-mites",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-periwinkle",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-tree-crab",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "shore-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-slater",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "mangrove-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "mangrove-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "mangrove-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "mangrove-tree-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mangrove-tree-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "mangrove-tree-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-mites",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-borers",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-suckers-bees",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "ants",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-mites",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "water-snake",
+      "qualitative": true
+    },
+    {
+      "prey": "red-mangrove",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-borers",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-suckers-bees",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "crickets-cockroach",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "ants",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "bark-lice",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-mites",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "bird-mites",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-periwinkle",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders",
+      "predator": "blackbird-warbler",
+      "qualitative": true
+    },
+    {
+      "prey": "sap-suckers-bees",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "crickets-cockroach",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-periwinkle",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "water-snake",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-mites",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "small-beetles",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-bugs",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-slater",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-periwinkle",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "mangrove-tree-crab",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    },
+    {
+      "prey": "water-snake",
+      "predator": "cormorant-pelican",
+      "qualitative": true
+    }
+  ]
+}

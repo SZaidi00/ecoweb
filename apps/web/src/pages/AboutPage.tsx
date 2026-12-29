@@ -695,6 +695,31 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Crystal River Bay',
+    href: 'https://mangal.io/api/v2/network/80',
+    note: 'Kemp et al. 1977, in Hall & Day (eds), Ecosystem Modeling in Theory and Practice (not open; food web from the open Mangal network 80, checked against web 70 of the open GlobalWeb database). All 15 source nodes are kept with 31 qualitative links. Composite badge, because the links come from literature.',
+  },
+  {
+    name: 'St. Marks Seagrass Meadow, Winter',
+    href: 'https://doi.org/10.1016/S0304-3800(99)00022-8',
+    note: 'Christian & Luczkovich 1999, Ecological Modelling 117(1):99–124. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links and weights. 48 groups are pooled into 25 nodes with 121 weighted links. Composite badge, because the source is a model of many groups.',
+  },
+  {
+    name: 'Florida Keys Mangrove Island E2',
+    href: 'https://doi.org/10.1111/j.0030-1299.2008.15915.x',
+    note: 'Piechnik, Lawler & Martinez 2008, Oikos 117(5):665–674. The digital copy in the GATEWAy database was used. 59 groups are pooled into 25 nodes with 91 links without weights. Composite badge, because the links come from published accounts and expert judgement.',
+  },
+  {
+    name: 'Apalachicola Bay',
+    href: 'https://doi.org/10.1016/j.fooweb.2024.e00372',
+    note: 'Allen & Lewis 2024, Food Webs 41:e00372 (CC BY-NC 4.0). The diet table in the appendix was used. 52 groups are pooled into 24 nodes with 197 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
+    name: 'Florida Bay',
+    href: 'https://fau.isle.flvc.org/node/28291',
+    note: 'Smith 2022, PhD dissertation, Florida Atlantic University. The same model is published in Smith et al. 2020, Marine and Freshwater Research 72(4):563–583. In the printed diet table most columns do not add up to 1, so each was scaled. These are the diets from before the model was balanced. 47 groups are pooled into 25 nodes with 148 weighted links. Composite badge, because the diets come from many published sources.',
+  },
 ]
 
 function ArrowUpRightIcon() {

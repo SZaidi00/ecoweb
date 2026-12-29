@@ -46,4 +46,4 @@
 
 ## Missed candidates
 
-None investigated (Stage 2 scope rule). Already-routed pointers were verified in their owning regions without re-touching their rows: `trelease-woods-bird-web` (row 925 → `verified/us-appalachia-midwest-forest.md`) and `mississippi-delta-ewe` EcoBase 779 (row 1054 → `verified/us-gulf-florida.md`). Zhang et al. (2016) Lake Erie EwE remains a pointer to `na-great-lakes` per Agent A's sweep log.
+None investigated (Stage 2 scope rule). Already-routed pointers were verified in their owning regions without re-touching their rows: `trelease-woods-bird-web` (row 925 → `verified/us-appalachia-midwest-forest.md`) and `mississippi-delta-ewe` EcoBase 779 (row 1054 → `implemented/verified/us-gulf-florida.md`). Zhang et al. (2016) Lake Erie EwE remains a pointer to `na-great-lakes` per Agent A's sweep log.
