@@ -1,6 +1,6 @@
 # Verification — Classic lake webs worldwide (`theme-lakes`, Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/theme-lakes-research.md` (moved from `researched/theme-lakes.md`) · **Ledger row:** `peri-lake-coastal-web` (`ECOSYSTEMS.md` Part D / thematic cross-cut)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/theme-lakes-research.md` (moved from `researched/theme-lakes.md`) · **Ledger row:** `peri-lake-coastal-web` (`ECOSYSTEMS.md` Part D / thematic cross-cut)
 
 **Outcome:** **1 Tier 2 candidate** checked (matrix obtained, parsed and audited in full) → ledger `verified` (**verdict: `corrected`**). All hard gates pass; access is **VERIFIED** (Appendix S2 xlsx downloaded and parsed directly). Score corrected **9 → 8** (data 3 → 2); **Tier 2 stands**. **No `blocked` rows.** Other lake names mentioned in Stage 1 (`tuesday-lake-webs`, `bridge-brook-lake`, `ovre-heimdalsvatn`, `gredos-alpine-lakes`) belong to other ledger rows and were not re-verified here; Stage 1's "Not buildable" notes (Lake Dianchi 12 groups, Baiyangdian already rejected, Tahoe no matrix found) match ledger status (`lake-baiyangdian` already `rejected`, 12 groups < 15).
 
