@@ -696,6 +696,16 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Zuari Estuary',
+    href: 'https://eprints.cmfri.org.in/15543/',
+    note: 'Sreekanth et al. 2020, Indian Journal of Geo-Marine Sciences 49(5):774–789 (open at the CMFRI repository). Diets from Table 2. All 22 model groups are kept with 148 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Arabian Sea off Karnataka',
+    href: 'https://eprints.cmfri.org.in/6253/',
+    note: 'Mohamed & Zacharia 2009, Indian Journal of Marine Sciences 38(1):69–76. 24 nodes and 165 weighted links. In the printed diet table some rows have slipped sideways. 28 numbers were moved back one or two columns, and none was changed. Composite badge, because the source is a model and does not say where its diets come from.',
+  },
+  {
     name: 'Ébrié Lagoon',
     href: 'https://doi.org/10.1016/j.ecolmodel.2006.03.016',
     note: 'Villanueva et al. 2006, Ecological Modelling 197(3–4):461–477 (open author manuscript at Ifremer). Diets from Table 3. 42 model groups are shown as 25 nodes with 194 weighted links. Composite badge, because the diets were gathered from several studies.',

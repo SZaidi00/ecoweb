@@ -1,6 +1,6 @@
 # Verification — India west coast shelf (Zuari / Ulhas / Goa cage) — Stage 2
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `verified/india-west-coast-shelf-research.md` (moved from `researched/india-west-coast-shelf.md`; Stage-1 sweep dated 2026-12-21)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `implemented/researched/india-west-coast-shelf-research.md` (moved from `researched/india-west-coast-shelf.md`; Stage-1 sweep dated 2026-12-21)
 **Outcome:** **1 Tier 2 survives** (`zuari-estuary-ecopath`, **confirmed**, full matrix parsed and checksum-proven). Appendix `ulhas-estuary-ecopath` **confirmed (record only)** — citation, open CMFRI PDF and 20-group Table 1 verified; diet matrix remains in unobtained Springer Supplementary Table S4 (local-retry stands). Stage-1 reject `goa-cage-culture-ecopath` **rejection confirmed** (12 groups < 15). Unledgered reject `southwest-india-coast-ecopath` (EcoBase 147, 11 groups) also re-verified in EcoBase metadata.
 
 ## Verdict table
@@ -27,9 +27,9 @@ None worth adding beyond what Stage 1 already logged or ledgered. Zuari Table 5'
 
 ## Ledger & conveyor actions
 
-- `zuari-estuary-ecopath` → `Verified` = `verified (spot check) — verified/india-west-coast-shelf.md (…)` (actionable Tier 2 queue).
-- `ulhas-estuary-ecopath` → `Verified` = `confirmed (record only) — verified/india-west-coast-shelf.md (…)` (`Tier` kept `appendix …`).
-- `goa-cage-culture-ecopath` → `Verified` = `rejected (confirmed: 12 groups < 15 hard gate) — verified/india-west-coast-shelf.md (…)` (`Tier` kept `rejected (12 groups)`).
-- All 3 rows' `Researched` paths updated `researched/india-west-coast-shelf.md` → `verified/india-west-coast-shelf-research.md`.
+- `zuari-estuary-ecopath` → `Verified` = `verified (spot check) — implemented/verified/india-west-coast-shelf.md (…)` (actionable Tier 2 queue).
+- `ulhas-estuary-ecopath` → `Verified` = `confirmed (record only) — implemented/verified/india-west-coast-shelf.md (…)` (`Tier` kept `appendix …`).
+- `goa-cage-culture-ecopath` → `Verified` = `rejected (confirmed: 12 groups < 15 hard gate) — implemented/verified/india-west-coast-shelf.md (…)` (`Tier` kept `rejected (12 groups)`).
+- All 3 rows' `Researched` paths updated `researched/india-west-coast-shelf.md` → `implemented/researched/india-west-coast-shelf-research.md`.
 - No new `blocked` rows (nothing rejected for fixable paywall/access on a Tier 1/2 candidate; Ulhas is appendix local-retry). Since 1 `verified` candidate survives, both files live in `verified/` (no `blocked/` parking).
 - `REGION-CANDIDATES.md` row `india-west-coast-shelf` Status updated to reflect verification.
