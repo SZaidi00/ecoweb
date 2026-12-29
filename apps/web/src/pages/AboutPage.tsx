@@ -696,6 +696,16 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Martins Stream, Maine',
+    href: 'https://doi.org/10.1890/0012-9658(2003)084[0145:iosfwo]2.0.co;2',
+    note: 'Thompson & Townsend 2003, Ecology 84(1):145–161 (paywalled; food web from web 215 of the open GlobalWeb database, checked against Web of Life network FW_011). Martins stream in Maine is shown as 25 nodes with 100 qualitative links. Some diets rest on one or two animals.',
+  },
+  {
+    name: 'Ithaca Cow Pat, Day One',
+    href: 'https://doi.org/10.2307/2424302',
+    note: 'Valiela 1974, The American Midland Naturalist 92(2):370–385 (paywalled; food web from web 200 of the open GlobalWeb database, checked against Mangal network 1507). Dung after one day is shown as 23 nodes with 49 qualitative links. Nine links marked as uncertain are left out.',
+  },
+  {
     name: 'Laguna Grande de Gredos',
     href: 'https://doi.org/10.1371/journal.pone.0143016',
     note: 'Sánchez-Hernández, Cobo & Amundsen 2015, PLOS ONE 10(11):e0143016 (CC BY 4.0). One of three lakes is shown. 96 source nodes are grouped into 25 with 108 qualitative links. Composite badge, because the authors took the diets from published studies.',

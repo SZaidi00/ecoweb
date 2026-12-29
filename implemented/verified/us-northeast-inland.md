@@ -1,6 +1,6 @@
 # Verification — US Northeast inland (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/us-northeast-inland-research.md` (moved from `researched/us-northeast-inland.md`) · **Region ledger rows checked:** 4 (`ECOSYSTEMS.md` lines 905–908 — all four existed and matched the research file's two Tier 2 and two appendix entries). **Prior Stage 2:** none. **Already-built check:** `data/webs/index.json` grep for `brook`, `haven`, `thompson`, `maine`, `adirondack`, `champlain`, `valiela`, `dung`, `stream` → 0 hits; `bridge-brook-lake` is ledger-verified (`verified/bridge-brook-lake.md`) but not yet implemented. All API checks below were run live this session (WoL official v1 CSV API, Mangal v2 API, Crossref, OpenAlex, Unpaywall).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-northeast-inland-research.md` (moved from `researched/us-northeast-inland.md`) · **Region ledger rows checked:** 4 (`ECOSYSTEMS.md` lines 905–908 — all four existed and matched the research file's two Tier 2 and two appendix entries). **Prior Stage 2:** none. **Already-built check:** `data/webs/index.json` grep for `brook`, `haven`, `thompson`, `maine`, `adirondack`, `champlain`, `valiela`, `dung`, `stream` → 0 hits; `bridge-brook-lake` is ledger-verified (`verified/bridge-brook-lake.md`) but not yet implemented. All API checks below were run live this session (WoL official v1 CSV API, Mangal v2 API, Crossref, OpenAlex, Unpaywall).
 
 ## Verdict table
 
