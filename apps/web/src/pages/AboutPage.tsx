@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Eritrean Red Sea Reefs',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2007.10.044',
+    note: 'Tsehaye & Nagelkerke 2008, Ecological Modelling 212(3–4):319–333 (paywalled; values from Chapter 5 of the open Wageningen thesis). Diets from Table 2. All 19 model groups are kept with 138 weighted links. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
     name: 'Lesser Antilles Open Ocean',
     href: 'https://www.fao.org/4/aj264e/aj264e.pdf',
     note: 'Mohammed et al. 2008, FAO Technical Document 2 of project GCP/RLA/140/JPN (open). Diets from Table 3. 31 model groups are shown as 25 nodes with 171 weighted links. Food taken outside the area is left out, which is most of the diet for some whales. Composite badge, because the diets were gathered from several studies.',

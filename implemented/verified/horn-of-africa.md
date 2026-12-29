@@ -1,5 +1,5 @@
 # Verification: Horn of Africa (Somalia, Djibouti, Eritrea) (Stage 2)
-**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `researched/horn-of-africa.md` (consumed file moved to `verified/horn-of-africa-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `researched/horn-of-africa.md` (consumed file moved to `implemented/researched/horn-of-africa-research.md`)
 **Stance:** default-skeptical. The single Tier 2 candidate (`eritrea-reef-ecopath`) received more than an abstract spot check because its matrix was open in machine-readable caches: Crossref + Elsevier API citation check, full audit of the EcoBase 496 diet matrix from the pinned mirror of the official EcoBase web services (live EcoBase hosts down), and a **cell-by-cell cross-check against the primary manuscript's Table 2** obtained from the author's open Wageningen PhD thesis (`edepot.wur.nl/121917`), plus a production `simulateRemoval` cascade test on the raw 19-node web.
 
 ## Verdict table
@@ -87,7 +87,7 @@ None. The author's 2007 thesis chapters 2–4 are CPUE/catch-rate trend and samp
 
 ## Scope notes
 
-- Ledger row `eritrea-reef-ecopath` is the **only** `researched` row for this region (`ECOSYSTEMS.md` line 821) and matches the research file's single candidate. Updated to `verified (corrected)` and pointed to `verified/horn-of-africa.md`; Researched path updated to `verified/horn-of-africa-research.md`. No `blocked` row added — nothing rejected, matrix fully obtained and cross-checked, and one `verified` candidate survives so `verified/` is the correct home per conveyor rule.
+- Ledger row `eritrea-reef-ecopath` is the **only** `researched` row for this region (`ECOSYSTEMS.md` line 821) and matches the research file's single candidate. Updated to `verified (corrected)` and pointed to `implemented/verified/horn-of-africa.md`; Researched path updated to `implemented/researched/horn-of-africa-research.md`. No `blocked` row added — nothing rejected, matrix fully obtained and cross-checked, and one `verified` candidate survives so `verified/` is the correct home per conveyor rule.
 - Stage 1's negative-search claims (WoL/Mangal/GATEWAy 0 hits for Somalia/Djibouti/Dahlak/Lake Assal, no webs for Somalia/Djibouti) were not independently re-swept; no verdict depends on them. Positive registry claims ("496 is the only Eritrean model"; "B4's 186 is a mis-ID") were verified directly against the 386-model `model_metadatas.json` cache.
 - `REGION-CANDIDATES.md` lines 193 and 309 still mention `(EcoBase 186)` / B4 lead text — Agent A's file left untouched per Stage-2 scope; Stage 3/implementer should rely on EcoBase **496** (and this verdict file), not 186.
 - Out of Stage-2 scope: no web JSON built, no `implemented` fields touched.
