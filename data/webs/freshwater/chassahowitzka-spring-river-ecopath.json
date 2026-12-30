@@ -1,0 +1,1058 @@
+{
+  "meta": {
+    "id": "chassahowitzka-spring-river-ecopath",
+    "name": "Chassahowitzka Spring River",
+    "location": "Gulf coast of Florida, United States",
+    "biome": "freshwater",
+    "lat": 28.716,
+    "lng": -82.59,
+    "provenance": "composite",
+    "tagline": "A spring-fed Florida river where largemouth bass and gars share small prey with snook and snapper from the sea",
+    "citations": [
+      "Lauretta, M.V., Pine, W.E., III, Walters, C.J. & Frazer, T.K. (2019). Plant-mediated community structure of spring-fed, coastal rivers. PLOS ONE 14(12): e0219236. https://doi.org/10.1371/journal.pone.0219236 (CC0 1.0)"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0219236",
+    "licenseNote": "Source & rights: the paper is open and placed in the public domain (CC0 1.0). The tables were read from its XML file.\nWhere the links come from: Table 4, \"Estimated diet composition of consumers within the Chassahowitzka River\". Rows are prey and columns are predators. With imports, every column adds up to 1.00.\nWhich river: the paper also tests the model against the nearby Homosassa River. Only the Chassahowitzka diets are used.\nNodes: the 29 model groups become 25, to fit the page limit. Four pairs are pooled: adults and juveniles of largemouth bass, of sunfishes and of lake chubsucker, and periphyton with sediment diatoms.\nHow diets were pooled: shares of prey in one pair are added. Diets of adults and juveniles are averaged, counting each by how much it eats (biomass × Q/B in Table 5).\nLinks: 132 weighted edges, none qualitative. 1 share eaten within a node is left out: Largemouth bass 0.2069% (adults eating juveniles). Two cells printed as 0.000 are also left out (mud crabs eaten by juvenile bass, bottom-living invertebrates eaten by sheepshead).\nFood from outside the river: the authors assumed that nine saltwater groups take half of their food at sea. 5 other groups take smaller shares from the sea or the land: American eel 9.7%, Sunfishes 3.898%, Gars 3%, Largemouth bass 0.9655%, Small freshwater fishes 0.3%. These shares are left out and weights are not rescaled, so drawn diets add up to 0.49–1.00. The app therefore overstates how much the saltwater groups depend on the river.\nTrophic levels: the paper gives them only as ranges, so they are calculated as 1 plus the diet-weighted mean level of the food taken in the river.\nBiomass: Table 5, in t/km².\nBiome: a spring-fed river that meets the Gulf coast, so fresh water and salt water animals mix.\nProvenance: composite. The authors measured the diets of the fishes from stomach contents, but took or assumed the diets of the invertebrates from other studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "common-snook",
+      "displayName": "Common snook",
+      "kind": "species",
+      "trophicLevel": 3.88,
+      "functionalRole": "top-consumer",
+      "description": "A large hunter that moves into the warm springs from the coast. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 0.0003 t/km² (Table 5). Diet by weight, from Table 4: Pinfish 19.2%, Small saltwater fishes 13%, Small freshwater fishes 9.9%, Crayfish 2.3%, Plant-dwelling invertebrates 2.3%, Grass shrimps 1.8%, Amphipods 1.1%, Blue crab 0.4%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 3.88 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0003
+      },
+      "layout": {
+        "x": 24,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "red-drum",
+      "displayName": "Red drum",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "A coastal fish that hunts blue crabs and small animals of the river bed. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 5e-05 t/km² (Table 5). Diet by weight, from Table 4: Plant-dwelling invertebrates 15.8%, Blue crab 12.3%, Bottom-living invertebrates 8.3%, Amphipods 5.9%, Small saltwater fishes 3.9%, Small freshwater fishes 3.9%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 3.33 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 5e-05
+      },
+      "layout": {
+        "x": 41,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "gray-snapper",
+      "displayName": "Gray snapper",
+      "kind": "species",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "A common visitor from the Gulf that eats amphipods and small fishes. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 0.1 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 27.9%, Small freshwater fishes 5.1%, Crayfish 4%, Mud crabs 3.3%, Plant-dwelling invertebrates 2.8%, Small saltwater fishes 2.7%, Grass shrimps 1.3%, Blue crab 1%, Bottom-living invertebrates 0.8%, Pinfish 0.6%, Sunfishes 0.3%. Another 50.1% comes from outside the area (import), which is not drawn. Trophic level 3.25 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 93,
+        "y": 73.6
+      }
+    },
+    {
+      "id": "sea-catfishes",
+      "displayName": "Sea catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "top-consumer",
+      "description": "Coastal catfishes that eat mud crabs and other bottom animals. Functional group pooling two species (Ariopsis felis and Bagre marinus), as the source does. The authors assumed that half of their food comes from the sea. Biomass metric: 0.0001 t/km² (Table 5). Diet by weight, from Table 4: Mud crabs 22.9%, American eel 7.9%, Crayfish 5.8%, Amphipods 5.8%, Blue crab 5.6%, Plant-dwelling invertebrates 1.5%, Grass shrimps 0.4%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 3.4 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0001
+      },
+      "layout": {
+        "x": 67,
+        "y": 78.0
+      }
+    },
+    {
+      "id": "sheepshead",
+      "displayName": "Sheepshead",
+      "kind": "species",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "A striped coastal fish with strong front teeth, here eating mostly amphipods. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 0.0003 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 29%, Plant-dwelling invertebrates 14.2%, Mud crabs 3.1%, Grass shrimps 1.6%, Small saltwater fishes 0.8%, Small freshwater fishes 0.8%. Another 50.5% comes from outside the area (import), which is not drawn. Trophic level 3.05 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0003
+      },
+      "layout": {
+        "x": 6,
+        "y": 67.8
+      }
+    },
+    {
+      "id": "pinfish",
+      "displayName": "Pinfish",
+      "kind": "species",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small coastal fish. It is one of only two groups recorded eating the river’s water plants. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 0.06 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 20.9%, Plant-dwelling invertebrates 12.7%, Water plants 6.6%, Bottom-living invertebrates 4.1%, Crayfish 2.1%, Grass shrimps 1.1%, Small freshwater fishes 1%, Small saltwater fishes 0.6%, Blue crab 0.4%, Mud crabs 0.1%. Another 50.3% comes from outside the area (import), which is not drawn. Trophic level 2.93 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 28,
+        "y": 64.3
+      }
+    },
+    {
+      "id": "striped-mullet",
+      "displayName": "Striped mullet",
+      "kind": "species",
+      "trophicLevel": 2.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "A grazer of stringy algae from the river bed. The authors assumed that half of its food comes from the sea, because it only visits the river. Biomass metric: 0.0014 t/km² (Table 5). Diet by weight, from Table 4: Stringy algae 33.4%, Bottom-living invertebrates 10.9%, Detritus 5.5%, Small saltwater fishes 0.1%, Small freshwater fishes 0.1%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 2.23 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0014
+      },
+      "layout": {
+        "x": 63,
+        "y": 43.9
+      }
+    },
+    {
+      "id": "gars",
+      "displayName": "Gars",
+      "kind": "functional-group",
+      "trophicLevel": 3.95,
+      "functionalRole": "top-consumer",
+      "description": "Long-snouted fishes that ambush small freshwater fishes, 68% of their diet. Functional group pooling two species (Florida gar and longnose gar), as the source does. Biomass metric: 1e-05 t/km² (Table 5). Diet by weight, from Table 4: Small freshwater fishes 68%, Pinfish 8.7%, Blue crab 8.3%, Grass shrimps 5.1%, Crayfish 3.9%, Small saltwater fishes 1.9%, Amphipods 0.6%, Plant-dwelling invertebrates 0.5%. Another 3% comes from outside the area (import), which is not drawn. Trophic level 3.95 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 1e-05
+      },
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "american-eel",
+      "displayName": "American eel",
+      "kind": "species",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "A night hunter that eats crayfish, crabs and amphipods here. Biomass metric: 0.0001 t/km² (Table 5). Diet by weight, from Table 4: Crayfish 38.3%, Blue crab 15.1%, Amphipods 14.8%, Bottom-living invertebrates 11.5%, Plant-dwelling invertebrates 5.8%, Small freshwater fishes 4.8%. Another 9.7% comes from outside the area (import), which is not drawn. Trophic level 3.38 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0001
+      },
+      "layout": {
+        "x": 15,
+        "y": 77.4
+      }
+    },
+    {
+      "id": "largemouth-bass",
+      "displayName": "Largemouth bass",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.81,
+      "functionalRole": "top-consumer",
+      "description": "The main native hunter of the river, living on small fishes and crayfish. Life-stage group of adults and juveniles, two model groups pooled here to fit the page limit. Biomass metric: 0.0112 t/km² (Table 5). Diet by weight, from Table 4: Small freshwater fishes 48.57%, Crayfish 18.11%, Small saltwater fishes 7.393%, Amphipods 5.276%, Plant-dwelling invertebrates 4.907%, Sunfishes 4.166%, Grass shrimps 3.283%, Pinfish 2.552%, Bottom-living invertebrates 0.9828%, Gray snapper 0.9655%, Blue crab 0.9655%, Sheepshead 0.8276%, Mud crabs 0.4138%, Striped mullet 0.2759%, Lake chubsucker 0.2069%. The table also gives 0.2069% of feeding within the group itself, which is not drawn. Another 0.9655% comes from outside the area (import), which is not drawn. Trophic level 3.81 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0112
+      },
+      "layout": {
+        "x": 76,
+        "y": 89.9
+      }
+    },
+    {
+      "id": "sunfishes",
+      "displayName": "Sunfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Four kinds of Lepomis, including bluegill and spotted sunfish, that live mostly on amphipods. Functional group pooling two model groups (adults and juveniles), to fit the page limit. Biomass metric: 0.056 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 67.27%, Plant-dwelling invertebrates 21.15%, Bottom-living invertebrates 2.249%, Small freshwater fishes 1.48%, Crayfish 1.469%, Grass shrimps 1.164%, Small saltwater fishes 0.6463%, Mud crabs 0.3154%, Blue crab 0.3065%. Another 3.898% comes from outside the area (import), which is not drawn. Trophic level 3.04 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.056
+      },
+      "layout": {
+        "x": 72,
+        "y": 67.5
+      }
+    },
+    {
+      "id": "lake-chubsucker",
+      "displayName": "Lake chubsucker",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.35,
+      "functionalRole": "primary-consumer",
+      "description": "A bottom-feeding fish that lives largely on films of algae. Life-stage group of adults and juveniles, two model groups pooled here to fit the page limit. Their diets are averaged by how much each eats. Biomass metric: 0.0054 t/km² (Table 5). Diet by weight, from Table 4: Periphyton & bottom diatoms 50%, Bottom-living invertebrates 12.78%, Plant-dwelling invertebrates 11.84%, Detritus 10.75%, Amphipods 10.03%, Stringy algae 4.551%. Trophic level 2.35 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.0054
+      },
+      "layout": {
+        "x": 37,
+        "y": 47.4
+      }
+    },
+    {
+      "id": "saltwater-small-fishes",
+      "displayName": "Small saltwater fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Anchovies, gobies, needlefishes, pipefishes and other small visitors from the coast. Functional group pooling all of them, as the source does. The authors assumed that half of their food comes from the sea. Biomass metric: 3.2 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 22.1%, Bottom-living invertebrates 16.1%, Plant-dwelling invertebrates 7.4%, Blue crab 1.1%, Grass shrimps 1.1%, Small freshwater fishes 1%, Crayfish 0.4%, Mud crabs 0.4%. Another 50.5% comes from outside the area (import), which is not drawn. Trophic level 3.05 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 3.2
+      },
+      "layout": {
+        "x": 94,
+        "y": 67.8
+      }
+    },
+    {
+      "id": "freshwater-small-fishes",
+      "displayName": "Small freshwater fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Killifishes, silversides and shiners, eaten by 11 other groups. Functional group pooling all of them, as the source does. Biomass metric: 18 t/km² (Table 5). Diet by weight, from Table 4: Amphipods 58.5%, Plant-dwelling invertebrates 21.6%, Bottom-living invertebrates 8.2%, Small saltwater fishes 5.7%, Blue crab 3.3%, Mud crabs 2.3%. Another 0.3% comes from outside the area (import), which is not drawn. Trophic level 3.08 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 18.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "blue-crab",
+      "displayName": "Blue crab",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "A swimming crab that comes up the river from the coast. The authors assumed that half of its food comes from the sea. Biomass metric: 0.92 t/km² (Table 5). Diet by weight, from Table 4: Plant-dwelling invertebrates 16.7%, Bottom-living invertebrates 16.7%, Detritus 16.7%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 2.67 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 0.92
+      },
+      "layout": {
+        "x": 41,
+        "y": 56.7
+      }
+    },
+    {
+      "id": "crayfish",
+      "displayName": "Crayfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Freshwater crayfishes that eat dead matter and small animals. Functional group pooling the family Cambaridae, as the source does. Biomass metric: 2.3 t/km² (Table 5). Diet by weight, from Table 4: Detritus 50%, Plant-dwelling invertebrates 40%, Bottom-living invertebrates 10%. Trophic level 2.5 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 2.3
+      },
+      "layout": {
+        "x": 67,
+        "y": 51.7
+      }
+    },
+    {
+      "id": "mud-crabs",
+      "displayName": "Mud crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Small crabs that live mostly on stringy algae. Functional group pooling two crab families (Grapsidae and Xanthidae), as the source does. Biomass metric: 3.2 t/km² (Table 5). Diet by weight, from Table 4: Stringy algae 80%, Bottom-living invertebrates 10%, Detritus 10%. Trophic level 2.1 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 3.2
+      },
+      "layout": {
+        "x": 94,
+        "y": 40.1
+      }
+    },
+    {
+      "id": "grass-shrimps",
+      "displayName": "Grass shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small clear shrimps that live among the plants, eating algae and tiny animals. Functional group for the genus Palaemonetes, as the source does. Biomass metric: 15 t/km² (Table 5). Diet by weight, from Table 4: Periphyton & bottom diatoms 30%, Stringy algae 30%, Detritus 20%, Plant-dwelling invertebrates 10%, Bottom-living invertebrates 10%. Trophic level 2.2 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 15.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans that graze algae, food for 13 other groups. Functional group pooling at least four genera, as the source does. Biomass metric: 23 t/km² (Table 5). Diet by weight, from Table 4: Periphyton & bottom diatoms 50%, Stringy algae 50%. Trophic level 2 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 23.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 37.2
+      }
+    },
+    {
+      "id": "plant-dwelling-invertebrates",
+      "displayName": "Plant-dwelling invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fly larvae, snails and small crustaceans that live on plants and graze the films growing there. 16 other groups eat them. Functional group pooling all of them, as the source does. Their diet was assumed by the authors, not measured. Biomass metric: 13 t/km² (Table 5). Diet by weight, from Table 4: Periphyton & bottom diatoms 80%, Stringy algae 10%, Water plants 10%. Trophic level 2 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 13.0
+      },
+      "layout": {
+        "x": 6,
+        "y": 37.2
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Bottom-living invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Clams, worms and tiny animals of the mud, eaten by 14 other groups. Functional group pooling all of them, as the source does. Their diet was assumed by the authors, half dead matter and half algae. Biomass metric: 4 t/km² (Table 5). Diet by weight, from Table 4: Periphyton & bottom diatoms 50%, Detritus 50%. Trophic level 2 is calculated from the Table 4 diet.",
+      "metrics": {
+        "biomass": 4.0
+      },
+      "layout": {
+        "x": 72,
+        "y": 37.2
+      }
+    },
+    {
+      "id": "periphyton-and-diatoms",
+      "displayName": "Periphyton & bottom diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Films of algae on plants and on the mud. Functional group pooling two model groups (periphyton and sediment diatoms), to fit the page limit. Biomass metric: 340 t/km² (Table 5). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 340.0
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Stringy algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Mats of thread-like algae that have spread in Florida’s springs. Functional group pooling all filamentous macroalgae, as the source does. Biomass metric: 240 t/km² (Table 5). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 240.0
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "water-plants",
+      "displayName": "Water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Eelgrass, pondweeds and other rooted plants, the largest living biomass in the river. Only pinfish and plant-dwelling invertebrates eat them. Functional group pooling all vascular plants, as the source does. Biomass metric: 600 t/km² (Table 5). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 600.0
+      },
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter on the river bed. Functional group pooling all of it, as the source does. Biomass metric: 100 t/km² (Table 5). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 100.0
+      },
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "pinfish",
+      "predator": "common-snook",
+      "weight": 0.192
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "common-snook",
+      "weight": 0.13
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "common-snook",
+      "weight": 0.099
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "common-snook",
+      "weight": 0.004
+    },
+    {
+      "prey": "crayfish",
+      "predator": "common-snook",
+      "weight": 0.023
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "common-snook",
+      "weight": 0.018
+    },
+    {
+      "prey": "amphipods",
+      "predator": "common-snook",
+      "weight": 0.011
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "common-snook",
+      "weight": 0.023
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "red-drum",
+      "weight": 0.039
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "red-drum",
+      "weight": 0.039
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "red-drum",
+      "weight": 0.123
+    },
+    {
+      "prey": "amphipods",
+      "predator": "red-drum",
+      "weight": 0.059
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "red-drum",
+      "weight": 0.158
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "red-drum",
+      "weight": 0.083
+    },
+    {
+      "prey": "pinfish",
+      "predator": "gray-snapper",
+      "weight": 0.006
+    },
+    {
+      "prey": "sunfishes",
+      "predator": "gray-snapper",
+      "weight": 0.003
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "gray-snapper",
+      "weight": 0.027
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "gray-snapper",
+      "weight": 0.051
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "gray-snapper",
+      "weight": 0.01
+    },
+    {
+      "prey": "crayfish",
+      "predator": "gray-snapper",
+      "weight": 0.04
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "gray-snapper",
+      "weight": 0.033
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "gray-snapper",
+      "weight": 0.013
+    },
+    {
+      "prey": "amphipods",
+      "predator": "gray-snapper",
+      "weight": 0.279
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "gray-snapper",
+      "weight": 0.028
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "gray-snapper",
+      "weight": 0.008
+    },
+    {
+      "prey": "american-eel",
+      "predator": "sea-catfishes",
+      "weight": 0.079
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "sea-catfishes",
+      "weight": 0.056
+    },
+    {
+      "prey": "crayfish",
+      "predator": "sea-catfishes",
+      "weight": 0.058
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "sea-catfishes",
+      "weight": 0.229
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "sea-catfishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sea-catfishes",
+      "weight": 0.058
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "sea-catfishes",
+      "weight": 0.015
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "sheepshead",
+      "weight": 0.008
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "sheepshead",
+      "weight": 0.008
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "sheepshead",
+      "weight": 0.031
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "sheepshead",
+      "weight": 0.016
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sheepshead",
+      "weight": 0.29
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "sheepshead",
+      "weight": 0.142
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "pinfish",
+      "weight": 0.006
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "pinfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "pinfish",
+      "weight": 0.004
+    },
+    {
+      "prey": "crayfish",
+      "predator": "pinfish",
+      "weight": 0.021
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "pinfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "pinfish",
+      "weight": 0.011
+    },
+    {
+      "prey": "amphipods",
+      "predator": "pinfish",
+      "weight": 0.209
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "pinfish",
+      "weight": 0.127
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "pinfish",
+      "weight": 0.041
+    },
+    {
+      "prey": "water-plants",
+      "predator": "pinfish",
+      "weight": 0.066
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "striped-mullet",
+      "weight": 0.001
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "striped-mullet",
+      "weight": 0.001
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "striped-mullet",
+      "weight": 0.109
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "striped-mullet",
+      "weight": 0.334
+    },
+    {
+      "prey": "detritus",
+      "predator": "striped-mullet",
+      "weight": 0.055
+    },
+    {
+      "prey": "pinfish",
+      "predator": "gars",
+      "weight": 0.087
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "gars",
+      "weight": 0.019
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "gars",
+      "weight": 0.68
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "gars",
+      "weight": 0.083
+    },
+    {
+      "prey": "crayfish",
+      "predator": "gars",
+      "weight": 0.039
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "gars",
+      "weight": 0.051
+    },
+    {
+      "prey": "amphipods",
+      "predator": "gars",
+      "weight": 0.006
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "gars",
+      "weight": 0.005
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "american-eel",
+      "weight": 0.048
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "american-eel",
+      "weight": 0.151
+    },
+    {
+      "prey": "crayfish",
+      "predator": "american-eel",
+      "weight": 0.383
+    },
+    {
+      "prey": "amphipods",
+      "predator": "american-eel",
+      "weight": 0.148
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "american-eel",
+      "weight": 0.058
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "american-eel",
+      "weight": 0.115
+    },
+    {
+      "prey": "gray-snapper",
+      "predator": "largemouth-bass",
+      "weight": 0.0097
+    },
+    {
+      "prey": "sheepshead",
+      "predator": "largemouth-bass",
+      "weight": 0.0083
+    },
+    {
+      "prey": "pinfish",
+      "predator": "largemouth-bass",
+      "weight": 0.0255
+    },
+    {
+      "prey": "striped-mullet",
+      "predator": "largemouth-bass",
+      "weight": 0.0028
+    },
+    {
+      "prey": "sunfishes",
+      "predator": "largemouth-bass",
+      "weight": 0.0417
+    },
+    {
+      "prey": "lake-chubsucker",
+      "predator": "largemouth-bass",
+      "weight": 0.0021
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "largemouth-bass",
+      "weight": 0.0739
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "largemouth-bass",
+      "weight": 0.4857
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "largemouth-bass",
+      "weight": 0.0097
+    },
+    {
+      "prey": "crayfish",
+      "predator": "largemouth-bass",
+      "weight": 0.1811
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "largemouth-bass",
+      "weight": 0.0041
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "largemouth-bass",
+      "weight": 0.0328
+    },
+    {
+      "prey": "amphipods",
+      "predator": "largemouth-bass",
+      "weight": 0.0528
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "largemouth-bass",
+      "weight": 0.0491
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "largemouth-bass",
+      "weight": 0.0098
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "sunfishes",
+      "weight": 0.0065
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "sunfishes",
+      "weight": 0.0148
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "sunfishes",
+      "weight": 0.0031
+    },
+    {
+      "prey": "crayfish",
+      "predator": "sunfishes",
+      "weight": 0.0147
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "sunfishes",
+      "weight": 0.0032
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "sunfishes",
+      "weight": 0.0116
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sunfishes",
+      "weight": 0.6727
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "sunfishes",
+      "weight": 0.2115
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "sunfishes",
+      "weight": 0.0225
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "lake-chubsucker",
+      "weight": 0.1184
+    },
+    {
+      "prey": "periphyton-and-diatoms",
+      "predator": "lake-chubsucker",
+      "weight": 0.5
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "lake-chubsucker",
+      "weight": 0.0455
+    },
+    {
+      "prey": "detritus",
+      "predator": "lake-chubsucker",
+      "weight": 0.1075
+    },
+    {
+      "prey": "amphipods",
+      "predator": "lake-chubsucker",
+      "weight": 0.1003
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "lake-chubsucker",
+      "weight": 0.1278
+    },
+    {
+      "prey": "freshwater-small-fishes",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "crayfish",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.004
+    },
+    {
+      "prey": "grass-shrimps",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "amphipods",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.221
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.074
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "saltwater-small-fishes",
+      "weight": 0.161
+    },
+    {
+      "prey": "saltwater-small-fishes",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.057
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.033
+    },
+    {
+      "prey": "mud-crabs",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.023
+    },
+    {
+      "prey": "amphipods",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.585
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.216
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "freshwater-small-fishes",
+      "weight": 0.082
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "blue-crab",
+      "weight": 0.167
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "blue-crab",
+      "weight": 0.167
+    },
+    {
+      "prey": "detritus",
+      "predator": "blue-crab",
+      "weight": 0.167
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "crayfish",
+      "weight": 0.4
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "crayfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "crayfish",
+      "weight": 0.5
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "mud-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "mud-crabs",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "mud-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "plant-dwelling-invertebrates",
+      "predator": "grass-shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "grass-shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "periphyton-and-diatoms",
+      "predator": "grass-shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "grass-shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "grass-shrimps",
+      "weight": 0.2
+    },
+    {
+      "prey": "periphyton-and-diatoms",
+      "predator": "amphipods",
+      "weight": 0.5
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "amphipods",
+      "weight": 0.5
+    },
+    {
+      "prey": "periphyton-and-diatoms",
+      "predator": "plant-dwelling-invertebrates",
+      "weight": 0.8
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "plant-dwelling-invertebrates",
+      "weight": 0.1
+    },
+    {
+      "prey": "water-plants",
+      "predator": "plant-dwelling-invertebrates",
+      "weight": 0.1
+    },
+    {
+      "prey": "periphyton-and-diatoms",
+      "predator": "bottom-invertebrates",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "weight": 0.5
+    }
+  ]
+}

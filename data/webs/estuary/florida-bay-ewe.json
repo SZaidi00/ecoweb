@@ -1,0 +1,1139 @@
+{
+  "meta": {
+    "id": "florida-bay-ewe",
+    "name": "Florida Bay",
+    "location": "Florida Bay, Everglades National Park, USA",
+    "biome": "estuary",
+    "lat": 25.05,
+    "lng": -80.7,
+    "provenance": "composite",
+    "tagline": "Snook, snappers and sharks over the seagrass between the Everglades and the Florida Keys",
+    "citations": [
+      "Smith, M.J. (2022). Spatiotemporal dynamics of the Florida Bay ecosystem in relation to climate change and Everglades restoration. PhD dissertation, Florida Atlantic University. https://fau.isle.flvc.org/node/28291",
+      "Smith, M., Chagaris, D., Paperno, R. & Markwith, S. (2020). Ecosystem structure and resilience of the Florida Bay Estuary: an original ecosystem model with implications for everglades restoration. Marine and Freshwater Research 72(4): 563–583. https://doi.org/10.1071/MF20125"
+    ],
+    "sourceUrl": "https://fau.isle.flvc.org/node/28291",
+    "licenseNote": "Source & rights: Smith (2022), a dissertation that Florida Atlantic University lets anyone read; its author holds the copyright. Only figures are used here. Chapter 2 is the article of 2020, which is behind a paywall and was not opened.\nDiets: Table 6.3, the only diet table in the source. Amounts of each group are from Table 6.10.\nNodes: 47 source groups become 25. Groups were joined where they live and feed in a similar way. The fish that anglers seek most stay on their own.\nLinks: 148 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 7 nodes (up to 8.316%, for pink shrimp & caridean shrimp). No share was too small to draw. What is drawn is not scaled up to make up for this.\nDiet totals: drawn diets add up to 0.92–1.00; the gaps are the parts left out, plus rounding in the source.\nCheck: trophic levels are calculated from the scaled diets.\nScaled diets: in print, the shares of 33 of the 41 eaters do not add up to 1, even allowing for rounding. Totals run from 0.30 (caridean shrimp) to 2.32 (goldspotted killifish), and the source does not say why. Each diet was therefore scaled to add up to 1.\nWhy scaling is right: scaled this way, the table gives back the trophic levels the source prints for its first version of the model (Table 6.9), to within 0.03 for all 47 groups. It also has 271 entries and a highest level of 4.02, as recorded for the copy in the EcoBase database, which could not be opened this time.\nFirst version, not the final one: the scaled shares are those from before the model was balanced. The text says that the authors then lowered 12 shares, such as redfin needlefish in the diet of barracuda (from 13.8% to 3%) and toadfish in that of red drum (17% to 4%). It does not say what took their place, so those changes are not made here.\nBecause of this, the final trophic levels in Table 6.10 differ from the ones here, by up to 0.59 (anchovies).\nPrinted as 0.000: five shares, which are not drawn: rainwater killifish in gray snapper, octopods in lemon shark, echinoderm in portunid crab, detritus (sediment) in sheepshead, detritus (sediment) in hardhead catfish.\nLinks to a food of a higher level: five. Blue crabs eat anchovies, but mud crabs, which mostly eat dead matter, set the level of the crab group. In the other four the two levels differ by less than 0.1.\nMethod: Ecopath, a computer model that balances what is eaten against what grows, for 2006 to 2016.\nPin: the middle of the study area given in the EcoBase record.\nBadge: composite. The diets come from 23 published sources. Some studied Florida Bay; many stomachs were from Tampa Bay and Charlotte Harbor, and some diets come from models of the Gulf of Mexico.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "seagrass",
+      "displayName": "Turtlegrass & other seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The meadows that cover the bay floor, mostly turtlegrass. 6 groups eat living seagrass, but far more of it is eaten dead, as detritus. Spells of die-off have thinned the meadows. Functional group pooling all of them, as the source does. Biomass metric: 550.55 t/km² (Table 6.10 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 550.55
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "small-algae",
+      "displayName": "Algae on seagrass leaves & drifting algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Epiphytes, the coat of tiny algae on seagrass leaves, joined with phytoplankton, the drifting algae. By weight the coat on the leaves is nearly all of it. 8 groups feed on them. Functional group pooling 2 source groups: Phytoplankton and Epiphytes. Biomass metric: 209.783 t/km² (Table 6.10 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 209.783
+      },
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seaweeds",
+      "displayName": "Seaweeds (Florida Bay)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Larger algae on the bay floor, called macroalgae in the source. They are 76.37% of the food of mullets and halfbeaks. Functional group pooling all of them, as the source does. Biomass metric: 117.81 t/km² (Table 6.10 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 117.81
+      },
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dead-leaves",
+      "displayName": "Dead seagrass, mangrove leaves & other detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead turtlegrass and mangrove leaves on the bottom, joined with fine dead matter in the water. 11 groups feed on it, among them the small crustaceans, for which it is 89.46% of the food. Functional group pooling 2 source groups: Detritus (water) and Detritus (sediment). Biomass metric: 904.18 t/km² (Table 6.10 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 904.18
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton-of-the-bay",
+      "displayName": "Zooplankton (small & medium)",
+      "kind": "functional-group",
+      "trophicLevel": 2.02,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals of two size groups, micro- and mesozooplankton. They live almost only on algae. They are 68.8% of the food of the small schooling fish. Functional group pooling 2 source groups: Mesozooplankton and Microzooplankton. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.416 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Algae on seagrass leaves & drifting algae 98.44%. The table also gives 1.563% of feeding within the group itself, which is not drawn. Trophic level 2.02 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.416
+      },
+      "layout": {
+        "x": 6,
+        "y": 37.2
+      }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Amphipods, brittle stars & other small bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans, measured by the amphipods in the seagrass, joined with echinoderms, measured by one brittle star. 14 groups eat them. They outweigh every other group of animals here. Biomass metric: 52.106 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Dead seagrass, mangrove leaves & other detritus 89.46%, Algae on seagrass leaves & drifting algae 9.892%, Seaweeds (Florida Bay) 0.2155%, Worms, mussels & other bivalves 0.2155%, Snails, sponges & sea squirts 0.1077%. The table also gives 0.1077% of feeding within the group itself, which is not drawn. Trophic level 2.00 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 52.106
+      },
+      "layout": {
+        "x": 50,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "worms-bivalves",
+      "displayName": "Worms, mussels & other bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Annelid worms joined with bivalves, most of them the scorched mussel. Dead matter is 67.13% of their food. 15 groups eat them, more than any other food here. Functional group pooling 2 source groups: Annelids and Bivalves. Diets and trophic levels are averaged by how much each eats. Biomass metric: 27.052 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Dead seagrass, mangrove leaves & other detritus 67.13%, Algae on seagrass leaves & drifting algae 31.43%, Amphipods, brittle stars & other small bottom animals 1.443%. Trophic level 2.01 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 27.052
+      },
+      "layout": {
+        "x": 79,
+        "y": 37.0
+      }
+    },
+    {
+      "id": "snails-sponges",
+      "displayName": "Snails, sponges & sea squirts",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails that scrape algae from seagrass leaves, joined with filter-feeding sponges and sea squirts. By weight nearly all are snails. Functional group pooling 2 source groups: Gastropods and Sessile epibenthos. Diets and trophic levels are averaged by how much each eats. Biomass metric: 20.88 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Algae on seagrass leaves & drifting algae 87.21%, Dead seagrass, mangrove leaves & other detritus 12.79%. Trophic level 2.00 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 20.88
+      },
+      "layout": {
+        "x": 21,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "shrimps-of-the-bay",
+      "displayName": "Pink shrimp & caridean shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.13,
+      "functionalRole": "primary-consumer",
+      "description": "Pink shrimp, whose young grow up in the bay, joined with small caridean shrimp, which weigh far more in total. 11 groups eat them. They are 63.37% of the food of gray snapper. Functional group pooling 2 source groups: Pink shrimp and Caridean shrimp. Diets and trophic levels are averaged by how much each eats. Biomass metric: 16.635 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Dead seagrass, mangrove leaves & other detritus 63.55%, Algae on seagrass leaves & drifting algae 23.73%, Worms, mussels & other bivalves 3.669%, Amphipods, brittle stars & other small bottom animals 0.7338%. The table also gives 8.316% of feeding within the group itself, which is not drawn. Trophic level 2.13 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 16.635
+      },
+      "layout": {
+        "x": 65,
+        "y": 40.4
+      }
+    },
+    {
+      "id": "crabs-of-the-bay",
+      "displayName": "Blue crabs, spider crabs & mud crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Three crab groups of the source. By weight mud crabs lead. Dead matter is 53.94% of their food together. Functional group pooling 3 source groups: Portunid crab, Spider crabs and Mud crabs. Diets and trophic levels are averaged by how much each eats. Biomass metric: 4.75 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Dead seagrass, mangrove leaves & other detritus 53.94%, Amphipods, brittle stars & other small bottom animals 15.64%, Seaweeds (Florida Bay) 11.07%, Turtlegrass & other seagrass 9.11%, Algae on seagrass leaves & drifting algae 8.994%, Worms, mussels & other bivalves 0.4559%, Snails, sponges & sea squirts 0.4151%, Herrings, anchovies, silversides & needlefish 0.1437%, Pink shrimp & caridean shrimp 0.04258%. The table also gives 0.1845% of feeding within the group itself, which is not drawn. Trophic level 2.17 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 4.75
+      },
+      "layout": {
+        "x": 35,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "lobster-octopus",
+      "displayName": "Spiny lobster & Caribbean reef octopus",
+      "kind": "functional-group",
+      "trophicLevel": 2.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two bottom hunters. Lobsters eat most of the food, so the diet is mostly theirs: crabs, snails and dead matter. Only the bonnethead shark eats them, apart from octopuses, which also take lobsters. Functional group pooling 2 source groups: Lobster and Octopods. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.485 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Blue crabs, spider crabs & mud crabs 38.03%, Snails, sponges & sea squirts 23.87%, Dead seagrass, mangrove leaves & other detritus 21.52%, Worms, mussels & other bivalves 4.806%, Amphipods, brittle stars & other small bottom animals 3.487%, Pink shrimp & caridean shrimp 3.14%, Turtlegrass & other seagrass 3.061%. The table also gives 2.088% of feeding within the group itself, which is not drawn. Trophic level 2.91 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.485
+      },
+      "layout": {
+        "x": 93,
+        "y": 62.8
+      }
+    },
+    {
+      "id": "mullets",
+      "displayName": "Mullets & hardhead halfbeak",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Schooling fish of shallow water that eat seaweed and dead matter. The source calls the halfbeak ballyhoo in some of its tables. Functional group pooling 2 source groups: Mullet and Hardhead halfbeak. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.233 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Seaweeds (Florida Bay) 76.37%, Dead seagrass, mangrove leaves & other detritus 23.28%, Amphipods, brittle stars & other small bottom animals 0.2328%, Worms, mussels & other bivalves 0.1164%. Trophic level 2.00 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.233
+      },
+      "layout": {
+        "x": 94,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "small-schooling-fish",
+      "displayName": "Herrings, anchovies, silversides & needlefish",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small silvery fish in schools: scaled sardine, dwarf herring, bay anchovy, hardhead silverside, redfin needlefish and others. Zooplankton is 68.8% of their food. Functional group pooling 4 source groups: Clupeids, Silversides, Anchovies and Redfin needlefish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.257 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Zooplankton (small & medium) 68.8%, Pink shrimp & caridean shrimp 22.73%, Amphipods, brittle stars & other small bottom animals 5.011%, Worms, mussels & other bivalves 2.145%, Killifishes (three kinds) 0.3529%, Blue crabs, spider crabs & mud crabs 0.2879%, Algae on seagrass leaves & drifting algae 0.1275%, Snails, sponges & sea squirts 0.05573%, Clown goby, Gulf toadfish & hardhead catfish 0.05573%, Mojarras & grunts 0.02786%. The table also gives 0.4087% of feeding within the group itself, which is not drawn. Trophic level 3.12 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.257
+      },
+      "layout": {
+        "x": 31,
+        "y": 68.8
+      }
+    },
+    {
+      "id": "killifishes",
+      "displayName": "Killifishes (three kinds)",
+      "kind": "functional-group",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "Goldspotted killifish, rainwater killifish and sheepshead minnow, fish that were about 2 cm long on average in the survey. Snails, small crustaceans and worms are most of their food. Functional group pooling 3 source groups: Goldspotted killifish, Rainwater killifish and Sheepshead minnow. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.233 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Amphipods, brittle stars & other small bottom animals 36.59%, Snails, sponges & sea squirts 29.34%, Worms, mussels & other bivalves 27.81%, Turtlegrass & other seagrass 3.933%, Dead seagrass, mangrove leaves & other detritus 1.093%, Zooplankton (small & medium) 0.7249%, Seaweeds (Florida Bay) 0.4741%, Algae on seagrass leaves & drifting algae 0.03111%. Trophic level 2.97 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.233
+      },
+      "layout": {
+        "x": 15,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "small-bottom-fish",
+      "displayName": "Clown goby, Gulf toadfish & hardhead catfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.07,
+      "functionalRole": "intermediate-consumer",
+      "description": "Three bottom fish that the source keeps apart. 9 groups eat them. They eat 10 groups themselves. Functional group pooling 3 source groups: Gulf toadfish, Clown Goby and Hardhead catfish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.12 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Amphipods, brittle stars & other small bottom animals 37.1%, Worms, mussels & other bivalves 31.36%, Blue crabs, spider crabs & mud crabs 9.213%, Zooplankton (small & medium) 8.227%, Snails, sponges & sea squirts 7.8%, Pink shrimp & caridean shrimp 4.692%, Dead seagrass, mangrove leaves & other detritus 0.6565%, Herrings, anchovies, silversides & needlefish 0.591%, Turtlegrass & other seagrass 0.2216%, Seaweeds (Florida Bay) 0.1353%. Trophic level 3.07 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.12
+      },
+      "layout": {
+        "x": 67,
+        "y": 67.3
+      }
+    },
+    {
+      "id": "pinfish-sheepshead",
+      "displayName": "Pinfish & sheepshead",
+      "kind": "functional-group",
+      "trophicLevel": 2.52,
+      "functionalRole": "primary-consumer",
+      "description": "Two fish of the same family. Pinfish eat most of the food, so the diet is mostly theirs: seaweed, small crustaceans and worms. The two are 75.24% of the food of crevalle jack. Functional group pooling 2 source groups: Sheepshead and Pinfish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.27 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Seaweeds (Florida Bay) 46.97%, Amphipods, brittle stars & other small bottom animals 24.02%, Worms, mussels & other bivalves 17.22%, Blue crabs, spider crabs & mud crabs 7.734%, Dead seagrass, mangrove leaves & other detritus 2.14%, Turtlegrass & other seagrass 1.915%. Trophic level 2.52 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.27
+      },
+      "layout": {
+        "x": 32,
+        "y": 51.6
+      }
+    },
+    {
+      "id": "grunts-mojarras",
+      "displayName": "Mojarras & grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom feeders; by weight nearly all are mojarras. Small crustaceans are 58.44% of their food. Functional group pooling 2 source groups: Grunts and Mojarras. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.492 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Amphipods, brittle stars & other small bottom animals 58.44%, Worms, mussels & other bivalves 31.33%, Zooplankton (small & medium) 8.82%, Dead seagrass, mangrove leaves & other detritus 1.103%, Blue crabs, spider crabs & mud crabs 0.2284%, Pink shrimp & caridean shrimp 0.0799%. Trophic level 3.03 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.492
+      },
+      "layout": {
+        "x": 42,
+        "y": 66.2
+      }
+    },
+    {
+      "id": "gray-snapper",
+      "displayName": "Gray snapper",
+      "kind": "species",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "A fish that anglers seek here. Shrimp are 63.37% of its food. Only the lemon shark eats it. Biomass metric: 0.025 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Pink shrimp & caridean shrimp 63.37%, Herrings, anchovies, silversides & needlefish 10.99%, Pinfish & sheepshead 9.646%, Blue crabs, spider crabs & mud crabs 6.716%, Mojarras & grunts 5.128%, Clown goby, Gulf toadfish & hardhead catfish 3.663%, Worms, mussels & other bivalves 0.2442%, Amphipods, brittle stars & other small bottom animals 0.1221%, Snails, sponges & sea squirts 0.1221%. Trophic level 3.72 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.025
+      },
+      "layout": {
+        "x": 59,
+        "y": 86.0
+      }
+    },
+    {
+      "id": "spotted-seatrout",
+      "displayName": "Spotted seatrout",
+      "kind": "species",
+      "trophicLevel": 3.78,
+      "functionalRole": "top-consumer",
+      "description": "A hunter of the seagrass beds. Shrimp are 43.12% of its food, with fish for nearly all the rest. Seabirds eat it. Biomass metric: 0.023 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Pink shrimp & caridean shrimp 43.12%, Herrings, anchovies, silversides & needlefish 18.2%, Pinfish & sheepshead 15.62%, Mojarras & grunts 15.62%, Mullets & hardhead halfbeak 4.688%, Clown goby, Gulf toadfish & hardhead catfish 0.3906%, Blue crabs, spider crabs & mud crabs 0.3125%, Amphipods, brittle stars & other small bottom animals 0.1562%, Worms, mussels & other bivalves 0.1562%. The table also gives 1.719% of feeding within the group itself, which is not drawn. Trophic level 3.78 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.023
+      },
+      "layout": {
+        "x": 76,
+        "y": 87.7
+      }
+    },
+    {
+      "id": "red-drum",
+      "displayName": "Red drum",
+      "kind": "species",
+      "trophicLevel": 3.71,
+      "functionalRole": "top-consumer",
+      "description": "The fish most sought by the anglers asked. It eats shrimp, crabs and small bottom fish. Snook and seabirds eat it, and the authors found that snook hold it down. Biomass metric: 0.025 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Pink shrimp & caridean shrimp 38.75%, Blue crabs, spider crabs & mud crabs 36.98%, Clown goby, Gulf toadfish & hardhead catfish 17.79%, Amphipods, brittle stars & other small bottom animals 2.591%, Herrings, anchovies, silversides & needlefish 1.178%, Worms, mussels & other bivalves 1.06%, Pinfish & sheepshead 0.8245%, Killifishes (three kinds) 0.4711%, Snails, sponges & sea squirts 0.2356%, Mojarras & grunts 0.1178%. Trophic level 3.71 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.025
+      },
+      "layout": {
+        "x": 6,
+        "y": 85.7
+      }
+    },
+    {
+      "id": "crevalle-jack",
+      "displayName": "Crevalle jack",
+      "kind": "species",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "A fast hunter in schools. Pinfish and sheepshead are 75.24% of its food. Only the lemon shark eats it. Biomass metric: 0.055 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Pinfish & sheepshead 75.24%, Killifishes (three kinds) 11.75%, Pink shrimp & caridean shrimp 7.937%, Clown goby, Gulf toadfish & hardhead catfish 3.175%, Herrings, anchovies, silversides & needlefish 0.7937%, Mojarras & grunts 0.7937%, Blue crabs, spider crabs & mud crabs 0.3175%. Trophic level 3.63 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.055
+      },
+      "layout": {
+        "x": 24,
+        "y": 83.4
+      }
+    },
+    {
+      "id": "snook",
+      "displayName": "Common snook",
+      "kind": "species",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "A fish that cannot bear cold: a cold spell in January 2010 killed many. Mullet and pinfish are its main food. Only the lemon shark eats it. Biomass metric: 0.015 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Mullets & hardhead halfbeak 30.03%, Pinfish & sheepshead 22.77%, Pink shrimp & caridean shrimp 11.06%, Blue crabs, spider crabs & mud crabs 10.73%, Mojarras & grunts 9.406%, Red drum 8.746%, Clown goby, Gulf toadfish & hardhead catfish 3.795%, Herrings, anchovies, silversides & needlefish 2.97%, Worms, mussels & other bivalves 0.33%, Snails, sponges & sea squirts 0.165%. Trophic level 3.63 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.015
+      },
+      "layout": {
+        "x": 41,
+        "y": 83.4
+      }
+    },
+    {
+      "id": "barracuda-tarpon",
+      "displayName": "Great barracuda & Atlantic tarpon",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Two big hunters that nothing here eats. Barracuda eat most of the food, so the diet is mostly theirs: small fish of many kinds. Functional group pooling 2 source groups: Atlantic tarpon and Great barracuda. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.112 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Killifishes (three kinds) 35.09%, Mojarras & grunts 24.71%, Herrings, anchovies, silversides & needlefish 23.13%, Mullets & hardhead halfbeak 14.78%, Clown goby, Gulf toadfish & hardhead catfish 1.765%, Blue crabs, spider crabs & mud crabs 0.5313%. Trophic level 3.90 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.112
+      },
+      "layout": {
+        "x": 37,
+        "y": 91.1
+      }
+    },
+    {
+      "id": "sharks-of-the-bay",
+      "displayName": "Lemon shark & bonnethead shark",
+      "kind": "functional-group",
+      "trophicLevel": 3.74,
+      "functionalRole": "top-consumer",
+      "description": "The bonnethead, a small hammerhead, eats most of the food: octopus, lobster, crabs and some seagrass. The lemon shark hunts fish, snook and gray snapper among them. Functional group pooling 2 source groups: Lemon shark and Bonnethead shark. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.069 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Spiny lobster & Caribbean reef octopus 46.97%, Blue crabs, spider crabs & mud crabs 27.41%, Pink shrimp & caridean shrimp 7.567%, Turtlegrass & other seagrass 7.118%, Gray snapper 2.544%, Clown goby, Gulf toadfish & hardhead catfish 2.036%, Pinfish & sheepshead 1.364%, Crevalle jack 1.254%, Common snook 0.8113%, Mullets & hardhead halfbeak 0.6638%, Mojarras & grunts 0.6269%, Seaweeds (Florida Bay) 0.5414%, Amphipods, brittle stars & other small bottom animals 0.523%, Worms, mussels & other bivalves 0.523%, Herrings, anchovies, silversides & needlefish 0.05532%. Trophic level 3.74 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.069
+      },
+      "layout": {
+        "x": 94,
+        "y": 86.5
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Ospreys, brown pelicans & bald eagles",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Large fish-eating birds, called seabirds in the source. They eat 7 groups, all of them fish. No group here eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.002 t/km² (Table 6.10 of the source). Diet by weight, from Table 6.3 of the source, scaled to 100%: Herrings, anchovies, silversides & needlefish 38.24%, Clown goby, Gulf toadfish & hardhead catfish 18.91%, Mullets & hardhead halfbeak 12.61%, Pinfish & sheepshead 10.4%, Spotted seatrout 10.4%, Mojarras & grunts 5.252%, Red drum 4.202%. Trophic level 4.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "snook",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0081
+    },
+    {
+      "prey": "gray-snapper",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0254
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0204
+    },
+    {
+      "prey": "crevalle-jack",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0125
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.2741
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0006
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0136
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0063
+    },
+    {
+      "prey": "mullets",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0066
+    },
+    {
+      "prey": "lobster-octopus",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.4697
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0757
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0052
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0052
+    },
+    {
+      "prey": "seagrass",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0712
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "sharks-of-the-bay",
+      "weight": 0.0054
+    },
+    {
+      "prey": "spotted-seatrout",
+      "predator": "seabirds",
+      "weight": 0.104
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.1891
+    },
+    {
+      "prey": "red-drum",
+      "predator": "seabirds",
+      "weight": 0.042
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "seabirds",
+      "weight": 0.3824
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "seabirds",
+      "weight": 0.104
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "seabirds",
+      "weight": 0.0525
+    },
+    {
+      "prey": "mullets",
+      "predator": "seabirds",
+      "weight": 0.1261
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "spotted-seatrout",
+      "weight": 0.182
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "spotted-seatrout",
+      "weight": 0.0031
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "spotted-seatrout",
+      "weight": 0.0039
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "spotted-seatrout",
+      "weight": 0.1562
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "spotted-seatrout",
+      "weight": 0.1562
+    },
+    {
+      "prey": "mullets",
+      "predator": "spotted-seatrout",
+      "weight": 0.0469
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "spotted-seatrout",
+      "weight": 0.4313
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "spotted-seatrout",
+      "weight": 0.0016
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "spotted-seatrout",
+      "weight": 0.0016
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "snook",
+      "weight": 0.038
+    },
+    {
+      "prey": "red-drum",
+      "predator": "snook",
+      "weight": 0.0875
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "snook",
+      "weight": 0.0297
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "snook",
+      "weight": 0.1073
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "snook",
+      "weight": 0.2277
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "snook",
+      "weight": 0.0941
+    },
+    {
+      "prey": "mullets",
+      "predator": "snook",
+      "weight": 0.3003
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "snook",
+      "weight": 0.1106
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "snook",
+      "weight": 0.0033
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "snook",
+      "weight": 0.0017
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "gray-snapper",
+      "weight": 0.0366
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "gray-snapper",
+      "weight": 0.1099
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "gray-snapper",
+      "weight": 0.0513
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "gray-snapper",
+      "weight": 0.0672
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "gray-snapper",
+      "weight": 0.0965
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "gray-snapper",
+      "weight": 0.6337
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "gray-snapper",
+      "weight": 0.0012
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "gray-snapper",
+      "weight": 0.0024
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "gray-snapper",
+      "weight": 0.0012
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "red-drum",
+      "weight": 0.1779
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "red-drum",
+      "weight": 0.0118
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "red-drum",
+      "weight": 0.3698
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "red-drum",
+      "weight": 0.0082
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "red-drum",
+      "weight": 0.0012
+    },
+    {
+      "prey": "killifishes",
+      "predator": "red-drum",
+      "weight": 0.0047
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "red-drum",
+      "weight": 0.3875
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "red-drum",
+      "weight": 0.0259
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "red-drum",
+      "weight": 0.0106
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "red-drum",
+      "weight": 0.0024
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "crevalle-jack",
+      "weight": 0.0317
+    },
+    {
+      "prey": "pinfish-sheepshead",
+      "predator": "crevalle-jack",
+      "weight": 0.7524
+    },
+    {
+      "prey": "killifishes",
+      "predator": "crevalle-jack",
+      "weight": 0.1175
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "crevalle-jack",
+      "weight": 0.0032
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "crevalle-jack",
+      "weight": 0.0079
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "crevalle-jack",
+      "weight": 0.0079
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "crevalle-jack",
+      "weight": 0.0794
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "barracuda-tarpon",
+      "weight": 0.2313
+    },
+    {
+      "prey": "killifishes",
+      "predator": "barracuda-tarpon",
+      "weight": 0.3509
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "barracuda-tarpon",
+      "weight": 0.0053
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "barracuda-tarpon",
+      "weight": 0.0176
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "barracuda-tarpon",
+      "weight": 0.2471
+    },
+    {
+      "prey": "mullets",
+      "predator": "barracuda-tarpon",
+      "weight": 0.1478
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "small-bottom-fish",
+      "weight": 0.0921
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "small-bottom-fish",
+      "weight": 0.0059
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "small-bottom-fish",
+      "weight": 0.0469
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "small-bottom-fish",
+      "weight": 0.371
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "small-bottom-fish",
+      "weight": 0.3136
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "small-bottom-fish",
+      "weight": 0.078
+    },
+    {
+      "prey": "zooplankton-of-the-bay",
+      "predator": "small-bottom-fish",
+      "weight": 0.0823
+    },
+    {
+      "prey": "seagrass",
+      "predator": "small-bottom-fish",
+      "weight": 0.0022
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "small-bottom-fish",
+      "weight": 0.0014
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "small-bottom-fish",
+      "weight": 0.0066
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0014
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0004
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.1564
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0046
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0042
+    },
+    {
+      "prey": "seagrass",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0911
+    },
+    {
+      "prey": "small-algae",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.0899
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.1107
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "crabs-of-the-bay",
+      "weight": 0.5394
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.0773
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.2402
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.1722
+    },
+    {
+      "prey": "seagrass",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.0191
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.4697
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "pinfish-sheepshead",
+      "weight": 0.0214
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "lobster-octopus",
+      "weight": 0.3803
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "lobster-octopus",
+      "weight": 0.0314
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "lobster-octopus",
+      "weight": 0.0349
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "lobster-octopus",
+      "weight": 0.0481
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "lobster-octopus",
+      "weight": 0.2387
+    },
+    {
+      "prey": "seagrass",
+      "predator": "lobster-octopus",
+      "weight": 0.0306
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "lobster-octopus",
+      "weight": 0.2152
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "small-schooling-fish",
+      "weight": 0.0006
+    },
+    {
+      "prey": "grunts-mojarras",
+      "predator": "small-schooling-fish",
+      "weight": 0.0003
+    },
+    {
+      "prey": "killifishes",
+      "predator": "small-schooling-fish",
+      "weight": 0.0035
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "small-schooling-fish",
+      "weight": 0.0029
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "small-schooling-fish",
+      "weight": 0.2273
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "small-schooling-fish",
+      "weight": 0.0501
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "small-schooling-fish",
+      "weight": 0.0214
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "small-schooling-fish",
+      "weight": 0.0006
+    },
+    {
+      "prey": "zooplankton-of-the-bay",
+      "predator": "small-schooling-fish",
+      "weight": 0.688
+    },
+    {
+      "prey": "small-algae",
+      "predator": "small-schooling-fish",
+      "weight": 0.0013
+    },
+    {
+      "prey": "crabs-of-the-bay",
+      "predator": "grunts-mojarras",
+      "weight": 0.0023
+    },
+    {
+      "prey": "shrimps-of-the-bay",
+      "predator": "grunts-mojarras",
+      "weight": 0.0008
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "grunts-mojarras",
+      "weight": 0.5844
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "grunts-mojarras",
+      "weight": 0.3133
+    },
+    {
+      "prey": "zooplankton-of-the-bay",
+      "predator": "grunts-mojarras",
+      "weight": 0.0882
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "grunts-mojarras",
+      "weight": 0.011
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "shrimps-of-the-bay",
+      "weight": 0.0073
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "shrimps-of-the-bay",
+      "weight": 0.0367
+    },
+    {
+      "prey": "small-algae",
+      "predator": "shrimps-of-the-bay",
+      "weight": 0.2373
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "shrimps-of-the-bay",
+      "weight": 0.6355
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "killifishes",
+      "weight": 0.3659
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "killifishes",
+      "weight": 0.2781
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "killifishes",
+      "weight": 0.2934
+    },
+    {
+      "prey": "zooplankton-of-the-bay",
+      "predator": "killifishes",
+      "weight": 0.0072
+    },
+    {
+      "prey": "seagrass",
+      "predator": "killifishes",
+      "weight": 0.0393
+    },
+    {
+      "prey": "small-algae",
+      "predator": "killifishes",
+      "weight": 0.0003
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "killifishes",
+      "weight": 0.0047
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "killifishes",
+      "weight": 0.0109
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "mullets",
+      "weight": 0.0023
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "mullets",
+      "weight": 0.0012
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "mullets",
+      "weight": 0.7637
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "mullets",
+      "weight": 0.2328
+    },
+    {
+      "prey": "worms-bivalves",
+      "predator": "small-crustaceans",
+      "weight": 0.0022
+    },
+    {
+      "prey": "snails-sponges",
+      "predator": "small-crustaceans",
+      "weight": 0.0011
+    },
+    {
+      "prey": "small-algae",
+      "predator": "small-crustaceans",
+      "weight": 0.0989
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "small-crustaceans",
+      "weight": 0.0022
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "small-crustaceans",
+      "weight": 0.8946
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "worms-bivalves",
+      "weight": 0.0144
+    },
+    {
+      "prey": "small-algae",
+      "predator": "worms-bivalves",
+      "weight": 0.3143
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "worms-bivalves",
+      "weight": 0.6713
+    },
+    {
+      "prey": "small-algae",
+      "predator": "zooplankton-of-the-bay",
+      "weight": 0.9844
+    },
+    {
+      "prey": "small-algae",
+      "predator": "snails-sponges",
+      "weight": 0.8721
+    },
+    {
+      "prey": "dead-leaves",
+      "predator": "snails-sponges",
+      "weight": 0.1279
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "meta": {
+    "id": "duke-forest-rotting-log-webs",
+    "name": "Duke Forest Rotting Pine Log",
+    "location": "Duke Forest, North Carolina, USA",
+    "biome": "terrestrial-forest",
+    "lat": 36.0164,
+    "lng": -78.9794,
+    "provenance": "empirical",
+    "tagline": "Life inside a dead pine more than three years on, where wood and fungi feed beetles, worms and slugs",
+    "citations": [
+      "Savely, H.E. (1939). Ecological Relations of Certain Animals in Dead Pine and Oak Logs. Ecological Monographs 9(3): 321–385. https://doi.org/10.2307/1943233",
+      "GlobalWeb food web database, web 183 (rotting pine logs, over 3 years). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Mangal ecological interactions database, network 1497 (savely_1939). https://mangal.io/api/v2/network/1497 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1943233",
+    "licenseNote": "Source & rights: the paper is behind a paywall and was not read. The links come from web 183 of the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb).\nHow far it was checked: a second open copy, Mangal network 1497, was compared link by link and gives the same 47 links.\nLinks left out: GlobalWeb also marks two links with -1 instead of 1, probably meaning uncertain: the unnamed larvae eating wood and eating fungi. Mangal leaves them out, and so does this page.\nWhich web: pine logs dead for more than three years. The study has separate webs for younger pine logs and for oak logs, which were not mixed in.\nNodes: 36 source nodes become 24. Six groups are merged (springtails, fly larvae, click beetles, darkling beetles, centipedes and millipedes). The members of each have exactly the same foods and predators, so nothing is lost.\nLinks: 27 qualitative edges. The other 20 are repeats created by those merges. None is weighted, and there is no self-feeding.\nUnnamed larvae: with the two uncertain links left out, no food is recorded for them, so they are placed at trophic level 2.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nNot recorded: Mangal marks the network as incomplete. Bacteria are not included.\nPin: Mangal’s point in Duke Forest.\nProvenance: empirical, because the links come from one field study.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "rotting-pine-wood",
+      "displayName": "Rotting pine wood",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The log itself, dead for more than three years. Functional group pooling the wood of all the pine logs studied, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Wood-rotting fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi growing through the log, the second main food here. Functional group pooling all of them, as the source does. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "springtails",
+      "displayName": "Springtails",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny jumping animals under the bark. Functional group pooling four source nodes (Entomobrya ligata, E. corticola, an unnamed Entomobrya and Isotoma sensibilis), to fit the page limit; their foods and their one predator are the same. Eats: Rotting pine wood, Wood-rotting fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "fly-larvae",
+      "displayName": "Fly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Maggots and midge larvae feeding on fungi in the wood. Functional group pooling three source nodes (non-biting midges, gall midges and long-legged flies), to fit the page limit; their food and their one predator are the same. Eats: Wood-rotting fungi. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "unnamed-larvae",
+      "displayName": "Unnamed larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insect larvae that the source did not identify, eaten by the ants and centipedes. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 94,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "leptura-larvae",
+      "displayName": "Leptura beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of a longhorn beetle, boring in the wood and hunted by the eyed click beetle. Functional group for the genus Leptura, because the source gives no species name. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "derobrachus-larvae",
+      "displayName": "Derobrachus brunneus larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of a large longhorn beetle, boring in the wood and hunted by the eyed click beetle. Life-stage group of all larvae of one species, as the source does. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "alaus-myops-larvae",
+      "displayName": "Alaus myops larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of an eyed click beetle, which hunt other beetle larvae inside the log. Life-stage group of all larvae of one species, as the source does. Eats: Leptura beetle larvae, Derobrachus brunneus larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "platysoma-lecontei",
+      "displayName": "Platysoma lecontei",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A flat hister beetle that slips under the bark to hunt fly larvae. Eats: Fly larvae. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "tachymenis-flavicauda",
+      "displayName": "Tachymenis flavicauda",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "The only recorded hunter of springtails here. The name is kept as the databases print it. It could not be matched to a known animal, so what kind of animal it is remains unclear. Eats: Springtails. Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 79.7
+      }
+    },
+    {
+      "id": "wood-feeding-click-beetles",
+      "displayName": "Wood-feeding click beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Click beetles living in the wood. Functional group pooling three source nodes (Orthostethus infuscatus, an unnamed Melanotus and Elater verticinus), to fit the page limit; all eat only the wood and none is recorded as prey. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 26,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "darkling-beetles",
+      "displayName": "Darkling beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Darkling beetles living in the wood. Functional group pooling three source nodes (Uloma punctulata, Xylopinus rufipes and Scotobates calcaratus), to fit the page limit; all eat only the wood and none is recorded as prey. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "horned-passalus",
+      "displayName": "Horned passalus beetle",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A large shiny black beetle that lives in family groups inside rotting logs. The source uses its older name Passalus cornutus. It feeds on the rotting wood, and nothing is recorded eating it. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Odontotaenius disjunctus"
+      ],
+      "layout": {
+        "x": 45,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "stag-beetle-larvae",
+      "displayName": "Stag beetle larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "White grubs of the reddish-brown stag beetle, named Pseudolucanus capreolus in the source. Life-stage group of all larvae of one species, as the source does. It feeds on the rotting wood, and nothing is recorded eating it. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "parcoblatta",
+      "displayName": "Parcoblatta wood cockroaches",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Native cockroaches that live under bark, recorded here on fungi only. Functional group for the genus Parcoblatta, because the source gives no species name. Eats: Wood-rotting fungi. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "leptothorax-curvispinosus",
+      "displayName": "Leptothorax curvispinosus",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A tiny ant that nests in dead wood and takes larvae. The database prints the name as Leptinothorax. Eats: Unnamed larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "ponera-coarctata",
+      "displayName": "Ponera coarctata",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A small ant that lives in tiny colonies in the wood and takes larvae. Eats: Unnamed larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "soil-centipedes",
+      "displayName": "Soil centipedes",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Long thin centipedes that follow tunnels in the wood to hunt larvae. Functional group pooling two source nodes (Geophilus varians and Linotaenia bidens), to fit the page limit; their prey is the same. Eats: Unnamed larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "millipedes",
+      "displayName": "Millipedes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Slow many-legged animals that chew the soft wood. Functional group pooling three source nodes (Cambala annulata, Polydesmus serratus and Fontaria coriacea), to fit the page limit; all eat only the wood and none is recorded as prey. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 31.7
+      }
+    },
+    {
+      "id": "earthworms",
+      "displayName": "Earthworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Earthworms that move into the log once it is soft. Functional group for the family Lumbricidae, because the source could not identify them further. Eats: Rotting pine wood. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 74,
+        "y": 41.7
+      }
+    },
+    {
+      "id": "zonitoides-arboreus",
+      "displayName": "Zonitoides arboreus",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A small land snail that eats wood and fungi. Eats: Rotting pine wood, Wood-rotting fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "philomycus-carolinensis",
+      "displayName": "Philomycus carolinensis",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A slug that eats wood and fungi. Eats: Rotting pine wood, Wood-rotting fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "polygyra-thyroidus",
+      "displayName": "Polygyra thyroidus",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A land snail that eats wood and fungi. The database prints the name as Polygyra thyriodes. Eats: Rotting pine wood, Wood-rotting fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 89,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "uropoda-mites",
+      "displayName": "Uropoda mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tortoise-shaped mites, recorded here on fungi. Functional group for the genus Uropoda, because the source gives no species name. Eats: Wood-rotting fungi. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 65.3
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "fungi",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "springtails",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "leptura-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "derobrachus-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "leptura-larvae",
+      "predator": "alaus-myops-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "derobrachus-larvae",
+      "predator": "alaus-myops-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "platysoma-lecontei",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails",
+      "predator": "tachymenis-flavicauda",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "wood-feeding-click-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "darkling-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "horned-passalus",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "stag-beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "parcoblatta",
+      "qualitative": true
+    },
+    {
+      "prey": "unnamed-larvae",
+      "predator": "leptothorax-curvispinosus",
+      "qualitative": true
+    },
+    {
+      "prey": "unnamed-larvae",
+      "predator": "ponera-coarctata",
+      "qualitative": true
+    },
+    {
+      "prey": "unnamed-larvae",
+      "predator": "soil-centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "millipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "earthworms",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "zonitoides-arboreus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "zonitoides-arboreus",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "philomycus-carolinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "philomycus-carolinensis",
+      "qualitative": true
+    },
+    {
+      "prey": "rotting-pine-wood",
+      "predator": "polygyra-thyroidus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "polygyra-thyroidus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "uropoda-mites",
+      "qualitative": true
+    }
+  ]
+}

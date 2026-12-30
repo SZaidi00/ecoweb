@@ -1,0 +1,873 @@
+{
+  "meta": {
+    "id": "es-george-amphibian-pond-web",
+    "name": "Michigan Salamander Ponds",
+    "location": "Woodland ponds, Edwin S. George Reserve, Michigan, USA",
+    "biome": "freshwater",
+    "lat": 42.4548,
+    "lng": -84.0,
+    "provenance": "composite",
+    "tagline": "Tiger salamander larvae eat three smaller kinds of salamander in these small woodland ponds",
+    "citations": [
+      "Wilbur, H.M. (1972). Competition, predation, and the structure of the Ambystoma-Rana sylvatica community. Ecology 53(1): 3–21. https://doi.org/10.2307/1935707",
+      "Mangal ecological interactions database, network 1523 (wilbur_1972). https://mangal.io/api/v2/network/1523 (digital copy of the food web)",
+      "GlobalWeb food web database, web 84 (ponds, Edwin S. George Reserve, Michigan). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1935707",
+    "licenseNote": "Source & rights: Wilbur (1972) was not read beyond its summary, because no open copy could be opened from here. The links come from the open Mangal database (dataset 139, network 1523, https://mangal.io/api/v2/network/1523).\nHow far it was checked: a second open copy, web 84 in the GlobalWeb database, was compared link by link and gives the same 107 feeding links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 24 source nodes are kept one to one. None was merged or split.\nLinks: 107 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation, gut content and literature\" for every link.\nLinks left out: six links in Mangal are marked as competition (between the three smaller salamanders, and between them and wood frog tadpoles). They are not feeding, so they are not drawn. The GlobalWeb copy does not have them either.\nUnclear type: the seven links from attached algae to small animals are marked \"unspecified\" in Mangal. They are kept as feeding, as in the GlobalWeb copy.\nShort names: the source writes A. maculatum and A. tremblayi. They are read as Ambystoma, the genus the paper is about.\nPin: the point given by Mangal, inside the reserve.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database says the links come partly from literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Pond detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead leaves and other dead matter on the pond floor, and the only food recorded for wood frog tadpoles. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "periphyton",
+      "displayName": "Periphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The film of algae on plants, stones and mud. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "daphnia",
+      "displayName": "Daphnia water fleas",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting crustaceans (Daphnia pulex) that strain food from the water. Eats dead matter, attached algae and drifting algae in this web. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Daphnia pulex"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Tendipes midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges. Eats dead matter, attached algae and drifting algae in this web. Functional group for the genus Tendipes, an older name for Chironomus, because the source gives no species name. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 19,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like crustaceans. Eats dead matter, attached algae and drifting algae in this web. Functional group pooling all of them, as the source does. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "ostracods",
+      "displayName": "Ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans inside a two-part shell. Eats dead matter, attached algae and drifting algae in this web. Functional group pooling all of them, as the source does. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "water-boatmen",
+      "displayName": "Water boatmen",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Swimming bugs with oar-like legs. Eats dead matter, attached algae and drifting algae in this web. Functional group pooling the family Corixidae, as the source does. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 56,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "Pond snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails, eaten only by the salamanders and the newt here. Eats dead matter, attached algae and drifting algae in this web. Functional group pooling all of them, as the source does. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 81,
+        "y": 28.6
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Pond clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small clams, eaten only by the salamanders and the newt here. Eats dead matter, attached algae and drifting algae in this web. Functional group pooling all of them, named pelecypods in the source. Eats: Pond detritus, Periphyton, Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "wood-frog-tadpoles",
+      "displayName": "Wood frog tadpoles",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tadpoles of the wood frog (Rana sylvatica in the source, also called Lithobates sylvaticus). In this web they eat only detritus. The tiger salamander and the Dytiscus beetle eat them. Eats: Pond detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rana sylvatica",
+        "Lithobates sylvaticus"
+      ],
+      "layout": {
+        "x": 69,
+        "y": 38.6
+      }
+    },
+    {
+      "id": "phantom-midge",
+      "displayName": "Chaoborus phantom midges",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "See-through midge larvae that hang in the water and hunt. It hunts the same five kinds of small animal as the other water hunters here. Functional group for the genus Chaoborus, because the source gives no species name. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 54.2
+      }
+    },
+    {
+      "id": "acilius-beetles",
+      "displayName": "Acilius diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Medium-sized diving beetles. It hunts the same five kinds of small animal as the other water hunters here. Functional group for the genus Acilius, because the source gives no species name. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 64.2
+      }
+    },
+    {
+      "id": "water-mites",
+      "displayName": "Water mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small, often red mites that swim. It hunts the same five kinds of small animal as the other water hunters here. Functional group pooling all of them, named Hydracarina in the source. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 54.2
+      }
+    },
+    {
+      "id": "dragonfly-larvae",
+      "displayName": "Dragonfly & damselfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters that seize prey with a folding lower lip. It hunts the same five kinds of small animal as the other water hunters here. Functional group pooling the order Odonata, as the source does. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 17,
+        "y": 64.2
+      }
+    },
+    {
+      "id": "water-scorpions",
+      "displayName": "Ranatra water stick insects",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Thin, stick-like water bugs that wait for prey. It hunts the same five kinds of small animal as the other water hunters here. Functional group for the genus Ranatra, because the source gives no species name. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 54.2
+      }
+    },
+    {
+      "id": "giant-water-bugs",
+      "displayName": "Belostoma giant water bugs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large flat bugs with grasping front legs. It hunts the same five kinds of small animal as the other water hunters here. Functional group for the genus Belostoma, because the source gives no species name. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 39,
+        "y": 64.2
+      }
+    },
+    {
+      "id": "blue-spotted-salamander",
+      "displayName": "Blue-spotted salamander larvae",
+      "kind": "species",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of Ambystoma laterale, one of the species raised in pens in this study. They have 9 kinds of food here. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen, Pond snails, Pond clams, Chaoborus phantom midges, Acilius diving beetles. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ambystoma laterale"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 59.8
+      }
+    },
+    {
+      "id": "spotted-salamander",
+      "displayName": "Spotted salamander larvae",
+      "kind": "species",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of Ambystoma maculatum, with 9 kinds of food here. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen, Pond snails, Pond clams, Chaoborus phantom midges, Acilius diving beetles. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ambystoma maculatum"
+      ],
+      "layout": {
+        "x": 83,
+        "y": 69.8
+      }
+    },
+    {
+      "id": "tremblay-salamander",
+      "displayName": "Tremblay’s salamander larvae",
+      "kind": "species",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of an all-female salamander, named A. tremblayi in the source, with 9 kinds of food here. Many biologists now treat these animals as hybrids rather than a species. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen, Pond snails, Pond clams, Chaoborus phantom midges, Acilius diving beetles. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ambystoma tremblayi"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 59.8
+      }
+    },
+    {
+      "id": "dytiscus-beetles",
+      "displayName": "Dytiscus diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Large diving beetles that take tadpoles and the smaller water hunters, 7 kinds of prey here. Functional group for the genus Dytiscus, because the source gives no species name. Eats: Wood frog tadpoles, Chaoborus phantom midges, Acilius diving beetles, Water mites, Dragonfly & damselfly larvae, Ranatra water stick insects, Belostoma giant water bugs. Trophic level 3.86 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 81.2
+      }
+    },
+    {
+      "id": "tiger-salamander",
+      "displayName": "Tiger salamander larvae",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Larvae of Ambystoma tigrinum. In this web they eat the three smaller salamanders, wood frog tadpoles, Dytiscus beetles, snails and clams. Eats: Pond snails, Pond clams, Wood frog tadpoles, Blue-spotted salamander larvae, Spotted salamander larvae, Tremblay’s salamander larvae, Dytiscus diving beetles. Trophic level 3.79 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ambystoma tigrinum"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 79.4
+      }
+    },
+    {
+      "id": "eastern-newt",
+      "displayName": "Eastern newt",
+      "kind": "species",
+      "trophicLevel": 3.39,
+      "functionalRole": "top-consumer",
+      "description": "A newt (Notophthalmus viridescens) with 10 kinds of food. Nothing is recorded eating it here. Eats: Daphnia water fleas, Tendipes midge larvae, Amphipods, Ostracods, Water boatmen, Pond snails, Pond clams, Chaoborus phantom midges, Acilius diving beetles, Dytiscus diving beetles. Trophic level 3.39 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Notophthalmus viridescens"
+      ],
+      "layout": {
+        "x": 70,
+        "y": 69.2
+      }
+    },
+    {
+      "id": "salamander-leech",
+      "displayName": "Salamander leech",
+      "kind": "species",
+      "trophicLevel": 4.36,
+      "functionalRole": "top-consumer",
+      "description": "A leech (Batracobdella picta) recorded here feeding on all four kinds of salamander larvae. Eats: Blue-spotted salamander larvae, Spotted salamander larvae, Tremblay’s salamander larvae, Tiger salamander larvae. Trophic level 4.36 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Batracobdella picta"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "daphnia",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "daphnia",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "daphnia",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "wood-frog-tadpoles",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "phantom-midge",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "phantom-midge",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "phantom-midge",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "phantom-midge",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "phantom-midge",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "acilius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "acilius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "acilius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "acilius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "acilius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "water-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "water-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "water-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "water-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "dragonfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "dragonfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "dragonfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "dragonfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "dragonfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "water-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "water-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "water-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "water-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midge",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "acilius-beetles",
+      "predator": "blue-spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midge",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "acilius-beetles",
+      "predator": "spotted-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midge",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "acilius-beetles",
+      "predator": "tremblay-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-frog-tadpoles",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midge",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "acilius-beetles",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-mites",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonfly-larvae",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-scorpions",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "giant-water-bugs",
+      "predator": "dytiscus-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "wood-frog-tadpoles",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-spotted-salamander",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "spotted-salamander",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "tremblay-salamander",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "dytiscus-beetles",
+      "predator": "tiger-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "daphnia",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "amphipods",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midge",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "acilius-beetles",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "dytiscus-beetles",
+      "predator": "eastern-newt",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-spotted-salamander",
+      "predator": "salamander-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "spotted-salamander",
+      "predator": "salamander-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "tremblay-salamander",
+      "predator": "salamander-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "tiger-salamander",
+      "predator": "salamander-leech",
+      "qualitative": true
+    }
+  ]
+}
