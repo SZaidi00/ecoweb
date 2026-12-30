@@ -695,6 +695,16 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Sanak Island Shore',
+    href: 'https://doi.org/10.1038/srep21179',
+    note: 'Dunne et al. 2016, Scientific Reports 6:21179 (CC BY 4.0; links from the Netzschleuder copy of the data, intertidal web). 235 source groups are grouped into 25 nodes with 238 qualitative links. Composite badge, because the links were gathered from many sources.',
+  },
+  {
+    name: 'Narragansett Bay',
+    href: 'https://doi.org/10.3354/meps13505',
+    note: 'Innes-Gold et al. 2020, Marine Ecology Progress Series 654:17–33. The 2014–2018 diet table of the paper was used. 15 nodes and 67 weighted links. Composite badge, because the diets come from many published studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {

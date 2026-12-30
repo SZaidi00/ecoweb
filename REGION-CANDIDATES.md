@@ -74,8 +74,8 @@ Stage 2 verification.
 | `varanger-peninsula-coat` | Norway — sub-Arctic tundra | 2 | verified |
 | `barrow-ibp-tundra` | USA (Alaska) — coastal tundra | 2 | verified |
 | `svalbard-metaweb` | Norway — Svalbard | 2 | verified |
-| `narragansett-bay` | USA — Rhode Island estuary | 2 | verified |
-| `sanak-intertidal` | USA — Aleutian intertidal (humans in the web) | 2 | verified |
+| `narragansett-bay` | USA — Rhode Island estuary | 2 | implemented 2026-12-28 |
+| `sanak-intertidal` | USA — Aleutian intertidal (humans in the web) | 2 | implemented 2026-12-27 |
 | `yellowstone-composite` | USA — Wyoming montane (composite) | 2 | verified |
 | `yellow-river-estuary` | China — Yellow River estuary | 1 | verified |
 | `nepenthes-ampullaria-web` | Malaysia — pitcher-plant phytotelm | 1 | verified |
