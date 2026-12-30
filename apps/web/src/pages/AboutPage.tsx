@@ -695,6 +695,26 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Porto da Cruz Tide Pool',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066 (CC BY; links from the CC BY 4.0 GATEWAy v1.0 database, pool PC1P1). One pool at Porto da Cruz is shown. All 22 source nodes are kept with 88 qualitative links. Composite badge, because the diets were taken from published studies.',
+  },
+  {
+    name: 'Cape Verde Shelf',
+    href: 'http://www.seaaroundus.org/doc/publications/books-and-reports/2004/Palomares-et-al-west-africa-ecosystems.pdf',
+    note: 'Stobberup, Ramos & Coelho 2004, Fisheries Centre Research Reports 12(7):39–56. 31 groups are pooled into 25 nodes with 160 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
+    name: 'Madeira Open Ocean',
+    href: 'https://doi.org/10.1016/j.marenvres.2024.106382',
+    note: 'Romero et al. 2024, Marine Environmental Research 195:106382. The diet table of the supplement was used. 51 groups are pooled into 25 nodes with 136 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
+    name: 'Azores Open Ocean (1997)',
+    href: 'https://doi.org/10.3389/fmars.2016.00245',
+    note: 'Morato et al. 2016, Frontiers in Marine Science 3:245 (CC BY). The supplement describes every diet in words. These are the starting diets, before the model was balanced. 45 groups are pooled into 25 nodes with 163 weighted links. Composite badge, because many diets come from an earlier model and from other seas.',
+  },
 ]
 
 function ArrowUpRightIcon() {
