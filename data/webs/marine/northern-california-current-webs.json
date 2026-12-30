@@ -1,0 +1,1471 @@
+{
+  "meta": {
+    "id": "northern-california-current-webs",
+    "name": "Northern California Current, 2003",
+    "location": "Shelf waters off Oregon and Washington, USA",
+    "biome": "marine",
+    "lat": 45.2,
+    "lng": -125.0,
+    "provenance": "composite",
+    "tagline": "Krill carry the energy of drifting algae up to salmon, hake, seabirds and whales off Oregon",
+    "citations": [
+      "Ruzicka, J.J., Brodeur, R.D., Emmett, R.L. et al. (2012). Interannual variability in the Northern California Current food web structure: changes in energy flow pathways and the role of forage fish, euphausiids, and jellyfish. Progress in Oceanography 102: 19–41. https://doi.org/10.1016/j.pocean.2012.02.002",
+      "Mangal ecological interactions database, network 2470 (2003_ruzicka_2012). https://mangal.io/api/v2/network/2470 (digital copy of the food web)",
+      "GlobalWeb food web database, web 320 (Northern California Current, 2003). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.pocean.2012.02.002",
+    "licenseNote": "Source & rights: Ruzicka and co-authors (2012) is behind a paywall and was not read beyond its summary. The diets come from the open Mangal database (dataset 80, network 2470, https://mangal.io/api/v2/network/2470).\nHow far it was checked: a second open copy, web 320 in the GlobalWeb database, was compared link by link and gives the same links and weights.\nWhich model: the paper has one model for each year from 2003 to 2007. This is 2003 only, for the upwelling season from April to September.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 77 source groups become 25. The groups were chosen by the curator with the help of the source’s own group codes. No source group was split.\nLinks: 228 weighted edges, none qualitative, from 1,277 in the source.\nHow diets were joined: a node with several members gets the plain average of their diets, because Mangal holds no amounts eaten to weigh them by. Rare members therefore count as much as common ones.\nLeft out: feeding within a node, in 12 nodes (Other large zooplankton & shrimps 5.367%, Jellyfish 10.23%, Sharks, dogfish, skates & rays 0.28%, Sablefish, lingcod, cod & other bottom fish 8.608%, Flatfish 3.1%, Crabs, clams & other seabed animals 27.94%, Bottom shrimps & mysids 6.733%, Seabirds 0.125%, Squid & octopus 0.1%, Young salmon 0.0925%, Rockfish 0.68%, Young rockfish & other young fish 2.085%). Also left out: food from outside the area, 4.25% of the seabird diet, and 5 shares below 0.05%. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.72–1.00; the gaps are the parts left out.\nTrophic levels: calculated from the 77-group diets, with algae, detritus and fishing waste at 1, then averaged over the members of each node. Invertebrate eggs and fish eggs have no food in the source, so they do not count in these averages.\nBiomass: not given, because Mangal does not hold it.\nPin: a point off Oregon, inside the model area (42.00 to 48.34 degrees north).\nBadge: composite. This is a whole-ecosystem model, and Mangal gives \"model\" as the method for every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling two source groups, large and small drifting algae. Rising cold water full of nutrients feeds them in spring and summer. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus-offal",
+      "displayName": "Detritus & fishing waste",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling three source groups: dead matter in the water, dead matter on the sea floor, and offal thrown back by fishing boats. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "micro-zooplankton",
+      "displayName": "Micro-zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest drifting animals and single-celled hunters. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Detritus & fishing waste 60%, Phytoplankton 40%. Trophic level 2.00 is calculated from the diets in the source.",
+      "layout": {
+        "x": 68,
+        "y": 31.6
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny drifting crustaceans. Functional group pooling two source groups, large and small copepods. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Phytoplankton 65%, Micro-zooplankton 35%. Trophic level 2.35 is calculated from the diets in the source.",
+      "layout": {
+        "x": 11,
+        "y": 39.8
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, one for each species: Euphausia pacifica and Thysanoessa spinifera. The paper found krill to be the more important path of energy to larger animals. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Phytoplankton 53.5%, Micro-zooplankton 30%, Detritus & fishing waste 7.5%, Eggs & larvae of small animals 4.78%, Copepods 4.22%. Trophic level 2.42 is calculated from the diets in the source.",
+      "layout": {
+        "x": 37,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, small and large jellyfish. The paper calls them a loss for the food web, because little of what they eat is passed on. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Phytoplankton 26.25%, Copepods 21.15%, Eggs & larvae of small animals 17%, Micro-zooplankton 12.5%, Other large zooplankton & shrimps 7.865%, Detritus & fishing waste 5%. The table also gives 10.23% of feeding within the group itself, which is not drawn. Trophic level 2.89 is calculated from the diets in the source.",
+      "layout": {
+        "x": 67,
+        "y": 52.5
+      }
+    },
+    {
+      "id": "eggs-larvae",
+      "displayName": "Eggs & larvae of small animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups: small invertebrate larvae, invertebrate eggs and fish eggs. The two egg groups have no food in the source. Diet by weight, from the Mangal copy of the source: Phytoplankton 60%, Micro-zooplankton 40%. Trophic level 2.40 is calculated from the diets in the source.",
+      "layout": {
+        "x": 63,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "other-zooplankton",
+      "displayName": "Other large zooplankton & shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.88,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling four source groups: pteropods, amphipods, shrimps that swim in open water, and other large zooplankton. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Phytoplankton 32.95%, Copepods 22.98%, Micro-zooplankton 14.78%, Eggs & larvae of small animals 14.06%, Krill 7.675%, Detritus & fishing waste 1.01%, Bottom shrimps & mysids 0.765%, Jellyfish 0.41%. The table also gives 5.367% of feeding within the group itself, which is not drawn. Trophic level 2.88 is calculated from the diets in the source.",
+      "layout": {
+        "x": 15,
+        "y": 52.3
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling all cephalopods, as the source does. Krill is their biggest food. Diet by weight, from the Mangal copy of the source: Krill 45%, Other large zooplankton & shrimps 35.42%, Copepods 5.84%, Herring, anchovy, smelt & other small fish 5.37%, Eggs & larvae of small animals 3.15%, Bottom shrimps & mysids 2.18%, Pacific sardine 1.67%, Young rockfish & other young fish 1.2%, Young salmon 0.07%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 3.63 is calculated from the diets in the source.",
+      "layout": {
+        "x": 76,
+        "y": 70.0
+      }
+    },
+    {
+      "id": "sardine",
+      "displayName": "Pacific sardine",
+      "kind": "species",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "A schooling fish (Sardinops sagax). It is 37.95% of the food of adult salmon in this model of 2003. Diet by weight, from the Mangal copy of the source: Krill 40.25%, Phytoplankton 30.19%, Other large zooplankton & shrimps 11.58%, Copepods 10.85%, Eggs & larvae of small animals 6.86%, Jellyfish 0.17%, Young rockfish & other young fish 0.1%. Trophic level 3.06 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Sardinops sagax"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 56.5
+      }
+    },
+    {
+      "id": "other-forage-fish",
+      "displayName": "Herring, anchovy, smelt & other small fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling six source groups: smelts, shad, herring, anchovy, saury and mid-water fish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Krill 48.85%, Other large zooplankton & shrimps 14.31%, Copepods 10.46%, Phytoplankton 10.4%, Eggs & larvae of small animals 7.297%, Young rockfish & other young fish 6.455%, Jellyfish 2.04%, Squid & octopus 0.155%. Trophic level 3.40 is calculated from the diets in the source.",
+      "layout": {
+        "x": 24,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "young-fish",
+      "displayName": "Young rockfish & other young fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, young rockfish and the young of other fish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Copepods 39.17%, Eggs & larvae of small animals 22.68%, Other large zooplankton & shrimps 20.96%, Krill 6.265%, Phytoplankton 5.16%, Crabs, clams & other seabed animals 2.065%, Jellyfish 1.1%, Bottom shrimps & mysids 0.52%. The table also gives 2.085% of feeding within the group itself, which is not drawn. Trophic level 3.46 is calculated from the diets in the source.",
+      "layout": {
+        "x": 50,
+        "y": 66.0
+      }
+    },
+    {
+      "id": "young-salmon",
+      "displayName": "Young salmon",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling four source groups of salmon in their first year or so at sea. Other young fish are 53.23% of their food. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Young rockfish & other young fish 53.23%, Other large zooplankton & shrimps 13.21%, Krill 9.918%, Herring, anchovy, smelt & other small fish 6.682%, Eggs & larvae of small animals 4.675%, Crabs, clams & other seabed animals 4.07%, Copepods 3.538%, Bottom shrimps & mysids 1.925%, Squid & octopus 1.778%, Jellyfish 0.8725%. The table also gives 0.0925% of feeding within the group itself, which is not drawn. Trophic level 4.10 is calculated from the diets in the source.",
+      "layout": {
+        "x": 85,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "adult-salmon",
+      "displayName": "Adult salmon",
+      "kind": "functional-group",
+      "trophicLevel": 3.99,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: coho, Chinook and other salmon. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Pacific sardine 37.95%, Krill 15.9%, Other large zooplankton & shrimps 12.88%, Herring, anchovy, smelt & other small fish 11.9%, Squid & octopus 7.287%, Young rockfish & other young fish 6.623%, Copepods 3.953%, Jellyfish 2.61%, Young salmon 0.39%, Pacific hake 0.3333%, Sablefish, lingcod, cod & other bottom fish 0.1667%. Trophic level 3.99 is calculated from the diets in the source.",
+      "layout": {
+        "x": 28,
+        "y": 78.4
+      }
+    },
+    {
+      "id": "hake",
+      "displayName": "Pacific hake",
+      "kind": "species",
+      "trophicLevel": 3.73,
+      "functionalRole": "top-consumer",
+      "description": "A large cod-like fish (Merluccius productus). Krill is 55.44% of its food. Diet by weight, from the Mangal copy of the source: Krill 55.44%, Pacific sardine 27.74%, Herring, anchovy, smelt & other small fish 8.16%, Squid & octopus 2.52%, Young rockfish & other young fish 2.52%, Bottom shrimps & mysids 1.91%, Other large zooplankton & shrimps 1.01%, Young salmon 0.28%, Jellyfish 0.21%, Flatfish 0.1%, Sablefish, lingcod, cod & other bottom fish 0.1%. Trophic level 3.73 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Merluccius productus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 72.3
+      }
+    },
+    {
+      "id": "rockfish",
+      "displayName": "Rockfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.88,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: rockfish that eat plankton, fish and seabed animals. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Krill 26.17%, Other large zooplankton & shrimps 17.51%, Bottom shrimps & mysids 17.29%, Crabs, clams & other seabed animals 16.59%, Pacific sardine 7.81%, Herring, anchovy, smelt & other small fish 4.793%, Young rockfish & other young fish 2.973%, Flatfish 2.167%, Sablefish, lingcod, cod & other bottom fish 1.71%, Copepods 0.9833%, Squid & octopus 0.57%, Eggs & larvae of small animals 0.53%, Jellyfish 0.14%, Young salmon 0.08%. The table also gives 0.68% of feeding within the group itself, which is not drawn. Trophic level 3.88 is calculated from the diets in the source.",
+      "layout": {
+        "x": 65,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "mackerels",
+      "displayName": "Jack & Pacific mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.69,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, one for each fish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Krill 61.35%, Pacific sardine 9.765%, Other large zooplankton & shrimps 8.605%, Young rockfish & other young fish 6.145%, Squid & octopus 4.445%, Herring, anchovy, smelt & other small fish 2.83%, Copepods 2.76%, Bottom shrimps & mysids 1.805%, Eggs & larvae of small animals 1.59%, Jellyfish 0.595%, Young salmon 0.095%. Trophic level 3.69 is calculated from the diets in the source.",
+      "layout": {
+        "x": 6,
+        "y": 71.4
+      }
+    },
+    {
+      "id": "sharks-skates",
+      "displayName": "Sharks, dogfish, skates & rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: sharks, dogfish, and skates and rays. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Crabs, clams & other seabed animals 23.05%, Pacific hake 14.04%, Pacific sardine 12.68%, Flatfish 12.17%, Krill 8.667%, Bottom shrimps & mysids 7.533%, Young rockfish & other young fish 6.493%, Herring, anchovy, smelt & other small fish 4.523%, Sablefish, lingcod, cod & other bottom fish 2.37%, Rockfish 2.06%, Jack & Pacific mackerel 1.84%, Adult salmon 1.673%, Squid & octopus 1.52%, Other large zooplankton & shrimps 0.68%, Jellyfish 0.2233%, Young salmon 0.13%, Detritus & fishing waste 0.06667%. The table also gives 0.28% of feeding within the group itself, which is not drawn. Trophic level 4.13 is calculated from the diets in the source.",
+      "layout": {
+        "x": 50,
+        "y": 81.7
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: flatfish that feed in the water, flatfish that feed on the bottom, and small flatfish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Crabs, clams & other seabed animals 45.29%, Bottom shrimps & mysids 18.34%, Krill 6.697%, Pacific sardine 5.93%, Pacific hake 5%, Sablefish, lingcod, cod & other bottom fish 4.54%, Herring, anchovy, smelt & other small fish 2.737%, Copepods 1.967%, Young rockfish & other young fish 1.67%, Eggs & larvae of small animals 1.057%, Adult salmon 0.8333%, Detritus & fishing waste 0.77%, Other large zooplankton & shrimps 0.7%, Rockfish 0.6667%, Squid & octopus 0.5%, Jellyfish 0.1133%, Young salmon 0.07667%. The table also gives 3.1% of feeding within the group itself, which is not drawn. Trophic level 3.70 is calculated from the diets in the source.",
+      "layout": {
+        "x": 28,
+        "y": 71.6
+      }
+    },
+    {
+      "id": "other-bottom-fish",
+      "displayName": "Sablefish, lingcod, cod & other bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling five source groups: sablefish, lingcod and greenling, the cod family, grenadiers and small bottom fish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Crabs, clams & other seabed animals 30.67%, Bottom shrimps & mysids 12.08%, Squid & octopus 10.51%, Krill 7.444%, Pacific sardine 6.858%, Pacific hake 5.768%, Detritus & fishing waste 4.058%, Young rockfish & other young fish 3.826%, Flatfish 3.704%, Herring, anchovy, smelt & other small fish 3.218%, Rockfish 1.848%, Jellyfish 0.456%, Other large zooplankton & shrimps 0.3%, Copepods 0.266%, Eggs & larvae of small animals 0.144%, Adult salmon 0.128%, Young salmon 0.074%. The table also gives 8.608% of feeding within the group itself, which is not drawn. Trophic level 3.92 is calculated from the diets in the source.",
+      "layout": {
+        "x": 95,
+        "y": 76.8
+      }
+    },
+    {
+      "id": "seabed-animals-crabs",
+      "displayName": "Crabs, clams & other seabed animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling eight source groups, among them Dungeness crab, Tanner crab, clams, sea stars and their kin, and animals that live in the mud. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Detritus & fishing waste 65.69%, Bottom shrimps & mysids 2.5%, Phytoplankton 1.625%, Young rockfish & other young fish 0.5625%, Micro-zooplankton 0.5%, Krill 0.3125%, Herring, anchovy, smelt & other small fish 0.3075%, Sablefish, lingcod, cod & other bottom fish 0.1875%, Squid & octopus 0.125%, Flatfish 0.125%, Eggs & larvae of small animals 0.085%. The table also gives 27.94% of feeding within the group itself, which is not drawn. Trophic level 2.42 is calculated from the diets in the source.",
+      "layout": {
+        "x": 89,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "bottom-shrimps-mysids",
+      "displayName": "Bottom shrimps & mysids",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: Pandalus shrimps, other shrimps of the sea floor, and mysids. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Crabs, clams & other seabed animals 41.07%, Detritus & fishing waste 28.33%, Krill 11.71%, Copepods 5.523%, Eggs & larvae of small animals 3.81%, Other large zooplankton & shrimps 2.663%, Young rockfish & other young fish 0.1667%. The table also gives 6.733% of feeding within the group itself, which is not drawn. Trophic level 2.90 is calculated from the diets in the source.",
+      "layout": {
+        "x": 93,
+        "y": 52.8
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.01,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling eight source groups, from shearwaters and murres to gulls and storm-petrels. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Pacific sardine 32.94%, Herring, anchovy, smelt & other small fish 20.29%, Squid & octopus 14.16%, Other large zooplankton & shrimps 6.646%, Krill 6.619%, Copepods 4.627%, Detritus & fishing waste 3.405%, Sablefish, lingcod, cod & other bottom fish 2.726%, Flatfish 1.751%, Eggs & larvae of small animals 1.101%, Young salmon 0.5125%, Crabs, clams & other seabed animals 0.375%, Pacific hake 0.175%, Jellyfish 0.1713%, Bottom shrimps & mysids 0.1125%. The table also gives 0.125% of feeding within the group itself, which is not drawn. Trophic level 4.01 is calculated from the diets in the source.",
+      "layout": {
+        "x": 75,
+        "y": 78.9
+      }
+    },
+    {
+      "id": "seals",
+      "displayName": "Seals & sea lions",
+      "kind": "functional-group",
+      "trophicLevel": 4.65,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, small and large pinnipeds. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Flatfish 15.65%, Pacific hake 14%, Sharks, dogfish, skates & rays 13.5%, Herring, anchovy, smelt & other small fish 11.43%, Sablefish, lingcod, cod & other bottom fish 9.8%, Jack & Pacific mackerel 9%, Rockfish 8.92%, Pacific sardine 8.875%, Adult salmon 5.495%, Crabs, clams & other seabed animals 1.985%, Squid & octopus 1.1%, Young salmon 0.23%. Trophic level 4.65 is calculated from the diets in the source.",
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "whales",
+      "displayName": "Whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: gray whales, other baleen whales and toothed whales. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Bottom shrimps & mysids 27.17%, Krill 18.33%, Pacific sardine 14.09%, Squid & octopus 7.833%, Other large zooplankton & shrimps 7%, Herring, anchovy, smelt & other small fish 6.423%, Crabs, clams & other seabed animals 5.633%, Pacific hake 5%, Young rockfish & other young fish 2%, Rockfish 1.47%, Jack & Pacific mackerel 1.333%, Flatfish 1.133%, Sablefish, lingcod, cod & other bottom fish 1%, Adult salmon 0.67%, Sharks, dogfish, skates & rays 0.4%, Copepods 0.2167%, Eggs & larvae of small animals 0.15%, Young salmon 0.1467%. Trophic level 3.98 is calculated from the diets in the source.",
+      "layout": {
+        "x": 6,
+        "y": 78.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "other-zooplankton",
+      "weight": 0.3295
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "other-zooplankton",
+      "weight": 0.0101
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "other-zooplankton",
+      "weight": 0.1406
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "other-zooplankton",
+      "weight": 0.1478
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-zooplankton",
+      "weight": 0.2298
+    },
+    {
+      "prey": "krill",
+      "predator": "other-zooplankton",
+      "weight": 0.0767
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "other-zooplankton",
+      "weight": 0.0077
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "other-zooplankton",
+      "weight": 0.0041
+    },
+    {
+      "prey": "sharks-skates",
+      "predator": "whales",
+      "weight": 0.004
+    },
+    {
+      "prey": "mackerels",
+      "predator": "whales",
+      "weight": 0.0133
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "rockfish",
+      "predator": "whales",
+      "weight": 0.0147
+    },
+    {
+      "prey": "flatfish",
+      "predator": "whales",
+      "weight": 0.0113
+    },
+    {
+      "prey": "young-fish",
+      "predator": "whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "hake",
+      "predator": "whales",
+      "weight": 0.05
+    },
+    {
+      "prey": "krill",
+      "predator": "whales",
+      "weight": 0.1833
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "whales",
+      "weight": 0.0563
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "whales",
+      "weight": 0.2717
+    },
+    {
+      "prey": "copepods",
+      "predator": "whales",
+      "weight": 0.0022
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "whales",
+      "weight": 0.0015
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "whales",
+      "weight": 0.07
+    },
+    {
+      "prey": "squid",
+      "predator": "whales",
+      "weight": 0.0783
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "whales",
+      "weight": 0.0642
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "whales",
+      "weight": 0.0015
+    },
+    {
+      "prey": "sardine",
+      "predator": "whales",
+      "weight": 0.1409
+    },
+    {
+      "prey": "adult-salmon",
+      "predator": "whales",
+      "weight": 0.0067
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "micro-zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "micro-zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "jellyfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "jellyfish",
+      "weight": 0.2625
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.125
+    },
+    {
+      "prey": "copepods",
+      "predator": "jellyfish",
+      "weight": 0.2115
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "jellyfish",
+      "weight": 0.17
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.0786
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "krill",
+      "weight": 0.075
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "krill",
+      "weight": 0.535
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "krill",
+      "weight": 0.3
+    },
+    {
+      "prey": "copepods",
+      "predator": "krill",
+      "weight": 0.0422
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "krill",
+      "weight": 0.0478
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "sharks-skates",
+      "weight": 0.0007
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "sharks-skates",
+      "weight": 0.0068
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "sharks-skates",
+      "weight": 0.0022
+    },
+    {
+      "prey": "krill",
+      "predator": "sharks-skates",
+      "weight": 0.0867
+    },
+    {
+      "prey": "squid",
+      "predator": "sharks-skates",
+      "weight": 0.0152
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "sharks-skates",
+      "weight": 0.0452
+    },
+    {
+      "prey": "sardine",
+      "predator": "sharks-skates",
+      "weight": 0.1268
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "sharks-skates",
+      "weight": 0.0013
+    },
+    {
+      "prey": "rockfish",
+      "predator": "sharks-skates",
+      "weight": 0.0206
+    },
+    {
+      "prey": "adult-salmon",
+      "predator": "sharks-skates",
+      "weight": 0.0167
+    },
+    {
+      "prey": "mackerels",
+      "predator": "sharks-skates",
+      "weight": 0.0184
+    },
+    {
+      "prey": "hake",
+      "predator": "sharks-skates",
+      "weight": 0.1404
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "sharks-skates",
+      "weight": 0.0237
+    },
+    {
+      "prey": "flatfish",
+      "predator": "sharks-skates",
+      "weight": 0.1217
+    },
+    {
+      "prey": "young-fish",
+      "predator": "sharks-skates",
+      "weight": 0.0649
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "sharks-skates",
+      "weight": 0.2305
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "sharks-skates",
+      "weight": 0.0753
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "other-bottom-fish",
+      "weight": 0.0406
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-bottom-fish",
+      "weight": 0.003
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0046
+    },
+    {
+      "prey": "krill",
+      "predator": "other-bottom-fish",
+      "weight": 0.0744
+    },
+    {
+      "prey": "squid",
+      "predator": "other-bottom-fish",
+      "weight": 0.1051
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0322
+    },
+    {
+      "prey": "sardine",
+      "predator": "other-bottom-fish",
+      "weight": 0.0686
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "other-bottom-fish",
+      "weight": 0.0007
+    },
+    {
+      "prey": "rockfish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0185
+    },
+    {
+      "prey": "adult-salmon",
+      "predator": "other-bottom-fish",
+      "weight": 0.0013
+    },
+    {
+      "prey": "hake",
+      "predator": "other-bottom-fish",
+      "weight": 0.0577
+    },
+    {
+      "prey": "flatfish",
+      "predator": "other-bottom-fish",
+      "weight": 0.037
+    },
+    {
+      "prey": "young-fish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0383
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "other-bottom-fish",
+      "weight": 0.3067
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "other-bottom-fish",
+      "weight": 0.1208
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-bottom-fish",
+      "weight": 0.0027
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "other-bottom-fish",
+      "weight": 0.0014
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "flatfish",
+      "weight": 0.0077
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "flatfish",
+      "weight": 0.007
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "flatfish",
+      "weight": 0.0011
+    },
+    {
+      "prey": "krill",
+      "predator": "flatfish",
+      "weight": 0.067
+    },
+    {
+      "prey": "squid",
+      "predator": "flatfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "flatfish",
+      "weight": 0.0274
+    },
+    {
+      "prey": "sardine",
+      "predator": "flatfish",
+      "weight": 0.0593
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "flatfish",
+      "weight": 0.0008
+    },
+    {
+      "prey": "rockfish",
+      "predator": "flatfish",
+      "weight": 0.0067
+    },
+    {
+      "prey": "adult-salmon",
+      "predator": "flatfish",
+      "weight": 0.0083
+    },
+    {
+      "prey": "hake",
+      "predator": "flatfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "flatfish",
+      "weight": 0.0454
+    },
+    {
+      "prey": "young-fish",
+      "predator": "flatfish",
+      "weight": 0.0167
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "flatfish",
+      "weight": 0.4529
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "flatfish",
+      "weight": 0.1834
+    },
+    {
+      "prey": "copepods",
+      "predator": "flatfish",
+      "weight": 0.0197
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "flatfish",
+      "weight": 0.0106
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.6569
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0163
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.005
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0009
+    },
+    {
+      "prey": "krill",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0031
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.025
+    },
+    {
+      "prey": "squid",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0013
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0031
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0019
+    },
+    {
+      "prey": "flatfish",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0013
+    },
+    {
+      "prey": "young-fish",
+      "predator": "seabed-animals-crabs",
+      "weight": 0.0056
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.2833
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.4107
+    },
+    {
+      "prey": "copepods",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.0552
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.0381
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.0266
+    },
+    {
+      "prey": "krill",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.1171
+    },
+    {
+      "prey": "young-fish",
+      "predator": "bottom-shrimps-mysids",
+      "weight": 0.0017
+    },
+    {
+      "prey": "detritus-offal",
+      "predator": "seabirds",
+      "weight": 0.0341
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.0665
+    },
+    {
+      "prey": "krill",
+      "predator": "seabirds",
+      "weight": 0.0662
+    },
+    {
+      "prey": "squid",
+      "predator": "seabirds",
+      "weight": 0.1416
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "seabirds",
+      "weight": 0.2029
+    },
+    {
+      "prey": "sardine",
+      "predator": "seabirds",
+      "weight": 0.3294
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "seabirds",
+      "weight": 0.0051
+    },
+    {
+      "prey": "hake",
+      "predator": "seabirds",
+      "weight": 0.0018
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.0273
+    },
+    {
+      "prey": "flatfish",
+      "predator": "seabirds",
+      "weight": 0.0175
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "seabirds",
+      "weight": 0.0037
+    },
+    {
+      "prey": "copepods",
+      "predator": "seabirds",
+      "weight": 0.0463
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "seabirds",
+      "weight": 0.0017
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "seabirds",
+      "weight": 0.0011
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "seabirds",
+      "weight": 0.011
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.65
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "copepods",
+      "weight": 0.35
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "eggs-larvae",
+      "weight": 0.6
+    },
+    {
+      "prey": "micro-zooplankton",
+      "predator": "eggs-larvae",
+      "weight": 0.4
+    },
+    {
+      "prey": "copepods",
+      "predator": "squid",
+      "weight": 0.0584
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "squid",
+      "weight": 0.0315
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "squid",
+      "weight": 0.3542
+    },
+    {
+      "prey": "krill",
+      "predator": "squid",
+      "weight": 0.45
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "squid",
+      "weight": 0.0537
+    },
+    {
+      "prey": "sardine",
+      "predator": "squid",
+      "weight": 0.0167
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "squid",
+      "weight": 0.0007
+    },
+    {
+      "prey": "young-fish",
+      "predator": "squid",
+      "weight": 0.012
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "squid",
+      "weight": 0.0218
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-forage-fish",
+      "weight": 0.1047
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "other-forage-fish",
+      "weight": 0.073
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-forage-fish",
+      "weight": 0.1431
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "other-forage-fish",
+      "weight": 0.0204
+    },
+    {
+      "prey": "krill",
+      "predator": "other-forage-fish",
+      "weight": 0.4885
+    },
+    {
+      "prey": "young-fish",
+      "predator": "other-forage-fish",
+      "weight": 0.0645
+    },
+    {
+      "prey": "squid",
+      "predator": "other-forage-fish",
+      "weight": 0.0016
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-forage-fish",
+      "weight": 0.104
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sardine",
+      "weight": 0.3019
+    },
+    {
+      "prey": "copepods",
+      "predator": "sardine",
+      "weight": 0.1085
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "sardine",
+      "weight": 0.0686
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "sardine",
+      "weight": 0.1158
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "sardine",
+      "weight": 0.0017
+    },
+    {
+      "prey": "krill",
+      "predator": "sardine",
+      "weight": 0.4025
+    },
+    {
+      "prey": "young-fish",
+      "predator": "sardine",
+      "weight": 0.001
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-salmon",
+      "weight": 0.0354
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "young-salmon",
+      "weight": 0.1321
+    },
+    {
+      "prey": "krill",
+      "predator": "young-salmon",
+      "weight": 0.0992
+    },
+    {
+      "prey": "squid",
+      "predator": "young-salmon",
+      "weight": 0.0178
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "young-salmon",
+      "weight": 0.0668
+    },
+    {
+      "prey": "young-fish",
+      "predator": "young-salmon",
+      "weight": 0.5323
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "young-salmon",
+      "weight": 0.0407
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "young-salmon",
+      "weight": 0.0467
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "young-salmon",
+      "weight": 0.0192
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "young-salmon",
+      "weight": 0.0087
+    },
+    {
+      "prey": "copepods",
+      "predator": "rockfish",
+      "weight": 0.0098
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "rockfish",
+      "weight": 0.0053
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "rockfish",
+      "weight": 0.1751
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "rockfish",
+      "weight": 0.0014
+    },
+    {
+      "prey": "krill",
+      "predator": "rockfish",
+      "weight": 0.2617
+    },
+    {
+      "prey": "squid",
+      "predator": "rockfish",
+      "weight": 0.0057
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "rockfish",
+      "weight": 0.0479
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "rockfish",
+      "weight": 0.0171
+    },
+    {
+      "prey": "young-fish",
+      "predator": "rockfish",
+      "weight": 0.0297
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "rockfish",
+      "weight": 0.1729
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "rockfish",
+      "weight": 0.1659
+    },
+    {
+      "prey": "sardine",
+      "predator": "rockfish",
+      "weight": 0.0781
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "rockfish",
+      "weight": 0.0008
+    },
+    {
+      "prey": "flatfish",
+      "predator": "rockfish",
+      "weight": 0.0217
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "adult-salmon",
+      "weight": 0.1288
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "adult-salmon",
+      "weight": 0.0261
+    },
+    {
+      "prey": "krill",
+      "predator": "adult-salmon",
+      "weight": 0.159
+    },
+    {
+      "prey": "squid",
+      "predator": "adult-salmon",
+      "weight": 0.0729
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "adult-salmon",
+      "weight": 0.119
+    },
+    {
+      "prey": "sardine",
+      "predator": "adult-salmon",
+      "weight": 0.3795
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "adult-salmon",
+      "weight": 0.0039
+    },
+    {
+      "prey": "young-fish",
+      "predator": "adult-salmon",
+      "weight": 0.0662
+    },
+    {
+      "prey": "hake",
+      "predator": "adult-salmon",
+      "weight": 0.0033
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "adult-salmon",
+      "weight": 0.0017
+    },
+    {
+      "prey": "copepods",
+      "predator": "adult-salmon",
+      "weight": 0.0395
+    },
+    {
+      "prey": "copepods",
+      "predator": "mackerels",
+      "weight": 0.0276
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "mackerels",
+      "weight": 0.0159
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "mackerels",
+      "weight": 0.0861
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "mackerels",
+      "weight": 0.0059
+    },
+    {
+      "prey": "krill",
+      "predator": "mackerels",
+      "weight": 0.6135
+    },
+    {
+      "prey": "squid",
+      "predator": "mackerels",
+      "weight": 0.0445
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "mackerels",
+      "weight": 0.0283
+    },
+    {
+      "prey": "sardine",
+      "predator": "mackerels",
+      "weight": 0.0977
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "mackerels",
+      "weight": 0.0009
+    },
+    {
+      "prey": "young-fish",
+      "predator": "mackerels",
+      "weight": 0.0615
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "mackerels",
+      "weight": 0.0181
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "hake",
+      "weight": 0.0101
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "hake",
+      "weight": 0.0021
+    },
+    {
+      "prey": "krill",
+      "predator": "hake",
+      "weight": 0.5544
+    },
+    {
+      "prey": "squid",
+      "predator": "hake",
+      "weight": 0.0252
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "hake",
+      "weight": 0.0816
+    },
+    {
+      "prey": "sardine",
+      "predator": "hake",
+      "weight": 0.2774
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "hake",
+      "weight": 0.0028
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "hake",
+      "weight": 0.001
+    },
+    {
+      "prey": "flatfish",
+      "predator": "hake",
+      "weight": 0.001
+    },
+    {
+      "prey": "young-fish",
+      "predator": "hake",
+      "weight": 0.0252
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "hake",
+      "weight": 0.0191
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-fish",
+      "weight": 0.3917
+    },
+    {
+      "prey": "eggs-larvae",
+      "predator": "young-fish",
+      "weight": 0.2268
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "young-fish",
+      "weight": 0.2096
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "young-fish",
+      "weight": 0.011
+    },
+    {
+      "prey": "krill",
+      "predator": "young-fish",
+      "weight": 0.0626
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "young-fish",
+      "weight": 0.0516
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "young-fish",
+      "weight": 0.0207
+    },
+    {
+      "prey": "bottom-shrimps-mysids",
+      "predator": "young-fish",
+      "weight": 0.0052
+    },
+    {
+      "prey": "other-forage-fish",
+      "predator": "seals",
+      "weight": 0.1143
+    },
+    {
+      "prey": "sardine",
+      "predator": "seals",
+      "weight": 0.0887
+    },
+    {
+      "prey": "young-salmon",
+      "predator": "seals",
+      "weight": 0.0023
+    },
+    {
+      "prey": "adult-salmon",
+      "predator": "seals",
+      "weight": 0.0549
+    },
+    {
+      "prey": "sharks-skates",
+      "predator": "seals",
+      "weight": 0.135
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "seals",
+      "weight": 0.098
+    },
+    {
+      "prey": "rockfish",
+      "predator": "seals",
+      "weight": 0.0892
+    },
+    {
+      "prey": "flatfish",
+      "predator": "seals",
+      "weight": 0.1565
+    },
+    {
+      "prey": "seabed-animals-crabs",
+      "predator": "seals",
+      "weight": 0.0198
+    },
+    {
+      "prey": "squid",
+      "predator": "seals",
+      "weight": 0.011
+    },
+    {
+      "prey": "mackerels",
+      "predator": "seals",
+      "weight": 0.09
+    },
+    {
+      "prey": "hake",
+      "predator": "seals",
+      "weight": 0.14
+    }
+  ]
+}
