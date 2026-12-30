@@ -1,0 +1,1050 @@
+{
+  "meta": {
+    "id": "vilas-temporary-pond-webs",
+    "name": "Vilas County Temporary Ponds",
+    "location": "Temporary ponds in Vilas County, northern Wisconsin, USA",
+    "biome": "freshwater",
+    "lat": 46.065,
+    "lng": -89.442,
+    "provenance": "composite",
+    "tagline": "Beetles, dragonflies and salamanders race to grow up before their ponds dry out",
+    "citations": [
+      "Schneider, D.W. (1997). Predation and food web structure along a habitat duration gradient. Oecologia 110(4): 567–575. https://doi.org/10.1007/s004420050197",
+      "Mangal ecological interactions database, network 1498 (schneider_1997_19850101_1498). https://mangal.io/api/v2/network/1498 (digital copy of the food web)",
+      "GlobalWeb food web database, web 263 (temporary ponds, Vilas County). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s004420050197",
+    "licenseNote": "Source & rights: Schneider (1997), Oecologia, © Springer-Verlag. The paper is behind a paywall and only its abstract was read. The links come from the open Mangal database (dataset 116, network 1498, https://mangal.io/api/v2/network/1498).\nHow far it was checked: a second open copy, web 263 in the GlobalWeb database, was compared link by link and gives the same links. It has 77 nodes, because it keeps Rana with Hyla and Diacyclops with Acanthocyclops, as the author did. Mangal splits them.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 79 source nodes, nearly all of them genera, become 25. Members of a node are related and live in a similar way. A link is drawn if any member eats any member of the other node, so this web looks denser than the source.\nLinks: 145 qualitative edges, none weighted. They stand for 989 links in the source.\nLeft out: 21 source nodes that eat their own kind, and feeding between members of one node (12 nodes).\nWhat it shows: all ponds and dates put together. The paper compares ponds that dry up early with ponds that last longer. That contrast cannot be seen here.\nTrophic levels: worked out on the 79 source nodes, counting each food equally, then averaged over each node.\nMethod: Mangal gives “field observation, experiments and literature” for every link.\nPin: the point given in Mangal.\nBadge: composite, because part of the links come from literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Dead leaves & other detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plant matter in the ponds, and the only food at the base of this web. 15 groups feed on it. The source records no algae or plants as food. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "wheel-animals",
+      "displayName": "Rotifers (wheel animals)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Animals too small to see without a lens, eaten by copepods, phantom midges and young damselflies. Functional group pooling 7 source nodes: Conochilus, Gastropus, Hexarthra, Keratella, Lepadella, Polyarthra and Trichocerca. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 17,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "water-fleas",
+      "displayName": "Water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans that swim in jerks. 10 groups eat them. Functional group pooling 4 source nodes: Alonella, Chydorus, Daphnia and Scapholeberis. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 61,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Pond copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small crustaceans that eat rotifers and dead matter. 11 groups eat them. Functional group pooling 3 source nodes: Acanthocyclops, Diacyclops and Diaptomus. Eats: Dead leaves & other detritus, Rotifers (wheel animals). Trophic level 3.12 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 37,
+        "y": 63.6
+      }
+    },
+    {
+      "id": "fairy-clam-shrimps",
+      "displayName": "Fairy shrimps & clam shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crustaceans typical of ponds that dry up. Functional group pooling 2 source nodes: Eubranchipus and Lynceus. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 39,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "mosquito-larvae",
+      "displayName": "Mosquito larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Young mosquitoes under the water surface. 9 groups eat them. Functional group pooling 3 source nodes: Aedes, Anopheles and Culex. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 28,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "nonbiting-midges",
+      "displayName": "Non-biting midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Young midges in the mud. 12 groups eat them, more than any other animals here. Functional group for one source node, called Chironomid. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 94,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "phantom-midges",
+      "displayName": "Phantom midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "See-through larvae that hunt water fleas and rotifers in open water. Functional group pooling 2 source nodes: Chaoborus and Mochlonyx. Eats: Rotifers (wheel animals), Water fleas, Pond copepods, Mosquito larvae. Trophic level 3.24 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 15,
+        "y": 66.7
+      }
+    },
+    {
+      "id": "snails-clams",
+      "displayName": "Pond snails & fingernail clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shelled animals that feed on dead matter here. Functional group pooling 3 source nodes: Helisoma, Lymnaea and Sphaeridae. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 50,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "tadpoles",
+      "displayName": "Tadpoles of frogs & tree frogs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Young frogs, recorded only as eating dead matter. Functional group pooling 2 source nodes: Hyla and Rana. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 72,
+        "y": 29.2
+      }
+    },
+    {
+      "id": "caddisflies",
+      "displayName": "Caddisfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Insect larvae that build cases to live in. Some eat dead matter, others hunt small animals. Functional group pooling 4 source nodes: Anabolia, Banksiola, Limnephilus and Oecetis. Eats: Dead leaves & other detritus, Pond copepods, Fairy shrimps & clam shrimps, Mosquito larvae, Non-biting midge larvae, Damselfly larvae. Trophic level 3.08 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 63,
+        "y": 62.5
+      }
+    },
+    {
+      "id": "water-boatmen",
+      "displayName": "Water boatmen",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Bugs that row with their hind legs and eat mostly dead matter here. Functional group pooling 3 source nodes: Callicorixa, Hesperocorixa and Sigara. Eats: Dead leaves & other detritus, Mosquito larvae. Trophic level 2.22 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 6,
+        "y": 35.0
+      }
+    },
+    {
+      "id": "plant-beetles",
+      "displayName": "Crawling water beetles & water weevils",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small beetles. The source gives them only dead matter as food. Functional group pooling 2 source nodes: Haliplus and Listronotus. Eats: Dead leaves & other detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 83,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "whirligig-beetles",
+      "displayName": "Whirligig beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Beetles that spin on the water surface and catch insects there. Functional group pooling 2 source nodes: Dineutus and Gyrinus. Eats: Dead leaves & other detritus, Mosquito larvae, Non-biting midge larvae, Damselfly larvae. Trophic level 3.39 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 41,
+        "y": 70.7
+      }
+    },
+    {
+      "id": "small-scavenger-beetles",
+      "displayName": "Small water scavenger beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Beetles that eat dead matter as well as small animals. Functional group pooling 7 source nodes: Anacaena, Cymbiodyta, Enochrus, Helophorus, Hydrobius, Hydrochus and Tropisternus. Eats: Dead leaves & other detritus, Water fleas, Pond copepods, Non-biting midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Damselfly larvae, Pond turtles. Trophic level 3.38 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 74,
+        "y": 70.4
+      }
+    },
+    {
+      "id": "large-scavenger-beetles",
+      "displayName": "Large water scavenger beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Big beetles with a very wide diet here: 15 groups. Functional group pooling 2 source nodes: Hydrochara and Hydrophilus. Eats: Dead leaves & other detritus, Water fleas, Pond copepods, Non-biting midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Caddisfly larvae, Crawling water beetles & water weevils, Whirligig beetles, Small water scavenger beetles, Small & medium diving beetles, Large diving beetles, Damselfly larvae, Dragonfly larvae, Giant water bugs. Trophic level 3.90 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 50,
+        "y": 84.0
+      }
+    },
+    {
+      "id": "small-diving-beetles",
+      "displayName": "Small & medium diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fast hunters, both as larvae and as adults. Functional group pooling 11 source nodes: Agabus, Colymbetes, Coptotomus, Desmopachria, Hydroporus, Hygrotus, Ilybius, Laccophilus, Laccornis, Liodessus and Rhantus. Eats: Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Mosquito larvae, Non-biting midge larvae, Crawling water beetles & water weevils, Damselfly larvae, Dragonfly larvae. Trophic level 3.30 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 85,
+        "y": 68.3
+      }
+    },
+    {
+      "id": "large-diving-beetles",
+      "displayName": "Large diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 4.18,
+      "functionalRole": "top-consumer",
+      "description": "Beetles whose larvae catch even tadpoles. Functional group pooling 3 source nodes: Acilius, Dytiscus and Graphoderus. Eats: Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Mosquito larvae, Phantom midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Caddisfly larvae, Water boatmen, Crawling water beetles & water weevils, Whirligig beetles, Small water scavenger beetles, Large water scavenger beetles, Small & medium diving beetles, Damselfly larvae, Dragonfly larvae, Backswimmers, water striders & water scorpions, Giant water bugs, Mole salamanders (young). Trophic level 4.18 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 41,
+        "y": 91.4
+      }
+    },
+    {
+      "id": "damselflies",
+      "displayName": "Damselfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Slender hunters among the plants. 8 groups eat them. Functional group pooling 2 source nodes: Enallagma and Lestes. Eats: Rotifers (wheel animals), Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Non-biting midge larvae, Phantom midge larvae. Trophic level 3.34 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 59,
+        "y": 69.4
+      }
+    },
+    {
+      "id": "dragonflies",
+      "displayName": "Dragonfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.99,
+      "functionalRole": "top-consumer",
+      "description": "Hunters with a folding jaw. They eat 18 of the other groups. Functional group pooling 7 source nodes: Aeshna, Cordulia, Dorocordulia, Leuccorhinia, Libellula, Somatochlora and Sympetrum. Eats: Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Mosquito larvae, Non-biting midge larvae, Phantom midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Caddisfly larvae, Crawling water beetles & water weevils, Whirligig beetles, Small water scavenger beetles, Large water scavenger beetles, Small & medium diving beetles, Large diving beetles, Damselfly larvae, Giant water bugs, Leeches. Trophic level 3.99 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 24,
+        "y": 86.4
+      }
+    },
+    {
+      "id": "backswimmers-striders-scorpions",
+      "displayName": "Backswimmers, water striders & water scorpions",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "top-consumer",
+      "description": "Bugs that hunt at or near the surface. Functional group pooling 3 source nodes: Gerris, Notonecta and Ranatra. Eats: Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Mosquito larvae, Non-biting midge larvae, Phantom midge larvae, Pond snails & fingernail clams, Water boatmen, Whirligig beetles. Trophic level 3.31 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 5,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "giant-water-bugs",
+      "displayName": "Giant water bugs",
+      "kind": "functional-group",
+      "trophicLevel": 4.28,
+      "functionalRole": "top-consumer",
+      "description": "The largest bugs of the ponds. They catch 13 of the other groups, even salamanders and tadpoles. Functional group pooling 2 source nodes: Belostoma and Lethocerus. Eats: Mosquito larvae, Non-biting midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Caddisfly larvae, Water boatmen, Small water scavenger beetles, Large water scavenger beetles, Small & medium diving beetles, Large diving beetles, Damselfly larvae, Dragonfly larvae, Mole salamanders (young). Trophic level 4.28 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "leeches",
+      "displayName": "Leeches",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Leeches that eat small crustaceans and midge larvae here. Functional group for one source node, spelt Hirudenea. Eats: Water fleas, Pond copepods, Non-biting midge larvae. Trophic level 3.42 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 95,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "salamanders",
+      "displayName": "Mole salamanders (young)",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "top-consumer",
+      "description": "Salamanders that grow up in ponds without fish. Functional group for the genus Ambystoma, because the source gives no species name. Eats: Water fleas, Pond copepods, Fairy shrimps & clam shrimps, Non-biting midge larvae, Phantom midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Water boatmen, Backswimmers, water striders & water scorpions. Trophic level 3.35 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 26,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "painted-turtle",
+      "displayName": "Pond turtles",
+      "kind": "functional-group",
+      "trophicLevel": 4.03,
+      "functionalRole": "top-consumer",
+      "description": "The largest animal recorded in the web. The only recorded eaters are small water scavenger beetles, which probably feed on dead turtles. Functional group for the genus Chrysemis, probably a misspelling of Chrysemys, the painted turtle, because the source gives no species name. Eats: Dead leaves & other detritus, Non-biting midge larvae, Pond snails & fingernail clams, Tadpoles of frogs & tree frogs, Caddisfly larvae, Crawling water beetles & water weevils, Whirligig beetles, Small water scavenger beetles, Large water scavenger beetles, Small & medium diving beetles, Large diving beetles. Trophic level 4.03 is worked out on the full source web, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 76,
+        "y": 87.4
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "wheel-animals",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "wheel-animals",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "fairy-clam-shrimps",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mosquito-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nonbiting-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "wheel-animals",
+      "predator": "phantom-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "phantom-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "phantom-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "phantom-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "tadpoles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "whirligig-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "whirligig-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "whirligig-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "whirligig-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "painted-turtle",
+      "predator": "small-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisflies",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "whirligig-beetles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-scavenger-beetles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-diving-beetles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "large-diving-beetles",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "giant-water-bugs",
+      "predator": "large-scavenger-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "small-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midges",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisflies",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "whirligig-beetles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-scavenger-beetles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "large-scavenger-beetles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-diving-beetles",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "backswimmers-striders-scorpions",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "giant-water-bugs",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "salamanders",
+      "predator": "large-diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "wheel-animals",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midges",
+      "predator": "damselflies",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midges",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisflies",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "whirligig-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-scavenger-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "large-scavenger-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-diving-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "large-diving-beetles",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "giant-water-bugs",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "leeches",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midges",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "whirligig-beetles",
+      "predator": "backswimmers-striders-scorpions",
+      "qualitative": true
+    },
+    {
+      "prey": "mosquito-larvae",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisflies",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "small-scavenger-beetles",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "large-scavenger-beetles",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "small-diving-beetles",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "large-diving-beetles",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "damselflies",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "dragonflies",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "salamanders",
+      "predator": "giant-water-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "fairy-clam-shrimps",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "phantom-midges",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "backswimmers-striders-scorpions",
+      "predator": "salamanders",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "nonbiting-midges",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "snails-clams",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "tadpoles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "caddisflies",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "whirligig-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "small-scavenger-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "large-scavenger-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "small-diving-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    },
+    {
+      "prey": "large-diving-beetles",
+      "predator": "painted-turtle",
+      "qualitative": true
+    }
+  ]
+}

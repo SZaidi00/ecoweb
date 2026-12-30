@@ -1,0 +1,749 @@
+{
+  "meta": {
+    "id": "lake-victoria",
+    "name": "Lake Victoria (Kenyan waters)",
+    "location": "Nyanza (Winam) Gulf and nearby waters, Lake Victoria, Kenya",
+    "biome": "freshwater",
+    "lat": -0.3,
+    "lng": 34.5,
+    "provenance": "composite",
+    "tagline": "After Nile perch took over: with the native dwarf breams nearly gone, the giant predator lives mostly on prawns",
+    "citations": [
+      "Moreau, J., Ligtvoet, W. & Palomares, M.L.D. (1993). Trophic relationship in the fish community of Lake Victoria, Kenya, with emphasis on the impact of Nile perch (Lates niloticus). In: Christensen, V. & Pauly, D. (eds.), Trophic Models of Aquatic Ecosystems. ICLARM Conference Proceedings 26, pp. 144–152. ISBN 971-1022-84-2. https://hdl.handle.net/20.500.12348/2905"
+    ],
+    "sourceUrl": "https://hdl.handle.net/20.500.12348/2905",
+    "licenseNote": "Source & rights: open-access scan in the WorldFish repository (https://hdl.handle.net/20.500.12348/2905). The front matter prints no Creative Commons licence, so table values are transcribed as facts with full attribution. The chapter has no DOI. File used: PDF of 6,991,183 bytes, sha256 5b4da9358fd3b31b920f1008483d4808cb85618acb211f7af4b21666ba84b353.\nWhere the links come from: Table 2 (book p. 149, PDF p. 160), \"Diet composition (%) of the groups of species in the Kenyan waters of Lake Victoria\". Rows are predators and columns are prey. Each weight is the printed percentage divided by 100. The PDF has no text layer, so the table was read from page images; two separate readings agree on every 1985–86 cell.\nPeriod: the source gives two diets for five of its fish groups, 1971–72 and 1985–86. This web uses 1985–86 only, because Nile perch was then a major stock and every row adds up to 100%. The two periods are not mixed. The other eight consumer groups have one diet used for both periods.\nNodes: the 16 model groups are kept one to one. None was merged or split.\nLinks: 96 weighted edges, none qualitative. 7 self-feeding cells are left out by house convention: Nile perch 5%, Bagrus and Clarias catfishes 1%, Marbled lungfish 0.5%, Snoutfishes and squeakers 0.5%, Predatory dwarf breams 5%, Zooplankton 5%, Macrozoobenthos 10%. Weights are not rescaled, so drawn diets add up to 0.90–1.00.\nTrophic levels: the chapter does not tabulate them, so they are calculated here as 1 plus the diet-weighted mean level of the prey, including self-feeding. Nile perch comes out at 3.51, while the source's Fig. 3 draws it at about 4.1. The chapter also quotes mean levels of 3.98 and 4.10, but those describe the fishery catch.\nBiomass: Table 4 (book p. 151), 1985 values in t/km². Fig. 3 prints 1.7 for predatory dwarf breams where Table 4 has 0.2; the table value is used because it fits the group's printed food intake of 1.5.\nScope: the model covers 4,200 km² of shallow, heavily fished Kenyan waters around the Nyanza (Winam) Gulf. The authors say it does not apply to the lake as a whole. The map pin is a representative point in the gulf.\nProvenance: composite, because the diets come from several sources. One published model put them together, and its authors took its diets from earlier stomach-content studies, some from other periods or places; each node names the study cited for its row.\nSource slip: note d of Table 1 (one third Mormyrus, two thirds Synodontis) is printed against lungfish but describes snoutfishes and squeakers.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "nile-perch",
+      "displayName": "Nile perch",
+      "kind": "species",
+      "trophicLevel": 3.51,
+      "functionalRole": "top-consumer",
+      "description": "The giant predator released into Lake Victoria (Lates niloticus), and by 1985–86 the heaviest fish stock in this model. With most of the native dwarf breams gone, it was living mainly on lake prawns. Biomass metric: 17.2 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Ogari & Dadzie 1988): Lake prawn 66%, Dagaa 10%, Nile tilapia 8%, Macrozoobenthos 5%, Zooplankton 2.5%, Bagrus and Clarias catfishes 1%, Marbled lungfish 0.5%, Snoutfishes and squeakers 0.5%, Benthivorous dwarf breams 0.5%, Other tilapiines 0.5%, Predatory dwarf breams 0.3%, Planktivorous dwarf breams 0.2%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 3.51 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 17.2
+      },
+      "layout": {
+        "x": 50,
+        "y": 91.3
+      }
+    },
+    {
+      "id": "catfishes",
+      "displayName": "Bagrus and Clarias catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "top-consumer",
+      "description": "Large bottom-feeding catfishes. Functional group pooling Bagrus and Clarias, as the source does; by catch it is one quarter Bagrus and three quarters Clarias (Table 1, note c). Biomass metric: 1.7 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Greenwood 1966): Macrozoobenthos 50%, Lake prawn 22%, Dagaa 10%, Nile perch 4%, Nile tilapia 4%, Detritus 4%, Zooplankton 3%, Marbled lungfish 0.5%, Snoutfishes and squeakers 0.5%, Other tilapiines 0.5%, Planktivorous dwarf breams 0.2%, Benthivorous dwarf breams 0.2%, Predatory dwarf breams 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.34 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 1.7
+      },
+      "layout": {
+        "x": 28,
+        "y": 85.7
+      }
+    },
+    {
+      "id": "lungfish",
+      "displayName": "Marbled lungfish",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "An air-breathing fish (Protopterus aethiopicus) that eats mostly bottom-living invertebrates. It has the broadest diet in the model: it takes something from every other group. Biomass metric: 2.3 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Ssentongo & Welcomme 1985): Macrozoobenthos 60%, Lake prawn 15%, Zooplankton 5%, Benthic producers 5%, Detritus 5%, Dagaa 4%, Nile tilapia 2%, Phytoplankton 1%, Nile perch 0.5%, Bagrus and Clarias catfishes 0.5%, Snoutfishes and squeakers 0.5%, Other tilapiines 0.5%, Benthivorous dwarf breams 0.3%, Predatory dwarf breams 0.1%, Planktivorous dwarf breams 0.1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.17 is calculated from the full Table 2 diet.",
+      "alsoKnownAs": [
+        "Lungfish"
+      ],
+      "metrics": {
+        "biomass": 2.3
+      },
+      "layout": {
+        "x": 72,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "snoutfishes-squeakers",
+      "displayName": "Snoutfishes and squeakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-feeding fishes that depend heavily on macrozoobenthos. Functional group pooling mormyrids (snoutfishes, or elephantfishes) and Synodontis catfishes (squeakers), which the source models as one box. Biomass metric: 0.8 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Ssentongo & Welcomme 1985): Macrozoobenthos 70%, Lake prawn 7%, Dagaa 5%, Zooplankton 5%, Detritus 5%, Nile tilapia 4%, Benthic producers 1.5%, Bagrus and Clarias catfishes 0.5%, Marbled lungfish 0.5%, Other tilapiines 0.5%, Benthivorous dwarf breams 0.3%, Predatory dwarf breams 0.1%, Planktivorous dwarf breams 0.1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.20 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 0.8
+      },
+      "layout": {
+        "x": 12,
+        "y": 81.1
+      }
+    },
+    {
+      "id": "predatory-dwarf-breams",
+      "displayName": "Predatory dwarf breams",
+      "kind": "functional-group",
+      "trophicLevel": 3.59,
+      "functionalRole": "top-consumer",
+      "description": "Fish-eating haplochromine cichlids. Functional group pooling the predatory haplochromines, which the source models as one guild instead of separate species. The model puts their biomass at 3.0 t/km² in 1971 and 0.2 in 1985. Biomass metric: 0.2 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Fryer & Iles 1972): Dagaa 60%, Planktivorous dwarf breams 10%, Benthivorous dwarf breams 10%, Zooplankton 8%, Lake prawn 5%, Macrozoobenthos 2%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 3.59 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 88,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "planktivorous-dwarf-breams",
+      "displayName": "Planktivorous dwarf breams",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Haplochromine cichlids that feed mostly on algae. Functional group pooling the planktivorous haplochromines, which the source models as one guild. Their modelled biomass was 1.9 t/km² in 1971 and 0.1 in 1985. Biomass metric: 0.1 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Greenwood 1974): Phytoplankton 50%, Benthic producers 25%, Detritus 21%, Zooplankton 2%, Macrozoobenthos 2%. Trophic level 2.05 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 64,
+        "y": 42.9
+      }
+    },
+    {
+      "id": "benthivorous-dwarf-breams",
+      "displayName": "Benthivorous dwarf breams",
+      "kind": "functional-group",
+      "trophicLevel": 3.11,
+      "functionalRole": "intermediate-consumer",
+      "description": "Haplochromine cichlids that pick invertebrates from the lake bed. Functional group pooling the benthivorous haplochromines, which the source models as one guild. Their modelled biomass was 3.6 t/km² in 1971 and 0.2 in 1985. Biomass metric: 0.2 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Greenwood 1974): Macrozoobenthos 60%, Zooplankton 20%, Lake prawn 10%, Benthic producers 8%, Detritus 2%. Trophic level 3.11 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 38,
+        "y": 78.1
+      }
+    },
+    {
+      "id": "dagaa",
+      "displayName": "Dagaa",
+      "kind": "species",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silvery open-water fish (Rastrineobola argentea) that eats zooplankton and algae. It kept its numbers up through the Nile perch boom and became a main catch of the fishery. Biomass metric: 7.9 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Ssentongo & Welcomme 1985): Zooplankton 45%, Phytoplankton 35%, Lake prawn 5%, Macrozoobenthos 5%, Benthic producers 5%, Detritus 5%. Trophic level 2.61 is calculated from the full Table 2 diet.",
+      "alsoKnownAs": [
+        "Rastrineobola argentea"
+      ],
+      "metrics": {
+        "biomass": 7.9
+      },
+      "layout": {
+        "x": 80,
+        "y": 61.5
+      }
+    },
+    {
+      "id": "nile-tilapia",
+      "displayName": "Nile tilapia",
+      "kind": "species",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "An introduced tilapia (Oreochromis niloticus) that feeds mostly on phytoplankton. It grew from a trace in 1971 to the second-heaviest fish stock in the 1985 model. Biomass metric: 12.1 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Trewavas 1983): Phytoplankton 85%, Benthic producers 5%, Detritus 5%, Lake prawn 3%, Zooplankton 2%. Trophic level 2.07 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 12.1
+      },
+      "layout": {
+        "x": 90,
+        "y": 43.5
+      }
+    },
+    {
+      "id": "other-tilapiines",
+      "displayName": "Other tilapiines",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "The lake's other tilapias. Functional group pooling the remaining Oreochromis and related species, as the source does. In the early 1970s it was 80% O. esculentus; later that was replaced by O. leucostictus, with Tilapia zillii also introduced (Table 1, notes f and g). Biomass metric: 0.9 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Payne 1986): Phytoplankton 45%, Benthic producers 30%, Detritus 20%, Zooplankton 3%, Lake prawn 2%. Trophic level 2.06 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 0.9
+      },
+      "layout": {
+        "x": 50,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals that graze phytoplankton. Functional group pooling all zooplankton, which the source does not split further. Biomass metric: 10.5 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Lévêque 1979): Phytoplankton 95%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.05 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 10.5
+      },
+      "layout": {
+        "x": 76,
+        "y": 42.9
+      }
+    },
+    {
+      "id": "lake-prawn",
+      "displayName": "Lake prawn",
+      "kind": "species",
+      "trophicLevel": 2.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small freshwater prawn (Caridina nilotica). It supplies two thirds of the Nile perch diet in this period, which makes it the main link between the lake's lower levels and its top fish. Biomass metric: 5.9 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Hart & Allanson 1981): Zooplankton 40%, Benthic producers 25%, Detritus 20%, Phytoplankton 10%, Macrozoobenthos 5%. Trophic level 2.48 is calculated from the full Table 2 diet.",
+      "alsoKnownAs": [
+        "Caridina nilotica"
+      ],
+      "metrics": {
+        "biomass": 5.9
+      },
+      "layout": {
+        "x": 55,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "macrozoobenthos",
+      "displayName": "Macrozoobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.24,
+      "functionalRole": "primary-consumer",
+      "description": "Invertebrates living on and in the lake bed. Functional group pooling all bottom-living macroinvertebrates, which the source does not split further. It has the largest animal biomass in the model. Biomass metric: 28.7 t/km² (Table 4, 1985). Diet from Table 2, 1985–86 (source study: Lévêque et al. 1983): Benthic producers 45%, Detritus 29%, Zooplankton 10%, Phytoplankton 5%, Lake prawn 1%. The table also gives 10% of feeding within the group itself, which is not drawn. Trophic level 2.24 is calculated from the full Table 2 diet.",
+      "metrics": {
+        "biomass": 28.7
+      },
+      "layout": {
+        "x": 22,
+        "y": 49.2
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae, the main food of Nile tilapia and zooplankton. Functional group pooling all phytoplankton, which the source does not split further. Biomass metric: 4.5 t/km² (Table 4, 1985). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 4.5
+      },
+      "layout": {
+        "x": 75,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "benthic-producers",
+      "displayName": "Benthic producers",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants and algae growing on the lake bed. Functional group pooling all bottom-living producers, which the source does not split further. Biomass metric: 12.9 t/km² (Table 4, 1985). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 12.9
+      },
+      "layout": {
+        "x": 48,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter in the water and on the lake bed. Functional group pooling all detritus, which the source models as a single box. The source gives no biomass for it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 22,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "catfishes",
+      "predator": "nile-perch",
+      "weight": 0.01
+    },
+    {
+      "prey": "lungfish",
+      "predator": "nile-perch",
+      "weight": 0.005
+    },
+    {
+      "prey": "snoutfishes-squeakers",
+      "predator": "nile-perch",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-dwarf-breams",
+      "predator": "nile-perch",
+      "weight": 0.003
+    },
+    {
+      "prey": "planktivorous-dwarf-breams",
+      "predator": "nile-perch",
+      "weight": 0.002
+    },
+    {
+      "prey": "benthivorous-dwarf-breams",
+      "predator": "nile-perch",
+      "weight": 0.005
+    },
+    {
+      "prey": "dagaa",
+      "predator": "nile-perch",
+      "weight": 0.1
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "nile-perch",
+      "weight": 0.08
+    },
+    {
+      "prey": "other-tilapiines",
+      "predator": "nile-perch",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nile-perch",
+      "weight": 0.025
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "nile-perch",
+      "weight": 0.66
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "nile-perch",
+      "weight": 0.05
+    },
+    {
+      "prey": "nile-perch",
+      "predator": "catfishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "lungfish",
+      "predator": "catfishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "snoutfishes-squeakers",
+      "predator": "catfishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-dwarf-breams",
+      "predator": "catfishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "planktivorous-dwarf-breams",
+      "predator": "catfishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "benthivorous-dwarf-breams",
+      "predator": "catfishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "dagaa",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "catfishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-tilapiines",
+      "predator": "catfishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "catfishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "catfishes",
+      "weight": 0.22
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "catfishes",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "catfishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "nile-perch",
+      "predator": "lungfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "catfishes",
+      "predator": "lungfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "snoutfishes-squeakers",
+      "predator": "lungfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-dwarf-breams",
+      "predator": "lungfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "planktivorous-dwarf-breams",
+      "predator": "lungfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthivorous-dwarf-breams",
+      "predator": "lungfish",
+      "weight": 0.003
+    },
+    {
+      "prey": "dagaa",
+      "predator": "lungfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "lungfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-tilapiines",
+      "predator": "lungfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lungfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "lungfish",
+      "weight": 0.15
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "lungfish",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lungfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "lungfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "lungfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "catfishes",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.005
+    },
+    {
+      "prey": "lungfish",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-dwarf-breams",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.001
+    },
+    {
+      "prey": "planktivorous-dwarf-breams",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthivorous-dwarf-breams",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.003
+    },
+    {
+      "prey": "dagaa",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.05
+    },
+    {
+      "prey": "nile-tilapia",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-tilapiines",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.05
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.07
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.7
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.015
+    },
+    {
+      "prey": "detritus",
+      "predator": "snoutfishes-squeakers",
+      "weight": 0.05
+    },
+    {
+      "prey": "planktivorous-dwarf-breams",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthivorous-dwarf-breams",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.1
+    },
+    {
+      "prey": "dagaa",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.6
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.08
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "predatory-dwarf-breams",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "planktivorous-dwarf-breams",
+      "weight": 0.02
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "planktivorous-dwarf-breams",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "planktivorous-dwarf-breams",
+      "weight": 0.5
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "planktivorous-dwarf-breams",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "planktivorous-dwarf-breams",
+      "weight": 0.21
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "benthivorous-dwarf-breams",
+      "weight": 0.2
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "benthivorous-dwarf-breams",
+      "weight": 0.1
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "benthivorous-dwarf-breams",
+      "weight": 0.6
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "benthivorous-dwarf-breams",
+      "weight": 0.08
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthivorous-dwarf-breams",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "dagaa",
+      "weight": 0.45
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "dagaa",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "dagaa",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "dagaa",
+      "weight": 0.35
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "dagaa",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "dagaa",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nile-tilapia",
+      "weight": 0.02
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "nile-tilapia",
+      "weight": 0.03
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nile-tilapia",
+      "weight": 0.85
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "nile-tilapia",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "nile-tilapia",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-tilapiines",
+      "weight": 0.03
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "other-tilapiines",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-tilapiines",
+      "weight": 0.45
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "other-tilapiines",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-tilapiines",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.95
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lake-prawn",
+      "weight": 0.4
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "lake-prawn",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lake-prawn",
+      "weight": 0.1
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "lake-prawn",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "lake-prawn",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.1
+    },
+    {
+      "prey": "lake-prawn",
+      "predator": "macrozoobenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-producers",
+      "predator": "macrozoobenthos",
+      "weight": 0.45
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrozoobenthos",
+      "weight": 0.29
+    }
+  ]
+}

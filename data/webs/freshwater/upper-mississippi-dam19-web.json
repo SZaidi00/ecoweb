@@ -1,0 +1,590 @@
+{
+  "meta": {
+    "id": "upper-mississippi-dam19-web",
+    "name": "Upper Mississippi, Dam 19",
+    "location": "Mississippi River above Dam 19, Keokuk, Iowa, USA",
+    "biome": "freshwater",
+    "lat": 40.4,
+    "lng": -91.3678,
+    "provenance": "composite",
+    "tagline": "River mud full of mayflies, midges and clams feeds the fish and the ducks above an old Mississippi dam",
+    "citations": [
+      "Carlson, C.A. (1968). Summer bottom fauna of the Mississippi River, above Dam 19, Keokuk, Iowa. Ecology 49(1): 162–169. https://doi.org/10.2307/1933577",
+      "Mangal ecological interactions database, network 1458 (carlson_1968). https://mangal.io/api/v2/network/1458 (digital copy of the food web)",
+      "GlobalWeb food web database, web 67 (mudflats, Mississippi River, Iowa). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1933577",
+    "licenseNote": "Source & rights: Carlson (1968) is behind a paywall and was not read beyond its abstract. The links come from the open Mangal database (dataset 89, network 1458, https://mangal.io/api/v2/network/1458).\nHow far it was checked: a second open copy, web 67 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 21 source nodes are kept one to one. None was merged or split.\nLinks: 62 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation and literature\" for every link.\nOdd links: leeches eating fish, and mammals eating both fish-eating fish and scaup, are kept as the source gives them.\nPin: the point given by Mangal, just above the dam.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database says the links come partly from literature; the paper itself is a survey of bottom animals.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae of the river, one of the two bases of this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "River detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter that settles in the slack water above the dam. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges, eaten by 7 other groups here. Functional group pooling all of them, as the source does. Eats: River detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "burrowing-mayflies",
+      "displayName": "Burrowing mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mayfly larvae that tunnel in river mud; the winged adults can hatch in huge swarms. Functional group pooling all of them, as the source does. Eats: River detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "freshwater-worms",
+      "displayName": "Freshwater worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms of the mud. Functional group pooling all Oligochaeta, as the source does. Eats: River detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "Snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails other than the small mud snails, which the source keeps apart. Functional group pooling Gastropoda, as the source does. Eats: Phytoplankton, River detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "mud-snails",
+      "displayName": "Amnicolid snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Very small snails that live on algae. Functional group pooling the family Amnicolidae, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "plant-eating-insects",
+      "displayName": "Plant-eating insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insect larvae that live on algae. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 32.7
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Clams & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Filter feeders that strain algae, dead matter and tiny animals from the water. Functional group pooling all Pelecypoda; the source does not say which kinds. Eats: Phytoplankton, River detritus, Zooplankton. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 40.9
+      }
+    },
+    {
+      "id": "larger-crustaceans",
+      "displayName": "Larger crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crustaceans big enough to see, recorded here as eating zooplankton. Functional group pooling all of them, named macrocrustacea in the source. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "potamyia-caddisflies",
+      "displayName": "Potamyia caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caddisfly larvae that spin nets in the current. Functional group for the genus Potamyia, spelt Potamya there, because the source gives no species name. Eats: Phytoplankton, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 45.1
+      }
+    },
+    {
+      "id": "oecetis-caddisflies",
+      "displayName": "Oecetis caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caddisfly larvae that hunt midge larvae. Functional group for the genus Oecetis, because the source gives no species name. Eats: Chironomid larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "alderflies",
+      "displayName": "Sialis alderflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunting larvae of the mud. Functional group for the genus Sialis, because the source gives no species name. Eats: Chironomid larvae, Burrowing mayflies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "hunting-fly-larvae",
+      "displayName": "Hunting fly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fly larvae that eat midges and worms. Functional group pooling them all, named carnivorous Diptera in the source. Eats: Chironomid larvae, Freshwater worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 57.4
+      }
+    },
+    {
+      "id": "gomphus-dragonflies",
+      "displayName": "Gomphus dragonflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Dragonfly larvae that lie in wait in the mud, with 11 kinds of food here. Functional group for the genus Gomphus, because the source gives no species name. Eats: Chironomid larvae, Burrowing mayflies, Freshwater worms, Snails, Amnicolid snails, Plant-eating insects, Clams & mussels, Larger crustaceans, Potamyia caddisflies, Oecetis caddisflies, Hunting fly larvae. Trophic level 3.35 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "lesser-scaup",
+      "displayName": "Lesser scaup",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "A diving duck that stops here in large rafts on migration. It feeds on snails, clams, midges and caddisflies in this web, not on burrowing mayflies. Eats: Chironomid larvae, Snails, Amnicolid snails, Clams & mussels, Potamyia caddisflies. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Aythya affinis"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 61.6
+      }
+    },
+    {
+      "id": "leeches",
+      "displayName": "Leeches",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "The source gives leeches a very wide diet, fish included. Functional group pooling all Hirudinea, as the source does. Eats: River detritus, Chironomid larvae, Burrowing mayflies, Freshwater worms, Snails, Amnicolid snails, Larger crustaceans, Bottom-feeding fish. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 61.6
+      }
+    },
+    {
+      "id": "bottom-feeding-fish",
+      "displayName": "Bottom-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that pick animals from the mud, with 14 kinds of food here. Functional group pooling all of them; the source does not name species. Eats: Phytoplankton, Zooplankton, Chironomid larvae, Burrowing mayflies, Snails, Amnicolid snails, Plant-eating insects, Clams & mussels, Larger crustaceans, Potamyia caddisflies, Oecetis caddisflies, Sialis alderflies, Hunting fly larvae, Gomphus dragonflies. Trophic level 3.37 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 34,
+        "y": 66.6
+      }
+    },
+    {
+      "id": "fish-eating-fish",
+      "displayName": "Fish-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.37,
+      "functionalRole": "top-consumer",
+      "description": "Fish that live on other fish. Functional group pooling all of them; the source does not name species. Eats: Bottom-feeding fish. Trophic level 4.37 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 91.3
+      }
+    },
+    {
+      "id": "mammals",
+      "displayName": "River mammals",
+      "kind": "functional-group",
+      "trophicLevel": 4.48,
+      "functionalRole": "top-consumer",
+      "description": "Mammals that hunt along the river, recorded with fish, crustaceans and scaup in their diet. Functional group pooling all of them; the source does not name species. Eats: Larger crustaceans, Lesser scaup, Bottom-feeding fish, Fish-eating fish. Trophic level 4.48 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "burrowing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mud-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "plant-eating-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bivalves",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "larger-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "potamyia-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "potamyia-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "oecetis-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "alderflies",
+      "qualitative": true
+    },
+    {
+      "prey": "burrowing-mayflies",
+      "predator": "alderflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "hunting-fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "burrowing-mayflies",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-insects",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "larger-crustaceans",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "potamyia-caddisflies",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "oecetis-caddisflies",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-fly-larvae",
+      "predator": "gomphus-dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "lesser-scaup",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "lesser-scaup",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "lesser-scaup",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "lesser-scaup",
+      "qualitative": true
+    },
+    {
+      "prey": "potamyia-caddisflies",
+      "predator": "lesser-scaup",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "burrowing-mayflies",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "larger-crustaceans",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "burrowing-mayflies",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-insects",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "larger-crustaceans",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "potamyia-caddisflies",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "oecetis-caddisflies",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "alderflies",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-fly-larvae",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gomphus-dragonflies",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "fish-eating-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "larger-crustaceans",
+      "predator": "mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "lesser-scaup",
+      "predator": "mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "mammals",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "mammals",
+      "qualitative": true
+    }
+  ]
+}
