@@ -10,7 +10,7 @@
 
 ## Verified matrix locations & exact Stage 3 download URLs
 
-Live EcoBase hosts are down (TCP timeout, re-tested 2026-12-24 — see `verified/england-wales.md` and `verified/italy.md` for the same cross-cutting outage). All mirror URLs below were fetched **HTTP 200 this session** and verified at pinned commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`** of `idocarmel1/GlobalPPREstimation`. The mirror notebook `common_reference_data/ecobase/source_data/fetch_models_data.ipynb` shows these JSONs are direct `xmltodict` caches of `http://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php` (`group_descr`), `soap-client_output.php` (`group_descr`) and `soap-client_3.php` (`model_descr`).
+Live EcoBase hosts are down (TCP timeout, re-tested 2026-12-24 — see `implemented/verified/england-wales.md` and `verified/italy.md` for the same cross-cutting outage). All mirror URLs below were fetched **HTTP 200 this session** and verified at pinned commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`** of `idocarmel1/GlobalPPREstimation`. The mirror notebook `common_reference_data/ecobase/source_data/fetch_models_data.ipynb` shows these JSONs are direct `xmltodict` caches of `http://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php` (`group_descr`), `soap-client_output.php` (`group_descr`) and `soap-client_3.php` (`model_descr`).
 
 Base URL for all paths below:
 `https://raw.githubusercontent.com/idocarmel1/GlobalPPREstimation/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/`
@@ -22,7 +22,7 @@ Base URL for all paths below:
    - **`diet_descr` shape:** dict `{'diet': [...]}` (or `{}`/list-normalize defensively). Each `diet` element is `{'prey_seq': str, 'proportion': str, 'detritus_fate': str}` — cast to `int`/`float`. Filter `proportion > 0` (5 zero placeholders exist). `diet_imp` is `'0'` on all 19 groups.
 2. **Official balanced parameters & trophic levels** (`soap-client_output.php` `group_descr` cache):
    - `source_data/model_datas.json` → dict entry `['496']['group']` (list of 19 dicts with `group_seq`, `group_name`, `tl`, `biomass`, `pb`, `qb`, `ee`, `other_mort`).
-   - **2,517,977 bytes**, **sha256 `4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d`** (identical sha256 to files already verified in `verified/italy.md` and `verified/england-wales.md`).
+   - **2,517,977 bytes**, **sha256 `4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d`** (identical sha256 to files already verified in `verified/italy.md` and `implemented/verified/england-wales.md`).
    - Use **`tl`** for unmerged node trophic levels (rounded 2 dp = thesis Table 1 TLs). Note `model_datas` `ee` on Detritus (seq 19) reads `0.8382586` vs thesis Table 1 `0.998` — do not quote Detritus EE without noting the version/definition discrepancy (TL, B, P/B, Q/B all agree). Input `model_datas` `biomass` equals input `biomass` 19/19.
 3. **Registry metadata** (`soap-client_3.php` cache):
    - `source_data/model_metadatas.json` → entry `['496']['model']` (386 models total, sha256 `d4565656be940d04acbf539c0fb92a90916bb6e99d0735eea5c114980347a06d`, matches `verified/italy.md`).

@@ -695,6 +695,46 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Oxshott Heath Pines',
+    href: 'https://doi.org/10.2307/2256021',
+    note: 'Richards 1926, Journal of Ecology 14(2):244–281 (paywalled; food web from the open Mangal network 1566, checked against web 151 of the open GlobalWeb database). All 23 source nodes are kept with 48 qualitative links.',
+  },
+  {
+    name: 'Welsh Dee Tributaries',
+    href: 'https://doi.org/10.2307/1599',
+    note: 'Badcock 1949, Journal of Animal Ecology 18(2):193–208. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 36 groups are pooled into 25 nodes with 93 links without weights.',
+  },
+  {
+    name: 'Yorkshire River Beds, 1929',
+    href: 'https://doi.org/10.2307/2256044',
+    note: 'Percival & Whitehead 1929, Journal of Ecology 17(2):282–314. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 61 groups are pooled into 25 nodes with 71 links without weights. Composite badge, because the database does not say how each link was found.',
+  },
+  {
+    name: 'Hardknott Gill',
+    href: 'https://doi.org/10.1016/B978-0-12-381363-3.00005-8',
+    note: 'Layer et al. 2010, Advances in Ecological Research 42:265–299. The digital copy in the GATEWAy database was used. 42 groups are pooled into 25 nodes with 112 links without weights. Composite badge, because the links come from published accounts.',
+  },
+  {
+    name: 'Mill Stream',
+    href: 'https://doi.org/10.1016/B978-0-12-381363-3.00005-8',
+    note: 'Layer et al. 2010, Advances in Ecological Research 42:265–299. The digital copy in the GATEWAy database was used. 82 groups are pooled into 25 nodes with 193 links without weights. Composite badge, because the links come from published accounts.',
+  },
+  {
+    name: 'Mount Batten Rock Pool',
+    href: 'https://doi.org/10.1371/journal.pone.0200066',
+    note: 'Mendonça et al. 2018, PLOS ONE 13(7):e0200066. The digital copy of one pool in the GATEWAy database was used. 19 nodes and 83 links without weights. Composite badge, because the paper took the links from published literature.',
+  },
+  {
+    name: 'North Sea in 1981',
+    href: 'https://www.aqua.dtu.dk/-/media/56720210475242fba5d937efba37a577.pdf',
+    note: 'Christensen 1995, Dana 11(1):1–28. 29 groups are pooled into 25 nodes with 103 weighted links. Composite badge, because many diets come from earlier studies or qualified guesses.',
+  },
+  {
+    name: 'Western English Channel (1994)',
+    href: 'https://figshare.le.ac.uk/articles/thesis/Modelling_trophic_interactions_fishing_and_climatic_variations_affecting_the_western_English_Channel_ecosystem/10164158',
+    note: 'Araújo 2006, PhD thesis, University of Leicester. The 1994 diet table of the thesis was used. 52 groups are pooled into 25 nodes with 168 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {

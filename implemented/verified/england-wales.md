@@ -1,6 +1,6 @@
 # Verification — England & Wales (Stage 2 of 3)
 
-**Verified:** 2026-12-23 · **Research file:** `verified/england-wales-research.md` (moved from `researched/england-wales.md`) · **Ledger row:** `england-wales` (P2)
+**Verified:** 2026-12-23 · **Research file:** `implemented/researched/england-wales-research.md` (moved from `researched/england-wales.md`) · **Ledger row:** `england-wales` (P2)
 
 **Outcome:** All **10 Tier 2** candidates are buildable from verified open matrices → ledger `verified` (**6 confirmed**, **4 corrected**, **0 rejected** at Stage 2). Both **appendix** rows confirmed at record-only level (`confirmed (record only)`). The **3 Stage-1 rejections** were independently corroborated against GATEWAy/Mangal and stand. **No new `blocked` rows.**
 
