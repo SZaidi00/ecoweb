@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Gearagh Forest Floor',
+    href: 'https://doi.org/10.1016/B978-0-12-381363-3.00004-6',
+    note: 'McLaughlin, Jonsson & Emmerson 2010, Advances in Ecological Research 42:171–264 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, food web Gearagh). 122 source entries are grouped into 25 nodes with 112 qualitative links. Composite badge, because 372 of the 383 source links come from published accounts.',
+  },
 ]
 
 function ArrowUpRightIcon() {

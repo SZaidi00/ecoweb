@@ -1,6 +1,6 @@
 # Verification: Ireland — terrestrial, freshwater, estuarine & surrounding marine waters (Stage 2)
 
-**Verified:** 2026-12-16 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/ireland.md` (Stage-1 sweep dated 2026-11-22; moved to `verified/ireland-research.md` on completion)
+**Verified:** 2026-12-16 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/ireland.md` (Stage-1 sweep dated 2026-11-22; moved to `implemented/researched/ireland-research.md` on completion)
 **Stance:** research treated as wrong until proven right. All 5 ledger rows for Ireland (`ECOSYSTEMS.md` lines 406–410) were cross-checked against the research file — every row exists and matches. The sole surviving candidate (`gearagh-forest-floor`, Tier 2) received a full matrix-and-source audit rather than a minimal spot check because it is the region's only implementable lead: the complete GATEWAy v1.0 / Netzschleuder `gateway_foodwebs` CSV archive was downloaded and parsed (all 122 Gearagh nodes and 383 incident edges), and the Brose et al. (2019) supplement and Hagen et al. (2012) review were read for spatial/seasonal scope and the aboveground/belowground label conflict. Appendix and rejected rows were checked at record-only depth (citations chased to Crossref/publisher; open thesis and abstracts inspected).
 
 ## Verdict table
@@ -51,6 +51,6 @@
 - **1 row → `verified`** (`gearagh-forest-floor`, Tier 2; access upgraded ASSUMED → VERIFIED; full mirror topology parsed; human-checkpoint gates recorded).
 - **4 rows updated in the Verified column** with Stage-2 record-only confirmations (`lough-neagh-ecopath`, `dublin-bay-energy-flow` → `confirmed (record only)`; `lough-feeagh-food-web`, `carlingford-lough-oyster-model` → `rejected — confirmed`).
 - **No `blocked` rows added:** no Tier 1/2 candidate was rejected for paywall/access reasons (the original McLaughlin chapter is closed, but the complete machine-readable matrix is openly obtainable via GATEWAy/Netzschleuder).
-- Research file moved `researched/ireland.md` → `verified/ireland-research.md`; all 5 Researched-column paths updated.
+- Research file moved `researched/ireland.md` → `implemented/researched/ireland-research.md`; all 5 Researched-column paths updated.
 
 **Next:** human checkpoint on the post-sweep `terrestrial-forest` saturation / `hainich-beech-soil` overlap; if approved, run `/foodweb-implement` in a new chat for `gearagh-forest-floor` (122 → ~20–24 nodes, 100% qualitative composite; matrix = GATEWAy v1.0 `Gearagh` component via Netzschleuder `gateway_foodwebs` CSVs; follow the duplicate-node, self-loop, parasitoid, `Family Helidae` and invertebrate-only rules above).

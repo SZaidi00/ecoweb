@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "id": "gearagh-forest-floor",
+    "name": "Gearagh Forest Floor",
+    "location": "The Gearagh, County Cork, Ireland",
+    "biome": "terrestrial-forest",
+    "lat": 51.8851,
+    "lng": -8.9981,
+    "provenance": "composite",
+    "tagline": "Beetles, spiders and harvestmen hunt through wet leaves on the wooded islands of a braided river",
+    "citations": [
+      "McLaughlin, Ó.B., Jonsson, T. & Emmerson, M.C. (2010). Temporal variability in predator–prey relationships of a forest floor food web. Advances in Ecological Research 42: 171–264. https://doi.org/10.1016/B978-0-12-381363-3.00004-6",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/B978-0-12-381363-3.00004-6",
+    "licenseNote": "Source & rights: McLaughlin et al. (2010), a book chapter behind a paywall that was not read in full. The links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"Gearagh\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nHow far it was checked: no second copy was found, so the table was read twice by separate scripts and compared.\nWhich web: the one for the whole area, put together from 16 river islands sampled through a year. No single island has all of these animals.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: 122 database entries. 6 of them repeat a name under another life stage and were joined with their namesake: Bembidion lampros, Order Diptera, Order Hymenoptera, Order Nematoda, Order Oligochaeta, Porcellio scaber. The 116 groups that remain are pooled into 25 nodes, each in exactly one. The pooling is the curator’s, by kind of animal and way of feeding.\nLinks: the database has 383 links. 6 are a group eating its own kind, and 9 fall between groups in the same node. Both are left out. The rest merge into 112 qualitative edges, none weighted. A link is drawn if any member of one node eats any member of another.\nMissing animals: the source has no birds, mammals or frogs, although they would eat many of these animals.\nTrophic levels: worked out on the full web of 116 groups, as 1 plus the mean level of the foods, counting each food equally. Each node then takes the average of its members. Microfungi and bacteria have no food in the source and are set at 2.0.\nPin: the position given in the database.\nBadge: composite. 372 of the 383 links come from published accounts. Only 11 come from feeding trials or gut contents.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "ground-beetles",
+      "displayName": "Ground beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "Fast night hunters of slugs, worms and insects. Functional group pooling 17 species, the best-known part of the source web. Nebria brevicollis has the widest diet of them, 17 foods. Eats: Spiders, Harvestmen, Rove beetles & other hunting beetles, Pseudoscorpions & centipedes, True bugs & pond skaters, Aphids & planthoppers, Caterpillars, Beetle larvae, Fly larvae, Flies, Slugs & snails, Woodlice, Millipedes, Weevils, dung beetles & other plant and litter beetles, Springtails & bark lice, Mites, Earthworms & potworms, Roundworms, Microfungi. Trophic level 3.55 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 68,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "top-consumer",
+      "description": "Hunters with and without webs. Functional group pooling 9 source groups, eight families and one for spiders in general. Eats: Parasitic wasps & other wasps, True bugs & pond skaters, Aphids & planthoppers, Caterpillars, Flies, Springtails & bark lice, Mites, Earthworms & potworms. Trophic level 3.34 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 76,
+        "y": 78.4
+      }
+    },
+    {
+      "id": "harvestmen",
+      "displayName": "Harvestmen",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "top-consumer",
+      "description": "Long-legged relatives of spiders that hunt, scavenge and also eat dead plant matter. Functional group pooling 9 source groups. Eats: Spiders, True bugs & pond skaters, Aphids & planthoppers, Caterpillars, Fly larvae, Flies, Slugs & snails, Woodlice, Millipedes, Springtails & bark lice, Earthworms & potworms, Leaf litter & detritus. Trophic level 3.28 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 57,
+        "y": 76.6
+      }
+    },
+    {
+      "id": "other-hunting-beetles",
+      "displayName": "Rove beetles & other hunting beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.51,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunters and scavengers of the litter. Functional group pooling 5 beetle families. Eats: Aphids & planthoppers, Beetle larvae, Fly larvae, Flies, Millipedes, Weevils, dung beetles & other plant and litter beetles, Springtails & bark lice, Mites, Earthworms & potworms, Roundworms. Trophic level 3.51 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 24,
+        "y": 83.5
+      }
+    },
+    {
+      "id": "pseudoscorpions-and-centipedes",
+      "displayName": "Pseudoscorpions & centipedes",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunters that hide among dead leaves. Functional group pooling two source groups. A pseudoscorpion looks like a tiny scorpion without a tail. Eats: Springtails & bark lice, Mites, Earthworms & potworms, Roundworms. Trophic level 3.86 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "ants",
+      "displayName": "Ants",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group for the ant family Formicidae, as in the source. Eats: Aphids & planthoppers, Caterpillars, Flies, Springtails & bark lice. Trophic level 3.12 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 83,
+        "y": 71.7
+      }
+    },
+    {
+      "id": "wasps",
+      "displayName": "Parasitic wasps & other wasps",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Many of these lay eggs in or on other insects. Functional group pooling 9 source groups. It also holds gall wasps and two families of spider- and insect-hunting wasps. Eats: Spiders, True bugs & pond skaters, Aphids & planthoppers, Caterpillars, Beetle larvae, Fly larvae, Flies, Springtails & bark lice, Woodland plants & mosses. Trophic level 3.46 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 47,
+        "y": 82.0
+      }
+    },
+    {
+      "id": "other-true-bugs",
+      "displayName": "True bugs & pond skaters",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sap suckers, hunters and bugs that walk on water. Functional group pooling 8 source groups. Eats: Aphids & planthoppers, Caterpillars, Flies, Springtails & bark lice, Woodland plants & mosses. Trophic level 3.04 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 73,
+        "y": 69.3
+      }
+    },
+    {
+      "id": "aphids-and-planthoppers",
+      "displayName": "Aphids & planthoppers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small insects that suck plant sap, and food for many hunters. Functional group pooling the families Aphididae and Delphacidae. Eats: Woodland plants & mosses. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 35,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "caterpillars",
+      "displayName": "Caterpillars",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Young moths and butterflies. Functional group pooling all of them, as the source does. Eats: Woodland plants & mosses. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "beetle-larvae",
+      "displayName": "Beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young beetles, many of them hunters. Functional group pooling all of them, as the source does. Eats: True bugs & pond skaters, Aphids & planthoppers, Caterpillars, Fly larvae, Springtails & bark lice, Mites, Woodland plants & mosses. Trophic level 3.22 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 74.8
+      }
+    },
+    {
+      "id": "fly-larvae",
+      "displayName": "Fly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Maggots and other young flies in wet leaves and soil. Functional group pooling all of them, as the source does. Eats: Microfungi, Woodland plants & mosses, Leaf litter & detritus. Trophic level 2.33 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "flies",
+      "displayName": "Flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Eaten by 7 other nodes here. Functional group pooling all flies other than larvae, as the source does. Eats: Leaf litter & detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "slugs-and-snails",
+      "displayName": "Slugs & snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Damp-loving eaters of plants and decay. Functional group pooling 7 source groups. The source also has some of them eating worms, mites and springtails. Eats: Springtails & bark lice, Mites, Earthworms & potworms, Roundworms, Microfungi, Woodland plants & mosses, Leaf litter & detritus. Trophic level 2.22 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 50,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "woodlice",
+      "displayName": "Woodlice",
+      "kind": "functional-group",
+      "trophicLevel": 2.23,
+      "functionalRole": "primary-consumer",
+      "description": "Land-living crustaceans that chew dead leaves. Functional group pooling 4 source groups, one of them the water louse Asellus. Eats: Microfungi, Leaf litter & detritus. Trophic level 2.23 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 76,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "millipedes",
+      "displayName": "Millipedes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Slow, many-legged eaters of dead leaves. Functional group pooling 4 source groups. Eats: Leaf litter & detritus. Trophic level 2.00 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 50,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "plant-and-litter-beetles",
+      "displayName": "Weevils, dung beetles & other plant and litter beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "Beetles that eat plants, dead matter or fungi. Functional group pooling 10 families. Eats: Aphids & planthoppers, Microfungi, Woodland plants & mosses, Leaf litter & detritus. Trophic level 2.15 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 6,
+        "y": 42.6
+      }
+    },
+    {
+      "id": "springtails-and-bark-lice",
+      "displayName": "Springtails & bark lice",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny jumpers that graze fungi and decay, eaten by 10 other nodes here. Functional group pooling four source groups of springtails and one of bark lice. The bark lice eat only fungi and add no links of their own. Eats: Microfungi, Bacteria, Woodland plants & mosses, Leaf litter & detritus. Trophic level 2.67 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 67,
+        "y": 58.2
+      }
+    },
+    {
+      "id": "mites",
+      "displayName": "Mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny relatives of spiders. Functional group pooling three source groups. Eats: Roundworms, Microfungi, Bacteria, Leaf litter & detritus. Trophic level 2.98 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 50,
+        "y": 67.5
+      }
+    },
+    {
+      "id": "earthworms-and-potworms",
+      "displayName": "Earthworms & potworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "primary-consumer",
+      "description": "Worms that turn dead leaves into soil. Functional group pooling two source groups. Eats: Microfungi, Bacteria, Leaf litter & detritus. Trophic level 2.67 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 41,
+        "y": 58.2
+      }
+    },
+    {
+      "id": "roundworms",
+      "displayName": "Roundworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Microscopic worms of soil and litter. Functional group pooling all of them, as the source does. Eats: Earthworms & potworms, Microfungi, Woodland plants & mosses. Trophic level 2.89 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 64.8
+      }
+    },
+    {
+      "id": "microfungi",
+      "displayName": "Microfungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Moulds and other tiny fungi that break down dead leaves. The source records no food for them, so no link to the litter is drawn. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 21,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest decomposers. The source records no food for them, so no link to the litter is drawn. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 65,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "plants",
+      "displayName": "Woodland plants & mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Living green plants of the forest floor. Functional group pooling eight source groups: plants in general, wood anemone, royal fern, two buttercups, nettle, wood speedwell and mosses. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "leaf-litter-and-detritus",
+      "displayName": "Leaf litter & detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead leaves and other remains, the base of most of this web. Functional group pooling four source groups: detritus in general and the fallen leaves of alder, ash and oak. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "spiders",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "harvestmen",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "other-hunting-beetles",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "pseudoscorpions-and-centipedes",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "other-true-bugs",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "beetle-larvae",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "slugs-and-snails",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "woodlice",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-and-litter-beetles",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "roundworms",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "ground-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "wasps",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "other-true-bugs",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "other-true-bugs",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "slugs-and-snails",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "woodlice",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "harvestmen",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "beetle-larvae",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "millipedes",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-and-litter-beetles",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "roundworms",
+      "predator": "other-hunting-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "pseudoscorpions-and-centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "pseudoscorpions-and-centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "pseudoscorpions-and-centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "roundworms",
+      "predator": "pseudoscorpions-and-centipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "ants",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "other-true-bugs",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "beetle-larvae",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "other-true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "other-true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "flies",
+      "predator": "other-true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "other-true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "other-true-bugs",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "aphids-and-planthoppers",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "caterpillars",
+      "qualitative": true
+    },
+    {
+      "prey": "other-true-bugs",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "caterpillars",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fly-larvae",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "fly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "flies",
+      "qualitative": true
+    },
+    {
+      "prey": "springtails-and-bark-lice",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "mites",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "roundworms",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "slugs-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "woodlice",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "millipedes",
+      "qualitative": true
+    },
+    {
+      "prey": "aphids-and-planthoppers",
+      "predator": "plant-and-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "plant-and-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "plant-and-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "plant-and-litter-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "springtails-and-bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "springtails-and-bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "springtails-and-bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "springtails-and-bark-lice",
+      "qualitative": true
+    },
+    {
+      "prey": "roundworms",
+      "predator": "mites",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "mites",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "mites",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "mites",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "earthworms-and-potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "earthworms-and-potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-litter-and-detritus",
+      "predator": "earthworms-and-potworms",
+      "qualitative": true
+    },
+    {
+      "prey": "earthworms-and-potworms",
+      "predator": "roundworms",
+      "qualitative": true
+    },
+    {
+      "prey": "microfungi",
+      "predator": "roundworms",
+      "qualitative": true
+    },
+    {
+      "prey": "plants",
+      "predator": "roundworms",
+      "qualitative": true
+    }
+  ]
+}
