@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "id": "long-island-ddt-estuary-web",
+    "name": "Long Island Estuary, 1967",
+    "location": "Salt marsh and bay, south shore of Long Island, New York, USA",
+    "biome": "estuary",
+    "lat": 40.74,
+    "lng": -72.9,
+    "provenance": "composite",
+    "tagline": "DDT built up through this food web, from 0.04 parts per million in plankton to 75 in a gull",
+    "citations": [
+      "Woodwell, G.M. (1967). Toxic substances and ecological cycles. Scientific American 216(3): 24–31. https://doi.org/10.1038/scientificamerican0367-24",
+      "Woodwell, G.M., Wurster, C.F. & Isaacson, P.A. (1967). DDT residues in an East Coast estuary: a case of biological concentration of a persistent insecticide. Science 156(3776): 821–824. https://doi.org/10.1126/science.156.3776.821 (the DDT measurements)",
+      "Mangal ecological interactions database, network 26 (woodwell_1967_19670101_26). https://mangal.io/api/v2/network/26 (digital copy of the food web)",
+      "GlobalWeb food web database, web 3 (Long Island estuary, New York). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1038/scientificamerican0367-24",
+    "licenseNote": "Source & rights: Woodwell (1967) is behind a paywall and was not read. The summary of the companion paper in Science was read. The links come from the open Mangal database (dataset 11, network 26, https://mangal.io/api/v2/network/26).\nHow far it was checked: a second open copy, web 3 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 24 source nodes are kept one to one. None was merged or split.\nLinks: 34 qualitative edges, none weighted.\nMethod: Mangal gives \"literature\" for every link.\nWhat it shows: this is a simple picture drawn for a magazine article, so many real links are missing. Fluke and eels are given only plants and debris, which is unlikely to be their whole diet. The links are kept as the source gives them.\nDDT values: they come from the summary of the companion paper and are used only in the text. They are not link weights.\nMosquito spraying: the note that DDT was sprayed on marshes to kill mosquitoes is general history, not taken from this source.\nPin: an approximate point on the south shore of Long Island, where the companion paper places the marsh. The point in Mangal is away from that shore and was not used.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database says every link comes from literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "plankton",
+      "displayName": "Plankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting life in the water. The companion study found 0.04 parts of DDT per million here, the lowest level it reports. Functional group pooling all of it, as the source does. It is placed at the base because the source gives it no food. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "water-plants",
+      "displayName": "Water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants that grow under water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "marsh-plants",
+      "displayName": "Marsh plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Grasses and other plants of the salt marsh, eaten by insects here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "organic-debris",
+      "displayName": "Organic debris",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plant and animal matter. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bay-shrimp",
+      "displayName": "Bay shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimps that eat dead matter and are eaten by billfish. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Organic debris. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 26,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "clams",
+      "displayName": "Clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Filter feeders that strain plankton, eaten by gulls and blowfish. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Plankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 45,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "mud-snails",
+      "displayName": "Mud snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails of the mud flats, recorded eating water plants. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Water plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "crickets",
+      "displayName": "Crickets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects of the marsh, and the only food drawn for the red-winged blackbird. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Marsh plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "mosquitoes",
+      "displayName": "Mosquitoes",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects linked to marsh plants in the source, with nothing drawn eating them. DDT was sprayed on marshes like this one to kill mosquitoes. Functional group pooling all of them, as the source does. Eats: Marsh plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "silversides",
+      "displayName": "Silversides",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small silvery fish that eat plankton. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Plankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 74,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "minnow-1",
+      "displayName": "Minnows, first kind",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small fish that eat plankton and water plants. The source draws two kinds of minnow without naming them. Functional group pooling all of them, as the source does. Eats: Plankton, Water plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "minnow-2",
+      "displayName": "Minnows, second kind",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small fish that eat only plankton in this web. The source draws two kinds of minnow without naming them. Functional group pooling all of them, as the source does. Eats: Plankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "eel",
+      "displayName": "Eels",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The source gives them organic debris and water plants, though eels usually hunt. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Water plants, Organic debris. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "fluke",
+      "displayName": "Fluke",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Flatfish that usually hunt other animals. Here the source gives them only water plants, which looks like a simplification. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Water plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "blowfish",
+      "displayName": "Blowfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Puffer fish that eat clams, mud snails and water plants here. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Water plants, Clams, Mud snails. Trophic level 2.67 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 64.1
+      }
+    },
+    {
+      "id": "billfish",
+      "displayName": "Billfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that eat silversides and bay shrimps. The source does not say which fish is meant. Functional group pooling all of them, as the source does. Eats: Bay shrimp, Silversides. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "terns",
+      "displayName": "Terns",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Seabirds that plunge for silversides and billfish. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Silversides, Billfish. Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "osprey",
+      "displayName": "Osprey",
+      "kind": "species",
+      "trophicLevel": 3.56,
+      "functionalRole": "top-consumer",
+      "description": "A large hawk that lives on fish: billfish, eels and blowfish in this web. Eats: Eels, Blowfish, Billfish. Trophic level 3.56 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pandion haliaetus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "green-heron",
+      "displayName": "Green heron",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "A small heron that hunts billfish and both kinds of minnow here. Eats: Minnows, first kind, Minnows, second kind, Billfish. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Butorides virescens"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 86.3
+      }
+    },
+    {
+      "id": "merganser",
+      "displayName": "Mergansers",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Diving ducks with toothed bills that catch eels, blowfish and fluke. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Eels, Fluke, Blowfish. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 82.6
+      }
+    },
+    {
+      "id": "cormorant",
+      "displayName": "Bay cormorants",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Diving birds that catch eels and fluke. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Eels, Fluke. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "gulls",
+      "displayName": "Bay gulls",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Here they eat clams. The companion study found 75 parts of DDT per million in a ring-billed gull, its highest value. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Clams. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "kingfisher",
+      "displayName": "Kingfisher",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A bird that plunges for minnows. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Minnows, first kind, Minnows, second kind. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "red-winged-blackbird",
+      "displayName": "Red-winged blackbird",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A bird of the marsh that eats crickets in this web. Eats: Crickets. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Agelaius phoeniceus"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 75.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "organic-debris",
+      "predator": "bay-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "clams",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "mud-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-plants",
+      "predator": "crickets",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-plants",
+      "predator": "mosquitoes",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "silversides",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "minnow-1",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "minnow-1",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "minnow-2",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "eel",
+      "qualitative": true
+    },
+    {
+      "prey": "organic-debris",
+      "predator": "eel",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "fluke",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "blowfish",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "blowfish",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "blowfish",
+      "qualitative": true
+    },
+    {
+      "prey": "bay-shrimp",
+      "predator": "billfish",
+      "qualitative": true
+    },
+    {
+      "prey": "silversides",
+      "predator": "billfish",
+      "qualitative": true
+    },
+    {
+      "prey": "silversides",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "billfish",
+      "predator": "terns",
+      "qualitative": true
+    },
+    {
+      "prey": "eel",
+      "predator": "osprey",
+      "qualitative": true
+    },
+    {
+      "prey": "blowfish",
+      "predator": "osprey",
+      "qualitative": true
+    },
+    {
+      "prey": "billfish",
+      "predator": "osprey",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-1",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-2",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "billfish",
+      "predator": "green-heron",
+      "qualitative": true
+    },
+    {
+      "prey": "eel",
+      "predator": "merganser",
+      "qualitative": true
+    },
+    {
+      "prey": "fluke",
+      "predator": "merganser",
+      "qualitative": true
+    },
+    {
+      "prey": "blowfish",
+      "predator": "merganser",
+      "qualitative": true
+    },
+    {
+      "prey": "eel",
+      "predator": "cormorant",
+      "qualitative": true
+    },
+    {
+      "prey": "fluke",
+      "predator": "cormorant",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-1",
+      "predator": "kingfisher",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-2",
+      "predator": "kingfisher",
+      "qualitative": true
+    },
+    {
+      "prey": "crickets",
+      "predator": "red-winged-blackbird",
+      "qualitative": true
+    }
+  ]
+}

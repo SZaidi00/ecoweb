@@ -1,0 +1,1084 @@
+{
+  "meta": {
+    "id": "gulf-of-maine-1977-ecopath",
+    "name": "Gulf of Maine (1977–1986)",
+    "location": "Gulf of Maine & Georges Bank, USA",
+    "biome": "marine",
+    "lat": 42.5724,
+    "lng": -68.164,
+    "provenance": "composite",
+    "tagline": "Herring, cod, squid and whales on the fishing grounds off New England, as they were around 1980",
+    "citations": [
+      "Heymans, J.J. (2001). The Gulf of Maine, 1977–1986. In: Guénette, S., Christensen, V. & Pauly, D. (eds.) Fisheries impacts on North Atlantic ecosystems: models and analyses. Fisheries Centre Research Reports 9(4): 129–149. http://www.seaaroundus.org/doc/publications/books-and-reports/2001/Guenette-et-al-Fisheries-impacts-on-North-Atlantic-ecosystems.pdf"
+    ],
+    "sourceUrl": "http://www.seaaroundus.org/doc/publications/books-and-reports/2001/Guenette-et-al-Fisheries-impacts-on-North-Atlantic-ecosystems.pdf",
+    "licenseNote": "Source & rights: Heymans (2001), a chapter in a public report of the Fisheries Centre, University of British Columbia.\nDiets: the chapter gives one diet for each of its 27 eating groups, in a table or in words. It never prints them together as one table.\nNodes: 29 source groups become 25. Joined: American plaice with yellowtail and summer flounder; pollock with redfish; bluefin tuna with the other sharks, tunas and swordfish.\nLinks: 142 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within one node, sand lance, sculpins & young bottom fish (1.4%). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.98–1.00; the gaps are the parts left out, plus rounding in the source.\nCheck: the chapter prints no trophic levels, so they are calculated here from its diets.\nBalanced or not: only two diets, for small and large pelagic feeders, are printed after balancing, and those are used. The finished model is in the EcoBase database, which could not be opened, so its other diets may differ a little. It is known to hold 158 diet entries; the printed diets give 157 as counted here.\nReading choices: cunner in the seal diet carries the number of the large pelagic group, but the source lists cunners as small pelagic feeders, so they are counted there. Counted by the number, that would be the 158th entry. The 2% of unnamed fish in the haddock diet is yellowtail flounder, as the source chose. Diets that average several species (skates, other flounders, large and small demersal feeders) use the source’s own average.\nMethod: Ecopath, a computer model that balances what is eaten against what grows.\nPin: a central point in the Gulf of Maine and Georges Bank area, from the EcoBase record.\nBadge: composite. Many fish diets come from stomachs of the region, but those of whales, seals, shrimp and large crustaceans come from Canadian waters, those of tunas and large sharks from other seas, and those of squid, herring and pollock partly from assumptions.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, thickest in the spring bloom. Zooplankton take most of what is eaten; shrimp and small schooling fish take a little. Functional group pooling all of them, as the source does. Biomass metric: 107 t/km² (the source’s text for this group). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 107
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter in the water and on the seabed. It is all the food of the bottom animals in this model, and 12 groups in all feed on it. Functional group pooling all of it, as the source does. Biomass metric: 155.7 t/km² (the source’s text for this group). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 155.7
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Small zooplankton (microzooplankton)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest drifting animals, under 0.2 mm in the source’s list. The source also counts copepods in fish stomachs as part of this group. It is 80% of the food of Atlantic mackerel. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Phytoplankton 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 41,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "macrozooplankton",
+      "displayName": "Larger zooplankton (macrozooplankton)",
+      "kind": "functional-group",
+      "trophicLevel": 2.28,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals ruled by one copepod, Calanus finmarchicus, with arrow worms next. 16 groups eat them, as many as eat bottom animals; no other food here has so many eaters. Functional group pooling all of them, as the source does. Biomass metric: 52 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Phytoplankton 72%, Small zooplankton (microzooplankton) 28%. Trophic level 2.28 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 52
+      },
+      "layout": {
+        "x": 37,
+        "y": 41.6
+      }
+    },
+    {
+      "id": "bottom-animals",
+      "displayName": "Clams, scallops, worms & sea stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shellfish, worms, sea stars and other animals of the seabed, called benthos in the source. They outweigh every other living group here. 16 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 120 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 120
+      },
+      "layout": {
+        "x": 67,
+        "y": 34.2
+      }
+    },
+    {
+      "id": "lobsters-crabs",
+      "displayName": "Lobsters & large crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "American lobster, rock crab, Jonah crab, red crab, green crab and horseshoe crab, called large crustaceans in the source. Bottom animals are 85% of their food. Their diet comes from a model of Newfoundland. Functional group pooling all of them, as the source does. Biomass metric: 5.5 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Clams, scallops, worms & sea stars 85%, Detritus 10%, Larger zooplankton (macrozooplankton) 2%, Shrimp (Gulf of Maine) 2%, Small zooplankton (microzooplankton) 1%. Trophic level 2.91 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 5.5
+      },
+      "layout": {
+        "x": 41,
+        "y": 58.1
+      }
+    },
+    {
+      "id": "shrimp",
+      "displayName": "Shrimp (Gulf of Maine)",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "The source describes this group by one species, the northern shrimp, here at the southern edge of its range. Detritus is 52% of its food. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Detritus 52%, Small zooplankton (microzooplankton) 24%, Larger zooplankton (macrozooplankton) 12%, Phytoplankton 9%, Clams, scallops, worms & sea stars 3%. Trophic level 2.42 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 63,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Longfin & shortfin squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.37,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters that live on larger zooplankton and are themselves food for 10 groups. The source set their diet by expert advice, not from stomachs caught here. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Larger zooplankton (macrozooplankton) 85%, Shrimp (Gulf of Maine) 5%, Butterfish, alewife & other small schooling fish 5%, Sand lance, sculpins & young bottom fish 5%. Trophic level 3.37 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 23,
+        "y": 70.1
+      }
+    },
+    {
+      "id": "small-schooling-fish",
+      "displayName": "Butterfish, alewife & other small schooling fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Alewife, blueback herring, menhaden, butterfish, capelin, saury and others, called small pelagic feeders in the source. They are 59.6% of the food of whales and dolphins. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Larger zooplankton (macrozooplankton) 57.2%, Small zooplankton (microzooplankton) 25.3%, Phytoplankton 9.6%, Detritus 6.7%, Clams, scallops, worms & sea stars 1.2%. Trophic level 3.00 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 15,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "atlantic-herring",
+      "displayName": "Atlantic herring",
+      "kind": "species",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "A schooling fish that collapsed in 1976 and began to recover in the mid-1980s, during the years of this model. 7 groups eat it. Biomass metric: 1.4 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Small zooplankton (microzooplankton) 50%, Larger zooplankton (macrozooplankton) 50%. Trophic level 3.14 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 1.4
+      },
+      "layout": {
+        "x": 50,
+        "y": 64.1
+      }
+    },
+    {
+      "id": "atlantic-mackerel",
+      "displayName": "Atlantic mackerel",
+      "kind": "species",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fast schooling fish that comes north in summer. It eats almost only zooplankton. Biomass metric: 3.479 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Small zooplankton (microzooplankton) 80%, Larger zooplankton (macrozooplankton) 18%, Clams, scallops, worms & sea stars 2%. Trophic level 3.05 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 3.479
+      },
+      "layout": {
+        "x": 85,
+        "y": 61.7
+      }
+    },
+    {
+      "id": "small-bottom-fish",
+      "displayName": "Sand lance, sculpins & young bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sand lance, sculpins, sea robins and the young of hake, haddock and flounders, called small demersal feeders in the source. 11 groups eat them, more than any other fish here. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Larger zooplankton (macrozooplankton) 38.01%, Clams, scallops, worms & sea stars 18.47%, Lobsters & large crabs 14.62%, Detritus 13.42%, Shrimp (Gulf of Maine) 13.25%, Small zooplankton (microzooplankton) 0.84%. The table also gives 1.4% of feeding within the group itself, which is not drawn. Trophic level 3.18 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 33,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "large-bottom-fish",
+      "displayName": "Hakes, goosefish & other large bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Silver, red and white hake, goosefish, wolffish, cusk, ocean pout, hagfish and others, called large demersal feeders in the source. Small bottom fish are 34.28% of their food. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Sand lance, sculpins & young bottom fish 34.28%, Lobsters & large crabs 19.54%, Shrimp (Gulf of Maine) 11.88%, Clams, scallops, worms & sea stars 11.15%, Longfin & shortfin squid 6.38%, Atlantic herring 6.13%, Atlantic mackerel 3%, Larger zooplankton (macrozooplankton) 2.25%, Pollock & redfish 1.89%, Detritus 1.25%, Butterfish, alewife & other small schooling fish 1.25%, American plaice, yellowtail & summer flounder 1%. Trophic level 3.86 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 63,
+        "y": 83.0
+      }
+    },
+    {
+      "id": "other-flounders",
+      "displayName": "Winter, witch & windowpane flounders",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfish that the source keeps in one group, with four-spot flounder, Gulfstream flounder and halibut among them. Bottom animals are 46.06% of their food. Functional group pooling all of them, as the source does. Diet by weight, from the diet table or text for this group in the source: Clams, scallops, worms & sea stars 46.06%, Lobsters & large crabs 25.84%, Larger zooplankton (macrozooplankton) 16.16%, Detritus 5.98%, Atlantic herring 4.06%, Sand lance, sculpins & young bottom fish 1.26%, Longfin & shortfin squid 0.64%. Trophic level 3.29 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 6,
+        "y": 68.0
+      }
+    },
+    {
+      "id": "plaice-flounders",
+      "displayName": "American plaice, yellowtail & summer flounder",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Three flatfish that the source keeps apart. Plaice eat most of the food, so the diet is mostly theirs. Summer flounder hunt squid and fish; yellowtail eat crustaceans and worms. Functional group pooling 3 source groups: summer flounder, yellowtail flounder and American plaice. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.744 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Clams, scallops, worms & sea stars 32.16%, Sand lance, sculpins & young bottom fish 27.69%, Lobsters & large crabs 20.27%, Detritus 13.32%, Longfin & shortfin squid 4.025%, Pollock & redfish 0.7892%, Haddock 0.3946%, Young Atlantic cod (under 35 cm) 0.3946%, Shrimp (Gulf of Maine) 0.09471%. Trophic level 3.46 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.744
+      },
+      "layout": {
+        "x": 80,
+        "y": 72.5
+      }
+    },
+    {
+      "id": "haddock",
+      "displayName": "Haddock",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom fish that lives on worms, shellfish and sea stars: 70% of its food. Biomass metric: 0.305 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Clams, scallops, worms & sea stars 70%, Lobsters & large crabs 12%, Longfin & shortfin squid 9%, Detritus 6%, American plaice, yellowtail & summer flounder 2%, Larger zooplankton (macrozooplankton) 1%. Trophic level 3.20 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.305
+      },
+      "layout": {
+        "x": 95,
+        "y": 65.7
+      }
+    },
+    {
+      "id": "pollock-redfish",
+      "displayName": "Pollock & redfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.44,
+      "functionalRole": "top-consumer",
+      "description": "Two fish that both live mainly on larger zooplankton, 69.4% of their food together. Pollock also take small fish. Functional group pooling 2 source groups: redfish and pollock. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.47 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Larger zooplankton (macrozooplankton) 69.4%, Small zooplankton (microzooplankton) 8.34%, Atlantic herring 7.394%, Sand lance, sculpins & young bottom fish 7.394%, Young Atlantic cod (under 35 cm) 7.394%, Clams, scallops, worms & sea stars 0.07819%. Trophic level 3.44 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.47
+      },
+      "layout": {
+        "x": 54,
+        "y": 72.0
+      }
+    },
+    {
+      "id": "young-cod",
+      "displayName": "Young Atlantic cod (under 35 cm)",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cod under 35 cm. Bottom animals are 83% of their food. 6 groups eat them. Life-stage group: the source’s functional group of cod under 35 cm. Diet by weight, from the diet table or text for this group in the source: Clams, scallops, worms & sea stars 83%, Lobsters & large crabs 11%, Detritus 6%. Trophic level 3.04 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 64,
+        "y": 61.5
+      }
+    },
+    {
+      "id": "adult-cod",
+      "displayName": "Adult Atlantic cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "A big bottom hunter, long one of New England’s main catches. Crustaceans are 38% of its food, then hakes and squid. Only the shark and tuna group eats it here. Life-stage group: the source’s functional group of adult cod. Biomass metric: 0.752 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Lobsters & large crabs 38%, Hakes, goosefish & other large bottom fish 17%, Longfin & shortfin squid 15%, Clams, scallops, worms & sea stars 12%, Larger zooplankton (macrozooplankton) 8%, Atlantic herring 3%, Atlantic mackerel 3%, Detritus 1%, American plaice, yellowtail & summer flounder 1%. Trophic level 3.98 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.752
+      },
+      "layout": {
+        "x": 89,
+        "y": 86.1
+      }
+    },
+    {
+      "id": "skates",
+      "displayName": "Skates (five Raja species)",
+      "kind": "functional-group",
+      "trophicLevel": 3.23,
+      "functionalRole": "top-consumer",
+      "description": "Little, winter, thorny, barndoor and smooth skates, flat bottom fish. Large crustaceans are 48% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.292 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Lobsters & large crabs 48%, Detritus 29%, Clams, scallops, worms & sea stars 14.67%, Sand lance, sculpins & young bottom fish 6%, Larger zooplankton (macrozooplankton) 2.33%. Trophic level 3.23 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.292
+      },
+      "layout": {
+        "x": 75,
+        "y": 66.5
+      }
+    },
+    {
+      "id": "bluefish",
+      "displayName": "Bluefish",
+      "kind": "species",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "A fast hunter that visits for about three months a year. Small schooling fish and squid are most of its food. Biomass metric: 0.139 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Butterfish, alewife & other small schooling fish 34.6%, Longfin & shortfin squid 25.1%, Atlantic herring 14.45%, Sand lance, sculpins & young bottom fish 11.55%, Winter, witch & windowpane flounders 5.4%, Young Atlantic cod (under 35 cm) 3.35%, Hakes, goosefish & other large bottom fish 2.05%, Lobsters & large crabs 1.1%, Shrimp (Gulf of Maine) 1%, Haddock 1%, American plaice, yellowtail & summer flounder 0.4%. Trophic level 4.16 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.139
+      },
+      "layout": {
+        "x": 54,
+        "y": 90.9
+      }
+    },
+    {
+      "id": "sharks-tunas",
+      "displayName": "Spiny dogfish, sharks, tunas & swordfish",
+      "kind": "functional-group",
+      "trophicLevel": 4.28,
+      "functionalRole": "top-consumer",
+      "description": "Big hunters of open water. By weight nearly all of them are spiny dogfish, a small shark. Squid are 41.56% of their food. Functional group pooling 2 source groups: bluefin tuna and large pelagic feeders. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.456 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Longfin & shortfin squid 41.56%, Butterfish, alewife & other small schooling fish 14.64%, Sand lance, sculpins & young bottom fish 11.29%, Hakes, goosefish & other large bottom fish 9.56%, Young Atlantic cod (under 35 cm) 9.369%, Atlantic mackerel 5.153%, Larger zooplankton (macrozooplankton) 1.737%, Skates (five Raja species) 1.721%, Atlantic herring 1.616%, Adult Atlantic cod 1.243%, Pollock & redfish 0.956%, Bluefish 0.956%, Clams, scallops, worms & sea stars 0.1916%. Trophic level 4.28 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.456
+      },
+      "layout": {
+        "x": 80,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "whales-dolphins",
+      "displayName": "Whales, dolphins & porpoises",
+      "kind": "functional-group",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "Fin whales, humpbacks, minke whales, white-sided dolphins, harbor porpoises and others. The source gives them a diet used for Newfoundland, with squid set apart. Functional group pooling all of them, as the source does. Biomass metric: 0.91875 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Butterfish, alewife & other small schooling fish 59.6%, Small zooplankton (microzooplankton) 12.5%, Longfin & shortfin squid 9.2%, Sand lance, sculpins & young bottom fish 7.5%, Larger zooplankton (macrozooplankton) 5%, Hakes, goosefish & other large bottom fish 3.3%, Young Atlantic cod (under 35 cm) 2.9%. Trophic level 3.91 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.91875
+      },
+      "layout": {
+        "x": 11,
+        "y": 84.3
+      }
+    },
+    {
+      "id": "harbor-seal",
+      "displayName": "Harbor seals",
+      "kind": "functional-group",
+      "trophicLevel": 4.17,
+      "functionalRole": "top-consumer",
+      "description": "Seals that eat 12 other groups. Herring is 24.4% of their food. The diet comes from seals in Atlantic Canada. No group here eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.0016 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Atlantic herring 24.4%, Sand lance, sculpins & young bottom fish 19.3%, Longfin & shortfin squid 14.8%, Pollock & redfish 13.1%, Butterfish, alewife & other small schooling fish 8.7%, Clams, scallops, worms & sea stars 6.3%, Young Atlantic cod (under 35 cm) 5.7%, Hakes, goosefish & other large bottom fish 4.4%, Atlantic mackerel 1.4%, Winter, witch & windowpane flounders 1.4%, Lobsters & large crabs 0.4%, Haddock 0.1%. Trophic level 4.17 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.0016
+      },
+      "layout": {
+        "x": 27,
+        "y": 91.1
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Shearwaters, gulls, petrels & other seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.06,
+      "functionalRole": "top-consumer",
+      "description": "Shearwaters, storm petrels, gulls, kittiwakes, fulmars, gannets and others. Small schooling fish and squid are over half of their food. They eat 8 groups. Functional group pooling all of them, as the source does. Biomass metric: 0.021 t/km² (the source’s text for this group). Diet by weight, from the diet table or text for this group in the source: Butterfish, alewife & other small schooling fish 26.7%, Longfin & shortfin squid 26.3%, Larger zooplankton (macrozooplankton) 20.5%, Sand lance, sculpins & young bottom fish 12.2%, Hakes, goosefish & other large bottom fish 12.2%, Clams, scallops, worms & sea stars 1.4%, Shrimp (Gulf of Maine) 0.5%, Small zooplankton (microzooplankton) 0.2%. Trophic level 4.06 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.021
+      },
+      "layout": {
+        "x": 38,
+        "y": 88.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "small-bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.122
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "seabirds",
+      "weight": 0.267
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.122
+    },
+    {
+      "prey": "squid",
+      "predator": "seabirds",
+      "weight": 0.263
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "seabirds",
+      "weight": 0.205
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "seabirds",
+      "weight": 0.014
+    },
+    {
+      "prey": "shrimp",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "seabirds",
+      "weight": 0.002
+    },
+    {
+      "prey": "young-cod",
+      "predator": "whales-dolphins",
+      "weight": 0.029
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "whales-dolphins",
+      "weight": 0.033
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "whales-dolphins",
+      "weight": 0.075
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "whales-dolphins",
+      "weight": 0.596
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "whales-dolphins",
+      "weight": 0.05
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "whales-dolphins",
+      "weight": 0.125
+    },
+    {
+      "prey": "squid",
+      "predator": "whales-dolphins",
+      "weight": 0.092
+    },
+    {
+      "prey": "young-cod",
+      "predator": "harbor-seal",
+      "weight": 0.057
+    },
+    {
+      "prey": "haddock",
+      "predator": "harbor-seal",
+      "weight": 0.001
+    },
+    {
+      "prey": "pollock-redfish",
+      "predator": "harbor-seal",
+      "weight": 0.131
+    },
+    {
+      "prey": "other-flounders",
+      "predator": "harbor-seal",
+      "weight": 0.014
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "harbor-seal",
+      "weight": 0.044
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "harbor-seal",
+      "weight": 0.193
+    },
+    {
+      "prey": "atlantic-mackerel",
+      "predator": "harbor-seal",
+      "weight": 0.014
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "harbor-seal",
+      "weight": 0.244
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "harbor-seal",
+      "weight": 0.087
+    },
+    {
+      "prey": "squid",
+      "predator": "harbor-seal",
+      "weight": 0.148
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "harbor-seal",
+      "weight": 0.004
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "harbor-seal",
+      "weight": 0.063
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "sharks-tunas",
+      "weight": 0.0162
+    },
+    {
+      "prey": "atlantic-mackerel",
+      "predator": "sharks-tunas",
+      "weight": 0.0515
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "sharks-tunas",
+      "weight": 0.1464
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "sharks-tunas",
+      "weight": 0.1129
+    },
+    {
+      "prey": "squid",
+      "predator": "sharks-tunas",
+      "weight": 0.4156
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "sharks-tunas",
+      "weight": 0.0174
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "sharks-tunas",
+      "weight": 0.0019
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "sharks-tunas",
+      "weight": 0.0956
+    },
+    {
+      "prey": "pollock-redfish",
+      "predator": "sharks-tunas",
+      "weight": 0.0096
+    },
+    {
+      "prey": "adult-cod",
+      "predator": "sharks-tunas",
+      "weight": 0.0124
+    },
+    {
+      "prey": "young-cod",
+      "predator": "sharks-tunas",
+      "weight": 0.0937
+    },
+    {
+      "prey": "skates",
+      "predator": "sharks-tunas",
+      "weight": 0.0172
+    },
+    {
+      "prey": "bluefish",
+      "predator": "sharks-tunas",
+      "weight": 0.0096
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "skates",
+      "weight": 0.0233
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "skates",
+      "weight": 0.48
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "skates",
+      "weight": 0.1467
+    },
+    {
+      "prey": "detritus",
+      "predator": "skates",
+      "weight": 0.29
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "skates",
+      "weight": 0.06
+    },
+    {
+      "prey": "young-cod",
+      "predator": "bluefish",
+      "weight": 0.0335
+    },
+    {
+      "prey": "haddock",
+      "predator": "bluefish",
+      "weight": 0.01
+    },
+    {
+      "prey": "plaice-flounders",
+      "predator": "bluefish",
+      "weight": 0.004
+    },
+    {
+      "prey": "other-flounders",
+      "predator": "bluefish",
+      "weight": 0.054
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "bluefish",
+      "weight": 0.0205
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "bluefish",
+      "weight": 0.1155
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "bluefish",
+      "weight": 0.1445
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "bluefish",
+      "weight": 0.346
+    },
+    {
+      "prey": "squid",
+      "predator": "bluefish",
+      "weight": 0.251
+    },
+    {
+      "prey": "shrimp",
+      "predator": "bluefish",
+      "weight": 0.01
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "bluefish",
+      "weight": 0.011
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "adult-cod",
+      "weight": 0.08
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "adult-cod",
+      "weight": 0.38
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "adult-cod",
+      "weight": 0.12
+    },
+    {
+      "prey": "squid",
+      "predator": "adult-cod",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "adult-cod",
+      "weight": 0.01
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "adult-cod",
+      "weight": 0.03
+    },
+    {
+      "prey": "atlantic-mackerel",
+      "predator": "adult-cod",
+      "weight": 0.03
+    },
+    {
+      "prey": "large-bottom-fish",
+      "predator": "adult-cod",
+      "weight": 0.17
+    },
+    {
+      "prey": "plaice-flounders",
+      "predator": "adult-cod",
+      "weight": 0.01
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "young-cod",
+      "weight": 0.11
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "young-cod",
+      "weight": 0.83
+    },
+    {
+      "prey": "detritus",
+      "predator": "young-cod",
+      "weight": 0.06
+    },
+    {
+      "prey": "squid",
+      "predator": "haddock",
+      "weight": 0.09
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "haddock",
+      "weight": 0.12
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "haddock",
+      "weight": 0.7
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "haddock",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "haddock",
+      "weight": 0.06
+    },
+    {
+      "prey": "plaice-flounders",
+      "predator": "haddock",
+      "weight": 0.02
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "pollock-redfish",
+      "weight": 0.694
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "pollock-redfish",
+      "weight": 0.0834
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "pollock-redfish",
+      "weight": 0.0008
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "pollock-redfish",
+      "weight": 0.0739
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "pollock-redfish",
+      "weight": 0.0739
+    },
+    {
+      "prey": "young-cod",
+      "predator": "pollock-redfish",
+      "weight": 0.0739
+    },
+    {
+      "prey": "squid",
+      "predator": "plaice-flounders",
+      "weight": 0.0403
+    },
+    {
+      "prey": "shrimp",
+      "predator": "plaice-flounders",
+      "weight": 0.0009
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "plaice-flounders",
+      "weight": 0.2769
+    },
+    {
+      "prey": "young-cod",
+      "predator": "plaice-flounders",
+      "weight": 0.0039
+    },
+    {
+      "prey": "haddock",
+      "predator": "plaice-flounders",
+      "weight": 0.0039
+    },
+    {
+      "prey": "pollock-redfish",
+      "predator": "plaice-flounders",
+      "weight": 0.0079
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "plaice-flounders",
+      "weight": 0.2027
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "plaice-flounders",
+      "weight": 0.3216
+    },
+    {
+      "prey": "detritus",
+      "predator": "plaice-flounders",
+      "weight": 0.1332
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "other-flounders",
+      "weight": 0.0126
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "other-flounders",
+      "weight": 0.2584
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-flounders",
+      "weight": 0.4606
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-flounders",
+      "weight": 0.0598
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "other-flounders",
+      "weight": 0.1616
+    },
+    {
+      "prey": "squid",
+      "predator": "other-flounders",
+      "weight": 0.0064
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "other-flounders",
+      "weight": 0.0406
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "large-bottom-fish",
+      "weight": 0.0225
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "large-bottom-fish",
+      "weight": 0.1115
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "large-bottom-fish",
+      "weight": 0.1954
+    },
+    {
+      "prey": "shrimp",
+      "predator": "large-bottom-fish",
+      "weight": 0.1188
+    },
+    {
+      "prey": "squid",
+      "predator": "large-bottom-fish",
+      "weight": 0.0638
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "large-bottom-fish",
+      "weight": 0.0125
+    },
+    {
+      "prey": "atlantic-herring",
+      "predator": "large-bottom-fish",
+      "weight": 0.0613
+    },
+    {
+      "prey": "atlantic-mackerel",
+      "predator": "large-bottom-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "pollock-redfish",
+      "predator": "large-bottom-fish",
+      "weight": 0.0189
+    },
+    {
+      "prey": "plaice-flounders",
+      "predator": "large-bottom-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "large-bottom-fish",
+      "weight": 0.3428
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-bottom-fish",
+      "weight": 0.0125
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "small-bottom-fish",
+      "weight": 0.3801
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "small-bottom-fish",
+      "weight": 0.0084
+    },
+    {
+      "prey": "lobsters-crabs",
+      "predator": "small-bottom-fish",
+      "weight": 0.1462
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "small-bottom-fish",
+      "weight": 0.1847
+    },
+    {
+      "prey": "shrimp",
+      "predator": "small-bottom-fish",
+      "weight": 0.1325
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-bottom-fish",
+      "weight": 0.1342
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "atlantic-mackerel",
+      "weight": 0.8
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "atlantic-mackerel",
+      "weight": 0.18
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "atlantic-mackerel",
+      "weight": 0.02
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "atlantic-herring",
+      "weight": 0.5
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "atlantic-herring",
+      "weight": 0.5
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "small-schooling-fish",
+      "weight": 0.572
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "small-schooling-fish",
+      "weight": 0.253
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "small-schooling-fish",
+      "weight": 0.012
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-schooling-fish",
+      "weight": 0.067
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-schooling-fish",
+      "weight": 0.096
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-schooling-fish",
+      "predator": "squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "shrimp",
+      "predator": "squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "squid",
+      "weight": 0.85
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimp",
+      "weight": 0.52
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimp",
+      "weight": 0.09
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "shrimp",
+      "weight": 0.24
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "shrimp",
+      "weight": 0.12
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "shrimp",
+      "weight": 0.03
+    },
+    {
+      "prey": "shrimp",
+      "predator": "lobsters-crabs",
+      "weight": 0.02
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "lobsters-crabs",
+      "weight": 0.85
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "lobsters-crabs",
+      "weight": 0.02
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "lobsters-crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "lobsters-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-animals",
+      "weight": 1.0
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.28
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.72
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 1.0
+    }
+  ]
+}

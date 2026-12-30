@@ -1,0 +1,1105 @@
+{
+  "meta": {
+    "id": "strait-of-georgia-orca-salmon-ecopath",
+    "name": "Strait of Georgia (1950)",
+    "location": "Strait of Georgia, British Columbia, Canada",
+    "biome": "marine",
+    "lat": 49.3,
+    "lng": -123.8,
+    "provenance": "composite",
+    "tagline": "Two kinds of orca share one strait: one hunts seals, the other hunts fish",
+    "citations": [
+      "Martell, S.J.D., Beattie, A.I., Walters, C.J., Nayar, T. & Briese, R. (2002). Simulating fisheries management strategies in the Strait of Georgia ecosystem using Ecopath and Ecosim. In: Pitcher, T.J. & Cochrane, K. (eds.) The use of ecosystem models to investigate multispecies management strategies for capture fisheries. Fisheries Centre Research Reports 10(2): 16–23. University of British Columbia, Vancouver."
+    ],
+    "sourceUrl": "https://www.seaaroundus.org/doc/publications/books-and-reports/2002/Pitcher-et-al-Ecosystem-Models.pdf",
+    "licenseNote": "Source & rights: Martell and others (2002), in a report of the University of British Columbia. Free to read at the Sea Around Us project.\nDiets: Table 2 of the chapter. Biomass, food intake and trophic levels: Table 1.\nNodes: 27 source groups become 25. Adult and young hake are joined, and adult and young herring. All other groups keep their own node.\nLinks: 142 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 8 nodes (up to 7.9%, for sea urchins, worms & other grazing invertebrates); food from outside the area (import), for 3 nodes (up to 50%, for transient orcas). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.50–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table match the printed ones, which have one decimal (largest gap 0.06, for transient orcas).\nThe chapter does not list the species in each group. Names such as “rockfish” or “krill” in the node names are common members of such groups in this strait, added to make them readable.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes 1950, before the herring fishery collapsed.\nPin: the middle of the strait, chosen by the curator.\nBadge: composite. The model reuses diets and other values from an older model of the strait, which took them from many studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. They are 90% of the food of plant-eating zooplankton. Functional group pooling all of them, as the source does. Biomass metric: 65.2 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 65.2
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "kelp-seagrass",
+      "displayName": "Kelp & seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants of the shore and shallow sea floor. Functional group pooling all of them, as the source does. Biomass metric: 20.3 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 20.3
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 6 groups feed on it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "herbivorous-zooplankton",
+      "displayName": "Plant-eating zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals that graze algae, called herbivorous zooplankton in the source. 14 groups eat them, more than any other food here. Functional group pooling all of them, as the source does. Biomass metric: 24.68 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 90%, Detritus 10%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 24.68
+      },
+      "layout": {
+        "x": 28,
+        "y": 27.5
+      }
+    },
+    {
+      "id": "carnivorous-zooplankton",
+      "displayName": "Krill & other hunting zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals that eat other animals and dead matter too, called carnivorous zooplankton in the source. 13 other groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 12.94 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 45%, Plant-eating zooplankton 40%, Phytoplankton 15%. Trophic level 2.40 comes from the source.",
+      "metrics": {
+        "biomass": 12.94
+      },
+      "layout": {
+        "x": 37,
+        "y": 35.4
+      }
+    },
+    {
+      "id": "shellfish",
+      "displayName": "Clams, oysters & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Called shellfish in the source. Functional group pooling all of them, as the source does. Biomass metric: 220.5 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 65.7%, Detritus 24.6%, Plant-eating zooplankton 9.5%, Kelp & seagrass 0.2%. Trophic level 2.10 comes from the source.",
+      "metrics": {
+        "biomass": 220.5
+      },
+      "layout": {
+        "x": 54,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "grazing-invertebrates",
+      "displayName": "Sea urchins, worms & other grazing invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "The heaviest animal group in the strait, called grazing invertebrates in the source. Functional group pooling all of them, as the source does. Biomass metric: 400 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 60.5%, Phytoplankton 30.9%, Clams, oysters & mussels 0.6%, Kelp & seagrass 0.1%. The table also gives 7.9% of feeding within the group itself, which is not drawn. Trophic level 2.10 comes from the source.",
+      "metrics": {
+        "biomass": 400.0
+      },
+      "layout": {
+        "x": 80,
+        "y": 29.5
+      }
+    },
+    {
+      "id": "predatory-invertebrates",
+      "displayName": "Crabs, shrimps & sea stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom animals that hunt, called predatory invertebrates in the source. Functional group pooling all of them, as the source does. Biomass metric: 9.1 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 37.5%, Sea urchins, worms & other grazing invertebrates 31.5%, Clams, oysters & mussels 27.6%. The table also gives 3.4% of feeding within the group itself, which is not drawn. Trophic level 2.70 comes from the source.",
+      "metrics": {
+        "biomass": 9.1
+      },
+      "layout": {
+        "x": 65,
+        "y": 41.2
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting stingers that live on zooplankton and herring larvae. Functional group pooling all of them, as the source does. Biomass metric: 15 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Plant-eating zooplankton 73.9%, Krill & other hunting zooplankton 10.5%, Phytoplankton 9.1%, Pacific herring 0.5%, Eulachon (Fraser River) 0.5%, Rockfish, flatfish & other bottom fish 0.1%. The table also gives 5.3% of feeding within the group itself, which is not drawn. Trophic level 3.00 comes from the source.",
+      "metrics": {
+        "biomass": 15.0
+      },
+      "layout": {
+        "x": 6,
+        "y": 42.1
+      }
+    },
+    {
+      "id": "pacific-herring",
+      "displayName": "Pacific herring",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "The main catch of 1950. Many adults leave the strait for part of the year, so 39% of their food comes from outside. Life-stage group of 2 pooled source groups: adult herring and juvenile herring. Diets and trophic levels are averaged by how much each eats. Biomass metric: 19.58 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Plant-eating zooplankton 45.46%, Krill & other hunting zooplankton 19.76%, Phytoplankton 2.707%, Clams, oysters & mussels 1.495%, Eulachon (Fraser River) 0.7462%, Sand lance, smelts & other small schooling fish 0.3872%, Pacific hake 0.0718%, Young coho salmon 0.0718%, Young Chinook salmon 0.0718%, Rockfish, flatfish & other bottom fish 0.0718%. The table also gives 0.718% of feeding within the group itself, which is not drawn. Another 28% comes from outside the area (import), which is not drawn. Trophic level 3.14 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 19.58
+      },
+      "layout": {
+        "x": 54,
+        "y": 44.8
+      }
+    },
+    {
+      "id": "eulachon",
+      "displayName": "Eulachon (Fraser River)",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small oily fish that spawns in the Fraser River. The model takes 40% of its food from outside the strait. Biomass metric: 2.114 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Plant-eating zooplankton 30%, Krill & other hunting zooplankton 25%, Phytoplankton 5%. Another 40% comes from outside the area (import), which is not drawn. Trophic level 3.10 comes from the source.",
+      "metrics": {
+        "biomass": 2.114
+      },
+      "layout": {
+        "x": 31,
+        "y": 44.0
+      }
+    },
+    {
+      "id": "small-pelagics",
+      "displayName": "Sand lance, smelts & other small schooling fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Called small pelagics in the source. They are 49.8% of the food of halibut. Functional group pooling all of them, as the source does. Biomass metric: 2.852 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 50%, Plant-eating zooplankton 40%, Sea urchins, worms & other grazing invertebrates 10%. Trophic level 3.20 comes from the source.",
+      "metrics": {
+        "biomass": 2.852
+      },
+      "layout": {
+        "x": 44,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "hake",
+      "displayName": "Pacific hake",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish of the middle water that live on zooplankton. 7 other groups eat them. Life-stage group of 2 pooled source groups: adult hake and juvenile hake. Diets and trophic levels are averaged by how much each eats. Biomass metric: 10.058 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 52.91%, Plant-eating zooplankton 33.05%, Sea urchins, worms & other grazing invertebrates 8.636%, Sand lance, smelts & other small schooling fish 1.526%, Eulachon (Fraser River) 0.3247%, Pacific herring 0.3052%. The table also gives 3.247% of feeding within the group itself, which is not drawn. Trophic level 3.29 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 10.058
+      },
+      "layout": {
+        "x": 72,
+        "y": 57.8
+      }
+    },
+    {
+      "id": "juvenile-coho",
+      "displayName": "Young coho salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Coho that stay in the strait. Zooplankton is their main food. Life-stage group of young fish: the source gives young and adult coho separate groups. Biomass metric: 0.838 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 73.1%, Plant-eating zooplankton 24.4%, Sea urchins, worms & other grazing invertebrates 1.2%, Crabs, shrimps & sea stars 1.2%, Pacific herring 0.1%. Trophic level 3.30 comes from the source.",
+      "metrics": {
+        "biomass": 0.838
+      },
+      "layout": {
+        "x": 95,
+        "y": 58.0
+      }
+    },
+    {
+      "id": "adult-coho",
+      "displayName": "Adult coho salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Coho that stay in the strait. They are 4.6% of the food of resident orcas. Life-stage group of adult fish: the source gives young and adult coho separate groups. Biomass metric: 0.198 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 38%, Pacific herring 26%, Sand lance, smelts & other small schooling fish 26%, Plant-eating zooplankton 7.8%, Eulachon (Fraser River) 1.8%, Young coho salmon 0.1%, Young Chinook salmon 0.1%, Rockfish, flatfish & other bottom fish 0.1%. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.198
+      },
+      "layout": {
+        "x": 60,
+        "y": 62.7
+      }
+    },
+    {
+      "id": "juvenile-chinook",
+      "displayName": "Young Chinook salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Chinook that stay in the strait. Life-stage group of young fish: the source gives young and adult Chinook separate groups. Biomass metric: 1.231 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 61.5%, Plant-eating zooplankton 30.8%, Crabs, shrimps & sea stars 5.1%, Sea urchins, worms & other grazing invertebrates 2.1%, Pacific herring 0.5%. Trophic level 3.30 comes from the source.",
+      "metrics": {
+        "biomass": 1.231
+      },
+      "layout": {
+        "x": 81,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "adult-chinook",
+      "displayName": "Adult Chinook salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Chinook that stay in the strait. Herring are 47% of their food. They are only 4.6% of the food of resident orcas in this model. Life-stage group of adult fish: the source gives young and adult Chinook separate groups. Biomass metric: 0.33 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Pacific herring 47%, Krill & other hunting zooplankton 39.6%, Sand lance, smelts & other small schooling fish 10%, Eulachon (Fraser River) 1.7%, Rockfish, flatfish & other bottom fish 0.7%, Plant-eating zooplankton 0.6%, Pacific hake 0.1%, Young coho salmon 0.1%, Young Chinook salmon 0.1%. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.33
+      },
+      "layout": {
+        "x": 37,
+        "y": 62.7
+      }
+    },
+    {
+      "id": "demersal-fishes",
+      "displayName": "Rockfish, flatfish & other bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Called demersal fishes in the source. 10 other groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 12.6 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Sea urchins, worms & other grazing invertebrates 28.5%, Krill & other hunting zooplankton 19%, Crabs, shrimps & sea stars 14.4%, Clams, oysters & mussels 14.3%, Sand lance, smelts & other small schooling fish 9.5%, Plant-eating zooplankton 4.8%, Eulachon (Fraser River) 4.8%, Pacific hake 3.8%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.50 comes from the source.",
+      "metrics": {
+        "biomass": 12.6
+      },
+      "layout": {
+        "x": 9,
+        "y": 56.9
+      }
+    },
+    {
+      "id": "dogfish",
+      "displayName": "Pacific spiny dogfish",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "A small shark, called dogfish shark in the source. Biomass metric: 6.5 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Krill & other hunting zooplankton 58.4%, Rockfish, flatfish & other bottom fish 16.2%, Pacific hake 9.4%, Young Chinook salmon 9%, Clams, oysters & mussels 4.9%, Crabs, shrimps & sea stars 1%, Pacific herring 0.5%, Eulachon (Fraser River) 0.5%, Young coho salmon 0.1%, Adult coho salmon 0.1%. Trophic level 3.70 comes from the source.",
+      "metrics": {
+        "biomass": 6.5
+      },
+      "layout": {
+        "x": 85,
+        "y": 60.8
+      }
+    },
+    {
+      "id": "lingcod",
+      "displayName": "Lingcod",
+      "kind": "species",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "A big bottom hunter that ambushes other fish. Biomass metric: 5.591 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Rockfish, flatfish & other bottom fish 34%, Pacific herring 31.1%, Pacific hake 13%, Krill & other hunting zooplankton 8%, Crabs, shrimps & sea stars 4.2%, Plant-eating zooplankton 4%, Sand lance, smelts & other small schooling fish 2.3%, Eulachon (Fraser River) 2.1%, Young coho salmon 0.7%, Pacific spiny dogfish 0.3%, Adult coho salmon 0.1%. The table also gives 0.3% of feeding within the group itself, which is not drawn. Trophic level 4.20 comes from the source.",
+      "metrics": {
+        "biomass": 5.591
+      },
+      "layout": {
+        "x": 67,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "halibut",
+      "displayName": "Pacific halibut",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "The largest flatfish. It is rare in this strait. Biomass metric: 0.004 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Sand lance, smelts & other small schooling fish 49.8%, Pacific herring 19.9%, Rockfish, flatfish & other bottom fish 17.9%, Krill & other hunting zooplankton 11.9%, Eulachon (Fraser River) 0.5%. Trophic level 4.10 comes from the source.",
+      "metrics": {
+        "biomass": 0.004
+      },
+      "layout": {
+        "x": 15,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Birds that dive for fish and pick invertebrates from the shore. Functional group pooling all of them, as the source does. Biomass metric: 0.02 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Sea urchins, worms & other grazing invertebrates 53.6%, Clams, oysters & mussels 15.8%, Detritus 8.5%, Sand lance, smelts & other small schooling fish 7.7%, Rockfish, flatfish & other bottom fish 7.5%, Plant-eating zooplankton 3%, Pacific herring 2.9%, Phytoplankton 0.5%, Eulachon (Fraser River) 0.4%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 3.20 comes from the source.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 21,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "seals-sea-lions",
+      "displayName": "Seals & sea lions (Strait of Georgia)",
+      "kind": "functional-group",
+      "trophicLevel": 4.4,
+      "functionalRole": "top-consumer",
+      "description": "They hunt 12 other groups, and transient orcas hunt them. Functional group pooling all of them, as the source does. Biomass metric: 0.4 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Pacific hake 33%, Rockfish, flatfish & other bottom fish 25.9%, Young Chinook salmon 11%, Sand lance, smelts & other small schooling fish 8.2%, Pacific herring 5.7%, Young coho salmon 5.6%, Adult Chinook salmon 4%, Adult coho salmon 2.8%, Lingcod 2.2%, Eulachon (Fraser River) 0.9%, Clams, oysters & mussels 0.1%, Sea urchins, worms & other grazing invertebrates 0.1%. Trophic level 4.40 comes from the source.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 93,
+        "y": 74.5
+      }
+    },
+    {
+      "id": "resident-orcas",
+      "displayName": "Resident orcas (with dolphins)",
+      "kind": "functional-group",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "Orcas that eat fish. In this model they eat mostly hake, small fish and bottom fish, and little salmon. Functional group pooling resident orcas and dolphins, as the source does. Biomass metric: 0.04 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Pacific hake 20%, Sand lance, smelts & other small schooling fish 19.2%, Rockfish, flatfish & other bottom fish 15.9%, Sea urchins, worms & other grazing invertebrates 14.7%, Crabs, shrimps & sea stars 14.6%, Pacific herring 5%, Adult coho salmon 4.6%, Adult Chinook salmon 4.6%, Lingcod 1%, Eulachon (Fraser River) 0.2%, Pacific spiny dogfish 0.1%, Pacific halibut 0.1%. Trophic level 4.10 comes from the source.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 41,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "transient-orcas",
+      "displayName": "Transient orcas",
+      "kind": "functional-group",
+      "trophicLevel": 5.4,
+      "functionalRole": "top-consumer",
+      "description": "Orcas that hunt mammals. The highest trophic level here, 5.40. Half of their food comes from outside the strait, and seals and sea lions are 46.7% of it. Functional group for one type of orca, as in the source. Biomass metric: 0.003 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Seals & sea lions (Strait of Georgia) 46.7%, Resident orcas (with dolphins) 2%, Sand lance, smelts & other small schooling fish 1%, Seabirds 0.3%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 5.40 comes from the source.",
+      "metrics": {
+        "biomass": 0.003
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.9
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.45
+    },
+    {
+      "prey": "shellfish",
+      "predator": "grazing-invertebrates",
+      "weight": 0.006
+    },
+    {
+      "prey": "kelp-seagrass",
+      "predator": "grazing-invertebrates",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "grazing-invertebrates",
+      "weight": 0.309
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazing-invertebrates",
+      "weight": 0.605
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "shellfish",
+      "weight": 0.095
+    },
+    {
+      "prey": "kelp-seagrass",
+      "predator": "shellfish",
+      "weight": 0.002
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shellfish",
+      "weight": 0.657
+    },
+    {
+      "prey": "detritus",
+      "predator": "shellfish",
+      "weight": 0.246
+    },
+    {
+      "prey": "shellfish",
+      "predator": "predatory-invertebrates",
+      "weight": 0.276
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "predatory-invertebrates",
+      "weight": 0.315
+    },
+    {
+      "prey": "detritus",
+      "predator": "predatory-invertebrates",
+      "weight": 0.375
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "jellyfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "eulachon",
+      "predator": "jellyfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "jellyfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.105
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.739
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "jellyfish",
+      "weight": 0.091
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "pacific-herring",
+      "weight": 0.0039
+    },
+    {
+      "prey": "eulachon",
+      "predator": "pacific-herring",
+      "weight": 0.0075
+    },
+    {
+      "prey": "shellfish",
+      "predator": "pacific-herring",
+      "weight": 0.0149
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "pacific-herring",
+      "weight": 0.1976
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "pacific-herring",
+      "weight": 0.4546
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "pacific-herring",
+      "weight": 0.0271
+    },
+    {
+      "prey": "hake",
+      "predator": "pacific-herring",
+      "weight": 0.0007
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "pacific-herring",
+      "weight": 0.0007
+    },
+    {
+      "prey": "juvenile-chinook",
+      "predator": "pacific-herring",
+      "weight": 0.0007
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "pacific-herring",
+      "weight": 0.0007
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "eulachon",
+      "weight": 0.25
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "eulachon",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "eulachon",
+      "weight": 0.05
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "small-pelagics",
+      "weight": 0.1
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.5
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "small-pelagics",
+      "weight": 0.4
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "seabirds",
+      "weight": 0.075
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "seabirds",
+      "weight": 0.077
+    },
+    {
+      "prey": "eulachon",
+      "predator": "seabirds",
+      "weight": 0.004
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "seabirds",
+      "weight": 0.029
+    },
+    {
+      "prey": "shellfish",
+      "predator": "seabirds",
+      "weight": 0.158
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.536
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.03
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.085
+    },
+    {
+      "prey": "hake",
+      "predator": "demersal-fishes",
+      "weight": 0.038
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "demersal-fishes",
+      "weight": 0.095
+    },
+    {
+      "prey": "eulachon",
+      "predator": "demersal-fishes",
+      "weight": 0.048
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "demersal-fishes",
+      "weight": 0.144
+    },
+    {
+      "prey": "shellfish",
+      "predator": "demersal-fishes",
+      "weight": 0.143
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "demersal-fishes",
+      "weight": 0.285
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "demersal-fishes",
+      "weight": 0.19
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "demersal-fishes",
+      "weight": 0.048
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "juvenile-chinook",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "juvenile-chinook",
+      "weight": 0.051
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "juvenile-chinook",
+      "weight": 0.021
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "juvenile-chinook",
+      "weight": 0.615
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "juvenile-chinook",
+      "weight": 0.308
+    },
+    {
+      "prey": "hake",
+      "predator": "adult-chinook",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "adult-chinook",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-chinook",
+      "predator": "adult-chinook",
+      "weight": 0.001
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "adult-chinook",
+      "weight": 0.007
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "adult-chinook",
+      "weight": 0.1
+    },
+    {
+      "prey": "eulachon",
+      "predator": "adult-chinook",
+      "weight": 0.017
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "adult-chinook",
+      "weight": 0.47
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "adult-chinook",
+      "weight": 0.396
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "adult-chinook",
+      "weight": 0.006
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "juvenile-coho",
+      "weight": 0.001
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "juvenile-coho",
+      "weight": 0.012
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "juvenile-coho",
+      "weight": 0.012
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "juvenile-coho",
+      "weight": 0.731
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "juvenile-coho",
+      "weight": 0.244
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "adult-coho",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-chinook",
+      "predator": "adult-coho",
+      "weight": 0.001
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "adult-coho",
+      "weight": 0.001
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "adult-coho",
+      "weight": 0.26
+    },
+    {
+      "prey": "eulachon",
+      "predator": "adult-coho",
+      "weight": 0.018
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "adult-coho",
+      "weight": 0.26
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "adult-coho",
+      "weight": 0.38
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "adult-coho",
+      "weight": 0.078
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "hake",
+      "weight": 0.0153
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "hake",
+      "weight": 0.0031
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "hake",
+      "weight": 0.5291
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "hake",
+      "weight": 0.3305
+    },
+    {
+      "prey": "eulachon",
+      "predator": "hake",
+      "weight": 0.0032
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "hake",
+      "weight": 0.0864
+    },
+    {
+      "prey": "hake",
+      "predator": "dogfish",
+      "weight": 0.094
+    },
+    {
+      "prey": "adult-coho",
+      "predator": "dogfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "dogfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-chinook",
+      "predator": "dogfish",
+      "weight": 0.09
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "dogfish",
+      "weight": 0.162
+    },
+    {
+      "prey": "eulachon",
+      "predator": "dogfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "dogfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "dogfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "shellfish",
+      "predator": "dogfish",
+      "weight": 0.049
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "dogfish",
+      "weight": 0.584
+    },
+    {
+      "prey": "dogfish",
+      "predator": "lingcod",
+      "weight": 0.003
+    },
+    {
+      "prey": "hake",
+      "predator": "lingcod",
+      "weight": 0.13
+    },
+    {
+      "prey": "adult-coho",
+      "predator": "lingcod",
+      "weight": 0.001
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "lingcod",
+      "weight": 0.007
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "lingcod",
+      "weight": 0.34
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "lingcod",
+      "weight": 0.023
+    },
+    {
+      "prey": "eulachon",
+      "predator": "lingcod",
+      "weight": 0.021
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "lingcod",
+      "weight": 0.311
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "lingcod",
+      "weight": 0.042
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "lingcod",
+      "weight": 0.08
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "lingcod",
+      "weight": 0.04
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "halibut",
+      "weight": 0.179
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "halibut",
+      "weight": 0.498
+    },
+    {
+      "prey": "eulachon",
+      "predator": "halibut",
+      "weight": 0.005
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "halibut",
+      "weight": 0.199
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "halibut",
+      "weight": 0.119
+    },
+    {
+      "prey": "lingcod",
+      "predator": "seals-sea-lions",
+      "weight": 0.022
+    },
+    {
+      "prey": "hake",
+      "predator": "seals-sea-lions",
+      "weight": 0.33
+    },
+    {
+      "prey": "adult-coho",
+      "predator": "seals-sea-lions",
+      "weight": 0.028
+    },
+    {
+      "prey": "juvenile-coho",
+      "predator": "seals-sea-lions",
+      "weight": 0.056
+    },
+    {
+      "prey": "adult-chinook",
+      "predator": "seals-sea-lions",
+      "weight": 0.04
+    },
+    {
+      "prey": "juvenile-chinook",
+      "predator": "seals-sea-lions",
+      "weight": 0.11
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "seals-sea-lions",
+      "weight": 0.259
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "seals-sea-lions",
+      "weight": 0.082
+    },
+    {
+      "prey": "eulachon",
+      "predator": "seals-sea-lions",
+      "weight": 0.009
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "seals-sea-lions",
+      "weight": 0.057
+    },
+    {
+      "prey": "shellfish",
+      "predator": "seals-sea-lions",
+      "weight": 0.001
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "seals-sea-lions",
+      "weight": 0.001
+    },
+    {
+      "prey": "halibut",
+      "predator": "resident-orcas",
+      "weight": 0.001
+    },
+    {
+      "prey": "lingcod",
+      "predator": "resident-orcas",
+      "weight": 0.01
+    },
+    {
+      "prey": "dogfish",
+      "predator": "resident-orcas",
+      "weight": 0.001
+    },
+    {
+      "prey": "hake",
+      "predator": "resident-orcas",
+      "weight": 0.2
+    },
+    {
+      "prey": "adult-coho",
+      "predator": "resident-orcas",
+      "weight": 0.046
+    },
+    {
+      "prey": "adult-chinook",
+      "predator": "resident-orcas",
+      "weight": 0.046
+    },
+    {
+      "prey": "demersal-fishes",
+      "predator": "resident-orcas",
+      "weight": 0.159
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "resident-orcas",
+      "weight": 0.192
+    },
+    {
+      "prey": "eulachon",
+      "predator": "resident-orcas",
+      "weight": 0.002
+    },
+    {
+      "prey": "pacific-herring",
+      "predator": "resident-orcas",
+      "weight": 0.05
+    },
+    {
+      "prey": "predatory-invertebrates",
+      "predator": "resident-orcas",
+      "weight": 0.146
+    },
+    {
+      "prey": "grazing-invertebrates",
+      "predator": "resident-orcas",
+      "weight": 0.147
+    },
+    {
+      "prey": "resident-orcas",
+      "predator": "transient-orcas",
+      "weight": 0.02
+    },
+    {
+      "prey": "seals-sea-lions",
+      "predator": "transient-orcas",
+      "weight": 0.467
+    },
+    {
+      "prey": "seabirds",
+      "predator": "transient-orcas",
+      "weight": 0.003
+    },
+    {
+      "prey": "small-pelagics",
+      "predator": "transient-orcas",
+      "weight": 0.01
+    }
+  ]
+}

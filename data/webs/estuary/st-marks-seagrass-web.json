@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "id": "st-marks-seagrass-web",
+    "name": "St. Marks Seagrass Meadow, Winter",
+    "location": "Goose Creek Bay, St. Marks National Wildlife Refuge, Florida, USA",
+    "biome": "estuary",
+    "lat": 30.1612,
+    "lng": -84.2065,
+    "provenance": "composite",
+    "tagline": "In winter, tiny animals between the sand grains are 60% of the food of spot, a common fish here",
+    "citations": [
+      "Christian, R.R. & Luczkovich, J.J. (1999). Organizing and understanding a winter’s seagrass foodweb network through effective trophic levels. Ecological Modelling 117(1): 99–124. https://doi.org/10.1016/S0304-3800(99)00022-8",
+      "Mangal ecological interactions database, network 97 (christian_1999_19940101_97). https://mangal.io/api/v2/network/97 (digital copy of the food web)",
+      "GlobalWeb food web database, web 288 (Goose Creek Bay, St. Marks National Wildlife Refuge, Florida). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/S0304-3800(99)00022-8",
+    "licenseNote": "Source & rights: Christian & Luczkovich (1999) is behind a paywall and was not read. The diets come from the open Mangal database (dataset 33, network 97, https://mangal.io/api/v2/network/97).\nHow far it was checked: two other open copies were compared. Web 288 in the GlobalWeb database has the same links and weights. The Web of Life copy (FW_007) differs in a few rows, where it gives bacteria algae as food in place of detritus, for example. The Mangal and GlobalWeb version was used because its diets make sense and add up.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 48 source groups become 25. The groups were chosen by the curator. No source group was split.\nLinks: 121 weighted edges, none qualitative, from 221 in the source.\nHow diets were joined: a node with several members gets the plain average of their diets, because Mangal holds no amounts eaten to weigh them by.\nLeft out: feeding within a node, in 6 nodes (Shrimps 1.25%, Microfauna & microprotozoa 4%, Meiofauna 3%, Blue, spider & other crabs 0.3333%, Snails 7.625%, Bristle worms 1.833%). Weights are not rescaled.\nDiet totals: drawn diets add up to 0.26–1.00. The lowest are birds and large fish, because the source itself gives food inside the bay for only part of their diet (raptors 0.31, gulls 0.145, fish-eating birds 0.065, catfish and stingrays 0.10, red drum 0.465).\nTrophic levels: calculated from the 48-group diets, with plants, algae and detritus at 1, then averaged over the members of each node.\nBiomass: not given, because Mangal does not hold it.\nPin: the point given by Web of Life, near St. Marks. The bay lies on the coast just to the south.\nBadge: composite. The paper describes a network model built from many groups and food shares, and it could not be opened to check that one study measured every diet.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "shoal-grass",
+      "displayName": "Shoal grass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The seagrass that forms the meadow. Functional group for the genus Halodule, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bottom-algae",
+      "displayName": "Bottom-living algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae that grow on the sand between the grass. Functional group pooling all of them, called benthic algae in the source. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "epiphytes",
+      "displayName": "Algae growing on the seagrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling two source groups, micro-epiphytes and macro-epiphytes, the small and large algae that grow on seagrass leaves. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead seagrass and other dead matter. It feeds more groups than any living plant here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups: bacteria of the sea floor and bacteria drifting in the water. Both live on detritus. Diet by weight, from the Mangal copy of the source: Detritus 100%. Trophic level 2.00 is calculated from the diets in the source.",
+      "layout": {
+        "x": 24,
+        "y": 37.7
+      }
+    },
+    {
+      "id": "microscopic-animals",
+      "displayName": "Microfauna & microprotozoa",
+      "kind": "functional-group",
+      "trophicLevel": 2.63,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups of microscopic life, one from the sea floor and one from the water. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Bacteria 56%, Phytoplankton 20%, Bottom-living algae 10%, Detritus 10%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 2.63 is calculated from the diets in the source.",
+      "layout": {
+        "x": 15,
+        "y": 56.3
+      }
+    },
+    {
+      "id": "meiofauna",
+      "displayName": "Meiofauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny animals that live between sand grains. They make up 60% of the food of spot and 43% of the food of pinfish. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Detritus 60%, Bottom-living algae 25%, Bacteria 8%, Microfauna & microprotozoa 4%. The table also gives 3% of feeding within the group itself, which is not drawn. Trophic level 2.19 is calculated from the diets in the source.",
+      "layout": {
+        "x": 39,
+        "y": 43.3
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals that live mostly on algae. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Phytoplankton 88%, Bacteria 7%, Microfauna & microprotozoa 5%. Trophic level 2.15 is calculated from the diets in the source.",
+      "layout": {
+        "x": 6,
+        "y": 42.1
+      }
+    },
+    {
+      "id": "amphipods-isopods",
+      "displayName": "Amphipods, isopods & kin",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups of small crustaceans: amphipods that graze on seagrass algae, isopods, and other small crustaceans that feed on the bottom (peracarids). Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Detritus 27%, Algae growing on the seagrass 26.67%, Bottom-living algae 22.17%, Shoal grass 20%, Bacteria 3.167%, Microfauna & microprotozoa 1%. Trophic level 2.05 is calculated from the diets in the source.",
+      "layout": {
+        "x": 76,
+        "y": 39.1
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "Snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling four source groups of snails: deposit-feeding, predatory, epiphyte-grazing and other. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Algae growing on the seagrass 50%, Detritus 29.62%, Bottom-living algae 12%, Bacteria 0.25%, Microfauna & microprotozoa 0.25%, Meiofauna 0.25%. The table also gives 7.625% of feeding within the group itself, which is not drawn. Trophic level 2.09 is calculated from the diets in the source.",
+      "layout": {
+        "x": 94,
+        "y": 40.3
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Filter-feeding molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.23,
+      "functionalRole": "primary-consumer",
+      "description": "Clams and other molluscs that strain food from the water. Functional group pooling all of them, called suspension-feeding molluscs in the source. Diet by weight, from the Mangal copy of the source: Phytoplankton 80%, Bacteria 14%, Microfauna & microprotozoa 6%. Trophic level 2.23 is calculated from the diets in the source.",
+      "layout": {
+        "x": 50,
+        "y": 44.5
+      }
+    },
+    {
+      "id": "brittle-stars",
+      "displayName": "Brittle stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.27,
+      "functionalRole": "primary-consumer",
+      "description": "Relatives of starfish with thin arms. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Detritus 40%, Bottom-living algae 37.5%, Meiofauna 10%, Bacteria 9.5%, Microfauna & microprotozoa 3%. Trophic level 2.27 is calculated from the diets in the source.",
+      "layout": {
+        "x": 24,
+        "y": 45.7
+      }
+    },
+    {
+      "id": "worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups of bristle worms: deposit-feeding, predatory and suspension-feeding. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Phytoplankton 33%, Meiofauna 20.33%, Detritus 19.67%, Snails 13%, Bottom-living algae 8.333%, Bacteria 2%, Microfauna & microprotozoa 0.8333%, Amphipods, isopods & kin 0.5%, Zooplankton 0.3333%, Filter-feeding molluscs 0.1667%. The table also gives 1.833% of feeding within the group itself, which is not drawn. Trophic level 2.45 is calculated from the diets in the source.",
+      "layout": {
+        "x": 41,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "hermit-crabs",
+      "displayName": "Hermit crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Crabs that live in empty snail shells and feed on algae and detritus. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Bottom-living algae 45%, Detritus 45%, Meiofauna 9%, Bacteria 1%. Trophic level 2.12 is calculated from the diets in the source.",
+      "layout": {
+        "x": 61,
+        "y": 41.2
+      }
+    },
+    {
+      "id": "other-crabs",
+      "displayName": "Blue, spider & other crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: blue crabs, plant-eating spider crabs and omnivorous crabs. Blue crabs mostly ate hermit crabs. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Shoal grass 38.33%, Hermit crabs 27%, Detritus 16.67%, Algae growing on the seagrass 3.333%, Small fish of the meadow 3%, Shrimps 1.833%, Bottom-living algae 1.667%, Amphipods, isopods & kin 1.5%, Snails 1.5%, Bristle worms 1.167%, Filter-feeding molluscs 0.1667%, Flounder, hake & tonguefish 0.1667%. The table also gives 0.3333% of feeding within the group itself, which is not drawn. Trophic level 2.48 is calculated from the diets in the source.",
+      "layout": {
+        "x": 93,
+        "y": 51.9
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, plant-eating and hunting shrimps. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Algae growing on the seagrass 28%, Shoal grass 25.5%, Bristle worms 11.5%, Snails 9%, Meiofauna 8.45%, Detritus 7.5%, Amphipods, isopods & kin 7.3%, Blue, spider & other crabs 1.5%. The table also gives 1.25% of feeding within the group itself, which is not drawn. Trophic level 2.47 is calculated from the diets in the source.",
+      "layout": {
+        "x": 67,
+        "y": 51.6
+      }
+    },
+    {
+      "id": "pinfish",
+      "displayName": "Pinfish",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silvery fish that lives among the grass (Lagodon rhomboides). It eats meiofauna, algae and zooplankton. Diet by weight, from the Mangal copy of the source: Meiofauna 43%, Bottom-living algae 23%, Zooplankton 16%, Amphipods, isopods & kin 9%, Bristle worms 8%, Detritus 1%. Trophic level 2.90 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Lagodon rhomboides"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 64.3
+      }
+    },
+    {
+      "id": "spot",
+      "displayName": "Spot",
+      "kind": "species",
+      "trophicLevel": 2.91,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom-feeding fish (Leiostomus xanthurus) that sifts the sand. It is 46.33% of the food of the flounder, hake and tonguefish group. Diet by weight, from the Mangal copy of the source: Meiofauna 60%, Bottom-living algae 25%, Bristle worms 10.5%, Amphipods, isopods & kin 3.5%, Zooplankton 0.5%, Shrimps 0.5%. Trophic level 2.91 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Leiostomus xanthurus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 64.6
+      }
+    },
+    {
+      "id": "small-fish",
+      "displayName": "Small fish of the meadow",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling five source groups: sheepshead minnow, killifishes, gobies and blennies, pipefish and seahorses, and silversides and anchovies. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Amphipods, isopods & kin 31.42%, Algae growing on the seagrass 27.4%, Meiofauna 16.6%, Spot 7.4%, Detritus 4.6%, Bristle worms 3.6%, Shrimps 2.1%, Bottom-living algae 1.8%, Brittle stars 1.7%, Zooplankton 1.4%, Phytoplankton 0.98%, Blue, spider & other crabs 0.7%, Pinfish 0.2%, Filter-feeding molluscs 0.1%. Trophic level 2.81 is calculated from the diets in the source.",
+      "layout": {
+        "x": 76,
+        "y": 61.7
+      }
+    },
+    {
+      "id": "bottom-hunting-fish",
+      "displayName": "Flounder, hake & tonguefish",
+      "kind": "functional-group",
+      "trophicLevel": 3.53,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: flounder and needlefish, southern hake and sea robins, and tonguefish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Spot 46.33%, Amphipods, isopods & kin 40.33%, Shrimps 12.33%, Pinfish 0.6667%, Zooplankton 0.3333%. Trophic level 3.53 is calculated from the diets in the source.",
+      "layout": {
+        "x": 32,
+        "y": 83.0
+      }
+    },
+    {
+      "id": "large-fish",
+      "displayName": "Red drum, catfish & stingrays",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, red drum, and catfish and stingrays. The source gives food inside the bay for less than half of their diet. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Amphipods, isopods & kin 7.25%, Bristle worms 6%, Hermit crabs 5%, Spot 5%, Blue, spider & other crabs 2.75%, Small fish of the meadow 1.25%, Shoal grass 0.5%, Flounder, hake & tonguefish 0.5%. Trophic level 3.29 is calculated from the diets in the source.",
+      "layout": {
+        "x": 41,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "fish-eating-birds",
+      "displayName": "Fish-eating birds, gulls & raptors",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling four source groups: fish-eating birds, fish and crustacean-eating birds, gulls and raptors. The source gives food inside the bay for only part of their diet. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Spot 11.3%, Red drum, catfish & stingrays 5.25%, Flounder, hake & tonguefish 2.75%, Small fish of the meadow 2.7%, Hermit crabs 2.375%, Blue, spider & other crabs 0.875%, Shrimps 0.25%, Pinfish 0.25%. Trophic level 3.90 is calculated from the diets in the source.",
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "bottom-feeding-birds",
+      "displayName": "Bottom-feeding birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "top-consumer",
+      "description": "Birds that dig for food in the shallows. Snails are 71.5% of their food. Functional group pooling all of them, called benthos-eating birds in the source. Diet by weight, from the Mangal copy of the source: Snails 71.5%, Hermit crabs 15%, Bristle worms 10%, Blue, spider & other crabs 1.5%. Trophic level 3.10 is calculated from the diets in the source.",
+      "layout": {
+        "x": 67,
+        "y": 70.3
+      }
+    },
+    {
+      "id": "plant-eating-ducks",
+      "displayName": "Plant-eating ducks",
+      "kind": "functional-group",
+      "trophicLevel": 2.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ducks that spend the winter here. Shoal grass is 62.5% of their food. Functional group pooling all of them, called herbivorous ducks in the source. Diet by weight, from the Mangal copy of the source: Shoal grass 62.5%, Snails 23%, Algae growing on the seagrass 3%, Filter-feeding molluscs 0.5%. Trophic level 2.28 is calculated from the diets in the source.",
+      "layout": {
+        "x": 76,
+        "y": 46.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "pinfish",
+      "predator": "bottom-hunting-fish",
+      "weight": 0.0067
+    },
+    {
+      "prey": "spot",
+      "predator": "bottom-hunting-fish",
+      "weight": 0.4633
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-hunting-fish",
+      "weight": 0.0033
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "bottom-hunting-fish",
+      "weight": 0.4033
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bottom-hunting-fish",
+      "weight": 0.1233
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "small-fish",
+      "weight": 0.3142
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "small-fish",
+      "weight": 0.274
+    },
+    {
+      "prey": "shrimps",
+      "predator": "small-fish",
+      "weight": 0.021
+    },
+    {
+      "prey": "worms",
+      "predator": "small-fish",
+      "weight": 0.036
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "small-fish",
+      "weight": 0.166
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-fish",
+      "weight": 0.014
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "small-fish",
+      "weight": 0.018
+    },
+    {
+      "prey": "brittle-stars",
+      "predator": "small-fish",
+      "weight": 0.017
+    },
+    {
+      "prey": "spot",
+      "predator": "small-fish",
+      "weight": 0.074
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-fish",
+      "weight": 0.0098
+    },
+    {
+      "prey": "pinfish",
+      "predator": "small-fish",
+      "weight": 0.002
+    },
+    {
+      "prey": "bivalves",
+      "predator": "small-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "other-crabs",
+      "predator": "small-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-fish",
+      "weight": 0.046
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "pinfish",
+      "weight": 0.43
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "pinfish",
+      "weight": 0.09
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "pinfish",
+      "weight": 0.23
+    },
+    {
+      "prey": "detritus",
+      "predator": "pinfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "worms",
+      "predator": "pinfish",
+      "weight": 0.08
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pinfish",
+      "weight": 0.16
+    },
+    {
+      "prey": "worms",
+      "predator": "shrimps",
+      "weight": 0.115
+    },
+    {
+      "prey": "shoal-grass",
+      "predator": "shrimps",
+      "weight": 0.255
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "shrimps",
+      "weight": 0.28
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "shrimps",
+      "weight": 0.0845
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "shrimps",
+      "weight": 0.073
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.075
+    },
+    {
+      "prey": "other-crabs",
+      "predator": "shrimps",
+      "weight": 0.015
+    },
+    {
+      "prey": "snails",
+      "predator": "shrimps",
+      "weight": 0.09
+    },
+    {
+      "prey": "other-crabs",
+      "predator": "large-fish",
+      "weight": 0.0275
+    },
+    {
+      "prey": "spot",
+      "predator": "large-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "worms",
+      "predator": "large-fish",
+      "weight": 0.06
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "large-fish",
+      "weight": 0.0725
+    },
+    {
+      "prey": "hermit-crabs",
+      "predator": "large-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-hunting-fish",
+      "predator": "large-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-fish",
+      "predator": "large-fish",
+      "weight": 0.0125
+    },
+    {
+      "prey": "shoal-grass",
+      "predator": "large-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "spot",
+      "weight": 0.6
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "spot",
+      "weight": 0.035
+    },
+    {
+      "prey": "shrimps",
+      "predator": "spot",
+      "weight": 0.005
+    },
+    {
+      "prey": "worms",
+      "predator": "spot",
+      "weight": 0.105
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "spot",
+      "weight": 0.005
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "spot",
+      "weight": 0.25
+    },
+    {
+      "prey": "bacteria",
+      "predator": "microscopic-animals",
+      "weight": 0.56
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "microscopic-animals",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microscopic-animals",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "microscopic-animals",
+      "weight": 0.1
+    },
+    {
+      "prey": "bacteria",
+      "predator": "meiofauna",
+      "weight": 0.08
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "meiofauna",
+      "weight": 0.04
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "meiofauna",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiofauna",
+      "weight": 0.6
+    },
+    {
+      "prey": "shoal-grass",
+      "predator": "amphipods-isopods",
+      "weight": 0.2
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "amphipods-isopods",
+      "weight": 0.2667
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "amphipods-isopods",
+      "weight": 0.2217
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "amphipods-isopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "bacteria",
+      "predator": "amphipods-isopods",
+      "weight": 0.0317
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods-isopods",
+      "weight": 0.27
+    },
+    {
+      "prey": "bacteria",
+      "predator": "bivalves",
+      "weight": 0.14
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "bivalves",
+      "weight": 0.06
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.8
+    },
+    {
+      "prey": "bacteria",
+      "predator": "hermit-crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "hermit-crabs",
+      "weight": 0.09
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "hermit-crabs",
+      "weight": 0.45
+    },
+    {
+      "prey": "detritus",
+      "predator": "hermit-crabs",
+      "weight": 0.45
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "other-crabs",
+      "weight": 0.0167
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "other-crabs",
+      "weight": 0.015
+    },
+    {
+      "prey": "bivalves",
+      "predator": "other-crabs",
+      "weight": 0.0017
+    },
+    {
+      "prey": "hermit-crabs",
+      "predator": "other-crabs",
+      "weight": 0.27
+    },
+    {
+      "prey": "snails",
+      "predator": "other-crabs",
+      "weight": 0.015
+    },
+    {
+      "prey": "worms",
+      "predator": "other-crabs",
+      "weight": 0.0117
+    },
+    {
+      "prey": "shoal-grass",
+      "predator": "other-crabs",
+      "weight": 0.3833
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-crabs",
+      "weight": 0.1667
+    },
+    {
+      "prey": "shrimps",
+      "predator": "other-crabs",
+      "weight": 0.0183
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "other-crabs",
+      "weight": 0.0333
+    },
+    {
+      "prey": "bottom-hunting-fish",
+      "predator": "other-crabs",
+      "weight": 0.0017
+    },
+    {
+      "prey": "small-fish",
+      "predator": "other-crabs",
+      "weight": 0.03
+    },
+    {
+      "prey": "bacteria",
+      "predator": "brittle-stars",
+      "weight": 0.095
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "brittle-stars",
+      "weight": 0.375
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "brittle-stars",
+      "weight": 0.03
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "brittle-stars",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "brittle-stars",
+      "weight": 0.4
+    },
+    {
+      "prey": "bacteria",
+      "predator": "snails",
+      "weight": 0.0025
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "snails",
+      "weight": 0.0025
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "snails",
+      "weight": 0.0025
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "snails",
+      "weight": 0.12
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "snails",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails",
+      "weight": 0.2963
+    },
+    {
+      "prey": "bacteria",
+      "predator": "worms",
+      "weight": 0.02
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "worms",
+      "weight": 0.0083
+    },
+    {
+      "prey": "meiofauna",
+      "predator": "worms",
+      "weight": 0.2033
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "worms",
+      "weight": 0.0833
+    },
+    {
+      "prey": "amphipods-isopods",
+      "predator": "worms",
+      "weight": 0.005
+    },
+    {
+      "prey": "bivalves",
+      "predator": "worms",
+      "weight": 0.0017
+    },
+    {
+      "prey": "snails",
+      "predator": "worms",
+      "weight": 0.13
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "worms",
+      "weight": 0.0033
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "worms",
+      "weight": 0.33
+    },
+    {
+      "prey": "detritus",
+      "predator": "worms",
+      "weight": 0.1967
+    },
+    {
+      "prey": "bacteria",
+      "predator": "zooplankton",
+      "weight": 0.07
+    },
+    {
+      "prey": "microscopic-animals",
+      "predator": "zooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.88
+    },
+    {
+      "prey": "hermit-crabs",
+      "predator": "bottom-feeding-birds",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-crabs",
+      "predator": "bottom-feeding-birds",
+      "weight": 0.015
+    },
+    {
+      "prey": "snails",
+      "predator": "bottom-feeding-birds",
+      "weight": 0.715
+    },
+    {
+      "prey": "worms",
+      "predator": "bottom-feeding-birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-hunting-fish",
+      "predator": "fish-eating-birds",
+      "weight": 0.0275
+    },
+    {
+      "prey": "small-fish",
+      "predator": "fish-eating-birds",
+      "weight": 0.027
+    },
+    {
+      "prey": "spot",
+      "predator": "fish-eating-birds",
+      "weight": 0.113
+    },
+    {
+      "prey": "hermit-crabs",
+      "predator": "fish-eating-birds",
+      "weight": 0.0238
+    },
+    {
+      "prey": "shrimps",
+      "predator": "fish-eating-birds",
+      "weight": 0.0025
+    },
+    {
+      "prey": "pinfish",
+      "predator": "fish-eating-birds",
+      "weight": 0.0025
+    },
+    {
+      "prey": "other-crabs",
+      "predator": "fish-eating-birds",
+      "weight": 0.0087
+    },
+    {
+      "prey": "large-fish",
+      "predator": "fish-eating-birds",
+      "weight": 0.0525
+    },
+    {
+      "prey": "bivalves",
+      "predator": "plant-eating-ducks",
+      "weight": 0.005
+    },
+    {
+      "prey": "snails",
+      "predator": "plant-eating-ducks",
+      "weight": 0.23
+    },
+    {
+      "prey": "shoal-grass",
+      "predator": "plant-eating-ducks",
+      "weight": 0.625
+    },
+    {
+      "prey": "epiphytes",
+      "predator": "plant-eating-ducks",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "weight": 1.0
+    }
+  ]
+}
