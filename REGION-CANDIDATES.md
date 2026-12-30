@@ -210,7 +210,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | Candidate | New tier | Accessibility | File | Date |
 |---|---|---|---|---|
 | `bridge-brook-lake` | 2 | verified (Mangal 1222); implemented 2026-12-27 | `implemented/researched/bridge-brook-lake-research.md` (Stage 2: `implemented/verified/bridge-brook-lake.md`) | 2026-12-21 |
-| `skipwith-pond` | 2 (story-risk) | verified (cheddar `SkipwithPond`) | `verified/skipwith-pond-research.md` (Stage 2: `verified/skipwith-pond.md`) | 2026-12-21 |
+| `skipwith-pond` | 2 (story-risk) | verified (GlobalWeb WEB351, checked against GATEWAy); implemented 2026-12-27 | `implemented/researched/skipwith-pond-research.md` (Stage 2: `implemented/verified/skipwith-pond.md`) | 2026-12-21 |
 | `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
 | `nz-stream-webs` | 2 | verified (corrected; GATEWAy, Dempsters Stream 111/966); implemented 2026-12-27 | `implemented/researched/nz-stream-webs-research.md` (Stage 2: `implemented/verified/nz-stream-webs.md`) | 2026-12-21 |

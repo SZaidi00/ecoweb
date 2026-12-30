@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Skipwith Pond',
+    href: 'https://doi.org/10.2307/3565588',
+    note: 'Warren 1989, Oikos 55(3):299–311 (paywalled; food web from web 351 of the open GlobalWeb database, checked against the GATEWAy v1.0 database). 35 source nodes are grouped into 22 with 158 qualitative links. Composite badge, because about half of the links rest on other studies or on similar species.',
+  },
+  {
     name: 'Crystal River Bay',
     href: 'https://mangal.io/api/v2/network/80',
     note: 'Kemp et al. 1977, in Hall & Day (eds), Ecosystem Modeling in Theory and Practice (not open; food web from the open Mangal network 80, checked against web 70 of the open GlobalWeb database). All 15 source nodes are kept with 31 qualitative links. Composite badge, because the links come from literature.',
