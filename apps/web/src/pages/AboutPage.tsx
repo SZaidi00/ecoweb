@@ -696,6 +696,16 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Northeastern Venezuela Shelf',
+    href: 'https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf',
+    note: 'Mendoza 1993, in ICLARM Conference Proceedings 26, pp. 285–297 (open scan). Diets from Table 4. All 16 model groups are kept with 61 weighted links. Composite badge, because the diets were gathered from many studies.',
+  },
+  {
+    name: 'Llanos Streams',
+    href: 'https://doi.org/10.1590/1982-0224-20160125',
+    note: 'Peterson et al. 2017, Neotropical Ichthyology 15(2):e160125. The gut contents of 66 kinds of fish from two streams, in the supplement of the paper, were used. 25 nodes and 158 weighted links; the pools were chosen by the curator. Empirical badge, because every link comes from guts that the source team opened.',
+  },
+  {
     name: 'Leyte Gulf Reefs',
     href: 'https://doi.org/10.18783/cddj.v003.i01.a01',
     note: 'Tan, Anticamara & Villanueva 2018, Climate, Disaster and Development Journal 3(1):1–12 (open). Diets from Table 2, Model 1. All 18 model groups are kept with 96 weighted links. Composite badge, because the diets come from FishBase and from models of similar reefs.',

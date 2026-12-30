@@ -1,6 +1,6 @@
 # Verification — Venezuela: Orinoco basin (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/venezuela-orinoco-research.md` (moved from `researched/venezuela-orinoco.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/venezuela-orinoco-research.md` (moved from `researched/venezuela-orinoco.md`)
 
 Both Stage-1 candidates were Tier 2. Both survive verification; local-retry items were resolved in this environment (WorldFish CP 26 scan already local; SciELO article and all four `minio.scielo.br` supplement files return HTTP 200 here).
 
