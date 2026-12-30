@@ -695,6 +695,21 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Tropical Open Ocean',
+    href: 'https://mangal.io/api/v2/network/103',
+    note: 'Parin 1970, Ichthyofauna of the Epipelagic Zone (not open; food web from the open Mangal network 103, checked against web 41 of the open GlobalWeb database). All 19 source nodes are kept with 52 qualitative links. The map pin stands for the tropical open ocean in general. Composite badge, because this is a general picture from a review book.',
+  },
+  {
+    name: 'Eastern Tropical Pacific Tuna Grounds',
+    href: 'https://www.iattc.org/GetAttachment/e121271c-ffc6-4fbd-9451-b95b6cd5163b/Vol-22-No-3-2003-OLSON,-ROBERT-J-,-and-GEORGE-W-WATTERS_A-model-of-the-pelagic-ecosystem-in-the-eastern-tropical-Pacific-Ocean.pdf',
+    note: 'Olson & Watters 2003, Inter-American Tropical Tuna Commission Bulletin 22(3):135–218. 38 groups are pooled into 25 nodes with 170 weighted links. Five numbers in the printed diet table stand one column off and were moved back. Composite badge, because the model joins many diet studies.',
+  },
+  {
+    name: 'Pacific Upwelling Plankton',
+    href: 'https://github.com/globalbioticinteractions/globalwebdb',
+    note: 'Vinogradov & Shushkina 1978, Marine Biology 48(4):357–366. The digital copy in GlobalWeb was used, and a second copy in the Mangal database gives the same links. 16 nodes and 44 links without weights. Composite badge, because the open copies do not say how each link was found.',
+  },
 ]
 
 function ArrowUpRightIcon() {
