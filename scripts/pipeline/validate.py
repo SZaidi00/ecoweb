@@ -263,6 +263,11 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                     f"licenseNote says '{match[0]}' but the web has {len(edges)} edges"
                 )
 
+    # --- Hard fail: a web cannot be similar to itself ---
+    similar = meta.get("similarTo")
+    if isinstance(similar, list) and web_id in similar:
+        errors.append("meta.similarTo names this web itself")
+
     # --- Warn: isolated nodes ---
     for node_id in node_ids:
         if node_id not in connected_ids:
@@ -435,6 +440,15 @@ def main() -> int:
             # Only cross-check index entries against structurally sound webs.
             if not errors and isinstance(data, dict) and isinstance(data.get("meta"), dict):
                 webs_by_id[data["meta"].get("id", path.stem)] = data
+
+        # --- Warn: a "Similar to" tag stays hidden until the other web exists ---
+        for web_id, data in webs_by_id.items():
+            for other in data["meta"].get("similarTo", []):
+                if other not in webs_by_id:
+                    all_warnings.append(
+                        f"{label}: web '{web_id}': similarTo '{other}' matches no web file, "
+                        f"so the app does not show the tag"
+                    )
 
         index_path = webs_dir / "index.json"
         if index_path.exists():
