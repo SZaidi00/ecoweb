@@ -1,0 +1,781 @@
+{
+  "meta": {
+    "id": "oregon-washington-upwelling-pelagic-web",
+    "name": "Oregon & Washington Coast in the 1983 El Niño",
+    "location": "Coastal ocean off Oregon and Washington, USA",
+    "biome": "marine",
+    "lat": 45.5,
+    "lng": -124.5,
+    "provenance": "empirical",
+    "tagline": "What salmon, sharks and mackerel ate in 1983, when El Niño brought warm water north",
+    "citations": [
+      "Brodeur, R.D. & Pearcy, W.G. (1992). Effects of environmental variability on trophic interactions and food web structure in a pelagic upwelling ecosystem. Marine Ecology Progress Series 84: 101–119. https://doi.org/10.3354/meps084101"
+    ],
+    "sourceUrl": "https://doi.org/10.3354/meps084101",
+    "licenseNote": "Source & rights: Brodeur & Pearcy (1992), open at the publisher.\nWhat it is: what hunting fish had in their stomachs in May and June 1983, during a strong El Niño, when the surface water was warm and poor in nutrients. The paper has one table for each summer from 1981 to 1984. Only 1983 is used here.\nDiets: Table 5, page 111, percent by weight. The rows were checked by eye on the page, because the text layer of the PDF is jumbled. The Mangal database copy (network 920) has wrong numbers and was not used.\nNodes: 12 kinds of hunters and 14 kinds of prey make 25 nodes. Pacific herring as a hunter and “clupeids” as prey (anchovy and herring) are one node, so that herring is not shown twice.\nOverlap to know about: “young rockfishes & sculpins” may include young black rockfish, which is also its own node.\nLinks: 88 weighted edges, none qualitative. Prey have no recorded food, so the web does not reach down to algae.\nDiet totals: drawn diets add up to 0.993–1.008, as printed. Weights are not rescaled.\nTrophic levels: for hunters, Table 7, 1983. Chum salmon has no 1983 value, so its 1982 value is used. For seven prey groups they are read from Fig. 14. Squids have the source’s average for market squid. The other five prey groups are set at 2 by the curator, which is probably too low for hunters such as arrow worms and comb jellies.\nPin: a point in the middle of the study area, which ran from northern Washington to southern Oregon.\nBadge: empirical. All diets come from stomachs that the authors collected and opened.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting crustaceans, mostly two species of Neocalanus. Functional group pooling all of them, as the source does. Trophic level 2.2 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 41,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "pteropods",
+      "displayName": "Swimming sea snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small snails that swim with wing-like flaps (pteropods). Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source prints no level and no food for this group.",
+      "layout": {
+        "x": 94,
+        "y": 36.8
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Hyperiid amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like animals, often found on jellies. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source prints no level and no food for this group.",
+      "layout": {
+        "x": 76,
+        "y": 36.8
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "They were 90.8% of the food of jack mackerel. In 1983 a southern species, Nyctiphanes simplex, turned up. Functional group pooling all of them, as the source does. Trophic level 2.4 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 54,
+        "y": 48.3
+      }
+    },
+    {
+      "id": "crab-larvae-decapods",
+      "displayName": "Crab larvae & other decapods",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "The drifting young of Cancer crabs and pea crabs are the main kinds. They were 55.5% of the food of adult coho salmon. Functional group pooling all of them, as the source does. Trophic level 2.4 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 28,
+        "y": 48.3
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects from land",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Flies, ants, bees and wasps that end up in the sea. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source prints no level and no food for this group.",
+      "layout": {
+        "x": 24,
+        "y": 36.8
+      }
+    },
+    {
+      "id": "arrow-worms",
+      "displayName": "Arrow worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Thin, clear hunters of the plankton (Sagitta elegans). They were 55.3% of the food of young chum salmon. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source prints no level and no food for this group.",
+      "layout": {
+        "x": 6,
+        "y": 36.8
+      }
+    },
+    {
+      "id": "salps",
+      "displayName": "Salps & relatives",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Clear, barrel-shaped drifters. They were 76.1% of the food of sablefish. Functional group pooling all of them, as the source does. Trophic level 2.4 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 80,
+        "y": 48.3
+      }
+    },
+    {
+      "id": "comb-jellies",
+      "displayName": "Comb jellies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Clear, jelly-like hunters, mostly Beroe. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source prints no level and no food for this group.",
+      "layout": {
+        "x": 59,
+        "y": 36.8
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squids",
+      "kind": "functional-group",
+      "trophicLevel": 3.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the market squid (Loligo opalescens, now Doryteuthis opalescens) and squids of the family Gonatidae, as the source does. Market squid were caught too, but no 1983 stomachs are listed. Trophic level 3.65 is the source’s average for market squid in 1981 and 1984.",
+      "layout": {
+        "x": 63,
+        "y": 84.2
+      }
+    },
+    {
+      "id": "herring-anchovy",
+      "displayName": "Pacific herring & northern anchovy",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source entries. As prey it is the source’s “clupeids”, both fish together, mostly young anchovies. As a hunter it is Pacific herring only, because anchovy diets were not measured in 1983. 27 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Krill 68.5%, Copepods 19.2%, Hyperiid amphipods 11.1%, Sand lance, smelts & other fish 1.2%. Trophic level 3.25 comes from the source, for 1983 (Pacific herring).",
+      "layout": {
+        "x": 28,
+        "y": 72.7
+      }
+    },
+    {
+      "id": "young-rockfish-sculpins",
+      "displayName": "Young rockfishes & sculpins",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "They were 45.7% of the food of cutthroat trout. Functional group pooling the genus Sebastes and the family Cottidae, as the source does. Trophic level 3 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 24,
+        "y": 65.5
+      }
+    },
+    {
+      "id": "young-flatfish",
+      "displayName": "Young flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "They were 31.2% of the food of spiny dogfish. Functional group pooling English sole, sand sole and sanddabs, as the source does. Trophic level 2.95 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 76,
+        "y": 64.1
+      }
+    },
+    {
+      "id": "other-fish",
+      "displayName": "Sand lance, smelts & other fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The food eaten by the most kinds of hunters: all 12. Functional group pooling all other fishes, as the source does. Trophic level 3 is read from the source’s drawing (Fig. 14), so it is approximate.",
+      "layout": {
+        "x": 50,
+        "y": 65.5
+      }
+    },
+    {
+      "id": "spiny-dogfish",
+      "displayName": "Spiny dogfish",
+      "kind": "species",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "A small shark (called Squalus acanthias in the source). Fish were nearly all of its food. 21 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Sand lance, smelts & other fish 46.8%, Young flatfishes 31.2%, Pacific herring & northern anchovy 19.3%, Krill 2.3%, Comb jellies 0.4%. Trophic level 3.97 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Squalus acanthias"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 93.4
+      }
+    },
+    {
+      "id": "young-chum-salmon",
+      "displayName": "Young chum salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Life-stage group: the young fish of one species (Oncorhynchus keta), pooled in one row of the source. The source gives no count of stomachs for it in 1983. Diet by weight, from Table 5 of the source: Arrow worms 55.3%, Krill 19%, Pacific herring & northern anchovy 10.4%, Copepods 5.9%, Sand lance, smelts & other fish 4.3%, Hyperiid amphipods 1.5%, Crab larvae & other decapods 1.2%, Insects from land 0.9%, Comb jellies 0.6%, Young rockfishes & sculpins 0.3%. Trophic level 3.3 is the source’s value for 1982, because it prints none for 1983.",
+      "layout": {
+        "x": 6,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "young-coho-salmon",
+      "displayName": "Young coho salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: the young fish of one species (Oncorhynchus kisutch), pooled in one row of the source. 237 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Sand lance, smelts & other fish 43.6%, Young rockfishes & sculpins 26.5%, Crab larvae & other decapods 13.6%, Young flatfishes 6.3%, Krill 3%, Pacific herring & northern anchovy 2.2%, Hyperiid amphipods 2%, Copepods 0.7%, Swimming sea snails 0.6%, Salps & relatives 0.6%, Insects from land 0.2%. Trophic level 3.86 comes from the source, for 1983.",
+      "layout": {
+        "x": 44,
+        "y": 90.3
+      }
+    },
+    {
+      "id": "adult-coho-salmon",
+      "displayName": "Adult coho salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: the adults of one species (Oncorhynchus kisutch), pooled in one row of the source. 30 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Crab larvae & other decapods 55.5%, Pacific herring & northern anchovy 36%, Sand lance, smelts & other fish 7.1%, Krill 0.6%, Young flatfishes 0.4%, Swimming sea snails 0.1%, Comb jellies 0.1%. Trophic level 3.67 comes from the source, for 1983.",
+      "layout": {
+        "x": 34,
+        "y": 84.8
+      }
+    },
+    {
+      "id": "young-chinook-salmon",
+      "displayName": "Young Chinook salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: the young fish of one species (Oncorhynchus tshawytscha), pooled in one row of the source. 122 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Sand lance, smelts & other fish 38.7%, Young flatfishes 26.6%, Young rockfishes & sculpins 20.7%, Crab larvae & other decapods 10.4%, Krill 1.1%, Swimming sea snails 1%, Pacific herring & northern anchovy 0.9%, Squids 0.7%, Copepods 0.5%, Hyperiid amphipods 0.2%. Trophic level 3.92 comes from the source, for 1983.",
+      "layout": {
+        "x": 94,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "adult-chinook-salmon",
+      "displayName": "Adult Chinook salmon",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.88,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: the adults of one species (Oncorhynchus tshawytscha), pooled in one row of the source. 22 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Sand lance, smelts & other fish 35%, Pacific herring & northern anchovy 30.6%, Krill 13.9%, Young flatfishes 7.5%, Young rockfishes & sculpins 7.3%, Crab larvae & other decapods 3.6%, Squids 1.6%, Swimming sea snails 0.1%, Comb jellies 0.1%. Trophic level 3.88 comes from the source, for 1983.",
+      "layout": {
+        "x": 59,
+        "y": 90.8
+      }
+    },
+    {
+      "id": "cutthroat-trout",
+      "displayName": "Coastal cutthroat trout",
+      "kind": "species",
+      "trophicLevel": 3.99,
+      "functionalRole": "top-consumer",
+      "description": "A trout that visits the sea (Oncorhynchus clarkii clarkii). It has the highest trophic level here. 17 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Sand lance, smelts & other fish 48.3%, Young rockfishes & sculpins 45.7%, Crab larvae & other decapods 3.7%, Pacific herring & northern anchovy 2%, Insects from land 0.3%. Trophic level 3.99 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Oncorhynchus clarkii clarkii"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "jack-mackerel",
+      "displayName": "Pacific jack mackerel",
+      "kind": "species",
+      "trophicLevel": 3.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fast fish of the open sea (Trachurus symmetricus). 26 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Krill 90.8%, Hyperiid amphipods 3.8%, Crab larvae & other decapods 3.1%, Swimming sea snails 1.3%, Copepods 0.6%, Sand lance, smelts & other fish 0.4%. Trophic level 3.37 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Trachurus symmetricus"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "pacific-mackerel",
+      "displayName": "Pacific chub mackerel",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fish of warmer water (Scomber japonicus). Krill were 88.9% of its food. 54 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Krill 88.9%, Salps & relatives 7.3%, Young rockfishes & sculpins 1.1%, Sand lance, smelts & other fish 0.9%, Copepods 0.8%, Crab larvae & other decapods 0.7%, Young flatfishes 0.2%, Hyperiid amphipods 0.1%. Trophic level 3.40 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Scomber japonicus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 77.0
+      }
+    },
+    {
+      "id": "black-rockfish",
+      "displayName": "Black rockfish",
+      "kind": "species",
+      "trophicLevel": 3.87,
+      "functionalRole": "top-consumer",
+      "description": "A rockfish that hunts in open water (Sebastes melanops). It ate more comb jellies than any other fish here. 20 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Pacific herring & northern anchovy 41.9%, Sand lance, smelts & other fish 23.1%, Crab larvae & other decapods 18.1%, Comb jellies 13.3%, Krill 3.3%, Squids 0.1%. Trophic level 3.87 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Sebastes melanops"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 90.5
+      }
+    },
+    {
+      "id": "sablefish",
+      "displayName": "Sablefish",
+      "kind": "species",
+      "trophicLevel": 3.36,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fish that lives deep as an adult (Anoplopoma fimbria). 18 stomachs were opened in 1983. Diet by weight, from Table 5 of the source: Salps & relatives 76.1%, Hyperiid amphipods 6.7%, Sand lance, smelts & other fish 6.7%, Krill 5.5%, Crab larvae & other decapods 3.9%, Swimming sea snails 0.7%, Comb jellies 0.3%. Trophic level 3.36 comes from the source, for 1983.",
+      "alsoKnownAs": [
+        "Anoplopoma fimbria"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 75.9
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "comb-jellies",
+      "predator": "spiny-dogfish",
+      "weight": 0.004
+    },
+    {
+      "prey": "krill",
+      "predator": "spiny-dogfish",
+      "weight": 0.023
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "spiny-dogfish",
+      "weight": 0.193
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "spiny-dogfish",
+      "weight": 0.312
+    },
+    {
+      "prey": "other-fish",
+      "predator": "spiny-dogfish",
+      "weight": 0.468
+    },
+    {
+      "prey": "copepods",
+      "predator": "herring-anchovy",
+      "weight": 0.192
+    },
+    {
+      "prey": "amphipods",
+      "predator": "herring-anchovy",
+      "weight": 0.111
+    },
+    {
+      "prey": "krill",
+      "predator": "herring-anchovy",
+      "weight": 0.685
+    },
+    {
+      "prey": "other-fish",
+      "predator": "herring-anchovy",
+      "weight": 0.012
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "young-chum-salmon",
+      "weight": 0.006
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-chum-salmon",
+      "weight": 0.059
+    },
+    {
+      "prey": "amphipods",
+      "predator": "young-chum-salmon",
+      "weight": 0.015
+    },
+    {
+      "prey": "krill",
+      "predator": "young-chum-salmon",
+      "weight": 0.19
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "young-chum-salmon",
+      "weight": 0.012
+    },
+    {
+      "prey": "insects",
+      "predator": "young-chum-salmon",
+      "weight": 0.009
+    },
+    {
+      "prey": "arrow-worms",
+      "predator": "young-chum-salmon",
+      "weight": 0.553
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "young-chum-salmon",
+      "weight": 0.104
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "young-chum-salmon",
+      "weight": 0.003
+    },
+    {
+      "prey": "other-fish",
+      "predator": "young-chum-salmon",
+      "weight": 0.043
+    },
+    {
+      "prey": "pteropods",
+      "predator": "young-coho-salmon",
+      "weight": 0.006
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-coho-salmon",
+      "weight": 0.007
+    },
+    {
+      "prey": "amphipods",
+      "predator": "young-coho-salmon",
+      "weight": 0.02
+    },
+    {
+      "prey": "krill",
+      "predator": "young-coho-salmon",
+      "weight": 0.03
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "young-coho-salmon",
+      "weight": 0.136
+    },
+    {
+      "prey": "insects",
+      "predator": "young-coho-salmon",
+      "weight": 0.002
+    },
+    {
+      "prey": "salps",
+      "predator": "young-coho-salmon",
+      "weight": 0.006
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "young-coho-salmon",
+      "weight": 0.022
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "young-coho-salmon",
+      "weight": 0.265
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "young-coho-salmon",
+      "weight": 0.063
+    },
+    {
+      "prey": "other-fish",
+      "predator": "young-coho-salmon",
+      "weight": 0.436
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "adult-coho-salmon",
+      "weight": 0.001
+    },
+    {
+      "prey": "pteropods",
+      "predator": "adult-coho-salmon",
+      "weight": 0.001
+    },
+    {
+      "prey": "krill",
+      "predator": "adult-coho-salmon",
+      "weight": 0.006
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "adult-coho-salmon",
+      "weight": 0.555
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "adult-coho-salmon",
+      "weight": 0.36
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "adult-coho-salmon",
+      "weight": 0.004
+    },
+    {
+      "prey": "other-fish",
+      "predator": "adult-coho-salmon",
+      "weight": 0.071
+    },
+    {
+      "prey": "pteropods",
+      "predator": "young-chinook-salmon",
+      "weight": 0.01
+    },
+    {
+      "prey": "squid",
+      "predator": "young-chinook-salmon",
+      "weight": 0.007
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-chinook-salmon",
+      "weight": 0.005
+    },
+    {
+      "prey": "amphipods",
+      "predator": "young-chinook-salmon",
+      "weight": 0.002
+    },
+    {
+      "prey": "krill",
+      "predator": "young-chinook-salmon",
+      "weight": 0.011
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "young-chinook-salmon",
+      "weight": 0.104
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "young-chinook-salmon",
+      "weight": 0.009
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "young-chinook-salmon",
+      "weight": 0.207
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "young-chinook-salmon",
+      "weight": 0.266
+    },
+    {
+      "prey": "other-fish",
+      "predator": "young-chinook-salmon",
+      "weight": 0.387
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.001
+    },
+    {
+      "prey": "pteropods",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.001
+    },
+    {
+      "prey": "squid",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.016
+    },
+    {
+      "prey": "krill",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.139
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.036
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.306
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.073
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.075
+    },
+    {
+      "prey": "other-fish",
+      "predator": "adult-chinook-salmon",
+      "weight": 0.35
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "cutthroat-trout",
+      "weight": 0.037
+    },
+    {
+      "prey": "insects",
+      "predator": "cutthroat-trout",
+      "weight": 0.003
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "cutthroat-trout",
+      "weight": 0.02
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "cutthroat-trout",
+      "weight": 0.457
+    },
+    {
+      "prey": "other-fish",
+      "predator": "cutthroat-trout",
+      "weight": 0.483
+    },
+    {
+      "prey": "pteropods",
+      "predator": "jack-mackerel",
+      "weight": 0.013
+    },
+    {
+      "prey": "copepods",
+      "predator": "jack-mackerel",
+      "weight": 0.006
+    },
+    {
+      "prey": "amphipods",
+      "predator": "jack-mackerel",
+      "weight": 0.038
+    },
+    {
+      "prey": "krill",
+      "predator": "jack-mackerel",
+      "weight": 0.908
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "jack-mackerel",
+      "weight": 0.031
+    },
+    {
+      "prey": "other-fish",
+      "predator": "jack-mackerel",
+      "weight": 0.004
+    },
+    {
+      "prey": "copepods",
+      "predator": "pacific-mackerel",
+      "weight": 0.008
+    },
+    {
+      "prey": "amphipods",
+      "predator": "pacific-mackerel",
+      "weight": 0.001
+    },
+    {
+      "prey": "krill",
+      "predator": "pacific-mackerel",
+      "weight": 0.889
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "pacific-mackerel",
+      "weight": 0.007
+    },
+    {
+      "prey": "salps",
+      "predator": "pacific-mackerel",
+      "weight": 0.073
+    },
+    {
+      "prey": "young-rockfish-sculpins",
+      "predator": "pacific-mackerel",
+      "weight": 0.011
+    },
+    {
+      "prey": "young-flatfish",
+      "predator": "pacific-mackerel",
+      "weight": 0.002
+    },
+    {
+      "prey": "other-fish",
+      "predator": "pacific-mackerel",
+      "weight": 0.009
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "black-rockfish",
+      "weight": 0.133
+    },
+    {
+      "prey": "squid",
+      "predator": "black-rockfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "krill",
+      "predator": "black-rockfish",
+      "weight": 0.033
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "black-rockfish",
+      "weight": 0.181
+    },
+    {
+      "prey": "herring-anchovy",
+      "predator": "black-rockfish",
+      "weight": 0.419
+    },
+    {
+      "prey": "other-fish",
+      "predator": "black-rockfish",
+      "weight": 0.231
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "sablefish",
+      "weight": 0.003
+    },
+    {
+      "prey": "pteropods",
+      "predator": "sablefish",
+      "weight": 0.007
+    },
+    {
+      "prey": "amphipods",
+      "predator": "sablefish",
+      "weight": 0.067
+    },
+    {
+      "prey": "krill",
+      "predator": "sablefish",
+      "weight": 0.055
+    },
+    {
+      "prey": "crab-larvae-decapods",
+      "predator": "sablefish",
+      "weight": 0.039
+    },
+    {
+      "prey": "salps",
+      "predator": "sablefish",
+      "weight": 0.761
+    },
+    {
+      "prey": "other-fish",
+      "predator": "sablefish",
+      "weight": 0.067
+    }
+  ]
+}

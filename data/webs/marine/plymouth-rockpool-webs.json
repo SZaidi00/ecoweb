@@ -1,0 +1,693 @@
+{
+  "meta": {
+    "id": "plymouth-rockpool-webs",
+    "name": "Mount Batten Rock Pool",
+    "location": "Mount Batten, Plymouth, England, UK",
+    "biome": "marine",
+    "lat": 50.3572,
+    "lng": -4.1271,
+    "provenance": "composite",
+    "tagline": "One shore crab, with 15 kinds of food, rules a rock pool on the edge of Plymouth",
+    "citations": [
+      "Mendonça, V., Madeira, C., Dias, M., Vermandele, F., Archambault, P., Dissanayake, A., Canning-Clode, J., Flores, A.A.V., Silva, A. & Vinagre, C. (2018). What’s in a tide pool? Just as much food web network complexity as in large open ecosystems. PLOS ONE 13(7): e0200066. https://doi.org/10.1371/journal.pone.0200066",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0200066",
+    "licenseNote": "Source & rights: Mendonça et al. (2018), open access (CC BY). The links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"MBP2\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nWhich pool: MBP2, one of eight English rock pools in the study (four at Mount Batten and four at Wembury). The others were not mixed in.\nHow far it was checked: no second copy of this pool was found, so the table was read twice by separate scripts and compared.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: the 19 source nodes are kept one to one. None was merged or split.\nLinks: 83 qualitative edges, none weighted. 9 cases of a group eating its own kind are left out: Gammarid amphipods, Stenothoid amphipods, Sphaeromatid isopods, Bristle worms, Shore crab, Zooplankton, Nematodes, Oligochaete worms, Insects.\nBroad diets: all four seaweeds have exactly the same 11 eaters in the source, because it gives grazers seaweed in general rather than chosen kinds.\nWhat is missing: the source has no detritus or microbes.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: the position given in the database, at Mount Batten.\nBadge: composite. The animals and plants were collected in the pool, but the paper took who eats whom from published literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae washed in by the tide. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bladder-wrack",
+      "displayName": "Bladder wrack",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A brown seaweed (Fucus vesiculosus) with pairs of air bladders that lift it at high tide. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Fucus vesiculosus"
+      ],
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "knotted-wrack",
+      "displayName": "Knotted wrack",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A long brown seaweed (Ascophyllum nodosum) with single egg-shaped air bladders. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Ascophyllum nodosum"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "ectocarpus",
+      "displayName": "Ectocarpus",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A fine brown seaweed (Ectocarpus siliculosus) that grows as soft hairy tufts. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Ectocarpus siliculosus"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "coral-weed",
+      "displayName": "Coral weed",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A pink seaweed stiffened with chalk (Corallina officinalis). Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Corallina officinalis"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals, eaten by 6 other nodes here. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "harpacticoids",
+      "displayName": "Harpacticoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans that crawl on seaweed and rock. Functional group pooling all of them, as the source does. Eats: Phytoplankton, Bladder wrack, Knotted wrack, Ectocarpus, Coral weed. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "spirorbis-worm",
+      "displayName": "Spirorbis worm",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny worm in a coiled white tube, glued to seaweed (Spirorbis spirorbis). It filters phytoplankton here. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Spirorbis spirorbis"
+      ],
+      "layout": {
+        "x": 21,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "omalogyra-atomus",
+      "displayName": "Omalogyra atomus",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "One of the smallest snails in the world, about a millimetre across or less. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "common-periwinkle",
+      "displayName": "Common periwinkle",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A thick-shelled snail (Littorina littorea) that grazes on all four seaweeds. The shore crab eats it. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Littorina littorea"
+      ],
+      "layout": {
+        "x": 79,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "purple-top-shell",
+      "displayName": "Purple top shell",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A snail with purple stripes (Gibbula umbilicalis, also placed in Steromphala). It grazes on all four seaweeds, and nothing is recorded eating it here. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gibbula umbilicalis",
+        "Steromphala umbilicalis"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "insects",
+      "displayName": "Insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects living in or around the pool. The source also records them eating their own kind. Functional group pooling all of them, as the source does. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "oligochaete-worms",
+      "displayName": "Oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small worms related to earthworms, recorded eating zooplankton. Functional group pooling all of them, as the source does. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "nematodes",
+      "displayName": "Nematodes",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Roundworms, recorded here with seaweeds, Spirorbis and oligochaete worms as food. Functional group pooling all of them, as the source does. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Spirorbis worm, Oligochaete worms. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 72.5
+      }
+    },
+    {
+      "id": "sphaeromatid-isopods",
+      "displayName": "Sphaeromatid isopods",
+      "kind": "functional-group",
+      "trophicLevel": 2.63,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small crustaceans that can roll into a ball. Functional group pooling the family Sphaeromatidae, as the source does. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Zooplankton, Gammarid amphipods, Stenothoid amphipods. Trophic level 2.63 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 78.1
+      }
+    },
+    {
+      "id": "gammarid-amphipods",
+      "displayName": "Gammarid amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.63,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small curved crustaceans that hide in the seaweed. Functional group pooling the family Gammaridae, as the source does. Eats: Phytoplankton, Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Zooplankton, Harpacticoid copepods, Oligochaete worms, Sphaeromatid isopods. Trophic level 2.63 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 78.1
+      }
+    },
+    {
+      "id": "stenothoid-amphipods",
+      "displayName": "Stenothoid amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Very small amphipods. Functional group pooling the family Stenothoidae, as the source does. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Zooplankton, Harpacticoid copepods, Spirorbis worm, Sphaeromatid isopods, Gammarid amphipods, Bristle worms. Trophic level 2.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 85.4
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Segmented worms of cracks and seaweed. Functional group pooling all polychaetes, as the source does. Eats: Phytoplankton, Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Zooplankton, Harpacticoid copepods, Spirorbis worm, Omalogyra atomus, Sphaeromatid isopods, Gammarid amphipods, Stenothoid amphipods. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 83.2
+      }
+    },
+    {
+      "id": "shore-crab",
+      "displayName": "Shore crab",
+      "kind": "species",
+      "trophicLevel": 2.99,
+      "functionalRole": "top-consumer",
+      "description": "The main hunter of the pool (Carcinus maenas). It has 15 kinds of food here, more than any other animal. Eats: Bladder wrack, Knotted wrack, Ectocarpus, Coral weed, Zooplankton, Harpacticoid copepods, Spirorbis worm, Omalogyra atomus, Common periwinkle, Insects, Oligochaete worms, Sphaeromatid isopods, Gammarid amphipods, Stenothoid amphipods, Bristle worms. Trophic level 2.99 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Carcinus maenas"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 93.6
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "spirorbis-worm",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "omalogyra-atomus",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "omalogyra-atomus",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "omalogyra-atomus",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "omalogyra-atomus",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "common-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "common-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "common-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "common-periwinkle",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "insects",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "insects",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "insects",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "insects",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "spirorbis-worm",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "nematodes",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarid-amphipods",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "stenothoid-amphipods",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "gammarid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "spirorbis-worm",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarid-amphipods",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "stenothoid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "spirorbis-worm",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "omalogyra-atomus",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarid-amphipods",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "stenothoid-amphipods",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bladder-wrack",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "knotted-wrack",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "ectocarpus",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "coral-weed",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "spirorbis-worm",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "omalogyra-atomus",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "common-periwinkle",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "insects",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarid-amphipods",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "stenothoid-amphipods",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "shore-crab",
+      "qualitative": true
+    }
+  ]
+}
