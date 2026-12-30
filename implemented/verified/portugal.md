@@ -1,6 +1,6 @@
 # Verification — Portugal (mainland terrestrial, freshwater, estuarine & surrounding marine waters) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/portugal-research.md` (moved from `researched/portugal.md`) · **Previous Stage 2:** none. Ledger rows 483–492 of `ECOSYSTEMS.md` matched the research file (10 rows: 3 Tier 1, 2 Tier 2, 4 appendix, 1 rejected).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/portugal-research.md` (moved from `researched/portugal.md`) · **Previous Stage 2:** none. Ledger rows 483–492 of `ECOSYSTEMS.md` matched the research file (10 rows: 3 Tier 1, 2 Tier 2, 4 appendix, 1 rejected).
 
 ## Repo context changes since Stage 1 (2026-11-23)
 
