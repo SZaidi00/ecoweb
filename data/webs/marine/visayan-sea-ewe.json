@@ -1,0 +1,1348 @@
+{
+  "meta": {
+    "id": "visayan-sea-ewe",
+    "name": "Visayan Sea",
+    "location": "Visayan Sea, central Philippines",
+    "biome": "marine",
+    "lat": 11.4328,
+    "lng": 123.528,
+    "provenance": "composite",
+    "tagline": "Sardines, mackerels and reef fish of a crowded Philippine fishing ground in the 1990s",
+    "citations": [
+      "Bacalso, R.T.M., Romagnoni, G. & Wolff, M. (2023). Identifying drivers of change during the recent two decades in the Visayan Sea using a trophic modeling approach. Frontiers in Marine Science 10: 1099400. https://doi.org/10.3389/fmars.2023.1099400"
+    ],
+    "sourceUrl": "https://doi.org/10.3389/fmars.2023.1099400",
+    "licenseNote": "Source & rights: Bacalso, Romagnoni & Wolff (2023), Frontiers in Marine Science, CC BY 4.0.\nDiets: Supplementary Table S2. Biomass, food intake and trophic levels: Table 3 of the paper. Group members: Table 1.\nNodes: 33 source groups become 25. Young and adult fish of the same group are joined (Spanish mackerels, sardines, mackerels, scads). Also joined: octopus with squids, crabs with shrimps, parrotfish with rabbitfish, and the two groups of fish of soft bottoms.\nLinks: 190 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 14 nodes (up to 15%, for zooplankton). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.85–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table differ from the printed ones by at most 0.005.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes 1996–1997.\nPin: the position given in the paper.\nBadge: composite. Diets were filled from a study near the area, from published diets of the same species, and from similar models.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, mostly diatoms and dinoflagellates. Functional group pooling all of it, as the source does. Biomass metric: 16.07 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 16.07
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bottom-algae",
+      "displayName": "Bottom-living algae & seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling all plants of the sea floor, called benthic primary producers in the source. Biomass metric: 26.751 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 26.751
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter on the sea floor and in the water. It feeds 16 groups here. Functional group pooling all of it, as the source does. Biomass metric: 86.28 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 86.28
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals, mostly copepods, that turn algae into food for small fish. Functional group pooling all of them, as the source does. Biomass metric: 14.566 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Phytoplankton 80%, Detritus 5%. The table also gives 15% of feeding within the group itself, which is not drawn. Trophic level 2.18 comes from the source.",
+      "metrics": {
+        "biomass": 14.566
+      },
+      "layout": {
+        "x": 6,
+        "y": 40.0
+      }
+    },
+    {
+      "id": "corals-sponges",
+      "displayName": "Corals & sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Animals fixed to the sea floor. Functional group pooling sponges and hard and soft corals, called sessile benthos in the source. Biomass metric: 11.224 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Detritus 46.6%, Bottom-living algae & seaweeds 25%, Phytoplankton 20%, Zooplankton 8.4%. Trophic level 2.10 comes from the source.",
+      "metrics": {
+        "biomass": 11.224
+      },
+      "layout": {
+        "x": 94,
+        "y": 37.8
+      }
+    },
+    {
+      "id": "worms",
+      "displayName": "Worms in the sea floor",
+      "kind": "functional-group",
+      "trophicLevel": 2.13,
+      "functionalRole": "primary-consumer",
+      "description": "One of the most shared foods here: 15 other groups eat them. Functional group pooling all worms that live in the sea floor, as the source does. Biomass metric: 15.995 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Detritus 65%, Bottom-living algae & seaweeds 23.5%, Zooplankton 1.5%, Corals & sponges 1.3%. The table also gives 8.7% of feeding within the group itself, which is not drawn. Trophic level 2.13 comes from the source.",
+      "metrics": {
+        "biomass": 15.995
+      },
+      "layout": {
+        "x": 28,
+        "y": 38.7
+      }
+    },
+    {
+      "id": "sea-urchins-stars",
+      "displayName": "Sea urchins, sea stars & relatives",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling echinoderms with some other crustaceans and cephalopods, called other epibenthos in the source. Biomass metric: 4.896 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Detritus 41.3%, Bottom-living algae & seaweeds 38%, Worms in the sea floor 9.5%, Phytoplankton 5%, Zooplankton 1.4%, Clams, scallops & conchs 1%, Corals & sponges 0.8%, Crabs & shrimps 0.5%. The table also gives 2.5% of feeding within the group itself, which is not drawn. Trophic level 2.18 comes from the source.",
+      "metrics": {
+        "biomass": 4.896
+      },
+      "layout": {
+        "x": 45,
+        "y": 40.0
+      }
+    },
+    {
+      "id": "shellfish",
+      "displayName": "Clams, scallops & conchs",
+      "kind": "functional-group",
+      "trophicLevel": 2.32,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling pen shells, scallops, conchs, oysters, clams and mussels, called molluscs in the source. Biomass metric: 5.279 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Phytoplankton 42%, Detritus 28%, Worms in the sea floor 14.8%, Zooplankton 11%, Bottom-living algae & seaweeds 2%, Sea urchins, sea stars & relatives 1.8%, Corals & sponges 0.2%. The table also gives 0.2% of feeding within the group itself, which is not drawn. Trophic level 2.32 comes from the source.",
+      "metrics": {
+        "biomass": 5.279
+      },
+      "layout": {
+        "x": 76,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "crabs-shrimps",
+      "displayName": "Crabs & shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.36,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups: marine crabs, mostly swimming crabs, and shrimps and prawns. Diets and trophic levels are averaged by how much each eats. Biomass metric: 8.779 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Phytoplankton 39.09%, Bottom-living algae & seaweeds 16.04%, Detritus 15.44%, Zooplankton 11.85%, Worms in the sea floor 5.923%, Clams, scallops & conchs 5.257%, Sea urchins, sea stars & relatives 1.598%, Corals & sponges 0.82%, Fusiliers & damselfishes 0.02103%, Small reef fish that eat bottom animals 0.02103%, Fish of soft bottoms 0.02103%. The table also gives 3.925% of feeding within the group itself, which is not drawn. Trophic level 2.36 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 8.779
+      },
+      "layout": {
+        "x": 55,
+        "y": 44.9
+      }
+    },
+    {
+      "id": "octopus-squid",
+      "displayName": "Octopus & squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, octopus and squids. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.592 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 25.22%, Clams, scallops & conchs 16.36%, Crabs & shrimps 14.54%, Anchovies 9.762%, Detritus 9.404%, Worms in the sea floor 5.716%, Sea urchins, sea stars & relatives 5.444%, Bottom-living algae & seaweeds 4.881%, Sardinella sardines 3.335%, Fish of soft bottoms 1.627%, Corals & sponges 0.4476%, Rastrelliger mackerels 0.4067%, Parrotfish & rabbitfish 0.2865%, Small reef fish that eat bottom animals 0.2679%, Fusiliers & damselfishes 0.1373%. The table also gives 2.16% of feeding within the group itself, which is not drawn. Trophic level 3.20 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.592
+      },
+      "layout": {
+        "x": 81,
+        "y": 67.7
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting stingers that live almost only on zooplankton here (99.2%). Functional group pooling all of them, as the source does. Biomass metric: 0.013 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 99.2%, Crabs & shrimps 0.8%. Trophic level 3.18 comes from the source.",
+      "metrics": {
+        "biomass": 0.013
+      },
+      "layout": {
+        "x": 21,
+        "y": 67.1
+      }
+    },
+    {
+      "id": "fusiliers-damselfish",
+      "displayName": "Fusiliers & damselfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.15,
+      "functionalRole": "intermediate-consumer",
+      "description": "Reef fish that pick plankton from the water. Functional group pooling all of them, as the source does. Biomass metric: 1.887 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 98%, Detritus 2%. Trophic level 3.15 comes from the source.",
+      "metrics": {
+        "biomass": 1.887
+      },
+      "layout": {
+        "x": 60,
+        "y": 66.3
+      }
+    },
+    {
+      "id": "parrotfish-rabbitfish",
+      "displayName": "Parrotfish & rabbitfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Reef grazers. Algae and seaweeds are 97.83% of their food. Functional group pooling two source groups, one for each kind of fish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.618 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Bottom-living algae & seaweeds 97.83%, Detritus 0.9566%, Corals & sponges 0.783%, Worms in the sea floor 0.3255%, Zooplankton 0.0868%, Clams, scallops & conchs 0.0217%. Trophic level 2.01 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.618
+      },
+      "layout": {
+        "x": 72,
+        "y": 35.4
+      }
+    },
+    {
+      "id": "small-reef-hunters",
+      "displayName": "Small reef fish that eat bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling cardinalfishes, butterflyfishes, gobies, wrasses, goatfishes and other small reef fish, called zoobenthos feeding fish in the source. Biomass metric: 6.63 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Worms in the sea floor 37.1%, Crabs & shrimps 15.8%, Clams, scallops & conchs 15.2%, Sea urchins, sea stars & relatives 14.8%, Corals & sponges 6.9%, Bottom-living algae & seaweeds 4.1%, Detritus 3.3%, Zooplankton 1.5%, Anchovies 0.2%. The table also gives 1.1% of feeding within the group itself, which is not drawn. Trophic level 3.14 comes from the source.",
+      "metrics": {
+        "biomass": 6.63
+      },
+      "layout": {
+        "x": 94,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "groupers-snappers",
+      "displayName": "Groupers, snappers & moray eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling groupers, emperors, snappers and moray eels, called reef predator group 2 in the source. Biomass metric: 1.653 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Small reef fish that eat bottom animals 35.8%, Crabs & shrimps 29.9%, Clams, scallops & conchs 7.5%, Fusiliers & damselfishes 5.9%, Sea urchins, sea stars & relatives 5.6%, Parrotfish & rabbitfish 4%, Octopus & squid 3.6%, Worms in the sea floor 3.4%, Jellyfish 1.1%, Anchovies 1.1%, Fish of soft bottoms 0.8%. The table also gives 1.5% of feeding within the group itself, which is not drawn. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 1.653
+      },
+      "layout": {
+        "x": 76,
+        "y": 84.0
+      }
+    },
+    {
+      "id": "jacks-barracudas",
+      "displayName": "Jacks & barracudas",
+      "kind": "functional-group",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters along reefs and shores. Functional group pooling barracudas, trevallies and queenfishes, called reef predator group 1 in the source. Biomass metric: 0.286 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Sardinella sardines 17.7%, Anchovies 15.1%, Crabs & shrimps 13.2%, Rastrelliger mackerels 11.5%, Fish of soft bottoms 9.7%, Scads 9.3%, Octopus & squid 8.2%, Fusiliers & damselfishes 3%, Parrotfish & rabbitfish 3%, Worms in the sea floor 2.5%, Small reef fish that eat bottom animals 2.2%, Zooplankton 1.5%, Groupers, snappers & moray eels 0.8%, Clams, scallops & conchs 0.7%, Sea urchins, sea stars & relatives 0.5%, Spanish mackerels 0.5%, Jellyfish 0.1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.72 comes from the source.",
+      "metrics": {
+        "biomass": 0.286
+      },
+      "layout": {
+        "x": 50,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "bottom-fish",
+      "displayName": "Fish of soft bottoms",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, larger fish such as lizardfishes, croakers and hairtails, and smaller fish such as goatfishes, threadfin breams and ponyfishes. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.961 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Worms in the sea floor 35.21%, Crabs & shrimps 27.14%, Clams, scallops & conchs 8.567%, Detritus 6.953%, Bottom-living algae & seaweeds 6.722%, Corals & sponges 3.137%, Zooplankton 1.844%, Sea urchins, sea stars & relatives 1.386%, Anchovies 1.009%, Sardinella sardines 0.8845%, Rastrelliger mackerels 0.7156%, Octopus & squid 0.3871%, Scads 0.2904%, Jellyfish 0.05519%, Groupers, snappers & moray eels 0.02074%. The table also gives 5.688% of feeding within the group itself, which is not drawn. Trophic level 3.14 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.961
+      },
+      "layout": {
+        "x": 49,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "scads",
+      "displayName": "Scads",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish such as Selaroides and Decapterus. Life-stage group: the young and adult fish of the source are pooled here. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.435 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 52.83%, Crabs & shrimps 11.04%, Worms in the sea floor 10.75%, Phytoplankton 7.362%, Anchovies 5.797%, Detritus 5.525%, Clams, scallops & conchs 3.769%, Sardinella sardines 1.769%, Rastrelliger mackerels 0.886%, Jellyfish 0.03055%. The table also gives 0.2444% of feeding within the group itself, which is not drawn. Trophic level 3.09 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.435
+      },
+      "layout": {
+        "x": 6,
+        "y": 64.7
+      }
+    },
+    {
+      "id": "mackerels",
+      "displayName": "Rastrelliger mackerels",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small mackerels, one of the main catches here. Life-stage group: the young and adult fish of the source are pooled here. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.166 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 55.47%, Phytoplankton 33.43%, Worms in the sea floor 5.927%, Detritus 4.926%, Crabs & shrimps 0.2087%, Jellyfish 0.02319%, Anchovies 0.02319%. Trophic level 2.72 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.166
+      },
+      "layout": {
+        "x": 68,
+        "y": 54.7
+      }
+    },
+    {
+      "id": "sardines",
+      "displayName": "Sardinella sardines",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.34,
+      "functionalRole": "primary-consumer",
+      "description": "Schooling fish that eat 70.07% phytoplankton. 7 other groups eat them. Life-stage group: the young and adult fish of the source are pooled here. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.708 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Phytoplankton 70.07%, Zooplankton 21.49%, Worms in the sea floor 8.05%, Detritus 0.385%. Trophic level 2.34 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.708
+      },
+      "layout": {
+        "x": 24,
+        "y": 44.4
+      }
+    },
+    {
+      "id": "anchovies",
+      "displayName": "Anchovies",
+      "kind": "functional-group",
+      "trophicLevel": 3.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny schooling fish. 9 other groups eat them, more than any other fish here. Functional group pooling all of them, as the source does. Biomass metric: 1.747 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 82%, Phytoplankton 10.3%, Worms in the sea floor 4.9%, Detritus 2%, Crabs & shrimps 0.1%. The table also gives 0.7% of feeding within the group itself, which is not drawn. Trophic level 3.04 comes from the source.",
+      "metrics": {
+        "biomass": 1.747
+      },
+      "layout": {
+        "x": 35,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "spanish-mackerels",
+      "displayName": "Spanish mackerels",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.48,
+      "functionalRole": "top-consumer",
+      "description": "Fast open-water hunters, mostly of the genus Scomberomorus. Life-stage group: the young and adult fish of the source are pooled here, under the name pelagic predator fish in the source. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.105 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Zooplankton 24.32%, Anchovies 17.94%, Crabs & shrimps 12.69%, Sardinella sardines 12.34%, Rastrelliger mackerels 12.32%, Scads 8.813%, Phytoplankton 5.729%, Octopus & squid 3.998%, Fish of soft bottoms 1.171%, Jacks & barracudas 0.1453%, Parrotfish & rabbitfish 0.109%, Jellyfish 0.1%, Fusiliers & damselfishes 0.0908%, Small reef fish that eat bottom animals 0.05448%, Groupers, snappers & moray eels 0.05448%. The table also gives 0.1453% of feeding within the group itself, which is not drawn. Trophic level 3.48 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.105
+      },
+      "layout": {
+        "x": 41,
+        "y": 75.3
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.32,
+      "functionalRole": "top-consumer",
+      "description": "Stingrays and eagle rays that dig up shrimps, shellfish and worms. Functional group pooling all of them, as the source does. Biomass metric: 0.053 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Crabs & shrimps 40.5%, Clams, scallops & conchs 30.1%, Worms in the sea floor 22.8%, Sea urchins, sea stars & relatives 4.1%, Corals & sponges 1.5%, Detritus 0.6%, Octopus & squid 0.2%, Small reef fish that eat bottom animals 0.1%, Fish of soft bottoms 0.1%. Trophic level 3.32 comes from the source.",
+      "metrics": {
+        "biomass": 0.053
+      },
+      "layout": {
+        "x": 71,
+        "y": 70.9
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.17,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level in this sea. Fish of soft bottoms are 55% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.028 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Fish of soft bottoms 55%, Rastrelliger mackerels 7.2%, Parrotfish & rabbitfish 6.5%, Small reef fish that eat bottom animals 5.9%, Crabs & shrimps 5.6%, Rays 5%, Groupers, snappers & moray eels 4.4%, Fusiliers & damselfishes 3.5%, Sardinella sardines 2.4%, Scads 1.8%, Octopus & squid 0.9%, Jacks & barracudas 0.7%, Spanish mackerels 0.35%, Sea urchins, sea stars & relatives 0.1%, Clams, scallops & conchs 0.1%, Seabirds 0.01%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 4.17 comes from the source.",
+      "metrics": {
+        "biomass": 0.028
+      },
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.71,
+      "functionalRole": "top-consumer",
+      "description": "Gulls and terns. Sardines are 31.7% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.002 t/km² (Table 3 of the source). Diet by weight, from Table S2 of the source: Sardinella sardines 31.7%, Anchovies 20.7%, Rastrelliger mackerels 20.6%, Scads 11.5%, Fish of soft bottoms 11%, Crabs & shrimps 2.3%, Clams, scallops & conchs 0.7%, Zooplankton 0.5%, Sea urchins, sea stars & relatives 0.5%, Octopus & squid 0.5%, Worms in the sea floor 0.1%. Trophic level 3.71 comes from the source.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 24,
+        "y": 81.5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "seabirds",
+      "predator": "sharks",
+      "weight": 0.0001
+    },
+    {
+      "prey": "rays",
+      "predator": "sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "spanish-mackerels",
+      "predator": "sharks",
+      "weight": 0.0035
+    },
+    {
+      "prey": "sardines",
+      "predator": "sharks",
+      "weight": 0.024
+    },
+    {
+      "prey": "mackerels",
+      "predator": "sharks",
+      "weight": 0.072
+    },
+    {
+      "prey": "scads",
+      "predator": "sharks",
+      "weight": 0.018
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "sharks",
+      "weight": 0.55
+    },
+    {
+      "prey": "jacks-barracudas",
+      "predator": "sharks",
+      "weight": 0.007
+    },
+    {
+      "prey": "groupers-snappers",
+      "predator": "sharks",
+      "weight": 0.044
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "sharks",
+      "weight": 0.059
+    },
+    {
+      "prey": "parrotfish-rabbitfish",
+      "predator": "sharks",
+      "weight": 0.065
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "sharks",
+      "weight": 0.035
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "sharks",
+      "weight": 0.009
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "sharks",
+      "weight": 0.056
+    },
+    {
+      "prey": "shellfish",
+      "predator": "sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "anchovies",
+      "predator": "spanish-mackerels",
+      "weight": 0.1794
+    },
+    {
+      "prey": "sardines",
+      "predator": "spanish-mackerels",
+      "weight": 0.1234
+    },
+    {
+      "prey": "mackerels",
+      "predator": "spanish-mackerels",
+      "weight": 0.1232
+    },
+    {
+      "prey": "scads",
+      "predator": "spanish-mackerels",
+      "weight": 0.0881
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "spanish-mackerels",
+      "weight": 0.0117
+    },
+    {
+      "prey": "jacks-barracudas",
+      "predator": "spanish-mackerels",
+      "weight": 0.0015
+    },
+    {
+      "prey": "groupers-snappers",
+      "predator": "spanish-mackerels",
+      "weight": 0.0005
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "spanish-mackerels",
+      "weight": 0.0005
+    },
+    {
+      "prey": "parrotfish-rabbitfish",
+      "predator": "spanish-mackerels",
+      "weight": 0.0011
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "spanish-mackerels",
+      "weight": 0.0009
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "spanish-mackerels",
+      "weight": 0.001
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "spanish-mackerels",
+      "weight": 0.04
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "spanish-mackerels",
+      "weight": 0.1269
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "spanish-mackerels",
+      "weight": 0.2432
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "spanish-mackerels",
+      "weight": 0.0573
+    },
+    {
+      "prey": "spanish-mackerels",
+      "predator": "jacks-barracudas",
+      "weight": 0.005
+    },
+    {
+      "prey": "anchovies",
+      "predator": "jacks-barracudas",
+      "weight": 0.151
+    },
+    {
+      "prey": "sardines",
+      "predator": "jacks-barracudas",
+      "weight": 0.177
+    },
+    {
+      "prey": "mackerels",
+      "predator": "jacks-barracudas",
+      "weight": 0.115
+    },
+    {
+      "prey": "scads",
+      "predator": "jacks-barracudas",
+      "weight": 0.093
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "jacks-barracudas",
+      "weight": 0.097
+    },
+    {
+      "prey": "groupers-snappers",
+      "predator": "jacks-barracudas",
+      "weight": 0.008
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "jacks-barracudas",
+      "weight": 0.022
+    },
+    {
+      "prey": "parrotfish-rabbitfish",
+      "predator": "jacks-barracudas",
+      "weight": 0.03
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "jacks-barracudas",
+      "weight": 0.03
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "jacks-barracudas",
+      "weight": 0.001
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "jacks-barracudas",
+      "weight": 0.082
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "jacks-barracudas",
+      "weight": 0.132
+    },
+    {
+      "prey": "shellfish",
+      "predator": "jacks-barracudas",
+      "weight": 0.007
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "jacks-barracudas",
+      "weight": 0.005
+    },
+    {
+      "prey": "worms",
+      "predator": "jacks-barracudas",
+      "weight": 0.025
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jacks-barracudas",
+      "weight": 0.015
+    },
+    {
+      "prey": "anchovies",
+      "predator": "seabirds",
+      "weight": 0.207
+    },
+    {
+      "prey": "sardines",
+      "predator": "seabirds",
+      "weight": 0.317
+    },
+    {
+      "prey": "mackerels",
+      "predator": "seabirds",
+      "weight": 0.206
+    },
+    {
+      "prey": "scads",
+      "predator": "seabirds",
+      "weight": 0.115
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.11
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "seabirds",
+      "weight": 0.023
+    },
+    {
+      "prey": "shellfish",
+      "predator": "seabirds",
+      "weight": 0.007
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "worms",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "anchovies",
+      "weight": 0.001
+    },
+    {
+      "prey": "worms",
+      "predator": "anchovies",
+      "weight": 0.049
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anchovies",
+      "weight": 0.82
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "anchovies",
+      "weight": 0.103
+    },
+    {
+      "prey": "detritus",
+      "predator": "anchovies",
+      "weight": 0.02
+    },
+    {
+      "prey": "anchovies",
+      "predator": "mackerels",
+      "weight": 0.0002
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "mackerels",
+      "weight": 0.0002
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "mackerels",
+      "weight": 0.0021
+    },
+    {
+      "prey": "worms",
+      "predator": "mackerels",
+      "weight": 0.0593
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mackerels",
+      "weight": 0.5547
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mackerels",
+      "weight": 0.3343
+    },
+    {
+      "prey": "detritus",
+      "predator": "mackerels",
+      "weight": 0.0493
+    },
+    {
+      "prey": "anchovies",
+      "predator": "scads",
+      "weight": 0.058
+    },
+    {
+      "prey": "sardines",
+      "predator": "scads",
+      "weight": 0.0177
+    },
+    {
+      "prey": "mackerels",
+      "predator": "scads",
+      "weight": 0.0089
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "scads",
+      "weight": 0.0003
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "scads",
+      "weight": 0.1104
+    },
+    {
+      "prey": "shellfish",
+      "predator": "scads",
+      "weight": 0.0377
+    },
+    {
+      "prey": "worms",
+      "predator": "scads",
+      "weight": 0.1075
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "scads",
+      "weight": 0.5283
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "scads",
+      "weight": 0.0736
+    },
+    {
+      "prey": "detritus",
+      "predator": "scads",
+      "weight": 0.0553
+    },
+    {
+      "prey": "anchovies",
+      "predator": "bottom-fish",
+      "weight": 0.0101
+    },
+    {
+      "prey": "sardines",
+      "predator": "bottom-fish",
+      "weight": 0.0088
+    },
+    {
+      "prey": "mackerels",
+      "predator": "bottom-fish",
+      "weight": 0.0072
+    },
+    {
+      "prey": "scads",
+      "predator": "bottom-fish",
+      "weight": 0.0029
+    },
+    {
+      "prey": "groupers-snappers",
+      "predator": "bottom-fish",
+      "weight": 0.0002
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "bottom-fish",
+      "weight": 0.0006
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "bottom-fish",
+      "weight": 0.0039
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "bottom-fish",
+      "weight": 0.2714
+    },
+    {
+      "prey": "shellfish",
+      "predator": "bottom-fish",
+      "weight": 0.0857
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "bottom-fish",
+      "weight": 0.0139
+    },
+    {
+      "prey": "worms",
+      "predator": "bottom-fish",
+      "weight": 0.3521
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "bottom-fish",
+      "weight": 0.0314
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-fish",
+      "weight": 0.0184
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "bottom-fish",
+      "weight": 0.0672
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-fish",
+      "weight": 0.0695
+    },
+    {
+      "prey": "anchovies",
+      "predator": "groupers-snappers",
+      "weight": 0.011
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "groupers-snappers",
+      "weight": 0.008
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "groupers-snappers",
+      "weight": 0.358
+    },
+    {
+      "prey": "parrotfish-rabbitfish",
+      "predator": "groupers-snappers",
+      "weight": 0.04
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "groupers-snappers",
+      "weight": 0.059
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "groupers-snappers",
+      "weight": 0.011
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "groupers-snappers",
+      "weight": 0.036
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "groupers-snappers",
+      "weight": 0.299
+    },
+    {
+      "prey": "shellfish",
+      "predator": "groupers-snappers",
+      "weight": 0.075
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "groupers-snappers",
+      "weight": 0.056
+    },
+    {
+      "prey": "worms",
+      "predator": "groupers-snappers",
+      "weight": 0.034
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "rays",
+      "weight": 0.001
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "rays",
+      "weight": 0.001
+    },
+    {
+      "prey": "octopus-squid",
+      "predator": "rays",
+      "weight": 0.002
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "rays",
+      "weight": 0.405
+    },
+    {
+      "prey": "shellfish",
+      "predator": "rays",
+      "weight": 0.301
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "rays",
+      "weight": 0.041
+    },
+    {
+      "prey": "worms",
+      "predator": "rays",
+      "weight": 0.228
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "rays",
+      "weight": 0.015
+    },
+    {
+      "prey": "detritus",
+      "predator": "rays",
+      "weight": 0.006
+    },
+    {
+      "prey": "worms",
+      "predator": "sardines",
+      "weight": 0.0805
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sardines",
+      "weight": 0.2149
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sardines",
+      "weight": 0.7007
+    },
+    {
+      "prey": "detritus",
+      "predator": "sardines",
+      "weight": 0.0038
+    },
+    {
+      "prey": "anchovies",
+      "predator": "small-reef-hunters",
+      "weight": 0.002
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "small-reef-hunters",
+      "weight": 0.158
+    },
+    {
+      "prey": "shellfish",
+      "predator": "small-reef-hunters",
+      "weight": 0.152
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "small-reef-hunters",
+      "weight": 0.148
+    },
+    {
+      "prey": "worms",
+      "predator": "small-reef-hunters",
+      "weight": 0.371
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "small-reef-hunters",
+      "weight": 0.069
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-reef-hunters",
+      "weight": 0.015
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "small-reef-hunters",
+      "weight": 0.041
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-reef-hunters",
+      "weight": 0.033
+    },
+    {
+      "prey": "anchovies",
+      "predator": "octopus-squid",
+      "weight": 0.0976
+    },
+    {
+      "prey": "sardines",
+      "predator": "octopus-squid",
+      "weight": 0.0334
+    },
+    {
+      "prey": "mackerels",
+      "predator": "octopus-squid",
+      "weight": 0.0041
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "octopus-squid",
+      "weight": 0.0163
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "octopus-squid",
+      "weight": 0.0027
+    },
+    {
+      "prey": "parrotfish-rabbitfish",
+      "predator": "octopus-squid",
+      "weight": 0.0029
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "octopus-squid",
+      "weight": 0.0014
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "octopus-squid",
+      "weight": 0.1454
+    },
+    {
+      "prey": "shellfish",
+      "predator": "octopus-squid",
+      "weight": 0.1636
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "octopus-squid",
+      "weight": 0.0544
+    },
+    {
+      "prey": "worms",
+      "predator": "octopus-squid",
+      "weight": 0.0572
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "octopus-squid",
+      "weight": 0.0045
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "octopus-squid",
+      "weight": 0.2522
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "octopus-squid",
+      "weight": 0.0488
+    },
+    {
+      "prey": "detritus",
+      "predator": "octopus-squid",
+      "weight": 0.094
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "crabs-shrimps",
+      "weight": 0.0002
+    },
+    {
+      "prey": "small-reef-hunters",
+      "predator": "crabs-shrimps",
+      "weight": 0.0002
+    },
+    {
+      "prey": "fusiliers-damselfish",
+      "predator": "crabs-shrimps",
+      "weight": 0.0002
+    },
+    {
+      "prey": "shellfish",
+      "predator": "crabs-shrimps",
+      "weight": 0.0526
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "crabs-shrimps",
+      "weight": 0.016
+    },
+    {
+      "prey": "worms",
+      "predator": "crabs-shrimps",
+      "weight": 0.0592
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "crabs-shrimps",
+      "weight": 0.0082
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crabs-shrimps",
+      "weight": 0.1185
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crabs-shrimps",
+      "weight": 0.3909
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "crabs-shrimps",
+      "weight": 0.1604
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-shrimps",
+      "weight": 0.1544
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "jellyfish",
+      "weight": 0.008
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.992
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "sea-urchins-stars",
+      "weight": 0.005
+    },
+    {
+      "prey": "shellfish",
+      "predator": "sea-urchins-stars",
+      "weight": 0.01
+    },
+    {
+      "prey": "worms",
+      "predator": "sea-urchins-stars",
+      "weight": 0.095
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "sea-urchins-stars",
+      "weight": 0.008
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-urchins-stars",
+      "weight": 0.014
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sea-urchins-stars",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "sea-urchins-stars",
+      "weight": 0.38
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-urchins-stars",
+      "weight": 0.413
+    },
+    {
+      "prey": "shellfish",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.0002
+    },
+    {
+      "prey": "worms",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.0033
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.0078
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.0009
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.9783
+    },
+    {
+      "prey": "detritus",
+      "predator": "parrotfish-rabbitfish",
+      "weight": 0.0096
+    },
+    {
+      "prey": "sea-urchins-stars",
+      "predator": "shellfish",
+      "weight": 0.018
+    },
+    {
+      "prey": "worms",
+      "predator": "shellfish",
+      "weight": 0.148
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "shellfish",
+      "weight": 0.002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shellfish",
+      "weight": 0.11
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shellfish",
+      "weight": 0.42
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "shellfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "shellfish",
+      "weight": 0.28
+    },
+    {
+      "prey": "corals-sponges",
+      "predator": "worms",
+      "weight": 0.013
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "worms",
+      "weight": 0.015
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "worms",
+      "weight": 0.235
+    },
+    {
+      "prey": "detritus",
+      "predator": "worms",
+      "weight": 0.65
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "fusiliers-damselfish",
+      "weight": 0.98
+    },
+    {
+      "prey": "detritus",
+      "predator": "fusiliers-damselfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals-sponges",
+      "weight": 0.084
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "corals-sponges",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "corals-sponges",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals-sponges",
+      "weight": 0.466
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.05
+    }
+  ]
+}
