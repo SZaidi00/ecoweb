@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "id": "lake-texoma-cove-web",
+    "name": "Lake Texoma Cove",
+    "location": "A cove in Lake Texoma, Oklahoma, USA",
+    "biome": "freshwater",
+    "lat": 33.8833,
+    "lng": -96.8,
+    "provenance": "composite",
+    "tagline": "In this reservoir cove, hunting fish have 11 kinds of food, turtles and other fish among them",
+    "citations": [
+      "Patten, B.C., Egloff, D.A. & Richardson, T.H. (1975). Total ecosystem model for a cove in Lake Texoma. In: Patten, B.C. (ed.) Systems Analysis and Simulation in Ecology, Vol. 3, pp. 205–421. Academic Press. https://doi.org/10.1016/b978-0-12-547203-6.50018-9",
+      "Mangal ecological interactions database, network 1518 (patten_et_al_1975). https://mangal.io/api/v2/network/1518 (digital copy of the food web)",
+      "GlobalWeb food web database, web 46 (cove, Lake Texoma). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/b978-0-12-547203-6.50018-9",
+    "licenseNote": "Source & rights: the book chapter by Patten and co-authors (1975) is behind a paywall and was not read. The links come from the open Mangal database (dataset 134, network 1518, https://mangal.io/api/v2/network/1518).\nHow far it was checked: a second open copy, web 46 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 20 source nodes are kept one to one. None was merged or split. The source already works with broad groups, not species.\nLinks: 80 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation and gut content\" for every link.\nPin: the point given by Mangal, on the lake.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because this is a computer model of the whole cove by a large team, and it could not be confirmed that their own fieldwork supplied every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "small-phytoplankton",
+      "displayName": "Small phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest drifting algae, and the only food recorded for small zooplankton. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 35,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "medium-phytoplankton",
+      "displayName": "Medium phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Middle-sized drifting algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 21,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "large-phytoplankton",
+      "displayName": "Large phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The largest drifting algae, eaten only by fish in this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "algal-mats",
+      "displayName": "Algal mats & crusts",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae growing as mats and crusts on the bottom, eaten by 8 groups here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "underwater-plants",
+      "displayName": "Underwater plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Rooted plants that stay below the surface. Functional group pooling all of them, named submergent vascular plants in the source. Trophic level 1 by definition.",
+      "layout": {
+        "x": 65,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "shore-plants",
+      "displayName": "Emergent plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants rooted in shallow water with leaves in the air. Turtles and plant-eating visitors eat them. Functional group pooling all of them, named emergent vascular plants in the source. Trophic level 1 by definition.",
+      "layout": {
+        "x": 79,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "animal-carcasses",
+      "displayName": "Animal carcasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead animals in the cove. Only turtles are recorded eating them. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small lake zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest drifting animals. Functional group pooling all of them, as the source does. Eats: Small phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 36.9
+      }
+    },
+    {
+      "id": "medium-zooplankton",
+      "displayName": "Medium zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larger drifting animals that eat algae and small zooplankton. Functional group pooling all of them, as the source does. Eats: Medium phytoplankton, Small lake zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 51.3
+      }
+    },
+    {
+      "id": "suspension-feeders",
+      "displayName": "Suspension-feeding invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom animals that strain food from the water. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Small lake zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 51.3
+      }
+    },
+    {
+      "id": "invertebrate-hunters",
+      "displayName": "Hunting invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Water animals without backbones that eat zooplankton and fish larvae here. Functional group pooling all of them, named invertebrate predators in the source. Eats: Small lake zooplankton, Medium zooplankton, Fish larvae. Trophic level 3.29 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 74.1
+      }
+    },
+    {
+      "id": "fish-larvae",
+      "displayName": "Fish larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.36,
+      "functionalRole": "intermediate-consumer",
+      "description": "Newly hatched fish of all kinds. Functional group pooling the larvae of every fish in the cove, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Underwater plants, Small lake zooplankton, Medium zooplankton. Trophic level 2.36 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 47.2
+      }
+    },
+    {
+      "id": "fingerling-fish",
+      "displayName": "Fingerling fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Young fish about as long as a finger, with 10 kinds of food here. Functional group pooling the young of all kinds, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Underwater plants, Small lake zooplankton, Medium zooplankton, Suspension-feeding invertebrates, Hunting invertebrates, Fish larvae. Trophic level 2.76 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 58.8
+      }
+    },
+    {
+      "id": "minnow-like-fish",
+      "displayName": "Minnow-like fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.94,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish that eat algae, zooplankton and young fish. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Small lake zooplankton, Medium zooplankton, Suspension-feeding invertebrates, Hunting invertebrates, Fish larvae, Fingerling fish. Trophic level 2.94 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 64.0
+      }
+    },
+    {
+      "id": "filter-feeding-fish",
+      "displayName": "Filter-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.94,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that strain algae and tiny animals from the water. Young fish are also listed as their food here. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Small lake zooplankton, Medium zooplankton, Suspension-feeding invertebrates, Hunting invertebrates, Fish larvae, Fingerling fish. Trophic level 2.94 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 64.0
+      }
+    },
+    {
+      "id": "bottom-feeding-fish",
+      "displayName": "Bottom-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.86,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that feed along the bottom, with 11 kinds of food here. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Medium phytoplankton, Large phytoplankton, Algal mats & crusts, Underwater plants, Small lake zooplankton, Medium zooplankton, Suspension-feeding invertebrates, Hunting invertebrates, Fish larvae, Fingerling fish. Trophic level 2.86 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 61.7
+      }
+    },
+    {
+      "id": "turtles",
+      "displayName": "Turtles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Turtles that eat plants, algal mats and carcasses. Functional group pooling all of them, as the source does. Eats: Algal mats & crusts, Underwater plants, Emergent plants, Animal carcasses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 36.9
+      }
+    },
+    {
+      "id": "carnivorous-fish",
+      "displayName": "Carnivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "Hunting fish that take every other fish group and turtles. The source also lists plants and algal mats in their food. Functional group pooling all of them, as the source does. Eats: Algal mats & crusts, Underwater plants, Small lake zooplankton, Suspension-feeding invertebrates, Hunting invertebrates, Fish larvae, Fingerling fish, Minnow-like fish, Filter-feeding fish, Bottom-feeding fish, Turtles. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "plant-eating-visitors",
+      "displayName": "Plant-eating visitors",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Animals with backbones that come to the cove and eat its plants. The source calls them herbivorous vertebrate harvesters and names no species here. Functional group pooling all of them, as the source does. Eats: Algal mats & crusts, Underwater plants, Emergent plants. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 36.9
+      }
+    },
+    {
+      "id": "meat-eating-visitors",
+      "displayName": "Meat-eating visitors",
+      "kind": "functional-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Animals with backbones that come to the cove and take fish and larger invertebrates. The source calls them carnivorous vertebrate harvesters and names no species here, so it is not clear whether people are counted. Functional group pooling all of them, as the source does. Eats: Suspension-feeding invertebrates, Hunting invertebrates, Minnow-like fish, Filter-feeding fish, Bottom-feeding fish, Carnivorous fish. Trophic level 3.98 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "small-phytoplankton",
+      "predator": "small-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "medium-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "medium-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "invertebrate-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "invertebrate-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "invertebrate-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "fish-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "fingerling-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fingerling-fish",
+      "predator": "minnow-like-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fingerling-fish",
+      "predator": "filter-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-zooplankton",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fingerling-fish",
+      "predator": "bottom-feeding-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "turtles",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "turtles",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-plants",
+      "predator": "turtles",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-carcasses",
+      "predator": "turtles",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-larvae",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "fingerling-fish",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-like-fish",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "filter-feeding-fish",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "turtles",
+      "predator": "carnivorous-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mats",
+      "predator": "plant-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "underwater-plants",
+      "predator": "plant-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-plants",
+      "predator": "plant-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "invertebrate-hunters",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "minnow-like-fish",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "filter-feeding-fish",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    },
+    {
+      "prey": "carnivorous-fish",
+      "predator": "meat-eating-visitors",
+      "qualitative": true
+    }
+  ]
+}

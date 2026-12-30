@@ -1,0 +1,437 @@
+{
+  "meta": {
+    "id": "pacific-upwelling-plankton-web",
+    "name": "Pacific Upwelling Plankton",
+    "location": "Pacific Ocean upwelling zones (general web; stand-in pin off South America)",
+    "biome": "marine",
+    "lat": -5.0,
+    "lng": -85.0,
+    "provenance": "composite",
+    "tagline": "Where cold water wells up, tiny life feeds anchovies by many short and long paths",
+    "citations": [
+      "Vinogradov, M.E. & Shushkina, E.A. (1978). Some development patterns of plankton communities in the upwelling areas of the Pacific Ocean. Marine Biology 48(4): 357–366. https://doi.org/10.1007/BF00391640",
+      "GlobalWeb food web database, web 42 (upwelling areas, Pacific Ocean). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Mangal ecological interactions database, network 1284 (vinogradov_1978). https://mangal.io/api/v2/network/1284 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://github.com/globalbioticinteractions/globalwebdb",
+    "licenseNote": "Source & rights: Vinogradov & Shushkina (1978) is behind a paywall and was not read. The links come from web 42 of the open GlobalWeb database.\nHow far it was checked: a second open copy, network 1284 in the Mangal database (https://mangal.io/api/v2/network/1284), was compared. It splits the source’s joined boxes into single groups, which makes 21 nodes and 89 links. Put back into the 16 boxes, it gives the same links.\nReading direction in Mangal: here \"node_from\" is the food and \"node_to\" is the eater, the other way round from most of its networks. Bacteria eating detritus and anchovies eating plankton show this.\nNodes: the 16 boxes of the source, one to one. \"Large phytoplankton\" is spelled \"arge phytoplankton\" in both databases.\nLinks: 44 qualitative edges, none weighted.\nNot in this web: anything that eats anchovies, such as seabirds, sea lions, big fish or people.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: the open copies give no place, only \"upwelling areas, Pacific Ocean\". The pin is a stand-in off South America, not a study site.\nBadge: composite. The open copies do not say how each link was found, so it cannot be called measured on the spot.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "small-phytoplankton",
+      "displayName": "Small phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest drifting algae in this web. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "medium-phytoplankton",
+      "displayName": "Medium-sized phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, big enough for anchovies to eat straight from the water. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "large-phytoplankton",
+      "displayName": "Large phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The biggest drifting algae, eaten here only by young krill and anchovies. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead bits floating in the water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dissolved-organic-matter",
+      "displayName": "Dissolved organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Food dissolved in the seawater. Only bacteria and tiny flagellates can use it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The recyclers of the open water. Functional group pooling all of them, as the source does. Eats: Detritus, Dissolved organic matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 34.6
+      }
+    },
+    {
+      "id": "zooflagellates",
+      "displayName": "Zooflagellates",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-celled swimmers that eat bacteria. Functional group pooling all of them, as the source does. Eats: Dissolved organic matter, Bacteria. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 47.9
+      }
+    },
+    {
+      "id": "ciliates",
+      "displayName": "Ciliates",
+      "kind": "functional-group",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-celled hunters covered in tiny beating hairs. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Bacteria, Zooflagellates. Trophic level 2.83 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 56.7
+      }
+    },
+    {
+      "id": "drifting-larvae-filter-feeders",
+      "displayName": "Drifting larvae, appendicularians & doliolids",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small animals that strain food from the water. Functional group pooling three kinds in one source box: the young of seabed animals (meroplankton), appendicularians and doliolids. Eats: Small phytoplankton, Bacteria, Zooflagellates, Ciliates. Trophic level 3.08 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 63.4
+      }
+    },
+    {
+      "id": "small-calanoids",
+      "displayName": "Small calanoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny crustaceans that graze on small algae and hunt single-celled life. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Bacteria, Zooflagellates, Ciliates. Trophic level 3.08 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 63.4
+      }
+    },
+    {
+      "id": "medium-calanoids",
+      "displayName": "Medium-sized calanoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crustaceans that eat algae and ciliates. Functional group pooling all of them, as the source does. Eats: Small phytoplankton, Medium-sized phytoplankton, Ciliates. Trophic level 2.61 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 50.9
+      }
+    },
+    {
+      "id": "young-krill",
+      "displayName": "Young krill",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Life-stage group of the young of krill, pooled in one source box called juvenile euphausiids. Eats: Small phytoplankton, Medium-sized phytoplankton, Large phytoplankton, Ciliates. Trophic level 2.46 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 46.9
+      }
+    },
+    {
+      "id": "cyclopoids",
+      "displayName": "Cyclopoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunting crustaceans. Functional group pooling all of them, as the source does. Eats: Ciliates, Drifting larvae, appendicularians & doliolids, Small calanoid copepods. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 87.9
+      }
+    },
+    {
+      "id": "large-calanoids-small-jellies",
+      "displayName": "Hunting calanoids, small worms & small jellies",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small hunters of the plankton. Functional group pooling three kinds in one source box: calanoid copepods other than the small and medium ones, small swimming worms (tomopterids) and small coelenterates. Eats: Ciliates, Drifting larvae, appendicularians & doliolids, Small calanoid copepods, Medium-sized calanoid copepods, Cyclopoid copepods. Trophic level 4.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 91.1
+      }
+    },
+    {
+      "id": "arrow-worms-bristle-worms",
+      "displayName": "Arrow worms & bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 4.23,
+      "functionalRole": "top-consumer",
+      "description": "Hunters that eat 6 kinds of small animals here. Functional group pooling two kinds in one source box: chaetognaths and polychaetes. Eats: Drifting larvae, appendicularians & doliolids, Small calanoid copepods, Medium-sized calanoid copepods, Young krill, Cyclopoid copepods, Hunting calanoids, small worms & small jellies. Trophic level 4.23 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "anchovy",
+      "displayName": "Anchovies",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "top-consumer",
+      "description": "The top of this web, with the widest diet in it: 8 kinds of food, from algae to arrow worms. Functional group, because the source gives no species name. Eats: Medium-sized phytoplankton, Large phytoplankton, Drifting larvae, appendicularians & doliolids, Small calanoid copepods, Medium-sized calanoid copepods, Cyclopoid copepods, Hunting calanoids, small worms & small jellies, Arrow worms & bristle worms. Trophic level 3.89 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 84.9
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "dissolved-organic-matter",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "dissolved-organic-matter",
+      "predator": "zooflagellates",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "zooflagellates",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "zooflagellates",
+      "predator": "ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "drifting-larvae-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "drifting-larvae-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "zooflagellates",
+      "predator": "drifting-larvae-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "drifting-larvae-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "small-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "zooflagellates",
+      "predator": "small-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "small-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "medium-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "medium-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "medium-calanoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-phytoplankton",
+      "predator": "young-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "young-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "young-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "young-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "cyclopoids",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-larvae-filter-feeders",
+      "predator": "cyclopoids",
+      "qualitative": true
+    },
+    {
+      "prey": "small-calanoids",
+      "predator": "cyclopoids",
+      "qualitative": true
+    },
+    {
+      "prey": "ciliates",
+      "predator": "large-calanoids-small-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-larvae-filter-feeders",
+      "predator": "large-calanoids-small-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "small-calanoids",
+      "predator": "large-calanoids-small-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-calanoids",
+      "predator": "large-calanoids-small-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoids",
+      "predator": "large-calanoids-small-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-larvae-filter-feeders",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "small-calanoids",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-calanoids",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "young-krill",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoids",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "large-calanoids-small-jellies",
+      "predator": "arrow-worms-bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-phytoplankton",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-larvae-filter-feeders",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "small-calanoids",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "medium-calanoids",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "cyclopoids",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "large-calanoids-small-jellies",
+      "predator": "anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-worms-bristle-worms",
+      "predator": "anchovy",
+      "qualitative": true
+    }
+  ]
+}
