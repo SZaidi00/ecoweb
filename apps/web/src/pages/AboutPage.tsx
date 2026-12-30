@@ -696,6 +696,11 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Lake Malawi Rocky Shore',
+    href: 'https://doi.org/10.1111/j.1469-7998.1959.tb05521.x',
+    note: 'Fryer 1959, Proceedings of the Zoological Society of London 132(2):153–281 (paywalled; food web from the open Mangal network 1466, checked against web 38 of the open GlobalWeb database). 39 source nodes are grouped into 25 with 68 qualitative links. One link marked as uncertain is left out.',
+  },
+  {
     name: 'Oxshott Heath Pines',
     href: 'https://doi.org/10.2307/2256021',
     note: 'Richards 1926, Journal of Ecology 14(2):244–281 (paywalled; food web from the open Mangal network 1566, checked against web 151 of the open GlobalWeb database). All 23 source nodes are kept with 48 qualitative links.',

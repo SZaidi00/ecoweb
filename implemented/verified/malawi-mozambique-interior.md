@@ -1,6 +1,6 @@
 # Verification: Malawi & interior Mozambique (Stage 2)
 
-**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `verified/malawi-mozambique-interior-research.md` (originally `researched/malawi-mozambique-interior.md`)
+**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `implemented/researched/malawi-mozambique-interior-research.md` (originally `researched/malawi-mozambique-interior.md`)
 **Stance:** research treated as wrong until proven right. All three Mangal networks (1465, 1466, 1467), dataset 95, reference 94 and live Crossref / OpenAlex / Unpaywall / Semantic Scholar / Wiley / archive.org lookups were pulled independently in this session; raw files are in `/tmp/verify-mmi/` (session-local).
 
 ## Verdict table
