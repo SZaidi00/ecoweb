@@ -1,0 +1,665 @@
+{
+  "meta": {
+    "id": "lake-ontario-offshore-web",
+    "name": "Lake Ontario Offshore (2001–2005)",
+    "location": "Lake Ontario, Canada and USA",
+    "biome": "freshwater",
+    "lat": 43.7,
+    "lng": -77.0,
+    "provenance": "composite",
+    "tagline": "A Great Lake remade by newcomers: invading mussels filter the plankton while stocked salmon chase alewife",
+    "citations": [
+      "Stewart, T.J. & Sprules, W.G. (2011). Carbon-based balanced trophic structure and flows in the offshore Lake Ontario food web before (1987–1991) and after (2001–2005) invasion-induced ecosystem change. Ecological Modelling 222(3): 692–708. https://doi.org/10.1016/j.ecolmodel.2010.10.024",
+      "GlobalWeb food web database, web 279 (Lake Ontario, 2001–2005). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Mangal ecological interactions database, network 1595. https://mangal.io/api/v2/network/1595 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2010.10.024",
+    "licenseNote": "Source & rights: the paper is behind a paywall and was not read. The links come from web 279 of the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb).\nHow far it was checked: a second open copy, Mangal network 1595, was compared link by link. It gives the same links once its own splits are undone: it turns three combined groups of the source (nanoflagellates and ciliates; rotifers and veligers; other salmonines) into eight.\nWhich web: the offshore lake in 2001–2005, after the mussels and other invaders had arrived. The study also has a web for 1987–1991, which was not mixed in.\nNodes: the 22 source groups are kept one to one. None was merged or split. Three fishes appear twice, as young and older fish.\nLinks: 74 qualitative edges. 3 self-feeding links are left out by house convention: nanoflagellates and ciliates, copepods, and young smelt.\nWeights: the study measured how much carbon moves along each link, but the open copies keep only whether a link exists. No amounts are shown here.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally. This puts the mussels higher than their real, mostly algal diet would.\nPin: Mangal’s point in the middle of the lake.\nProvenance: composite. The source method is given as \"field and laboratory observation, literature\", and the links are the diets of a mass-balance model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae, the main living base of the open lake. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dissolved-organic-carbon",
+      "displayName": "Dissolved organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter dissolved in the water, used only by bacteria. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "particulate-organic-carbon",
+      "displayName": "Drifting organic particles",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Small dead particles sinking through the water. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "lake-bed-sediment",
+      "displayName": "Lake bed sediment",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Organic matter that has settled on the bottom. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Microbes living on dead organic matter in the water. Functional group pooling all heterotrophic bacteria, as the source does. Eats: Dissolved organic matter, Drifting organic particles. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 30.3
+      }
+    },
+    {
+      "id": "nanoflagellates-and-ciliates",
+      "displayName": "Nanoflagellates & ciliates",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Single-celled animals that eat bacteria and algae. Functional group pooling both, as the source does. Eats: Phytoplankton, Bacteria. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "rotifers-and-veligers",
+      "displayName": "Rotifers & mussel larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "The smallest animals of the plankton: rotifers, and the drifting larvae (veligers) of the invading mussels. Functional group pooling both, as the source does. Eats: Phytoplankton, Bacteria, Nanoflagellates & ciliates. Trophic level 2.83 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 48.9
+      }
+    },
+    {
+      "id": "small-cladocerans",
+      "displayName": "Small water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small cladocerans, one of the main foods of young fish. Functional group pooling the small species, as the source does. Eats: Phytoplankton, Bacteria, Nanoflagellates & ciliates, Rotifers & mussel larvae. Trophic level 3.08 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 66,
+        "y": 54.5
+      }
+    },
+    {
+      "id": "large-cladocerans",
+      "displayName": "Large water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Large cladocerans, including kinds that hunt other plankton. Functional group pooling the large species, as the source does. Eats: Phytoplankton, Bacteria, Nanoflagellates & ciliates, Rotifers & mussel larvae, Small water fleas, Copepods. Trophic level 3.45 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 62.7
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny swimming crustaceans of the open water. Functional group pooling all of them, as the source does. Eats: Phytoplankton, Bacteria, Nanoflagellates & ciliates, Rotifers & mussel larvae, Small water fleas. Trophic level 3.28 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 58.9
+      }
+    },
+    {
+      "id": "dreissenid-mussels",
+      "displayName": "Zebra & quagga mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.87,
+      "functionalRole": "top-consumer",
+      "description": "Invaders from eastern Europe that filter plankton out of the water. Nothing in this web is recorded eating the adults. Functional group pooling both species of the family Dreissenidae, as the source does. Eats: Phytoplankton, Drifting organic particles, Bacteria, Nanoflagellates & ciliates, Rotifers & mussel larvae. Trophic level 2.87 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Dreissenid mussels"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 49.8
+      }
+    },
+    {
+      "id": "diporeia",
+      "displayName": "Diporeia",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small amphipod of the deep lake bed, once a leading fish food in the Great Lakes. Functional group pooling the genus Diporeia, as the source does. Eats: Drifting organic particles, Lake bed sediment. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 30.3
+      }
+    },
+    {
+      "id": "other-benthos",
+      "displayName": "Other bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms, midge larvae and other small animals of the lake bed. Functional group pooling all bottom animals other than Diporeia and the mussels, as the source does. Eats: Drifting organic particles, Lake bed sediment. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 30.3
+      }
+    },
+    {
+      "id": "mysis",
+      "displayName": "Mysis",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "A shrimp-like animal that spends the day on the bottom and rises at night to feed. Functional group for the genus Mysis, as named in the source. Eats: Phytoplankton, Lake bed sediment, Small water fleas, Large water fleas, Copepods, Diporeia. Trophic level 3.30 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 77,
+        "y": 59.4
+      }
+    },
+    {
+      "id": "smelt-young",
+      "displayName": "Young rainbow smelt",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.02,
+      "functionalRole": "intermediate-consumer",
+      "description": "Smelt in their first year. The source also records them eating each other. Life-stage group of fish in their first year, kept apart from the other stage as in the source. Eats: Small water fleas, Large water fleas, Copepods, Diporeia, Other bottom animals, Mysis, Young sculpins, Newly hatched alewife. Trophic level 4.02 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 47,
+        "y": 75.5
+      }
+    },
+    {
+      "id": "smelt-older",
+      "displayName": "Older rainbow smelt",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "Smelt of one year and older, prey for all salmon and trout. The source copy prints the label as \"Smelt algae 1 and older\", a slip for age 1. Life-stage group of older fish, kept apart from the other stage as in the source. Eats: Small water fleas, Large water fleas, Copepods, Diporeia, Other bottom animals, Mysis. Trophic level 3.85 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 71.7
+      }
+    },
+    {
+      "id": "sculpin-young",
+      "displayName": "Young sculpins",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom fish in their first stage, feeding on bottom animals only. Life-stage group of juveniles, kept apart from the other stage as in the source. Eats: Diporeia, Other bottom animals. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 52.7
+      }
+    },
+    {
+      "id": "sculpin-adult",
+      "displayName": "Adult sculpins",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom fish of the deep lake, prey for trout and salmon other than Chinook. Life-stage group of adults, kept apart from the other stage as in the source. Eats: Large water fleas, Diporeia, Other bottom animals, Mysis. Trophic level 3.69 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 68.1
+      }
+    },
+    {
+      "id": "alewife-early-young",
+      "displayName": "Newly hatched alewife",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.07,
+      "functionalRole": "intermediate-consumer",
+      "description": "Alewife in their first weeks, feeding on the smallest plankton. Life-stage group of the early part of the first year, kept apart from the other stage as in the source. Eats: Rotifers & mussel larvae, Small water fleas, Copepods. Trophic level 4.07 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 76.6
+      }
+    },
+    {
+      "id": "alewife-older",
+      "displayName": "Older alewife",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "The shoaling fish that feeds the lake's salmon and trout. Life-stage group of fish from late in their first year onwards, kept apart from the other stage as in the source. Eats: Small water fleas, Large water fleas, Copepods, Diporeia, Other bottom animals, Mysis. Trophic level 3.85 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 57,
+        "y": 71.7
+      }
+    },
+    {
+      "id": "chinook-salmon",
+      "displayName": "Chinook salmon",
+      "kind": "species",
+      "trophicLevel": 4.85,
+      "functionalRole": "top-consumer",
+      "description": "A Pacific salmon stocked in the lake. It has the narrowest diet of the big fishes here: only alewife and smelt. Eats: Older rainbow smelt, Older alewife. Trophic level 4.85 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Oncorhynchus tshawytscha"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "other-salmonids",
+      "displayName": "Other salmon & trout",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Large hunters of open water and lake bed. Functional group pooling all salmon and trout except Chinook, as the source does; Mangal names them as coho salmon, rainbow trout, brown trout and lake trout. Eats: Diporeia, Other bottom animals, Mysis, Older rainbow smelt, Adult sculpins, Older alewife. Trophic level 4.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 77.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "dissolved-organic-carbon",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "particulate-organic-carbon",
+      "predator": "bacteria",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nanoflagellates-and-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "nanoflagellates-and-ciliates",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "rotifers-and-veligers",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "rotifers-and-veligers",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates-and-ciliates",
+      "predator": "rotifers-and-veligers",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "small-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates-and-ciliates",
+      "predator": "small-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "rotifers-and-veligers",
+      "predator": "small-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates-and-ciliates",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "rotifers-and-veligers",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "large-cladocerans",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates-and-ciliates",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "rotifers-and-veligers",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "dreissenid-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "particulate-organic-carbon",
+      "predator": "dreissenid-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "dreissenid-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "nanoflagellates-and-ciliates",
+      "predator": "dreissenid-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "rotifers-and-veligers",
+      "predator": "dreissenid-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "particulate-organic-carbon",
+      "predator": "diporeia",
+      "qualitative": true
+    },
+    {
+      "prey": "lake-bed-sediment",
+      "predator": "diporeia",
+      "qualitative": true
+    },
+    {
+      "prey": "particulate-organic-carbon",
+      "predator": "other-benthos",
+      "qualitative": true
+    },
+    {
+      "prey": "lake-bed-sediment",
+      "predator": "other-benthos",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "lake-bed-sediment",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "large-cladocerans",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "mysis",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "large-cladocerans",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "mysis",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "sculpin-young",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "alewife-early-young",
+      "predator": "smelt-young",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "large-cladocerans",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "mysis",
+      "predator": "smelt-older",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "sculpin-young",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "sculpin-young",
+      "qualitative": true
+    },
+    {
+      "prey": "large-cladocerans",
+      "predator": "sculpin-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "sculpin-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "sculpin-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "mysis",
+      "predator": "sculpin-adult",
+      "qualitative": true
+    },
+    {
+      "prey": "rotifers-and-veligers",
+      "predator": "alewife-early-young",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "alewife-early-young",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "alewife-early-young",
+      "qualitative": true
+    },
+    {
+      "prey": "small-cladocerans",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "large-cladocerans",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "mysis",
+      "predator": "alewife-older",
+      "qualitative": true
+    },
+    {
+      "prey": "smelt-older",
+      "predator": "chinook-salmon",
+      "qualitative": true
+    },
+    {
+      "prey": "alewife-older",
+      "predator": "chinook-salmon",
+      "qualitative": true
+    },
+    {
+      "prey": "diporeia",
+      "predator": "other-salmonids",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthos",
+      "predator": "other-salmonids",
+      "qualitative": true
+    },
+    {
+      "prey": "mysis",
+      "predator": "other-salmonids",
+      "qualitative": true
+    },
+    {
+      "prey": "smelt-older",
+      "predator": "other-salmonids",
+      "qualitative": true
+    },
+    {
+      "prey": "sculpin-adult",
+      "predator": "other-salmonids",
+      "qualitative": true
+    },
+    {
+      "prey": "alewife-older",
+      "predator": "other-salmonids",
+      "qualitative": true
+    }
+  ]
+}
