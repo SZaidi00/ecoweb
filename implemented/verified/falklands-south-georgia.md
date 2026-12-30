@@ -1,6 +1,6 @@
 # Falklands / Malvinas & South Georgia — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/falklands-south-georgia.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `verified/falklands-south-georgia-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/falklands-south-georgia.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `implemented/researched/falklands-south-georgia-research.md`)
 **Ledger cross-check:** all **5** claimed rows exist in `ECOSYSTEMS.md` §11 (lines 976–980) and match the research file (`south-georgia-krill-foodweb` Tier 1; `falkland-shelf-squid-ewe`, `southern-scotia-sea-web` Tier 2; `falkland-1990-ewe`, `south-georgia-orkneys-ewe` appendix). Part D row `falklands-south-georgia` in `REGION-CANDIDATES.md:452` confirmed. Duplicate check clean: no South Georgia shelf, Falkland shelf, or Scotia Sea pelagic web exists in `data/webs/` (only the unrelated East Scotia Ridge vent web).
 **Stance:** research treated as wrong until proven right. Tier 1 diet matrix re-parsed from exact PDF word bounding boxes (`pdftotext -bbox-layout`), not trusted from Stage 1's text skim. EcoBase matrices cross-checked against cached official web-service JSON (live EcoBase XML hosts timed out here).
 
