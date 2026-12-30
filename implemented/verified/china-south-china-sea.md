@@ -7,7 +7,7 @@
 ## Access environment notes (for Stage 3)
 
 - **Live EcoBase down (same outage as 2026-12-23):** `https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=410` and `.../soap-client.php?no_model=408` timed out (HTTP 000, 20 s connect timeout). Official endpoints to retry at build time: `soap-client.php?no_model=410` (input groups + diets) and `soap-client_output.php?no_model=410` (balanced `tl` etc.).
-- **Verified open mirror used for EcoBase (identical provenance to `verified/england-wales.md` and `verified/falklands-south-georgia.md`):** GitHub repo `idocarmel1/GlobalPPREstimation` @ commit **`da23a5c29a954cef03003c54f5a140f1ad485950`** (branch `main`, commit date 2026-12-03), paths under `common_reference_data/ecobase/`:
+- **Verified open mirror used for EcoBase (identical provenance to `implemented/verified/england-wales.md` and `verified/falklands-south-georgia.md`):** GitHub repo `idocarmel1/GlobalPPREstimation` @ commit **`da23a5c29a954cef03003c54f5a140f1ad485950`** (branch `main`, commit date 2026-12-03), paths under `common_reference_data/ecobase/`:
   - `models/410_410_North_South_of_China_Sea_(1970).json` — verbatim `xmltodict` parse of `soap-client.php` `group_descr` (top-level `{"group": [...]}`; sha256 `40f04add766be9f2462e2d7c7ad8840e4a89a7855e3da102b66fd3ec6414718b`).
   - `source_data/model_metadatas.json` — index `d["410"]["model"]` (also keys `"408"`, `"409"` for appendix check).
   - `source_data/model_datas.json` — balanced outputs; index `d["410"]["group"]` (sha256 `4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d`). **List order is alphabetical by `group_name`, NOT `group_seq` order — always map by `group_seq` / `prey_seq`.**
