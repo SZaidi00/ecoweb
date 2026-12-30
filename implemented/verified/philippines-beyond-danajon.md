@@ -1,6 +1,6 @@
 # Verification — Philippines beyond Danajon (Stage 2)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/philippines-beyond-danajon-research.md` (moved from `researched/philippines-beyond-danajon.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/philippines-beyond-danajon-research.md` (moved from `researched/philippines-beyond-danajon.md`)
 **Outcome:** all 4 Tier 2 candidates survive as actionable `verified` rows (`laguna-de-bay-fishpen-ecopath`, `bolinao-reef-flat-ecopath`, `leyte-gulf-reef-ecopath`, `visayan-sea-ewe`); matrices **fully obtained and verified** for all four. Two appendix rows (`maqueda-seagrass-ecopath`, `san-miguel-bay-ecopath`) turned out to have **open, complete diet matrices** and are ledgered `verified (record only; corrected)` with their appendix tier labels left for Stage 1/human re-scoring. One appendix row (`lingayen-gulf-ecopath`) is `rejected` on matrix access (companion `blocked` revisit row added).
 
 ## Access notes for this session (2026-12-24)

@@ -695,6 +695,26 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Leyte Gulf Reefs',
+    href: 'https://doi.org/10.18783/cddj.v003.i01.a01',
+    note: 'Tan, Anticamara & Villanueva 2018, Climate, Disaster and Development Journal 3(1):1–12 (open). Diets from Table 2, Model 1. All 18 model groups are kept with 96 weighted links. Composite badge, because the diets come from FishBase and from models of similar reefs.',
+  },
+  {
+    name: 'Laguna de Bay in the Fish Pen Years, 1980',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Delos Reyes 1993, in Trophic Models of Aquatic Ecosystems, ICLARM Conference Proceedings 26:74–84. 16 nodes and 52 weighted links. The printed diet table has slipped columns, which were put back with the help of the paper’s own flow diagram. Composite badge, because the model’s data come from literature.',
+  },
+  {
+    name: 'Visayan Sea',
+    href: 'https://doi.org/10.3389/fmars.2023.1099400',
+    note: 'Bacalso, Romagnoni & Wolff 2023, Frontiers in Marine Science 10:1099400 (CC BY 4.0). 33 groups are pooled into 25 nodes with 190 weighted links. Composite badge, because the model’s diets come from several studies.',
+  },
+  {
+    name: 'Bolinao Reef Flat',
+    href: 'https://hdl.handle.net/20.500.12348/2905',
+    note: 'Aliño et al. 1993, ICLARM Conference Proceedings 26:252–258. The source has no diet table, so the links were traced from its flow drawing (Fig. 2). One line was moved, because Table 2 of the same paper contradicts it. 26 groups are pooled into 25 nodes with 98 weighted links. Composite badge, because most diets come from reefs elsewhere.',
+  },
 ]
 
 function ArrowUpRightIcon() {
