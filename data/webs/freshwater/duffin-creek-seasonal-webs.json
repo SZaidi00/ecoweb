@@ -1,0 +1,825 @@
+{
+  "meta": {
+    "id": "duffin-creek-seasonal-webs",
+    "name": "Duffin Creek Riffle",
+    "location": "Duffin Creek, Ontario, Canada",
+    "biome": "freshwater",
+    "lat": 43.963,
+    "lng": -79.0823,
+    "provenance": "empirical",
+    "tagline": "One patch of fast water, seven visits: insects living on dead leaves, algae and silt, with two stoneflies on top",
+    "citations": [
+      "Tavares-Cromar, A.F. & Williams, D.D. (1996). The Importance of Temporal Resolution in Food Web Analysis: Evidence from a Detritus-Based Stream. Ecological Monographs 66(1): 91–113. https://doi.org/10.2307/2963482",
+      "GlobalWeb food web database, web 280 (Duffin Creek, Ontario). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Mangal ecological interactions database, network 1581. https://mangal.io/api/v2/network/1581 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/2963482",
+    "licenseNote": "Source & rights: the paper’s scan is open at the University of Toronto repository. The links come from web 280 of the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb).\nHow far it was checked: a second open copy, Mangal network 1581, was compared link by link and gives the same 192 links.\nWhich web: the general web, which adds up all seven sampling visits. The authors made it to show that such a summary overstates how much is linked at any one time; their webs for single visits hold fewer animals and fewer links. Those were not mixed in here.\nMethod: invertebrates from one riffle were opened and their gut contents identified. No fish were sampled.\nNodes: 45 source nodes become 25, to fit the page limit. Size classes of the same species are merged, as are four net-spinning caddisfly nodes, nine midge nodes, two Glossosoma nodes and three kinds of animal fragment. Where merged members differ, the node says so or shows all of their foods.\nLinks: 100 qualitative edges. The other 92 are repeats created by those merges. None is weighted, and there is no self-feeding.\nWeights: the paper scored how important each food was, but the open copies keep only whether a link exists.\nGut contents that are not living prey: mineral particles and animal fragments are kept at trophic level 1, as the source treats them. The source label \"chironomids\" means hard parts of midges, not whole larvae, so it is counted there. Hunting is therefore understated.\nFungal threads: the source records no food for them, so they are placed at trophic level 2, as living consumers of dead matter.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nProvenance: empirical, because the links come from gut contents in one field study.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Single-celled algae growing on the stones, eaten by every animal in this web. Functional group pooling all diatoms, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 59,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "other-algae",
+      "displayName": "Other algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae other than diatoms, eaten by 5 of the 18 animal groups. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-material",
+      "displayName": "Plant fragments",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Pieces of leaves and other larger plants. Functional group pooling all vascular plant material, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fungal-threads",
+      "displayName": "Fungal threads",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Thin fungal hyphae that grow on dead leaves, one of the most common foods here. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 36,
+        "y": 65.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter, eaten by every animal in this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "mineral-particles",
+      "displayName": "Mineral particles",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Tiny grains of silt and sand swallowed with food. They are not food in themselves, but the source counts them as gut contents, so they are kept. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "animal-fragments",
+      "displayName": "Animal fragments",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Bits of animals that could not be traced to a species. Functional group pooling three source categories: chitin fragments, soft body parts, and hard parts of midges. The source counts them as gut contents, not as living animals. Trophic level 1 by definition.",
+      "layout": {
+        "x": 41,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "agnetina-capitata",
+      "displayName": "Agnetina capitata",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.51,
+      "functionalRole": "top-consumer",
+      "description": "A large stonefly that hunts mayfly and caddisfly larvae. Life-stage group of two head-width size classes of one species, pooled here although the source keeps them apart; their recorded foods differ a little, and the page shows all of them. Eats: Diatoms, Detritus, Mineral particles, Animal fragments, Ephemerella subvaria, Baetis tricaudatus, Net-spinning caddisflies. Trophic level 2.51 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "paragnetina-media",
+      "displayName": "Paragnetina media",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.45,
+      "functionalRole": "top-consumer",
+      "description": "A large stonefly that hunts mayfly and caddisfly larvae. Life-stage group of three head-width size classes of one species, pooled here although the source keeps them apart; their recorded foods differ a little, and the page shows all of them. The smallest class ate no animals. Eats: Diatoms, Other algae, Plant fragments, Fungal threads, Detritus, Mineral particles, Animal fragments, Ephemerella subvaria, Baetis tricaudatus, Net-spinning caddisflies. Trophic level 2.45 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 90.6
+      }
+    },
+    {
+      "id": "rhyacophila-fuscula",
+      "displayName": "Rhyacophila fuscula",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A free-living caddisfly. It is usually a hunter, but no whole prey was found in these guts, only animal fragments. Life-stage group of two head-width size classes of one species, pooled here although the source keeps them apart; their recorded foods differ a little, and the page shows all of them. Eats: Diatoms, Other algae, Detritus, Mineral particles, Animal fragments. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 65.0
+      }
+    },
+    {
+      "id": "optioservus-fastiditus",
+      "displayName": "Optioservus fastiditus",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A small riffle beetle that scrapes films off stones. The source records nothing eating it here. Eats: Diatoms, Plant fragments, Fungal threads, Detritus, Mineral particles. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 71.3
+      }
+    },
+    {
+      "id": "stenelmis-bicarinata",
+      "displayName": "Stenelmis near bicarinata",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "A riffle beetle. Functional group for a beetle close to Stenelmis bicarinata, which the source could not name for certain. The source records nothing eating it here. Eats: Diatoms, Fungal threads, Detritus, Mineral particles. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 20,
+        "y": 79.2
+      }
+    },
+    {
+      "id": "promoresia-elegans",
+      "displayName": "Promoresia elegans",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "A small riffle beetle that scrapes films off stones. The source records nothing eating it here. Eats: Diatoms, Fungal threads, Detritus, Mineral particles. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 79.2
+      }
+    },
+    {
+      "id": "ephemerella-subvaria",
+      "displayName": "Ephemerella subvaria",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A mayfly whose larvae are food for both large stoneflies. Eats: Diatoms, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 71.3
+      }
+    },
+    {
+      "id": "paraleptophlebia-adoptiva",
+      "displayName": "Paraleptophlebia adoptiva",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A mayfly whose larvae live among dead leaves. The source records nothing eating it here. Eats: Diatoms, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 83,
+        "y": 81.3
+      }
+    },
+    {
+      "id": "baetis-tricaudatus",
+      "displayName": "Baetis tricaudatus",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A fast-swimming mayfly larva, food for both large stoneflies. Eats: Diatoms, Plant fragments, Fungal threads, Detritus, Mineral particles. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 52,
+        "y": 81.3
+      }
+    },
+    {
+      "id": "brachyptera-fasciata",
+      "displayName": "Brachyptera fasciata",
+      "kind": "species",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "A small stonefly that is active in winter. The source records nothing eating it here. Eats: Diatoms, Plant fragments, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 30,
+        "y": 79.6
+      }
+    },
+    {
+      "id": "paracapnia-angulata",
+      "displayName": "Paracapnia angulata",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A small stonefly that is active in winter. The source records nothing eating it here. Eats: Diatoms, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 71.3
+      }
+    },
+    {
+      "id": "net-spinning-caddisflies",
+      "displayName": "Net-spinning caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.14,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae that spin nets to strain food from the current. Functional group pooling four source nodes, to fit the page limit: Hydropsyche sparna, Hydropsyche morosa and two size classes of Cheumatopsyche. Only the two Hydropsyche are recorded as prey. Eats: Diatoms, Other algae, Plant fragments, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.14 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 10,
+        "y": 77.9
+      }
+    },
+    {
+      "id": "dolophilodes-distinctus",
+      "displayName": "Dolophilodes distinctus",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "A caddisfly whose larvae spin fine silk nets. Life-stage group of three head-width size classes of one species, pooled here although the source keeps them apart; their recorded foods differ a little, and the page shows all of them. Eats: Diatoms, Fungal threads, Detritus, Mineral particles. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 62,
+        "y": 79.2
+      }
+    },
+    {
+      "id": "micrasema",
+      "displayName": "Micrasema caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny caddisflies in slender cases. Functional group for the genus Micrasema, because the source gives no species name. The source records nothing eating it here. Eats: Diatoms, Plant fragments, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 46,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "glossosoma",
+      "displayName": "Glossosoma caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisflies that carry turtle-shaped stone cases. Functional group pooling two source nodes of one genus (Glossosoma nigrior and an unnamed kind), which have the same recorded foods. The source records nothing eating it here. Eats: Diatoms, Fungal threads, Detritus, Mineral particles. Trophic level 2.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 95,
+        "y": 79.2
+      }
+    },
+    {
+      "id": "nais-simplex",
+      "displayName": "Nais simplex",
+      "kind": "species",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny freshwater worm. The source records nothing eating it here. Eats: Diatoms, Plant fragments, Fungal threads, Detritus, Mineral particles. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 73,
+        "y": 81.3
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.14,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges, the most varied family in this riffle. Functional group pooling nine source nodes, to fit the page limit. The source records nothing eating it here. Hard parts of midges found in guts are counted under animal fragments. Eats: Diatoms, Other algae, Plant fragments, Fungal threads, Detritus, Mineral particles, Animal fragments. Trophic level 2.14 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 67.9
+      }
+    },
+    {
+      "id": "antocha",
+      "displayName": "Antocha crane flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Crane fly larvae that live in silk tubes on stones. Functional group for the genus Antocha, because the source gives no species name. The source records nothing eating it here. Eats: Diatoms, Other algae, Plant fragments, Fungal threads, Detritus, Mineral particles. Trophic level 2.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 69.6
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "diatoms",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "ephemerella-subvaria",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-tricaudatus",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "agnetina-capitata",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "ephemerella-subvaria",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-tricaudatus",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "paragnetina-media",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "rhyacophila-fuscula",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "rhyacophila-fuscula",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "rhyacophila-fuscula",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "rhyacophila-fuscula",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "rhyacophila-fuscula",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "optioservus-fastiditus",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "optioservus-fastiditus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "optioservus-fastiditus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "optioservus-fastiditus",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "optioservus-fastiditus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "stenelmis-bicarinata",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "stenelmis-bicarinata",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "stenelmis-bicarinata",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "stenelmis-bicarinata",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "promoresia-elegans",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "promoresia-elegans",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "promoresia-elegans",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "promoresia-elegans",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "ephemerella-subvaria",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "ephemerella-subvaria",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "ephemerella-subvaria",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "ephemerella-subvaria",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "ephemerella-subvaria",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "paraleptophlebia-adoptiva",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "paraleptophlebia-adoptiva",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "paraleptophlebia-adoptiva",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "paraleptophlebia-adoptiva",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "paraleptophlebia-adoptiva",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "baetis-tricaudatus",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "baetis-tricaudatus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "baetis-tricaudatus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "baetis-tricaudatus",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "baetis-tricaudatus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "brachyptera-fasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "paracapnia-angulata",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "paracapnia-angulata",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "paracapnia-angulata",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "paracapnia-angulata",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "paracapnia-angulata",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "dolophilodes-distinctus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "dolophilodes-distinctus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "dolophilodes-distinctus",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "dolophilodes-distinctus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "micrasema",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "nais-simplex",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "nais-simplex",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "nais-simplex",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nais-simplex",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "nais-simplex",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "animal-fragments",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "antocha",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "antocha",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-material",
+      "predator": "antocha",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-threads",
+      "predator": "antocha",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "antocha",
+      "qualitative": true
+    },
+    {
+      "prey": "mineral-particles",
+      "predator": "antocha",
+      "qualitative": true
+    }
+  ]
+}

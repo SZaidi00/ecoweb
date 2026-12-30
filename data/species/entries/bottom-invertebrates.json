@@ -2,9 +2,18 @@
   "slug": "bottom-invertebrates",
   "name": "Bottom invertebrates",
   "kind": "functional-group",
-  "description": "Small animals of the lake bed, eaten by 15 other nodes here. Functional group pooling all of them, as the source does. Biomass metric: 4.2372 t/km\u00b2 (Table 1 of the source). Diet by weight, from Table A4 of the source: Detritus 68.5%, Phytoplankton 30%, Zooplankton 1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 2.03 is the value given in the source.",
-  "sourceWeb": "lake-trichonis-ecopath",
+  "description": "Shellfish, worms, crabs and other animals of the seabed. Functional group pooling all of them, called heterotrophic benthos in the source. Biomass metric: 13.4 t/km\u00b2 (Table 1 of the source). Diet by weight, from Table 4 of the source: Seabed plants & algae 37%, Detritus 25%, Phytoplankton 20%, Zooplankton 5%. The table also gives 13% of feeding within the group itself, which is not drawn. Trophic level 2.21 is calculated from this diet.",
+  "sourceWeb": "ne-venezuela-shelf-ecopath",
   "occurrences": [
+    {
+      "web": "crystal-river-power-plant-web",
+      "webName": "Crystal River Bay",
+      "biome": "estuary",
+      "node": "bottom-invertebrates",
+      "displayName": "Bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0
+    },
     {
       "web": "lake-trichonis-ecopath",
       "webName": "Lake Trichonis",
@@ -13,6 +22,15 @@
       "displayName": "Bottom invertebrates",
       "kind": "functional-group",
       "trophicLevel": 2.03
+    },
+    {
+      "web": "ne-venezuela-shelf-ecopath",
+      "webName": "Northeastern Venezuela Shelf",
+      "biome": "marine",
+      "node": "bottom-animals",
+      "displayName": "Bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.21
     }
   ]
 }
