@@ -1,0 +1,1270 @@
+{
+  "meta": {
+    "id": "portuguese-continental-shelf",
+    "name": "Portuguese Continental Shelf",
+    "location": "Atlantic shelf of mainland Portugal",
+    "biome": "marine",
+    "lat": 39.3,
+    "lng": -9.6,
+    "provenance": "composite",
+    "tagline": "Sardines feed dolphins, hake, whales and seabirds along the coast of Portugal",
+    "citations": [
+      "Veiga-Malta, T., Szalaj, D., Angélico, M.M. et al. (2019). First representation of the trophic structure and functioning of the Portuguese continental shelf ecosystem: insights into the role of sardine. Marine Ecology Progress Series 617–618: 323–340. https://doi.org/10.3354/meps12724"
+    ],
+    "sourceUrl": "https://doi.org/10.3354/meps12724",
+    "licenseNote": "Source & rights: Veiga-Malta and others (2019), Marine Ecology Progress Series, © Inter-Research. The paper and its supplement are free to read on the publisher’s site.\nDiets: Table S2 of the supplement. Biomass and food intake: Table 2 of the paper. Trophic levels: Table 3. Group members: Table 1.\nNodes: 33 source groups become 25. Joined, because they eat similar food: the three dolphins with the harbour porpoise, squids with octopus and cuttlefish, the two horse mackerels, the two mackerels, the two groups of fish-eating bottom fish, and detritus with discards.\nLinks: 175 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne). The biomass of the harbour porpoise is printed as 0.00, so it was counted as 0.004.\nLeft out: feeding within a node, in 9 nodes (up to 6.618%, for anglerfish, conger, sea bass & John Dory); food from outside the area (import), for 4 nodes (up to 50%, for bonito, bullet tuna & bluefin tuna). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.50–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table match the printed ones, which have one decimal (largest gap 0.048).\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes 2006–2009.\nPin: a point on the shelf, chosen by the curator. The model covers the coast from 36.5° to 42° N, down to 200 m depth.\nBadge: composite. Most diets come from stomach studies in the same waters, but they are other studies, and some come from elsewhere and were adapted.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae that feed the zooplankton. Functional group pooling all of them, as the source does. Biomass metric: 18.72 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 18.72
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus & fishing discards",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling two source groups, dead matter and the fish that boats throw back. Biomass metric: 46.23 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 46.23
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "meso-microzooplankton",
+      "displayName": "Micro- & mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals up to 3 mm long, called meso- and microzooplankton in the source. They are 83.3% of what sardines eat. Functional group pooling all of them, as the source does. Biomass metric: 25.29 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Phytoplankton 95%, Detritus & fishing discards 5%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 25.29
+      },
+      "layout": {
+        "x": 68,
+        "y": 32.5
+      }
+    },
+    {
+      "id": "suprabenthic-invertebrates",
+      "displayName": "Krill, mysids & amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans that live just above the sea floor, called suprabenthic invertebrates in the source. Functional group pooling all of them, as the source does. Biomass metric: 3.6 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Detritus & fishing discards 68%, Micro- & mesozooplankton 20%, Phytoplankton 8%, Large zooplankton 4%. Trophic level 2.30 comes from the source.",
+      "metrics": {
+        "biomass": 3.6
+      },
+      "layout": {
+        "x": 63,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "macrozoobenthos",
+      "displayName": "Worms, sea stars, bivalves & other bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling all larger animals of the sea floor except shrimps and one crab, called macrozoobenthos in the source. Biomass metric: 14.54 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Detritus & fishing discards 72.8%, Large zooplankton 9.1%, Phytoplankton 7.9%, Krill, mysids & amphipods 4.4%, Micro- & mesozooplankton 2.1%, Shrimps 1.7%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 2.30 comes from the source.",
+      "metrics": {
+        "biomass": 14.54
+      },
+      "layout": {
+        "x": 37,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "macrozooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting animals longer than 3 mm, called macrozooplankton in the source. 16 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 5.25 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Micro- & mesozooplankton 70%, Phytoplankton 30%. Trophic level 2.70 comes from the source.",
+      "metrics": {
+        "biomass": 5.25
+      },
+      "layout": {
+        "x": 54,
+        "y": 49.7
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "10 groups here eat them. Functional group pooling all of them, as the source does. Biomass metric: 3.62 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Detritus & fishing discards 42.5%, Worms, sea stars, bivalves & other bottom animals 28%, Krill, mysids & amphipods 12%, Micro- & mesozooplankton 9%, Large zooplankton 5%, Phytoplankton 3%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 2.70 comes from the source.",
+      "metrics": {
+        "biomass": 3.62
+      },
+      "layout": {
+        "x": 28,
+        "y": 49.7
+      }
+    },
+    {
+      "id": "sardine",
+      "displayName": "European sardine (Sardina pilchardus)",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "The key small fish of this coast. 12 groups eat it, more than any other fish here. It lives on small zooplankton and phytoplankton. Biomass metric: 14.76 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Micro- & mesozooplankton 83.3%, Phytoplankton 16.7%. Trophic level 2.80 comes from the source.",
+      "metrics": {
+        "biomass": 14.76
+      },
+      "layout": {
+        "x": 80,
+        "y": 52.1
+      }
+    },
+    {
+      "id": "anchovy",
+      "displayName": "European anchovy (Engraulis encrasicolus)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small schooling fish that eats zooplankton. Biomass metric: 0.31 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Micro- & mesozooplankton 97%, Large zooplankton 2.1%, Krill, mysids & amphipods 0.7%, Phytoplankton 0.2%. Trophic level 3.00 comes from the source.",
+      "metrics": {
+        "biomass": 0.31
+      },
+      "layout": {
+        "x": 32,
+        "y": 57.0
+      }
+    },
+    {
+      "id": "henslows-crab",
+      "displayName": "Henslow’s swimming crab (Polybius henslowii)",
+      "kind": "species",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "A crab that swims in huge swarms and ends up in the nets of sardine boats. Biomass metric: 0.53 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Worms, sea stars, bivalves & other bottom animals 41%, Large zooplankton 25.5%, Micro- & mesozooplankton 16.3%, Detritus & fishing discards 9.4%, Squids, octopus & cuttlefish 3%, Krill, mysids & amphipods 1%. The table also gives 3.8% of feeding within the group itself, which is not drawn. Trophic level 3.30 comes from the source.",
+      "metrics": {
+        "biomass": 0.53
+      },
+      "layout": {
+        "x": 6,
+        "y": 64.4
+      }
+    },
+    {
+      "id": "chub-mackerels",
+      "displayName": "Atlantic & chub mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish of open water. Functional group pooling 2 source groups: chub mackerel and mackerel. Diets and trophic levels are averaged by how much each eats. Biomass metric: 7.03 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Micro- & mesozooplankton 45.29%, Large zooplankton 31.27%, Krill, mysids & amphipods 10.12%, Squids, octopus & cuttlefish 4.733%, European sardine (Sardina pilchardus) 3%, Pouting, blue whiting, snipefish & boarfish 2.535%, Worms, sea stars, bivalves & other bottom animals 1.866%, Gurnards, red mullets & gobies 0.9332%, Phytoplankton 0.1866%, European anchovy (Engraulis encrasicolus) 0.06681%. Trophic level 3.39 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 7.03
+      },
+      "layout": {
+        "x": 76,
+        "y": 66.6
+      }
+    },
+    {
+      "id": "horse-mackerels",
+      "displayName": "Horse mackerel & blue jack mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish of the middle water. Functional group pooling 2 source groups: horse mackerel and blue jack mackerel. Diets and trophic levels are averaged by how much each eats. Biomass metric: 3.62 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Krill, mysids & amphipods 41.52%, Large zooplankton 35.51%, Worms, sea stars, bivalves & other bottom animals 10%, Micro- & mesozooplankton 9.369%, European sardine (Sardina pilchardus) 2.794%, Squids, octopus & cuttlefish 0.6032%, Gurnards, red mullets & gobies 0.2065%. Trophic level 3.46 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 3.62
+      },
+      "layout": {
+        "x": 94,
+        "y": 68.3
+      }
+    },
+    {
+      "id": "bogue",
+      "displayName": "Bogue (Boops boops)",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small seabream-like fish that eats drifting and bottom animals. Biomass metric: 0.79 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Shrimps 40%, Large zooplankton 25%, Krill, mysids & amphipods 15%, Worms, sea stars, bivalves & other bottom animals 15%, Micro- & mesozooplankton 5%. Trophic level 3.50 comes from the source.",
+      "metrics": {
+        "biomass": 0.79
+      },
+      "layout": {
+        "x": 22,
+        "y": 69.3
+      }
+    },
+    {
+      "id": "bottom-invertebrate-eaters",
+      "displayName": "Gurnards, red mullets & gobies",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom fish that eat mostly invertebrates, called demersal invertivorous fish in the source. Functional group pooling all of them, as the source does. Biomass metric: 5.77 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Worms, sea stars, bivalves & other bottom animals 36.8%, Krill, mysids & amphipods 19.7%, Large zooplankton 17.4%, Shrimps 11.5%, Micro- & mesozooplankton 9.4%, Detritus & fishing discards 1.5%, Henslow’s swimming crab (Polybius henslowii) 1.5%, Phytoplankton 1%, Squids, octopus & cuttlefish 0.2%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.40 comes from the source.",
+      "metrics": {
+        "biomass": 5.77
+      },
+      "layout": {
+        "x": 43,
+        "y": 66.8
+      }
+    },
+    {
+      "id": "midwater-invertebrate-eaters",
+      "displayName": "Pouting, blue whiting, snipefish & boarfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish above the sea floor that eat mostly invertebrates, called benthopelagic invertivorous fish in the source. 9 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 6.62 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Krill, mysids & amphipods 37%, Large zooplankton 26.5%, Micro- & mesozooplankton 16.1%, Shrimps 7.9%, Worms, sea stars, bivalves & other bottom animals 6.9%, Gurnards, red mullets & gobies 2.9%, European sardine (Sardina pilchardus) 1.4%, Squids, octopus & cuttlefish 0.2%, Henslow’s swimming crab (Polybius henslowii) 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.40 comes from the source.",
+      "metrics": {
+        "biomass": 6.62
+      },
+      "layout": {
+        "x": 59,
+        "y": 66.8
+      }
+    },
+    {
+      "id": "sparids",
+      "displayName": "Seabreams",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "More than half are axillary seabream (Pagellus acarne). Called sparids in the source. Functional group pooling all of them, as the source does. Biomass metric: 0.6 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Worms, sea stars, bivalves & other bottom animals 58.8%, Large zooplankton 15.2%, Squids, octopus & cuttlefish 7.3%, Krill, mysids & amphipods 6.2%, Gurnards, red mullets & gobies 5%, Soles, turbot, megrims & other flatfish 3.3%, Shrimps 2.2%, Micro- & mesozooplankton 2%. Trophic level 3.60 comes from the source.",
+      "metrics": {
+        "biomass": 0.6
+      },
+      "layout": {
+        "x": 32,
+        "y": 71.7
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Soles, turbot, megrims & other flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that lie on the sea floor and eat worms, shrimps and small fish. Functional group pooling all of them, as the source does. Biomass metric: 0.91 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Worms, sea stars, bivalves & other bottom animals 36.6%, Gurnards, red mullets & gobies 21.5%, Shrimps 13.9%, Squids, octopus & cuttlefish 12.3%, Krill, mysids & amphipods 6.3%, Large zooplankton 5%, Pouting, blue whiting, snipefish & boarfish 2.1%, European sardine (Sardina pilchardus) 0.9%, Henslow’s swimming crab (Polybius henslowii) 0.3%, European hake (Merluccius merluccius) 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.90 comes from the source.",
+      "metrics": {
+        "biomass": 0.91
+      },
+      "layout": {
+        "x": 41,
+        "y": 79.1
+      }
+    },
+    {
+      "id": "squids-octopus",
+      "displayName": "Squids, octopus & cuttlefish",
+      "kind": "functional-group",
+      "trophicLevel": 4.15,
+      "functionalRole": "top-consumer",
+      "description": "Hunters of fish and shrimps. Functional group pooling 2 source groups: squids and benthic cephalopods. Diets and trophic levels are averaged by how much each eats. Biomass metric: 2.11 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: European sardine (Sardina pilchardus) 26.79%, Gurnards, red mullets & gobies 16.34%, Atlantic & chub mackerel 12.35%, Pouting, blue whiting, snipefish & boarfish 10.01%, Large zooplankton 7.344%, Bogue (Boops boops) 5.199%, Krill, mysids & amphipods 4.978%, Worms, sea stars, bivalves & other bottom animals 4.473%, Soles, turbot, megrims & other flatfish 3.297%, Shrimps 2.397%, Henslow’s swimming crab (Polybius henslowii) 0.8412%, Seabreams 0.7466%, European anchovy (Engraulis encrasicolus) 0.5068%, European hake (Merluccius merluccius) 0.5068%. The table also gives 4.216% of feeding within the group itself, which is not drawn. Trophic level 4.15 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 2.11
+      },
+      "layout": {
+        "x": 24,
+        "y": 85.2
+      }
+    },
+    {
+      "id": "tunas",
+      "displayName": "Bonito, bullet tuna & bluefin tuna",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters that spend much of the year elsewhere: half of their food comes from outside the shelf. Functional group pooling all of them, as the source does. Biomass metric: 0.2 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: European sardine (Sardina pilchardus) 37%, Atlantic & chub mackerel 9%, Horse mackerel & blue jack mackerel 2%, European anchovy (Engraulis encrasicolus) 1%, Squids, octopus & cuttlefish 1%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 4.00 comes from the source.",
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 68,
+        "y": 81.5
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Mostly Raja species such as the thornback ray. They hunt fish, crabs and shrimps near the sea floor. Functional group pooling all of them, as the source does. Biomass metric: 0.14 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Gurnards, red mullets & gobies 22.7%, Pouting, blue whiting, snipefish & boarfish 17.2%, Worms, sea stars, bivalves & other bottom animals 12.4%, Squids, octopus & cuttlefish 11.4%, European sardine (Sardina pilchardus) 9.5%, Henslow’s swimming crab (Polybius henslowii) 7.4%, Shrimps 5.6%, Large zooplankton 5.5%, Horse mackerel & blue jack mackerel 3%, Soles, turbot, megrims & other flatfish 2.5%, Krill, mysids & amphipods 1.4%, European hake (Merluccius merluccius) 1.2%, Atlantic & chub mackerel 0.2%. Trophic level 4.20 comes from the source.",
+      "metrics": {
+        "biomass": 0.14
+      },
+      "layout": {
+        "x": 58,
+        "y": 86.4
+      }
+    },
+    {
+      "id": "hunting-fish",
+      "displayName": "Anglerfish, conger, sea bass & John Dory",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "top-consumer",
+      "description": "Bottom and near-bottom fish that eat mostly other fish. Functional group pooling 2 source groups: demersal piscivorous fish and benthopelagic piscivorous fish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.87 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Pouting, blue whiting, snipefish & boarfish 24.56%, Shrimps 15.57%, Gurnards, red mullets & gobies 13.21%, European sardine (Sardina pilchardus) 8.039%, Atlantic & chub mackerel 6.424%, Worms, sea stars, bivalves & other bottom animals 5.736%, Squids, octopus & cuttlefish 4.418%, Krill, mysids & amphipods 3.997%, Large zooplankton 3.8%, Soles, turbot, megrims & other flatfish 2.176%, Horse mackerel & blue jack mackerel 1.9%, European hake (Merluccius merluccius) 1.642%, European anchovy (Engraulis encrasicolus) 0.6969%, Bogue (Boops boops) 0.5939%, Henslow’s swimming crab (Polybius henslowii) 0.5758%, Seabreams 0.04242%. The table also gives 6.618% of feeding within the group itself, which is not drawn. Trophic level 4.22 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.87
+      },
+      "layout": {
+        "x": 6,
+        "y": 86.9
+      }
+    },
+    {
+      "id": "hake",
+      "displayName": "European hake (Merluccius merluccius)",
+      "kind": "species",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "A main catch of trawlers. Pouting, blue whiting and similar fish are 51% of its food. Biomass metric: 0.39 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Pouting, blue whiting, snipefish & boarfish 51%, European sardine (Sardina pilchardus) 25.5%, Atlantic & chub mackerel 6%, Horse mackerel & blue jack mackerel 3%, Bogue (Boops boops) 3%, Anglerfish, conger, sea bass & John Dory 3%, European anchovy (Engraulis encrasicolus) 2.5%, Large zooplankton 2%, Squids, octopus & cuttlefish 1%, Krill, mysids & amphipods 0.5%, Shrimps 0.5%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 4.30 comes from the source.",
+      "metrics": {
+        "biomass": 0.39
+      },
+      "layout": {
+        "x": 41,
+        "y": 88.9
+      }
+    },
+    {
+      "id": "minke-whale",
+      "displayName": "Minke whale (Balaenoptera acutorostrata)",
+      "kind": "species",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "The only large whale in the model. Sardines are 35.7% of its food. Biomass metric: 0.06 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: European sardine (Sardina pilchardus) 35.7%, Horse mackerel & blue jack mackerel 34.4%, Atlantic & chub mackerel 11%, Seabreams 6.2%, European anchovy (Engraulis encrasicolus) 4%, Pouting, blue whiting, snipefish & boarfish 2.1%. Another 6.6% comes from outside the area (import), which is not drawn. Trophic level 4.20 comes from the source.",
+      "metrics": {
+        "biomass": 0.06
+      },
+      "layout": {
+        "x": 94,
+        "y": 86.4
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Gannets, shearwaters & other seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Northern gannets make up 87% of their weight. Mackerels are 37.6% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.01 t/km² (Table 2 of the source). Diet by weight, from Table S2 of the source: Atlantic & chub mackerel 37.6%, European sardine (Sardina pilchardus) 25.3%, Gurnards, red mullets & gobies 12.2%, European hake (Merluccius merluccius) 10%, Pouting, blue whiting, snipefish & boarfish 7.8%, European anchovy (Engraulis encrasicolus) 1.9%, Horse mackerel & blue jack mackerel 1.4%, Detritus & fishing discards 1%, Squids, octopus & cuttlefish 1%. Another 1.8% comes from outside the area (import), which is not drawn. Trophic level 4.30 comes from the source.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 77,
+        "y": 88.9
+      }
+    },
+    {
+      "id": "dolphins",
+      "displayName": "Dolphins & harbour porpoise",
+      "kind": "functional-group",
+      "trophicLevel": 4.51,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level here, 4.51. Sardines are 27.7% of their food. Functional group pooling 4 source groups: common dolphin, striped dolphin, bottlenose dolphin and harbor porpoise. Diets and trophic levels are averaged by how much each eats. Diet by weight, from Table S2 of the source: European sardine (Sardina pilchardus) 27.7%, Atlantic & chub mackerel 20.59%, Anglerfish, conger, sea bass & John Dory 11.41%, Horse mackerel & blue jack mackerel 10.78%, Pouting, blue whiting, snipefish & boarfish 7.272%, Squids, octopus & cuttlefish 6.606%, European hake (Merluccius merluccius) 6.143%, Bogue (Boops boops) 1.747%, European anchovy (Engraulis encrasicolus) 1.475%, Gurnards, red mullets & gobies 0.7129%, Soles, turbot, megrims & other flatfish 0.5177%. Another 5.053% comes from outside the area (import), which is not drawn. Trophic level 4.51 is the average of its members in the source, weighted by how much they eat.",
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "hake",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "seabirds",
+      "weight": 0.014
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "seabirds",
+      "weight": 0.376
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "seabirds",
+      "weight": 0.122
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "seabirds",
+      "weight": 0.078
+    },
+    {
+      "prey": "anchovy",
+      "predator": "seabirds",
+      "weight": 0.019
+    },
+    {
+      "prey": "sardine",
+      "predator": "seabirds",
+      "weight": 0.253
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "hake",
+      "predator": "dolphins",
+      "weight": 0.0614
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "dolphins",
+      "weight": 0.0661
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "dolphins",
+      "weight": 0.1078
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "dolphins",
+      "weight": 0.2059
+    },
+    {
+      "prey": "hunting-fish",
+      "predator": "dolphins",
+      "weight": 0.1141
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "dolphins",
+      "weight": 0.0071
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "dolphins",
+      "weight": 0.0727
+    },
+    {
+      "prey": "flatfish",
+      "predator": "dolphins",
+      "weight": 0.0052
+    },
+    {
+      "prey": "anchovy",
+      "predator": "dolphins",
+      "weight": 0.0147
+    },
+    {
+      "prey": "sardine",
+      "predator": "dolphins",
+      "weight": 0.277
+    },
+    {
+      "prey": "bogue",
+      "predator": "dolphins",
+      "weight": 0.0175
+    },
+    {
+      "prey": "hake",
+      "predator": "rays",
+      "weight": 0.012
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "rays",
+      "weight": 0.114
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "rays",
+      "weight": 0.03
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "rays",
+      "weight": 0.002
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "rays",
+      "weight": 0.227
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "rays",
+      "weight": 0.172
+    },
+    {
+      "prey": "flatfish",
+      "predator": "rays",
+      "weight": 0.025
+    },
+    {
+      "prey": "sardine",
+      "predator": "rays",
+      "weight": 0.095
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "rays",
+      "weight": 0.074
+    },
+    {
+      "prey": "shrimps",
+      "predator": "rays",
+      "weight": 0.056
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "rays",
+      "weight": 0.124
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "rays",
+      "weight": 0.014
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "rays",
+      "weight": 0.055
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "hake",
+      "weight": 0.01
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "hake",
+      "weight": 0.03
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "hake",
+      "weight": 0.06
+    },
+    {
+      "prey": "hunting-fish",
+      "predator": "hake",
+      "weight": 0.03
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "hake",
+      "weight": 0.51
+    },
+    {
+      "prey": "anchovy",
+      "predator": "hake",
+      "weight": 0.025
+    },
+    {
+      "prey": "sardine",
+      "predator": "hake",
+      "weight": 0.255
+    },
+    {
+      "prey": "bogue",
+      "predator": "hake",
+      "weight": 0.03
+    },
+    {
+      "prey": "shrimps",
+      "predator": "hake",
+      "weight": 0.005
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "hake",
+      "weight": 0.005
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "hake",
+      "weight": 0.02
+    },
+    {
+      "prey": "hake",
+      "predator": "squids-octopus",
+      "weight": 0.0051
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "squids-octopus",
+      "weight": 0.1235
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "squids-octopus",
+      "weight": 0.1634
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "squids-octopus",
+      "weight": 0.1001
+    },
+    {
+      "prey": "flatfish",
+      "predator": "squids-octopus",
+      "weight": 0.033
+    },
+    {
+      "prey": "sparids",
+      "predator": "squids-octopus",
+      "weight": 0.0075
+    },
+    {
+      "prey": "anchovy",
+      "predator": "squids-octopus",
+      "weight": 0.0051
+    },
+    {
+      "prey": "sardine",
+      "predator": "squids-octopus",
+      "weight": 0.2679
+    },
+    {
+      "prey": "bogue",
+      "predator": "squids-octopus",
+      "weight": 0.052
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "squids-octopus",
+      "weight": 0.0084
+    },
+    {
+      "prey": "shrimps",
+      "predator": "squids-octopus",
+      "weight": 0.024
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "squids-octopus",
+      "weight": 0.0447
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "squids-octopus",
+      "weight": 0.0498
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "squids-octopus",
+      "weight": 0.0734
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "tunas",
+      "weight": 0.01
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "tunas",
+      "weight": 0.02
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "tunas",
+      "weight": 0.09
+    },
+    {
+      "prey": "anchovy",
+      "predator": "tunas",
+      "weight": 0.01
+    },
+    {
+      "prey": "sardine",
+      "predator": "tunas",
+      "weight": 0.37
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "horse-mackerels",
+      "weight": 0.006
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "horse-mackerels",
+      "weight": 0.0021
+    },
+    {
+      "prey": "sardine",
+      "predator": "horse-mackerels",
+      "weight": 0.0279
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "horse-mackerels",
+      "weight": 0.1
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "horse-mackerels",
+      "weight": 0.4152
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "horse-mackerels",
+      "weight": 0.3551
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "horse-mackerels",
+      "weight": 0.0937
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "chub-mackerels",
+      "weight": 0.0473
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "chub-mackerels",
+      "weight": 0.0093
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "chub-mackerels",
+      "weight": 0.0253
+    },
+    {
+      "prey": "anchovy",
+      "predator": "chub-mackerels",
+      "weight": 0.0007
+    },
+    {
+      "prey": "sardine",
+      "predator": "chub-mackerels",
+      "weight": 0.03
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "chub-mackerels",
+      "weight": 0.0187
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "chub-mackerels",
+      "weight": 0.1012
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "chub-mackerels",
+      "weight": 0.3127
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "chub-mackerels",
+      "weight": 0.4529
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chub-mackerels",
+      "weight": 0.0019
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "minke-whale",
+      "weight": 0.344
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "minke-whale",
+      "weight": 0.11
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "minke-whale",
+      "weight": 0.021
+    },
+    {
+      "prey": "sparids",
+      "predator": "minke-whale",
+      "weight": 0.062
+    },
+    {
+      "prey": "anchovy",
+      "predator": "minke-whale",
+      "weight": 0.04
+    },
+    {
+      "prey": "sardine",
+      "predator": "minke-whale",
+      "weight": 0.357
+    },
+    {
+      "prey": "hake",
+      "predator": "hunting-fish",
+      "weight": 0.0164
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "hunting-fish",
+      "weight": 0.0442
+    },
+    {
+      "prey": "horse-mackerels",
+      "predator": "hunting-fish",
+      "weight": 0.019
+    },
+    {
+      "prey": "chub-mackerels",
+      "predator": "hunting-fish",
+      "weight": 0.0642
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "hunting-fish",
+      "weight": 0.1321
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "hunting-fish",
+      "weight": 0.2456
+    },
+    {
+      "prey": "flatfish",
+      "predator": "hunting-fish",
+      "weight": 0.0218
+    },
+    {
+      "prey": "sparids",
+      "predator": "hunting-fish",
+      "weight": 0.0004
+    },
+    {
+      "prey": "anchovy",
+      "predator": "hunting-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "sardine",
+      "predator": "hunting-fish",
+      "weight": 0.0804
+    },
+    {
+      "prey": "bogue",
+      "predator": "hunting-fish",
+      "weight": 0.0059
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "hunting-fish",
+      "weight": 0.0058
+    },
+    {
+      "prey": "shrimps",
+      "predator": "hunting-fish",
+      "weight": 0.1557
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "hunting-fish",
+      "weight": 0.0574
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "hunting-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "hunting-fish",
+      "weight": 0.038
+    },
+    {
+      "prey": "hake",
+      "predator": "flatfish",
+      "weight": 0.001
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "flatfish",
+      "weight": 0.123
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "flatfish",
+      "weight": 0.215
+    },
+    {
+      "prey": "midwater-invertebrate-eaters",
+      "predator": "flatfish",
+      "weight": 0.021
+    },
+    {
+      "prey": "sardine",
+      "predator": "flatfish",
+      "weight": 0.009
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "flatfish",
+      "weight": 0.003
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfish",
+      "weight": 0.139
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "flatfish",
+      "weight": 0.366
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "flatfish",
+      "weight": 0.063
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "flatfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.002
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.029
+    },
+    {
+      "prey": "sardine",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.014
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.001
+    },
+    {
+      "prey": "shrimps",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.079
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.069
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.37
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.265
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "midwater-invertebrate-eaters",
+      "weight": 0.161
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "sparids",
+      "weight": 0.073
+    },
+    {
+      "prey": "bottom-invertebrate-eaters",
+      "predator": "sparids",
+      "weight": 0.05
+    },
+    {
+      "prey": "flatfish",
+      "predator": "sparids",
+      "weight": 0.033
+    },
+    {
+      "prey": "shrimps",
+      "predator": "sparids",
+      "weight": 0.022
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "sparids",
+      "weight": 0.588
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "sparids",
+      "weight": 0.062
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "sparids",
+      "weight": 0.152
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "sparids",
+      "weight": 0.02
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "henslows-crab",
+      "weight": 0.03
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "henslows-crab",
+      "weight": 0.41
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "henslows-crab",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "henslows-crab",
+      "weight": 0.255
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "henslows-crab",
+      "weight": 0.163
+    },
+    {
+      "prey": "detritus",
+      "predator": "henslows-crab",
+      "weight": 0.094
+    },
+    {
+      "prey": "squids-octopus",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.002
+    },
+    {
+      "prey": "henslows-crab",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.015
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.115
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.368
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.197
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.174
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.094
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrate-eaters",
+      "weight": 0.015
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bogue",
+      "weight": 0.4
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "bogue",
+      "weight": 0.15
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "bogue",
+      "weight": 0.15
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "bogue",
+      "weight": 0.25
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "bogue",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrozoobenthos",
+      "predator": "shrimps",
+      "weight": 0.28
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "shrimps",
+      "weight": 0.12
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "shrimps",
+      "weight": 0.05
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "shrimps",
+      "weight": 0.09
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.425
+    },
+    {
+      "prey": "shrimps",
+      "predator": "macrozoobenthos",
+      "weight": 0.017
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "macrozoobenthos",
+      "weight": 0.044
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.091
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.021
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrozoobenthos",
+      "weight": 0.079
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrozoobenthos",
+      "weight": 0.728
+    },
+    {
+      "prey": "suprabenthic-invertebrates",
+      "predator": "anchovy",
+      "weight": 0.007
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "anchovy",
+      "weight": 0.021
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "anchovy",
+      "weight": 0.97
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "anchovy",
+      "weight": 0.002
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "suprabenthic-invertebrates",
+      "weight": 0.04
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "suprabenthic-invertebrates",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "suprabenthic-invertebrates",
+      "weight": 0.08
+    },
+    {
+      "prey": "detritus",
+      "predator": "suprabenthic-invertebrates",
+      "weight": 0.68
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "sardine",
+      "weight": 0.833
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sardine",
+      "weight": 0.167
+    },
+    {
+      "prey": "meso-microzooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.7
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "meso-microzooplankton",
+      "weight": 0.95
+    },
+    {
+      "prey": "detritus",
+      "predator": "meso-microzooplankton",
+      "weight": 0.05
+    }
+  ]
+}
