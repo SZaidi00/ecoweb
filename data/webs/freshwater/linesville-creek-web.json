@@ -1,0 +1,393 @@
+{
+  "meta": {
+    "id": "linesville-creek-web",
+    "name": "Linesville Creek",
+    "location": "Linesville Creek, Crawford County, Pennsylvania, USA",
+    "biome": "freshwater",
+    "lat": 41.6514,
+    "lng": -80.4191,
+    "provenance": "empirical",
+    "tagline": "21 of the 33 kinds of animal recorded in this small stream eat the algae that coat its stones",
+    "citations": [
+      "Cummins, K.W., Coffman, W.P. & Roff, P.A. (1966). Trophic relationships in a small woodland stream. SIL Proceedings, 1922–2010 16(2): 627–638. https://doi.org/10.1080/03680770.1965.11895740",
+      "Mangal ecological interactions database, network 1532 (cummins_et_al_1966). https://mangal.io/api/v2/network/1532 (digital copy of the food web)",
+      "GlobalWeb food web database, web 64 (woodland stream, Linesville Creek, Pennsylvania). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1080/03680770.1965.11895740",
+    "licenseNote": "Source & rights: Cummins and co-authors (1966) is behind a paywall and was not read. The links come from the open Mangal database (dataset 146, network 1532, https://mangal.io/api/v2/network/1532).\nHow far it was checked: a second open copy, web 64 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 35 source nodes become 19. Source nodes are merged only where the source gives them exactly the same food and the same predators, so no link is lost or added. The GlobalWeb copy groups them in the same way.\nLinks: 28 qualitative edges, none weighted.\nMethod: Mangal gives \"gut content\" for every link.\nLinks in the source: 53, which become 28 after merging.\nGaps: the source records no predator for 20 of its 35 nodes. This shows how little was recorded, not that nothing eats them.\nSpelling: names that look misspelt in the database (Tanytorsus, Chenmatopsyche, Geora, Antherix, Habrophleboides) are written in their usual form.\nPin: the point given by Mangal, on the creek.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to gut contents in one study of this stream.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Tiny algae on the stones of the stream bed. They feed 21 of the 33 kinds of animal in the source. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead leaves and other dead matter on the stream bed. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "unhunted-diatom-grazers",
+      "displayName": "Diatom grazers without recorded predators",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling eight source nodes that eat only diatoms and that nothing is recorded eating: the caddisflies Agapetus, Psilotreta, Goera (spelt Geora in the database) and Helicopsyche, the beetles Stenelmis and Psephenus, the mayfly Isonychia and the crane fly Antocha. Eats: Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 74,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "sculpin-prey-grazers",
+      "displayName": "Diatom grazers eaten by sculpin",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling four source nodes that eat only diatoms and are eaten only by sculpin: the mayflies Centroptilum and Stenonema, the caddisfly Chimarra and one kind of Tipula crane fly. Eats: Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "mayfly-blackfly-grazers",
+      "displayName": "Habrophlebiodes mayflies & Prosimulium blackflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source nodes that eat diatoms and share three predators. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "corynoneura-psychomyia",
+      "displayName": "Corynoneura midges & Psychomyia caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source nodes that eat diatoms and are eaten by Pentaneura midges. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 45,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "polypedilum-midges",
+      "displayName": "Polypedilum midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae recorded eating diatoms. Functional group for the genus Polypedilum, because the source gives no species name. Eats: Diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "ephemera-mayflies",
+      "displayName": "Ephemera mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Burrowing mayfly larvae that eat diatoms and detritus. No predator is recorded. Functional group for the genus Ephemera, because the source gives no species name. Eats: Diatoms, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "eukiefferiella-midges",
+      "displayName": "Eukiefferiella midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae that eat diatoms and detritus. Functional group for the genus Eukiefferiella, because the source gives no species name. Eats: Diatoms, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "brillia-microtendipes",
+      "displayName": "Brillia & Microtendipes midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source nodes that eat only detritus, with no predator recorded. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "tanytarsus-midges",
+      "displayName": "Tanytarsus midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae that eat detritus and feed 5 kinds of hunter. Functional group for the genus Tanytarsus, spelt Tanytorsus in the database, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 26,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "pycnopsyche-tipula",
+      "displayName": "Pycnopsyche caddisflies & Tipula crane flies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source nodes that eat detritus: Pycnopsyche and a second kind of Tipula, which the source keeps apart from the diatom-eating one. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "hydropsyche-caddisflies",
+      "displayName": "Hydropsyche caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larvae that spin nets and catch diatoms, detritus and Tanytarsus midges. Functional group for the genus Hydropsyche, because the source gives no species name. Eats: Diatoms, Detritus, Tanytarsus midges. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "cheumatopsyche-caddisflies",
+      "displayName": "Cheumatopsyche caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Net-spinning larvae recorded with diatoms and Tanytarsus midges. Functional group for the genus Cheumatopsyche, spelt Chenmatopsyche in the database, because the source gives no species name. Eats: Diatoms, Tanytarsus midges. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 72.5
+      }
+    },
+    {
+      "id": "atherix-stickleback",
+      "displayName": "Atherix fly larvae & brook stickleback",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source nodes: the fly Atherix (spelt Antherix) and the small fish Eucalia, an older name for the brook stickleback. Both are recorded eating only Tanytarsus midges. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Tanytarsus midges. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "cyrnellus-caddisflies",
+      "displayName": "Cyrnellus caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caddisfly larvae recorded eating Pycnopsyche caddisflies and Tipula. Functional group for the genus Cyrnellus, because the source gives no species name. Eats: Pycnopsyche caddisflies & Tipula crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "pentaneura-midges",
+      "displayName": "Pentaneura midges",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunting midge larvae with 6 kinds of prey in the source. Functional group for the genus Pentaneura, because the source gives no species name. Eats: Corynoneura midges & Psychomyia caddisflies, Polypedilum midges, Tanytarsus midges, Pycnopsyche caddisflies & Tipula crane flies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "stoneflies-fishflies",
+      "displayName": "Phasganophora stoneflies & Nigronia fishflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source nodes, a hunting stonefly and a hunting fishfly. They are drawn together because the source gives them exactly the same food and the same predators. Eats: Habrophlebiodes mayflies & Prosimulium blackflies. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "sculpin",
+      "displayName": "Cottus sculpin",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A small bottom-living fish with 8 kinds of prey in the source, the most of any animal here. Functional group for the genus Cottus, because the source gives no species name. Eats: Diatom grazers eaten by sculpin, Habrophlebiodes mayflies & Prosimulium blackflies, Polypedilum midges, Eukiefferiella midges. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "diatoms",
+      "predator": "unhunted-diatom-grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "sculpin-prey-grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "mayfly-blackfly-grazers",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "corynoneura-psychomyia",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "polypedilum-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "ephemera-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "ephemera-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "eukiefferiella-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "eukiefferiella-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "brillia-microtendipes",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "tanytarsus-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "pycnopsyche-tipula",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tanytarsus-midges",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "cheumatopsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tanytarsus-midges",
+      "predator": "cheumatopsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tanytarsus-midges",
+      "predator": "atherix-stickleback",
+      "qualitative": true
+    },
+    {
+      "prey": "pycnopsyche-tipula",
+      "predator": "cyrnellus-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "corynoneura-psychomyia",
+      "predator": "pentaneura-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "polypedilum-midges",
+      "predator": "pentaneura-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "tanytarsus-midges",
+      "predator": "pentaneura-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "pycnopsyche-tipula",
+      "predator": "pentaneura-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-blackfly-grazers",
+      "predator": "stoneflies-fishflies",
+      "qualitative": true
+    },
+    {
+      "prey": "sculpin-prey-grazers",
+      "predator": "sculpin",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-blackfly-grazers",
+      "predator": "sculpin",
+      "qualitative": true
+    },
+    {
+      "prey": "polypedilum-midges",
+      "predator": "sculpin",
+      "qualitative": true
+    },
+    {
+      "prey": "eukiefferiella-midges",
+      "predator": "sculpin",
+      "qualitative": true
+    }
+  ]
+}

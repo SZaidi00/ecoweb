@@ -1,0 +1,1107 @@
+{
+  "meta": {
+    "id": "skipwith-pond",
+    "name": "Skipwith Pond",
+    "location": "Skipwith Common, North Yorkshire, England",
+    "biome": "freshwater",
+    "lat": 53.8167,
+    "lng": -0.9833,
+    "provenance": "composite",
+    "tagline": "An acid pond with no fish, where diving beetles and dragonfly larvae rule and everything rests on dead leaves",
+    "citations": [
+      "Warren, P.H. (1989). Spatial and temporal variation in the structure of a freshwater food web. Oikos 55(3): 299–311. https://doi.org/10.2307/3565588",
+      "GlobalWeb food web database, web 351 (Skipwith Pond, North Yorkshire). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the food web)",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (food web \"Skipwith Pond\", used for checking; CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/3565588",
+    "licenseNote": "Source & rights: Warren (1989) is behind a paywall and was not read. The links come from web 351 in the open GlobalWeb database (https://github.com/globalbioticinteractions/globalwebdb), which copies the paper’s table with its evidence marks.\nHow far it was checked: a second open copy, \"Skipwith Pond\" in the GATEWAy database, was compared link by link. The differences are listed below.\nWhat the source marks: 195 of its 380 links rest on direct experiments or gut contents. The other 185 rest on \"good evidence from other studies\" or on similar species.\nNodes: 35 source nodes become 22, to fit the page limit. Only near relatives with similar food are pooled.\nLinks: 158 qualitative edges. 11 cases of a species eating its own kind and 6 links between members of one group are left out; the rest of the difference is repeats created by the merges. None is weighted.\nLife stages: the source marks links that hold only for larvae or only for adults. The page has one node per animal, so those links are drawn without that mark.\nDifferences between the copies: GATEWAy leaves out the moss mites, and with them 11 of the links drawn here. Apart from that, 2 drawn links are missing there (Holocentropus picicornis eats Acanthocyclops vernalis; Chironomid larvae eats Small oligochaete worms), and it has no others.\nA third copy, in the R package cheddar, was checked when this web was researched. It has two extra boxes, water boatman nymphs (no links) and shared beetle larvae (one link, eaten by the great diving beetle). They are not in the copy used here.\nNo plants: the source names no living plants. Plant matter enters only as detritus. The pond has no fish or amphibians.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: Skipwith Common, North Yorkshire. The paper’s printed latitude (53°40′N) falls about 17 km south of it, so it is probably a misprint, and the position of the protected site is used.\nBadge: composite, because about half the links rest on other studies or on similar species, not on direct observation in this pond.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Pond detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Rotting leaves and other dead matter in the acid water, and the only base of this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "small-oligochaete-worms",
+      "displayName": "Small oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny pale worms of the leaf litter. Functional group pooling several small worms, mainly the family Enchytraeidae, as the source does. Eats: Pond detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "blackworm",
+      "displayName": "Blackworm",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A slender dark-red worm (Lumbriculus variegatus) that lives in the litter and can regrow from broken pieces. Eats: Pond detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lumbriculus variegatus"
+      ],
+      "layout": {
+        "x": 15,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "moss-mites",
+      "displayName": "Moss mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Slow armoured mites living on dead plants. Functional group for one unnamed mite of the group Oribatida, as in the source. Eats: Pond detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges and the main prey of the pond. Functional group pooling 5 source nodes (Corynoneura scutellata, Chironomus dorsalis, Glyptotendipes pallens, Tanytarsus bruchonius and other Chironomidae), to fit the page limit. Eats: Pond detritus, Small oligochaete worms. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "procladius-sagittalis",
+      "displayName": "Procladius sagittalis",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "A midge whose larvae hunt other midges, worms and water fleas. It is kept apart from the midges that live on detritus. Eats: Small oligochaete worms, Moss mites, Chironomid larvae, Water fleas, Acanthocyclops vernalis. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 65.4
+      }
+    },
+    {
+      "id": "water-fleas",
+      "displayName": "Water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny swimming crustaceans that filter the water. Functional group pooling two source nodes (Scapholeberis mucronata and Chydorus latus), to fit the page limit; the source gives both the same food. Eats: Pond detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "acanthocyclops-vernalis",
+      "displayName": "Acanthocyclops vernalis",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "intermediate-consumer",
+      "description": "A tiny copepod that seizes smaller animals. Eats: Small oligochaete worms, Chironomid larvae, Water fleas. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 61.5
+      }
+    },
+    {
+      "id": "water-boatmen",
+      "displayName": "Water boatmen",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "primary-consumer",
+      "description": "Oar-legged bugs that sift the mud. Functional group pooling 7 source nodes, all named species of the family Corixidae, to fit the page limit. Most are recorded eating only detritus, but Callicorixa praeusta also hunts. Eats: Pond detritus, Chironomid larvae, Procladius sagittalis. Trophic level 3.28 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 64.2
+      }
+    },
+    {
+      "id": "polycelis-tenuis",
+      "displayName": "Polycelis tenuis",
+      "kind": "species",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "A small dark flatworm that glides over the litter and hunts worms and midges. Nothing is recorded eating it. Eats: Small oligochaete worms, Blackworm, Chironomid larvae, Procladius sagittalis. Trophic level 3.46 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "water-spider",
+      "displayName": "Water spider",
+      "kind": "species",
+      "trophicLevel": 3.78,
+      "functionalRole": "intermediate-consumer",
+      "description": "The only spider that lives under water, in a silk bell filled with air. Eats: Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Limnephilus marmoratus, Holocentropus picicornis. Trophic level 3.78 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Argyroneta aquatica"
+      ],
+      "layout": {
+        "x": 64,
+        "y": 76.5
+      }
+    },
+    {
+      "id": "limnephilus-marmoratus",
+      "displayName": "Limnephilus marmoratus",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly larva that builds a case from plant pieces. It eats detritus as well as small animals. Eats: Pond detritus, Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae. Trophic level 2.90 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 54.8
+      }
+    },
+    {
+      "id": "holocentropus-picicornis",
+      "displayName": "Holocentropus picicornis",
+      "kind": "species",
+      "trophicLevel": 3.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly larva that spins a net and hunts from it. Eats: Small oligochaete worms, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Hydroporus erythrocephalus. Trophic level 3.85 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "hydroporus-erythrocephalus",
+      "displayName": "Hydroporus erythrocephalus",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small diving beetle with a reddish head. Eats: Small oligochaete worms, Chironomid larvae, Procladius sagittalis, Water fleas, Mud alderfly. Trophic level 3.70 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 74.5
+      }
+    },
+    {
+      "id": "agabus-and-ilybius-beetles",
+      "displayName": "Agabus & Ilybius diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Middle-sized diving beetles that hunt almost everything in the pond. Functional group pooling three source nodes (Agabus sturmii, Agabus bipustulatus and Ilybius fuliginosus), to fit the page limit. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Limnephilus marmoratus, Holocentropus picicornis, Hydroporus erythrocephalus, Mud alderfly, Common blue damselfly, Emerald damselfly, Common backswimmer. Trophic level 4.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 84.9
+      }
+    },
+    {
+      "id": "mud-alderfly",
+      "displayName": "Mud alderfly",
+      "kind": "species",
+      "trophicLevel": 3.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hunting larva of the bottom mud (Sialis lutaria), with feathery gills along its sides. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Hydroporus erythrocephalus. Trophic level 3.66 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sialis lutaria"
+      ],
+      "layout": {
+        "x": 53,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "common-blue-damselfly",
+      "displayName": "Common blue damselfly",
+      "kind": "species",
+      "trophicLevel": 4.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Slim hunting larvae that later become blue-and-black adults. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Emerald damselfly, Common backswimmer. Trophic level 4.09 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Enallagma cyathigerum"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 84.1
+      }
+    },
+    {
+      "id": "emerald-damselfly",
+      "displayName": "Emerald damselfly",
+      "kind": "species",
+      "trophicLevel": 4.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Damselfly larvae that hatch in spring and grow fast. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Common blue damselfly, Common backswimmer. Trophic level 4.09 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lestes sponsa"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 84.1
+      }
+    },
+    {
+      "id": "black-darter",
+      "displayName": "Black darter",
+      "kind": "species",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "A small dragonfly of acid moorland pools (Sympetrum scoticum in the source). The larvae hunt among the weeds. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Water spider, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Common blue damselfly, Emerald damselfly, Common backswimmer. Trophic level 4.20 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sympetrum scoticum",
+        "Sympetrum danae"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 86.9
+      }
+    },
+    {
+      "id": "common-backswimmer",
+      "displayName": "Common backswimmer",
+      "kind": "species",
+      "trophicLevel": 4.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bug that swims upside down and stabs its prey, even other hunters. Eats: Blackworm, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Limnephilus marmoratus, Holocentropus picicornis, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Common blue damselfly, Emerald damselfly. Trophic level 4.28 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Notonecta glauca"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 88.8
+      }
+    },
+    {
+      "id": "moorland-hawker",
+      "displayName": "Moorland hawker",
+      "kind": "species",
+      "trophicLevel": 4.28,
+      "functionalRole": "top-consumer",
+      "description": "A large dragonfly whose larvae have the widest diet in the pond, with 32 kinds of food in the source, their own kind included. Eats: Small oligochaete worms, Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water fleas, Acanthocyclops vernalis, Water boatmen, Water spider, Limnephilus marmoratus, Holocentropus picicornis, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Common blue damselfly, Emerald damselfly, Black darter, Common backswimmer. Trophic level 4.28 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Aeshna juncea"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 88.8
+      }
+    },
+    {
+      "id": "great-diving-beetle",
+      "displayName": "Great diving beetle",
+      "kind": "species",
+      "trophicLevel": 4.49,
+      "functionalRole": "top-consumer",
+      "description": "One of the largest water beetles in Britain, with 28 kinds of food in the source. With no fish in the pond, nothing hunts it but its own kind. Eats: Blackworm, Moss mites, Chironomid larvae, Procladius sagittalis, Water boatmen, Limnephilus marmoratus, Holocentropus picicornis, Hydroporus erythrocephalus, Agabus & Ilybius diving beetles, Mud alderfly, Common blue damselfly, Emerald damselfly, Black darter, Common backswimmer, Moorland hawker. Trophic level 4.49 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Dytiscus marginalis"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "small-oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "blackworm",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "moss-mites",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "procladius-sagittalis",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "procladius-sagittalis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "procladius-sagittalis",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "procladius-sagittalis",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "procladius-sagittalis",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "acanthocyclops-vernalis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "acanthocyclops-vernalis",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "acanthocyclops-vernalis",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "polycelis-tenuis",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "polycelis-tenuis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "polycelis-tenuis",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "polycelis-tenuis",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus-marmoratus",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "holocentropus-picicornis",
+      "predator": "water-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "limnephilus-marmoratus",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "limnephilus-marmoratus",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "limnephilus-marmoratus",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "limnephilus-marmoratus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "limnephilus-marmoratus",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "holocentropus-picicornis",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "hydroporus-erythrocephalus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hydroporus-erythrocephalus",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "hydroporus-erythrocephalus",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "hydroporus-erythrocephalus",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "hydroporus-erythrocephalus",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus-marmoratus",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "holocentropus-picicornis",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "agabus-and-ilybius-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "mud-alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "common-blue-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "emerald-damselfly",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "water-spider",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "black-darter",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus-marmoratus",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "holocentropus-picicornis",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "common-backswimmer",
+      "qualitative": true
+    },
+    {
+      "prey": "small-oligochaete-worms",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "water-fleas",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "acanthocyclops-vernalis",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "water-spider",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus-marmoratus",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "holocentropus-picicornis",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "black-darter",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "moorland-hawker",
+      "qualitative": true
+    },
+    {
+      "prey": "blackworm",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "procladius-sagittalis",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "limnephilus-marmoratus",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "holocentropus-picicornis",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "hydroporus-erythrocephalus",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "agabus-and-ilybius-beetles",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-alderfly",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "common-blue-damselfly",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "emerald-damselfly",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "black-darter",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "common-backswimmer",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    },
+    {
+      "prey": "moorland-hawker",
+      "predator": "great-diving-beetle",
+      "qualitative": true
+    }
+  ]
+}

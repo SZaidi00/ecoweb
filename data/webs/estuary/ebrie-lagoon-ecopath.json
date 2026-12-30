@@ -1,0 +1,1384 @@
+{
+  "meta": {
+    "id": "ebrie-lagoon-ecopath",
+    "name": "Ébrié Lagoon",
+    "location": "Abidjan, Ivory Coast",
+    "biome": "estuary",
+    "lat": 5.2833,
+    "lng": -4.25,
+    "provenance": "composite",
+    "tagline": "A long lagoon beside Abidjan where drifting algae feed the web and barracuda hunt at the top",
+    "citations": [
+      "Villanueva, M.C., Lalèyè, P., Albaret, J.-J., Laë, R., Tito de Morais, L. & Moreau, J. (2006). Comparative analysis of trophic structure and interactions of two tropical lagoons. Ecological Modelling 197(3–4): 461–477. https://doi.org/10.1016/j.ecolmodel.2006.03.016",
+      "Open author manuscript of the same paper, Archimer (Ifremer). https://archimer.ifremer.fr/doc/00000/2009/1631.pdf"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2006.03.016",
+    "licenseNote": "Source & rights: the paper is behind a paywall, but the authors’ accepted manuscript is open in Ifremer’s Archimer archive (https://archimer.ifremer.fr/doc/00000/2009/1631.pdf, PDF of 574,196 bytes). It prints no Creative Commons licence, so table values are given as facts with full attribution.\nWhere the links come from: Table 3 (PDF pp. 48–49), \"Diet matrix composition\". Rows are prey and columns are predators. The table is headed \"%\" but prints shares of 1. Every column adds up to 1.00.\nWhich lagoon: Ébrié lagoon in Ivory Coast. The same paper has a separate model for Lake Nokoué in Benin, which is not mixed in.\nNodes: the 42 model groups become 25, to fit the page limit. 11 nodes pool two or more groups and each names its members; the other 14 are one model group each.\nHow diets were pooled: shares of prey in one group are added. Diets of predators in one group are averaged, counting each by how much it eats (biomass × Q/B in Table 1).\nLinks: 194 weighted edges, none qualitative. 6 shares eaten within a node are left out: Threadfins 0.1674%, West African ladyfish 0.5%, Jewelfish & Tylochromis 0.568%, Needlefish, tigerfish & hairtail 0.9883%, Crabs 2.6%, Zooplankton 1%. Weights are not rescaled, so drawn diets add up to 0.97–1.00.\nTrophic levels and biomass: from Table 1 (PDF p. 46). Pooled nodes add up biomass and average the printed levels, counting each by how much it eats. Biomass is in t/km², wet weight.\nValues in brackets: the biomass of crabs, molluscs and small bottom invertebrates was estimated by the model, not measured.\nPeriod: the early 1980s.\nPin: a point in the main channel, inside the area the paper gives (5°02’–5°42’ N, 3°47’–5°29’ W).\nProvenance: composite. The authors say most diets come from studies made in each lagoon, completed from published literature, and then adjusted to balance the model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "guinean-barracuda",
+      "displayName": "Guinean barracuda",
+      "kind": "functional-group",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "The highest hunter of the lagoon, taking 23 of the model’s fish groups as well as shrimps. Functional group: the model box covers more than one species, with Sphyraena afra as the key one. Nothing in the model eats it. Biomass metric: 0.01 t/km² (Table 1). Diet by weight, from Table 3: Shrimps 22.8%, Threadfins 11%, Bonga shad 10%, Madeiran sardinella 10%, Tilapias 10%, Mojarras, sicklefish & moony 6%, Croakers 5.5%, Ilisha & Pellonula herrings 4%, West African ladyfish 3%, Grunts 3%, Jewelfish & Tylochromis 3%, Eleotris sleepers 3%, Needlefish, tigerfish & hairtail 2.7%, Jacks & pompanos 2%, Flatfishes & stingrays 2%, Largescaled mullet 2%. Trophic level 3.9 is the value printed in Table 1.",
+      "alsoKnownAs": [
+        "Sphyraena afra"
+      ],
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "threadfins",
+      "displayName": "Threadfins",
+      "kind": "functional-group",
+      "trophicLevel": 3.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom fishes that feel for food with long loose fin rays. Functional group pooling 2 model groups (the giant African threadfin Polydactylus quadrifilis and lesser threadfins, Galeoides decadactylus), to fit the page limit. Biomass metric: 0.413 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 38.37%, Molluscs 29.96%, Crabs 19.14%, Shrimps 8.347%, Tilapias 2.004%, Madeiran sardinella 0.6695%, Detritus 0.6695%, Croakers 0.1674%, Jewelfish & Tylochromis 0.1674%, Bonga shad 0.1674%, Largescaled mullet 0.1674%. The table also gives 0.1674% of feeding within the group itself, which is not drawn. Trophic level 3.33 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.413
+      },
+      "layout": {
+        "x": 66,
+        "y": 77.1
+      }
+    },
+    {
+      "id": "croakers",
+      "displayName": "Croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes named for the drumming noise they make, hunting crabs and other fish. Functional group pooling 2 model groups (the bobo croaker Pseudotolithus elongatus and cassava croakers, Pseudotolithus senegalensis), to fit the page limit. Biomass metric: 0.194 t/km² (Table 1). Diet by weight, from Table 3: Crabs 32.97%, Zooplankton 21.6%, Bonga shad 10.65%, Tilapias 8.191%, Shrimps 7.839%, Madeiran sardinella 6.975%, Eleotris sleepers 4.525%, Catfishes 3%, Threadfins 2%, Largescaled mullet 0.7839%, Jewelfish & Tylochromis 0.489%, Needlefish, tigerfish & hairtail 0.4407%, Mojarras, sicklefish & moony 0.2161%, Ilisha & Pellonula herrings 0.2161%, West African ladyfish 0.1136%. Trophic level 3.64 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.194
+      },
+      "layout": {
+        "x": 68,
+        "y": 86.3
+      }
+    },
+    {
+      "id": "west-african-ladyfish",
+      "displayName": "West African ladyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "A slim silver hunter, here living mostly on zooplankton and molluscs. Functional group: the model box covers more than one species, with Elops lacerta as the key one. Biomass metric: 0.854 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 40%, Molluscs 37.2%, Crabs 6%, Madeiran sardinella 5%, Tilapias 4%, Bonga shad 3%, Shrimps 2%, Mojarras, sicklefish & moony 1%, Ilisha & Pellonula herrings 0.5%, Largescaled mullet 0.5%, Jewelfish & Tylochromis 0.3%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.3 is the value printed in Table 1.",
+      "alsoKnownAs": [
+        "Elops lacerta"
+      ],
+      "metrics": {
+        "biomass": 0.854
+      },
+      "layout": {
+        "x": 76,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "catfishes",
+      "displayName": "Catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.28,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom feeders that eat molluscs, crabs and plankton. Functional group pooling 4 model groups (sea catfishes, Arius latiscutatus, butter catfishes, Schilbe intermedius, Chrysichthys nigrodigitatus and squeakers, Synodontis gambiensis), to fit the page limit. Biomass metric: 1.222 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 64.86%, Zooplankton 23.97%, Crabs 6.143%, Small bottom invertebrates 1.469%, Bonga shad 0.7147%, Shrimps 0.6555%, Detritus 0.583%, Phytoplankton 0.5197%, Tilapias 0.4943%, Madeiran sardinella 0.2633%, Bottom-living algae & plants 0.1732%, Largescaled mullet 0.08062%, Ilisha & Pellonula herrings 0.0609%, Grunts 0.01972%. Trophic level 3.28 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 1.222
+      },
+      "layout": {
+        "x": 94,
+        "y": 75.6
+      }
+    },
+    {
+      "id": "grunts",
+      "displayName": "Grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shoaling fishes that grunt by grinding their teeth. Functional group pooling 2 model groups (sompat grunts, Pomadasys jubelini and the bigeye grunt Brachydeuterus auritus), to fit the page limit. Biomass metric: 0.04 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 34.31%, Small bottom invertebrates 31.51%, Molluscs 19.48%, Crabs 5.995%, Shrimps 5.899%, Tilapias 1.799%, Bonga shad 0.3501%, Largescaled mullet 0.2998%, Eleotris sleepers 0.2801%, Ilisha & Pellonula herrings 0.07002%. Trophic level 3.12 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 20,
+        "y": 70.9
+      }
+    },
+    {
+      "id": "jacks-and-pompanos",
+      "displayName": "Jacks & pompanos",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fast sea fishes that enter the lagoon to feed. Functional group pooling 3 model groups (the Atlantic bumper Chloroscombrus chrysurus, jacks, Caranx hippos and pompanos, Trachinotus teraia), to fit the page limit. Biomass metric: 0.344 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 49.99%, Zooplankton 20.32%, Crabs 10.36%, Detritus 7.789%, Bonga shad 3.809%, Tilapias 2.43%, Madeiran sardinella 2.274%, Shrimps 1.416%, Eleotris sleepers 0.7388%, Ilisha & Pellonula herrings 0.4776%, Grunts 0.4008%. Trophic level 3.26 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.344
+      },
+      "layout": {
+        "x": 6,
+        "y": 75.0
+      }
+    },
+    {
+      "id": "flatfishes-and-stingray",
+      "displayName": "Flatfishes & stingrays",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Flat fishes and rays that lie on the bottom and eat molluscs and crabs. Functional group pooling 3 model groups (the smooth flounder Citharichthys stampflii, tonguesoles, Cynoglossus senegalensis and stingrays, Dasyatis margarita), to fit the page limit. Biomass metric: 0.583 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 58.11%, Crabs 24.8%, Small bottom invertebrates 7.526%, Shrimps 4.095%, Tilapias 3.559%, Detritus 0.9933%, Eleotris sleepers 0.716%, Largescaled mullet 0.1987%. Trophic level 3.46 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.583
+      },
+      "layout": {
+        "x": 37,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "mojarra-sicklefish-moony",
+      "displayName": "Mojarras, sicklefish & moony",
+      "kind": "functional-group",
+      "trophicLevel": 3.07,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tall silver fishes that pick small animals from the bottom and the water. Functional group pooling 3 model groups (mojarras, Gerres nigri, sicklefishes, Drepane africana and the African moony Monodactylus sebae), to fit the page limit. Biomass metric: 0.456 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 39.98%, Zooplankton 31.89%, Small bottom invertebrates 16.81%, Detritus 6.508%, Shrimps 1.299%, Bottom-living algae & plants 1.222%, Crabs 0.8424%, Phytoplankton 0.8424%, Bonga shad 0.1597%, Madeiran sardinella 0.1597%, Largescaled mullet 0.1597%, Grunts 0.06388%, Ilisha & Pellonula herrings 0.06388%. Trophic level 3.07 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.456
+      },
+      "layout": {
+        "x": 30,
+        "y": 69.4
+      }
+    },
+    {
+      "id": "small-herrings",
+      "displayName": "Ilisha & Pellonula herrings",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small shoaling herrings that live mostly on zooplankton. Functional group pooling 2 model groups (the West African ilisha Ilisha africana and the freshwater herring Pellonula leonensis), to fit the page limit. Biomass metric: 0.264 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 54.72%, Molluscs 17.74%, Small bottom invertebrates 13.37%, Detritus 7.278%, Bonga shad 2.089%, Shrimps 2.089%, Madeiran sardinella 1.725%, Eleotris sleepers 0.7278%, Tilapias 0.2722%. Trophic level 3.03 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.264
+      },
+      "layout": {
+        "x": 52,
+        "y": 68.2
+      }
+    },
+    {
+      "id": "jewelfish-and-tylochromis",
+      "displayName": "Jewelfish & Tylochromis",
+      "kind": "functional-group",
+      "trophicLevel": 3.02,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cichlids that eat other animals more than plants. Functional group pooling 2 model groups (jewelfishes, Hemichromis fasciatus and Tylochromis jentinki), to fit the page limit. Biomass metric: 0.4 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 58.03%, Small bottom invertebrates 15.05%, Detritus 10.79%, Phytoplankton 9.467%, Tilapias 1.989%, Zooplankton 1.599%, Shrimps 1.48%, Crabs 1.066%, Catfishes 0.02666%, Largescaled mullet 0.02666%. The table also gives 0.568% of feeding within the group itself, which is not drawn. Trophic level 3.02 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 94,
+        "y": 67.9
+      }
+    },
+    {
+      "id": "needlefish-tigerfish-hairtail",
+      "displayName": "Needlefish, tigerfish & hairtail",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Long-bodied fishes with sharp teeth. Functional group pooling 3 model groups (needlefishes, Strongylura senegalensis, tigerfishes, Hydrocynus forskahlii and the largehead hairtail Trichiurus lepturus), to fit the page limit. Biomass metric: 0.224 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 37.96%, Small bottom invertebrates 24.39%, Bonga shad 8.039%, Molluscs 6.469%, Tilapias 5.384%, Madeiran sardinella 4.19%, Ilisha & Pellonula herrings 3.632%, Crabs 2.949%, Detritus 2.538%, Eleotris sleepers 1.491%, Largescaled mullet 0.581%, Shrimps 0.4569%, Jewelfish & Tylochromis 0.4335%, Catfishes 0.1782%, Flatfishes & stingrays 0.162%, Grunts 0.1329%, Croakers 0.02658%. The table also gives 0.9883% of feeding within the group itself, which is not drawn. Trophic level 3.2 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 0.224
+      },
+      "layout": {
+        "x": 41,
+        "y": 73.2
+      }
+    },
+    {
+      "id": "eleotris-sleepers",
+      "displayName": "Eleotris sleepers",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom fishes that lie in wait for worms and crabs. Functional group: the model box covers more than one species, with Eleotris senegalensis as the key one. Biomass metric: 0.377 t/km² (Table 1). Diet by weight, from Table 3: Small bottom invertebrates 37%, Crabs 19%, Zooplankton 18%, Molluscs 16%, Bonga shad 5%, Madeiran sardinella 2%, Tilapias 2%, Jewelfish & Tylochromis 0.5%, Shrimps 0.5%. Trophic level 3.3 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 0.377
+      },
+      "layout": {
+        "x": 56,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "bonga-shad",
+      "displayName": "Bonga shad",
+      "kind": "species",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "A shoaling fish that feeds on plankton and is eaten by 12 other groups (Ethmalosa fimbriata). Biomass metric: 1.125 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 63.5%, Phytoplankton 32.5%, Molluscs 1%, Small bottom invertebrates 1%, Bottom-living algae & plants 1%, Detritus 1%. Trophic level 2.7 is the value printed in Table 1.",
+      "alsoKnownAs": [
+        "Ethmalosa fimbriata"
+      ],
+      "metrics": {
+        "biomass": 1.125
+      },
+      "layout": {
+        "x": 41,
+        "y": 58.4
+      }
+    },
+    {
+      "id": "madeiran-sardinella",
+      "displayName": "Madeiran sardinella",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "A sardine that lives mostly on zooplankton and is eaten by 11 other groups. Functional group: the model box covers more than one species, with Sardinella maderensis as the key one. Biomass metric: 0.55 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 75%, Detritus 10%, Molluscs 8%, Small bottom invertebrates 6%, Shrimps 1%. Trophic level 2.9 is the value printed in Table 1.",
+      "alsoKnownAs": [
+        "Sardinella maderensis"
+      ],
+      "metrics": {
+        "biomass": 0.55
+      },
+      "layout": {
+        "x": 72,
+        "y": 64.3
+      }
+    },
+    {
+      "id": "largescaled-mullet",
+      "displayName": "Largescaled mullet",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A fish that sucks up algae and dead matter from the mud. Functional group: the model box covers more than one species, with Liza grandisquamis as the key one. Biomass metric: 0.469 t/km² (Table 1). Diet by weight, from Table 3: Detritus 30%, Small bottom invertebrates 20%, Phytoplankton 20%, Zooplankton 15%, Bottom-living algae & plants 15%. Trophic level 2.4 is the value printed in Table 1.",
+      "alsoKnownAs": [
+        "Liza grandisquamis"
+      ],
+      "metrics": {
+        "biomass": 0.469
+      },
+      "layout": {
+        "x": 37,
+        "y": 49.5
+      }
+    },
+    {
+      "id": "tilapias",
+      "displayName": "Tilapias",
+      "kind": "functional-group",
+      "trophicLevel": 2.07,
+      "functionalRole": "primary-consumer",
+      "description": "Fishes that live mainly on dead matter and algae. Functional group pooling 2 model groups (the blackchin tilapia Sarotherodon melanotheron and the Guinean tilapia, Tilapia guineensis), to fit the page limit. Biomass metric: 1.929 t/km² (Table 1). Diet by weight, from Table 3: Detritus 60%, Phytoplankton 24.8%, Bottom-living algae & plants 9.804%, Zooplankton 5.399%. Trophic level 2.07 is the mean of the values in Table 1.",
+      "metrics": {
+        "biomass": 1.929
+      },
+      "layout": {
+        "x": 80,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps, food for 14 other groups. Functional group pooling all of them, as the source does. Biomass metric: 0.91 t/km² (Table 1). Diet by weight, from Table 3: Zooplankton 30%, Phytoplankton 30%, Molluscs 20%, Detritus 20%. Trophic level 2.6 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 0.91
+      },
+      "layout": {
+        "x": 67,
+        "y": 55.4
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Swimming crabs and others, living largely on molluscs. Functional group pooling all of them, as the source does. Biomass metric: 4.39 t/km² (Table 1). Diet by weight, from Table 3: Molluscs 45%, Small bottom invertebrates 25.9%, Detritus 20.5%, Bottom-living algae & plants 3.1%, Bonga shad 1.5%, Madeiran sardinella 1%, Mojarras, sicklefish & moony 0.3%, Largescaled mullet 0.1%. The table also gives 2.6% of feeding within the group itself, which is not drawn. Trophic level 2.9 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 4.39
+      },
+      "layout": {
+        "x": 6,
+        "y": 64.3
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Snails and bivalves, eaten by 15 other groups. Functional group pooling all of them, as the source does. Biomass metric: 12.518 t/km² (Table 1). Diet by weight, from Table 3: Phytoplankton 30%, Zooplankton 28%, Detritus 27%, Bottom-living algae & plants 15%. Trophic level 2.3 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 12.518
+      },
+      "layout": {
+        "x": 63,
+        "y": 46.6
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Small bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms, small crustaceans and other animals of the mud. 85% of their diet is dead matter. Functional group pooling all other zoobenthos, as the source does. Biomass metric: 4.542 t/km² (Table 1). Diet by weight, from Table 3: Detritus 85%, Bottom-living algae & plants 15%. Trophic level 2 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 4.542
+      },
+      "layout": {
+        "x": 28,
+        "y": 37.7
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals, eaten by 17 other groups. 85% of their diet is phytoplankton. Functional group pooling all of them, as the source does. Biomass metric: 2.74 t/km² (Table 1). Diet by weight, from Table 3: Phytoplankton 85%, Detritus 14%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 2.74
+      },
+      "layout": {
+        "x": 54,
+        "y": 37.7
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae. The source finds that this lagoon runs mainly on them. Functional group pooling all of it, as the source does. Biomass metric: 22.355 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 22.355
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bottom-living-algae",
+      "displayName": "Bottom-living algae & plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae and plants on the bottom, called phytobenthos in the source. Functional group pooling all of them, as the source does. Biomass metric: 6.48 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 6.48
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter. Functional group pooling all of it, as the source does. Biomass metric: 19.2 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 19.2
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "threadfins",
+      "predator": "guinean-barracuda",
+      "weight": 0.11
+    },
+    {
+      "prey": "croakers",
+      "predator": "guinean-barracuda",
+      "weight": 0.055
+    },
+    {
+      "prey": "west-african-ladyfish",
+      "predator": "guinean-barracuda",
+      "weight": 0.03
+    },
+    {
+      "prey": "grunts",
+      "predator": "guinean-barracuda",
+      "weight": 0.03
+    },
+    {
+      "prey": "jacks-and-pompanos",
+      "predator": "guinean-barracuda",
+      "weight": 0.02
+    },
+    {
+      "prey": "flatfishes-and-stingray",
+      "predator": "guinean-barracuda",
+      "weight": 0.02
+    },
+    {
+      "prey": "mojarra-sicklefish-moony",
+      "predator": "guinean-barracuda",
+      "weight": 0.06
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "guinean-barracuda",
+      "weight": 0.04
+    },
+    {
+      "prey": "needlefish-tigerfish-hairtail",
+      "predator": "guinean-barracuda",
+      "weight": 0.027
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "guinean-barracuda",
+      "weight": 0.03
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "guinean-barracuda",
+      "weight": 0.1
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "guinean-barracuda",
+      "weight": 0.1
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "guinean-barracuda",
+      "weight": 0.02
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "guinean-barracuda",
+      "weight": 0.03
+    },
+    {
+      "prey": "tilapias",
+      "predator": "guinean-barracuda",
+      "weight": 0.1
+    },
+    {
+      "prey": "shrimps",
+      "predator": "guinean-barracuda",
+      "weight": 0.228
+    },
+    {
+      "prey": "croakers",
+      "predator": "threadfins",
+      "weight": 0.0017
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "threadfins",
+      "weight": 0.0017
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "threadfins",
+      "weight": 0.0067
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "threadfins",
+      "weight": 0.0017
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "threadfins",
+      "weight": 0.0017
+    },
+    {
+      "prey": "tilapias",
+      "predator": "threadfins",
+      "weight": 0.02
+    },
+    {
+      "prey": "shrimps",
+      "predator": "threadfins",
+      "weight": 0.0835
+    },
+    {
+      "prey": "crabs",
+      "predator": "threadfins",
+      "weight": 0.1914
+    },
+    {
+      "prey": "molluscs",
+      "predator": "threadfins",
+      "weight": 0.2996
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "threadfins",
+      "weight": 0.3837
+    },
+    {
+      "prey": "detritus",
+      "predator": "threadfins",
+      "weight": 0.0067
+    },
+    {
+      "prey": "threadfins",
+      "predator": "croakers",
+      "weight": 0.02
+    },
+    {
+      "prey": "west-african-ladyfish",
+      "predator": "croakers",
+      "weight": 0.0011
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "croakers",
+      "weight": 0.0049
+    },
+    {
+      "prey": "needlefish-tigerfish-hairtail",
+      "predator": "croakers",
+      "weight": 0.0044
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "croakers",
+      "weight": 0.0452
+    },
+    {
+      "prey": "catfishes",
+      "predator": "croakers",
+      "weight": 0.03
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "croakers",
+      "weight": 0.1065
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "croakers",
+      "weight": 0.0697
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "croakers",
+      "weight": 0.0078
+    },
+    {
+      "prey": "tilapias",
+      "predator": "croakers",
+      "weight": 0.0819
+    },
+    {
+      "prey": "shrimps",
+      "predator": "croakers",
+      "weight": 0.0784
+    },
+    {
+      "prey": "crabs",
+      "predator": "croakers",
+      "weight": 0.3297
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "croakers",
+      "weight": 0.216
+    },
+    {
+      "prey": "mojarra-sicklefish-moony",
+      "predator": "croakers",
+      "weight": 0.0022
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "croakers",
+      "weight": 0.0022
+    },
+    {
+      "prey": "mojarra-sicklefish-moony",
+      "predator": "west-african-ladyfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "west-african-ladyfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "west-african-ladyfish",
+      "weight": 0.03
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "west-african-ladyfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "west-african-ladyfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "west-african-ladyfish",
+      "weight": 0.003
+    },
+    {
+      "prey": "tilapias",
+      "predator": "west-african-ladyfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "shrimps",
+      "predator": "west-african-ladyfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "crabs",
+      "predator": "west-african-ladyfish",
+      "weight": 0.06
+    },
+    {
+      "prey": "molluscs",
+      "predator": "west-african-ladyfish",
+      "weight": 0.372
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "west-african-ladyfish",
+      "weight": 0.4
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "catfishes",
+      "weight": 0.0006
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "catfishes",
+      "weight": 0.0071
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "catfishes",
+      "weight": 0.0026
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "catfishes",
+      "weight": 0.0008
+    },
+    {
+      "prey": "shrimps",
+      "predator": "catfishes",
+      "weight": 0.0066
+    },
+    {
+      "prey": "crabs",
+      "predator": "catfishes",
+      "weight": 0.0614
+    },
+    {
+      "prey": "molluscs",
+      "predator": "catfishes",
+      "weight": 0.6486
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "catfishes",
+      "weight": 0.2397
+    },
+    {
+      "prey": "grunts",
+      "predator": "catfishes",
+      "weight": 0.0002
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "catfishes",
+      "weight": 0.0147
+    },
+    {
+      "prey": "detritus",
+      "predator": "catfishes",
+      "weight": 0.0058
+    },
+    {
+      "prey": "tilapias",
+      "predator": "catfishes",
+      "weight": 0.0049
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "catfishes",
+      "weight": 0.0052
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "catfishes",
+      "weight": 0.0017
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "grunts",
+      "weight": 0.003
+    },
+    {
+      "prey": "tilapias",
+      "predator": "grunts",
+      "weight": 0.018
+    },
+    {
+      "prey": "shrimps",
+      "predator": "grunts",
+      "weight": 0.059
+    },
+    {
+      "prey": "crabs",
+      "predator": "grunts",
+      "weight": 0.06
+    },
+    {
+      "prey": "molluscs",
+      "predator": "grunts",
+      "weight": 0.1948
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "grunts",
+      "weight": 0.0007
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "grunts",
+      "weight": 0.0028
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "grunts",
+      "weight": 0.0035
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "grunts",
+      "weight": 0.3151
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "grunts",
+      "weight": 0.3431
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0074
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0381
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0227
+    },
+    {
+      "prey": "molluscs",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.4999
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.2032
+    },
+    {
+      "prey": "detritus",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0779
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0048
+    },
+    {
+      "prey": "grunts",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.004
+    },
+    {
+      "prey": "tilapias",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0243
+    },
+    {
+      "prey": "shrimps",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.0142
+    },
+    {
+      "prey": "crabs",
+      "predator": "jacks-and-pompanos",
+      "weight": 0.1036
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.0072
+    },
+    {
+      "prey": "tilapias",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.0356
+    },
+    {
+      "prey": "shrimps",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.041
+    },
+    {
+      "prey": "crabs",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.248
+    },
+    {
+      "prey": "molluscs",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.5811
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.002
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.0753
+    },
+    {
+      "prey": "detritus",
+      "predator": "flatfishes-and-stingray",
+      "weight": 0.0099
+    },
+    {
+      "prey": "shrimps",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.013
+    },
+    {
+      "prey": "molluscs",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.3998
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.1681
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.3189
+    },
+    {
+      "prey": "detritus",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0651
+    },
+    {
+      "prey": "crabs",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0084
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0084
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0122
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0006
+    },
+    {
+      "prey": "grunts",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0006
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0016
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0016
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "mojarra-sicklefish-moony",
+      "weight": 0.0016
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "small-herrings",
+      "weight": 0.0073
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "small-herrings",
+      "weight": 0.0209
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "small-herrings",
+      "weight": 0.0172
+    },
+    {
+      "prey": "shrimps",
+      "predator": "small-herrings",
+      "weight": 0.0209
+    },
+    {
+      "prey": "molluscs",
+      "predator": "small-herrings",
+      "weight": 0.1774
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "small-herrings",
+      "weight": 0.1337
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-herrings",
+      "weight": 0.5472
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-herrings",
+      "weight": 0.0728
+    },
+    {
+      "prey": "tilapias",
+      "predator": "small-herrings",
+      "weight": 0.0027
+    },
+    {
+      "prey": "catfishes",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0003
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0003
+    },
+    {
+      "prey": "tilapias",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0199
+    },
+    {
+      "prey": "shrimps",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0148
+    },
+    {
+      "prey": "crabs",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0107
+    },
+    {
+      "prey": "molluscs",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.5803
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.016
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.1505
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.0947
+    },
+    {
+      "prey": "detritus",
+      "predator": "jewelfish-and-tylochromis",
+      "weight": 0.1079
+    },
+    {
+      "prey": "small-herrings",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0363
+    },
+    {
+      "prey": "eleotris-sleepers",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0149
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0804
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0419
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0058
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0043
+    },
+    {
+      "prey": "tilapias",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0538
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.2439
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.3796
+    },
+    {
+      "prey": "flatfishes-and-stingray",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0016
+    },
+    {
+      "prey": "catfishes",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0018
+    },
+    {
+      "prey": "shrimps",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0046
+    },
+    {
+      "prey": "crabs",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0295
+    },
+    {
+      "prey": "molluscs",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0647
+    },
+    {
+      "prey": "detritus",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0254
+    },
+    {
+      "prey": "croakers",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0003
+    },
+    {
+      "prey": "grunts",
+      "predator": "needlefish-tigerfish-hairtail",
+      "weight": 0.0013
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "eleotris-sleepers",
+      "weight": 0.05
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "eleotris-sleepers",
+      "weight": 0.02
+    },
+    {
+      "prey": "jewelfish-and-tylochromis",
+      "predator": "eleotris-sleepers",
+      "weight": 0.005
+    },
+    {
+      "prey": "tilapias",
+      "predator": "eleotris-sleepers",
+      "weight": 0.02
+    },
+    {
+      "prey": "shrimps",
+      "predator": "eleotris-sleepers",
+      "weight": 0.005
+    },
+    {
+      "prey": "crabs",
+      "predator": "eleotris-sleepers",
+      "weight": 0.19
+    },
+    {
+      "prey": "molluscs",
+      "predator": "eleotris-sleepers",
+      "weight": 0.16
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "eleotris-sleepers",
+      "weight": 0.37
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "eleotris-sleepers",
+      "weight": 0.18
+    },
+    {
+      "prey": "molluscs",
+      "predator": "bonga-shad",
+      "weight": 0.01
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "bonga-shad",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bonga-shad",
+      "weight": 0.635
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bonga-shad",
+      "weight": 0.325
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "bonga-shad",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "bonga-shad",
+      "weight": 0.01
+    },
+    {
+      "prey": "shrimps",
+      "predator": "madeiran-sardinella",
+      "weight": 0.01
+    },
+    {
+      "prey": "molluscs",
+      "predator": "madeiran-sardinella",
+      "weight": 0.08
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "madeiran-sardinella",
+      "weight": 0.06
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "madeiran-sardinella",
+      "weight": 0.75
+    },
+    {
+      "prey": "detritus",
+      "predator": "madeiran-sardinella",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "largescaled-mullet",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "largescaled-mullet",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "largescaled-mullet",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "largescaled-mullet",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "largescaled-mullet",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "tilapias",
+      "weight": 0.054
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "tilapias",
+      "weight": 0.248
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "tilapias",
+      "weight": 0.098
+    },
+    {
+      "prey": "detritus",
+      "predator": "tilapias",
+      "weight": 0.6
+    },
+    {
+      "prey": "molluscs",
+      "predator": "shrimps",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.2
+    },
+    {
+      "prey": "mojarra-sicklefish-moony",
+      "predator": "crabs",
+      "weight": 0.003
+    },
+    {
+      "prey": "bonga-shad",
+      "predator": "crabs",
+      "weight": 0.015
+    },
+    {
+      "prey": "madeiran-sardinella",
+      "predator": "crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "largescaled-mullet",
+      "predator": "crabs",
+      "weight": 0.001
+    },
+    {
+      "prey": "molluscs",
+      "predator": "crabs",
+      "weight": 0.45
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "crabs",
+      "weight": 0.259
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "crabs",
+      "weight": 0.031
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.205
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "molluscs",
+      "weight": 0.28
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "molluscs",
+      "weight": 0.3
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "molluscs",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "molluscs",
+      "weight": 0.27
+    },
+    {
+      "prey": "bottom-living-algae",
+      "predator": "bottom-invertebrates",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "weight": 0.85
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.85
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.14
+    }
+  ]
+}
