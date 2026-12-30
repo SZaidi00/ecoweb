@@ -696,6 +696,21 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'South Georgia Shelf',
+    href: 'https://doi.org/10.1016/j.dsr2.2011.09.001',
+    note: 'Hill, Keeble, Atkinson & Murphy 2012, Deep-Sea Research Part II 59–60:237–252 (open accepted copy at NERC). Diets from Tables 4a and 4b. 31 model groups are shown as 25 nodes with 121 weighted links. Food taken beyond the shelf is left out, which is most of the diet for some seals and birds. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Southern Scotia Sea',
+    href: 'https://doi.org/10.1007/BF01681980',
+    note: 'Hopkins et al. 1993, Polar Biology 13(6):389–397. The digital copy in the Mangal database was used, and a second copy in GlobalWeb gives the same links. 56 groups are pooled into 24 nodes with 109 links without weights.',
+  },
+  {
+    name: 'Falkland Shelf',
+    href: 'https://doi.org/10.1017/S0025315423000887',
+    note: 'Büring et al. 2024, Journal of the Marine Biological Association of the United Kingdom 104:e2 (CC BY 4.0). The diet table of the supplement was used. 35 groups are pooled into 25 nodes with 157 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
     name: 'Sanak Island Shore',
     href: 'https://doi.org/10.1038/srep21179',
     note: 'Dunne et al. 2016, Scientific Reports 6:21179 (CC BY 4.0; links from the Netzschleuder copy of the data, intertidal web). 235 source groups are grouped into 25 nodes with 238 qualitative links. Composite badge, because the links were gathered from many sources.',
