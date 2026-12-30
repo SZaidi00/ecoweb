@@ -79,7 +79,7 @@ Stage 2 verification.
 | `yellowstone-composite` | USA — Wyoming montane (composite) | 2 | verified |
 | `yellow-river-estuary` | China — Yellow River estuary | 1 | verified |
 | `nepenthes-ampullaria-web` | Malaysia — pitcher-plant phytotelm | 1 | verified |
-| `gearagh-forest-floor` | Ireland — alluvial woodland floor | 2 | verified |
+| `gearagh-forest-floor` | Ireland — alluvial woodland floor | 2 | implemented 2026-12-27 |
 | `white-river-peatland-soils` | Canada — Ontario peatland soil | 1 | verified |
 | `boreal-tetrapod-metaweb` | Canada — boreal tetrapod metaweb | 2 | verified |
 | `vatnajokull-nunataks` | Iceland — glacier nunataks | 2 | — |
@@ -254,7 +254,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | Turkey, Azerbaijan | `implemented/.../turkey*`, `azerbaijan*` |
 | Europe (continental first pass, shallow) | `implemented/.../europe*` |
 | France (metropolitan, including Corsica), Germany, Spain (mainland + Balearics), Poland, Romania, Scotland, Norway | `implemented/...` |
-| Ireland (including Northern Ireland) | `verified/ireland*` |
+| Ireland (including Northern Ireland) | `implemented/.../ireland*` |
 | Portugal (mainland only), Iceland | `researched/*.md` |
 | Netherlands | `verified/netherlands*` (plus `soest-pasture-microfauna` and `notbuildable/lovinkhoeve-farming-soil` still in `researched/` pending Stage 2) |
 | Finland, Estonia, Latvia | `researched/notbuildable/*` |
