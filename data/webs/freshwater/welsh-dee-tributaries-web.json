@@ -1,0 +1,820 @@
+{
+  "meta": {
+    "id": "welsh-dee-tributaries-web",
+    "name": "Welsh Dee Tributaries",
+    "location": "Streams feeding the River Dee, north Wales, UK",
+    "biome": "freshwater",
+    "lat": 52.989253,
+    "lng": -3.481504,
+    "provenance": "empirical",
+    "tagline": "Tiny midge larvae were found in the guts of 11 other kinds of animal in these Welsh streams",
+    "citations": [
+      "Badcock, R.M. (1949). Studies in stream life in tributaries of the Welsh Dee. Journal of Animal Ecology 18(2): 193–208. https://doi.org/10.2307/1599",
+      "Mangal ecological interactions database, network 1590 (badcock_1949). https://mangal.io/api/v2/network/1590 (digital copy of the food web)",
+      "GlobalWeb food web database, web 213 (stream fauna, River Dee, Wales). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1599",
+    "licenseNote": "Source & rights: Badcock (1949) is behind a paywall and was not read. The links come from the open Mangal database (dataset 160, network 1590, https://mangal.io/api/v2/network/1590).\nHow far it was checked: a second open copy, web 213 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 36 source nodes become 25. The curator joined kinds of animal with a similar life and diet; what each group holds is written on its page.\nLinks: 93 qualitative edges, none weighted.\nMethod: Mangal gives \"gut content\" for every link.\nLinks in the source: 138, which become 93 after merging.\nLevels set by the curator: protozoa, and the springtails, adult flies and small crustaceans, are set at 2, because the source records no food for them.\nGaps: the source records no predator for 14 of its 36 nodes. This shows how little was recorded, not that nothing eats them.\nFish size: the source gives the minnow size as 2.0–2.9 mm, which may be a slip for centimetres.\nPin: the point given by Mangal.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to gut contents in one study of these streams.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "encrusting-algae",
+      "displayName": "Diatoms & other encrusting algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The slippery film on stones. Functional group pooling three source groups: diatoms (mostly Cocconeis), desmids and other encrusting algae. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae that grow as threads. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-tissue",
+      "displayName": "Plant tissue",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pieces of larger plants found in the guts of stream animals. The source does not say here whether they were alive or dead. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus & ground-up matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling two source groups, detritus and pulverized masses, which means food too finely ground to name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "protozoa",
+      "displayName": "Protozoa",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled animals. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 26,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "fish-only-small-prey",
+      "displayName": "Springtails, adult flies & small crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups found only in the guts of the two fish. They are drawn together because the source gives them the same food and the same predators. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 6,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "baetis-mayflies",
+      "displayName": "Baetis mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small swimming mayfly larvae. Functional group for the genus Baetis, because the source gives no species name. Eats: Diatoms & other encrusting algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges, eaten by 11 kinds of animal in the source, more than any other animal. Functional group pooling the whole family, as the source does. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 45,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "blackfly-larvae",
+      "displayName": "Blackfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae that strain food from the current. Functional group for the genus Simulium, because the source gives no species name. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Chironomid larvae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 64,
+        "y": 56.5
+      }
+    },
+    {
+      "id": "plant-eating-stoneflies",
+      "displayName": "Plant-eating stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups, Leuctra and stoneflies that could not be named, which have the same foods. Eats: Filamentous algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 30,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "other-mayflies",
+      "displayName": "Other mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mayfly larvae the source did not name further. Functional group pooling all of them, as the source does. Eats: Diatoms & other encrusting algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "unhunted-mayflies",
+      "displayName": "Stone-clinging & Ephemerella mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three named mayflies with no recorded predator: Ecdyonurus venosus, Rhithrogena semicolorata and Ephemerella ignita. Ephemerella had also eaten midge larvae. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Chironomid larvae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 8,
+        "y": 56.5
+      }
+    },
+    {
+      "id": "chimarra-caddisfly",
+      "displayName": "Chimarra caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A caddisfly larva that nets fine particles, Chimarra marginata (spelt Chimarrha in the source). Eats: Diatoms & other encrusting algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Chimarra marginata"
+      ],
+      "layout": {
+        "x": 19,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "hydropsyche-caddisflies",
+      "displayName": "Hydropsyche caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.43,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larvae that spin nets in the current and catch plants and animals. Functional group for the genus Hydropsyche, because the source gives no species name. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Protozoa, Baetis mayflies, Chironomid larvae. Trophic level 2.43 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 65.7
+      }
+    },
+    {
+      "id": "rhyacophila-caddisfly",
+      "displayName": "Rhyacophila dorsalis caddisfly",
+      "kind": "species",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "A green larva that hunts without a case or net (Rhyacophila dorsalis). Eats: Baetis mayflies, Chironomid larvae, Blackfly larvae, Plant-eating stoneflies, Hydropsyche caddisflies. Trophic level 3.13 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhyacophila dorsalis"
+      ],
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "polycentropus-caddisfly",
+      "displayName": "Polycentropus caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly larva that hunts from a silk net (Polycentropus flavomaculatus). Eats: Plant tissue, Detritus & ground-up matter, Baetis mayflies, Chironomid larvae, Blackfly larvae, Other mayflies, Rhyacophila dorsalis caddisfly. Trophic level 2.90 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Polycentropus flavomaculatus"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "case-building-caddisflies",
+      "displayName": "Case-building caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups with no recorded predator: Glossosoma boltoni, Notidobia and Stenophylax stellatus. Stenophylax had also eaten midge larvae. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Chironomid larvae. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 42,
+        "y": 56.5
+      }
+    },
+    {
+      "id": "micronecta-bug",
+      "displayName": "Micronecta water bug",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A very small water boatman (Micronecta poweri). Its gut held only finely ground matter. Eats: Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Micronecta poweri"
+      ],
+      "layout": {
+        "x": 74,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Gammarus pulex",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "A freshwater shrimp-like animal. No predator is recorded for it here. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Chironomid larvae, Other mayflies. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gammarus pulex"
+      ],
+      "layout": {
+        "x": 89,
+        "y": 61.7
+      }
+    },
+    {
+      "id": "riffle-beetles",
+      "displayName": "Riffle beetles",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Life-stage group of small beetles of fast water: the adult and larva source groups of the riffle beetle family, pooled here. Eats: Diatoms & other encrusting algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "river-limpet",
+      "displayName": "River limpet",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small cap-shaped snail, Ancylastrum fluviatile in the source, now called Ancylus fluviatilis. Eats: Diatoms & other encrusting algae, Plant tissue, Detritus & ground-up matter. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ancylus fluviatilis"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "perla-stonefly",
+      "displayName": "Perla stonefly",
+      "kind": "species",
+      "trophicLevel": 2.95,
+      "functionalRole": "top-consumer",
+      "description": "A large hunting stonefly larva (Perla carlukiana in the source) with 8 kinds of food. Eats: Filamentous algae, Baetis mayflies, Chironomid larvae, Blackfly larvae, Plant-eating stoneflies, Other mayflies, Chimarra caddisfly, Hydropsyche caddisflies. Trophic level 2.95 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Perla carlukiana"
+      ],
+      "layout": {
+        "x": 51,
+        "y": 86.7
+      }
+    },
+    {
+      "id": "erpobdella-leech",
+      "displayName": "Erpobdella leech",
+      "kind": "species",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "A leech that swallows insect larvae, Erpobdella octoculata (spelt Herpodbella in the database). Eats: Baetis mayflies, Chironomid larvae, Blackfly larvae, Plant-eating stoneflies. Trophic level 3.05 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Erpobdella octoculata"
+      ],
+      "layout": {
+        "x": 40,
+        "y": 90.8
+      }
+    },
+    {
+      "id": "salmon-fry",
+      "displayName": "Atlantic salmon fry",
+      "kind": "species",
+      "trophicLevel": 2.82,
+      "functionalRole": "top-consumer",
+      "description": "Very young Atlantic salmon, up to 5 cm long. With 14 kinds of food they have the widest diet in the source. Eats: Diatoms & other encrusting algae, Filamentous algae, Protozoa, Springtails, adult flies & small crustaceans, Baetis mayflies, Chironomid larvae, Plant-eating stoneflies, Other mayflies, Chimarra caddisfly, Micronecta water bug, Riffle beetles. Trophic level 2.82 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo salar"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 81.5
+      }
+    },
+    {
+      "id": "minnow",
+      "displayName": "Minnow",
+      "kind": "species",
+      "trophicLevel": 2.56,
+      "functionalRole": "top-consumer",
+      "description": "A small fish (Phoxinus phoxinus) with 12 kinds of food in the source. Eats: Diatoms & other encrusting algae, Filamentous algae, Plant tissue, Detritus & ground-up matter, Protozoa, Springtails, adult flies & small crustaceans, Baetis mayflies, Chironomid larvae, Chimarra caddisfly. Trophic level 2.56 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Phoxinus phoxinus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 71.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "encrusting-algae",
+      "predator": "baetis-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "baetis-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "baetis-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "unhunted-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "unhunted-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "unhunted-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "unhunted-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "unhunted-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "chimarra-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hydropsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "rhyacophila-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "rhyacophila-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "rhyacophila-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-stoneflies",
+      "predator": "rhyacophila-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hydropsyche-caddisflies",
+      "predator": "rhyacophila-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "rhyacophila-caddisfly",
+      "predator": "polycentropus-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "case-building-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "case-building-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "case-building-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "case-building-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "case-building-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "micronecta-bug",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "riffle-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "riffle-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "riffle-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "river-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "river-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "river-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-stoneflies",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "chimarra-caddisfly",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "hydropsyche-caddisflies",
+      "predator": "perla-stonefly",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "erpobdella-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "erpobdella-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "erpobdella-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-stoneflies",
+      "predator": "erpobdella-leech",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-only-small-prey",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-eating-stoneflies",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "chimarra-caddisfly",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "micronecta-bug",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetles",
+      "predator": "salmon-fry",
+      "qualitative": true
+    },
+    {
+      "prey": "encrusting-algae",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-tissue",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-only-small-prey",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "minnow",
+      "qualitative": true
+    },
+    {
+      "prey": "chimarra-caddisfly",
+      "predator": "minnow",
+      "qualitative": true
+    }
+  ]
+}

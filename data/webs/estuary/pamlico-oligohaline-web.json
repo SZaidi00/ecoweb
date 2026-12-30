@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "id": "pamlico-oligohaline-web",
+    "name": "Pamlico River Estuary",
+    "location": "Pamlico River estuary, North Carolina, USA",
+    "biome": "estuary",
+    "lat": 35.20674,
+    "lng": -76.230878,
+    "provenance": "composite",
+    "tagline": "In this almost fresh estuary, two kinds of tiny copepod feed 5 kinds of fish and comb jelly",
+    "citations": [
+      "Copeland, B.J., Tenore, K.R. & Horton, D.B. (1974). Oligohaline regime. In: Odum, H.T., Copeland, B.J. & McMahan, E.A. (eds) Coastal Ecological Systems of the United States, Vol. 2, pp. 315–357. The Conservation Foundation, Washington, D.C.",
+      "Mangal ecological interactions database, network 28 (copeland_1974_19740101_28). https://mangal.io/api/v2/network/28 (digital copy of the food web)",
+      "GlobalWeb food web database, web 16 (Pamlico estuary, North Carolina). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://mangal.io/api/v2/network/28",
+    "licenseNote": "Source & rights: Copeland and co-authors (1974) is a government-backed book. The research notes for this project read its open scan at GovInfo and found the web in Figure 2 on page 318, called a simplified diagram of the main food web parts. The scan was not opened again for this build. The links come from the open Mangal database (dataset 13, network 28, https://mangal.io/api/v2/network/28).\nHow far it was checked: a second open copy, web 16 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 18 source nodes are kept one to one. None was merged or split.\nLinks: 38 qualitative edges, none weighted.\nMethod: Mangal gives no method for the links.\nWhat it shows: only the main parts of the food web, so many real links are missing.\nPin: the point given by Mangal, in the estuary.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the source is a simplified diagram in a review book and does not show that the links come from one study’s own fieldwork.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "dinoflagellates",
+      "displayName": "Dinoflagellates",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting single-celled algae. They feed the copepods, clams and mullet here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "benthic-diatoms",
+      "displayName": "Bottom-living diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae that grow on the mud in shallow water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "widgeon-grass",
+      "displayName": "Widgeon grass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "An underwater plant of brackish water, eaten only by blue crabs in this web. Functional group for the genus Ruppia, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plant and animal matter, eaten by clams and mullet here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "acartia",
+      "displayName": "Acartia tonsa copepod",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny drifting crustacean and food for 5 groups in this web. Eats: Dinoflagellates. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Acartia tonsa"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "harpacticoids",
+      "displayName": "Harpacticoid copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans that mostly live on the bottom, food for 5 groups here. Functional group pooling all of them, as the source does. Eats: Dinoflagellates. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "rangia-clams",
+      "displayName": "Rangia clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Clams of low-salt water that strain food from it. The blue crab is their only predator here. Functional group for the genus Rangia, because the source gives no species name. Eats: Dinoflagellates, Bottom-living diatoms, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Gammarus amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like crustaceans that feed on bottom-living diatoms here. Functional group for the genus Gammarus, because the source gives no species name. Eats: Bottom-living diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "grass-shrimp",
+      "displayName": "Grass shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small see-through shrimps. Functional group for the genus Palaemonetes, spelt Paleomonetes there, because the source gives no species name. Eats: Bottom-living diatoms. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "mullet",
+      "displayName": "Mullet",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fish that graze on diatoms, dinoflagellates and detritus. Functional group for the genus Mugil, because the source gives no species name. Eats: Dinoflagellates, Bottom-living diatoms, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 39.3
+      }
+    },
+    {
+      "id": "menhaden",
+      "displayName": "Menhaden",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish. Here they eat only copepods. Functional group for the genus Brevoortia, because the source gives no species name. Eats: Acartia tonsa copepod, Harpacticoid copepods. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "comb-jellies",
+      "displayName": "Comb jellies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "See-through animals that eat copepods. Nothing is recorded eating them here. Functional group pooling all Ctenophora, as the source does. Eats: Acartia tonsa copepod, Harpacticoid copepods. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "young-spot",
+      "displayName": "Young spot",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom-feeding fish. Functional group for the genus Leiostomus, because the source gives no species name. The source draws only the small ones. Eats: Acartia tonsa copepod, Harpacticoid copepods, Gammarus amphipods, Grass shrimp. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "croaker",
+      "displayName": "Croaker",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom-feeding fish with the same foods as young spot here. Functional group for the genus Micropogon, an older name for Micropogonias, because the source gives no species name. Eats: Acartia tonsa copepod, Harpacticoid copepods, Gammarus amphipods, Grass shrimp. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "young-flounder",
+      "displayName": "Young flounder",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small flatfish that eat copepods, amphipods and grass shrimps. Functional group for the genus Paralichthys, because the source gives no species name. The source draws only the small ones. Eats: Acartia tonsa copepod, Harpacticoid copepods, Gammarus amphipods, Grass shrimp. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "blue-crab",
+      "displayName": "Blue crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Swimming crabs that eat clams, amphipods, grass shrimps and widgeon grass here. Functional group for the genus Callinectes, because the source gives no species name. Eats: Widgeon grass, Rangia clams, Gammarus amphipods, Grass shrimp. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 62.7
+      }
+    },
+    {
+      "id": "striped-bass",
+      "displayName": "Striped bass",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "A large fish that moves between rivers and the sea. It eats mullet, menhaden, spot and croaker here. Functional group for the genus Roccus, an older name for Morone, because the source gives no species name. Eats: Mullet, Menhaden, Young spot, Croaker. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "sea-trout",
+      "displayName": "Sea trout",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Hunting fish of the drum family with the same prey as striped bass here. Functional group for the genus Cynoscion, because the source gives no species name. Eats: Mullet, Menhaden, Young spot, Croaker. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "dinoflagellates",
+      "predator": "acartia",
+      "qualitative": true
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "harpacticoids",
+      "qualitative": true
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "rangia-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "rangia-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "rangia-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "grass-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "acartia",
+      "predator": "menhaden",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "menhaden",
+      "qualitative": true
+    },
+    {
+      "prey": "acartia",
+      "predator": "comb-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "comb-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "acartia",
+      "predator": "young-spot",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "young-spot",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "young-spot",
+      "qualitative": true
+    },
+    {
+      "prey": "grass-shrimp",
+      "predator": "young-spot",
+      "qualitative": true
+    },
+    {
+      "prey": "acartia",
+      "predator": "croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "grass-shrimp",
+      "predator": "croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "acartia",
+      "predator": "young-flounder",
+      "qualitative": true
+    },
+    {
+      "prey": "harpacticoids",
+      "predator": "young-flounder",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "young-flounder",
+      "qualitative": true
+    },
+    {
+      "prey": "grass-shrimp",
+      "predator": "young-flounder",
+      "qualitative": true
+    },
+    {
+      "prey": "widgeon-grass",
+      "predator": "blue-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "rangia-clams",
+      "predator": "blue-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "blue-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "grass-shrimp",
+      "predator": "blue-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "menhaden",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "young-spot",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "croaker",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "menhaden",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "young-spot",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "croaker",
+      "predator": "sea-trout",
+      "qualitative": true
+    }
+  ]
+}
