@@ -6,7 +6,7 @@
 
 ## Access environment notes (verified 2026-12-24)
 
-- **Live EcoBase still unreachable:** `https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=459` timed out (`HTTP 000`) after 5 s this session; `ecobase.org` domain lapse and EcoBase TCP timeouts are documented in `verified/greece-cyprus-malta.md` and `verified/brazil-northeast-coast.md`.
+- **Live EcoBase still unreachable:** `https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=459` timed out (`HTTP 000`) after 5 s this session; `ecobase.org` domain lapse and EcoBase TCP timeouts are documented in `implemented/verified/greece-cyprus-malta.md` and `verified/brazil-northeast-coast.md`.
 - **Working matrix source (official EcoBase SOAP cache on GitHub, pinned commit):** `idocarmel1/GlobalPPREstimation` at commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`**, URL prefix `https://raw.githubusercontent.com/idocarmel1/GlobalPPREstimation/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/`:
   - Per-model input groups + diets (= `soap-client.php`): `models/459_459_Lesser_Antilles_(2001).json` — HTTP 200, **104,044 B**, sha256 **`ea225072a85e91ab3b1fb1c72fc540ab6a3241870952dbee518ffab44ea0e760`**; `group` array verified **`==`** `model_diet_datas.json['459']['group']`.
   - Combined caches re-downloaded and SHA-256 re-verified this session: `source_data/model_metadatas.json` sha256 `d4565656…` (`model_metadatas.json['459']['model']`), `source_data/model_diet_datas.json` sha256 `0291588b…`, `source_data/model_datas.json` sha256 `4842104a…` (official balanced `tl` per group = `soap-client_output.php`).

@@ -696,6 +696,26 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Lake Trichonis',
+    href: 'https://doi.org/10.3390/w13233329',
+    note: 'Petriki et al. 2021, Water 13(23):3329 (CC BY 4.0). Diets from Table A4. All 22 model groups are kept with 109 weighted links. Food taken outside the lake is left out, which is most of the diet for the water birds. Composite badge, because the diets were gathered from several studies.',
+  },
+  {
+    name: 'Pagasitikos Gulf',
+    href: 'https://doi.org/10.3389/fmars.2019.00648',
+    note: 'Dimarchopoulou et al. 2019, Frontiers in Marine Science 6:648 (CC BY 4.0). 31 groups are pooled into 25 nodes with 168 weighted links. In the printed diet table two columns stand one row too high and were moved down. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
+    name: 'Thermaikos Gulf',
+    href: 'https://doi.org/10.1016/j.ecss.2021.107667',
+    note: 'Dimarchopoulou et al. 2022, Estuarine, Coastal and Shelf Science 264:107667. The diet table of the supplement was used. 33 groups are pooled into 25 nodes with 169 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
+    name: 'Gulf of Corinth',
+    href: 'https://doi.org/10.1016/j.dsr.2025.104466',
+    note: 'Raptis et al. 2025, Deep Sea Research Part I 218:104466. The diet table of the supplement was used. 39 groups are pooled into 25 nodes with 183 weighted links. Composite badge, because the model’s diets come from many studies.',
+  },
+  {
     name: 'Gearagh Forest Floor',
     href: 'https://doi.org/10.1016/B978-0-12-381363-3.00004-6',
     note: 'McLaughlin, Jonsson & Emmerson 2010, Advances in Ecological Research 42:171–264 (paywalled; links from the CC BY 4.0 GATEWAy v1.0 database, food web Gearagh). 122 source entries are grouped into 25 nodes with 112 qualitative links. Composite badge, because 372 of the 383 source links come from published accounts.',
