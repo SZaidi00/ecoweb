@@ -1,0 +1,870 @@
+{
+  "meta": {
+    "id": "southern-scotia-sea-web",
+    "name": "Southern Scotia Sea",
+    "location": "Open water at the ice edge, southern Scotia Sea, Southern Ocean",
+    "biome": "marine",
+    "lat": -59.25,
+    "lng": -39.5,
+    "provenance": "empirical",
+    "tagline": "At the edge of the Antarctic sea ice, tiny copepods link drifting algae to deep-water fish",
+    "citations": [
+      "Hopkins, T.L., Ainley, D.G., Torres, J.J. & Lancraft, T.M. (1993). Trophic structure in open waters of the marginal ice zone in the Scotia-Weddell confluence region during spring (1983). Polar Biology 13(6): 389–397. https://doi.org/10.1007/BF01681980",
+      "Mangal ecological interactions database, network 1474 (hopkins_et_al_1993_19830101_1474). https://mangal.io/api/v2/network/1474 (digital copy of the food web)",
+      "GlobalWeb food web database, web 342 (marginal ice zone, Scotia-Weddell confluence). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1007/BF01681980",
+    "licenseNote": "Source & rights: Hopkins and co-authors (1993) is behind a paywall and was not read beyond its summary. The links come from the open Mangal database (dataset 102, network 1474, https://mangal.io/api/v2/network/1474).\nHow far it was checked: a second open copy, web 342 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 56 source nodes become 24. The source keeps 28 kinds of animal whose stomachs were opened apart from 28 kinds of food found in them, so the same animal can appear twice (for example krill). The curator joined these pairs and grouped the smaller copepods and single-celled life.\nLinks: 109 qualitative edges, none weighted.\nMethod: Mangal gives \"gut content\" for every link.\nLinks in the source: 178. They become 109 after merging. Links between two members of the same node are left out: 5 source links, all among copepods.\nNot weighted: Mangal gives the number of food items counted in the stomachs, not shares of the diet, so the links are drawn without weights.\nLevels set by the curator: shelled & naked protozoa, eggs & newly hatched crustaceans, oithona copepods, siphonophores, pelagobia worms, ostracods, larvaceans are set at 2, because the source records no food for them. Some of them hunt, so their true level is higher.\nPin: the point given by Mangal.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to gut contents in one study of these waters.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae with glassy shells. 19 of the 28 kinds of animal whose stomachs were studied had eaten them. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "other-algae",
+      "displayName": "Dinoflagellates & silicoflagellates",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling two source groups of drifting single-celled algae. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "moulted-krill-skins",
+      "displayName": "Shed krill skins",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Skins that krill leave behind as they grow, found in the stomachs of copepods, a krill and a fish. Functional group pooling all of it, called euphausiid molt debris in the source. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "protozoa",
+      "displayName": "Shelled & naked protozoa",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling four source groups of single-celled life: heliozoans, tintinnids, foraminiferans and radiolarians. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 65,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "eggs-nauplii",
+      "displayName": "Eggs & newly hatched crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups, invertebrate eggs and nauplii, found as food. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 21,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "oithona-copepods",
+      "displayName": "Oithona copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Very small copepods. Functional group for the genus Oithona, because the source gives no species name. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 6,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "oncaea-copepods",
+      "displayName": "Oncaea copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "primary-consumer",
+      "description": "Very small copepods. Functional group pooling the source food group Oncaea with Oncaea antarctica. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Eggs & newly hatched crustaceans, Oithona copepods. Trophic level 2.67 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 63.0
+      }
+    },
+    {
+      "id": "calanus-calanoides-copepods",
+      "displayName": "Calanus & Calanoides copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Large copepods full of oil. Functional group pooling the source food group of that name with Calanus propinquus and Calanoides acutus. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shelled & naked protozoa, Oithona copepods, Siphonophores. Trophic level 2.60 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 60.7
+      }
+    },
+    {
+      "id": "metridia-copepods",
+      "displayName": "Metridia copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods that eat algae and tiny animals. Functional group pooling the source food group Metridia with Metridia gerlachei and Metridia curticauda. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shelled & naked protozoa, Eggs & newly hatched crustaceans, Siphonophores. Trophic level 2.60 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 60.7
+      }
+    },
+    {
+      "id": "other-copepods",
+      "displayName": "Other copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.87,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling eight named copepods that mostly eat algae and small particles (among them Rhincalanus gigas and Pleuromamma robusta) with four source food groups: calanoids A, calanoids B, harpacticoids and unidentified copepods. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shed krill skins, Shelled & naked protozoa, Eggs & newly hatched crustaceans, Oithona copepods, Oncaea copepods, Metridia copepods, Siphonophores, Pelagobia worms, Sea butterflies. Trophic level 2.87 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "hunting-copepods",
+      "displayName": "Hunting copepods",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling Euchaeta antarctica and Heterorhabdus austrinus, two copepods that had eaten only other animals. Eats: Oithona copepods, Oncaea copepods, Calanus & Calanoides copepods, Metridia copepods, Other copepods, Pelagobia worms. Trophic level 3.46 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 89.1
+      }
+    },
+    {
+      "id": "siphonophores",
+      "displayName": "Siphonophores",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Jelly-like hunters related to jellyfish. They turned up as food in 10 kinds of animal. The source did not study what they eat. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 50,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "drifting-worms",
+      "displayName": "Pelagobia worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small bristle worms that drift in open water. Functional group for the genus Pelagobia, spelt Pelagobla in the database, because the source gives no species name. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 35,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "sea-butterflies",
+      "displayName": "Sea butterflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting snails that swim with wing-like feet. Functional group pooling the source food groups Limacina and Clio with Clio pyramidata. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Eggs & newly hatched crustaceans. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 51.8
+      }
+    },
+    {
+      "id": "salps",
+      "displayName": "Salps",
+      "kind": "functional-group",
+      "trophicLevel": 2.87,
+      "functionalRole": "primary-consumer",
+      "description": "See-through barrel-shaped animals that filter the water. Salpa thompsoni had 12 kinds of food. Functional group pooling it with the source food group Salps. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shelled & naked protozoa, Eggs & newly hatched crustaceans, Other copepods, Sea butterflies. Trophic level 2.87 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "ostracods",
+      "displayName": "Ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans in a two-part shell. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 79,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "larvaceans",
+      "displayName": "Larvaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tadpole-shaped drifters that filter food through a jelly house. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 94,
+        "y": 41.0
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the source food group euphausiids with three species: Antarctic krill (Euphausia superba), Euphausia frigida and Thysanoessa macrura. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shed krill skins, Shelled & naked protozoa, Eggs & newly hatched crustaceans, Oithona copepods, Oncaea copepods, Calanus & Calanoides copepods, Other copepods, Siphonophores, Pelagobia worms, Ostracods. Trophic level 2.93 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 71.6
+      }
+    },
+    {
+      "id": "hyperiid-amphipods",
+      "displayName": "Hyperiid amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small crustaceans that often ride on jelly animals. Functional group pooling the source food group with Vibilia stebbingi, which had eaten salps. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Diatoms, Dinoflagellates & silicoflagellates, Shelled & naked protozoa, Salps. Trophic level 2.72 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 64.7
+      }
+    },
+    {
+      "id": "arrow-worms",
+      "displayName": "Arrow worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Thin see-through hunters. Functional group pooling the source food group chaetognaths with Eukrohnia hamata, Sagitta gazellae and Sagitta marri. The source lists the animal once as food and again as an eater. Both are joined here. Eats: Oncaea copepods, Calanus & Calanoides copepods, Metridia copepods, Other copepods, Larvaceans, Krill. Trophic level 3.61 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "deep-sea-smelt",
+      "displayName": "Antarctic deep-sea smelt",
+      "kind": "species",
+      "trophicLevel": 3.38,
+      "functionalRole": "top-consumer",
+      "description": "A dark deep-water fish (Bathylagus antarcticus) with 15 kinds of food in the source. Eats: Shed krill skins, Shelled & naked protozoa, Oithona copepods, Oncaea copepods, Metridia copepods, Other copepods, Siphonophores, Pelagobia worms, Salps, Ostracods, Larvaceans, Krill, Hyperiid amphipods, Arrow worms. Trophic level 3.38 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Bathylagus antarcticus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 86.4
+      }
+    },
+    {
+      "id": "electrona-lanternfish",
+      "displayName": "Electrona lanternfish",
+      "kind": "species",
+      "trophicLevel": 3.54,
+      "functionalRole": "top-consumer",
+      "description": "A lanternfish (Electrona antarctica) with 13 kinds of food in the source. Eats: Calanus & Calanoides copepods, Metridia copepods, Other copepods, Siphonophores, Pelagobia worms, Sea butterflies, Salps, Ostracods, Larvaceans, Krill, Hyperiid amphipods, Arrow worms. Trophic level 3.54 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Electrona antarctica"
+      ],
+      "layout": {
+        "x": 93,
+        "y": 91.7
+      }
+    },
+    {
+      "id": "gymnoscopelus-lanternfish",
+      "displayName": "Gymnoscopelus lanternfish",
+      "kind": "species",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "A lanternfish (Gymnoscopelus braueri) with 14 kinds of food in the source. Eats: Oncaea copepods, Calanus & Calanoides copepods, Metridia copepods, Other copepods, Siphonophores, Pelagobia worms, Sea butterflies, Salps, Ostracods, Larvaceans, Krill, Hyperiid amphipods, Arrow worms. Trophic level 3.55 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gymnoscopelus braueri"
+      ],
+      "layout": {
+        "x": 70,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "notolepis-barracudina",
+      "displayName": "Antarctic jonasfish",
+      "kind": "species",
+      "trophicLevel": 3.59,
+      "functionalRole": "top-consumer",
+      "description": "A long thin fish (Notolepis coatsi) with 9 kinds of food in the source. Eats: Oithona copepods, Oncaea copepods, Calanus & Calanoides copepods, Metridia copepods, Other copepods, Pelagobia worms, Ostracods, Krill, Arrow worms. Trophic level 3.59 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Notolepis coatsi"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 93.3
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "diatoms",
+      "predator": "oncaea-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "oncaea-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "oncaea-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "calanus-calanoides-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "calanus-calanoides-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "calanus-calanoides-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "calanus-calanoides-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "calanus-calanoides-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "metridia-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "metridia-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "metridia-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "metridia-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "metridia-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "moulted-krill-skins",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-butterflies",
+      "predator": "other-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "hunting-copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "sea-butterflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "sea-butterflies",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "sea-butterflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-butterflies",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "moulted-krill-skins",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "eggs-nauplii",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "krill",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "hyperiid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "hyperiid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "hyperiid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "hyperiid-amphipods",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "larvaceans",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "arrow-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "moulted-krill-skins",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "larvaceans",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "hyperiid-amphipods",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-worms",
+      "predator": "deep-sea-smelt",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-butterflies",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "larvaceans",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "hyperiid-amphipods",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-worms",
+      "predator": "electrona-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "siphonophores",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-butterflies",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "larvaceans",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "hyperiid-amphipods",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-worms",
+      "predator": "gymnoscopelus-lanternfish",
+      "qualitative": true
+    },
+    {
+      "prey": "oithona-copepods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "oncaea-copepods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "calanus-calanoides-copepods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "metridia-copepods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "other-copepods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-worms",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "ostracods",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "krill",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-worms",
+      "predator": "notolepis-barracudina",
+      "qualitative": true
+    }
+  ]
+}

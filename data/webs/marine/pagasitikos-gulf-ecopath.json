@@ -1,0 +1,1247 @@
+{
+  "meta": {
+    "id": "pagasitikos-gulf-ecopath",
+    "name": "Pagasitikos Gulf",
+    "location": "Pagasitikos Gulf near Volos, central Aegean Sea, Greece",
+    "biome": "marine",
+    "lat": 39.215,
+    "lng": 23.017,
+    "provenance": "composite",
+    "tagline": "A Greek gulf closed to bottom trawls since 1966, where hake and anglerfish still hunt",
+    "citations": [
+      "Dimarchopoulou, D., Keramidas, I., Tsagarakis, K. & Tsikliras, A.C. (2019). Ecosystem models and effort simulations of an untrawled gulf in the central Aegean Sea. Frontiers in Marine Science 6: 648. https://doi.org/10.3389/fmars.2019.00648"
+    ],
+    "sourceUrl": "https://doi.org/10.3389/fmars.2019.00648",
+    "licenseNote": "Source & rights: Dimarchopoulou et al. (2019), Frontiers in Marine Science, CC BY 4.0.\nDiets: Supplementary Table A3. Biomass, food intake and trophic levels: Table 2 of the paper. Members of each group: Supplementary Table A1.\nNodes: 31 source groups become 25. Shrimps, crabs and Norway lobster are joined, and so are the two groups of octopus, cuttlefish and squid, the three groups of bottom fish, and mackerels with horse mackerels. All other groups keep their own node.\nLinks: 168 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nA slip in the printed table, and how it was fixed: in the last two columns, seabirds and dolphins, the numbers for fish and squid stand one row too high. As printed, those diets give trophic levels 2.39 and 4.60 instead of the 2.31 and 4.46 of Table 2. Moved one row down they give 2.31 and 4.46. No other move of up to three rows fits both.\nShares without a number: 44 grey cells stand for shares under 1% that the table does not print. They are left out. They would add 23 links that are not drawn here (eater: foods). Tunas, swordfish, bonito & amberjack: Bristle worms, European hake, Red mullets; Flatfish: Detritus, European sardine, Sharks & rays; Crabs, shrimps & Norway lobster: Fishing discards, Breams, gurnards & other bottom fish; Small bottom crustaceans: Fishing discards; Octopus, cuttlefish & squid: European hake, Blue whiting & poor cod, Red mullets; Dolphins: Flatfish; Sharks & rays: Mackerels & horse mackerels, Blue whiting & poor cod, Picarels & bogue; Loggerhead turtle: Breams, gurnards & other bottom fish, Red mullets; Anglerfish: Blue whiting & poor cod, Red mullets; European hake: Garfish, grey mullets & round sardinella, Small bottom crustaceans; Breams, gurnards & other bottom fish: Red mullets.\nLeft out: feeding within a node, in 14 nodes (up to 18%, for zooplankton). Food from outside the gulf, in 5 nodes (up to 10%). Weights are not rescaled.\nDiet totals: drawn diets add up to 0.82–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table differ from the printed ones by at most 0.03, once the repair and the grey cells are counted.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes the year 2008.\nPin: the middle of the gulf, taken from the model area in the EcoBase database.\nBadge: composite. A model like this fills its diets from many published studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. They are the only living plants in this model, so they carry the whole web. Functional group pooling all of it, as the source does. Biomass metric: 6.071 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 6.071
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. It feeds 8 groups here. Functional group pooling all of it, as the source does. Biomass metric: 31.44 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 31.44
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "discards",
+      "displayName": "Fishing discards",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fish that fishers throw back into the sea. They are 17% of the food of seabirds here. Functional group pooling all thrown-back catch, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals, and the most widely shared food of the gulf: 17 other groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 4.98 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Phytoplankton 60%, Detritus 22%. The table also gives 18% of feeding within the group itself, which is not drawn. Trophic level 2.22 comes from the source.",
+      "metrics": {
+        "biomass": 4.98
+      },
+      "layout": {
+        "x": 42,
+        "y": 38.3
+      }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Small bottom crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.21,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling amphipods, isopods, cumaceans and other small crustaceans of the sea floor, called benthic small crustaceans in the source. Biomass metric: 2.181 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Detritus 80.2%, Zooplankton 9.7%, Sea urchins, clams & other bottom animals 3%, Phytoplankton 2%, Bristle worms 2%. The table also gives 3% of feeding within the group itself, which is not drawn. Trophic level 2.21 comes from the source.",
+      "metrics": {
+        "biomass": 2.181
+      },
+      "layout": {
+        "x": 15,
+        "y": 38.1
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the sea floor. Functional group pooling all of them, called polychaetes in the source. Biomass metric: 14.47 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Detritus 81%, Sea urchins, clams & other bottom animals 6%. The table also gives 3% of feeding within the group itself, which is not drawn. Another 10% comes from outside the area (import), which is not drawn. Trophic level 2.10 comes from the source.",
+      "metrics": {
+        "biomass": 14.47
+      },
+      "layout": {
+        "x": 93,
+        "y": 35.3
+      }
+    },
+    {
+      "id": "crabs-shrimps-norway-lobster",
+      "displayName": "Crabs, shrimps & Norway lobster",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: shrimps, Norway lobster, and a mixed group of crabs with mantis shrimp and lobster. Diets and trophic levels are averaged by how much each eats. Biomass metric: 3.303 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Sea urchins, clams & other bottom animals 25.56%, Bristle worms 21.68%, Detritus 17.96%, Small bottom crustaceans 13.55%, Zooplankton 10.76%. The table also gives 8.681% of feeding within the group itself, which is not drawn. Another 0.9706% comes from outside the area (import), which is not drawn. Trophic level 3.01 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 3.303
+      },
+      "layout": {
+        "x": 80,
+        "y": 58.0
+      }
+    },
+    {
+      "id": "other-bottom-invertebrates",
+      "displayName": "Sea urchins, clams & other bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "The largest animal stock of the gulf, living mostly on detritus. Functional group pooling echinoderms, mollusks, peanut worms and other bottom animals without a group of their own, called benthic invertebrates in the source. Biomass metric: 25.35 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Detritus 90%, Bristle worms 2%. The table also gives 3% of feeding within the group itself, which is not drawn. Another 5% comes from outside the area (import), which is not drawn. Trophic level 2.05 comes from the source.",
+      "metrics": {
+        "biomass": 25.35
+      },
+      "layout": {
+        "x": 67,
+        "y": 34.1
+      }
+    },
+    {
+      "id": "octopus-cuttlefish-squid",
+      "displayName": "Octopus, cuttlefish & squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.74,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, one with octopuses and cuttlefish and one with squids. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.956 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: European sardine 19.55%, Zooplankton 15.92%, Small bottom crustaceans 13.02%, Sea urchins, clams & other bottom animals 11.44%, European anchovy 10.75%, Bristle worms 7.222%, Picarels & bogue 4.258%, Garfish, grey mullets & round sardinella 3.828%, Sharks & rays 1.548%, Crabs, shrimps & Norway lobster 1.113%, Breams, gurnards & other bottom fish 1.113%, Mackerels & horse mackerels 1.059%. The table also gives 5.977% of feeding within the group itself, which is not drawn. Trophic level 3.74 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.956
+      },
+      "layout": {
+        "x": 44,
+        "y": 76.1
+      }
+    },
+    {
+      "id": "red-mullets",
+      "displayName": "Red mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two bottom fish that dig for small animals, Mullus barbatus and Mullus surmuletus, as the source does. Biomass metric: 0.206 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Detritus 40%, Crabs, shrimps & Norway lobster 20.2%, Bristle worms 18%, Zooplankton 13.9%, Small bottom crustaceans 4%, Sea urchins, clams & other bottom animals 2.5%, Breams, gurnards & other bottom fish 1.4%. Trophic level 2.89 comes from the source.",
+      "metrics": {
+        "biomass": 0.206
+      },
+      "layout": {
+        "x": 54,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "anglerfish",
+      "displayName": "Anglerfish",
+      "kind": "functional-group",
+      "trophicLevel": 4.29,
+      "functionalRole": "top-consumer",
+      "description": "Hunters that lie still on the bottom and wait for prey. Hake are 18% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.422 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: European hake 18%, European anchovy 10.9%, Sea urchins, clams & other bottom animals 9%, European sardine 9%, Breams, gurnards & other bottom fish 8.6%, Picarels & bogue 8%, Bristle worms 6%, Mackerels & horse mackerels 6%, Sharks & rays 5%, Small bottom crustaceans 4%, Crabs, shrimps & Norway lobster 3.9%, Octopus, cuttlefish & squid 3%, Flatfish 2.8%, Zooplankton 1.8%. The table also gives 3.7% of feeding within the group itself, which is not drawn. Trophic level 4.29 comes from the source.",
+      "metrics": {
+        "biomass": 0.422
+      },
+      "layout": {
+        "x": 93,
+        "y": 89.8
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.63,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling soles, turbot, scaldfish and spotted flounder, as the source does. Biomass metric: 0.286 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Bristle worms 30.6%, Breams, gurnards & other bottom fish 19.6%, Zooplankton 12.7%, Small bottom crustaceans 11.5%, Crabs, shrimps & Norway lobster 5%, Sea urchins, clams & other bottom animals 4.3%, Octopus, cuttlefish & squid 4%, Phytoplankton 2.1%, Blue whiting & poor cod 1.5%, European anchovy 1%, Mackerels & horse mackerels 1%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 3.63 comes from the source.",
+      "metrics": {
+        "biomass": 0.286
+      },
+      "layout": {
+        "x": 67,
+        "y": 73.4
+      }
+    },
+    {
+      "id": "other-codlike-fish",
+      "displayName": "Blue whiting & poor cod",
+      "kind": "functional-group",
+      "trophicLevel": 3.93,
+      "functionalRole": "top-consumer",
+      "description": "Two relatives of the cod. Functional group pooling both, called other gadiforms in the source. Biomass metric: 0.4 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: European anchovy 18%, Breams, gurnards & other bottom fish 17%, Small bottom crustaceans 15%, Crabs, shrimps & Norway lobster 11%, Zooplankton 10%, Picarels & bogue 10%, European sardine 10%, Red mullets 5%, Fishing discards 1%, Sea urchins, clams & other bottom animals 1%, Octopus, cuttlefish & squid 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.93 comes from the source.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 34,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "european-hake",
+      "displayName": "European hake",
+      "kind": "species",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "A long hunting fish of deeper water (Merluccius merluccius). Anchovy and sardine together are 31.2% of its food. Biomass metric: 1.157 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: European anchovy 16.2%, Breams, gurnards & other bottom fish 15.1%, European sardine 15%, Zooplankton 13.7%, Octopus, cuttlefish & squid 13.2%, Crabs, shrimps & Norway lobster 7%, Picarels & bogue 5%, Flatfish 4%, Sea urchins, clams & other bottom animals 3%, Blue whiting & poor cod 2%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 4.16 comes from the source.",
+      "alsoKnownAs": [
+        "Merluccius merluccius"
+      ],
+      "metrics": {
+        "biomass": 1.157
+      },
+      "layout": {
+        "x": 60,
+        "y": 86.5
+      }
+    },
+    {
+      "id": "other-bottom-fish",
+      "displayName": "Breams, gurnards & other bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.53,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups, demersal fishes 1, 2 and 3, which the source sorted by what they eat. They also include gobies, wrasses, scorpionfish and conger. Diets and trophic levels are averaged by how much each eats. Biomass metric: 5.647 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 31.11%, Bristle worms 14.51%, Crabs, shrimps & Norway lobster 12.44%, Sea urchins, clams & other bottom animals 9.311%, Small bottom crustaceans 5.097%, Picarels & bogue 4.405%, European sardine 4.382%, Phytoplankton 2.887%, Garfish, grey mullets & round sardinella 1.668%, European anchovy 1.223%, Blue whiting & poor cod 0.4588%, Octopus, cuttlefish & squid 0.4435%, Mackerels & horse mackerels 0.1682%. The table also gives 11.04% of feeding within the group itself, which is not drawn. Trophic level 3.53 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 5.647
+      },
+      "layout": {
+        "x": 15,
+        "y": 70.9
+      }
+    },
+    {
+      "id": "picarels-bogue",
+      "displayName": "Picarels & bogue",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish that pick plankton from the water. Zooplankton is 90% of their food. Functional group pooling all of them, as the source does. Biomass metric: 1.878 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 90%, Small bottom crustaceans 5%, Bristle worms 4%, Crabs, shrimps & Norway lobster 1%. Trophic level 3.22 comes from the source.",
+      "metrics": {
+        "biomass": 1.878
+      },
+      "layout": {
+        "x": 38,
+        "y": 63.2
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.38,
+      "functionalRole": "top-consumer",
+      "description": "Hunters near the top of the web. Anglerfish are 15.7% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.454 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Anglerfish 15.7%, Zooplankton 10%, Sea urchins, clams & other bottom animals 10%, European hake 8%, Octopus, cuttlefish & squid 7%, European anchovy 6%, European sardine 6%, Flatfish 5.5%, Bristle worms 5%, Breams, gurnards & other bottom fish 5%, Crabs, shrimps & Norway lobster 3.7%, Small bottom crustaceans 3%, Red mullets 1.4%. The table also gives 13% of feeding within the group itself, which is not drawn. Trophic level 4.38 comes from the source.",
+      "metrics": {
+        "biomass": 0.454
+      },
+      "layout": {
+        "x": 70,
+        "y": 92.0
+      }
+    },
+    {
+      "id": "anchovy",
+      "displayName": "European anchovy",
+      "kind": "species",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small schooling fish (Engraulis encrasicolus) that eats only zooplankton here. 12 other groups eat it. Biomass metric: 3.11 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 100%. Trophic level 3.22 comes from the source.",
+      "alsoKnownAs": [
+        "Engraulis encrasicolus"
+      ],
+      "metrics": {
+        "biomass": 3.11
+      },
+      "layout": {
+        "x": 63,
+        "y": 63.2
+      }
+    },
+    {
+      "id": "sardine",
+      "displayName": "European sardine",
+      "kind": "species",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small schooling fish (Sardina pilchardus), with the largest stock of any single fish group in the source. 11 other groups eat it. Biomass metric: 5.161 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 84.9%, Phytoplankton 13.1%, Small bottom crustaceans 2%. Trophic level 3.06 comes from the source.",
+      "alsoKnownAs": [
+        "Sardina pilchardus"
+      ],
+      "metrics": {
+        "biomass": 5.161
+      },
+      "layout": {
+        "x": 27,
+        "y": 59.2
+      }
+    },
+    {
+      "id": "mackerels",
+      "displayName": "Mackerels & horse mackerels",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, one with mackerels and one with horse mackerels. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.684 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 53.25%, European sardine 11.63%, European anchovy 9.307%, Sea urchins, clams & other bottom animals 6.861%, Octopus, cuttlefish & squid 4.208%, Small bottom crustaceans 3.931%, Bristle worms 2.673%, Garfish, grey mullets & round sardinella 2%, Picarels & bogue 1.604%, Crabs, shrimps & Norway lobster 1.535%, Blue whiting & poor cod 1%, Flatfish 0.5346%, Breams, gurnards & other bottom fish 0.4654%. The table also gives 0.4654% of feeding within the group itself, which is not drawn. Trophic level 3.54 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.684
+      },
+      "layout": {
+        "x": 93,
+        "y": 71.1
+      }
+    },
+    {
+      "id": "other-small-surface-fish",
+      "displayName": "Garfish, grey mullets & round sardinella",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling these small fish of the open water, called other small pelagics in the source. Biomass metric: 1.2 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Zooplankton 80%, Small bottom crustaceans 15%, Detritus 2%, Phytoplankton 1%, Sea urchins, clams & other bottom animals 1%. Another 1% comes from outside the area (import), which is not drawn. Trophic level 3.18 comes from the source.",
+      "metrics": {
+        "biomass": 1.2
+      },
+      "layout": {
+        "x": 11,
+        "y": 62.2
+      }
+    },
+    {
+      "id": "larger-surface-fish",
+      "displayName": "Tunas, swordfish, bonito & amberjack",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "top-consumer",
+      "description": "Big hunters of the open water. Functional group pooling these fish with skipjack and bluefish, called other larger pelagics in the source. Biomass metric: 0.24 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: European anchovy 32.2%, European sardine 19.7%, Octopus, cuttlefish & squid 9.2%, Garfish, grey mullets & round sardinella 7.6%, Mackerels & horse mackerels 7.5%, Zooplankton 5%, Sea urchins, clams & other bottom animals 4.6%, Blue whiting & poor cod 2.2%, Crabs, shrimps & Norway lobster 1.7%, Picarels & bogue 1.5%, Breams, gurnards & other bottom fish 1.2%, Small bottom crustaceans 1%. The table also gives 5.1% of feeding within the group itself, which is not drawn. Trophic level 4.22 comes from the source.",
+      "metrics": {
+        "biomass": 0.24
+      },
+      "layout": {
+        "x": 41,
+        "y": 88.0
+      }
+    },
+    {
+      "id": "loggerhead-turtle",
+      "displayName": "Loggerhead turtle",
+      "kind": "species",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "A sea turtle (Caretta caretta) that cracks hard-shelled bottom animals. Nothing eats it here. Biomass metric: 0.02 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Sea urchins, clams & other bottom animals 32%, Bristle worms 18%, Crabs, shrimps & Norway lobster 13.8%, Fishing discards 12%, Zooplankton 5%, Picarels & bogue 5%, European sardine 5%, Mackerels & horse mackerels 5%, Octopus, cuttlefish & squid 2%, European anchovy 1%. Trophic level 3.30 comes from the source.",
+      "alsoKnownAs": [
+        "Caretta caretta"
+      ],
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 89,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 2.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Birds that live mostly on dead matter and discards in this model, which keeps their trophic level low. Functional group pooling shearwaters, storm petrels, gulls and shags, as the source does. Biomass metric: 0.001 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Detritus 60%, Fishing discards 17%, European sardine 5%, European anchovy 4%, Garfish, grey mullets & round sardinella 4%. Another 10% comes from outside the area (import), which is not drawn. Trophic level 2.31 comes from the source.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 31,
+        "y": 40.6
+      }
+    },
+    {
+      "id": "dolphins",
+      "displayName": "Dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.46,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level in the gulf. Functional group pooling common, striped and bottlenose dolphins, as the source does. Biomass metric: 0.02 t/km² (Table 2 of the source). Diet by weight, from Table A3 of the source: Breams, gurnards & other bottom fish 38.4%, Picarels & bogue 18.9%, Garfish, grey mullets & round sardinella 16%, Octopus, cuttlefish & squid 13.2%, Mackerels & horse mackerels 4.3%, European hake 4.2%, European sardine 3%, European anchovy 1.9%. Trophic level 4.46 comes from the source.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 15,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.6
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.22
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-crustaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-crustaceans",
+      "weight": 0.097
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "small-crustaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "small-crustaceans",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-crustaceans",
+      "weight": 0.802
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "flatfish",
+      "weight": 0.021
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flatfish",
+      "weight": 0.127
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "flatfish",
+      "weight": 0.115
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "flatfish",
+      "weight": 0.306
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "flatfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "flatfish",
+      "weight": 0.043
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "flatfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-codlike-fish",
+      "predator": "flatfish",
+      "weight": 0.015
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "flatfish",
+      "weight": 0.196
+    },
+    {
+      "prey": "anchovy",
+      "predator": "flatfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "mackerels",
+      "predator": "flatfish",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-bottom-fish",
+      "weight": 0.0289
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-bottom-fish",
+      "weight": 0.3111
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "other-bottom-fish",
+      "weight": 0.051
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "other-bottom-fish",
+      "weight": 0.1451
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "other-bottom-fish",
+      "weight": 0.1244
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "other-bottom-fish",
+      "weight": 0.0931
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "other-bottom-fish",
+      "weight": 0.0044
+    },
+    {
+      "prey": "other-codlike-fish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0046
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "other-bottom-fish",
+      "weight": 0.0441
+    },
+    {
+      "prey": "anchovy",
+      "predator": "other-bottom-fish",
+      "weight": 0.0122
+    },
+    {
+      "prey": "sardine",
+      "predator": "other-bottom-fish",
+      "weight": 0.0438
+    },
+    {
+      "prey": "mackerels",
+      "predator": "other-bottom-fish",
+      "weight": 0.0017
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "other-bottom-fish",
+      "weight": 0.0167
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sardine",
+      "weight": 0.131
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sardine",
+      "weight": 0.849
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "sardine",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-small-surface-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-small-surface-fish",
+      "weight": 0.8
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "other-small-surface-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "other-small-surface-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-small-surface-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crabs-shrimps-norway-lobster",
+      "weight": 0.1076
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "crabs-shrimps-norway-lobster",
+      "weight": 0.1355
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "crabs-shrimps-norway-lobster",
+      "weight": 0.2168
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "crabs-shrimps-norway-lobster",
+      "weight": 0.2556
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-shrimps-norway-lobster",
+      "weight": 0.1796
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.1592
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.1302
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0722
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0111
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.1144
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0111
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0426
+    },
+    {
+      "prey": "sharks-rays",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0155
+    },
+    {
+      "prey": "anchovy",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.1075
+    },
+    {
+      "prey": "sardine",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.1955
+    },
+    {
+      "prey": "mackerels",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0106
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "octopus-cuttlefish-squid",
+      "weight": 0.0383
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "red-mullets",
+      "weight": 0.139
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "red-mullets",
+      "weight": 0.04
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "red-mullets",
+      "weight": 0.18
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "red-mullets",
+      "weight": 0.202
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "red-mullets",
+      "weight": 0.025
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "red-mullets",
+      "weight": 0.014
+    },
+    {
+      "prey": "detritus",
+      "predator": "red-mullets",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anglerfish",
+      "weight": 0.018
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "anglerfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "anglerfish",
+      "weight": 0.06
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "anglerfish",
+      "weight": 0.039
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "anglerfish",
+      "weight": 0.09
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "anglerfish",
+      "weight": 0.03
+    },
+    {
+      "prey": "flatfish",
+      "predator": "anglerfish",
+      "weight": 0.028
+    },
+    {
+      "prey": "european-hake",
+      "predator": "anglerfish",
+      "weight": 0.18
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "anglerfish",
+      "weight": 0.086
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "anglerfish",
+      "weight": 0.08
+    },
+    {
+      "prey": "sharks-rays",
+      "predator": "anglerfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "anchovy",
+      "predator": "anglerfish",
+      "weight": 0.109
+    },
+    {
+      "prey": "sardine",
+      "predator": "anglerfish",
+      "weight": 0.09
+    },
+    {
+      "prey": "mackerels",
+      "predator": "anglerfish",
+      "weight": 0.06
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-codlike-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "other-codlike-fish",
+      "weight": 0.15
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "other-codlike-fish",
+      "weight": 0.11
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "other-codlike-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "other-codlike-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "red-mullets",
+      "predator": "other-codlike-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "other-codlike-fish",
+      "weight": 0.17
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "other-codlike-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "anchovy",
+      "predator": "other-codlike-fish",
+      "weight": 0.18
+    },
+    {
+      "prey": "sardine",
+      "predator": "other-codlike-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "discards",
+      "predator": "other-codlike-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "european-hake",
+      "weight": 0.137
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "european-hake",
+      "weight": 0.07
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "european-hake",
+      "weight": 0.03
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "european-hake",
+      "weight": 0.132
+    },
+    {
+      "prey": "flatfish",
+      "predator": "european-hake",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-codlike-fish",
+      "predator": "european-hake",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "european-hake",
+      "weight": 0.151
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "european-hake",
+      "weight": 0.05
+    },
+    {
+      "prey": "anchovy",
+      "predator": "european-hake",
+      "weight": 0.162
+    },
+    {
+      "prey": "sardine",
+      "predator": "european-hake",
+      "weight": 0.15
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "picarels-bogue",
+      "weight": 0.9
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "picarels-bogue",
+      "weight": 0.05
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "picarels-bogue",
+      "weight": 0.04
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "picarels-bogue",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharks-rays",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "sharks-rays",
+      "weight": 0.03
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "sharks-rays",
+      "weight": 0.05
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "sharks-rays",
+      "weight": 0.037
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "sharks-rays",
+      "weight": 0.1
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "sharks-rays",
+      "weight": 0.07
+    },
+    {
+      "prey": "red-mullets",
+      "predator": "sharks-rays",
+      "weight": 0.014
+    },
+    {
+      "prey": "anglerfish",
+      "predator": "sharks-rays",
+      "weight": 0.157
+    },
+    {
+      "prey": "flatfish",
+      "predator": "sharks-rays",
+      "weight": 0.055
+    },
+    {
+      "prey": "european-hake",
+      "predator": "sharks-rays",
+      "weight": 0.08
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "sharks-rays",
+      "weight": 0.05
+    },
+    {
+      "prey": "anchovy",
+      "predator": "sharks-rays",
+      "weight": 0.06
+    },
+    {
+      "prey": "sardine",
+      "predator": "sharks-rays",
+      "weight": 0.06
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anchovy",
+      "weight": 1.0
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mackerels",
+      "weight": 0.5325
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "mackerels",
+      "weight": 0.0393
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "mackerels",
+      "weight": 0.0267
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "mackerels",
+      "weight": 0.0153
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "mackerels",
+      "weight": 0.0686
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "mackerels",
+      "weight": 0.0421
+    },
+    {
+      "prey": "flatfish",
+      "predator": "mackerels",
+      "weight": 0.0053
+    },
+    {
+      "prey": "other-codlike-fish",
+      "predator": "mackerels",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "mackerels",
+      "weight": 0.0047
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "mackerels",
+      "weight": 0.016
+    },
+    {
+      "prey": "anchovy",
+      "predator": "mackerels",
+      "weight": 0.0931
+    },
+    {
+      "prey": "sardine",
+      "predator": "mackerels",
+      "weight": 0.1163
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "mackerels",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "larger-surface-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "larger-surface-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "larger-surface-fish",
+      "weight": 0.017
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "larger-surface-fish",
+      "weight": 0.046
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "larger-surface-fish",
+      "weight": 0.092
+    },
+    {
+      "prey": "other-codlike-fish",
+      "predator": "larger-surface-fish",
+      "weight": 0.022
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "larger-surface-fish",
+      "weight": 0.012
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "larger-surface-fish",
+      "weight": 0.015
+    },
+    {
+      "prey": "anchovy",
+      "predator": "larger-surface-fish",
+      "weight": 0.322
+    },
+    {
+      "prey": "sardine",
+      "predator": "larger-surface-fish",
+      "weight": 0.197
+    },
+    {
+      "prey": "mackerels",
+      "predator": "larger-surface-fish",
+      "weight": 0.075
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "larger-surface-fish",
+      "weight": 0.076
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "loggerhead-turtle",
+      "weight": 0.18
+    },
+    {
+      "prey": "crabs-shrimps-norway-lobster",
+      "predator": "loggerhead-turtle",
+      "weight": 0.138
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "loggerhead-turtle",
+      "weight": 0.32
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "loggerhead-turtle",
+      "weight": 0.02
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "anchovy",
+      "predator": "loggerhead-turtle",
+      "weight": 0.01
+    },
+    {
+      "prey": "sardine",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "mackerels",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "discards",
+      "predator": "loggerhead-turtle",
+      "weight": 0.12
+    },
+    {
+      "prey": "other-bottom-invertebrates",
+      "predator": "bristle-worms",
+      "weight": 0.06
+    },
+    {
+      "prey": "detritus",
+      "predator": "bristle-worms",
+      "weight": 0.81
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-invertebrates",
+      "weight": 0.9
+    },
+    {
+      "prey": "octopus-cuttlefish-squid",
+      "predator": "dolphins",
+      "weight": 0.132
+    },
+    {
+      "prey": "european-hake",
+      "predator": "dolphins",
+      "weight": 0.042
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "dolphins",
+      "weight": 0.384
+    },
+    {
+      "prey": "picarels-bogue",
+      "predator": "dolphins",
+      "weight": 0.189
+    },
+    {
+      "prey": "anchovy",
+      "predator": "dolphins",
+      "weight": 0.019
+    },
+    {
+      "prey": "sardine",
+      "predator": "dolphins",
+      "weight": 0.03
+    },
+    {
+      "prey": "mackerels",
+      "predator": "dolphins",
+      "weight": 0.043
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "dolphins",
+      "weight": 0.16
+    },
+    {
+      "prey": "anchovy",
+      "predator": "seabirds",
+      "weight": 0.04
+    },
+    {
+      "prey": "sardine",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-small-surface-fish",
+      "predator": "seabirds",
+      "weight": 0.04
+    },
+    {
+      "prey": "discards",
+      "predator": "seabirds",
+      "weight": 0.17
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.6
+    }
+  ]
+}

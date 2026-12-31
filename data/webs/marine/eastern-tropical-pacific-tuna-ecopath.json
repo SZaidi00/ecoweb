@@ -1,0 +1,1264 @@
+{
+  "meta": {
+    "id": "eastern-tropical-pacific-tuna-ecopath",
+    "name": "Eastern Tropical Pacific Tuna Grounds",
+    "location": "Open ocean between 20°N and 20°S, eastern tropical Pacific",
+    "biome": "marine",
+    "lat": 5.0,
+    "lng": -115.0,
+    "provenance": "composite",
+    "tagline": "Tuna, dolphins, billfish and sharks share one open ocean, all fed by the tiniest plankton",
+    "citations": [
+      "Olson, R.J. & Watters, G.M. (2003). A model of the pelagic ecosystem in the eastern tropical Pacific Ocean. Inter-American Tropical Tuna Commission Bulletin 22(3): 135–218. https://www.iattc.org/GetAttachment/e121271c-ffc6-4fbd-9451-b95b6cd5163b/Vol-22-No-3-2003-OLSON,-ROBERT-J-,-and-GEORGE-W-WATTERS_A-model-of-the-pelagic-ecosystem-in-the-eastern-tropical-Pacific-Ocean.pdf"
+    ],
+    "sourceUrl": "https://www.iattc.org/GetAttachment/e121271c-ffc6-4fbd-9451-b95b6cd5163b/Vol-22-No-3-2003-OLSON,-ROBERT-J-,-and-GEORGE-W-WATTERS_A-model-of-the-pelagic-ecosystem-in-the-eastern-tropical-Pacific-Ocean.pdf",
+    "licenseNote": "Source & rights: Olson & Watters (2003), an open bulletin of the Inter-American Tropical Tuna Commission.\nDiets: Table 3a, pages 158–159, the final model (ETP7). The Spanish copy, Table 3b, has the same 315 numbers. Biomass, food intake and trophic levels: Table 2a, page 156.\nAn error in the printed table, and how it was fixed: nine columns do not add up to 1 in either language. Five numbers stand one column too far to the left or right: one in the row for small bigeye tuna and four in the row for midwater fishes. Moved to the next column, all columns add up to 1.00 and every trophic level agrees with Table 2a to 0.01. The numbers themselves were not changed.\nNodes: 38 source groups become 25. Detritus is left out, because nothing eats it in the model. Size groups of the same fish are joined, and so are billfishes, dorado with wahoo, albacore with bluefin tuna, and the two seabird groups.\nLinks: 170 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 8 nodes (Yellowfin tuna 0.1%, Marlins, sailfish & swordfish 0.9462%, Dorado & wahoo 2.615%, Skipjack tuna 0.1%, Frigate & bullet tunas 5%, Jacks, bonitos & snake mackerels 1%, Sardines, driftfishes & other small fish 4%, Squids & open-water octopods 15%). Food from outside the area, 17.23% of the diet of albacore and bluefin tuna. 0 shares under 0.005%. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.83–1.00; the gaps are the parts left out.\nBiomass: tonnes per square kilometre, changed from tonnes per million square kilometres.\nPin: a point inside the model area, which runs from 20°N to 20°S and from 150°W to the shelf edge of the Americas.\nBadge: composite. The model joins diet studies by many authors with estimates.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "large-phytoplankton",
+      "displayName": "Large phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae big enough for small animals to eat whole. Functional group pooling diatoms, dinoflagellates and green algae, as the source does. Biomass metric: 0.426091 t/km² (Table 2a of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 0.426091
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tiny-producers",
+      "displayName": "Tiny producers of the plankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest living things in the web, and the ones that make most of its food. Functional group pooling Prochlorococcus, Synechococcus and other tiny algae with bacteria, as the source does. Biomass metric: 2.99917 t/km² (Table 2a of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 2.999171
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled hunters and newly hatched crustaceans. In this model they are the only eaters of the tiny producers. Functional group pooling all of them, as the source does. Biomass metric: 0.826422 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Tiny producers of the plankton 100%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 0.826422
+      },
+      "layout": {
+        "x": 68,
+        "y": 28.4
+      }
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Mesozooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Copepods, young krill, arrow worms, jellies and fish larvae. Functional group pooling all of them, as the source does. Biomass metric: 0.706706 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Microzooplankton 69.6%, Large phytoplankton 30.4%. Trophic level 2.70 comes from the source.",
+      "metrics": {
+        "biomass": 0.706706
+      },
+      "layout": {
+        "x": 32,
+        "y": 42.6
+      }
+    },
+    {
+      "id": "pelagic-crabs",
+      "displayName": "Open-water crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three crabs that live in open water, among them the red crab Pleuroncodes planipes, as the source does. Biomass metric: 0.119693 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 45.6%, Microzooplankton 26.4%, Large phytoplankton 10%, Sardines, driftfishes & other small fish 10%, Bristlemouths & lanternfishes 7%, Squids & open-water octopods 1%. Trophic level 3.46 comes from the source.",
+      "metrics": {
+        "biomass": 0.119693
+      },
+      "layout": {
+        "x": 44,
+        "y": 58.1
+      }
+    },
+    {
+      "id": "small-surface-fish",
+      "displayName": "Sardines, driftfishes & other small fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the small fishes near the surface, such as sardines, anchovies, driftfishes, triggerfishes and chub mackerel, as the source does. Biomass metric: 2.24853 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 47.5%, Microzooplankton 28%, Large phytoplankton 20%, Open-water crabs 0.5%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 3.19 comes from the source.",
+      "metrics": {
+        "biomass": 2.248532
+      },
+      "layout": {
+        "x": 15,
+        "y": 52.6
+      }
+    },
+    {
+      "id": "midwater-fish",
+      "displayName": "Bristlemouths & lanternfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish of the dim midwater. Functional group pooling all mesopelagic fishes, as the source does. Biomass metric: 2 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 64%, Microzooplankton 36%. Trophic level 3.45 comes from the source.",
+      "metrics": {
+        "biomass": 2.0
+      },
+      "layout": {
+        "x": 70,
+        "y": 57.9
+      }
+    },
+    {
+      "id": "flyingfishes",
+      "displayName": "Flyingfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that glide over the waves. They are 32.51% of the food of dorado and wahoo. Functional group pooling all of them, as the source does. Biomass metric: 0.160603 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 60.2%, Microzooplankton 39.8%. Trophic level 3.42 comes from the source.",
+      "metrics": {
+        "biomass": 0.160603
+      },
+      "layout": {
+        "x": 93,
+        "y": 57.3
+      }
+    },
+    {
+      "id": "squid-octopus",
+      "displayName": "Squids & open-water octopods",
+      "kind": "functional-group",
+      "trophicLevel": 4.4,
+      "functionalRole": "top-consumer",
+      "description": "Soft-bodied hunters eaten by 17 other groups here. They are 64.6% of the food of toothed whales. Functional group pooling all cephalopods, as the source does. Biomass metric: 1.1048 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Bristlemouths & lanternfishes 42%, Sardines, driftfishes & other small fish 25%, Mesozooplankton 7.2%, Microzooplankton 4.8%, Open-water crabs 3%, Flyingfishes 3%. The table also gives 15% of feeding within the group itself, which is not drawn. Trophic level 4.40 comes from the source.",
+      "metrics": {
+        "biomass": 1.104801
+      },
+      "layout": {
+        "x": 19,
+        "y": 77.3
+      }
+    },
+    {
+      "id": "manta-rays",
+      "displayName": "Manta ray",
+      "kind": "species",
+      "trophicLevel": 3.68,
+      "functionalRole": "intermediate-consumer",
+      "description": "A giant ray that strains small animals from the water (Manta birostris in the source, now Mobula birostris). Nothing eats it in this model. Biomass metric: 0.00023 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 45%, Microzooplankton 30%, Sardines, driftfishes & other small fish 15%, Open-water crabs 5%, Squids & open-water octopods 5%. Trophic level 3.68 comes from the source.",
+      "alsoKnownAs": [
+        "Mobula birostris",
+        "Manta birostris"
+      ],
+      "metrics": {
+        "biomass": 0.00023
+      },
+      "layout": {
+        "x": 34,
+        "y": 62.6
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Blue & Bryde’s whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two whales, as the source does. Other baleen whales pass through, but they do not feed here. Biomass metric: 0.0091 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 84%, Sardines, driftfishes & other small fish 11.4%, Open-water crabs 2.6%, Squids & open-water octopods 2%. Trophic level 3.81 comes from the source.",
+      "metrics": {
+        "biomass": 0.0091
+      },
+      "layout": {
+        "x": 11,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "sea-turtles",
+      "displayName": "Sea turtles",
+      "kind": "functional-group",
+      "trophicLevel": 3.62,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling olive ridley, green and loggerhead turtles, as the source does. Biomass metric: 0.00026 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 46.9%, Microzooplankton 30.1%, Open-water crabs 10%, Sardines, driftfishes & other small fish 5%, Squids & open-water octopods 5%, Large phytoplankton 3%. Trophic level 3.62 comes from the source.",
+      "metrics": {
+        "biomass": 0.00026
+      },
+      "layout": {
+        "x": 60,
+        "y": 61.4
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.58,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups: birds that chase fish, such as boobies, frigatebirds and shearwaters, and small storm petrels and phalaropes. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.000723 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Flyingfishes 45.64%, Squids & open-water octopods 29.05%, Bristlemouths & lanternfishes 9.253%, Mesozooplankton 6.635%, Sardines, driftfishes & other small fish 5%, Microzooplankton 4.423%. Trophic level 4.58 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.000723
+      },
+      "layout": {
+        "x": 6,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "spotted-dolphin",
+      "displayName": "Pantropical spotted dolphin",
+      "kind": "species",
+      "trophicLevel": 5.03,
+      "functionalRole": "top-consumer",
+      "description": "A dolphin (Stenella attenuata) that swims together with yellowfin tuna, so tuna boats look for it. Squids are 59.7% of its food. Biomass metric: 0.0035 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Squids & open-water octopods 59.7%, Bristlemouths & lanternfishes 15.8%, Sardines, driftfishes & other small fish 8.8%, Flyingfishes 7%, Frigate & bullet tunas 5.8%, Dorado & wahoo 1.1%, Jacks, bonitos & snake mackerels 1%, Mesozooplankton 0.6%, Microzooplankton 0.1%, Skipjack tuna 0.1%. Trophic level 5.03 comes from the source.",
+      "alsoKnownAs": [
+        "Stenella attenuata"
+      ],
+      "metrics": {
+        "biomass": 0.0035
+      },
+      "layout": {
+        "x": 39,
+        "y": 90.1
+      }
+    },
+    {
+      "id": "other-dolphins",
+      "displayName": "Spinner, striped & common dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.65,
+      "functionalRole": "top-consumer",
+      "description": "Dolphins that dive for fish of the dim midwater. Functional group pooling five species, called mesopelagic dolphins in the source. Biomass metric: 0.017 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Bristlemouths & lanternfishes 54.1%, Squids & open-water octopods 25.3%, Sardines, driftfishes & other small fish 17.6%, Open-water crabs 2%, Frigate & bullet tunas 1%. Trophic level 4.65 comes from the source.",
+      "metrics": {
+        "biomass": 0.017
+      },
+      "layout": {
+        "x": 29,
+        "y": 82.4
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales & large dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 5.22,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling the sperm whale, beaked whales, killer whale, pilot whale and large dolphins such as the bottlenose, as the source does. Nothing eats them here. Biomass metric: 0.031 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Squids & open-water octopods 64.6%, Sardines, driftfishes & other small fish 9%, Frigate & bullet tunas 6%, Jacks, bonitos & snake mackerels 5%, Skipjack tuna 4%, Bristlemouths & lanternfishes 3.8%, Dorado & wahoo 2.5%, Flyingfishes 2%, Bigeye tuna 2%, Albacore & Pacific bluefin tuna 0.6%, Yellowfin tuna 0.5%. Trophic level 5.22 comes from the source.",
+      "metrics": {
+        "biomass": 0.031
+      },
+      "layout": {
+        "x": 93,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "yellowfin-tuna",
+      "displayName": "Yellowfin tuna",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.61,
+      "functionalRole": "top-consumer",
+      "description": "The main catch of the tuna fleet (Thunnus albacares). Life-stage group: the large and small fish of the source, split at 90 cm, are pooled here. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.0147 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Sardines, driftfishes & other small fish 33.69%, Frigate & bullet tunas 27.82%, Bristlemouths & lanternfishes 16.97%, Squids & open-water octopods 12.19%, Flyingfishes 6.313%, Jacks, bonitos & snake mackerels 1.103%, Open-water crabs 0.9194%, Skipjack tuna 0.321%, Dorado & wahoo 0.1613%, Mesozooplankton 0.1597%, Albacore & Pacific bluefin tuna 0.1403%, Microzooplankton 0.1%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 4.61 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Thunnus albacares"
+      ],
+      "metrics": {
+        "biomass": 0.0147
+      },
+      "layout": {
+        "x": 94,
+        "y": 81.6
+      }
+    },
+    {
+      "id": "bigeye-tuna",
+      "displayName": "Bigeye tuna",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.81,
+      "functionalRole": "top-consumer",
+      "description": "A tuna of deeper water (Thunnus obesus). Life-stage group: the large and small fish of the source, split at 80 cm, are pooled here. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.019 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Squids & open-water octopods 38.38%, Bristlemouths & lanternfishes 36.48%, Sardines, driftfishes & other small fish 16.38%, Jacks, bonitos & snake mackerels 3.863%, Open-water crabs 2%, Flyingfishes 1.983%, Frigate & bullet tunas 0.8667%, Albacore & Pacific bluefin tuna 0.04333%. Trophic level 4.81 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Thunnus obesus"
+      ],
+      "metrics": {
+        "biomass": 0.019
+      },
+      "layout": {
+        "x": 50,
+        "y": 85.6
+      }
+    },
+    {
+      "id": "skipjack-tuna",
+      "displayName": "Skipjack tuna",
+      "kind": "species",
+      "trophicLevel": 4.57,
+      "functionalRole": "top-consumer",
+      "description": "A small, fast-growing tuna (Katsuwonus pelamis). Biomass metric: 0.026443 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Sardines, driftfishes & other small fish 31.2%, Squids & open-water octopods 30.3%, Bristlemouths & lanternfishes 17.6%, Frigate & bullet tunas 7.7%, Mesozooplankton 6.9%, Microzooplankton 4.6%, Flyingfishes 1.2%, Open-water crabs 0.3%, Yellowfin tuna 0.1%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 4.57 comes from the source.",
+      "alsoKnownAs": [
+        "Katsuwonus pelamis"
+      ],
+      "metrics": {
+        "biomass": 0.026443
+      },
+      "layout": {
+        "x": 61,
+        "y": 80.8
+      }
+    },
+    {
+      "id": "albacore-bluefin",
+      "displayName": "Albacore & Pacific bluefin tuna",
+      "kind": "functional-group",
+      "trophicLevel": 4.54,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups, one for each tuna. Bluefin tuna find two thirds of their food outside the area. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.004426 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Sardines, driftfishes & other small fish 45.07%, Squids & open-water octopods 18.72%, Frigate & bullet tunas 7.494%, Open-water crabs 3.77%, Flyingfishes 3.708%, Jacks, bonitos & snake mackerels 2.367%, Mesozooplankton 0.745%, Bristlemouths & lanternfishes 0.7416%, Skipjack tuna 0.2258%. Another 17.23% comes from outside the area (import), which is not drawn. Trophic level 4.54 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.004426
+      },
+      "layout": {
+        "x": 81,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "frigate-bullet-tunas",
+      "displayName": "Frigate & bullet tunas",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Small tunas of the genus Auxis that link plankton to big hunters. They are 27.82% of the food of yellowfin tuna. Functional group pooling all of them, as the source does. Biomass metric: 0.143246 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Mesozooplankton 48.2%, Sardines, driftfishes & other small fish 25%, Microzooplankton 14.6%, Flyingfishes 3%, Squids & open-water octopods 3%, Bristlemouths & lanternfishes 1%, Yellowfin tuna 0.1%, Skipjack tuna 0.1%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 3.86 comes from the source.",
+      "metrics": {
+        "biomass": 0.143246
+      },
+      "layout": {
+        "x": 89,
+        "y": 66.3
+      }
+    },
+    {
+      "id": "other-hunting-fish",
+      "displayName": "Jacks, bonitos & snake mackerels",
+      "kind": "functional-group",
+      "trophicLevel": 4.33,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling several middle-sized hunting fishes, called miscellaneous piscivores in the source. Biomass metric: 0.016536 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Sardines, driftfishes & other small fish 43%, Open-water crabs 18%, Frigate & bullet tunas 8%, Bristlemouths & lanternfishes 7%, Mesozooplankton 6.6%, Squids & open-water octopods 6%, Flyingfishes 5%, Microzooplankton 4.4%, Yellowfin tuna 0.9%, Albacore & Pacific bluefin tuna 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 4.33 comes from the source.",
+      "metrics": {
+        "biomass": 0.016536
+      },
+      "layout": {
+        "x": 41,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "dorado-wahoo",
+      "displayName": "Dorado & wahoo",
+      "kind": "functional-group",
+      "trophicLevel": 4.66,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling four source groups: large and small dorado (Coryphaena), and large and small wahoo (Acanthocybium solandri). Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.006048 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Flyingfishes 32.51%, Sardines, driftfishes & other small fish 22.78%, Squids & open-water octopods 13.4%, Frigate & bullet tunas 9.099%, Bristlemouths & lanternfishes 8.917%, Jacks, bonitos & snake mackerels 7.091%, Open-water crabs 1.747%, Yellowfin tuna 1.266%, Skipjack tuna 0.4674%, Bigeye tuna 0.07436%, Albacore & Pacific bluefin tuna 0.03657%. The table also gives 2.615% of feeding within the group itself, which is not drawn. Trophic level 4.66 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.006048
+      },
+      "layout": {
+        "x": 71,
+        "y": 82.6
+      }
+    },
+    {
+      "id": "billfishes",
+      "displayName": "Marlins, sailfish & swordfish",
+      "kind": "functional-group",
+      "trophicLevel": 5.08,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling six source groups: large and small marlins, sailfish and swordfish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.001028 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Frigate & bullet tunas 16.12%, Sardines, driftfishes & other small fish 15.98%, Yellowfin tuna 15.26%, Squids & open-water octopods 12.62%, Skipjack tuna 12.27%, Bristlemouths & lanternfishes 7.852%, Dorado & wahoo 6.849%, Jacks, bonitos & snake mackerels 6.234%, Bigeye tuna 2.024%, Mesozooplankton 1.754%, Spinner, striped & common dolphins 0.6263%, Albacore & Pacific bluefin tuna 0.6073%, Flyingfishes 0.3131%, Microzooplankton 0.3096%, Pantropical spotted dolphin 0.1566%, Sharks 0.07619%. The table also gives 0.9462% of feeding within the group itself, which is not drawn. Trophic level 5.08 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.001028
+      },
+      "layout": {
+        "x": 67,
+        "y": 91.1
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Sharks",
+      "kind": "life-stage-group",
+      "trophicLevel": 5.06,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: the large and small sharks of the source, split at 150 cm, are pooled here. They include silky, blue, mako and hammerhead sharks. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.00067 t/km² (Table 2a of the source). Diet by weight, from Table 3a of the source: Sardines, driftfishes & other small fish 29.98%, Yellowfin tuna 23.5%, Skipjack tuna 13.37%, Squids & open-water octopods 10.7%, Dorado & wahoo 5.634%, Frigate & bullet tunas 4.878%, Jacks, bonitos & snake mackerels 3.823%, Bigeye tuna 1.512%, Open-water crabs 1.311%, Spinner, striped & common dolphins 1.301%, Flyingfishes 1.056%, Albacore & Pacific bluefin tuna 0.7887%, Marlins, sailfish & swordfish 0.7%, Bristlemouths & lanternfishes 0.6124%, Sea turtles 0.334%, Pantropical spotted dolphin 0.2557%, Seabirds 0.2443%. Trophic level 5.06 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.00067
+      },
+      "layout": {
+        "x": 15,
+        "y": 90.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "flyingfishes",
+      "predator": "seabirds",
+      "weight": 0.4564
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "seabirds",
+      "weight": 0.05
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "seabirds",
+      "weight": 0.0925
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "seabirds",
+      "weight": 0.2905
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "seabirds",
+      "weight": 0.0663
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "seabirds",
+      "weight": 0.0442
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "baleen-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "baleen-whales",
+      "weight": 0.026
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.84
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "baleen-whales",
+      "weight": 0.114
+    },
+    {
+      "prey": "dorado-wahoo",
+      "predator": "spotted-dolphin",
+      "weight": 0.011
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "spotted-dolphin",
+      "weight": 0.01
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "spotted-dolphin",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "spotted-dolphin",
+      "weight": 0.088
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "spotted-dolphin",
+      "weight": 0.158
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "spotted-dolphin",
+      "weight": 0.597
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "spotted-dolphin",
+      "weight": 0.006
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "spotted-dolphin",
+      "weight": 0.001
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "spotted-dolphin",
+      "weight": 0.058
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "spotted-dolphin",
+      "weight": 0.001
+    },
+    {
+      "prey": "dorado-wahoo",
+      "predator": "toothed-whales",
+      "weight": 0.025
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "toothed-whales",
+      "weight": 0.05
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "toothed-whales",
+      "weight": 0.09
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "toothed-whales",
+      "weight": 0.038
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "toothed-whales",
+      "weight": 0.646
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "toothed-whales",
+      "weight": 0.04
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "toothed-whales",
+      "weight": 0.006
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "toothed-whales",
+      "weight": 0.06
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "toothed-whales",
+      "weight": 0.005
+    },
+    {
+      "prey": "bigeye-tuna",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "other-dolphins",
+      "weight": 0.176
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "other-dolphins",
+      "weight": 0.541
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "other-dolphins",
+      "weight": 0.253
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "other-dolphins",
+      "weight": 0.02
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "other-dolphins",
+      "weight": 0.01
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "sea-turtles",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "sea-turtles",
+      "weight": 0.1
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "sea-turtles",
+      "weight": 0.469
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "sea-turtles",
+      "weight": 0.301
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "sea-turtles",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "sea-turtles",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "yellowfin-tuna",
+      "weight": 0.011
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0631
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "yellowfin-tuna",
+      "weight": 0.3369
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "yellowfin-tuna",
+      "weight": 0.1697
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "yellowfin-tuna",
+      "weight": 0.1219
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0092
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0016
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "yellowfin-tuna",
+      "weight": 0.001
+    },
+    {
+      "prey": "dorado-wahoo",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0016
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0032
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "yellowfin-tuna",
+      "weight": 0.0014
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "yellowfin-tuna",
+      "weight": 0.2782
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "bigeye-tuna",
+      "weight": 0.0386
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "bigeye-tuna",
+      "weight": 0.1638
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "bigeye-tuna",
+      "weight": 0.3648
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "bigeye-tuna",
+      "weight": 0.3838
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "bigeye-tuna",
+      "weight": 0.02
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "bigeye-tuna",
+      "weight": 0.0004
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "bigeye-tuna",
+      "weight": 0.0087
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "bigeye-tuna",
+      "weight": 0.0198
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "billfishes",
+      "weight": 0.1262
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "billfishes",
+      "weight": 0.0623
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "billfishes",
+      "weight": 0.0031
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "billfishes",
+      "weight": 0.1598
+    },
+    {
+      "prey": "dorado-wahoo",
+      "predator": "billfishes",
+      "weight": 0.0685
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "billfishes",
+      "weight": 0.1227
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "billfishes",
+      "weight": 0.0061
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "billfishes",
+      "weight": 0.1612
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "billfishes",
+      "weight": 0.1526
+    },
+    {
+      "prey": "bigeye-tuna",
+      "predator": "billfishes",
+      "weight": 0.0202
+    },
+    {
+      "prey": "spotted-dolphin",
+      "predator": "billfishes",
+      "weight": 0.0016
+    },
+    {
+      "prey": "other-dolphins",
+      "predator": "billfishes",
+      "weight": 0.0063
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "billfishes",
+      "weight": 0.0175
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "billfishes",
+      "weight": 0.0031
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "billfishes",
+      "weight": 0.0785
+    },
+    {
+      "prey": "sharks",
+      "predator": "billfishes",
+      "weight": 0.0008
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "dorado-wahoo",
+      "weight": 0.0709
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "dorado-wahoo",
+      "weight": 0.3251
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "dorado-wahoo",
+      "weight": 0.2278
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "dorado-wahoo",
+      "weight": 0.0892
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "dorado-wahoo",
+      "weight": 0.134
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "dorado-wahoo",
+      "weight": 0.0175
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "dorado-wahoo",
+      "weight": 0.091
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "dorado-wahoo",
+      "weight": 0.0004
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "dorado-wahoo",
+      "weight": 0.0127
+    },
+    {
+      "prey": "bigeye-tuna",
+      "predator": "dorado-wahoo",
+      "weight": 0.0007
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "dorado-wahoo",
+      "weight": 0.0047
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "sharks",
+      "weight": 0.0382
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "sharks",
+      "weight": 0.0106
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "sharks",
+      "weight": 0.2998
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "sharks",
+      "weight": 0.0061
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "sharks",
+      "weight": 0.107
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "sharks",
+      "weight": 0.0131
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "sharks",
+      "weight": 0.1337
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "sharks",
+      "weight": 0.0079
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "sharks",
+      "weight": 0.0488
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "sharks",
+      "weight": 0.235
+    },
+    {
+      "prey": "bigeye-tuna",
+      "predator": "sharks",
+      "weight": 0.0151
+    },
+    {
+      "prey": "billfishes",
+      "predator": "sharks",
+      "weight": 0.007
+    },
+    {
+      "prey": "dorado-wahoo",
+      "predator": "sharks",
+      "weight": 0.0563
+    },
+    {
+      "prey": "spotted-dolphin",
+      "predator": "sharks",
+      "weight": 0.0026
+    },
+    {
+      "prey": "other-dolphins",
+      "predator": "sharks",
+      "weight": 0.013
+    },
+    {
+      "prey": "sea-turtles",
+      "predator": "sharks",
+      "weight": 0.0033
+    },
+    {
+      "prey": "seabirds",
+      "predator": "sharks",
+      "weight": 0.0024
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "manta-rays",
+      "weight": 0.05
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "manta-rays",
+      "weight": 0.05
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "manta-rays",
+      "weight": 0.45
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "manta-rays",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "manta-rays",
+      "weight": 0.15
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "skipjack-tuna",
+      "weight": 0.012
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "skipjack-tuna",
+      "weight": 0.312
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "skipjack-tuna",
+      "weight": 0.176
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "skipjack-tuna",
+      "weight": 0.303
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "skipjack-tuna",
+      "weight": 0.003
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "skipjack-tuna",
+      "weight": 0.069
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "skipjack-tuna",
+      "weight": 0.046
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "skipjack-tuna",
+      "weight": 0.001
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "skipjack-tuna",
+      "weight": 0.077
+    },
+    {
+      "prey": "other-hunting-fish",
+      "predator": "albacore-bluefin",
+      "weight": 0.0237
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "albacore-bluefin",
+      "weight": 0.0371
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "albacore-bluefin",
+      "weight": 0.4507
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "albacore-bluefin",
+      "weight": 0.0074
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "albacore-bluefin",
+      "weight": 0.1872
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "albacore-bluefin",
+      "weight": 0.0377
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "albacore-bluefin",
+      "weight": 0.0074
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "albacore-bluefin",
+      "weight": 0.0749
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "albacore-bluefin",
+      "weight": 0.0023
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.482
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.146
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.25
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.01
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.03
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.001
+    },
+    {
+      "prey": "skipjack-tuna",
+      "predator": "frigate-bullet-tunas",
+      "weight": 0.001
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "other-hunting-fish",
+      "weight": 0.06
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "other-hunting-fish",
+      "weight": 0.18
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-hunting-fish",
+      "weight": 0.066
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "other-hunting-fish",
+      "weight": 0.044
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "other-hunting-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "other-hunting-fish",
+      "weight": 0.43
+    },
+    {
+      "prey": "frigate-bullet-tunas",
+      "predator": "other-hunting-fish",
+      "weight": 0.08
+    },
+    {
+      "prey": "albacore-bluefin",
+      "predator": "other-hunting-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "yellowfin-tuna",
+      "predator": "other-hunting-fish",
+      "weight": 0.009
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "other-hunting-fish",
+      "weight": 0.07
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "flyingfishes",
+      "weight": 0.602
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "flyingfishes",
+      "weight": 0.398
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "small-surface-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "small-surface-fish",
+      "weight": 0.475
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "small-surface-fish",
+      "weight": 0.28
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "small-surface-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "midwater-fish",
+      "weight": 0.64
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "midwater-fish",
+      "weight": 0.36
+    },
+    {
+      "prey": "flyingfishes",
+      "predator": "squid-octopus",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "squid-octopus",
+      "weight": 0.25
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "squid-octopus",
+      "weight": 0.42
+    },
+    {
+      "prey": "pelagic-crabs",
+      "predator": "squid-octopus",
+      "weight": 0.03
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "squid-octopus",
+      "weight": 0.072
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "squid-octopus",
+      "weight": 0.048
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "pelagic-crabs",
+      "weight": 0.456
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "pelagic-crabs",
+      "weight": 0.264
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "pelagic-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-surface-fish",
+      "predator": "pelagic-crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "midwater-fish",
+      "predator": "pelagic-crabs",
+      "weight": 0.07
+    },
+    {
+      "prey": "squid-octopus",
+      "predator": "pelagic-crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.696
+    },
+    {
+      "prey": "large-phytoplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.304
+    },
+    {
+      "prey": "tiny-producers",
+      "predator": "microzooplankton",
+      "weight": 1.0
+    }
+  ]
+}

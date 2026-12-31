@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "id": "xinhuwei-estuary-dolphin-ecopath",
+    "name": "Xin-Huwei River Estuary",
+    "location": "Xin-Huwei River mouth, Yunlin, western Taiwan",
+    "biome": "estuary",
+    "lat": 23.7483,
+    "lng": 120.1606,
+    "provenance": "composite",
+    "tagline": "A muddy river mouth where a few of the world’s rarest pink dolphins live on bottom-feeding fish",
+    "citations": [
+      "Pan, C.-W., Chen, M.-H., Chou, L.-S. & Lin, H.-J. (2016). The trophic significance of the Indo-Pacific humpback dolphin, Sousa chinensis, in western Taiwan. PLOS ONE 11(10): e0165283. https://doi.org/10.1371/journal.pone.0165283"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0165283",
+    "licenseNote": "Source & rights: Pan et al. (2016), open access (CC BY 4.0). Diets are Table S4 of the paper, and biomass and trophic levels are its Table 3.\nWhich model: the paper has three, for the Zhuoshui estuary, an offshore site and the Xin-Huwei estuary. This page uses only the Xin-Huwei one, where the dolphins are seen most. The others were not mixed in.\nNodes: the 19 source groups are kept one to one. None was merged or split.\nLinks: 78 weighted edges, none qualitative. 2 shares eaten within a group are left out: Bottom-living hunting fishes 10%, Squid, cuttlefish & octopus 1%.\nTiny shares: the table prints 36 shares only as \"<0.01\". They are left out, because the source gives no number for them. 4 of them are feeding within a group. The other 32 are: Open-water hunting fishes eats Large bottom-feeding fishes; Bottom-living hunting fishes eats Plankton-eating fishes; Squid, cuttlefish & octopus eats Plankton-eating fishes; Open-water hunting fishes eats Omnivorous fishes; Bottom-living hunting fishes eats Omnivorous fishes; Large bottom-feeding fishes eats Omnivorous fishes; Bottom-living hunting fishes eats Squid, cuttlefish & octopus; Large bottom-feeding fishes eats Squid, cuttlefish & octopus; Mantis shrimps eats Squid, cuttlefish & octopus; Bottom-living hunting fishes eats Mantis shrimps; Large bottom-feeding fishes eats Mantis shrimps; Small bottom-feeding fishes eats Mantis shrimps; Small bottom-feeding fishes eats Crabs; Mantis shrimps eats Crabs; Open-water hunting fishes eats Shrimps; Small bottom-feeding fishes eats Shrimps; Omnivorous fishes eats Shrimps; Squid, cuttlefish & octopus eats Shrimps; Mantis shrimps eats Shrimps; Crabs eats Shrimps; Omnivorous fishes eats Snails; Omnivorous fishes eats Clams & other bivalves; Mantis shrimps eats Clams & other bivalves; Crabs eats Clams & other bivalves; Snails eats Clams & other bivalves; Bottom-living hunting fishes eats Amphipods; Large bottom-feeding fishes eats Amphipods; Small bottom-feeding fishes eats Amphipods; Mantis shrimps eats Amphipods; Crabs eats Amphipods; Plankton-eating fishes eats Bristle worms; Omnivorous fishes eats Bristle worms.\nWeights are not rescaled, so the drawn diets add up to 0.90–1.01.\nTrophic levels: taken from the source.\nBiomass: grams of wet weight per square metre, from the balanced model.\nPin: the estuary position given in the paper.\nBadge: composite, because the paper takes its diets from other studies: the dolphin diet from earlier stomach contents in western Taiwan, fish diets from the Pearl River estuary model, and invertebrate diets from models of nearby lagoons.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "humpback-dolphin",
+      "displayName": "Indo-Pacific humpback dolphin",
+      "kind": "species",
+      "trophicLevel": 3.82,
+      "functionalRole": "top-consumer",
+      "description": "A coastal dolphin that is born grey and turns pink with age. The small population off western Taiwan is critically endangered. Biomass metric: 0.02 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Large bottom-feeding fishes 78%, Small bottom-feeding fishes 15%, Open-water hunting fishes 5%, Omnivorous fishes 2%, Plankton-eating fishes 1%. Trophic level 3.82 is the value given in the source.",
+      "alsoKnownAs": [
+        "Sousa chinensis"
+      ],
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "open-water-fish-hunters",
+      "displayName": "Open-water hunting fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes named as pelagic piscivores in the source, although most of their diet in the table is zooplankton. Functional group pooling all of them, as the source does. Biomass metric: 0.0411 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Grazing zooplankton 62%, Hunting zooplankton 20%, Detritus 15%, Plankton-eating fishes 2%, Squid, cuttlefish & octopus 1%. Trophic level 3.05 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0411
+      },
+      "layout": {
+        "x": 57,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "bottom-fish-hunters",
+      "displayName": "Bottom-living hunting fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that hunt crabs, shellfish and other fishes near the bottom. Functional group pooling all of them, as the source does. Biomass metric: 0.1185 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Crabs 20%, Detritus 18%, Clams & other bivalves 15%, Hunting zooplankton 10%, Grazing zooplankton 10%, Bristle worms 7%, Shrimps 5%, Snails 3%, Large bottom-feeding fishes 1%, Small bottom-feeding fishes 1%. The table also gives 10% of feeding within the group itself, which is not drawn. Trophic level 3.08 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1185
+      },
+      "layout": {
+        "x": 80,
+        "y": 71.4
+      }
+    },
+    {
+      "id": "large-bottom-feeding-fish",
+      "displayName": "Large bottom-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "The main food of the dolphins, at more than three quarters of their diet. Functional group pooling all of them, as the source does. Biomass metric: 0.3024 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 27%, Clams & other bivalves 20%, Shrimps 16%, Bristle worms 10%, Hunting zooplankton 10%, Grazing zooplankton 10%, Small bottom-feeding fishes 3%, Crabs 3%, Snails 2%. Trophic level 2.89 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.3024
+      },
+      "layout": {
+        "x": 76,
+        "y": 65.6
+      }
+    },
+    {
+      "id": "small-bottom-feeding-fish",
+      "displayName": "Small bottom-feeding fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes that live on worms and dead matter. Functional group pooling all of them, as the source does. Biomass metric: 0.1574 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 58%, Bristle worms 35%, Clams & other bivalves 3%, Hunting zooplankton 2%, Grazing zooplankton 2%. Trophic level 2.44 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1574
+      },
+      "layout": {
+        "x": 50,
+        "y": 51.9
+      }
+    },
+    {
+      "id": "plankton-eating-fish",
+      "displayName": "Plankton-eating fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.78,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small schooling fishes. Functional group pooling all of them, as the source does. Biomass metric: 0.0125 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Grazing zooplankton 38%, Hunting zooplankton 20%, Phytoplankton 20%, Detritus 20%, Amphipods 2%. Trophic level 2.78 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0125
+      },
+      "layout": {
+        "x": 24,
+        "y": 62.3
+      }
+    },
+    {
+      "id": "omnivorous-fish",
+      "displayName": "Omnivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.51,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that eat dead matter and plankton. Functional group pooling all of them, as the source does. Biomass metric: 0.012 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 54%, Grazing zooplankton 30%, Hunting zooplankton 10%, Phytoplankton 4%, Amphipods 1%. Trophic level 2.51 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.012
+      },
+      "layout": {
+        "x": 68,
+        "y": 54.0
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Squid, cuttlefish & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "Soft-bodied hunters. Functional group pooling all cephalopods, as the source does. Biomass metric: 0.004 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 33%, Hunting zooplankton 30%, Grazing zooplankton 30%, Mantis shrimps 5%, Small bottom-feeding fishes 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.98 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.004
+      },
+      "layout": {
+        "x": 28,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "mantis-shrimps",
+      "displayName": "Mantis shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.37,
+      "functionalRole": "intermediate-consumer",
+      "description": "Burrowing crustaceans with folding claws. Functional group pooling all stomatopods, as the source does. Biomass metric: 0.002 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 64%, Grazing zooplankton 30%, Snails 3%, Bristle worms 2%, Small bottom-feeding fishes 1%. Trophic level 2.37 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 24,
+        "y": 49.8
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Crabs of the muddy bottom, living mostly on dead matter. Functional group pooling all of them, as the source does. Biomass metric: 0.0752 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 81%, Grazing zooplankton 16%, Bristle worms 3%, Snails 1%. Trophic level 2.19 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0752
+      },
+      "layout": {
+        "x": 81,
+        "y": 44.3
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.27,
+      "functionalRole": "primary-consumer",
+      "description": "The catch of the local trawlers, living mostly on dead matter. Functional group pooling all of them, as the source does. Biomass metric: 0.1386 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 84%, Hunting zooplankton 11%, Bristle worms 5%, Snails 1%. Trophic level 2.27 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1386
+      },
+      "layout": {
+        "x": 71,
+        "y": 46.7
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "Snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.14,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom-living snails. Functional group pooling all of them, as the source does. Biomass metric: 0.038 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 62%, Phytoplankton 24%, Grazing zooplankton 10%, Bristle worms 3%, Amphipods 1%. Trophic level 2.14 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.038
+      },
+      "layout": {
+        "x": 41,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "bivalves",
+      "displayName": "Clams & other bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Filter feeders in the sand and mud. Functional group pooling all of them, as the source does. Biomass metric: 0.3955 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 75%, Phytoplankton 25%. Trophic level 2.00 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.3955
+      },
+      "layout": {
+        "x": 94,
+        "y": 38.5
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Small jumping crustaceans of the bottom. Functional group pooling all of them, as the source does. Biomass metric: 0.0005 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 96%, Grazing zooplankton 4%. Trophic level 2.04 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0005
+      },
+      "layout": {
+        "x": 6,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the mud, food for most of the fishes here. Functional group pooling all polychaetes, as the source does. Biomass metric: 0.2862 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Detritus 84%, Phytoplankton 15%, Grazing zooplankton 1%. Trophic level 2.01 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.2862
+      },
+      "layout": {
+        "x": 59,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "carnivorous-zooplankton",
+      "displayName": "Hunting zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting animals that eat smaller drifters. Functional group pooling all of them, as the source does. Biomass metric: 0.1605 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Grazing zooplankton 90%, Detritus 10%. Trophic level 2.90 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1605
+      },
+      "layout": {
+        "x": 47,
+        "y": 65.9
+      }
+    },
+    {
+      "id": "herbivorous-zooplankton",
+      "displayName": "Grazing zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals that eat algae and floating dead matter. Functional group pooling all of them, as the source does. Biomass metric: 0.2466 g/m² (Table 3 of the source). Diet by weight, from Table S4 of the source: Phytoplankton 50%, Detritus 50%. Trophic level 2.00 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.2466
+      },
+      "layout": {
+        "x": 24,
+        "y": 38.5
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae. Functional group pooling all of it, as the source does. Biomass metric: 1.583 g/m² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 1.583
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter carried down by the river and settled on the bottom; it is part of nearly every diet here. Functional group pooling all of it, as the source does. Biomass metric: 392.4 g/m² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 392.4
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "open-water-fish-hunters",
+      "predator": "humpback-dolphin",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-bottom-feeding-fish",
+      "predator": "humpback-dolphin",
+      "weight": 0.78
+    },
+    {
+      "prey": "small-bottom-feeding-fish",
+      "predator": "humpback-dolphin",
+      "weight": 0.15
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "humpback-dolphin",
+      "weight": 0.01
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "humpback-dolphin",
+      "weight": 0.02
+    },
+    {
+      "prey": "large-bottom-feeding-fish",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-bottom-feeding-fish",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.01
+    },
+    {
+      "prey": "crabs",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.2
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.05
+    },
+    {
+      "prey": "snails",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.03
+    },
+    {
+      "prey": "bivalves",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.15
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.07
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.1
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-fish-hunters",
+      "weight": 0.18
+    },
+    {
+      "prey": "small-bottom-feeding-fish",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "crabs",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "shrimps",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.16
+    },
+    {
+      "prey": "snails",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "bivalves",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-bottom-feeding-fish",
+      "weight": 0.27
+    },
+    {
+      "prey": "small-bottom-feeding-fish",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "mantis-shrimps",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.3
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "cephalopods",
+      "weight": 0.33
+    },
+    {
+      "prey": "small-bottom-feeding-fish",
+      "predator": "mantis-shrimps",
+      "weight": 0.01
+    },
+    {
+      "prey": "snails",
+      "predator": "mantis-shrimps",
+      "weight": 0.03
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "mantis-shrimps",
+      "weight": 0.02
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "mantis-shrimps",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "mantis-shrimps",
+      "weight": 0.64
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "open-water-fish-hunters",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "open-water-fish-hunters",
+      "weight": 0.01
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "open-water-fish-hunters",
+      "weight": 0.2
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "open-water-fish-hunters",
+      "weight": 0.62
+    },
+    {
+      "prey": "detritus",
+      "predator": "open-water-fish-hunters",
+      "weight": 0.15
+    },
+    {
+      "prey": "snails",
+      "predator": "crabs",
+      "weight": 0.01
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "crabs",
+      "weight": 0.03
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "crabs",
+      "weight": 0.16
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.81
+    },
+    {
+      "prey": "snails",
+      "predator": "shrimps",
+      "weight": 0.01
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "shrimps",
+      "weight": 0.05
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "shrimps",
+      "weight": 0.11
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.84
+    },
+    {
+      "prey": "bivalves",
+      "predator": "small-bottom-feeding-fish",
+      "weight": 0.03
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "small-bottom-feeding-fish",
+      "weight": 0.35
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "small-bottom-feeding-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "small-bottom-feeding-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-bottom-feeding-fish",
+      "weight": 0.58
+    },
+    {
+      "prey": "amphipods",
+      "predator": "plankton-eating-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.38
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "plankton-eating-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "amphipods",
+      "predator": "omnivorous-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "carnivorous-zooplankton",
+      "predator": "omnivorous-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "omnivorous-fish",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-fish",
+      "weight": 0.54
+    },
+    {
+      "prey": "amphipods",
+      "predator": "snails",
+      "weight": 0.01
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "snails",
+      "weight": 0.03
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "snails",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "snails",
+      "weight": 0.24
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails",
+      "weight": 0.62
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "amphipods",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "weight": 0.96
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "bristle-worms",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bristle-worms",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "bristle-worms",
+      "weight": 0.84
+    },
+    {
+      "prey": "herbivorous-zooplankton",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.9
+    },
+    {
+      "prey": "detritus",
+      "predator": "carnivorous-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bivalves",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "bivalves",
+      "weight": 0.75
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-zooplankton",
+      "weight": 0.5
+    }
+  ]
+}

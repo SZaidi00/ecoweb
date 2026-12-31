@@ -1,0 +1,686 @@
+{
+  "meta": {
+    "id": "yorkshire-streams-percival-web",
+    "name": "Yorkshire River Beds, 1929",
+    "location": "Rivers Aire, Nidd & Wharfe, Yorkshire, UK",
+    "biome": "freshwater",
+    "lat": 53.912193,
+    "lng": -1.654015,
+    "provenance": "composite",
+    "tagline": "Mayflies, midges and caddisflies of the stony river bed feed fish, bats, birds and otters",
+    "citations": [
+      "Percival, E. & Whitehead, H. (1929). A quantitative study of the fauna of some types of stream-bed. Journal of Ecology 17(2): 282–314. https://doi.org/10.2307/2256044",
+      "Mangal ecological interactions database, network 3258 (percival_whitehead_1929). https://mangal.io/api/v2/network/3258 (digital copy of the food web)",
+      "GlobalWeb food web database, web 210 (stream bed fauna, Rivers Aire, Nidd and Wharfe, Yorkshire). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/2256044",
+    "licenseNote": "Source & rights: Percival and Whitehead (1929) is behind a paywall and was not read. The links come from the open Mangal database (dataset 176, network 3258, https://mangal.io/api/v2/network/3258).\nHow far it was checked: a second open copy, web 210 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 61 source nodes become 25. The curator joined kinds of animal with a similar life and diet; what each group holds is written on its page.\nLinks: 71 qualitative edges, none weighted.\nMethod: Mangal gives no method for the links.\nLinks in the source: 203, which become 71 after merging.\nSeveral stream-bed types: the source gives one general web for the stony, mossy and weedy beds it sampled, not one web for each.\nShort names: B. and L. are written out from the longer names next to them in the source. P. carlukiana is left as written.\nPin: the point given by Mangal. The rivers are named in the GlobalWeb copy.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database gives no method and calls this a general food web of stream beds, so it could not be confirmed that the study’s own fieldwork supplied every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "microscopic-algae",
+      "displayName": "Diatoms & other microscopic algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling three source groups: diatoms, desmids and other single-celled algae. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "filamentous-algae",
+      "displayName": "Filamentous algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae that grow as threads. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "mosses",
+      "displayName": "Water mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Mosses growing on stones in the stream. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-detritus",
+      "displayName": "Dead leaves & detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Functional group pooling two source groups: detritus, and matter from flowering plants. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "baetis-mayflies",
+      "displayName": "Baetis mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups: Baetis binoculatus, Baetis rhodani and Baetis pumilus (the last two written B. in the source). They are drawn together because the source gives them the same food and the same predators. Eats: Diatoms & other microscopic algae, Filamentous algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 46,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "other-mayflies",
+      "displayName": "Other mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling five named mayflies: Caenis rivulorum, Ephemerella ignita, Ecdyurus venosus, Rhithrogena semicolorata and Heptagenia sulphurea. All of them graze on algae or moss. Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 86,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling four source groups of non-biting midges: chironomids not named further, Tanypinae, Tanytarsus and Orthocladius-type larvae. Eats: Diatoms & other microscopic algae, Filamentous algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "blackfly-larvae",
+      "displayName": "Simulium reptans blackfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae that strain food from the current (Simulium reptans). Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses, Dead leaves & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Simulium reptans"
+      ],
+      "layout": {
+        "x": 78,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Gammarus pulex",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A freshwater shrimp-like animal, recorded eating detritus and midge larvae here. Eats: Dead leaves & detritus, Midge larvae. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gammarus pulex"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 48.1
+      }
+    },
+    {
+      "id": "worms",
+      "displayName": "Nais & sludge worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups of small freshwater worms, Nais and tubificids. Eats: Diatoms & other microscopic algae, Dead leaves & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 62,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "riffle-beetle-larvae",
+      "displayName": "Riffle beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of small beetles of fast water. Functional group for the genus Helmis (Elmis today), because the source gives no species name. Eats: Diatoms & other microscopic algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "River snails & limpets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling three source groups: Physa, Limnaea peregra and the river limpet Ancylus fluviatilis. Eats: Diatoms & other microscopic algae, Filamentous algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 14,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "pea-clams",
+      "displayName": "Pea & orb clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups of very small clams, Pisidium and Sphaerium. Eats: Diatoms & other microscopic algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "hunting-caddisflies",
+      "displayName": "Hunting & net-spinning caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling four named caddisflies that catch other animals: Rhyacophila dorsalis, Hydropsyche instabilis, Polycentropus flavomaculatus and Plectrocnemia conspersa. Eats: Filamentous algae, Water mosses, Baetis mayflies, Other mayflies, Midge larvae, Nais & sludge worms, Riffle beetle larvae, Algae-eating caddisflies. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 54.7
+      }
+    },
+    {
+      "id": "algae-eating-caddisflies",
+      "displayName": "Algae-eating caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling seven source groups that live on algae or moss: Agapetus, Crunoecia, Tinodes, Hydroptila, Halesus, Psychomyia and Glossosoma. Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "leaf-eating-caddisflies",
+      "displayName": "Leaf-eating caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups, Limnophilus and Stenophylax stellatus, that eat detritus and matter from flowering plants. They are drawn together because the source gives them the same food and the same predators. Eats: Dead leaves & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "large-stoneflies",
+      "displayName": "Large hunting stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups that hunt the same mayflies and midges: Perlodes mortoni, Perla cephalotes and P. carlukiana. Eats: Baetis mayflies, Other mayflies, Midge larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 89,
+        "y": 61.4
+      }
+    },
+    {
+      "id": "small-stoneflies",
+      "displayName": "Chloroperla & very young Perla",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups: Chloroperla grammatica, and Perla cephalotes only 5 mm long, which still eats algae and moss besides midges. Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses, Baetis mayflies, Midge larvae. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 45.4
+      }
+    },
+    {
+      "id": "plant-eating-stoneflies",
+      "displayName": "Leuctra stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source groups, Leuctra hippopus and L. klapaleki, that eat moss and algae. They are drawn together because the source gives them the same food and the same predators. Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 22,
+        "y": 29.7
+      }
+    },
+    {
+      "id": "leeches",
+      "displayName": "Leeches",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: Helobdella stagnalis, Glossosiphonia complanata and Herpobdella atomaria. The first two eat snails or clams, the last eats worms and midges. Eats: Midge larvae, Nais & sludge worms, River snails & limpets, Pea & orb clams. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 61.4
+      }
+    },
+    {
+      "id": "hydra",
+      "displayName": "Hydra",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A tiny relative of jellyfish that catches midge larvae. Functional group for the genus Hydra, because the source gives no species name. Eats: Midge larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 61.4
+      }
+    },
+    {
+      "id": "hexatoma-crane-fly",
+      "displayName": "Hexatoma crane fly",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The larva of a crane fly, recorded with algae and moss as food. Functional group for the genus Hexatoma, because the source gives no species name. Eats: Diatoms & other microscopic algae, Filamentous algae, Water mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 30,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "fish",
+      "displayName": "Stream fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Fish of all kinds, with 23 kinds of food in the source, the most of any group. Functional group pooling all of them; the source does not name species. Eats: Other mayflies, Midge larvae, Simulium reptans blackfly, Gammarus pulex, Nais & sludge worms, Riffle beetle larvae, River snails & limpets, Hunting & net-spinning caddisflies, Algae-eating caddisflies, Leaf-eating caddisflies, Large hunting stoneflies, Chloroperla & very young Perla. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 67.3
+      }
+    },
+    {
+      "id": "birds-bats",
+      "displayName": "Insect-eating birds & bats",
+      "kind": "functional-group",
+      "trophicLevel": 3.27,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups that catch insects as they leave the water to fly. Eats: Other mayflies, Midge larvae, Simulium reptans blackfly, Hunting & net-spinning caddisflies, Algae-eating caddisflies, Leaf-eating caddisflies, Large hunting stoneflies, Chloroperla & very young Perla. Trophic level 3.27 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 71,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "fish-eaters",
+      "displayName": "Otters, herons, kingfishers & people",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling four source groups that eat fish and nothing else here. They are drawn together because the source gives them the same food and the same predators. Eats: Stream fish. Trophic level 4.22 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "microscopic-algae",
+      "predator": "baetis-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "baetis-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "other-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-detritus",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-detritus",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "worms",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-detritus",
+      "predator": "worms",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "riffle-beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "snails",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "pea-clams",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "worms",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetle-larvae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "algae-eating-caddisflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "algae-eating-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "algae-eating-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "algae-eating-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-detritus",
+      "predator": "leaf-eating-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "large-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "large-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "large-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "small-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "small-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "small-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-mayflies",
+      "predator": "small-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "small-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "plant-eating-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "worms",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "pea-clams",
+      "predator": "leeches",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hydra",
+      "qualitative": true
+    },
+    {
+      "prey": "microscopic-algae",
+      "predator": "hexatoma-crane-fly",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-algae",
+      "predator": "hexatoma-crane-fly",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "hexatoma-crane-fly",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "worms",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "riffle-beetle-larvae",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "snails",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "algae-eating-caddisflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-eating-caddisflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "large-stoneflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-stoneflies",
+      "predator": "fish",
+      "qualitative": true
+    },
+    {
+      "prey": "other-mayflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "algae-eating-caddisflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "leaf-eating-caddisflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "large-stoneflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "small-stoneflies",
+      "predator": "birds-bats",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "fish-eaters",
+      "qualitative": true
+    }
+  ]
+}
