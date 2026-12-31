@@ -1,0 +1,675 @@
+{
+  "meta": {
+    "id": "lake-malawi-rocky-shore",
+    "name": "Lake Malawi Rocky Shore",
+    "location": "Lake Malawi (Lake Nyasa), Malawi",
+    "biome": "freshwater",
+    "lat": -11.6121,
+    "lng": 34.3012,
+    "provenance": "empirical",
+    "tagline": "A living carpet of algae on the rocks feeds the jewel-coloured cichlids of an African great lake",
+    "citations": [
+      "Fryer, G. (1959). The trophic interrelationships and ecology of some littoral communities of Lake Nyasa with especial reference to the fishes, and a discussion of the evolution of a group of rock-frequenting Cichlidae. Proceedings of the Zoological Society of London 132(2): 153–281. https://doi.org/10.1111/j.1469-7998.1959.tb05521.x",
+      "Mangal ecological interactions database, network 1466 (fryer_1959). https://mangal.io/api/v2/network/1466 (digital copy of the food web)",
+      "GlobalWeb food web database, web 38 (Lake Nyasa, rocky shore, Malawi). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1111/j.1469-7998.1959.tb05521.x",
+    "licenseNote": "Source & rights: Fryer (1959) is behind a paywall and was not read. The links come from the open Mangal database (dataset 95, network 1466, https://mangal.io/api/v2/network/1466).\nHow far it was checked: a second open copy, web 38 in the GlobalWeb database, was compared link by link. It gives the same links, apart from the one described below.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 39 source nodes become 25, to fit the page limit. The first merges join species that the source gives exactly the same food; the others join near relatives or small animals of the same kind.\nLinks: 68 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation and gut content\" for every link.\nOne link left out: Mangal has Pseudotropheus fuscoides eating land insects. The second copy marks it with -1 instead of 1, probably meaning uncertain, so it is not drawn.\nLinks lost in the merges: 105 source links are used; the rest are repeats created by pooling. None is a link between members of one group.\nWhich web: the paper describes several shores. This is the rocky shore only.\nLand insects: the source records no food for them, so they are placed at trophic level 2, because they are animals.\nFish names: they are the ones used in 1959. Most of these Haplochromis species have since been moved to other genera.\nPin: the point given by Mangal, near Nkhata Bay.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to field observation and gut contents in one study of this shore.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "algal-mat",
+      "displayName": "Algal mat on the rocks",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The living carpet of algae and tiny life on every rock, called Aufwuchs. It feeds most of the fish and insects here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plankton",
+      "displayName": "Plankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting life brought in from the open lake. Functional group pooling all of it, as the source does. It is placed at the base because the source gives it no food. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-insects",
+      "displayName": "Insects from the land",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects that fall or fly onto the water. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 83,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "rock-grazing-cichlids",
+      "displayName": "Rock-grazing cichlids (mbuna)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small, brilliantly coloured fish that comb or scrape algae from the rocks. Functional group pooling seven source species that the source gives exactly the same food (five of Pseudotropheus, two of Labeotropheus), to fit the page limit. Nothing is recorded eating the adults. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 17,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "zebra-mbuna",
+      "displayName": "Zebra mbuna",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A blue, dark-barred rock grazer (Pseudotropheus zebra in the source, now Maylandia zebra). It is the only mbuna here with a recorded hunter. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Maylandia zebra",
+        "Pseudotropheus zebra"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "young-cichlids",
+      "displayName": "Young cichlids",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small young fish of many species, feeding on the algal mat. Functional group pooling all of them, as the source does. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges living in the algal mat, the most widely eaten animals here. Functional group pooling all of them, as the source does. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "mayfly-nymphs",
+      "displayName": "Afronurus mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Flat mayfly nymphs that cling to the rocks. Functional group for the genus Afronurus, because the source gives no species name. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 39,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "net-spinning-caddisflies",
+      "displayName": "Net-spinning caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larvae that spin nets among the stones. Functional group pooling the family Hydropsychidae, as the source does. Eats: Algal mat on the rocks, Chironomid larvae, Seed shrimps & Schizopera. Trophic level 2.67 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "stonefly-nymphs",
+      "displayName": "Neoperla spio stonefly",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hunting stonefly nymph of the wave-washed rocks. Eats: Chironomid larvae, Afronurus mayflies, Seed shrimps & Schizopera. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "beetle-larvae",
+      "displayName": "Water-beetle larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Flat or worm-like larvae on the rocks. Functional group pooling two source nodes with the same food, Eubrianax and Elmidae larvae, to fit the page limit. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "tiny-crustaceans",
+      "displayName": "Seed shrimps & Schizopera",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crustaceans barely visible to the eye, living in the algal mat. Functional group pooling two source nodes with the same food, ostracods and the copepod Schizopera consimilis, to fit the page limit. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 61,
+        "y": 49.9
+      }
+    },
+    {
+      "id": "river-crab",
+      "displayName": "Potamonautes lirrangensis crab",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A freshwater crab that feeds on the algal mat and is eaten by the catfish and the spiny eel. Eats: Algal mat on the rocks. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "leech",
+      "displayName": "Leech",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A leech recorded eating midge larvae. Functional group, because the source gives no species name. Eats: Chironomid larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "fenestratus-and-guentheri",
+      "displayName": "Haplochromis fenestratus & guentheri",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two cichlids that take algae and the tiny animals living in it. Functional group pooling two source species with exactly the same food, to fit the page limit. Eats: Algal mat on the rocks, Chironomid larvae, Seed shrimps & Schizopera. Trophic level 2.67 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "picking-cichlids",
+      "displayName": "Labidochromis cichlids",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small cichlids with tweezer-like teeth for picking insects off the rocks. Functional group pooling two source species, Labidochromis vellicans and Labidochromis caeruleus, to fit the page limit; the first also eats algae and plankton. Eats: Algal mat on the rocks, Plankton, Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies, Water-beetle larvae, Seed shrimps & Schizopera. Trophic level 2.81 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 74.8
+      }
+    },
+    {
+      "id": "thick-lipped-cichlids",
+      "displayName": "Haplochromis euchilus & ornatus",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two cichlids that hunt a wide range of insects and crustaceans among the rocks. Functional group pooling two source species, to fit the page limit; only Haplochromis ornatus is recorded eating the algal mat. Eats: Algal mat on the rocks, Insects from the land, Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies, Neoperla spio stonefly, Water-beetle larvae, Seed shrimps & Schizopera. Trophic level 3.08 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 84.8
+      }
+    },
+    {
+      "id": "fuscoides-and-melanopterus",
+      "displayName": "Pseudotropheus fuscoides & Melanochromis melanopterus",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two rock cichlids that mix algae with insect larvae. Functional group pooling two source species, to fit the page limit. Eats: Algal mat on the rocks, Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies, Seed shrimps & Schizopera. Trophic level 2.93 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 79.2
+      }
+    },
+    {
+      "id": "cynotilapia-afra",
+      "displayName": "Afra cichlid",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small mbuna (Cynotilapia afra) that takes plankton as well as algae and midge larvae. Eats: Algal mat on the rocks, Plankton, Chironomid larvae. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Cynotilapia afra"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "haplochromis-kiwinge",
+      "displayName": "Haplochromis kiwinge",
+      "kind": "species",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "A cichlid with 7 kinds of food here, young cichlids among them. Eats: Algal mat on the rocks, Plankton, Insects from the land, Young cichlids, Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies. Trophic level 2.81 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 74.8
+      }
+    },
+    {
+      "id": "haplochromis-polyodon",
+      "displayName": "Haplochromis polyodon",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A fish hunter, and the only animal recorded eating the zebra mbuna. Eats: Zebra mbuna, Young cichlids. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "young-cichlid-hunters",
+      "displayName": "Hunters of young cichlids",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Fishes whose only recorded food is young cichlids. Functional group pooling two source nodes, Haplochromis pardalis and other predatory fishes, to fit the page limit. Eats: Young cichlids. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "spiny-eel",
+      "displayName": "Malawi spiny eel",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "A long thin fish (Mastacembelus shiranus) that slides between the rocks after insects and crabs. Eats: Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies, Neoperla spio stonefly, Potamonautes lirrangensis crab. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Mastacembelus shiranus"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "worthingtons-catfish",
+      "displayName": "Bathyclarias worthingtoni catfish",
+      "kind": "species",
+      "trophicLevel": 3.24,
+      "functionalRole": "top-consumer",
+      "description": "A catfish that eats crabs and many insects here. Eats: Insects from the land, Chironomid larvae, Afronurus mayflies, Net-spinning caddisflies, Neoperla spio stonefly, Seed shrimps & Schizopera, Potamonautes lirrangensis crab. Trophic level 3.24 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 90.7
+      }
+    },
+    {
+      "id": "open-water-minnows",
+      "displayName": "Barilius & Varicorhinus",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two fishes of the carp family that swim along the rocks and eat plankton, seed shrimps and fallen insects. Functional group pooling two source species, Barilius microcephalus and Varicorhinus nyasensis, to fit the page limit. Eats: Algal mat on the rocks, Plankton, Insects from the land, Chironomid larvae, Seed shrimps & Schizopera. Trophic level 2.60 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 67.1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "algal-mat",
+      "predator": "rock-grazing-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "zebra-mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "young-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "mayfly-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "net-spinning-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "stonefly-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "stonefly-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "stonefly-nymphs",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "beetle-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "tiny-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "river-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "fenestratus-and-guentheri",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "fenestratus-and-guentheri",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "fenestratus-and-guentheri",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "beetle-larvae",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "picking-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "land-insects",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "stonefly-nymphs",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "beetle-larvae",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "thick-lipped-cichlids",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "fuscoides-and-melanopterus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "fuscoides-and-melanopterus",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "fuscoides-and-melanopterus",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "fuscoides-and-melanopterus",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "fuscoides-and-melanopterus",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "cynotilapia-afra",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "cynotilapia-afra",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "cynotilapia-afra",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "land-insects",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "young-cichlids",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "haplochromis-kiwinge",
+      "qualitative": true
+    },
+    {
+      "prey": "zebra-mbuna",
+      "predator": "haplochromis-polyodon",
+      "qualitative": true
+    },
+    {
+      "prey": "young-cichlids",
+      "predator": "haplochromis-polyodon",
+      "qualitative": true
+    },
+    {
+      "prey": "young-cichlids",
+      "predator": "young-cichlid-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "spiny-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "spiny-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "spiny-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "stonefly-nymphs",
+      "predator": "spiny-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "river-crab",
+      "predator": "spiny-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "land-insects",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "mayfly-nymphs",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "net-spinning-caddisflies",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "stonefly-nymphs",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "river-crab",
+      "predator": "worthingtons-catfish",
+      "qualitative": true
+    },
+    {
+      "prey": "algal-mat",
+      "predator": "open-water-minnows",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "open-water-minnows",
+      "qualitative": true
+    },
+    {
+      "prey": "land-insects",
+      "predator": "open-water-minnows",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "open-water-minnows",
+      "qualitative": true
+    },
+    {
+      "prey": "tiny-crustaceans",
+      "predator": "open-water-minnows",
+      "qualitative": true
+    }
+  ]
+}

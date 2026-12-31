@@ -1,0 +1,885 @@
+{
+  "meta": {
+    "id": "bolinao-reef-flat-ecopath",
+    "name": "Bolinao Reef Flat",
+    "location": "Santiago Island, Bolinao, Pangasinan, Philippines",
+    "biome": "marine",
+    "lat": 16.4167,
+    "lng": 119.9167,
+    "provenance": "composite",
+    "tagline": "Sea urchins and rabbitfish graze the seagrass of a shallow reef flat in the northern Philippines",
+    "citations": [
+      "Aliño, P.M., McManus, L.T., McManus, J.W., Nañola, C.L. Jr., Fortes, M.D., Trono, G.C. Jr. & Jacinto, G.S. (1993). Initial parameter estimations of a coral reef flat ecosystem in Bolinao, Pangasinan, northwestern Philippines. In V. Christensen & D. Pauly (eds), Trophic Models of Aquatic Ecosystems. ICLARM Conference Proceedings 26: 252–258. https://hdl.handle.net/20.500.12348/2905"
+    ],
+    "sourceUrl": "https://hdl.handle.net/20.500.12348/2905",
+    "licenseNote": "Source & rights: Aliño et al. (1993), in ICLARM Conference Proceedings 26. The scanned book is open at the WorldFish archive.\nDiets: the source prints no diet table. Its Fig. 2 (page 256) is a flow drawing: every line shows who eats whom, with the amount in g/m² per year. A program followed the lines, and the amounts were read by eye. Each share is an amount divided by all the food of that eater.\nNodes: 26 source groups become 25. Joined: the two rabbitfish species.\nLinks: 98 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 4 nodes (up to 10.01%, for shrimps, crabs & other crustaceans). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.90–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the amounts differ from those printed in Table 2, which have one decimal, by at most 0.08.\nRounding: small amounts are printed with one digit, so the shares of eaters that take little food, such as groupers and gobies, are rough.\nCheck of the drawing: the amounts of each eater add up to its printed total within 0.2 g/m² per year.\nOne line moved: in the drawing, 0.04 of detritus goes to wrasse. Table 2 of the same paper says that moray eels, not wrasses, take some of their food at the lowest level. With the line on moray eels, their trophic level and food total also fit the printed ones. So detritus is drawn as food of moray eels here.\nNot used: Fig. 1 of the paper shows only the main flows, with somewhat different amounts.\nMethod: Ecopath II, a computer model that balances what is eaten against what grows.\nPin: the coordinates given in the source.\nBadge: composite. The stomachs of one rabbitfish (Siganus fuscescens) were studied here. Most other diets come from work in the Marshall Islands, and the sea urchin diet from a reef flat elsewhere on Luzon.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. There is very little of it over this shallow reef flat: only zooplankton and molluscs eat it. Functional group pooling all of them, as the source does. Biomass metric: 0.3 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seagrasses",
+      "displayName": "Seagrasses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Flowering plants that cover most of the reef flat. Sea urchins and rabbitfish eat the most of it. Functional group pooling all of them, as the source does. Biomass metric: 702 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 702
+      },
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seaweeds",
+      "displayName": "Seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Large algae, among them a belt of Sargassum. They grow more than any other plant group here, and 9 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 832 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 832
+      },
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "coral-algae",
+      "displayName": "Algae inside corals",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Tiny algae that live inside corals and feed them, called sessile invertebrate producers in the source. Corals and parrotfish live on them. Functional group pooling all of them, as the source does. Biomass metric: 90 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 90
+      },
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 14 groups feed on it, and it is 93% of the food of zooplankton. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting animals. In this model they live mostly on bits of dead matter, because there is so little phytoplankton. Functional group pooling all of them, as the source does. Biomass metric: 2.87 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Detritus 93%, Other bottom invertebrates (reef flat) 4.991%, Phytoplankton 2.012%. Trophic level 2.06 is calculated from the amounts in Fig. 2 of the source, which prints 2.1.",
+      "metrics": {
+        "biomass": 2.87
+      },
+      "layout": {
+        "x": 50,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "sea-urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Spiny grazers that eat more than any other animal here. Seagrass is 70% of their food. Their roe is collected and sold. Functional group pooling all of them, as the source does. Biomass metric: 35.77 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seagrasses 70%, Seaweeds 25%, Detritus 4.998%. Trophic level 2.00 is calculated from the amounts in Fig. 2 of the source, which prints 2.0.",
+      "metrics": {
+        "biomass": 35.77
+      },
+      "layout": {
+        "x": 94,
+        "y": 38.9
+      }
+    },
+    {
+      "id": "sea-cucumbers",
+      "displayName": "Sea cucumbers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Soft animals that swallow dead matter from the bottom. People gather them, and no other group in this web eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.37 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Detritus 100%. Trophic level 2.00 is calculated from the amounts in Fig. 2 of the source, which prints 2.0.",
+      "metrics": {
+        "biomass": 0.37
+      },
+      "layout": {
+        "x": 6,
+        "y": 38.9
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Snails, clams & other molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shells such as the strawberry conch. Seaweeds and dead matter are nearly all of their food. 6 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 3.11 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seaweeds 50%, Detritus 45.98%, Phytoplankton 4.023%. Trophic level 2.00 is calculated from the amounts in Fig. 2 of the source, which prints 2.0.",
+      "metrics": {
+        "biomass": 3.11
+      },
+      "layout": {
+        "x": 65,
+        "y": 38.9
+      }
+    },
+    {
+      "id": "crustaceans",
+      "displayName": "Shrimps, crabs & other crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.59,
+      "functionalRole": "primary-consumer",
+      "description": "Mostly shrimp-like animals and crabs. 11 other groups eat them, more than any other animal here. Functional group pooling all of them, as the source does. Biomass metric: 6.24 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Detritus 37.99%, Zooplankton 20.02%, Sea urchins 20.02%, Seagrasses 4.977%, Seaweeds 4.977%, Snails, clams & other molluscs 2.002%. The table also gives 10.01% of feeding within the group itself, which is not drawn. Trophic level 2.59 is calculated from the amounts in Fig. 2 of the source, which prints 2.6.",
+      "metrics": {
+        "biomass": 6.24
+      },
+      "layout": {
+        "x": 60,
+        "y": 57.2
+      }
+    },
+    {
+      "id": "other-invertebrates",
+      "displayName": "Other bottom invertebrates (reef flat)",
+      "kind": "functional-group",
+      "trophicLevel": 2.13,
+      "functionalRole": "primary-consumer",
+      "description": "All bottom animals without a group of their own. Dead matter is 88.03% of their food, and 9 other groups eat them. Biomass metric: 15.81 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Detritus 88.03%, Zooplankton 9.992%. The table also gives 1.981% of feeding within the group itself, which is not drawn. Trophic level 2.13 is calculated from the amounts in Fig. 2 of the source, which prints 2.1.",
+      "metrics": {
+        "biomass": 15.81
+      },
+      "layout": {
+        "x": 35,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "corals",
+      "displayName": "Corals, sponges & sea squirts",
+      "kind": "functional-group",
+      "trophicLevel": 2.54,
+      "functionalRole": "primary-consumer",
+      "description": "Animals fixed to the reef, called sessile invertebrate consumers in the source. Only damselfishes eat them. The source calls their weight a rough guess. Functional group pooling all of them, as the source does. Biomass metric: 200 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Zooplankton 40%, Algae inside corals 25%, Detritus 25%, Other bottom invertebrates (reef flat) 10%. Trophic level 2.54 is calculated from the amounts in Fig. 2 of the source, which prints 2.5.",
+      "metrics": {
+        "biomass": 200
+      },
+      "layout": {
+        "x": 11,
+        "y": 55.6
+      }
+    },
+    {
+      "id": "rabbitfish",
+      "displayName": "Rabbitfish (Siganus)",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Plant-eating fish and the main fish catch of the reef flat. Seagrass is 68.68% of their food. Functional group pooling 2 source groups: Siganus fuscescens and Siganus spinus. Diets and trophic levels are averaged by how much each eats. Biomass metric: 2.53 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seagrasses 68.68%, Seaweeds 22.19%, Detritus 4.777%, Other bottom invertebrates (reef flat) 3.043%, Zooplankton 1.31%. Trophic level 2.05 is calculated from the amounts in Fig. 2 of the source, as the average of the two species weighted by how much they eat. The source prints 2.0 and 2.2.",
+      "metrics": {
+        "biomass": 2.53
+      },
+      "layout": {
+        "x": 79,
+        "y": 40.5
+      }
+    },
+    {
+      "id": "parrotfish",
+      "displayName": "Parrotfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fish with a beak that scrape the reef. In this model they eat only seaweeds and the algae inside corals, and nothing eats them. Functional group pooling all of them, as the source does. Biomass metric: 1.3 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seaweeds 65.11%, Algae inside corals 34.89%. Trophic level 2.00 is calculated from the amounts in Fig. 2 of the source, which prints 2.0.",
+      "metrics": {
+        "biomass": 1.3
+      },
+      "layout": {
+        "x": 21,
+        "y": 38.9
+      }
+    },
+    {
+      "id": "damselfishes",
+      "displayName": "Damselfishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small reef fish. Seaweeds are 66.92% of their food. 4 groups of fish eat them. Functional group pooling all of them, as the source does. Biomass metric: 0.73 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seaweeds 66.92%, Shrimps, crabs & other crustaceans 20.05%, Corals, sponges & sea squirts 6.015%, Zooplankton 4.01%, Snails, clams & other molluscs 3.008%. Trophic level 2.48 is calculated from the amounts in Fig. 2 of the source, which prints 2.5.",
+      "metrics": {
+        "biomass": 0.73
+      },
+      "layout": {
+        "x": 37,
+        "y": 53.8
+      }
+    },
+    {
+      "id": "gobies",
+      "displayName": "Gobies",
+      "kind": "functional-group",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny fish of the bottom. Crustaceans are 69.23% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.04 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 69.23%, Detritus 15.38%, Other bottom invertebrates (reef flat) 11.54%, Seaweeds 3.846%. Trophic level 3.23 is calculated from the amounts in Fig. 2 of the source, which prints 3.2.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 68,
+        "y": 77.0
+      }
+    },
+    {
+      "id": "cardinalfishes",
+      "displayName": "Cardinalfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish that hunt at night. Crustaceans are 50% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.41 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 50%, Other bottom invertebrates (reef flat) 20.51%, Damselfishes 7.692%, Butterflyfishes & other omnivorous fish 7.692%, Snails, clams & other molluscs 2.564%, Gobies 2.564%, Wrasses 2.564%, Other plankton-eating reef fish 1.282%. The table also gives 5.128% of feeding within the group itself, which is not drawn. Trophic level 3.58 is calculated from the amounts in Fig. 2 of the source, which prints 3.6.",
+      "metrics": {
+        "biomass": 0.41
+      },
+      "layout": {
+        "x": 47,
+        "y": 87.8
+      }
+    },
+    {
+      "id": "wrasses",
+      "displayName": "Wrasses",
+      "kind": "functional-group",
+      "trophicLevel": 3.59,
+      "functionalRole": "intermediate-consumer",
+      "description": "Day-active fish that pick small animals from the reef. They eat from 10 other groups. Functional group pooling all of them, as the source does. Biomass metric: 0.34 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 41.04%, Other bottom invertebrates (reef flat) 18.66%, Butterflyfishes & other omnivorous fish 11.19%, Damselfishes 7.463%, Cardinalfishes 7.463%, Snails, clams & other molluscs 3.731%, Rabbitfish (Siganus) 3.731%, Gobies 3.731%, Other fish-eating reef fish 1.866%, Other plant-eating reef fish 1.119%. Trophic level 3.59 is calculated from the amounts in Fig. 2 of the source, which prints 3.6.",
+      "metrics": {
+        "biomass": 0.34
+      },
+      "layout": {
+        "x": 21,
+        "y": 88.1
+      }
+    },
+    {
+      "id": "plankton-eating-fish",
+      "displayName": "Other plankton-eating reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.02,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that live mostly on zooplankton, 72.73% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.08 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Zooplankton 72.73%, Detritus 9.091%, Shrimps, crabs & other crustaceans 9.091%, Other bottom invertebrates (reef flat) 9.091%. Trophic level 3.02 is calculated from the amounts in Fig. 2 of the source, which prints 3.0.",
+      "metrics": {
+        "biomass": 0.08
+      },
+      "layout": {
+        "x": 32,
+        "y": 70.5
+      }
+    },
+    {
+      "id": "plant-eating-fish",
+      "displayName": "Other plant-eating reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "Called herbivorous in the source. The amounts are tiny, and part of the food in this model is animals, even squid. Functional group pooling all of them, as the source does. Biomass metric: 0.01 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Seaweeds 55.56%, Squid (Sepioteuthis) 16.67%, Zooplankton 11.11%, Seagrasses 5.556%, Detritus 5.556%, Shrimps, crabs & other crustaceans 5.556%. Trophic level 2.66 is calculated from the amounts in Fig. 2 of the source, which prints 2.6.",
+      "metrics": {
+        "biomass": 0.01
+      },
+      "layout": {
+        "x": 89,
+        "y": 59.4
+      }
+    },
+    {
+      "id": "omnivorous-fish",
+      "displayName": "Butterflyfishes & other omnivorous fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.71,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that eat both plants and animals. The source counted butterflyfishes for this group. 6 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 0.71 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 42.08%, Seaweeds 28.96%, Detritus 24.89%, Snails, clams & other molluscs 4.072%. Trophic level 2.71 is calculated from the amounts in Fig. 2 of the source, which prints 2.7.",
+      "metrics": {
+        "biomass": 0.71
+      },
+      "layout": {
+        "x": 71,
+        "y": 60.9
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid (Sepioteuthis)",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters. Crustaceans are 59.63% of their food, and they also eat smaller squid. Functional group pooling all of them, as the source does. Biomass metric: 0.65 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 59.63%, Butterflyfishes & other omnivorous fish 22.02%, Other bottom invertebrates (reef flat) 7.339%, Other plankton-eating reef fish 0.9174%, Other fish-eating reef fish 0.9174%. The table also gives 9.174% of feeding within the group itself, which is not drawn. Trophic level 3.70 is calculated from the amounts in Fig. 2 of the source, which prints 3.7.",
+      "metrics": {
+        "biomass": 0.65
+      },
+      "layout": {
+        "x": 31,
+        "y": 91.5
+      }
+    },
+    {
+      "id": "moray-eels",
+      "displayName": "Moray eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "top-consumer",
+      "description": "Eels that hide in holes in the reef. Crustaceans are 74.63% of their food. They are hard to count, so the source may have too few. Functional group pooling all of them, as the source does. Biomass metric: 0.1 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 74.63%, Rabbitfish (Siganus) 7.463%, Damselfishes 7.463%, Detritus 5.97%, Butterflyfishes & other omnivorous fish 4.478%. Trophic level 3.45 is calculated from the amounts in Fig. 2 of the source, which prints 3.4.",
+      "metrics": {
+        "biomass": 0.1
+      },
+      "layout": {
+        "x": 76,
+        "y": 83.8
+      }
+    },
+    {
+      "id": "groupers",
+      "displayName": "Groupers",
+      "kind": "functional-group",
+      "trophicLevel": 3.78,
+      "functionalRole": "top-consumer",
+      "description": "Large hunters that eat 7 other groups. Nothing in this web eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.24 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 50%, Butterflyfishes & other omnivorous fish 20%, Gobies 10%, Cardinalfishes 10%, Rabbitfish (Siganus) 4%, Damselfishes 3%, Moray eels 3%. Trophic level 3.78 is calculated from the amounts in Fig. 2 of the source, which prints 3.7.",
+      "metrics": {
+        "biomass": 0.24
+      },
+      "layout": {
+        "x": 80,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "fish-eating-fish",
+      "displayName": "Other fish-eating reef fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "The remaining hunting fish, called piscivorous in the source. They eat 11 other groups. Functional group pooling all of them, as the source does. Biomass metric: 0.34 t/km² (Table 1 of the source). Diet by weight, from Fig. 2 of the source: Shrimps, crabs & other crustaceans 18.18%, Cardinalfishes 18.18%, Butterflyfishes & other omnivorous fish 18.18%, Detritus 12.12%, Squid (Sepioteuthis) 12.12%, Other bottom invertebrates (reef flat) 6.061%, Gobies 6.061%, Wrasses 3.03%, Rabbitfish (Siganus) 3.03%, Snails, clams & other molluscs 1.818%, Other plankton-eating reef fish 1.212%. Trophic level 3.75 is calculated from the amounts in Fig. 2 of the source, which prints 3.8.",
+      "metrics": {
+        "biomass": 0.34
+      },
+      "layout": {
+        "x": 57,
+        "y": 93.1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "seaweeds",
+      "predator": "sea-urchins",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-urchins",
+      "weight": 0.05
+    },
+    {
+      "prey": "seagrasses",
+      "predator": "sea-urchins",
+      "weight": 0.7
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "crustaceans",
+      "weight": 0.2002
+    },
+    {
+      "prey": "seagrasses",
+      "predator": "crustaceans",
+      "weight": 0.0498
+    },
+    {
+      "prey": "detritus",
+      "predator": "crustaceans",
+      "weight": 0.3799
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crustaceans",
+      "weight": 0.2002
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "crustaceans",
+      "weight": 0.0498
+    },
+    {
+      "prey": "molluscs",
+      "predator": "crustaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "rabbitfish",
+      "weight": 0.2219
+    },
+    {
+      "prey": "detritus",
+      "predator": "rabbitfish",
+      "weight": 0.0478
+    },
+    {
+      "prey": "seagrasses",
+      "predator": "rabbitfish",
+      "weight": 0.6868
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rabbitfish",
+      "weight": 0.0131
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "rabbitfish",
+      "weight": 0.0304
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "plant-eating-fish",
+      "weight": 0.0556
+    },
+    {
+      "prey": "seagrasses",
+      "predator": "plant-eating-fish",
+      "weight": 0.0556
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-eating-fish",
+      "weight": 0.0556
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "plant-eating-fish",
+      "weight": 0.1111
+    },
+    {
+      "prey": "squid",
+      "predator": "plant-eating-fish",
+      "weight": 0.1667
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "plant-eating-fish",
+      "weight": 0.5556
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "groupers",
+      "weight": 0.5
+    },
+    {
+      "prey": "gobies",
+      "predator": "groupers",
+      "weight": 0.1
+    },
+    {
+      "prey": "moray-eels",
+      "predator": "groupers",
+      "weight": 0.03
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "groupers",
+      "weight": 0.2
+    },
+    {
+      "prey": "damselfishes",
+      "predator": "groupers",
+      "weight": 0.03
+    },
+    {
+      "prey": "rabbitfish",
+      "predator": "groupers",
+      "weight": 0.04
+    },
+    {
+      "prey": "cardinalfishes",
+      "predator": "groupers",
+      "weight": 0.1
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.1818
+    },
+    {
+      "prey": "molluscs",
+      "predator": "fish-eating-fish",
+      "weight": 0.0182
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "fish-eating-fish",
+      "weight": 0.1818
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.0121
+    },
+    {
+      "prey": "detritus",
+      "predator": "fish-eating-fish",
+      "weight": 0.1212
+    },
+    {
+      "prey": "wrasses",
+      "predator": "fish-eating-fish",
+      "weight": 0.0303
+    },
+    {
+      "prey": "rabbitfish",
+      "predator": "fish-eating-fish",
+      "weight": 0.0303
+    },
+    {
+      "prey": "gobies",
+      "predator": "fish-eating-fish",
+      "weight": 0.0606
+    },
+    {
+      "prey": "squid",
+      "predator": "fish-eating-fish",
+      "weight": 0.1212
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "fish-eating-fish",
+      "weight": 0.0606
+    },
+    {
+      "prey": "cardinalfishes",
+      "predator": "fish-eating-fish",
+      "weight": 0.1818
+    },
+    {
+      "prey": "plant-eating-fish",
+      "predator": "wrasses",
+      "weight": 0.0112
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "wrasses",
+      "weight": 0.0187
+    },
+    {
+      "prey": "rabbitfish",
+      "predator": "wrasses",
+      "weight": 0.0373
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "wrasses",
+      "weight": 0.1866
+    },
+    {
+      "prey": "damselfishes",
+      "predator": "wrasses",
+      "weight": 0.0746
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "wrasses",
+      "weight": 0.1119
+    },
+    {
+      "prey": "cardinalfishes",
+      "predator": "wrasses",
+      "weight": 0.0746
+    },
+    {
+      "prey": "molluscs",
+      "predator": "wrasses",
+      "weight": 0.0373
+    },
+    {
+      "prey": "gobies",
+      "predator": "wrasses",
+      "weight": 0.0373
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "wrasses",
+      "weight": 0.4104
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "squid",
+      "weight": 0.0734
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "squid",
+      "weight": 0.5963
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "squid",
+      "weight": 0.0092
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "squid",
+      "weight": 0.0092
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "squid",
+      "weight": 0.2202
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "gobies",
+      "weight": 0.0385
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "gobies",
+      "weight": 0.1154
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "gobies",
+      "weight": 0.6923
+    },
+    {
+      "prey": "detritus",
+      "predator": "gobies",
+      "weight": 0.1538
+    },
+    {
+      "prey": "molluscs",
+      "predator": "cardinalfishes",
+      "weight": 0.0256
+    },
+    {
+      "prey": "gobies",
+      "predator": "cardinalfishes",
+      "weight": 0.0256
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "cardinalfishes",
+      "weight": 0.0128
+    },
+    {
+      "prey": "wrasses",
+      "predator": "cardinalfishes",
+      "weight": 0.0256
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "cardinalfishes",
+      "weight": 0.2051
+    },
+    {
+      "prey": "damselfishes",
+      "predator": "cardinalfishes",
+      "weight": 0.0769
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "cardinalfishes",
+      "weight": 0.5
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "cardinalfishes",
+      "weight": 0.0769
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "moray-eels",
+      "weight": 0.7463
+    },
+    {
+      "prey": "omnivorous-fish",
+      "predator": "moray-eels",
+      "weight": 0.0448
+    },
+    {
+      "prey": "damselfishes",
+      "predator": "moray-eels",
+      "weight": 0.0746
+    },
+    {
+      "prey": "rabbitfish",
+      "predator": "moray-eels",
+      "weight": 0.0746
+    },
+    {
+      "prey": "detritus",
+      "predator": "moray-eels",
+      "weight": 0.0597
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-cucumbers",
+      "weight": 1.0
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "molluscs",
+      "weight": 0.0402
+    },
+    {
+      "prey": "detritus",
+      "predator": "molluscs",
+      "weight": 0.4598
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "molluscs",
+      "weight": 0.5
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "omnivorous-fish",
+      "weight": 0.2896
+    },
+    {
+      "prey": "molluscs",
+      "predator": "omnivorous-fish",
+      "weight": 0.0407
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-fish",
+      "weight": 0.2489
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "omnivorous-fish",
+      "weight": 0.4208
+    },
+    {
+      "prey": "detritus",
+      "predator": "corals",
+      "weight": 0.25
+    },
+    {
+      "prey": "coral-algae",
+      "predator": "corals",
+      "weight": 0.25
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "corals",
+      "weight": 0.1
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "corals",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.93
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "zooplankton",
+      "weight": 0.0499
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.0201
+    },
+    {
+      "prey": "detritus",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0909
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0909
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.7273
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0909
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-invertebrates",
+      "weight": 0.0999
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-invertebrates",
+      "weight": 0.8803
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "damselfishes",
+      "weight": 0.0401
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "damselfishes",
+      "weight": 0.2005
+    },
+    {
+      "prey": "corals",
+      "predator": "damselfishes",
+      "weight": 0.0602
+    },
+    {
+      "prey": "molluscs",
+      "predator": "damselfishes",
+      "weight": 0.0301
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "damselfishes",
+      "weight": 0.6692
+    },
+    {
+      "prey": "coral-algae",
+      "predator": "parrotfish",
+      "weight": 0.3489
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "parrotfish",
+      "weight": 0.6511
+    }
+  ]
+}
