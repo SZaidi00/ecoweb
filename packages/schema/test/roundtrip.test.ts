@@ -53,6 +53,20 @@ describe('EcosystemWeb schema/zod round-trip agreement', () => {
     })
   }
 
+  it('accepts an explicit biomass unit in both validators', () => {
+    const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
+    data.meta.biomassUnit = 'mg C/m²'
+    expect(validateJsonSchema(data)).toBe(true)
+    expect(ecosystemWebSchema.safeParse(data).success).toBe(true)
+  })
+
+  it('rejects an empty biomass unit in both validators', () => {
+    const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
+    data.meta.biomassUnit = ''
+    expect(validateJsonSchema(data)).toBe(false)
+    expect(ecosystemWebSchema.safeParse(data).success).toBe(false)
+  })
+
   it('parseEcosystemWeb returns typed data for a valid web', () => {
     const data = loadFixture('valid-minimal.web.json')
     const web = parseEcosystemWeb(data)

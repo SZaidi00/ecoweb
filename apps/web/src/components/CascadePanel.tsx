@@ -99,12 +99,10 @@ function totals(result: CascadeResult): CascadeTotals {
   }
   let maxLoss = 0
   let maxLossId: string | null = null
-  for (const wave of result.waves) {
-    for (const effect of wave.effects) {
-      if (effect.dietLostPct !== null && effect.dietLostPct > maxLoss) {
-        maxLoss = effect.dietLostPct
-        maxLossId = effect.nodeId
-      }
+  for (const [id, state] of Object.entries(result.finalStates)) {
+    if (state.dietLostPct !== null && state.dietLostPct > maxLoss) {
+      maxLoss = state.dietLostPct
+      maxLossId = id
     }
   }
   return { byState, maxLoss, maxLossId }
@@ -127,6 +125,12 @@ export function CascadePanel({
   const visibleLines = result.summary.filter((line) => line.wave >= 1 && line.wave <= visibleWave)
   const limitations = result.summary.find((line) => line.wave === -1)
   const nameOf = (id: string) => model.getNode(id)?.node.displayName ?? id
+  const finalLossName = (id: string) => {
+    const loss = result.finalStates[id]?.dietLostPct
+    if (loss === null || loss === undefined) return nameOf(id)
+    const pct = Math.round(loss * 100) === 0 ? 'less than 1%' : `${Math.round(loss * 100)}%`
+    return `${nameOf(id)} lost ${pct} of its food`
+  }
   const { byState, maxLoss, maxLossId } = totals(result)
   const unquantified = model.web.edges.every((edge) => 'qualitative' in edge)
   const stateMeta = Object.fromEntries(cascadeStates.map((state) => [state.id, state]))
@@ -178,7 +182,7 @@ export function CascadePanel({
                   {stateMeta[state]?.label}
                 </span>
                 <span className="text-muted"> — {stateMeta[state]?.description}: </span>
-                <NameList names={byState[state].map(nameOf)} />
+                <NameList names={byState[state].map(state === 'released' ? nameOf : finalLossName)} />
               </li>
             ))}
           </ul>

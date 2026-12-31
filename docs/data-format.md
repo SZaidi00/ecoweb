@@ -59,6 +59,7 @@ No additional top-level properties are allowed.
 | `licenseNote` | string | yes | License/attribution note for the underlying data. |
 | `curator` | string | yes | Name or handle of the person who curated the web. |
 | `dateCurated` | string (date) | yes | ISO 8601 date (`YYYY-MM-DD`) the web was curated. |
+| `biomassUnit` | string | no | Unit shown beside every node's `metrics.biomass`. Omit only when the source uses `t/km² wet weight`, which is the default; otherwise record the exact source unit, such as `g C/m²` or `thousand tonnes`. |
 
 ## `nodes` (required array, 1–25 items)
 
@@ -72,7 +73,7 @@ No additional top-level properties are allowed.
 | `description` | string | yes | Plain-language description. **Must include an aggregation statement when `kind` is not `"species"`** (see below). |
 | `externalLinks` | object | no | Optional `wikipedia` and/or `iNaturalist` absolute URLs for curious readers. No other keys. |
 | `alsoKnownAs` | string[] | no | Alternate display names for this node (e.g. `"Dogfish"` for a node displayed as "Small Shark"). Used by the species-index generator for exact-name grouping across webs. A name must describe the **whole** node: never list one member of a mixed pool (e.g. `"Copepods"` on a node pooling copepods, krill and fish larvae), because that merges the node into the wrong species page. Curator-asserted only — never auto-generated. |
-| `metrics` | object | no | Optional quantitative research metrics, kept clearly separate from the core structure: `biomass`, `respiration`, `import`, `export` (all numbers). Only include values the source actually reports, and state the units in the node's `description`. Never fabricate; omit the object when the source has none. |
+| `metrics` | object | no | Optional quantitative research metrics, kept clearly separate from the core structure: `biomass`, `respiration`, `import`, `export` (all numbers). Only include values the source actually reports, and state the units in the node's `description`. Never fabricate; omit the object when the source has none. Biomass also uses `meta.biomassUnit` (default `t/km² wet weight`). |
 | `layout` | object | yes | Layout hint: `{ "x": 0–100, "y": 0–100 }` in the normalized coordinate space (see below). |
 
 ### Aggregation statements

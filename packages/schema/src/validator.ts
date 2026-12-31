@@ -38,6 +38,7 @@ const webMetaSchema = z
     lat: z.number().min(-90).max(90),
     lng: z.number().min(-180).max(180),
     provenance: provenanceSchema,
+    biomassUnit: z.string().min(1).optional(),
     tagline: z.string().min(1).max(120),
     citations: z.array(z.string().min(1)).min(1),
     sourceUrl: z.string().url(),

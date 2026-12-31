@@ -61,12 +61,20 @@ function thresholdWeb(preyWeight: number, otherWeight: number): EcosystemWeb {
 describe('simulateRemoval — thresholds', () => {
   it('loss just under 30% is stressed', () => {
     const result = simulateRemoval(thresholdWeb(0.29, 0.71), 'prey')
-    expect(result.finalStates['consumer']).toEqual({ loss: 'stressed', released: false })
+    expect(result.finalStates['consumer']).toEqual({
+      loss: 'stressed',
+      released: false,
+      dietLostPct: 0.29,
+    })
   })
 
   it('loss exactly 30% is severe', () => {
     const result = simulateRemoval(thresholdWeb(0.3, 0.7), 'prey')
-    expect(result.finalStates['consumer']).toEqual({ loss: 'severe', released: false })
+    expect(result.finalStates['consumer']).toEqual({
+      loss: 'severe',
+      released: false,
+      dietLostPct: 0.3,
+    })
     expect(result.waves[0].effects[0].dietLostPct).toBe(0.3)
   })
 
@@ -162,6 +170,29 @@ describe('simulateRemoval — wave propagation (8-node web)', () => {
     expect(result.finalStates['m'].loss).toBe('collapsed')
   })
 
+  it('reports the final loss when later waves add food loss without changing state', () => {
+    const w = web(
+      [node('p', 1), node('other', 1), node('a', 2), node('m', 3)],
+      [
+        { prey: 'p', predator: 'a', weight: 1 },
+        { prey: 'p', predator: 'm', weight: 0.3 },
+        { prey: 'a', predator: 'm', weight: 0.4 },
+        { prey: 'other', predator: 'm', weight: 0.3 },
+      ],
+    )
+    const result = simulateRemoval(w, 'p')
+    const mEffects = result.waves.flatMap((wave) =>
+      wave.effects.filter((effect) => effect.nodeId === 'm'),
+    )
+    expect(mEffects).toHaveLength(1)
+    expect(mEffects[0].dietLostPct).toBe(0.3)
+    expect(result.finalStates['m']).toEqual({
+      loss: 'severe',
+      released: false,
+      dietLostPct: 0.7,
+    })
+  })
+
   it('is deterministic and idempotent across runs', () => {
     expect(simulateRemoval(chainWeb(), 'p')).toEqual(simulateRemoval(chainWeb(), 'p'))
   })
@@ -211,7 +242,7 @@ describe('simulateRemoval — release effects', () => {
     expect(statesOf(result, 'p')).toEqual(['released'])
     expect(statesOf(result, 'c')).toEqual(['released'])
     expect(result.waves).toHaveLength(1)
-    expect(result.finalStates['p']).toEqual({ loss: null, released: true })
+    expect(result.finalStates['p']).toEqual({ loss: null, released: true, dietLostPct: null })
   })
 
   it('prey of collapsed nodes are released in the following wave, never twice', () => {
@@ -239,7 +270,11 @@ describe('simulateRemoval — release effects', () => {
     const result = simulateRemoval(w, 's')
     expect(statesOf(result, 'q')).toEqual(['collapsed'])
     expect(statesOf(result, 'x')).toEqual(['collapsed', 'released'])
-    expect(result.finalStates['x']).toEqual({ loss: 'collapsed', released: true })
+    expect(result.finalStates['x']).toEqual({
+      loss: 'collapsed',
+      released: true,
+      dietLostPct: 0.8,
+    })
   })
 })
 

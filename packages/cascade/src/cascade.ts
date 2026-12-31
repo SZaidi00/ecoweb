@@ -78,6 +78,8 @@ export interface CascadeFinalState {
   /** Highest loss state the node reached, or null if it was only released. */
   loss: CascadeLossState | null
   released: boolean
+  /** Documented diet share lost after the complete cascade; null for release-only nodes. */
+  dietLostPct: number | null
 }
 
 export interface CascadeResult {
@@ -193,7 +195,7 @@ export function simulateRemoval(
   const summary: CascadeSummaryLine[] = []
 
   const finalFor = (id: string): CascadeFinalState =>
-    (finalStates[id] ??= { loss: null, released: false })
+    (finalStates[id] ??= { loss: null, released: false, dietLostPct: null })
 
   // Wave 1 is driven by the removal; later waves by the previous collapses.
   let drivers: { ids: string[]; cause: string } = {
@@ -265,6 +267,10 @@ export function simulateRemoval(
           ? `${nameOf(newCollapses[0])} collapsed`
           : `${newCollapses.map(nameOf).join(' and ')} collapsed`,
     }
+  }
+
+  for (const [id, state] of Object.entries(finalStates)) {
+    if (state.loss) state.dietLostPct = round6(lostPct(id, gone))
   }
 
   summary.push({ wave: -1, nodeId: null, state: null, text: CASCADE_DISCLAIMER })

@@ -43,6 +43,8 @@ export interface WebMeta {
   lng: number
   /** 'empirical' = one published study; 'composite' = curated from several sources. */
   provenance: Provenance
+  /** Unit for nodes' biomass values; defaults to t/km² wet weight when omitted. */
+  biomassUnit?: string
   /** One-line hook shown on browse cards (max 120 chars). */
   tagline: string
   /** Full citations for every source used; at least one required. */

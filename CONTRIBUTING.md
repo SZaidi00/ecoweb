@@ -10,6 +10,8 @@ Thanks for your interest in contributing! The highest-value contribution is a ne
 4. `npm run dev` to start the app locally.
 5. Before opening a PR, make sure `npm run build`, `npm test`, `npm run lint`, `npm run validate:data`, and `npm run test:pipeline` all pass from the repo root. CI runs exactly these.
 
+For app interaction changes, also run the browser regressions against the production build. Start `npm run preview --workspace @foodweb/web -- --host 127.0.0.1 --port 5199`, then run `npm run test:e2e --workspace @foodweb/web`. The script uses an installed Chrome; set `CHROME_PATH` if it is not in a standard location, or `APP_URL` for a different preview address.
+
 ## Code layout
 
 ```
