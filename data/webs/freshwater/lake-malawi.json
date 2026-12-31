@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "id": "lake-malawi",
+    "name": "Lake Malawi",
+    "location": "Lake Malawi, Malawi, Mozambique and Tanzania",
+    "biome": "freshwater",
+    "lat": -11.61,
+    "lng": 34.49,
+    "provenance": "composite",
+    "tagline": "A great African lake where the fishes, many found nowhere else, still go by the names fishers gave them",
+    "citations": [
+      "Nsiku, E. (1999). Changes in the fisheries of Lake Malawi, 1976–1996: ecosystem-based analysis. M.Sc. thesis, University of British Columbia, Vancouver. https://doi.org/10.14288/1.0074834",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)",
+      "Ambali, A., Kabwazi, H., Malekano, L., Mwale, G., Chimwaza, D. & Ingainga, J. (2001). Relationship between local and scientific names of fishes in Lake Malawi/Nyasa. African Study Monographs 22(3): 123–154. https://doi.org/10.14989/68206 (used for two fish names)"
+    ],
+    "sourceUrl": "https://doi.org/10.14288/1.0074834",
+    "licenseNote": "Source & rights: Nsiku (1999), a thesis of the University of British Columbia. The university’s site blocks automated visits, so the thesis could not be opened here. The links come from the copy in the GATEWAy v1.0 database (CC BY 4.0), food web \"Lake Malawi\".\nWhat is missing because of that: the thesis gives the share of each food. The database keeps only who eats whom, so nothing here is weighted. An earlier check of the thesis table for this project found every database link in it, plus one the database lacks: bombe eating lakefly young. It is not drawn.\nReading direction: in the database \"source\" is the consumer and \"target\" is the food.\nNodes: 27 database entries are grouped into 25. Two pairs with the same foods and the same hunters are joined: mpasa with sanjika, and chambo with chilunguni.\nLinks: 128 qualitative edges, none weighted. 4 cases of a group eating its own kind are left out: Bombe, Mlamba, Nile crocodile, Samwamowa. The other 10 source links repeat others once the pairs are joined.\nNames: most groups carry the local names used by fishers. Their meanings come from the glossary of a report by the Food and Agriculture Organization (https://www.fao.org/4/T0783E/T0783E14.htm) and other fishery reports. Nkholokolo and samwamowa are matched to species with a survey of fishers’ names by Ambali et al. (2001). It does not list nkunga, so that group has no species here. The database calls the crocodile Crocodylus africanus. The crocodile of this lake is the Nile crocodile.\nFood from outside: the thesis model also counts food that belongs to none of its groups, up to about two thirds of some diets. The database leaves it out.\nTrophic levels: calculated on the full source web as 1 plus the mean level of the recorded foods, counting each food equally. A joined pair has the average of its members.\nPin: the point given in the database, in the middle of the lake. The model covers the whole lake.\nBadge: composite. The thesis builds one model for the whole lake from many groups, and the origin of each diet could not be checked here.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "crocodiles",
+      "displayName": "Nile crocodile",
+      "kind": "species",
+      "trophicLevel": 4.06,
+      "functionalRole": "top-consumer",
+      "description": "The lake’s largest hunter (Crocodylus niloticus). The thesis has one group of top predators, which the database splits into crocodile and cormorant. Eats: Bombe, Nkunga, Samwamowa, Matemba, Ndunduma, Nkholokolo, Mbuna, Snails & other shellfish. Trophic level 4.06 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Crocodylus niloticus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "cormorants",
+      "displayName": "Lake cormorants",
+      "kind": "functional-group",
+      "trophicLevel": 4.06,
+      "functionalRole": "top-consumer",
+      "description": "Diving birds that hunt fish. Functional group for the genus Phalacrocorax. The thesis has one group of top predators, which the database splits into crocodile and cormorant. Eats: Bombe, Nkunga, Samwamowa, Matemba, Ndunduma, Nkholokolo, Mbuna, Snails & other shellfish. Trophic level 4.06 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "kampango",
+      "displayName": "Kampango",
+      "kind": "species",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "A large hunting catfish (Bagrus meridionalis) and a favourite food fish. Eats: Mcheni, Ndunduma, Utaka, Mbuna, Kambuzi, Usipa, Chambo & chilunguni. Trophic level 3.72 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Bagrus meridionalis"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 84.4
+      }
+    },
+    {
+      "id": "bombe",
+      "displayName": "Bombe",
+      "kind": "functional-group",
+      "trophicLevel": 3.73,
+      "functionalRole": "top-consumer",
+      "description": "Deep-water catfishes found only in this lake. Functional group for the genus Bathyclarias, under its local name. Eats: Mlamba, Ndunduma, Utaka, Mbuna, Chisawasawa, Usipa larvae, Zooplankton. Trophic level 3.73 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "mcheni",
+      "displayName": "Mcheni",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "top-consumer",
+      "description": "Slim, fast cichlids that hunt fish near the surface. Functional group for the genus Rhamphochromis, under its local name. Eats: Ndunduma, Usipa, Usipa larvae, Lakefly young, Zooplankton, Phytoplankton, Detritus. Trophic level 3.12 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 67.6
+      }
+    },
+    {
+      "id": "mpasa-and-sanjika",
+      "displayName": "Mpasa & sanjika",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "top-consumer",
+      "description": "Trout-like fishes that swim up rivers to spawn. Functional group pooling two source groups, Opsaridium microlepis (mpasa) and Opsaridium microcephalus (sanjika). Both have the same foods and the same hunters here. Eats: Usipa, Usipa larvae, Lakefly young, Zooplankton. Trophic level 3.46 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 93,
+        "y": 77.1
+      }
+    },
+    {
+      "id": "nkunga",
+      "displayName": "Nkunga",
+      "kind": "functional-group",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "A fish that hunts cichlids and usipa. Functional group under its local name. The database copy names no species for it. Eats: Utaka, Mbuna, Chisawasawa, Usipa, Snails & other shellfish. Trophic level 3.64 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 82.2
+      }
+    },
+    {
+      "id": "mlamba",
+      "displayName": "Mlamba",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Catfishes that eat almost anything, from algae to other fish. Functional group for the genus Clarias, under its local name. Eats: Ndunduma, Utaka, Mbuna, Chisawasawa, Kambuzi, Chambo & chilunguni, Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 3.25 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 71.2
+      }
+    },
+    {
+      "id": "samwamowa",
+      "displayName": "Samwamowa",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fish with a very mixed diet, probably the elephantfish Mormyrus longirostris. Functional group under its local name. In a survey of fishers’ names, 4 of the 5 uses of this name were for that species. Eats: Ndunduma, Utaka, Mbuna, Chisawasawa, Kambuzi, Usipa, Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 3.29 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 72.4
+      }
+    },
+    {
+      "id": "matemba",
+      "displayName": "Matemba",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small barbs with the most varied diet in this web. Functional group for small fishes of the genus Barbus, under their local name. Eats: Ndunduma, Utaka, Mbuna, Chisawasawa, Kambuzi, Usipa, Usipa larvae, Chambo & chilunguni, Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 3.31 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 72.9
+      }
+    },
+    {
+      "id": "ndunduma",
+      "displayName": "Ndunduma",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cichlids of the open, deeper water. Functional group for the genus Diplotaxodon, under its local name. Eats: Usipa larvae, Lakefly young, Zooplankton, Phytoplankton. Trophic level 3.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 64.2
+      }
+    },
+    {
+      "id": "nkholokolo",
+      "displayName": "Nkholokolo",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "The squeaker catfish of this lake (Synodontis njassae), judging by its local name. It feeds on lakefly young, snails and plankton. Functional group under its local name. In a survey of fishers’ names, 16 of the 22 names given for that species were this one. Eats: Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.70 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 55.8
+      }
+    },
+    {
+      "id": "utaka",
+      "displayName": "Utaka",
+      "kind": "functional-group",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small cichlids that pick plankton from the water in shoals. Functional group for mostly the genus Copadichromis, under its local name. Eats: Usipa larvae, Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.83 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 27,
+        "y": 59.4
+      }
+    },
+    {
+      "id": "mbuna",
+      "displayName": "Mbuna",
+      "kind": "functional-group",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "Colourful cichlids of the rocky shores. Functional group pooling all of them, under their local name. Eats: Usipa larvae, Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.83 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 59.4
+      }
+    },
+    {
+      "id": "chisawasawa",
+      "displayName": "Chisawasawa",
+      "kind": "functional-group",
+      "trophicLevel": 2.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Cichlids that live over the lake bed and are caught by trawlers. Functional group pooling many species, under their local name. Eats: Lakefly young, Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.70 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 55.8
+      }
+    },
+    {
+      "id": "kambuzi",
+      "displayName": "Kambuzi",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small cichlids caught from the beach with fine nets. Functional group pooling many species, under their local name. Eats: Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.50 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "usipa",
+      "displayName": "Usipa",
+      "kind": "species",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "The lake sardine (Engraulicypris sardella), a small silver fish of the open water, found only here and in waters linked to the lake. Eats: Lakefly young, Zooplankton, Phytoplankton. Trophic level 2.83 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Engraulicypris sardella",
+        "Lake sardine"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 59.4
+      }
+    },
+    {
+      "id": "usipa-larvae",
+      "displayName": "Usipa larvae",
+      "kind": "life-stage-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "The young of the usipa (Engraulicypris sardella), eaten by several kinds of fish. Life-stage group of the young only, which the source keeps apart from the adults. Eats: Zooplankton, Phytoplankton. Trophic level 2.50 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "nchila",
+      "displayName": "Nchila",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom-feeding relative of the carp (Labeo mesops). Eats: Snails & other shellfish, Zooplankton, Phytoplankton, Detritus. Trophic level 2.50 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Labeo mesops"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "chambo-and-chilunguni",
+      "displayName": "Chambo & chilunguni",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tilapias that feed on algae and dead matter. Chambo are the best-known food fish of Malawi. Functional group pooling two source groups that have the same foods and the same hunters here. Eats: Zooplankton, Phytoplankton, Detritus. Trophic level 2.33 is the average of its members, worked out on the full source web.",
+      "layout": {
+        "x": 28,
+        "y": 45.4
+      }
+    },
+    {
+      "id": "lakeflies",
+      "displayName": "Lakefly young",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "The see-through young of a midge (Chaoborus edulis). The adults rise from the lake in clouds like smoke. Eats: Zooplankton, Phytoplankton. Trophic level 2.50 is worked out on the full source web, counting each food equally.",
+      "alsoKnownAs": [
+        "Chaoborus edulis"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 50.2
+      }
+    },
+    {
+      "id": "nkhono",
+      "displayName": "Snails & other shellfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling all molluscs of the lake, called nkhono in the source. Eats: Phytoplankton, Detritus. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is worked out on the full source web, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 36.1
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, eaten by most animals in this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter on the bottom and in the water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "bombe",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "nkunga",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "samwamowa",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "matemba",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "nkholokolo",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "crocodiles",
+      "qualitative": true
+    },
+    {
+      "prey": "bombe",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "nkunga",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "samwamowa",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "matemba",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "nkholokolo",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "cormorants",
+      "qualitative": true
+    },
+    {
+      "prey": "mcheni",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "kambuzi",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "chambo-and-chilunguni",
+      "predator": "kampango",
+      "qualitative": true
+    },
+    {
+      "prey": "mlamba",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "chisawasawa",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bombe",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mcheni",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "mpasa-and-sanjika",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "mpasa-and-sanjika",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "mpasa-and-sanjika",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mpasa-and-sanjika",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "nkunga",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "nkunga",
+      "qualitative": true
+    },
+    {
+      "prey": "chisawasawa",
+      "predator": "nkunga",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "nkunga",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "nkunga",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "chisawasawa",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "kambuzi",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "chambo-and-chilunguni",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mlamba",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "chisawasawa",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "kambuzi",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "samwamowa",
+      "qualitative": true
+    },
+    {
+      "prey": "ndunduma",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "utaka",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "mbuna",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "chisawasawa",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "kambuzi",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "chambo-and-chilunguni",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "matemba",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "ndunduma",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "ndunduma",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "ndunduma",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ndunduma",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "nkholokolo",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "nkholokolo",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nkholokolo",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nkholokolo",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nkholokolo",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "utaka",
+      "qualitative": true
+    },
+    {
+      "prey": "usipa-larvae",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mbuna",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "chisawasawa",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "chisawasawa",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "chisawasawa",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chisawasawa",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "chisawasawa",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "kambuzi",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "kambuzi",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "kambuzi",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "kambuzi",
+      "qualitative": true
+    },
+    {
+      "prey": "lakeflies",
+      "predator": "usipa",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "usipa",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "usipa",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "usipa-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "usipa-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "nkhono",
+      "predator": "nchila",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "nchila",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nchila",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nchila",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "chambo-and-chilunguni",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chambo-and-chilunguni",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "chambo-and-chilunguni",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "lakeflies",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lakeflies",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "nkhono",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "nkhono",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    }
+  ]
+}
