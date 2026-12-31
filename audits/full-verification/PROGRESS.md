@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 138 | 14 | 10 | 19 | 68 | 1 | 0 |
+| A. Web: source links and weights rebuilt | 250 | 144 | 14 | 10 | 14 | 67 | 1 | 0 |
 | A. Web: citations and DOIs | 250 | 224 | 7 | 1 | 0 | 18 | 0 | 0 |
 | A. Web: nodes, text, place and badge | 250 | 74 | 127 | 0 | 0 | 49 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
-| **Total** | 6428 | 4872 | 435 | 14 | 19 | 1087 | 1 | 0 |
+| **Total** | 6428 | 4878 | 435 | 14 | 14 | 1086 | 1 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -140,7 +140,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | FAIL | Table 1S rebuilt: 70 non-plant links match, 2 fox links not in source |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | 36 links equal Added Table 2 for the groups present in the authors' dataset file (soil.py) |
-| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | UNVERIFIED | Memmott et al. 2000, Appendix I pp. 13-15 (paywalled at the publisher) |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | PASS | Paper opened: Appendix 1 rebuilt as 154 taxa and 370 links; 16 within pools, 354 across, 49 of 49 pooled links |
 | serengeti | data/webs/grassland/serengeti.json | PASS | Transcription has 86 nodes and 547 links as published; 65 of 65 drawn links match, 0 missing or extra |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PARTIAL | 38 links match Olff 2009 Fig 5a; Hunt 1987 and van Altena Table A1 (biomass) not opened |
 | aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | PASS | 179 of 179 links rebuilt from EcoBase model 252 with 0 differences; biomasses and official levels match |
@@ -165,14 +165,14 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | east-bass-strait | data/webs/marine/east-bass-strait.json | PARTIAL | Same groups as EcoBase 406, but that is the 2009 re-balanced version (squid, zooplankton and others changed), as the note says. FRDC report 2002-028 needed |
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | NEEDS FIXES | 12 links supported by Reid 2013/Marsh 2012; isotope figures match Table 3; densities and sightings belong to field E9, not E2 |
-| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | UNVERIFIED | EcoBase 183 is a coarser 25-group version, so no cell check. NOAA TM NMFS-AFSC-130 Table B4 needed |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PASS | NOAA report opened: 179 of 179 links rebuilt from Table B4, one weight off by 0.003; self shares and Table 4 trophic levels match |
 | eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | UNVERIFIED | noaa_9107_DS1.pdf, Table 2 and Table A1 pp. 165-172 (repository.library.noaa.gov refuses, 403) |
 | eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | PASS | 245 of 245 links rebuilt from EcoBase model 40 with 0 differences; biomasses and official levels match |
 | eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | 170 links rebuilt from Table 3a; the 5 misplaced printed cells confirmed on the page and disclosed; 0 differences |
 | eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | PASS | 138/138 links equal Table 2 (laytxt.py); all columns add to 1.00 |
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | NEEDS FIXES | 157 links and weights rebuilt exactly from Table S2 csv + Table 4; 1 disclosed tiny omission; 'Diet by weight' wording wrong |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | 119/119 links equal Table 2 (laytxt.py) |
-| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | UNVERIFIED | Model_of_a_coral_reef_ecosystem.pdf, Table 1 p. 6 (georgehbalazs.com, blocked here) |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | PASS | Paper opened: every drawn link and weight equals Table 1 p. 6; five self shares and all biomasses match Tables 3-4 (bottom fishes 377 confirmed from Fig. 1) |
 | gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | UNVERIFIED | USGS Open-File Report 2012-1032, chapters 3-4 (pubs.usgs.gov, blocked here) |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | PASS | 18 links match Table 4 and p. text for S_VesA; every isotope figure matches S1 Table |
 | gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | 183/183 links equal Table S2 pooled (greek.py) |
@@ -241,7 +241,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | UNVERIFIED | jpe13105-sup-0001-AppendixS1-S5.docx, Tables S2.1-S2.2 (onlinelibrary.wiley.com). The open 2013 companion is a different 33-group model |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | PASS | 114 of 114 links rebuilt from EcoBase model 756 with 0 differences; biomasses and official levels match |
-| western-bering-sea | data/webs/marine/western-bering-sea.json | PARTIAL | All 156 links are in the authors' model (EcoBase 175), most weights equal; forage fish and squid diets differ from EcoBase but the printed level (3.4) fits the web. NOAA report table B5 still to be opened |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | PASS | NOAA report opened: 156 of 156 links and all weights rebuilt from Tables B5 and B2; Table 4 trophic levels match |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PASS | 168 of 168 links agree with the author's model (EcoBase 403) within 0.003; the 5 tiny omitted links are listed in the note; levels match. Thesis scan not needed for the numbers |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | PASS | 69 of 69 links and weights rebuilt from the authors' archive on GitHub (tag v1.1; same archive as Zenodo 3720260): 441 summer links, 21 predators, 115 prey. Levels are curator baselines, as the note says |
 | chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | PARTIAL | Raw data opened (checksum matches): 82 rows, 97 species, 37/37 links and all totals right. The code-to-species names are in Table S1 (jane13998-sup-0001-Supinfo.docx, onlinelibrary.wiley.com), still to be opened |
@@ -268,14 +268,14 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
 | zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | All 230 animal links (Table S1) and 21 plant links (own reading of Roslin Fig 2A) rebuilt: 86 of 86 match, all trophic levels match |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | 123/123 links equal pooled Annex A Table A1 (210 cells, dl_misc.py) |
-| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | UNVERIFIED | Mendonca et al. 2009, Zool Stud 48:196 (zoolstud.sinica.edu.tw, blocked here) |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | PASS | Paper opened: every weighted and qualitative diet link equals Table 2 (p. 207) and Table 3; the bird links and biomasses come from Mendonca 2007b, Scientia Marina, still to be opened |
 | cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | 94 of 94 links rebuilt from the wet-season flow file; the 38 others fall under the stated 0.005 cut-off |
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | PASS | Thesis Appendix 3.4 matrix rebuilt: 166 species, 2,082 links pool to exactly the 110 drawn links; all trophic levels recompute (caricaie.py) |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | NEEDS FIXES | All 2,537 cells rebuilt: 147 of 147 links match, levels right. Two text problems in the findings |
 | laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | FAIL | Appendix Table A1: all other diet shares match; caddisfly 0.17 should be 0.07, mayfly 0.60 should be bacteria |
 | los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | UNVERIFIED | Paper PDF on ri.conicet.gov.ar needed (Table 1) |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PASS | Paper opened: all 67 links follow Table 1 (or Fig. 2 for pirapita, as the note says); the macrophyte removal is the paper's own |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | UNVERIFIED | Walton et al. 2015, Tables 1-2 (digital.csic.es, blocked here) |
 | white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | PASS | 36/36 links equal Table S4 Sphagnum fen control (dl_misc.py) |
 

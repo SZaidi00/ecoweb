@@ -150,7 +150,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Cornaby 1974, Fig. 1 lower panel, p. 54 (paper opened on Zenodo 10740541): a solid arrow runs from Scarabaeids to Formicids, i.e. ants eating scarab beetles, and the caption says a solid line is one feeding observation. The web has no scarab-to-ant link and does not say so. The web draws toad-carrion -> dipteran-eggs; the figure has no arrow from the toad to 'eggs' (eggs do not feed), only eggs -> Staphylinids. The other 15 links match.
 - **Proposed fix:** Add scarab -> ant links (Deltochilum and other scarabs to the ant nodes, stating the source gives groups only) and remove toad-carrion -> dipteran-eggs, or show eggs as a stage without a feeding link and say so.
 
-## Medium (37)
+## Medium (39)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -374,7 +374,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Node predatory-copepods pools Metaboeckella dilatata and calls all six species 'large predatory cyclopoid copepods'; calanoid-copepods is called 'the web's only calanoid copepod'. The genus is not in the ENA/NCBI or iNaturalist lists, but Boeckella, which it is named after, is Calanoida: Centropagidae (www.ebi.ac.uk/ena taxonomy 324866). The deposit gives no group for it.
 - **Proposed fix:** Have the family checked (WoRMS or GBIF). If calanoid, move it to the calanoid node or reword both descriptions.
 
-## Low (73)
+### F135. Six descriptions and the note misread the paper's Fig. 2 diet shares
+
+- **Where:** middle-parana-floodplain
+- **Evidence:** Fig. 2 (Saigo et al. 2015, p. 7 of the PDF), read at high zoom: yellow catfish eats predatory invertebrates 0.22, collectors 0.28, river crab 0.25, golden mussel 0.25; the web says '22% collectors, 25% river crab, 53% golden mussel' and the note '0.22/0.25/0.53'. Predatory invertebrates get 0.53 from seston; the web says 53% from river crabs. Generalist fish get 0.47 from epiphyton; the web says collectors. Predatory fish get 0.30 from generalist fish; the web says collectors (hoplias-malabaricus). Large catfish get 0.23 from predatory fish and 0.25 from yellow catfish; ageneiosus-brevifilis swaps them. limnoperna-fortunei says it supplies 53% of yellow catfish diet; it is 25%. The drawn links do not use these numbers.
+- **Proposed fix:** Correct the shares in pimelodus-maculatus, macrobrachium-borellii, trichodactylus-borellianus, pterodoras-granulosus, hoplias-malabaricus, ageneiosus-brevifilis, limnoperna-fortunei and the licenseNote; mention that Fig. 2 also draws seston to predatory invertebrates.
+
+### F136. Three fishes carry another fish's local name
+
+- **Where:** middle-parana-floodplain
+- **Evidence:** iNaturalist names (checked 2026-12-31): Megaleporinus (Leporinus) obtusidens = Boga; Schizodon borellii = Boga lisa; Cyphocharax platanus = Manyayerba; Curimbata is a name of Prochilodus lineatus. The web shows 'Boga de la laguna (Leporinus obtusidens)', 'Boga (Schizodon borellii)' and 'Curimbata (Cyphocharax platanus)'. It also says L. obtusidens is 'now often placed in Arhinolemur'; current records use Megaleporinus obtusidens. The Latin names and links are right.
+- **Proposed fix:** Rename to Boga (Megaleporinus obtusidens), Boga lisa (Schizodon borellii) and Manyayerba or 'Cyphocharax platanus'; fix the genus sentence.
+
+## Low (77)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -813,3 +825,27 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** hwange-plankton-metaweb
 - **Evidence:** licenseNote (3): 'five links that became within-pool after aggregation were dropped'. Rebuilt from tinw_a_1935612_sm3842.txt: 20 links between different species fall inside a group (for example Macrocyclops eaten by Cyclops, Trichotria eaten by Trichocerca), besides the 4 self-links.
 - **Proposed fix:** Change five to 20.
+
+### F137. Text claims the paper does not make
+
+- **Where:** french-frigate-shoals
+- **Evidence:** The note says the seabird prose on p. 5 swaps jacks and scombrids; p. 5 prints 0.10 jack and 0.02 nearshore scombrids, the same as Table 1. (The prose that does differ is reef sharks: 0.05 jack where Table 1 has small pelagics 5.) monk-seals: 'visual-census estimate of 630 individuals'; the paper gives 75,500 kg from a census and no count. monk-seals: 'one of only two predators not eaten by anything', then says tiger sharks eat it (0.08). turtles: 'Estimated density 0.10 benthic algae and 0.10 zooplankton' is garbled; the paper says 0.90 and 0.10 of the diet. birds: '160,000 birds producing an estimated peak population of 6 months residence'; the paper: peak 320,000, residence 6 months, mean 160,000.
+- **Proposed fix:** Correct these five sentences.
+
+### F138. Wrong 'largest' claims and one weight
+
+- **Where:** eastern-bering-sea,western-bering-sea
+- **Evidence:** eastern adult-pollock: '27 t/km2, the largest of any group'; Table 4 (p. 13) has copepods 55.00, infauna 46.50, large zooplankton 44.00. western adult-pollock: 'the single largest fish standing stock (15.0 t/km2)'; forage fish are 19.08 in the same table and in the web. eastern jellyfish <- flatfishes is 0.004; Table B4 gives halibut 0.001 + turbot 0.001 + arrowtooth 0.001 + small flatfish 0.004 = 0.007.
+- **Proposed fix:** Say 'largest of any single fish species'; set the jellyfish weight to 0.007.
+
+### F139. Two descriptions contradict the appendix
+
+- **Where:** scotch-broom-silwood
+- **Evidence:** concealed-pod-feeders: 'none of the 60 predator species attacks the two Apion/Bruchidius beetles'; row 103 (Anystis baccarum, a mite) lists prey 2 = Bruchidius ater, and the web itself draws pod feeders -> other arthropod predators. broom-birds: 'All five eat aphids/psyllids'; row 130 (Parus major) lists only 94, 18 and 19 (beetles).
+- **Proposed fix:** Change to 'only one mite attacks Bruchidius' and 'four of the five eat aphids or psyllids'.
+
+### F140. Small slips against the paper's tables
+
+- **Where:** culbin-sands-lagoon
+- **Evidence:** harpacticoids: 'most important prey by volume for five of the lagoon's fish'; Table 2 has them first for four (90, 85, 80 and 40%), and they are 10-15% elsewhere. eurydice-pulchra: '5% of brown shrimp stomach volume'; Table 2 prints 5% for all 'others' together. Table 3 lists unidentified nemerteans as 12.13% of brown shrimp prey by number (43.33% of stomachs); the web leaves them out without saying so.
+- **Proposed fix:** Fix the two sentences and add the nemertean omission to the note.
