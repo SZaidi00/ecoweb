@@ -1,6 +1,6 @@
 # Verification — Faroe Islands & Jan Mayen (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/faroe-jan-mayen-research.md` (moved from `researched/faroe-jan-mayen.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/faroe-jan-mayen-research.md` (moved from `researched/faroe-jan-mayen.md`)
 
 ## Verdict table
 
