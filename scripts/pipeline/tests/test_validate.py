@@ -87,7 +87,7 @@ def _validate_changed_web(tmp_path: Path, change) -> subprocess.CompletedProcess
     """Apply ``change`` to the valid fixture and validate the result."""
     web = json.loads((FIXTURES / "valid.web.json").read_text(encoding="utf-8"))
     change(web)
-    path = tmp_path / "changed.web.json"
+    path = tmp_path / f"{web['meta']['id']}.json"
     path.write_text(json.dumps(web), encoding="utf-8")
     return run_validate(str(path))
 
@@ -120,6 +120,50 @@ def test_consumer_at_trophic_level_one_is_rejected(tmp_path: Path) -> None:
     result = _validate_changed_web(tmp_path, change)
     assert result.returncode == 1
     assert "trophic level 1 but functionalRole" in result.stdout
+
+
+@pytest.mark.parametrize(
+    ("change", "fragment"),
+    [
+        (lambda web: web["meta"].update(dateCurated="2026-13-45"), "not a 'date'"),
+        (lambda web: web["meta"].update(sourceUrl="not a URL"), "absolute HTTP(S) URL"),
+        (lambda web: web["nodes"][0].update(trophicLevel=3), "producer has trophic level 3"),
+        (
+            lambda web: web["edges"].append(
+                {"prey": "small-shark", "predator": "phytoplankton", "weight": 0.1}
+            ),
+            "producer has recorded consumer prey",
+        ),
+        (lambda web: web["nodes"][2]["layout"].update(y=5), "contradicts trophic bands"),
+        (lambda web: web["meta"].update(citations=["   "]), "schema violation"),
+    ],
+)
+def test_structural_rules_are_enforced(tmp_path: Path, change, fragment: str) -> None:
+    result = _validate_changed_web(tmp_path, change)
+    assert result.returncode == 1
+    assert fragment in result.stdout
+
+
+def test_reciprocal_producer_consumer_cycle_warns(tmp_path: Path) -> None:
+    def change(web: dict) -> None:
+        web["edges"].extend([
+            {"prey": "small-shark", "predator": "phytoplankton", "qualitative": True},
+            {"prey": "phytoplankton", "predator": "small-shark", "qualitative": True},
+        ])
+
+    result = _validate_changed_web(tmp_path, change)
+    assert result.returncode == 0, result.stdout
+    assert "reciprocal producer/consumer cycle" in result.stdout
+
+
+def test_file_name_must_match_meta_id(tmp_path: Path) -> None:
+    web = _copy_valid_web(tmp_path)
+    wrong_path = tmp_path / "wrong-name.json"
+    wrong_path.write_text(json.dumps(web), encoding="utf-8")
+    _write_index(tmp_path, _entry_for(web))
+    result = run_validate("--webs-dir", str(tmp_path))
+    assert result.returncode == 1
+    assert "does not match meta.id" in result.stdout
 
 
 @pytest.mark.parametrize(

@@ -6,7 +6,7 @@
     "biome": "estuary",
     "lat": -0.8911,
     "lng": -46.5992,
-    "provenance": "empirical",
+    "provenance": "composite",
     "tagline": "Leaf-eating land crabs turn mangrove litter into the Amazon coast's signature catch",
     "citations": [
       "Wolff, M., Koch, V. & Isaac, V. (2000). A Trophic Flow Model of the Caeté Mangrove Estuary (North Brazil) with Considerations for the Sustainable Use of its Resources. Estuarine, Coastal and Shelf Science 50(6): 789–803. DOI: https://doi.org/10.1006/ecss.2000.0611 (abstract and compartment framework; publisher page https://www.sciencedirect.com/science/article/pii/S0272771400906115).",
@@ -14,7 +14,7 @@
       "Wolff, M. (2006). Biomass flow structure and resource potential of two mangrove-fringed estuaries in Costa Rica and Brazil. Revista de Biología Tropical 54(Supl. 1): 69–86. Open PDF: https://tropicalstudies.org/rbt/attachments/suppls/sup54-1%20EACR%20IV/Wolff%20M%20-%20Biomass%20flow%20structure.pdf (Caeté compartment construction notes and Table 2 original input/diet matrix p. 75, reprinted from Wolff et al. 2000 with permission, used for independent cross-check)."
     ],
     "sourceUrl": "https://raw.githubusercontent.com/idocarmel1/GlobalPPREstimation/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/189_189_North_Brazil_%281970%29.json",
-    "licenseNote": "Data & attribution: Ecopath model of the Caeté mangrove estuary by Wolff, Koch & Isaac (2000), ECSS 50(6):789–803 (doi:10.1006/ecss.2000.0611), machine-readable record EcoBase #189 (dissemination_allow=true, so redistribution with attribution is permitted). Access route & Stage-3 gates: at Stage 3 on 2026-12-27 the official EcoBase host (ecobase.ecopath.org, soap-client.php?no_model=189) timed out (curl HTTP 000), so the official EcoBase model record was obtained from the house-verified pinned public GitHub mirror idocarmel1/GlobalPPREstimation at commit 7b2989fa2afce05130a198f67901d94c48cf7eec: model JSON 35,340 bytes, sha256 4d7889231f10bbe2fc0ffea73f18bc5cb1370d18c2f7ebe260f7e4708b32a464; diet proportions verified identical to common_reference_data/ecobase/source_data/model_diet_datas.json['189'] (sha256 0291588b98c858fcab00a3e2e8acfb3f015ce0685514e40fc6238831fc849b3b) and balanced TLs from model_datas.json['189'] (sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d). Reconciliation of the 74-link count (Stage-2 open gate): EcoBase #189 has 74 positive diet cells = 3 cannibalism self-loops (Zooplankton 0.10, Small benthos 0.10, Predatory crabs 0.01) + 71 off-diagonal links. Per house convention the 3 self-loops are omitted (never edges), giving 71 weighted diet-fraction edges on 19 nodes (0% qualitative), with emitted weights NOT renormalized (self-loop-bearing consumer diet sums after omission: Zooplankton 0.90, Small benthos 0.90, Predatory crabs 0.99; all other 13 consumer columns sum to 1 within 5.1e-9 float-export precision (no renormalization applied; exact EcoBase proportion floats used)). Import (diet_imp) is 0 for all 19 groups and Detritus detritus_import is 0, so no external Import row was omitted; the 9 Detritus-row links (detritus_fate=1 flag on Detritus row) are kept as prey links per house convention. Fishery fleets/catches are model extraction parameters and are not nodes (salmon rule; fleets are not food-web nodes). Cross-check against the original published matrix: Wolff (2006, open PDF cited above) reprints the original Caeté diet matrix from Wolff et al. (2000) as Table 2 (p. 75, with Elsevier permission). Parsed by exact PDF word bounding-box coordinates (column 16 header label '16' omitted in print; all 16 consumer columns 3–18 identified by position and verified by 16/16 printed sums = 1 and parsed sums = 1.0 after adding the Detritus row). Table 2 contains 73 positive cells = the SAME 3 self-loops + 70 of our 71 off-diagonal links (0 links lost, 1 link added). The original Table 2 diet matrix also reproduces all 19 printed Table 2 trophic levels exactly by the Ecopath TL recursion (max abs diff 0.0 at 2 d.p.). Autobalanced EcoBase provenance (important caveat): EcoBase #189 model metadata states verbatim: 'This model was autobalanced because the EE>1 in Mammals and Birds groups.(Enter uncertainties: 10%. Goal: EE=0.95. Variation: 80% in Diet and Biomass, 20% in P/B and Q/B)'. Consequently: (a) the extra 71st link (Birds → Mammals, weight 0.00633333344) is absent from original Table 2 and was introduced by the autobalancer; (b) 16 other Mammals/Birds diet cells carry unrounded autobalanced weights differing by ≤0.01 from Table 2's 2-d.p. rounded prints (e.g. Insects→Mammals 0.1605986 vs printed 0.17); (c) some input parameters differ from original Table 2 (Land crabs B 80→82.79075 and EE 0.999→0.95; Mammals B 0.37→0.324, PB 0.5→0.35; Birds B 0.3→0.36 and EE printed 0 in Table 2 vs 0.95 in EcoBase — Table 2 EE=0 print is an anomaly inconsistent with birds' predation mortality; Zooplankton EE 0.737 vs 0.823 and other EE/ biomass drift reflect the autobalancing). Weights and TLs in this web are the EcoBase #189 balanced model's verbatim floats and official balanced TLs (the exact matrix route specified by verified/brazil-amazon-aquatic.md), and Table 2 original parameters/TLs are disclosed for transparency. Because the matrix is an Ecopath steady-state model estimate (itself autobalanced by EcoBase from the published model, not a single stomach-content survey), empirical follows house convention for single-study Ecopath models (as Moreton Bay and Port Phillip Bay). Trophic levels: official balanced EcoBase tl from model_datas.json rounded to 2 decimals; independent linear TL solve on the full 19-group matrix including self-loops (Import/basal TL = 1) reproduces all 19 official TLs to within 8.59e-07. Trophic-level inversions among the 71 emitted edges (predator TL < prey TL, all retained because source weights are verbatim): 6 edges — Predatory snails (TL 3.09) → Predatory crabs (3.05) [weight 0.01], Benthic feeder fish under 10 cm (3.10) → Predatory crabs (3.05) [0.05], Birds (3.18) → Mammals (2.96) [0.00633, autobalancer link], Pelagic feeder fish over 7 cm (3.35) → Birds (3.18) [0.0201], Benthic feeder fish over 10 cm (3.49) → Birds (3.18) [0.0302], Predatory fish (4.0) → Birds (3.18) [0.0101]. Mutual predation note: Mammals and Birds also have a tiny reciprocal pair (Mammals→Birds 0.0049875 and Birds→Mammals 0.0063333) present in the autobalanced EcoBase record (Table 2 printed only Mammals→Birds 0.01). Granularity & layout: all 19 nodes are 1:1 with the 19 source model compartments (no group merges and no species splits); all are typed functional-group with explicit compartment statements because even named compartments (e.g. Land crabs principally Ucides cordatus, Fiddler crabs Uca spp.) were modeled as pooled ecological groups. Biomass in metrics.biomass is EcoBase #189 domain biomass in t/km² wet weight (= g/m² numerically), omitted on Detritus where EcoBase B=1 is a placeholder. Pin (-0.8911, -46.5992) is the center of the EcoBase geographic box BOX(-46.7364 -0.9893, -46.4619 -0.7929) for the ~220 km² Caeté estuary and mangrove peninsula north of Bragança (~200 km SE/E of Belém per the study). Layout: hand-tuned normalized positions seeded by trophic level and the detritus/litter basal flows (overrides recorded in each node's layout field).",
+    "licenseNote": "Data & attribution: Ecopath model of the Caeté mangrove estuary by Wolff, Koch & Isaac (2000), ECSS 50(6):789–803 (doi:10.1006/ecss.2000.0611), machine-readable record EcoBase #189 (dissemination_allow=true, so redistribution with attribution is permitted). Access route & Stage-3 gates: at Stage 3 on 2026-12-27 the official EcoBase host (ecobase.ecopath.org, soap-client.php?no_model=189) timed out (curl HTTP 000), so the official EcoBase model record was obtained from the house-verified pinned public GitHub mirror idocarmel1/GlobalPPREstimation at commit 7b2989fa2afce05130a198f67901d94c48cf7eec: model JSON 35,340 bytes, sha256 4d7889231f10bbe2fc0ffea73f18bc5cb1370d18c2f7ebe260f7e4708b32a464; diet proportions verified identical to common_reference_data/ecobase/source_data/model_diet_datas.json['189'] (sha256 0291588b98c858fcab00a3e2e8acfb3f015ce0685514e40fc6238831fc849b3b) and balanced TLs from model_datas.json['189'] (sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d). Reconciliation of the 74-link count (Stage-2 open gate): EcoBase #189 has 74 positive diet cells = 3 cannibalism self-loops (Zooplankton 0.10, Small benthos 0.10, Predatory crabs 0.01) + 71 off-diagonal links. Per house convention the 3 self-loops are omitted (never edges), giving 71 weighted diet-fraction edges on 19 nodes (0% qualitative), with emitted weights NOT renormalized (self-loop-bearing consumer diet sums after omission: Zooplankton 0.90, Small benthos 0.90, Predatory crabs 0.99; all other 13 consumer columns sum to 1 within 5.1e-9 float-export precision (no renormalization applied; exact EcoBase proportion floats used)). Import (diet_imp) is 0 for all 19 groups and Detritus detritus_import is 0, so no external Import row was omitted; the 9 Detritus-row links (detritus_fate=1 flag on Detritus row) are kept as prey links per house convention. Fishery fleets/catches are model extraction parameters and are not nodes (salmon rule; fleets are not food-web nodes). Cross-check against the original published matrix: Wolff (2006, open PDF cited above) reprints the original Caeté diet matrix from Wolff et al. (2000) as Table 2 (p. 75, with Elsevier permission). Parsed by exact PDF word bounding-box coordinates (column 16 header label '16' omitted in print; all 16 consumer columns 3–18 identified by position and verified by 16/16 printed sums = 1 and parsed sums = 1.0 after adding the Detritus row). Table 2 contains 73 positive cells = the SAME 3 self-loops + 70 of our 71 off-diagonal links (0 links lost, 1 link added). The original Table 2 diet matrix also reproduces all 19 printed Table 2 trophic levels exactly by the Ecopath TL recursion (max abs diff 0.0 at 2 d.p.). Autobalanced EcoBase provenance (important caveat): EcoBase #189 model metadata states verbatim: 'This model was autobalanced because the EE>1 in Mammals and Birds groups.(Enter uncertainties: 10%. Goal: EE=0.95. Variation: 80% in Diet and Biomass, 20% in P/B and Q/B)'. Consequently: (a) the extra 71st link (Birds → Mammals, weight 0.00633333344) is absent from original Table 2 and was introduced by the autobalancer; (b) 16 other Mammals/Birds diet cells carry unrounded autobalanced weights differing by ≤0.01 from Table 2's 2-d.p. rounded prints (e.g. Insects→Mammals 0.1605986 vs printed 0.17); (c) some input parameters differ from original Table 2 (Land crabs B 80→82.79075 and EE 0.999→0.95; Mammals B 0.37→0.324, PB 0.5→0.35; Birds B 0.3→0.36 and EE printed 0 in Table 2 vs 0.95 in EcoBase — Table 2 EE=0 print is an anomaly inconsistent with birds' predation mortality; Zooplankton EE 0.737 vs 0.823 and other EE/ biomass drift reflect the autobalancing). Weights and TLs in this web are the EcoBase #189 balanced model's verbatim floats and official balanced TLs (the exact matrix route specified by verified/brazil-amazon-aquatic.md), and Table 2 original parameters/TLs are disclosed for transparency. Because the matrix is an Ecopath steady-state model estimate (itself autobalanced by EcoBase from the published model, not a single stomach-content survey), composite because the published model used literature from other mangrove systems and automatic balancing. Trophic levels: official balanced EcoBase tl from model_datas.json rounded to 2 decimals; independent linear TL solve on the full 19-group matrix including self-loops (Import/basal TL = 1) reproduces all 19 official TLs to within 8.59e-07. Trophic-level inversions among the 71 emitted edges (predator TL < prey TL, all retained because source weights are verbatim): 6 edges — Predatory snails (TL 3.09) → Predatory crabs (3.05) [weight 0.01], Benthic feeder fish under 10 cm (3.10) → Predatory crabs (3.05) [0.05], Birds (3.18) → Mammals (2.96) [0.00633, autobalancer link], Pelagic feeder fish over 7 cm (3.35) → Birds (3.18) [0.0201], Benthic feeder fish over 10 cm (3.49) → Birds (3.18) [0.0302], Predatory fish (4.0) → Birds (3.18) [0.0101]. Mutual predation note: Mammals and Birds also have a tiny reciprocal pair (Mammals→Birds 0.0049875 and Birds→Mammals 0.0063333) present in the autobalanced EcoBase record (Table 2 printed only Mammals→Birds 0.01). Granularity & layout: all 19 nodes are 1:1 with the 19 source model compartments (no group merges and no species splits); all are typed functional-group with explicit compartment statements because even named compartments (e.g. Land crabs principally Ucides cordatus, Fiddler crabs Uca spp.) were modeled as pooled ecological groups. Biomass in metrics.biomass is EcoBase #189 domain biomass in t/km² wet weight (= g/m² numerically), omitted on Detritus where EcoBase B=1 is a placeholder. Pin (-0.8911, -46.5992) is the center of the EcoBase geographic box BOX(-46.7364 -0.9893, -46.4619 -0.7929) for the ~220 km² Caeté estuary and mangrove peninsula north of Bragança (~200 km SE/E of Belém per the study). Layout: hand-tuned normalized positions seeded by trophic level and the detritus/litter basal flows (overrides recorded in each node's layout field).",
     "curator": "Agent C (foodweb-implement)",
     "dateCurated": "2026-12-27"
   },
@@ -28,7 +28,7 @@
       "description": "Mangrove forest canopy and leaf litter of the estuary and Bragança peninsula. This functional group pools the red, white, and button mangroves (Rhizophora, Avicennia, and Laguncularia, per the study abstract's compartment list) into one producer compartment because the model tracks mangrove primary production and litterfall together rather than by tree species. Mangrove litter is the main primary food source of the system: it supplies 90% of the land-crab diet and 100% of the wood-borer and insect diets in the model. Trophic level 1.0 is the official balanced EcoBase tl. Biomass metric: 13000 t/km² wet weight (= g/m²; EcoBase #189 domain biomass, matching Table 2 of Wolff 2006).",
       "layout": {
         "x": 16,
-        "y": 9
+        "y": 5.0
       },
       "metrics": {
         "biomass": 13000.0
@@ -43,7 +43,7 @@
       "description": "Suspended microalgae of the estuary water column and benthic microalgae of mudflats. This functional group pools phytoplankton and microphytobenthos into one producer compartment because, as Wolff (2006) states explicitly, microphytobenthic algae enter the food web mostly through resuspension into the plankton at low tide and are therefore combined with phytoplankton. Trophic level 1.0 is the official balanced EcoBase tl. Biomass metric: 6.4 t/km² wet weight (averaged over the 3 m mean estuary depth).",
       "layout": {
         "x": 34,
-        "y": 9
+        "y": 5.0
       },
       "metrics": {
         "biomass": 6.4
@@ -58,7 +58,7 @@
       "description": "Estuarine zooplankton of the Caeté channels and creeks. This functional group pools mixed zooplankton taxa into one compartment because the source Ecopath model measured them collectively (verified by model group 3 Zooplankton). Source diet: 70% phytoplankton/microphytobenthos, 20% detritus, and 10% zooplankton cannibalism (self-loop omitted per house convention, so emitted prey weights sum to 0.90 without renormalization). Trophic level 2.11 is the official balanced EcoBase tl (2.111111). Biomass metric: 1.5 t/km² wet weight.",
       "layout": {
         "x": 21,
-        "y": 26
+        "y": 27.0
       },
       "metrics": {
         "biomass": 1.5
@@ -73,7 +73,7 @@
       "description": "Small bottom-dwelling invertebrates of the estuary floor and mangrove mudflats. This functional group pools small benthic fauna into one compartment because the source model measured them collectively rather than by species (model group 4 Small benthos). Source diet: 60% detritus, 25% phytoplankton/microphytobenthos, 5% zooplankton, and 10% small-benthos cannibalism (self-loop omitted per house convention; emitted prey weights sum to 0.90 without renormalization). Trophic level 2.17 is the official balanced EcoBase tl (2.17284). Biomass metric: 9.97 t/km² wet weight in EcoBase #189 (rounded to 10 in published Table 2 of Wolff 2006).",
       "layout": {
         "x": 47,
-        "y": 26
+        "y": 27.0
       },
       "metrics": {
         "biomass": 9.97
@@ -88,7 +88,7 @@
       "description": "Carnivorous gastropods of the mangrove mudflats and creeks. This functional group pools predatory snail species into one compartment because the source model measured them as a single feeding guild (model group 5 Predatory snails). Source diet in the model is 50% small benthos and 50% wood borers (emitted weights sum to 1.00). Trophic level 3.09 is the official balanced EcoBase tl (3.08642). Biomass metric: 2.1 t/km² wet weight.",
       "layout": {
         "x": 60,
-        "y": 45
+        "y": 50.0
       },
       "metrics": {
         "biomass": 2.1
@@ -103,7 +103,7 @@
       "description": "Carnivorous and scavenging crabs other than the leaf-eating land crabs and fiddler crabs. This functional group pools predatory crab species into one compartment because the source model measured them collectively (model group 6 Predatory crabs). Source diet: 49% fiddler crabs, 30% small benthos, 10% detritus, 3% shrimps, 1% predatory snails, 1% small pelagic fish <7 cm, 5% benthic feeder fish <10 cm, and 1% cannibalism (self-loop omitted per house convention; emitted weights sum to 0.99 without renormalization). Trophic level 3.05 is the official balanced EcoBase tl (3.051791). Biomass metric: 2.5 t/km² wet weight.",
       "layout": {
         "x": 74,
-        "y": 43
+        "y": 50.0
       },
       "metrics": {
         "biomass": 2.5
@@ -118,7 +118,7 @@
       "description": "Deposit-feeding fiddler crabs of the intertidal mangrove mudflats. This functional group pools Uca spp. (per the study abstract) into one compartment because the source model measured them together (model group 7 Fiddler crabs). Source diet: 90% detritus and 10% phytoplankton/microphytobenthos. With biomass 14.5 t/km², they are the second-most-prominent crab group after land crabs and a major forage base: they supply 49% of predatory-crab, 26% of large benthic-fish, 15% of small benthic-fish, 10% of predatory-fish, 56% of mammal, and 49% of bird diets in the model. Trophic level 2.0 is the official balanced EcoBase tl. Biomass metric: 14.5 t/km² wet weight.",
       "layout": {
         "x": 55,
-        "y": 27
+        "y": 27.0
       },
       "metrics": {
         "biomass": 14.5
@@ -133,7 +133,7 @@
       "description": "Leaf-eating mangrove land crabs, principally Ucides cordatus (uçá), the system's signature resource. This functional group represents the land-crab compartment (model group 8 Land (mangrove) crabs; labeled landcr.(Ucides) in Table 2 of Wolff 2006) as measured by the source model, kept at source granularity because the study reports it as one land-crab compartment rather than separate species. Source diet: 90% mangrove litter and 10% detritus — the direct litter-to-crab link highlighted in the abstract. Their harvest is modeled as fishing mortality (catch extraction, estimated at 15 g/m²/yr by Wolff 2006) rather than a human/fishery node; within the web they are eaten by mammals (22.1%) and birds (5.0%). Published Table 2 reported biomass 80 g/m² and ecotrophic efficiency 0.999; the EcoBase #189 deposit autobalanced these to B 82.79 and EE 0.95 (see licenseNote). Trophic level 2.0 is the official balanced EcoBase tl. Biomass metric: 82.79075 t/km² wet weight (EcoBase #189 balanced value).",
       "layout": {
         "x": 28,
-        "y": 27
+        "y": 27.0
       },
       "metrics": {
         "biomass": 82.79075
@@ -148,7 +148,7 @@
       "description": "Wood-boring invertebrates attacking mangrove trunks, roots, and dead wood. This functional group pools wood-boring species into one compartment because the source model measured them collectively (model group 9 Wood borers). Source diet: 100% mangroves. In the model they are consumed by predatory snails (50% of snail diet). Trophic level 2.0 is the official balanced EcoBase tl. Biomass metric: 2.5 t/km² wet weight.",
       "layout": {
         "x": 13,
-        "y": 27
+        "y": 27.0
       },
       "metrics": {
         "biomass": 2.5
@@ -163,7 +163,7 @@
       "description": "Estuarine shrimps of the creeks and shallow channels. This functional group pools shrimp species into one compartment because the source model measured them together (model group 10 Shrimps). Source diet: 40% detritus, 35% small benthos, 15% phytoplankton/microphytobenthos, and 10% zooplankton. Energy flow through shrimps and fish is comparatively low in this system relative to other mangrove estuaries (study abstract). Trophic level 2.52 is the official balanced EcoBase tl (2.521605). Biomass metric: 2.2 t/km² wet weight.",
       "layout": {
         "x": 38,
-        "y": 45
+        "y": 27.0
       },
       "metrics": {
         "biomass": 2.2
@@ -178,7 +178,7 @@
       "description": "Small water-column-feeding fish below 7 cm body length (group label WCFeeders fish <7cm in EcoBase; pel.feed.<7 cm in published Table 2). This functional group pools young and small pelagic-feeding fish species by feeding mode and size class because the source model grouped them together rather than by species. Source diet: 70% zooplankton, 20% phytoplankton/microphytobenthos, and 10% detritus. They are heavily preyed on by larger pelagic feeder fish (25% of diet), birds, predatory fish, and crabs. Trophic level 2.78 is the official balanced EcoBase tl (2.777778). Biomass metric: 1.9 t/km² wet weight.",
       "layout": {
         "x": 58,
-        "y": 34
+        "y": 50.0
       },
       "metrics": {
         "biomass": 1.9
@@ -193,7 +193,7 @@
       "description": "Larger water-column-feeding fish above 7 cm body length (group label WCFeeders fish >7 in EcoBase; pel.feed.>7 cm in published Table 2). This functional group pools pelagic-feeding fish species above the size threshold into one size/feeding-mode compartment as measured by the source model. Source diet: 45% zooplankton, 25% pelagic feeder fish <7 cm, 15% small benthos, and 15% shrimps (including piscivory on smaller fish). Trophic level 3.35 is the official balanced EcoBase tl (3.348611). Biomass metric: 1.3 t/km² wet weight.",
       "layout": {
         "x": 78,
-        "y": 59
+        "y": 50.0
       },
       "metrics": {
         "biomass": 1.3
@@ -208,7 +208,7 @@
       "description": "Bottom-feeding fish below 10 cm body length (group label Bent.Feed.Fish <10 in EcoBase; benth.feed <10 cm in published Table 2). This functional group pools small benthic-feeding fish species by feeding mode and size class because the source model measured them together. Source diet: 70% small benthos, 15% fiddler crabs, 5% zooplankton, 5% shrimps, and 5% detritus. Trophic level 3.1 is the official balanced EcoBase tl (3.102623). Biomass metric: 2 t/km² wet weight.",
       "layout": {
         "x": 63,
-        "y": 57
+        "y": 50.0
       },
       "metrics": {
         "biomass": 2.0
@@ -223,7 +223,7 @@
       "description": "Larger bottom-feeding fish above 10 cm body length (group label Bent.Feed.Fish >10 in EcoBase; benth.feed >10 cm in published Table 2). This functional group pools benthic-feeding fish species above the size threshold into one size/feeding-mode compartment as measured by the source model. Source diet: 26% fiddler crabs, 17% small benthos, 16% predatory crabs, 10% shrimps, 10% larger pelagic feeder fish, 10% smaller benthic feeder fish, 5% pelagic feeder fish <7 cm, 5% detritus, and 1% predatory snails. Trophic level 3.49 is the official balanced EcoBase tl (3.494706). Biomass metric: 3.2 t/km² wet weight.",
       "layout": {
         "x": 85,
-        "y": 70
+        "y": 73.0
       },
       "metrics": {
         "biomass": 3.2
@@ -238,7 +238,7 @@
       "description": "Piscivorous and large prey-taking fish of the estuary. This functional group pools predatory fish species into one compartment because the source model measured them collectively (model group 15 Predatory fish). Source diet: 25% benthic feeder fish >10 cm, 15% predatory crabs, 15% pelagic feeder fish >7 cm, 15% pelagic feeder fish <7 cm, 10% benthic feeder fish <10 cm, 10% fiddler crabs, 5% shrimps, and 5% small benthos. Highest trophic level in the model (4.0). Trophic level 4.0 is the official balanced EcoBase tl (3.995389 rounded to 2 decimals). Biomass metric: 0.7 t/km² wet weight.",
       "layout": {
         "x": 68,
-        "y": 88
+        "y": 73.0
       },
       "metrics": {
         "biomass": 0.7
@@ -253,7 +253,7 @@
       "description": "Insects associated with the mangrove forest. This functional group pools mangrove-associated insect taxa into one compartment because the source model measured them collectively (model group 16 Insects). Source diet in the model is 100% mangroves. They are eaten by mammals (16.1%) and birds (10.1%). Trophic level 2.0 is the official balanced EcoBase tl. Biomass metric: 0.9 t/km² wet weight.",
       "layout": {
         "x": 18,
-        "y": 44
+        "y": 27.0
       },
       "metrics": {
         "biomass": 0.9
@@ -268,7 +268,7 @@
       "description": "Mammals foraging in and around the mangrove estuary. This functional group pools estuarine mammal species into one compartment because the source model measured them collectively (model group 17 Mammals). Diet note: the EcoBase #189 record was autobalanced to reduce EE in Mammals and Birds, and the mammal diet weights are the autobalanced values — 56.2% fiddler crabs, 22.1% land crabs, 16.1% insects, 5.0% mangroves, and ~0.63% birds (percentages rounded; the last link added by the autobalancer; it is absent from the original Table 2 diet matrix of Wolff 2006, where mammal diet sums to 1.00 without it). Trophic level 2.96 is the official balanced EcoBase tl (2.957264). Biomass metric: 0.324 t/km² wet weight (Table 2 original: 0.37).",
       "layout": {
         "x": 41,
-        "y": 71
+        "y": 50.0
       },
       "metrics": {
         "biomass": 0.324
@@ -283,7 +283,7 @@
       "description": "Birds of the mangrove forest and estuarine mudflats. This functional group pools estuarine bird species into one compartment because the source model measured them collectively (model group 18 Birds). Diet note: these are the EcoBase #189 autobalanced diet weights — 49.2% fiddler crabs, 10.05% small benthos, 10.05% insects, 5.03% mangroves, 5.03% land crabs, 5.03% shrimps, ~4% each pelagic fish <7 cm and benthic fish <10 cm, ~3% benthic fish >10 cm, and ~1–2% each predatory crabs, pelagic fish >7 cm, predatory fish, and mammals (0.50% mammal link). Trophic level 3.18 is the official balanced EcoBase tl (3.176505). Biomass metric: 0.36 t/km² wet weight (Table 2 original: 0.3, with EE printed as 0 vs EcoBase 0.95).",
       "layout": {
         "x": 88,
-        "y": 87
+        "y": 50.0
       },
       "metrics": {
         "biomass": 0.36
@@ -298,7 +298,7 @@
       "description": "Non-living organic matter from mangrove litter decomposition and other detrital inputs. This functional group represents the single detritus pool of the source model (model group 19 Detritus, pp = 2, at trophic level 1), kept as one compartment because the source model used a single detritus pool rather than separate litter and sediment pools. It is eaten directly by 9 consumer groups, most heavily fiddler crabs (90% of diet), small benthos (60%), and shrimps (40%). Trophic level 1.0 is the official balanced EcoBase tl. Biomass omitted: EcoBase stores placeholder B = 1 for Detritus while Table 2 of Wolff 2006 prints '-'.",
       "layout": {
         "x": 50,
-        "y": 7
+        "y": 5.0
       }
     }
   ],

@@ -23,6 +23,31 @@ const dataSources = [
     note: 'Machine-readable mirrors of classic ecosystem network models.',
   },
   {
+    name: 'Mangal',
+    href: 'https://mangal.io',
+    note: 'An open ecological-network database whose species, interaction and citation records supply many webs.',
+  },
+  {
+    name: 'GATEWAy v1.0',
+    href: 'https://doi.org/10.25829/idiv.283-3-756',
+    note: 'The Global Web of Life Interactions Gateway, CC BY 4.0, with taxon and link records for published webs.',
+  },
+  {
+    name: 'EcoBase',
+    href: 'https://ecobase.ecopath.org',
+    note: 'The EcoPath with EcoSim model repository, including diet matrices, parameters and model provenance.',
+  },
+  {
+    name: 'GlobalWeb',
+    href: 'https://globalwebdb.com',
+    note: 'Open machine-readable copies of classic published food webs, including uncertainty flags checked against other copies.',
+  },
+  {
+    name: 'Netzschleuder',
+    href: 'https://networks.skewed.de',
+    note: 'A public network repository supplying downloadable food-web records and citations.',
+  },
+  {
     name: 'iNaturalist',
     href: 'https://www.inaturalist.org',
     note: 'Species photos and observations, linked from species panels.',
@@ -133,12 +158,12 @@ const webSources = [
   {
     name: 'Chantuto-Panzacola Lagoons',
     href: 'https://doi.org/10.1007/s10750-018-3770-1',
-    note: 'López-Vila et al. 2019, Hydrobiologia 827:225-246; matrix Table 4 read via the open UNAM thesis 0796292.',
+    note: 'López-Vila et al. 2019, “Young does not mean unstable: a trophic model for an estuarine lagoon system in the Southern Mexican Pacific”, Hydrobiologia 827:225-246; matrix Table 4 read via the open UNAM thesis 0796292.',
   },
   {
     name: 'Carretas-Pereyra Lagoons',
     href: 'https://doi.org/10.1007/s13157-021-01450-5',
-    note: 'López-Vila et al. 2021, Wetlands 41:55; matrix Supplementary Table 2 via the open UNAM thesis 0796292; pooled 2004-2015 periods.',
+    note: 'López-Vila et al. 2021, Wetlands 41:55; matrix Supplementary Table 2 via the open UNAM thesis 0796292; pooled 2004-2015 periods. Composite: Supplementary Table 1 assigns many diets to earlier literature.',
   },
   {
     name: 'Huizache-Caimanero Lagoons',
@@ -213,7 +238,7 @@ const webSources = [
   {
     name: 'Midtdalsbreen Glacier Foreland',
     href: 'https://doi.org/10.1657/AAAR0014-046',
-    note: 'Hågvar & Pedersen 2015, Arctic, Antarctic, and Alpine Research 47(3):561-572 (open PDF); gut-content matrices Tables 1-3, all edges qualitative.',
+    note: 'Hågvar & Pedersen 2015, Arctic, Antarctic, and Alpine Research 47(3):561-572 (open PDF); gut-content matrices Tables 1-3, all edges qualitative. Composite because the possible ancient-carbon use by terrestrial microbial communities comes from literature.',
   },
   {
     name: 'Freeling Springs',
@@ -353,7 +378,7 @@ const webSources = [
   {
     name: 'Scotch Broom Scrub (Silwood Park)',
     href: 'https://lab.rockefeller.edu/cohenje/PDFs/281MemmottMartinezCohenPredsParasitoidsPathogensJAnimEcol200.pdf',
-    note: 'Memmott, Martinez & Cohen 2000, Journal of Animal Ecology 69(1):1-15 (open PDF via J.E. Cohen\'s Rockefeller laboratory, after Waloff\'s 1956–1968 field programme); all 154 taxa and 370 links transcribed from Appendix I and pooled to 20 nodes along the source\'s feeding niches (Fig. 3), primary vs hyperparasitoids (Fig. 3c–d) and predator orders (Fig. 2); all 49 inter-guild edges qualitative.',
+    note: 'Memmott, Martinez & Cohen 2000, Journal of Animal Ecology 69(1):1-15 (open PDF via J.E. Cohen\'s Rockefeller laboratory, after Waloff\'s 1956–1968 field programme); all 154 taxa and 370 links transcribed from Appendix I and pooled to 20 nodes along the source\'s feeding niches (Fig. 3), primary vs hyperparasitoids (Fig. 3c–d) and predator orders (Fig. 2); all 49 inter-guild edges qualitative. Composite: Waloff collated the underlying web from 31 papers and six theses.',
   },
   {
     name: 'San Jorge Gulf',
@@ -398,7 +423,7 @@ const webSources = [
   {
     name: 'Azerbaijan Forest–Steppe Mosaic',
     href: 'https://doi.org/10.1111/ddi.70133',
-    note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 potential links (Maiorano et al. 2020, doi:10.1111/geb.13138) and the CC0 species-presence and metaweb archive of Galiana et al. 2022 (doi:10.5061/dryad.zcrjdfndg). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
+    note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 taxonomy (Maiorano et al. 2020, doi:10.1111/geb.13138) and Galiana et al. 2022\'s 50% BARMdiet potential-link matrix and CC0 species-presence archive (doi:10.5061/dryad.zcrjdfndg). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
   },
   {
     name: 'Nepenthes albomarginata Pitcher Web',
@@ -463,7 +488,7 @@ const webSources = [
   {
     name: 'Danajon Bank Reef',
     href: 'https://doi.org/10.1016/j.jmarsys.2014.05.014',
-    note: 'Bacalso & Wolff 2014, Journal of Marine Systems 139:103–118; 2010 Ecopath model from official open EcoBase #711 XML web service (dissemination_allow=true, model_year 2010), 37 groups pooled to 25 nodes with 208 weighted diet-share edges (37 -> 25 guild aggregation, Q=B×Q/B-weighted for merged consumers); 19 diagonal and 8 within-pool self-loops omitted, no Import row; balanced TLs from EcoBase output XML. Landings-weighted fishery mean TL 2.947 matches published 2.95, and six named illegal fleets land 23.3% of model catch.',
+    note: 'Bacalso & Wolff 2014, Journal of Marine Systems 139:103–118; 2010 Ecopath model from official open EcoBase #711 XML web service, using various literature sources because local feeding studies were lacking (dissemination_allow=true, model_year 2010), 37 groups pooled to 25 nodes with 208 weighted diet-share edges (37 -> 25 guild aggregation, Q=B×Q/B-weighted for merged consumers); 19 diagonal and 8 within-pool self-loops omitted, no Import row; balanced TLs from EcoBase output XML. Landings-weighted fishery mean TL 2.947 matches published 2.95, and six named illegal fleets land 23.3% of model catch.',
   },
   {
     name: 'Białowieża Summer Vertebrate Predator–Prey Web',
@@ -543,7 +568,7 @@ const webSources = [
   {
     name: 'Port Phillip Bay',
     href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/431_431_Port_Phillip_Bay_(1994).json',
-    note: 'Fulton & Smith 2002, Fisheries Centre Research Reports 10(2):83–93 (open book PDF at seaaroundus.org); balanced 34-group diet matrix of EcoBase #431 (dissemination_allow=true, official live host timed out, obtained from pinned GlobalPPREstimation mirror and cross-checked against Table 1 and Figure 1 of the open report). 299 positive cells = 15 self-loops + 284 links; pooled to 25 nodes with 164 weighted edges, Import and cannibalism omitted without renormalisation.',
+    note: 'Fulton & Smith 2002, Fisheries Centre Research Reports 10(2):83–93 (open book PDF at seaaroundus.org); balanced 34-group diet matrix of EcoBase #431 (dissemination_allow=true, official live host timed out, obtained from pinned GlobalPPREstimation mirror and cross-checked against Table 1 and Figure 1 of the open report). 299 positive cells = 15 self-loops + 284 links; composite diets assigned to numerous published reports; pooled to 25 nodes with 164 weighted edges, Import and cannibalism omitted without renormalisation.',
   },
   {
     name: 'Lerderderg River (Site A, May 1985)',
@@ -568,12 +593,12 @@ const webSources = [
   {
     name: 'Tasmanian Waters',
     href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/703_703_Tasmanian_waters_(1993).json',
-    note: 'Watson et al. 2013, Ecological Modelling 264:115-129 (DOI 10.1016/j.ecolmodel.2012.05.008; open author PDF at ecomarres.com/downloads/CERF.pdf); balanced 47-group diet matrix of EcoBase #703 (dissemination_allow=true; official EcoBase host timed out on 2026-12-26, so official SOAP-derived JSON was obtained from the pinned GlobalPPREstimation mirror, object-identical to model_diet_datas.json and cross-checked against Table 1 TLs/biomasses and Table 4 flow totals of the paper). 47 groups pooled along source guilds to 25 functional-group nodes with 144 weighted diet-share edges (334 positive cells = 321 off-diagonal links + 13 self-loops; within-pool and external Import shares omitted without renormalisation, Q = B×Q/B-weighted merges); official balanced trophic levels (Q-weighted on merges) and area-averaged biomass (t/km² wet weight).',
+    note: 'Watson et al. 2013, Ecological Modelling 264:115-129 (DOI 10.1016/j.ecolmodel.2012.05.008; open author PDF at ecomarres.com/downloads/CERF.pdf); balanced 47-group diet matrix of EcoBase #703, with literature-derived diets disclosed (dissemination_allow=true; official EcoBase host timed out on 2026-12-26, so official SOAP-derived JSON was obtained from the pinned GlobalPPREstimation mirror, object-identical to model_diet_datas.json and cross-checked against Table 1 TLs/biomasses and Table 4 flow totals of the paper). 47 groups pooled along source guilds to 25 functional-group nodes with 144 weighted diet-share edges (334 positive cells = 321 off-diagonal links + 13 self-loops; within-pool and external Import shares omitted without renormalisation, Q = B×Q/B-weighted merges); official balanced trophic levels (Q-weighted on merges) and area-averaged biomass (t/km² wet weight).',
   },
   {
     name: 'Caeté Mangrove Estuary',
     href: 'https://github.com/idocarmel1/GlobalPPREstimation/blob/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/models/189_189_North_Brazil_(1970).json',
-    note: 'Wolff, Koch & Isaac 2000, Estuarine, Coastal and Shelf Science 50(6):789–803 (DOI 10.1006/ecss.2000.0611); 19-compartment Ecopath model of EcoBase #189 "North Brazil" (1970–1990, dissemination_allow=true; official EcoBase host timed out on 2026-12-27, so the official record was obtained from the pinned GlobalPPREstimation mirror, diet-verified against model_diet_datas.json and cross-checked against the original published diet matrix reprinted as Table 2 p. 75 of Wolff 2006, Rev. Biol. Trop. 54(Supl. 1):69–86, open PDF). 19 compartments kept 1:1 with 71 weighted diet-share edges (74 positive cells minus 3 cannibalism self-loops, not renormalised; Import = 0). EcoBase #189 was autobalanced (EE>1 in Mammals and Birds); it matches Table 2\'s 70 off-diagonal links plus 1 autobalancer-added Birds→Mammals link and small mammal/bird weight adjustments — all disclosed in the web licenseNote and node descriptions. Official balanced trophic levels (2 d.p.) and domain biomass (t/km² wet weight, omitted for placeholder Detritus B); 6 omnivory trophic-level inversions retained and documented.',
+    note: 'Wolff, Koch & Isaac 2000, Estuarine, Coastal and Shelf Science 50(6):789–803 (DOI 10.1006/ecss.2000.0611); 19-compartment Ecopath model of EcoBase #189, using literature from other mangrove systems "North Brazil" (1970–1990, dissemination_allow=true; official EcoBase host timed out on 2026-12-27, so the official record was obtained from the pinned GlobalPPREstimation mirror, diet-verified against model_diet_datas.json and cross-checked against the original published diet matrix reprinted as Table 2 p. 75 of Wolff 2006, Rev. Biol. Trop. 54(Supl. 1):69–86, open PDF). 19 compartments kept 1:1 with 71 weighted diet-share edges (74 positive cells minus 3 cannibalism self-loops, not renormalised; Import = 0). EcoBase #189 was autobalanced (EE>1 in Mammals and Birds); it matches Table 2\'s 70 off-diagonal links plus 1 autobalancer-added Birds→Mammals link and small mammal/bird weight adjustments — all disclosed in the web licenseNote and node descriptions. Official balanced trophic levels (2 d.p.) and domain biomass (t/km² wet weight, omitted for placeholder Detritus B); 6 omnivory trophic-level inversions retained and documented.',
   },
   {
     name: 'Potreirinho Creek',
@@ -593,7 +618,7 @@ const webSources = [
   {
     name: 'Rocas Atoll Reef (2012 baseline)',
     href: 'https://doi.org/10.1007/s10021-021-00691-z',
-    note: 'Capitani et al. 2022, Ecosystems 25(4):843–857; balanced 2012 Ecopath model via EcoBase #758 (official-dump mirror; live EcoBase down at build time), 28 groups pooled to 25 nodes with consumption-weighted merges; 4 cannibalism self-loops and external Import (up to 60.3% for seabirds) omitted without renormalization.',
+    note: 'Capitani et al. 2022, Ecosystems 25(4):843–857; balanced 2012 Ecopath model via EcoBase #758, with diets from earlier studies and other models (official-dump mirror; live EcoBase down at build time), 28 groups pooled to 25 nodes with consumption-weighted merges; 4 cannibalism self-loops and external Import (up to 60.3% for seabirds) omitted without renormalization.',
   },
   {
     name: 'Sirinhaém River Estuary (2013)',
@@ -623,7 +648,7 @@ const webSources = [
   {
     name: 'Upper Peirce Reservoir (Singapore)',
     href: 'https://doi.org/10.3897/bdj.10.e86192',
-    note: 'Wilkinson et al. 2022, Biodiversity Data Journal 10:e86192 (CC BY 4.0); Reservoir 6 predation matrix from publisher Supplementary material 2, 22 nodes at source resolution with 101 weighted edges (0% qualitative). Weights are simmr isotope-mixing-model posterior medians, pruned and renormalised — model estimates with odd plant-heavy fish diets disclosed, not direct gut-content fractions.',
+    note: 'Wilkinson et al. 2022, Biodiversity Data Journal 10:e86192 (CC BY 4.0); Reservoir 6 predation matrix from publisher Supplementary material 2, 22 nodes at source resolution with 101 weighted edges (0% qualitative). Weights are simmr isotope-mixing-model posterior medians, pruned and renormalised — model estimates with odd plant-heavy fish diets disclosed, not direct gut-content fractions. Composite because literature supplied the invertebrate prey pools.',
   },
   {
     name: 'Herschel Island Tundra',
@@ -668,7 +693,7 @@ const webSources = [
   {
     name: 'Lake Qiandaohu',
     href: 'https://doi.org/10.1016/j.ecolmodel.2006.11.028',
-    note: 'Liu, Chen, Li & Chen 2007, Ecological Modelling 203(3–4):279–289 (closed access; matrix obtained via Mangal ecological interactions database, dataset 101 / network 1473, https://mangal.io/api/v2/network/1473). 16 compartments kept 1:1 with 48 weighted diet-share edges after omitting 2 cannibalism/self-loop links and renormalising their 2 consumers; trophic levels computed from the Mangal diet matrix (Mangal publishes no per-group TLs or biomass).',
+    note: 'Liu, Chen, Li & Chen 2007, Ecological Modelling 203(3–4):279–289 (closed access; matrix obtained via Mangal ecological interactions database, dataset 101 / network 1473, https://mangal.io/api/v2/network/1473). 16 compartments kept 1:1 with 48 weighted diet-share edges after omitting 2 cannibalism/self-loop links and renormalising their 2 consumers; trophic levels computed from the Mangal diet matrix (Mangal publishes no per-group TLs or biomass). Composite: diet origins include literature and balancing.',
   },
   {
     name: 'River Cam Fish Community',
@@ -1372,7 +1397,7 @@ export function AboutPage() {
       <p className={bodyText}>
         Each web carries one of two provenance badges.{' '}
         <strong className="font-semibold text-ink">Empirical study</strong>{' '}
-        means one published study measured the feeding links in that place.{' '}
+        means the publishing study’s own fieldwork supplied every feeding link in that place.{' '}
         <strong className="font-semibold text-ink">Curated composite</strong>{' '}
         means the links or diets were gathered from several studies or from
         published literature, as in most ecosystem models, or were

@@ -41,7 +41,7 @@ export interface WebMeta {
   lat: number
   /** Longitude of a representative point (-180..180), for a future map view. */
   lng: number
-  /** 'empirical' = one published study; 'composite' = curated from several sources. */
+  /** Empirical requires the publishing study's own fieldwork for every link; any literature-derived link makes the web composite. */
   provenance: Provenance
   /** Unit for nodes' biomass values; defaults to t/km² wet weight when omitted. */
   biomassUnit?: string

@@ -11,7 +11,8 @@
   "citations": [
    "Hulot, F.D., Msiteli-Shumba, S., Iung, M., Noûs, C. & Thébault, E. (2021). Spatiotemporal beta diversity of plankton species and their interactions in permanent and temporal waterholes in a semiarid savannah. Inland Waters 11(4):508-521. DOI 10.1080/20442041.2021.1935612.",
    "Hulot, F.D., Msiteli-Shumba, S., Iung, M., Noûs, C. & Thébault, E. (2021). Supplementary material for 'Spatiotemporal beta diversity of plankton species and their interactions in permanent and temporal waterholes in a semiarid savannah'. figshare. DOI 10.6084/m9.figshare.16661213.v1 (CC BY 4.0); binary meta-food web file tinw_a_1935612_sm3842.txt.",
-   "Hulot, F.D., Msiteli-Shumba, S., Bonhomme, M. & Legendre, S. (2020). Temporal changes in food web structure in semiarid waterholes. Inland Waters 10(4):542-550. DOI 10.1080/20442041.2020.1754112 (companion paper; correct taxonomic spellings used here)."
+   "Hulot, F.D., Msiteli-Shumba, S., Bonhomme, M. & Legendre, S. (2020). Temporal changes in food web structure in semiarid waterholes. Inland Waters 10(4):542-550. DOI 10.1080/20442041.2020.1754112 (companion paper; correct taxonomic spellings used here).",
+   "World Register of Marine Species (WoRMS). Metaboeckella Ekman, 1905, accepted as Boeckella; Metaboeckella dilatata (Sars, 1904), accepted as Boeckella dilatata, order Calanoida, family Centropagidae. AphiaID 347482 and 349224. https://www.marinespecies.org/aphia.php?p=taxdetails&id=347482 (taxonomy check only)."
   ],
   "sourceUrl": "https://doi.org/10.6084/m9.figshare.16661213.v1",
   "licenseNote": "Binary meta-food web (108 x 108, 2,537 links) from the figshare deposit (CC BY 4.0) of Hulot et al. 2021, Inland Waters 11(4):508-521. This is a regional POTENTIAL-INTERACTION metaweb, not a directly observed local web: the study sampled 30 waterholes over 7 months in 2013 and inferred feeding links from literature, expert knowledge, taxonomy and allometry (16 of 44 zooplankton diets approximated in the 2020 companion), so the composite badge is used and every edge is qualitative. Only the 2021 deposit was used. Stage-3 reconciliation, applied before aggregation to 20 nodes: (1) the deposit's duplicate entries were merged by union - Eudiaptomus gracilis appears twice as prey (15 predators + 1 all-zero row) and Trichotria tetractis appears twice as prey (59 and 20 predators, the second set a subset of the first) and twice as predator (0 and 21 prey); (2) four diagonal self-loops (Dinobryon setularia, Megacyclops viridis, Trichotria tetractis, Tropocyclops tenellis) were omitted as printed non-edges; (3) five links that became within-pool after aggregation were dropped; (4) the deposit's misspellings were corrected to the spellings printed in the 2020 paper (Spyrogira -> Spirogyra, Maetacyclops -> Mesocyclops, Staurastarum/Staurastaram/Staurastram -> Staurastrum, Chyrodidae -> Chydoridae, Tetraedron assymetricum/limnetica -> asymmetricum/limneticum); (5) Cymbella sp., present only as an all-zero column (never preyed upon), contributes no links; (6) the single Bacteria -> PomDom cell is retained as decomposition. The four basal compartments added by the source (Bacteria, MicroPhyto, Protists, PomDom) and the Nauplii tropho-species were kept as nodes verbatim. Trophic levels were computed from the aggregated web (prey-averaged; producers and detritus fixed at 1.0; bacteria at 2.0 decomposing detritus) and rounded to 1 decimal; they are derivations, not values published in the paper. Aggregation pools taxa by the source's own taxonomy and trophic ecology; every pool lists its members in the node description. Reuse requires citing Hulot et al. 2021; the redistributed data are CC BY 4.0.",
@@ -241,7 +242,7 @@
    "kind": "species",
    "trophicLevel": 3.2,
    "functionalRole": "top-consumer",
-   "description": "Eudiaptomus gracilis, the web's only calanoid copepod - a single species tracked separately by the source, and the dominant large herbivorous-omnivorous copepod of the pans. It filters algae and microbes, takes small zooplankton including other copepods' nauplii, and is itself preyed on by the large predatory cyclopoids. (The deposit lists this species twice as prey rows - once with 15 predators, once with none; the duplicate was merged by union.)",
+   "description": "Eudiaptomus gracilis, one of the web's two calanoid copepods - a single species tracked separately by the source, and the dominant large herbivorous-omnivorous copepod of the pans. It filters algae and microbes, takes small zooplankton including other copepods' nauplii, and is itself preyed on by the pooled predatory copepods. (The deposit lists this species twice as prey rows - once with 15 predators, once with none; the duplicate was merged by union.)",
    "layout": {
     "x": 80,
     "y": 90
@@ -249,11 +250,11 @@
   },
   {
    "id": "predatory-copepods",
-   "displayName": "Predatory cyclopoid copepods",
+   "displayName": "Predatory copepods",
    "kind": "functional-group",
    "trophicLevel": 3.2,
    "functionalRole": "top-consumer",
-   "description": "The large rapacious cyclopoids - the lions of the puddle. Functional group pooling six source species - Cyclops vicinus, Megacyclops viridis, Macrocyclops albidus, Mesocyclops minutus, Metaboeckella dilatata and Afrocyclops gibsoni - aggregated because all are large predatory cyclopoid copepods; they eat everything from algae and rotifers to Daphnia and other copepods, and sit essentially unchallenged at the top of this plankton web.",
+   "description": "The large rapacious copepods - the lions of the puddle. Functional group pooling six source species - Cyclops vicinus, Megacyclops viridis, Macrocyclops albidus, Mesocyclops minutus, Metaboeckella dilatata and Afrocyclops gibsoni - aggregated by the source's predatory guild. Five are cyclopoids; Metaboeckella dilatata (accepted as Boeckella dilatata) is a calanoid in Centropagidae according to GBIF and WoRMS, so it is not described as a cyclopoid here; they eat everything from algae and rotifers to Daphnia and other copepods, and sit essentially unchallenged at the top of this plankton web.",
    "layout": {
     "x": 56,
     "y": 90

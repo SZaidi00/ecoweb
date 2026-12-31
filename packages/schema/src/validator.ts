@@ -40,7 +40,7 @@ const webMetaSchema = z
     provenance: provenanceSchema,
     biomassUnit: z.string().min(1).optional(),
     tagline: z.string().min(1).max(120),
-    citations: z.array(z.string().min(1)).min(1),
+    citations: z.array(z.string().min(1).refine((value) => value.trim().length > 0)).min(1),
     sourceUrl: z.string().url(),
     similarTo: z.array(idSchema).min(1).optional(),
     licenseNote: z.string().min(1),

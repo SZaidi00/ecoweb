@@ -67,6 +67,13 @@ describe('EcosystemWeb schema/zod round-trip agreement', () => {
     expect(ecosystemWebSchema.safeParse(data).success).toBe(false)
   })
 
+  it('rejects a whitespace-only citation in both validators', () => {
+    const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
+    data.meta.citations = ['   ']
+    expect(validateJsonSchema(data)).toBe(false)
+    expect(ecosystemWebSchema.safeParse(data).success).toBe(false)
+  })
+
   it('parseEcosystemWeb returns typed data for a valid web', () => {
     const data = loadFixture('valid-minimal.web.json')
     const web = parseEcosystemWeb(data)

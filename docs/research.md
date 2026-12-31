@@ -11,13 +11,9 @@
 ### What this product is
 Food Web Explorer is an open-source interactive atlas of **real, published food webs**. A general audience browses ecosystems on a world map, clicks a species to see its dependencies (what it eats, what eats it), and simulates removing a species to watch effects cascade through the web. Positioning: "interactive documentary of ecosystems" — not a network-analysis tool, not a classroom worksheet.
 
-### Current content (as of this writing)
-| Web | Biome | Continent | Provenance | Data type |
-|---|---|---|---|---|
-| Prince William Sound, Alaska | Marine | N. America | Empirical (foodwebviz / Web of Life) | Weighted flows |
-| Serengeti, Tanzania | Grassland | Africa | Empirical (de Visser et al. 2011) | Qualitative |
-| Chesapeake Bay, USA | Estuary | N. America | Empirical (NOAA CBFEM Ecopath model) | Weighted diet %s |
-| Weddell Sea, Antarctica | Polar marine | Antarctica | Composite (Jacob et al. 2011; GATEWAy) | Qualitative |
+### Current content
+
+Use `data/webs/index.json` for the generated current-web listing and the About page for source notes. The counts and provenance values there supersede the historical examples formerly listed in this document.
 
 ### Design and data constraints (these define what counts as a valid web)
 
@@ -25,7 +21,7 @@ Food Web Explorer is an open-source interactive atlas of **real, published food 
 2. **Trophic-level vertical layout.** Producers bottom, apex predators top. Webs must have a coherent trophic structure (weeds out purely topological webs with no level info).
 3. **The salmon rule (the single most important principle):** node granularity = whatever the source study measured. We never split a pooled group without sourced diet data, and never invent edge weights. Every non-species node carries an explicit aggregation statement. Node kinds: `functional-group` | `species` | `life-stage-group`.
 4. **Edges carry `weight` (share of predator's diet, 0–1) or `qualitative: true`.** Qualitative is legitimate and common; the renderer shows dashed edges with a legend entry.
-5. **Provenance badges:** `empirical` (single published dataset) or `composite` (assembled from diet literature; must be labeled and explained). Full citation required per web, plus lat/lng for the map.
+5. **Provenance badges:** `empirical` only when the publishing study's own fieldwork supplied every feeding link in that place; `composite` if any link or diet came from other studies or published literature, even when one paper or model published the web. Full citation required per web, plus lat/lng for the map.
 6. **Honesty rules:** no fabricated data, ever. If a source is inaccessible, STOP and flag — never reconstruct links from memory or secondary summaries. Sources must be peer-reviewed papers, agency reports, or established open databases.
 7. **Aesthetics matter:** webs with an iconic flagship story (krill in Antarctica, sea otters in kelp forests, lions in Serengeti) rank higher because the cascade simulation is the product's hero moment. A web where removing one node causes an interesting ripple beats a bigger, flatter web.
 

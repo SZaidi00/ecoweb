@@ -101,7 +101,8 @@ def test_synonym_merge_carries_note(tmp_path: Path) -> None:
                 {"web": "lake-a", "node": "minnows"},
                 {"web": "lake-b", "node": "umbra-limi"},
             ],
-            "note": "Overlapping resolution, not identical taxa.",
+            "relation": "same",
+            "note": "Same species under two common names.",
         }
     ])
 
@@ -114,7 +115,7 @@ def test_synonym_merge_carries_note(tmp_path: Path) -> None:
     assert entry["webs"] == ["lake-a", "lake-b"]
 
     detail = json.loads((out_dir / "entries" / f"{entry['slug']}.json").read_text(encoding="utf-8"))
-    assert detail["notes"] == ["Overlapping resolution, not identical taxa."]
+    assert detail["notes"] == ["Same species under two common names."]
     assert {o["node"] for o in detail["occurrences"]} == {"minnows", "umbra-limi"}
 
 
@@ -197,3 +198,68 @@ def test_also_known_as_merges_across_webs(tmp_path: Path) -> None:
         {"web": "web-a", "node": "x"},
         {"web": "web-b", "node": "y"},
     ]
+
+
+def test_overlap_links_instead_of_merging(tmp_path: Path) -> None:
+    webs_dir = tmp_path / "webs"
+    webs_dir.mkdir()
+    _write_web(webs_dir, "lake-a", [_node("minnows", "Minnows")])
+    _write_web(webs_dir, "lake-b", [_node("umbra-limi", "Central mudminnow")])
+    synonyms = _write_synonyms(tmp_path, [
+        {
+            "members": [
+                {"web": "lake-a", "node": "minnows"},
+                {"web": "lake-b", "node": "umbra-limi"},
+            ],
+            "note": "Overlapping resolution, not identical taxa.",
+        }
+    ])
+
+    result, out_dir = _build(tmp_path, synonyms)
+    assert result.returncode == 0, result.stderr
+    index = _read_index(out_dir)
+    assert index["entryCount"] == 2
+    for entry in index["entries"]:
+        detail = json.loads((out_dir / "entries" / f"{entry['slug']}.json").read_text(encoding="utf-8"))
+        assert detail["notes"] == ["Overlapping resolution, not identical taxa."]
+        assert len(detail["occurrences"]) == 1
+        assert detail["relatedPages"] == [
+            {
+                "slug": "central-mudminnow" if entry["slug"] == "minnows" else "minnows",
+                "name": "Central mudminnow" if entry["slug"] == "minnows" else "Minnows",
+            }
+        ]
+
+
+def test_normalizes_plurals_and_latin_binomials_only(tmp_path: Path) -> None:
+    webs_dir = tmp_path / "webs"
+    webs_dir.mkdir()
+    _write_web(webs_dir, "web-a", [
+        _node("rabbit-1", "European rabbit"),
+        _node("carp-1", "Common carp (Cyprinus carpio)"),
+        _node("halibut-large", "Greenland halibut (>40 cm)"),
+        _node("flatfish", "Flatfish"),
+        _node("mackerel-horse", "Mackerel & horse mackerels"),
+    ])
+    _write_web(webs_dir, "web-b", [
+        _node("rabbit-2", "European rabbits"),
+        _node("carp-2", "Common carp"),
+        _node("halibut-small", "Greenland halibut (<=40 cm)"),
+        _node("flatfishes", "Flatfishes"),
+        _node("mackerels-horse", "Mackerels & horse mackerels"),
+    ])
+
+    result, out_dir = _build(tmp_path)
+    assert result.returncode == 0, result.stderr
+    index = _read_index(out_dir)
+    assert index["entryCount"] == 6
+    rabbit = next(e for e in index["entries"] if e["name"] == "European rabbit")
+    assert len(rabbit["occurrences"]) == 2
+    carp = next(e for e in index["entries"] if e["name"] == "Common carp")
+    assert len(carp["occurrences"]) == 2
+    halibut = [e for e in index["entries"] if e["name"].startswith("Greenland halibut")]
+    assert len(halibut) == 2
+    flatfish = next(e for e in index["entries"] if e["name"] == "Flatfish")
+    assert len(flatfish["occurrences"]) == 2
+    mackerels = next(e for e in index["entries"] if e["name"] == "Mackerel & horse mackerels")
+    assert len(mackerels["occurrences"]) == 2

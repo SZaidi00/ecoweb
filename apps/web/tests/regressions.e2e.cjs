@@ -244,6 +244,62 @@ async function run() {
     assert.match(seabream, /Archosargus rhomboidalis/)
     console.log('Species pages: pinfish and western Atlantic seabream remain distinct')
 
+    await page.setViewportSize({ width: 1100, height: 700 })
+    await loadWeb(page, 'serengeti')
+    await page.getByRole('button', { name: 'Pause motion', exact: true }).click()
+    await page.mouse.move(0, 0)
+    await page.waitForTimeout(500)
+    const canvasBox = await page.locator('canvas').boundingBox()
+    const cameraSample = {
+      clip: {
+        x: canvasBox.x + canvasBox.width * 0.72,
+        y: canvasBox.y + canvasBox.height * 0.46,
+        width: 40,
+        height: 40,
+      },
+    }
+    const fitted = await page.screenshot(cameraSample)
+    await page.goto(`${baseUrl}#/web/serengeti?focus=lion`)
+    await page.waitForFunction(() => document.querySelector('aside h2')?.textContent === 'Lion')
+    const pauseAfterDeepLink = page.getByRole('button', { name: 'Pause motion', exact: true })
+    if (await pauseAfterDeepLink.count()) await pauseAfterDeepLink.click()
+    await page.getByRole('button', { name: '← Back to full web', exact: true }).click()
+    await page.waitForFunction(() => document.querySelector('aside h2')?.textContent === 'Serengeti')
+    await page.mouse.move(0, 0)
+    await page.waitForTimeout(700)
+    const cleared = await page.screenshot(cameraSample)
+    if (!fitted.equals(cleared)) {
+      fs.writeFileSync(path.resolve(__dirname, '../../../.checkpoint-tools/fitted-camera.png'), fitted)
+      fs.writeFileSync(path.resolve(__dirname, '../../../.checkpoint-tools/cleared-camera.png'), cleared)
+    }
+    assert.ok(fitted.equals(cleared), 'clearing a deep-linked focus must restore the fitted camera')
+    console.log('Deep-linked focus: clearing restores the fitted 1100px camera view')
+
+    await page.goto(`${baseUrl}#/species/brown-shrimp`)
+    await page.getByRole('heading', { name: 'Brown shrimp', exact: true }).waitFor()
+    const brownShrimp = await page.locator('main').innerText()
+    assert.match(brownShrimp, /Related pages/i)
+    assert.match(brownShrimp, /Estuarine shrimp/)
+    assert.match(brownShrimp, /Shrimps/)
+    await page.goto(`${baseUrl}#/species/antarctic-krill`)
+    await page.getByRole('heading', { name: 'Antarctic krill', exact: true }).waitFor()
+    const antarcticKrill = await page.locator('main').innerText()
+    assert.match(antarcticKrill, /Appears in 3 ecosystems/)
+    assert.match(antarcticKrill, /Related pages[\s\S]*Krill/i)
+    await page.goto(`${baseUrl}#/species/european-rabbit`)
+    await page.getByRole('heading', { name: 'European rabbit', exact: true }).waitFor()
+    assert.match(await page.locator('main').innerText(), /Appears in 2 ecosystems/)
+    console.log('Species index: overlaps link without merging; normalized variants join')
+
+    await page.goto(`${baseUrl}#/about`)
+    await page.waitForFunction(() => document.querySelector('main')?.textContent?.includes('How this atlas works'))
+    const about = await page.locator('main').innerText()
+    for (const name of ['Mangal', 'GATEWAy', 'EcoBase', 'GlobalWeb', 'Netzschleuder']) {
+      assert.ok(about.includes(name), `About credits ${name}`)
+    }
+    assert.match(about, /own fieldwork supplied every feeding link/)
+    console.log('About: five databases credited and the fieldwork badge rule is consistent')
+
     assert.deepEqual(errors, [])
     console.log('Browser console/page errors: 0')
   } finally {
