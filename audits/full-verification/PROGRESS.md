@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 76 | 9 | 8 | 0 | 65 | 1 | 91 |
+| A. Web: source links and weights rebuilt | 250 | 88 | 9 | 8 | 0 | 66 | 1 | 78 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 84 | 10 | 8 | 0 | 65 | 1 | 6260 |
+| **Total** | 6428 | 96 | 10 | 8 | 0 | 66 | 1 | 6247 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -34,7 +34,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | DEFERRED | The 1995 article is only a page scan on PMC and the 1996 article's open copy is at ib.berkeley.edu, which this session cannot reach |
 | namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
-| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | not started |  |
+| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | 197/197 links equal the pooled supplement table (supp2.py) |
 | bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
 | bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | Web diets return all 17 trophic levels printed in the journal supplement; main-text Table 3 itself (link.springer.com/article/10.1007/s10750-017-3300-6/tables/3) needs idp.springer.com |
 | bamboung | data/webs/estuary/bamboung.json | PASS | 205 links rebuilt from Annexe 5; only the 2 disclosed trace links undrawn |
@@ -71,7 +71,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
 | port-phillip-bay | data/webs/estuary/port-phillip-bay.json | not started |  |
 | rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | FAIL | Table 2A read from the page picture: shrimps->adult weakfish 0.171 drawn as zooplankton; 3 links not in source, 2 missing, 2 more wrong weights (rio_plata.py) |
-| san-simon-bay | data/webs/estuary/san-simon-bay.json | not started |  |
+| san-simon-bay | data/webs/estuary/san-simon-bay.json | PARTIAL | 40 of 43 links are in the Mangal copy (net 1567); the other 3 are the ones the note says Mangal omits. Table 3 itself needs the accepted manuscript at digital.csic.es handle 10261/44477 (blocked) |
 | sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | seine-southern-channel | data/webs/estuary/seine-southern-channel.json | PASS | 64/64 links equal Table 2; trophic levels and biomasses equal the Fosse Sud columns (laytxt.py) |
 | sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | PASS | 149/149 printed Table 5 cells match; the web's 5 further links are EcoBase traces <=0.0005, disclosed (wide.py) |
@@ -99,7 +99,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | PARTIAL | 48/48 links equal Mangal network 1526; the paper itself is behind a paywall |
 | kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | PASS | 52 links checked against Table 3 p.79 and Fig. 4 p.82; column-shift correction confirmed from flows |
-| lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
+| lake-chad | data/webs/freshwater/lake-chad.json | PASS | 68/68 links equal my own reading of Table 2 (iclarm.py) |
 | lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | PASS | 107/107 links equal the FRED 1135 table (constance.py) |
 | lake-hayq | data/webs/freshwater/lake-hayq.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | PARTIAL | 68/68 links equal Mangal network 1466; the one left out is disclosed; the paper itself is behind a paywall |
@@ -108,7 +108,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | not started |  |
-| lake-victoria | data/webs/freshwater/lake-victoria.json | not started |  |
+| lake-victoria | data/webs/freshwater/lake-victoria.json | PASS | 96/96 links equal my own reading of Table 2, 1985-86 rows (iclarm.py) |
 | lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
 | lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | PARTIAL | 50/50 links equal Mangal network 1089; the paper itself is behind a paywall |
 | linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -127,7 +127,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
 | skipwith-pond | data/webs/freshwater/skipwith-pond.json | PARTIAL | 145 of 158 links match GATEWAy; the other 13 (11 moss-mite links + 2) are disclosed and need the GlobalWeb web 351 copy |
-| tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
+| tapajos-river | data/webs/freshwater/tapajos-river.json | PASS | 154/154 links equal the pooled supplement table (supp2.py) |
 | tuesday-lake | data/webs/freshwater/tuesday-lake.json | NEEDS FIXES | 50/50 links match GATEWAy Tuesday Lake 1984; location wrong; trophic levels follow no stated method |
 | upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
@@ -152,7 +152,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | barents-sea | data/webs/marine/barents-sea.json | not started |  |
 | barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | PASS | 59/59 links equal Table S4, balanced model (dl_misc.py) |
 | beaufort-sea | data/webs/marine/beaufort-sea.json | not started |  |
-| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | not started |  |
+| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | PASS | 98/98 links equal my own tracing of Fig. 2; inflows add to the printed totals (detritus line moved to moray eels is disclosed) |
 | burgess-shale-web | data/webs/marine/burgess-shale-web.json | PASS | 72 links rebuilt from Table S7 (771 links); self 5, within 12; TLs match |
 | cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -175,12 +175,12 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | not started |  |
 | gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | not started |  |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | PASS | 18 links match Table 4 and p. text for S_VesA; every isotope figure matches S1 Table |
-| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | not started |  |
-| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
+| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | 183/183 links equal Table S2 pooled (greek.py) |
+| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | 157/157 links equal the pooled supplement table (supp2.py) |
 | gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | PASS | 142 links rebuilt from Tables 2-41 and text diets; weighted pools recomputed |
 | gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
 | hauraki-gulf | data/webs/marine/hauraki-gulf.json | PASS | 119 weighted + 13 trace links rebuilt from Table A10; 0 differences |
-| hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
+| hudson-bay | data/webs/marine/hudson-bay.json | PASS | 182/182 links equal the percentages printed in supplement S.1 (hudson.py) |
 | icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | PASS | 204 links rebuilt from Tables 30-32; 0 differences; 10 rounded-away shares disclosed |
 | independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
 | java-sea | data/webs/marine/java-sea.json | PASS | 174 links rebuilt from Table 3 p.306; 0 differences; misprint handling and trace cells disclosed |
@@ -190,7 +190,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | PASS | 171 links rebuilt from Table 3; 0 weight differences; one 0.004% share dropped without saying so |
 | leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | PASS | 96/96 links equal Table 2 (laytxt.py) |
 | lough-hyne | data/webs/marine/lough-hyne.json | FAIL | All 183 links reproduced only if an amphipod is counted as zooplankton; see findings |
-| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
+| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | PASS | 136/136 links equal the pooled supplement table (supp2.py) |
 | madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
 | maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | PASS | 52 links rebuilt from Mangal 1514 + 8 disclosed additions, checked against Fig. 70 and pp. 70, 72, 126, 132-134 |
@@ -209,7 +209,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | PARTIAL | 44/44 links equal Mangal network 1284; the paper itself is behind a paywall |
 | pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | PASS | 168 links/weights rebuilt from Table A3; the one-row repair of 2 columns confirmed (gives printed TLs 2.31, 4.46) |
 | plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
-| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | not started |  |
+| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | PASS | 175/175 links equal Table S2 pooled by B×Q/B (portugal.py); TLs match Table 3 |
 | portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
 | potter-cove | data/webs/marine/potter-cove.json | not started |  |
 | prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
@@ -217,7 +217,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | PARTIAL | 38 links = Mangal 930 (44) after pooling; Fig. 5 of Smith 2007 not opened (image host blocked) |
 | san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
-| sanak-intertidal | data/webs/marine/sanak-intertidal.json | not started |  |
+| sanak-intertidal | data/webs/marine/sanak-intertidal.json | PASS | 238/238 pooled links and all 25 TLs reproduced from the Netzschleuder copy, 235 groups/1804 links (sanak.py) |
 | santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
 | sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | NEEDS FIXES | Every link matches GATEWAy PGUBP3; one Low text finding |
@@ -231,7 +231,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | taputeranga-reef | data/webs/marine/taputeranga-reef.json | PASS | 72 links + 5 self-loops match Table 2 page image cell by cell |
 | tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
 | tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
-| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
+| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | PASS | 169/169 links equal Table A3 pooled by B×Q/B; the 22 undrawn grey-cell links in the note confirmed from the page image (greek.py, grey.py) |
 | torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | uvea-atoll | data/webs/marine/uvea-atoll.json | PASS | 93 links rebuilt from Appendix B p.162; 0 differences |
