@@ -1,0 +1,583 @@
+{
+  "meta": {
+    "id": "narragansett-bay",
+    "name": "Narragansett Bay",
+    "location": "Narragansett Bay, Rhode Island, USA",
+    "biome": "estuary",
+    "lat": 41.6,
+    "lng": -71.37,
+    "provenance": "composite",
+    "tagline": "A warming New England bay where fish and squid grew while crabs and lobsters collapsed",
+    "citations": [
+      "Innes-Gold, A., Heinichen, M., Gorospe, K., Truesdale, C., Collie, J. & Humphries, A. (2020). Modeling 25 years of food web changes in Narragansett Bay (USA) as a tool for ecosystem-based management. Marine Ecology Progress Series 654: 17–33. https://doi.org/10.3354/meps13505"
+    ],
+    "sourceUrl": "https://doi.org/10.3354/meps13505",
+    "licenseNote": "Source & rights: Innes-Gold et al. (2020), © Inter-Research. The paper was read in the open copy of the US National Science Foundation archive. Only its numbers are used here.\nDiets: Table 2 of the paper. It gives one table for 1994–1998 and one for 2014–2018. This web uses 2014–2018, because it shows the bay as it is now. The two are never mixed. Biomass: Table 1. Species in each group: Table S3 in Supplement 1.\nNodes: the 15 groups of the source, one node each.\nLinks: 67 weighted edges, none qualitative.\nLeft out: feeding within a node, in 8 nodes (Worms, snails & small shrimps 5.14%, Striped bass, bluefish & fluke 4.46%, Flounder, scup, tautog & skate 0.42%, Crabs, lobster & whelk 0.03%, Seabirds & wading birds 1.5%, Menhaden, herring & other small fish 1.5%, Large longfin squid 1.38%, Small longfin squid 0.01%). Food from outside the bay, in 9 nodes (up to 25.69%, for seabirds & wading birds). Weights are not rescaled.\nDiet totals: drawn diets add up to 0.73–1.00; the gaps are the parts left out.\nTrophic levels: the paper shows them only in a figure, so they are calculated here from its diet table.\nMethod: Ecopath, a computer model that balances what is eaten against what grows.\nPin: placed by the curator in the middle of the bay.\nBadge: composite. The diets were gathered from many published studies, most of them from this bay or nearby estuaries.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, and the only food of the zooplankton in this model. Functional group pooling all of it, as the source does. Biomass metric: 18.881 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 18.881
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bottom-algae",
+      "displayName": "Bottom-living algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seaweeds and other algae on the bay floor. Functional group pooling all of them, called benthic algae in the source. Biomass metric: 30.795 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 30.795
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter on the bay floor. Functional group pooling all of it, as the source does. Biomass metric: 4.522 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 4.522
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals that eat only phytoplankton here. Functional group pooling all of them, as the source does. Biomass metric: 8.389 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 100%. Trophic level 2.00 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 8.389
+      },
+      "layout": {
+        "x": 67,
+        "y": 34.5
+      }
+    },
+    {
+      "id": "comb-jellies",
+      "displayName": "Comb jellies",
+      "kind": "functional-group",
+      "trophicLevel": 3.05,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting jellies (Mnemiopsis leidyi) that swell into blooms. Functional group called gelatinous zooplankton in the source. Its species list names only this comb jelly. Biomass metric: 8.737 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Zooplankton 50.51%, Worms, snails & small shrimps 43.74%, Wild clams, oysters & mussels 4.28%, Menhaden, herring & other small fish 1.22%, Crabs, lobster & whelk 0.2%, Phytoplankton 0.01%. Another 0.04% comes from outside the area (import), which is not drawn. Trophic level 3.05 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 8.737
+      },
+      "layout": {
+        "x": 28,
+        "y": 62.2
+      }
+    },
+    {
+      "id": "deposit-feeders",
+      "displayName": "Worms, snails & small shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "The largest animal stock of the bay floor. It is 86.49% of the food of bottom-feeding fish. Functional group pooling polychaete worms, snails, amphipods, sand shrimps and mysids, called deposit feeding benthos in the source. Biomass metric: 70.125 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 84.19%, Bottom-living algae 7.2%, Phytoplankton 1.97%, Zooplankton 0.39%, Wild clams, oysters & mussels 0.1%. The table also gives 5.14% of feeding within the group itself, which is not drawn. Another 1.01% comes from outside the area (import), which is not drawn. Trophic level 2.06 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 70.125
+      },
+      "layout": {
+        "x": 15,
+        "y": 36.0
+      }
+    },
+    {
+      "id": "suspension-feeders",
+      "displayName": "Wild clams, oysters & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Animals that filter their food from the water. Functional group pooling quahogs, eastern oysters, blue mussels and anemones, called suspension feeding benthos in the source. Biomass metric: 26.76 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 81%, Zooplankton 19%. Trophic level 2.19 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 26.76
+      },
+      "layout": {
+        "x": 41,
+        "y": 39.5
+      }
+    },
+    {
+      "id": "cultured-shellfish",
+      "displayName": "Farmed oysters & mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "Shellfish grown on farms in the bay. Nothing eats them in this model. Functional group pooling all of them, as the source does. Biomass metric: 0.153 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 81%, Zooplankton 19%. Trophic level 2.19 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 0.153
+      },
+      "layout": {
+        "x": 93,
+        "y": 39.5
+      }
+    },
+    {
+      "id": "crabs-lobster-whelk",
+      "displayName": "Crabs, lobster & whelk",
+      "kind": "functional-group",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling Atlantic rock crab, spider crab, green crab, American lobster and channeled whelk, called carnivorous benthos in the source. The study found a large drop in their biomass between the 1990s and the 2010s. Biomass metric: 3.368 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Worms, snails & small shrimps 31.88%, Detritus 24.97%, Wild clams, oysters & mussels 15.33%, Bottom-living algae 13.55%, Flounder, scup, tautog & skate 3.52%, Small longfin squid 0.2%, Zooplankton 0.06%. The table also gives 0.03% of feeding within the group itself, which is not drawn. Another 10.46% comes from outside the area (import), which is not drawn. Trophic level 2.67 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 3.368
+      },
+      "layout": {
+        "x": 32,
+        "y": 52.2
+      }
+    },
+    {
+      "id": "small-squid",
+      "displayName": "Small longfin squid",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.32,
+      "functionalRole": "top-consumer",
+      "description": "Young squid (Doryteuthis pealeii). Life-stage group: all longfin squid shorter than about 12 cm are pooled here, as the source does. At this size they rarely eat each other. Biomass metric: 1.201 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Zooplankton 47.13%, Menhaden, herring & other small fish 27.1%, Worms, snails & small shrimps 22.76%, Wild clams, oysters & mussels 2.01%, Large longfin squid 0.1%. The table also gives 0.01% of feeding within the group itself, which is not drawn. Another 0.89% comes from outside the area (import), which is not drawn. Trophic level 3.32 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 1.201
+      },
+      "layout": {
+        "x": 32,
+        "y": 69.4
+      }
+    },
+    {
+      "id": "large-squid",
+      "displayName": "Large longfin squid",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.92,
+      "functionalRole": "top-consumer",
+      "description": "Grown squid (Doryteuthis pealeii) longer than about 12 cm. Life-stage group: all of them are pooled here, as the source does. Small squid are 9% of their food. Biomass metric: 1.022 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Menhaden, herring & other small fish 49.82%, Worms, snails & small shrimps 13.86%, Small longfin squid 9%, Zooplankton 7.6%, Flounder, scup, tautog & skate 3.45%, Striped bass, bluefish & fluke 3.45%, Wild clams, oysters & mussels 0.02%. The table also gives 1.38% of feeding within the group itself, which is not drawn. Another 11.42% comes from outside the area (import), which is not drawn. Trophic level 3.92 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 1.022
+      },
+      "layout": {
+        "x": 41,
+        "y": 85.3
+      }
+    },
+    {
+      "id": "plankton-eating-fish",
+      "displayName": "Menhaden, herring & other small fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish that link plankton to bigger hunters. They are 49.82% of the food of large squid. Functional group pooling menhaden, alewife, blueback and Atlantic herring, bay anchovy, silverside, butterfish and moonfish, as the source does. Biomass metric: 18.423 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Zooplankton 59.95%, Worms, snails & small shrimps 32.68%, Comb jellies 4.45%, Wild clams, oysters & mussels 1.08%, Crabs, lobster & whelk 0.12%. The table also gives 1.5% of feeding within the group itself, which is not drawn. Another 0.22% comes from outside the area (import), which is not drawn. Trophic level 3.09 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 18.423
+      },
+      "layout": {
+        "x": 80,
+        "y": 63.3
+      }
+    },
+    {
+      "id": "bottom-feeding-fish",
+      "displayName": "Flounder, scup, tautog & skate",
+      "kind": "functional-group",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling winter flounder, scup, tautog, black sea bass, little skate and striped sea robin, called benthivorous fish in the source. Anglers caught far more of them by the 2010s. Biomass metric: 13.277 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Worms, snails & small shrimps 86.49%, Crabs, lobster & whelk 5%, Wild clams, oysters & mussels 3.84%, Menhaden, herring & other small fish 1.51%, Small longfin squid 0.5%, Striped bass, bluefish & fluke 0.26%, Bottom-living algae 0.23%, Large longfin squid 0.11%, Zooplankton 0.08%, Comb jellies 0.05%. The table also gives 0.42% of feeding within the group itself, which is not drawn. Another 1.51% comes from outside the area (import), which is not drawn. Trophic level 3.13 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 13.277
+      },
+      "layout": {
+        "x": 54,
+        "y": 64.4
+      }
+    },
+    {
+      "id": "fish-eating-fish",
+      "displayName": "Striped bass, bluefish & fluke",
+      "kind": "functional-group",
+      "trophicLevel": 4.25,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling striped bass, bluefish, summer flounder (fluke), weakfish and spiny dogfish, called piscivorous fish in the source. Biomass metric: 3.805 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Flounder, scup, tautog & skate 40.53%, Menhaden, herring & other small fish 20.92%, Large longfin squid 17.03%, Small longfin squid 10.14%, Crabs, lobster & whelk 2.54%, Detritus 2.35%, Worms, snails & small shrimps 1.09%, Comb jellies 0.16%, Bottom-living algae 0.05%, Wild clams, oysters & mussels 0.02%. The table also gives 4.46% of feeding within the group itself, which is not drawn. Another 0.71% comes from outside the area (import), which is not drawn. Trophic level 4.25 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 3.805
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds & wading birds",
+      "kind": "functional-group",
+      "trophicLevel": 4.08,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling gulls, terns, cormorants, egrets, herons and ibises, as the source does. 25.69% of their food comes from outside the bay. Biomass metric: 0.04 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Menhaden, herring & other small fish 38.42%, Flounder, scup, tautog & skate 28.32%, Crabs, lobster & whelk 4.08%, Worms, snails & small shrimps 1.51%, Wild clams, oysters & mussels 0.29%, Striped bass, bluefish & fluke 0.17%, Zooplankton 0.02%. The table also gives 1.5% of feeding within the group itself, which is not drawn. Another 25.69% comes from outside the area (import), which is not drawn. Trophic level 4.08 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 67,
+        "y": 89.5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "cultured-shellfish",
+      "weight": 0.81
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cultured-shellfish",
+      "weight": 0.19
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "suspension-feeders",
+      "weight": 0.81
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "suspension-feeders",
+      "weight": 0.19
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "deposit-feeders",
+      "weight": 0.0197
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "deposit-feeders",
+      "weight": 0.072
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "deposit-feeders",
+      "weight": 0.0039
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "deposit-feeders",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "deposit-feeders",
+      "weight": 0.8419
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "comb-jellies",
+      "weight": 0.0001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "comb-jellies",
+      "weight": 0.5051
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "comb-jellies",
+      "weight": 0.4374
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "comb-jellies",
+      "weight": 0.0428
+    },
+    {
+      "prey": "crabs-lobster-whelk",
+      "predator": "comb-jellies",
+      "weight": 0.002
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "comb-jellies",
+      "weight": 0.0122
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 1.0
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "fish-eating-fish",
+      "weight": 0.0005
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "fish-eating-fish",
+      "weight": 0.0016
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "fish-eating-fish",
+      "weight": 0.0109
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "fish-eating-fish",
+      "weight": 0.0002
+    },
+    {
+      "prey": "crabs-lobster-whelk",
+      "predator": "fish-eating-fish",
+      "weight": 0.0254
+    },
+    {
+      "prey": "small-squid",
+      "predator": "fish-eating-fish",
+      "weight": 0.1014
+    },
+    {
+      "prey": "large-squid",
+      "predator": "fish-eating-fish",
+      "weight": 0.1703
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.2092
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.4053
+    },
+    {
+      "prey": "detritus",
+      "predator": "fish-eating-fish",
+      "weight": 0.0235
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0023
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0008
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0005
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.8649
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0384
+    },
+    {
+      "prey": "crabs-lobster-whelk",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-squid",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "large-squid",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0011
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0151
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.0026
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.1355
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.0006
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.3188
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.1533
+    },
+    {
+      "prey": "small-squid",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.002
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.0352
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-lobster-whelk",
+      "weight": 0.2497
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.0002
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "seabirds",
+      "weight": 0.0151
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "seabirds",
+      "weight": 0.0029
+    },
+    {
+      "prey": "crabs-lobster-whelk",
+      "predator": "seabirds",
+      "weight": 0.0408
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "seabirds",
+      "weight": 0.3842
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "seabirds",
+      "weight": 0.2832
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "seabirds",
+      "weight": 0.0017
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.5995
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0445
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "plankton-eating-fish",
+      "weight": 0.3268
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0108
+    },
+    {
+      "prey": "crabs-lobster-whelk",
+      "predator": "plankton-eating-fish",
+      "weight": 0.0012
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-squid",
+      "weight": 0.076
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "large-squid",
+      "weight": 0.1386
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "large-squid",
+      "weight": 0.0002
+    },
+    {
+      "prey": "small-squid",
+      "predator": "large-squid",
+      "weight": 0.09
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "large-squid",
+      "weight": 0.4982
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "large-squid",
+      "weight": 0.0345
+    },
+    {
+      "prey": "fish-eating-fish",
+      "predator": "large-squid",
+      "weight": 0.0345
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-squid",
+      "weight": 0.4713
+    },
+    {
+      "prey": "deposit-feeders",
+      "predator": "small-squid",
+      "weight": 0.2276
+    },
+    {
+      "prey": "suspension-feeders",
+      "predator": "small-squid",
+      "weight": 0.0201
+    },
+    {
+      "prey": "large-squid",
+      "predator": "small-squid",
+      "weight": 0.001
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "small-squid",
+      "weight": 0.271
+    }
+  ]
+}

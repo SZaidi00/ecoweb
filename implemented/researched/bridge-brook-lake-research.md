@@ -1,13 +1,13 @@
-**Revisit of:** verified/north-america-research.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** implemented/researched/north-america-research.md (Part B, saturation gate lapsed 2026-12-20)
 
 # Bridge Brook Lake, Adirondacks NY — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`bridge-brook-lake`), REGION-CANDIDATES.md Part B1.
 
-**Previous record:** Tier `appendix (biome-saturation gate)`. Original file (`verified/north-america-research.md`,
+**Previous record:** Tier `appendix (biome-saturation gate)`. Original file (`implemented/researched/north-america-research.md`,
 Appendix) recorded only the citation lineage: "Havens, K. — classic pelagic lake web (25 nodes / 107 links in
 standard compilations; Dunne et al. 2008 lineage), downloadable via network repositories", and parked it with
-"freshwater saturated (Little Rock, Tuesday, Tapajós live)". It had no scores. Stage 2 (`verified/north-america.md`)
+"freshwater saturated (Little Rock, Tuesday, Tapajós live)". It had no scores. Stage 2 (`implemented/verified/north-america.md`)
 confirmed it record-only: Havens 1992 *Science* 257:1107–1109 is Crossref-exact. No matrix was opened.
 
 **Duplicate check:** no web in `data/webs/` cites Havens or Bridge Brook (`grep -ril "bridge brook\|havens" data/webs`

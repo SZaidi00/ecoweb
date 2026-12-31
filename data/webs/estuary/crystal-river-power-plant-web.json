@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "id": "crystal-river-power-plant-web",
+    "name": "Crystal River Bay",
+    "location": "Crystal River, Gulf coast of Florida, USA",
+    "biome": "estuary",
+    "lat": 28.8464,
+    "lng": -82.6857,
+    "provenance": "composite",
+    "tagline": "Drums, jacks and sheepshead in a shallow Gulf bay, mapped to weigh up the cost of a power plant",
+    "citations": [
+      "Kemp, W.M., Smith, W.H.B., McKellar, H.N., Lehman, M.E., Homer, M., Young, D.L. & Odum, H.T. (1977). Energy cost-benefit analysis applied to power plants near Crystal River, Florida. In: Hall, C.A.S. & Day, J.W. Jr. (eds), Ecosystem Modeling in Theory and Practice: An Introduction with Case Histories. Wiley, New York, pp. 507–543.",
+      "Mangal ecological interactions database, network 80 (kemp_1977). https://mangal.io/api/v2/network/80 (digital copy of the food web)",
+      "GlobalWeb food web database, web 70 (Crystal River estuary, Florida). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://mangal.io/api/v2/network/80",
+    "licenseNote": "Source & rights: Kemp et al. (1977) is a book chapter that is not openly available and was not read. The links come from the open Mangal database (dataset 16, network 80, https://mangal.io/api/v2/network/80).\nHow far it was checked: a second open copy, web 70 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 15 source nodes are kept one to one. None was merged or split.\nLinks: 31 qualitative edges, none weighted.\nMethod: Mangal gives \"literature\" for every link.\nWhat the page does not show: the effect of the power plant’s warm water. The source is a cost study, and only its food web is used here.\nPin: the point given by Mangal, off the mouth of Crystal River.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database says every link comes from literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "producers",
+      "displayName": "Bay plants & algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Everything in the bay that grows by sunlight. Functional group pooling all of it: the source has one box called producers and does not name plants. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter in the shallow bay. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Eats: Bay plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms, shellfish and other small animals of the bay floor, food for 6 other groups here. Functional group pooling all of them, as the source does. Eats: Bay plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "young-shrimp",
+      "displayName": "Young penaeid shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimp that grow up in the bay before moving offshore. Functional group pooling all of them, as the source does. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "mullet",
+      "displayName": "Mullet",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fish that suck up mud for the food in it and often leap from the water. Functional group, because the source names no species. Eats: Bay plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 43.8
+      }
+    },
+    {
+      "id": "small-fish",
+      "displayName": "Small fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish that feed on plankton, dead matter and bottom animals. Functional group pooling all of them, as the source does. Eats: Bay plants & algae, Detritus, Zooplankton, Bottom invertebrates. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "blue-crabs",
+      "displayName": "Blue crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Swimming crabs that hunt animals on the bottom. Functional group pooling them as the source does; it names no species. Eats: Bottom invertebrates. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 79.7
+      }
+    },
+    {
+      "id": "rays",
+      "displayName": "Rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flat fish relatives of sharks that dig prey out of the sand. Functional group pooling all of them, as the source does. Eats: Bottom invertebrates. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 79.7
+      }
+    },
+    {
+      "id": "sheepshead",
+      "displayName": "Sheepshead",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A striped fish with teeth like a sheep, made for crushing shellfish. Here it also eats plants. Eats: Bay plants & algae, Bottom invertebrates. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Archosargus probatocephalus"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "black-drum",
+      "displayName": "Black drum",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A heavy bottom-feeding fish. The source gives it one food, bottom invertebrates. Eats: Bottom invertebrates. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pogonias cromis"
+      ],
+      "layout": {
+        "x": 54,
+        "y": 79.7
+      }
+    },
+    {
+      "id": "red-drum",
+      "displayName": "Red drum",
+      "kind": "species",
+      "trophicLevel": 3.38,
+      "functionalRole": "top-consumer",
+      "description": "A large game fish that hunts crabs, mullet and small fish, as well as bottom animals. Eats: Bottom invertebrates, Mullet, Small fish, Blue crabs. Trophic level 3.38 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sciaenops ocellatus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 93.3
+      }
+    },
+    {
+      "id": "sea-trout",
+      "displayName": "Trout",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "Named only trout in the source; in a Florida bay this would normally mean the seatrout of the drum family, not a river trout. Functional group, because no species is given. Eats: Young penaeid shrimp, Mullet, Small fish. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 85.8
+      }
+    },
+    {
+      "id": "jacks",
+      "displayName": "Jacks",
+      "kind": "functional-group",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "Fast silver hunters of small fish and shrimp. Functional group, because the source says only jack. Eats: Young penaeid shrimp, Mullet, Small fish. Trophic level 3.17 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 85.8
+      }
+    },
+    {
+      "id": "porpoise-shark",
+      "displayName": "Porpoise / shark",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "top-consumer",
+      "description": "The top hunter of this web, with 5 kinds of prey. Functional group: the source prints the label porpoise shark, which most likely pools porpoises (dolphins) and sharks, but the original chapter was not read, so this is not certain. Eats: Young penaeid shrimp, Mullet, Small fish, Rays, Sheepshead. Trophic level 3.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "producers",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "bottom-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "young-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "small-fish",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "blue-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "rays",
+      "qualitative": true
+    },
+    {
+      "prey": "producers",
+      "predator": "sheepshead",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "sheepshead",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "black-drum",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "red-drum",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "red-drum",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "red-drum",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-crabs",
+      "predator": "red-drum",
+      "qualitative": true
+    },
+    {
+      "prey": "young-shrimp",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "sea-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "young-shrimp",
+      "predator": "jacks",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "jacks",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "jacks",
+      "qualitative": true
+    },
+    {
+      "prey": "young-shrimp",
+      "predator": "porpoise-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "porpoise-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "small-fish",
+      "predator": "porpoise-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "rays",
+      "predator": "porpoise-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "sheepshead",
+      "predator": "porpoise-shark",
+      "qualitative": true
+    }
+  ]
+}

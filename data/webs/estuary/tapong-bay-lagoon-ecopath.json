@@ -1,0 +1,661 @@
+{
+  "meta": {
+    "id": "tapong-bay-lagoon-ecopath",
+    "name": "Tapong Bay Lagoon",
+    "location": "Tapong Bay, southwestern Taiwan",
+    "biome": "estuary",
+    "lat": 22.45,
+    "lng": 120.433333,
+    "provenance": "composite",
+    "tagline": "In this crowded oyster-farming lagoon, every one of the 15 animal groups eats dead matter",
+    "citations": [
+      "Lin, H.-J., Dai, X.-X., Shao, K.-T. et al. (2006). Trophic structure and functioning in a eutrophic and poorly flushed lagoon in southwestern Taiwan. Marine Environmental Research 62(1): 61–82. https://doi.org/10.1016/j.marenvres.2006.03.003",
+      "Mangal ecological interactions database, network 89 (lin_2006_20060101_89). https://mangal.io/api/v2/network/89 (digital copy of the food web)",
+      "GlobalWeb food web database, web 265 (Tapong Bay, southwestern Taiwan). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.marenvres.2006.03.003",
+    "licenseNote": "Source & rights: Lin and co-authors (2006) is behind a paywall and was not read. The diets come from the open Mangal database (dataset 25, network 89, https://mangal.io/api/v2/network/89).\nHow far it was checked: a second open copy, web 265 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 18 source groups are kept one to one. None was merged or split.\nLinks: 84 weighted edges, none qualitative. Weights are shares of each group’s diet as Mangal gives them, not rescaled.\nLeft out: fish-eating fish eating their own kind (15.4% of their diet).\nDiet totals: drawn diets add up to 0.85–1.00. Crabs and shrimps add up to 0.97 in the source, and fish-eating fish to 0.85 because eating their own kind is left out.\nTrophic levels: calculated from the diets, with algae and detritus at 1.\nBiomass: not given, because Mangal does not hold it.\nPin: the point given by Mangal, in the lagoon.\nBadge: composite, because this is a mass-balance model, and such models usually fill diets from several studies. The paper could not be opened to check each diet.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, fed by the nutrients that pour into this lagoon. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "periphyton",
+      "displayName": "Periphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae that grow as a film on surfaces such as oyster racks. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 15 of the 15 animal groups eat it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-eating-zooplankton",
+      "displayName": "Plant-eating zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, called herbivorous zooplankton in the source. Diet by weight, from the Mangal copy of the source: Phytoplankton 70%, Detritus 30%. Trophic level 2.00 is calculated from this diet.",
+      "layout": {
+        "x": 19,
+        "y": 52.1
+      }
+    },
+    {
+      "id": "hunting-zooplankton",
+      "displayName": "Hunting zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.9,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting animals that catch other zooplankton. Functional group pooling all of them, called carnivorous zooplankton in the source. Diet by weight, from the Mangal copy of the source: Plant-eating zooplankton 90%, Detritus 10%. Trophic level 2.90 is calculated from this diet.",
+      "layout": {
+        "x": 76,
+        "y": 82.3
+      }
+    },
+    {
+      "id": "oysters",
+      "displayName": "Farmed oysters",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Oysters that strain the water. 70% of their food is drifting algae. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Phytoplankton 70%, Detritus 29.5%, Plant-eating zooplankton 0.5%. Trophic level 2.00 is calculated from this diet.",
+      "layout": {
+        "x": 31,
+        "y": 42.1
+      }
+    },
+    {
+      "id": "clams",
+      "displayName": "Clams & other bivalves",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bivalves other than oysters, with the same diet as oysters in the source. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Phytoplankton 70%, Detritus 29.5%, Plant-eating zooplankton 0.5%. Trophic level 2.00 is calculated from this diet.",
+      "layout": {
+        "x": 44,
+        "y": 52.1
+      }
+    },
+    {
+      "id": "barnacles",
+      "displayName": "Barnacles",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Filter feeders fixed to hard surfaces. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Phytoplankton 55%, Detritus 40%, Plant-eating zooplankton 5%. Trophic level 2.05 is calculated from this diet.",
+      "layout": {
+        "x": 6,
+        "y": 44.0
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.01,
+      "functionalRole": "primary-consumer",
+      "description": "Small shrimp-like crustaceans that live on detritus and periphyton. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Detritus 50%, Periphyton 49%, Plant-eating zooplankton 1%. Trophic level 2.01 is calculated from this diet.",
+      "layout": {
+        "x": 81,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.09,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the mud. Detritus is 52% of their food. Functional group pooling all of them, called polychaetes in the source. Diet by weight, from the Mangal copy of the source: Detritus 52%, Periphyton 25%, Phytoplankton 14.5%, Farmed oysters 2%, Clams & other bivalves 2%, Amphipods 2%, Snails 2%, Hunting zooplankton 0.5%. Trophic level 2.09 is calculated from this diet.",
+      "layout": {
+        "x": 69,
+        "y": 55.6
+      }
+    },
+    {
+      "id": "snails",
+      "displayName": "Snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.16,
+      "functionalRole": "primary-consumer",
+      "description": "Snails that graze and pick up dead matter. Functional group pooling all of them, called gastropods in the source. Diet by weight, from the Mangal copy of the source: Periphyton 45%, Detritus 40%, Bristle worms 8%, Clams & other bivalves 3%, Farmed oysters 2%, Amphipods 2%. Trophic level 2.16 is calculated from this diet.",
+      "layout": {
+        "x": 32,
+        "y": 53.3
+      }
+    },
+    {
+      "id": "shrimps",
+      "displayName": "Shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.44,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimps that eat mostly detritus with some small animals. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Detritus 59%, Bristle worms 11%, Amphipods 9%, Clams & other bivalves 6%, Detritus-eating fish 4%, Hunting zooplankton 2%, Farmed oysters 2%, Plant-eating fish 2%, Bottom-feeding fish 2%. Trophic level 2.44 is calculated from this diet.",
+      "layout": {
+        "x": 67,
+        "y": 64.3
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Snails are the biggest part of their food, at 34%. Functional group pooling all of them, as the source does. Diet by weight, from the Mangal copy of the source: Snails 34%, Detritus 29%, Amphipods 12%, Bristle worms 10%, Clams & other bivalves 6.7%, Hunting zooplankton 5%, Shrimps 0.3%. Trophic level 2.82 is calculated from this diet.",
+      "layout": {
+        "x": 50,
+        "y": 79.1
+      }
+    },
+    {
+      "id": "plant-eating-fish",
+      "displayName": "Plant-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Fish that scrape algae, 69% of their food. Functional group pooling all of them, called herbivorous fish in the source. Diet by weight, from the Mangal copy of the source: Periphyton 69%, Detritus 19.8%, Bristle worms 6.5%, Amphipods 1.9%, Plant-eating zooplankton 1%, Clams & other bivalves 0.6%, Farmed oysters 0.5%, Barnacles 0.5%, Hunting zooplankton 0.1%, Snails 0.1%. Trophic level 2.12 is calculated from this diet.",
+      "layout": {
+        "x": 56,
+        "y": 46.8
+      }
+    },
+    {
+      "id": "detritus-eating-fish",
+      "displayName": "Detritus-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.05,
+      "functionalRole": "primary-consumer",
+      "description": "Fish that take 61.4% of their food from detritus, such as many mullets do. Functional group pooling all of them, called detritivorous fish in the source. Diet by weight, from the Mangal copy of the source: Detritus 61.4%, Periphyton 28.6%, Phytoplankton 5%, Snails 2.5%, Amphipods 1.9%, Bristle worms 0.6%. Trophic level 2.05 is calculated from this diet.",
+      "layout": {
+        "x": 94,
+        "y": 54.0
+      }
+    },
+    {
+      "id": "bottom-feeding-fish",
+      "displayName": "Bottom-feeding fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that pick algae, amphipods and other small animals from the bottom. Functional group pooling all of them, called benthic feeding fish in the source. Diet by weight, from the Mangal copy of the source: Periphyton 36.8%, Detritus 24%, Amphipods 20%, Crabs 8.9%, Shrimps 5.3%, Clams & other bivalves 2.7%, Farmed oysters 2.2%, Snails 0.1%. Trophic level 2.49 is calculated from this diet.",
+      "layout": {
+        "x": 41,
+        "y": 66.2
+      }
+    },
+    {
+      "id": "plankton-eating-fish",
+      "displayName": "Plankton-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that live on zooplankton. Functional group pooling all of them, called zooplanktivorous fish in the source. Diet by weight, from the Mangal copy of the source: Plant-eating zooplankton 51%, Detritus 31%, Hunting zooplankton 13%, Amphipods 5%. Trophic level 2.81 is calculated from this diet.",
+      "layout": {
+        "x": 24,
+        "y": 78.8
+      }
+    },
+    {
+      "id": "fish-eating-fish",
+      "displayName": "Fish-eating fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "The top hunters of the lagoon. Detritus-eating fish are 35.7% of their food. Functional group pooling all of them, called piscivorous fish in the source. Diet by weight, from the Mangal copy of the source: Detritus-eating fish 35.7%, Plant-eating fish 17.2%, Bottom-feeding fish 13.1%, Periphyton 7.8%, Detritus 4.2%, Plankton-eating fish 3.4%, Bristle worms 2%, Amphipods 0.8%, Shrimps 0.3%, Snails 0.1%. The table also gives 15.4% of feeding within the group itself, which is not drawn. Trophic level 3.20 is calculated from this diet.",
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "plant-eating-zooplankton",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-eating-zooplankton",
+      "weight": 0.3
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "hunting-zooplankton",
+      "weight": 0.9
+    },
+    {
+      "prey": "detritus",
+      "predator": "hunting-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "oysters",
+      "weight": 0.7
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "oysters",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "oysters",
+      "weight": 0.295
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bristle-worms",
+      "weight": 0.145
+    },
+    {
+      "prey": "periphyton",
+      "predator": "bristle-worms",
+      "weight": 0.25
+    },
+    {
+      "prey": "hunting-zooplankton",
+      "predator": "bristle-worms",
+      "weight": 0.005
+    },
+    {
+      "prey": "oysters",
+      "predator": "bristle-worms",
+      "weight": 0.02
+    },
+    {
+      "prey": "snails",
+      "predator": "bristle-worms",
+      "weight": 0.02
+    },
+    {
+      "prey": "clams",
+      "predator": "bristle-worms",
+      "weight": 0.02
+    },
+    {
+      "prey": "amphipods",
+      "predator": "bristle-worms",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "bristle-worms",
+      "weight": 0.52
+    },
+    {
+      "prey": "periphyton",
+      "predator": "snails",
+      "weight": 0.45
+    },
+    {
+      "prey": "oysters",
+      "predator": "snails",
+      "weight": 0.02
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "snails",
+      "weight": 0.08
+    },
+    {
+      "prey": "clams",
+      "predator": "snails",
+      "weight": 0.03
+    },
+    {
+      "prey": "amphipods",
+      "predator": "snails",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "snails",
+      "weight": 0.4
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "clams",
+      "weight": 0.7
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "clams",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "clams",
+      "weight": 0.295
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "barnacles",
+      "weight": 0.55
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "barnacles",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "barnacles",
+      "weight": 0.4
+    },
+    {
+      "prey": "periphyton",
+      "predator": "amphipods",
+      "weight": 0.49
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "amphipods",
+      "weight": 0.01
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "weight": 0.5
+    },
+    {
+      "prey": "hunting-zooplankton",
+      "predator": "crabs",
+      "weight": 0.05
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "crabs",
+      "weight": 0.1
+    },
+    {
+      "prey": "snails",
+      "predator": "crabs",
+      "weight": 0.34
+    },
+    {
+      "prey": "clams",
+      "predator": "crabs",
+      "weight": 0.067
+    },
+    {
+      "prey": "amphipods",
+      "predator": "crabs",
+      "weight": 0.12
+    },
+    {
+      "prey": "shrimps",
+      "predator": "crabs",
+      "weight": 0.003
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.29
+    },
+    {
+      "prey": "hunting-zooplankton",
+      "predator": "shrimps",
+      "weight": 0.02
+    },
+    {
+      "prey": "oysters",
+      "predator": "shrimps",
+      "weight": 0.02
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "shrimps",
+      "weight": 0.11
+    },
+    {
+      "prey": "clams",
+      "predator": "shrimps",
+      "weight": 0.06
+    },
+    {
+      "prey": "amphipods",
+      "predator": "shrimps",
+      "weight": 0.09
+    },
+    {
+      "prey": "plant-eating-fish",
+      "predator": "shrimps",
+      "weight": 0.02
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "shrimps",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus-eating-fish",
+      "predator": "shrimps",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps",
+      "weight": 0.59
+    },
+    {
+      "prey": "oysters",
+      "predator": "plant-eating-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "plant-eating-fish",
+      "weight": 0.065
+    },
+    {
+      "prey": "snails",
+      "predator": "plant-eating-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "clams",
+      "predator": "plant-eating-fish",
+      "weight": 0.006
+    },
+    {
+      "prey": "barnacles",
+      "predator": "plant-eating-fish",
+      "weight": 0.005
+    },
+    {
+      "prey": "amphipods",
+      "predator": "plant-eating-fish",
+      "weight": 0.019
+    },
+    {
+      "prey": "periphyton",
+      "predator": "plant-eating-fish",
+      "weight": 0.69
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "plant-eating-fish",
+      "weight": 0.01
+    },
+    {
+      "prey": "hunting-zooplankton",
+      "predator": "plant-eating-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-eating-fish",
+      "weight": 0.198
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.51
+    },
+    {
+      "prey": "hunting-zooplankton",
+      "predator": "plankton-eating-fish",
+      "weight": 0.13
+    },
+    {
+      "prey": "amphipods",
+      "predator": "plankton-eating-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "plankton-eating-fish",
+      "weight": 0.31
+    },
+    {
+      "prey": "periphyton",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.368
+    },
+    {
+      "prey": "oysters",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.022
+    },
+    {
+      "prey": "snails",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "clams",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.027
+    },
+    {
+      "prey": "amphipods",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "crabs",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.089
+    },
+    {
+      "prey": "shrimps",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.053
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-feeding-fish",
+      "weight": 0.24
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "detritus-eating-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "periphyton",
+      "predator": "detritus-eating-fish",
+      "weight": 0.286
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "detritus-eating-fish",
+      "weight": 0.006
+    },
+    {
+      "prey": "snails",
+      "predator": "detritus-eating-fish",
+      "weight": 0.025
+    },
+    {
+      "prey": "amphipods",
+      "predator": "detritus-eating-fish",
+      "weight": 0.019
+    },
+    {
+      "prey": "detritus",
+      "predator": "detritus-eating-fish",
+      "weight": 0.614
+    },
+    {
+      "prey": "periphyton",
+      "predator": "fish-eating-fish",
+      "weight": 0.078
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "fish-eating-fish",
+      "weight": 0.02
+    },
+    {
+      "prey": "snails",
+      "predator": "fish-eating-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "amphipods",
+      "predator": "fish-eating-fish",
+      "weight": 0.008
+    },
+    {
+      "prey": "shrimps",
+      "predator": "fish-eating-fish",
+      "weight": 0.003
+    },
+    {
+      "prey": "plant-eating-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.172
+    },
+    {
+      "prey": "plankton-eating-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.034
+    },
+    {
+      "prey": "bottom-feeding-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.131
+    },
+    {
+      "prey": "detritus-eating-fish",
+      "predator": "fish-eating-fish",
+      "weight": 0.357
+    },
+    {
+      "prey": "detritus",
+      "predator": "fish-eating-fish",
+      "weight": 0.042
+    }
+  ]
+}

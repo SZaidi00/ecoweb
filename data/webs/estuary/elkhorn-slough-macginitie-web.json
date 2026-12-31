@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "id": "elkhorn-slough-macginitie-web",
+    "name": "Elkhorn Slough",
+    "location": "Elkhorn Slough, Monterey Bay, California, USA",
+    "biome": "estuary",
+    "lat": 36.8,
+    "lng": -121.76,
+    "provenance": "empirical",
+    "tagline": "In the 1920s mud worms, crabs and clams fed the fish, birds and people of this California estuary",
+    "citations": [
+      "MacGinitie, G.E. (1935). Ecological aspects of a California marine estuary. American Midland Naturalist 16(5): 629–765. https://doi.org/10.2307/2420105",
+      "Mangal ecological interactions database, network 85 (macginitie_1935_19260601_85). https://mangal.io/api/v2/network/85 (digital copy of the food web)",
+      "GlobalWeb food web database, web 6 (tidal flat, California). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/2420105",
+    "licenseNote": "Source & rights: MacGinitie (1935) is behind a paywall and was not read. The links come from the open Mangal database (dataset 21, network 85, https://mangal.io/api/v2/network/85).\nHow far it was checked: a second open copy, web 6 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 29 source nodes become 25. Source nodes are merged only where the source gives them the same food and the same predators, so no link is lost or added.\nLinks: 46 qualitative edges, none weighted.\nMethod: Mangal gives \"observation\" for every link.\nLinks in the source: 58, which become 46 after merging.\nDates: Mangal gives June 1926 as the start of the field work.\nStriped bass: the note that people brought it to California is general history, not from this source.\nPin: a point on Elkhorn Slough. The point in Mangal is out in Monterey Bay and was not used.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the food web comes from one study of this slough and the database gives observation as the method for every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "primary-producers",
+      "displayName": "Plants & algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling everything that grows by sunlight. The source uses the single name primary producers. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter in and on the mud. 8 of the 27 animal groups in the source eat it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "protozoa",
+      "displayName": "Protozoa",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled animals. Functional group pooling all of them, as the source does. Eats: Plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 56,
+        "y": 23.5
+      }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Small crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling small shrimp-like animals. The source uses the single name crustacea and keeps shore crabs and ghost shrimps apart. Eats: Plants & algae, Protozoa. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "ghost-shrimp",
+      "displayName": "Ghost shrimp",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A soft-bodied shrimp that digs burrows in the mud. Functional group for the genus Callianassa, spelt Cailianassa in the database, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 23.5
+      }
+    },
+    {
+      "id": "shore-crabs",
+      "displayName": "Shore crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Crabs of the banks that eat plants and detritus here. Functional group pooling all of them, as the source does. Eats: Plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 81,
+        "y": 23.5
+      }
+    },
+    {
+      "id": "phoronid-worms",
+      "displayName": "Phoronopsis tube worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms with a crown of tentacles that live in tubes. No predator is recorded here. Functional group for the genus Phoronopsis, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 19,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "innkeeper-worm",
+      "displayName": "Innkeeper worm",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A fat worm that lives in a U-shaped burrow, where gobies and crabs also shelter. Functional group for the genus Urechis, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 69,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "clams",
+      "displayName": "Clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Several kinds of clam, eaten by 4 groups here, people among them. Functional group pooling all of them, as the source does. Eats: Plants & algae, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "mud-worms-lumbrinereis",
+      "displayName": "Lumbrinereis worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Thin bristle worms that eat detritus. Functional group for the genus Lumbrinereis, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 23.5
+      }
+    },
+    {
+      "id": "mud-worms-notomastus",
+      "displayName": "Notomastus worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bristle worms that eat detritus, with the same predators as Lumbrinereis here. Functional group for the genus Notomastus, because the source gives no species name. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 33.5
+      }
+    },
+    {
+      "id": "hunting-worms",
+      "displayName": "Nereis & Glycera worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source nodes of hunting bristle worms. They are drawn together because the source gives them the same food and the same predators. Eats: Lumbrinereis worms, Notomastus worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 49.1
+      }
+    },
+    {
+      "id": "cerebratulus-worm",
+      "displayName": "Cerebratulus ribbon worm",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A long flat worm that hunts Nereis and Glycera. Functional group for the genus Cerebratulus, because the source gives no species name. Eats: Nereis & Glycera worms. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 27,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "nemerteans",
+      "displayName": "Other ribbon worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ribbon worms other than Cerebratulus, which the source keeps apart. Functional group pooling all of them, called nemerteans in the source. Eats: Lumbrinereis worms, Notomastus worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 49.1
+      }
+    },
+    {
+      "id": "arrow-goby",
+      "displayName": "Arrow goby",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small fish that often hides in the burrows of other animals. 3 source nodes hunt it: cabezon, terns and shorebirds. Functional group for the genus Clevelandia, because the source gives no species name. Eats: Small crustaceans, Ghost shrimp, Innkeeper worm, Nereis & Glycera worms. Trophic level 3.38 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "cabezon",
+      "displayName": "Cabezon",
+      "kind": "functional-group",
+      "trophicLevel": 4.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom fish that eats gobies here and has 6 predators in the source. The source gives only this common name. Functional group pooling all of them, as the source does. Eats: Arrow goby. Trophic level 4.38 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 77.4
+      }
+    },
+    {
+      "id": "flounder",
+      "displayName": "Slough flounders",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfish that eat Nereis and Glycera worms here. Functional group pooling all of them, as the source does. Eats: Nereis & Glycera worms. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 69.6
+      }
+    },
+    {
+      "id": "stingray",
+      "displayName": "Stingrays",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Rays that dig up shore crabs, innkeeper worms and clams. Functional group pooling all of them, as the source does. Eats: Shore crabs, Innkeeper worm, Clams. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 49.1
+      }
+    },
+    {
+      "id": "striped-bass",
+      "displayName": "Striped bass",
+      "kind": "species",
+      "trophicLevel": 4.19,
+      "functionalRole": "top-consumer",
+      "description": "A large fish that people brought to California from the Atlantic coast in the 1800s. It eats cabezon and shore crabs here. Eats: Shore crabs, Cabezon. Trophic level 4.19 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Morone saxatilis"
+      ],
+      "layout": {
+        "x": 89,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "wading-birds",
+      "displayName": "Wading birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Birds that probe the mud for clams and worms. Functional group pooling all of them. The source also has a separate node called shorebirds. Eats: Clams, Lumbrinereis worms, Notomastus worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 49.1
+      }
+    },
+    {
+      "id": "terns-shorebirds",
+      "displayName": "Terns & shorebirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source nodes that both eat only the arrow goby here and are eaten by gulls and people. They are drawn together because the source gives them the same food and the same predators. Eats: Arrow goby. Trophic level 4.38 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 77.4
+      }
+    },
+    {
+      "id": "heron-loon-cormorant",
+      "displayName": "Herons, loons & cormorants",
+      "kind": "functional-group",
+      "trophicLevel": 5.19,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source nodes of fish-eating birds. They are drawn together because the source gives them the same food and the same predators. Eats: Cabezon, Slough flounders. Trophic level 5.19 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "scoter",
+      "displayName": "Scoters",
+      "kind": "functional-group",
+      "trophicLevel": 4.19,
+      "functionalRole": "top-consumer",
+      "description": "Sea ducks recorded eating shore crabs and cabezon. Functional group pooling all of them, as the source does. Eats: Shore crabs, Cabezon. Trophic level 4.19 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 73.5
+      }
+    },
+    {
+      "id": "gulls",
+      "displayName": "Slough gulls",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Gulls recorded eating shore crabs, clams, terns and shorebirds. Functional group pooling all of them, as the source does. Eats: Shore crabs, Clams, Terns & shorebirds. Trophic level 3.79 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "people",
+      "displayName": "People",
+      "kind": "species",
+      "trophicLevel": 4.66,
+      "functionalRole": "top-consumer",
+      "description": "People fish, dig and hunt here. The source, which calls this node man, lists 7 kinds of food: clams, four kinds of fish, terns and shorebirds. Eats: Clams, Cabezon, Slough flounders, Stingrays, Striped bass, Terns & shorebirds. Trophic level 4.66 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Homo sapiens"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 83.1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "primary-producers",
+      "predator": "protozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "protozoa",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "protozoa",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "ghost-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "shore-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "shore-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "phoronid-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "innkeeper-worm",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "clams",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "clams",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mud-worms-lumbrinereis",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mud-worms-notomastus",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-lumbrinereis",
+      "predator": "hunting-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-notomastus",
+      "predator": "hunting-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms",
+      "predator": "cerebratulus-worm",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-lumbrinereis",
+      "predator": "nemerteans",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-notomastus",
+      "predator": "nemerteans",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "arrow-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "arrow-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "innkeeper-worm",
+      "predator": "arrow-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms",
+      "predator": "arrow-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-goby",
+      "predator": "cabezon",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms",
+      "predator": "flounder",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-crabs",
+      "predator": "stingray",
+      "qualitative": true
+    },
+    {
+      "prey": "innkeeper-worm",
+      "predator": "stingray",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "stingray",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-crabs",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "cabezon",
+      "predator": "striped-bass",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "wading-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-lumbrinereis",
+      "predator": "wading-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-worms-notomastus",
+      "predator": "wading-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "arrow-goby",
+      "predator": "terns-shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "cabezon",
+      "predator": "heron-loon-cormorant",
+      "qualitative": true
+    },
+    {
+      "prey": "flounder",
+      "predator": "heron-loon-cormorant",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-crabs",
+      "predator": "scoter",
+      "qualitative": true
+    },
+    {
+      "prey": "cabezon",
+      "predator": "scoter",
+      "qualitative": true
+    },
+    {
+      "prey": "shore-crabs",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "terns-shorebirds",
+      "predator": "gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "clams",
+      "predator": "people",
+      "qualitative": true
+    },
+    {
+      "prey": "cabezon",
+      "predator": "people",
+      "qualitative": true
+    },
+    {
+      "prey": "flounder",
+      "predator": "people",
+      "qualitative": true
+    },
+    {
+      "prey": "stingray",
+      "predator": "people",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-bass",
+      "predator": "people",
+      "qualitative": true
+    },
+    {
+      "prey": "terns-shorebirds",
+      "predator": "people",
+      "qualitative": true
+    }
+  ]
+}

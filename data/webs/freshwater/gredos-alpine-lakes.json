@@ -1,0 +1,882 @@
+{
+  "meta": {
+    "id": "gredos-alpine-lakes",
+    "name": "Laguna Grande de Gredos",
+    "location": "Sierra de Gredos, Ávila, Spain",
+    "biome": "freshwater",
+    "lat": 40.25,
+    "lng": -5.2667,
+    "provenance": "composite",
+    "tagline": "A mountain lake in central Spain where native brown trout hunt toads, frogs, salamanders and most of the insects",
+    "citations": [
+      "Sánchez-Hernández, J., Cobo, F. & Amundsen, P.-A. (2015). Food Web Topology in High Mountain Lakes. PLOS ONE 10(11): e0143016. https://doi.org/10.1371/journal.pone.0143016 (CC BY 4.0)",
+      "Sánchez-Hernández, J., Cobo, F. & Amundsen, P.-A. (2015). Correction: Food Web Topology in High Mountain Lakes. PLOS ONE 10(12): e0145214. https://doi.org/10.1371/journal.pone.0145214 (corrected supplementary files)"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0143016",
+    "licenseNote": "Source & rights: the paper and its data are open under CC BY 4.0. The links are S3 Dataset and the names are in S1 File, in the corrected version.\nWhich lake: Laguna Grande de Gredos. The paper also covers Caballeros, which has no fish, and Cimera, which has introduced brook charr. They were not mixed in.\nReading direction: the first number in each row is the food and the second is the consumer.\nNodes: 96 source nodes become 25, to fit the page limit. No group mixes two of the paper’s feeding groups.\nLinks: 108 qualitative edges from the 534 in the source. 3 self-feeding links and 2 links between members of one group are left out; the rest are repeats created by the merges. None is weighted.\nHow the links were found: the authors listed the species seen in the lake and took their diets from published studies in many places. The links show what each animal could eat here, not what was found in stomachs at this lake.\nNot included: bacteria and fungi are not in the source.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nProvenance: composite, because the diets come from many published studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "coarse-plant-debris",
+      "displayName": "Coarse plant debris",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Pieces of dead plants on the lake bed. Functional group pooling all of it, which the source calls organic material. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fine-detritus",
+      "displayName": "Fine detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead matter on the lake bed, food for 30 of the animals in the source. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "periphyton",
+      "displayName": "Periphyton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The film of algae on stones and plants. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae drifting in the lake. Functional group pooling 39 source nodes, to fit the page limit. For 11 of them the source records no grazer. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "water-plants-and-mosses",
+      "displayName": "Water plants & mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants of the shallows, such as quillworts, rushes and bog moss. Functional group pooling 13 source nodes, to fit the page limit; their foods and predators in the source are the same. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "brown-trout",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.66,
+      "functionalRole": "top-consumer",
+      "description": "The only fish in the lake and native here. It has the widest diet in the web, with 36 kinds of prey in the source. Eats: Fire salamander, Spiny toad, Iberian frog, Daphnia & Ceriodaphnia, Tropocyclops prasinus, Alderfly larva, Diving beetles, Water boatmen, Plectrocnemia caddisfly, Hunting midge larvae, Chironomid larvae, Freshwater worms, Siphlonurus lacustris, Grazing beetles, Leaf-shredding insects, Pea clam. Trophic level 3.66 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "layout": {
+        "x": 80,
+        "y": 92.1
+      }
+    },
+    {
+      "id": "fire-salamander",
+      "displayName": "Fire salamander",
+      "kind": "species",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "Its larvae live in the lake and hunt 29 kinds of small animals. The source prints the name as Salmandra. Eats: Alderfly larva, Diving beetles, Water boatmen, Plectrocnemia caddisfly, Helobdella stagnalis, Hunting midge larvae, Chironomid larvae, Freshwater worms, Siphlonurus lacustris, Grazing beetles, Leaf-shredding insects. Trophic level 3.72 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salamandra salamandra"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "spiny-toad",
+      "displayName": "Spiny toad",
+      "kind": "species",
+      "trophicLevel": 2.94,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large toad of southwest Europe (Bufo spinosus). The trout is its only recorded predator. Eats: Coarse plant debris, Fine detritus, Periphyton, Diving beetles, Plectrocnemia caddisfly, Freshwater worms, Grazing beetles, Leaf-shredding insects. Trophic level 2.94 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Bufo spinosus"
+      ],
+      "layout": {
+        "x": 80,
+        "y": 69.3
+      }
+    },
+    {
+      "id": "iberian-frog",
+      "displayName": "Iberian frog",
+      "kind": "species",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small brown frog found only in Spain and Portugal (Rana iberica). The trout is its only recorded predator. Eats: Coarse plant debris, Fine detritus, Periphyton, Diving beetles, Freshwater worms, Grazing beetles. Trophic level 2.76 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rana iberica"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 63.6
+      }
+    },
+    {
+      "id": "open-water-daphniids",
+      "displayName": "Daphnia & Ceriodaphnia",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Water fleas that strain algae from open water. Functional group pooling two source nodes (Daphnia longispina and Ceriodaphnia quadrangula), to fit the page limit; their foods and predators in the source are the same. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "bottom-water-fleas",
+      "displayName": "Bottom-living water fleas",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny water fleas that live among plants and debris. Functional group pooling two source nodes (Chydorus sphaericus and Alona quadrangularis), to fit the page limit. Eats: Coarse plant debris, Fine detritus, Water plants & mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "tropocyclops-prasinus",
+      "displayName": "Tropocyclops prasinus",
+      "kind": "species",
+      "trophicLevel": 2.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "A tiny copepod that eats both algae and water fleas. The source also records it eating its own kind, which is not drawn. Eats: Phytoplankton, Daphnia & Ceriodaphnia, Bottom-living water fleas. Trophic level 2.67 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 60.8
+      }
+    },
+    {
+      "id": "alderfly",
+      "displayName": "Alderfly larva",
+      "kind": "species",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hunting insect larva of the lake bed (Sialis lutaria). The source also records it eating its own kind, which is not drawn. Eats: Fine detritus, Helobdella stagnalis, Hunting midge larvae, Chironomid larvae, Freshwater worms. Trophic level 3.23 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sialis lutaria"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 78.5
+      }
+    },
+    {
+      "id": "diving-beetles",
+      "displayName": "Diving beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fierce hunting beetles, as larvae and as adults. Functional group pooling two source nodes (the family Dytiscidae and one of its species, Nebrioporus fabressei), to fit the page limit; their foods and predators in the source are the same. Eats: Daphnia & Ceriodaphnia, Tropocyclops prasinus, Alderfly larva, Plectrocnemia caddisfly, Helobdella stagnalis, Hunting midge larvae, Chironomid larvae, Freshwater worms, Siphlonurus lacustris, Leaf-shredding insects. Trophic level 3.58 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 89.6
+      }
+    },
+    {
+      "id": "water-boatmen",
+      "displayName": "Water boatmen",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small swimming bugs that the source lists as predators. Functional group pooling three source nodes (Corixidae, Sigara and Micronecta poweri), to fit the page limit. Eats: Fine detritus, Daphnia & Ceriodaphnia, Tropocyclops prasinus, Helobdella stagnalis, Hunting midge larvae, Chironomid larvae, Freshwater worms, Leaf-shredding insects. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "plectrocnemia-caddisfly",
+      "displayName": "Plectrocnemia caddisfly",
+      "kind": "functional-group",
+      "trophicLevel": 2.92,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly larva that catches prey in a silk net. Functional group for the genus Plectrocnemia, because the source gives no species name. Eats: Fine detritus, Daphnia & Ceriodaphnia, Bottom-living water fleas, Hunting midge larvae, Chironomid larvae. Trophic level 2.92 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 68.7
+      }
+    },
+    {
+      "id": "hydras",
+      "displayName": "Hydras",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "top-consumer",
+      "description": "Tiny relatives of sea anemones that sting water fleas. Functional group pooling the family Hydridae, as the source does. Nothing is recorded eating them. Eats: Daphnia & Ceriodaphnia, Bottom-living water fleas, Tropocyclops prasinus. Trophic level 3.22 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "leech",
+      "displayName": "Helobdella stagnalis",
+      "kind": "species",
+      "trophicLevel": 3.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small leech that hunts insect larvae and worms. Eats: Alderfly larva, Plectrocnemia caddisfly, Hunting midge larvae, Chironomid larvae, Freshwater worms, Siphlonurus lacustris, Leaf-shredding insects. Trophic level 3.52 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 87.7
+      }
+    },
+    {
+      "id": "hunting-midge-larvae",
+      "displayName": "Hunting midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Midge larvae that the source lists as predators. Functional group pooling three source nodes (Ablabesmyia longistyla, Macropelopia and Procladius), to fit the page limit. Eats: Coarse plant debris, Fine detritus, Periphyton, Water plants & mosses, Bottom-living water fleas, Chironomid larvae, Freshwater worms, Siphlonurus lacustris. Trophic level 2.61 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 58.9
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae that gather food from the lake bed. Functional group pooling 10 source nodes, to fit the page limit. Eats: Coarse plant debris, Fine detritus, Periphyton, Water plants & mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "freshwater-worms",
+      "displayName": "Freshwater worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms that feed on fine dead matter. Functional group pooling two source nodes (Tubificidae and Lumbriculidae), to fit the page limit. Eats: Fine detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "summer-mayfly",
+      "displayName": "Siphlonurus lacustris",
+      "kind": "species",
+      "trophicLevel": 2.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "A swimming mayfly larva. The source calls it a gatherer, but nearly all of its recorded food is midge larvae. Eats: Fine detritus, Hunting midge larvae, Chironomid larvae. Trophic level 2.87 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 67.1
+      }
+    },
+    {
+      "id": "grazing-beetles",
+      "displayName": "Grazing beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small beetles that scrape algae off stones. Functional group pooling three source nodes (Normandia, Oulimnius tuberculatus and Helophorus), to fit the page limit. Eats: Fine detritus, Periphyton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "shredding-insects",
+      "displayName": "Leaf-shredding insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insect larvae that chew plants and dead leaves. Functional group pooling three source nodes (the caddisflies Potamophylax and Allogamus and the shore flies, Ephydridae), to fit the page limit. Eats: Coarse plant debris, Fine detritus, Water plants & mosses. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 39.6
+      }
+    },
+    {
+      "id": "pea-clam",
+      "displayName": "Pea clam",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny clam that strains fine dead matter (Pisidium casertanum). The trout is its only recorded predator. Eats: Fine detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pisidium casertanum"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 39.6
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "fire-salamander",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "spiny-toad",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "iberian-frog",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "tropocyclops-prasinus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "alderfly",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "diving-beetles",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-caddisfly",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "summer-mayfly",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-beetles",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "pea-clam",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "alderfly",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "diving-beetles",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "water-boatmen",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-caddisfly",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "summer-mayfly",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-beetles",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "fire-salamander",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "diving-beetles",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-caddisfly",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-beetles",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "spiny-toad",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "diving-beetles",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-beetles",
+      "predator": "iberian-frog",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "open-water-daphniids",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "bottom-water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "bottom-water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants-and-mosses",
+      "predator": "bottom-water-fleas",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "tropocyclops-prasinus",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "tropocyclops-prasinus",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-water-fleas",
+      "predator": "tropocyclops-prasinus",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "alderfly",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "tropocyclops-prasinus",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "alderfly",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-caddisfly",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "summer-mayfly",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "diving-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "tropocyclops-prasinus",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "leech",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "water-boatmen",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "plectrocnemia-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "plectrocnemia-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-water-fleas",
+      "predator": "plectrocnemia-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "plectrocnemia-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "plectrocnemia-caddisfly",
+      "qualitative": true
+    },
+    {
+      "prey": "open-water-daphniids",
+      "predator": "hydras",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-water-fleas",
+      "predator": "hydras",
+      "qualitative": true
+    },
+    {
+      "prey": "tropocyclops-prasinus",
+      "predator": "hydras",
+      "qualitative": true
+    },
+    {
+      "prey": "alderfly",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "plectrocnemia-caddisfly",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "summer-mayfly",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "shredding-insects",
+      "predator": "leech",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants-and-mosses",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-water-fleas",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "summer-mayfly",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants-and-mosses",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "summer-mayfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "summer-mayfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "summer-mayfly",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "grazing-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "periphyton",
+      "predator": "grazing-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-plant-debris",
+      "predator": "shredding-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "shredding-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants-and-mosses",
+      "predator": "shredding-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "pea-clam",
+      "qualitative": true
+    }
+  ]
+}
