@@ -70,10 +70,10 @@ Stage 2 verification.
 | `bci-seed-predators` | Panama — Barro Colorado Island | 2 | verified |
 | `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | verified |
 | `el-yunque-understory-web` | Puerto Rico — experimental understory | 2 | verified |
-| `zackenberg-arctic-web` | Greenland — NE High Arctic tundra | 1 | verified |
+| `zackenberg-arctic-web` | Greenland — NE High Arctic tundra | 1 | implemented 2026-12-27 |
 | `varanger-peninsula-coat` | Norway — sub-Arctic tundra | 2 | verified |
 | `barrow-ibp-tundra` | USA (Alaska) — coastal tundra | 2 | verified |
-| `svalbard-metaweb` | Norway — Svalbard | 2 | verified |
+| `svalbard-metaweb` | Norway — Svalbard | 2 | implemented 2026-12-28 |
 | `narragansett-bay` | USA — Rhode Island estuary | 2 | verified |
 | `sanak-intertidal` | USA — Aleutian intertidal (humans in the web) | 2 | verified |
 | `yellowstone-composite` | USA — Wyoming montane (composite) | 2 | verified |
