@@ -1,6 +1,6 @@
 # Verification: Tundra & boreal — terrestrial polar sweep (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/tundra-boreal.md` (Stage-1 sweep committed 2026-10-23; moved to `verified/tundra-boreal-research.md` on completion)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/tundra-boreal.md` (Stage-1 sweep committed 2026-10-23; moved to `implemented/researched/tundra-boreal-research.md` on completion)
 **Stance:** research treated as wrong until proven right. Both surviving Tier 1 matrices were **actually downloaded and parsed programmatically** (Bylot HTML appendix tables; Zackenberg XLSX workbook); the two paywalled Tier 1 candidates failed the hard obtainability gate and were rejected + parked as `blocked`. Tier 2 candidates received citation + abstract/full-text spot checks (including download of the Svalbard CSV supplement); appendix items were citation-checked only. All 9 ledger rows cross-checked against the research file — every row present and matching.
 
 ## Verdict table
@@ -47,4 +47,4 @@
 - **2 rows → `rejected` + 2 new `blocked` rows:** `bear-island-bjornoya` (access), `kluane-boreal-forest` (access + 13-node richness / single-pooled-Plants salmon-rule failure in open sources).
 - **3 rows → `verified (spot check)`:** `varanger-peninsula-coat`, `barrow-ibp-tundra`, `svalbard-metaweb` (citation completed + CSV supplement located).
 - **2 rows → `confirmed (record only)`:** `krebs-canadian-arctic-17-sites`, `kevo-mountain-birch`.
-- **Conveyor:** 2 verified candidates survive, so the verdict file is `verified/tundra-boreal.md` and the consumed research file moves to `verified/tundra-boreal-research.md` (not `blocked/`).
+- **Conveyor:** 2 verified candidates survive, so the verdict file is `implemented/verified/tundra-boreal.md` and the consumed research file moves to `implemented/researched/tundra-boreal-research.md` (not `blocked/`).

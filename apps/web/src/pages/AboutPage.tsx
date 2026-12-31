@@ -696,6 +696,16 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Zackenberg Valley',
+    href: 'https://doi.org/10.1002/ece3.1647',
+    note: 'Wirta et al. 2015, Ecology and Evolution 5(17):3842–3856 (CC BY). Links from Table S1. Food plants of the caterpillars from Roslin et al. 2013, PLoS ONE 8(6):e67367. 136 animals and plants are grouped into 25 nodes with 86 qualitative links. Composite badge, because the animal links and the plant links come from different studies.',
+  },
+  {
+    name: 'Svalbard Tundra & Sea',
+    href: 'https://doi.org/10.1002/ece3.73318',
+    note: 'Zhemchuzhnikov et al. 2026, Ecology and Evolution 16(4):e73318 (CC BY 4.0). A summary of about a hundred years of studies on Svalbard, not one place. 24 nodes and 61 links without weights. Composite badge, because the links come from many studies.',
+  },
+  {
     name: 'Lake Trichonis',
     href: 'https://doi.org/10.3390/w13233329',
     note: 'Petriki et al. 2021, Water 13(23):3329 (CC BY 4.0). Diets from Table A4. All 22 model groups are kept with 109 weighted links. Food taken outside the lake is left out, which is most of the diet for the water birds. Composite badge, because the diets were gathered from several studies.',
