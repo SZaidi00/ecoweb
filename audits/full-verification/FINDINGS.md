@@ -150,7 +150,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Cornaby 1974, Fig. 1 lower panel, p. 54 (paper opened on Zenodo 10740541): a solid arrow runs from Scarabaeids to Formicids, i.e. ants eating scarab beetles, and the caption says a solid line is one feeding observation. The web has no scarab-to-ant link and does not say so. The web draws toad-carrion -> dipteran-eggs; the figure has no arrow from the toad to 'eggs' (eggs do not feed), only eggs -> Staphylinids. The other 15 links match.
 - **Proposed fix:** Add scarab -> ant links (Deltochilum and other scarabs to the ant nodes, stating the source gives groups only) and remove toad-carrion -> dipteran-eggs, or show eggs as a stage without a feeding link and say so.
 
-## Medium (35)
+## Medium (36)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -361,6 +361,12 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** ECOSYSTEMS.md L700, L633
 - **Evidence:** L700 and blocked/lithuania.md:52 say the Maiorano range layer (MASTER.bin10000_opthab_tresh0) is in no public archive; L633 says the same. Five days later implemented/verified/azerbaijan.md:51 records that the same layer was deposited in Galiana et al. 2022 (Zenodo 5759911) under the name _allhab_, and azerbaijan-tetrapod-mosaic was built from it. The two older rows were never updated. (Zenodo refused downloads during this audit, so the layer itself was not re-opened.)
 - **Proposed fix:** Re-test both rows against the Galiana archive, or say why the all-habitat version is not acceptable there when it was for Azerbaijan.
+
+### F129. Empirical badge although one link comes from literature and is only 'possible'
+
+- **Where:** midtdalsbreen-pioneer
+- **Evidence:** Hagvar & Ohlson 2013, Sci Rep 3:2820, Fig. 2 caption (opened, PMC3788365): 'The possible use of ancient carbon by terrestrial microbial communities is from the literature'. The web draws ancient-carbon -> fungal-hyphae and says the microflora 'receives' ancient carbon 'in the source's whole-web synthesis'. docs/data-format.md:23,54: any link from literature makes the web composite.
+- **Proposed fix:** Mark the web composite and call this link possible, from literature (or remove it).
 
 ## Low (69)
 

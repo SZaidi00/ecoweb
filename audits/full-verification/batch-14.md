@@ -5,14 +5,14 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `celtic-sea-shelf` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
-| `chatham-rise` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `chatham-rise` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
 | `chengjiang-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `danajon-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `east-bass-strait` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `east-scotia-ridge-vents` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `eastern-bering-sea` | **UNVERIFIED** | UNVERIFIED | PARTIAL | PARTIAL | PASS |
-| `eastern-chukchi-sea` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `eastern-chukchi-sea` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `eastern-scotian-shelf-1980` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## celtic-sea-shelf
@@ -31,7 +31,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/chatham-rise.json`: 25 nodes, 118 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Pinkerton 2013, Appendix 22 of the Chatham Rock Phosphate application (epa.govt.nz refuses)
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F064, F079, F085, F090, F100
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -106,7 +106,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/eastern-chukchi-sea.json`: 25 nodes, 155 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. noaa_9107_DS1.pdf, Table 2 and Table A1 pp. 165-172 (repository.library.noaa.gov refuses, 403)
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

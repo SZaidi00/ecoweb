@@ -4,10 +4,10 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `bylot-island-tundra` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `bylot-island-tundra` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `herschel-island-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `high-himalaya-aeolian` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `midtdalsbreen-pioneer` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `midtdalsbreen-pioneer` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `nenets-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `qassinnguit-glacier-foreland` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `svalbard-metaweb` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -19,7 +19,7 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/bylot-island-tundra.json`: 19 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Ecological Archives E093-148-A1 appendix-A.htm, Table A2 panel A (figshare 3553761, blocked here)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -50,11 +50,12 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/midtdalsbreen-pioneer.json`: 24 nodes, 37 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Hagvar & Pedersen 2015, Tables 1-3 (tandfonline.com, AAAR0014-046). Companion paper opened: its midge and springtail prey agree with the web
 - Citations: PASS. 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F090
+- Text: NEEDS FIXES. See F090, F129
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
+- F129 (Medium): Empirical badge although one link comes from literature and is only 'possible'
 
 ## nenets-tundra
 

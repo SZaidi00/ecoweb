@@ -4,7 +4,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `west-hawaii-reefs` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `west-hawaii-reefs` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `western-aleutians-otter-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `western-antarctic-peninsula` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `western-bering-sea` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
@@ -19,7 +19,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/west-hawaii-reefs.json`: 25 nodes, 159 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. jpe13105-sup-0001-AppendixS1-S5.docx, Tables S2.1-S2.2 (onlinelibrary.wiley.com). The open 2013 companion is a different 33-group model
 - Citations: PASS. 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

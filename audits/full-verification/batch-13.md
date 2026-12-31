@@ -7,7 +7,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `banc-darguin` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `barents-sea` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `barra-del-chuy-sandy-beach-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `beaufort-sea` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `beaufort-sea` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
 | `bolinao-reef-flat-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `burgess-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `cape-flattery-intertidal-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -50,7 +50,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/beaufort-sea.json`: 25 nodes, 162 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Suprenand et al. 2018 report (digitalcommons.usf.edu, blocked here)
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F045
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

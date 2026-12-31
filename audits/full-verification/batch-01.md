@@ -9,7 +9,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 | `freeling-springs` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `gulf-of-california-islands` | **NEEDS FIXES** | DEFERRED | PASS | NEEDS FIXES | PASS |
 | `namib-fog-oasis` | **PASS** | PASS | PASS | PASS | PASS |
-| `aiguillon-cove` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `aiguillon-cove` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `apalachicola-bay-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `bahia-falsa-san-quintin-parasite-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `bahia-malaga` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -67,7 +67,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 
 `data/webs/estuary/aiguillon-cove.json`: 16 nodes, 26 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Degre et al. 2006, Table 5 (sciencedirect.com, Estuar Coast Shelf Sci). Paywalled PDF needed
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F064, F076
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

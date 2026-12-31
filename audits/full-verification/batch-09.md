@@ -5,11 +5,11 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `lake-victoria` | **PASS** | PASS | PASS | PASS | PASS |
-| `lake-vortsjarv` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `lake-vortsjarv` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `lerderderg-intermittent-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `linesville-creek-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `little-rock-lake` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
-| `llanos-stream-fish-webs` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `llanos-stream-fish-webs` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `maine-forest-stream-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `mill-stream-chalk-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `minneriya-reservoir-fish-web` | **PASS** | PASS | PASS | PASS | PASS |
@@ -29,7 +29,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/lake-vortsjarv.json`: 23 nodes, 106 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. tinw_a_2031813_sm5047.docx, Table S1 (figshare 19089959, blocked here)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -68,7 +68,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/llanos-stream-fish-webs.json`: 25 nodes, 158 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Peterson et al. 2017, supplement Table S3 (scielo.br refuses, 403)
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F013
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

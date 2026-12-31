@@ -9,7 +9,7 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `ebrie-lagoon-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `elkhorn-slough-macginitie-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `florida-bay-ewe` | **PASS** | PASS | PASS | PASS | PASS |
-| `gazi-bay` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `gazi-bay` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
 | `gironde-estuary` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `golfo-dulce` | **FAIL** | NEEDS FIXES | NEEDS FIXES | NEEDS FIXES | PASS |
 | `gulf-of-nicoya` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -65,7 +65,7 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/gazi-bay.json`: 23 nodes, 108 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Tuda 2018 thesis 00106467-1.pdf, Table 10 p. 103 (elib.suub.uni-bremen.de answered 503)
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F046, F079, F091, F096
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

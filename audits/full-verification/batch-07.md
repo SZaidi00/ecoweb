@@ -11,7 +11,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `gredos-alpine-lakes` | **PASS** | PASS | PASS | PASS | PASS |
 | `hardknott-gill-acid-stream-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `hengill-stream-webs` | **PASS** | PASS | PASS | PASS | PASS |
-| `itaipu-reservoir` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `itaipu-reservoir` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `ivishak-spring-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `kentucky-springbrook-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
@@ -87,7 +87,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/itaipu-reservoir.json`: 23 nodes, 102 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Angelini et al. 2006, Table 2 p. 256 (scielo.br refuses, 403; repositorio.ufrn.br refuses, 403)
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

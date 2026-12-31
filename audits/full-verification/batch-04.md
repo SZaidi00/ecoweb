@@ -6,7 +6,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 |---|---|---|---|---|---|
 | `knysna-estuary-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `long-island-ddt-estuary-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `mae-klong-estuary` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `mae-klong-estuary` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `mandinga-lagoon` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `mondego-benthic` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `mont-saint-michel-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -38,7 +38,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/mae-klong-estuary.json`: 21 nodes, 77 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. noaa_40650_DS1.pdf, chapter p. 1, Tables 2-4 (repository.library.noaa.gov refuses downloads, 403)
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

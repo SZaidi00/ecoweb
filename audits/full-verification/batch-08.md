@@ -13,7 +13,7 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `lake-ontario-offshore-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `lake-qiandaohu` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `lake-texoma-cove-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `lake-trichonis-ecopath` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `lake-trichonis-ecopath` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 
 ## laguna-de-bay-fishpen-ecopath
 
@@ -106,7 +106,7 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/lake-trichonis-ecopath.json`: 22 nodes, 109 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Petriki et al. 2021, Water 13:3329, Tables 1 and A4 (mdpi.com refuses, 403)
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

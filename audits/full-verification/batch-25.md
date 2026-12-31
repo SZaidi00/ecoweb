@@ -4,22 +4,22 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `culbin-sands-lagoon` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `culbin-sands-lagoon` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
 | `cypress-wetland` | **PASS** | PASS | PASS | PASS | PASS |
 | `florida-keys-mangrove-island-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `grand-caricaie-cladietum-control` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `hwange-plankton-metaweb` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `hwange-plankton-metaweb` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `laramie-basin-saline-wetlands` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `los-monegros-salt-lakes` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
 | `middle-parana-floodplain` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
-| `veta-la-palma-wetland` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `veta-la-palma-wetland` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `white-river-peatland-soils` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
 ## culbin-sands-lagoon
 
 `data/webs/wetland/culbin-sands-lagoon.json`: 24 nodes, 63 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Mendonca et al. 2009, Zool Stud 48:196 (zoolstud.sinica.edu.tw, blocked here)
 - Citations: PARTIAL. 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F056, F064
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -59,7 +59,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/hwange-plankton-metaweb.json`: 20 nodes, 147 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. tinw_a_1935612_sm3842.txt (figshare 16661213, blocked here)
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -96,7 +96,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/veta-la-palma-wetland.json`: 25 nodes, 84 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Walton et al. 2015, Tables 1-2 (digital.csic.es, blocked here)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F055
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
