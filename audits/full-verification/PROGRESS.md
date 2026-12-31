@@ -9,9 +9,9 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 145 | 16 | 10 | 13 | 66 | 0 | 0 |
-| A. Web: citations and DOIs | 250 | 229 | 7 | 1 | 0 | 13 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 74 | 132 | 0 | 0 | 44 | 0 | 0 |
+| A. Web: source links and weights rebuilt | 250 | 146 | 16 | 10 | 13 | 65 | 0 | 0 |
+| A. Web: citations and DOIs | 250 | 230 | 7 | 1 | 0 | 12 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 74 | 133 | 0 | 0 | 43 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 215 | 16 | 1 | 0 | 18 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
-| **Total** | 6428 | 4884 | 442 | 14 | 13 | 1075 | 0 | 0 |
+| **Total** | 6428 | 4886 | 443 | 14 | 13 | 1072 | 0 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -55,7 +55,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | 148/148 links equal Table 6.3 scaled to 100%; 271 non-zero entries; trophic levels return Table 6.9 (florida_bay.py) |
 | gazi-bay | data/webs/estuary/gazi-bay.json | UNVERIFIED | Tuda 2018 thesis 00106467-1.pdf, Table 10 p. 103 (elib.suub.uni-bremen.de answered 503) |
 | gironde-estuary | data/webs/estuary/gironde-estuary.json | PASS | 67 links rebuilt from Table 3; 0 differences |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | 107 of 110 links agree with EcoBase model 53; 1 link probably wrong and 2 missing. The paper's Table 3 page (revistas.ucr.ac.cr) still has to be opened |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | Paper opened: 107 of 110 links match the printed Table 3; 1 wrong link, 2 missing (F110). Tables 1-2 biomasses and rates match |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | PASS | 113/113 links equal Wolff 2006 Table 1 (118 cells, every column adds to 1.00) (caete.py) |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -249,7 +249,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | 34 links equal Added Table 2 for the groups present in the authors' dataset file (soil.py) |
-| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PASS | Paper opened: all 19 arrows of Figure 2 (p. 163) are drawn, no extras; named species and dates match the text |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | NEEDS FIXES | Paper opened: 15 links match Fig. 1; scarab-to-ant link missing, and 'fly eggs eat the toad' is not in the figure. The 39 listed species add up to the paper's 39 |
@@ -310,7 +310,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | gazi-bay | data/webs/estuary/gazi-bay.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | gironde-estuary | data/webs/estuary/gironde-estuary.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | Paper confirmed by EcoBase 53, but its title is 'A pilot trophic model for Golfo Dulce'; the web drops 'pilot' |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | Paper opened: the printed title is 'A pilot trophic model for Golfo Dulce...'; the web drops 'pilot' |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
@@ -504,7 +504,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PASS | Article opened at the cited archive.org volume, pp. 158-165; title, authors, year match |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PASS | DOIs match; Netzschleuder entry opened (20 nodes, 44 links) |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
@@ -565,7 +565,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | gazi-bay | data/webs/estuary/gazi-bay.json | NEEDS FIXES | See F046, F079, F091, F096 |
 | gironde-estuary | data/webs/estuary/gironde-estuary.json | NEEDS FIXES | See F010, F056, F064 |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | See F046, F110, F128 |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | See F046, F110, F128, F144 |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | NEEDS FIXES | See F047, F076, F101 |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | NEEDS FIXES | See F045, F089, F096 |
 | knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | NEEDS FIXES | See F088 |
@@ -759,7 +759,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All text read and recomputed from the web; source table opened. |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | NEEDS FIXES | See F090 |
 | hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | All text read and recomputed from the web; source table opened. |
-| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | NEEDS FIXES | See F145 |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | NEEDS FIXES | See F090 |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | NEEDS FIXES | See F090 |
 | osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | NEEDS FIXES | See F126 |

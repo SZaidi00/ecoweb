@@ -5,7 +5,7 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `hulshorsterzand-soil-succession` | **PASS** | PASS | PASS | PASS | PASS |
-| `jiron-dog-carrion` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `jiron-dog-carrion` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `nepenthes-albomarginata-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `nepenthes-ampullaria-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `osa-wet-toad-carrion` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
@@ -28,10 +28,11 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/jiron-dog-carrion.json`: 19 nodes, 19 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. Paper opened: all 19 arrows of Figure 2 (p. 163) are drawn, no extras; named species and dates match the text
+- Citations: PASS. Article opened at the cited archive.org volume, pp. 158-165; title, authors, year match
+- Text: NEEDS FIXES. See F145
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F145 (Low): Two small slips about Figure 2
 
 ## nepenthes-albomarginata-web
 

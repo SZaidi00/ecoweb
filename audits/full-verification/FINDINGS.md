@@ -126,11 +126,11 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** data/webs/grassland/magellanic-rabbit-steppe.json has shrubs -> foxes and small-native-carnivores -> foxes. Source: Mann-Vollrath et al. (2024) Supplementary Table 1S. Lycalopex culpaeus (20) prey: 1,10,18,28,30,31,46,47,165-169,262. Lycalopex griseus (22) prey: 1,5,10,14,18,28,30,31,38,46,47,165-169,173,179,181. No plant id and none of the small-carnivore ids (16 Geoffroy's cat, 17 pampas cat, 23 Patagonian weasel, 381 river otter) is in either list; 262 is the skunk Conepatus chinga, already drawn as armadillos-skunks -> foxes. Rebuild of the whole table: 70 other non-plant links all match, none missing. The foxes description also says they take 'even fruit', which the table does not record. licenseNote says every link is kept 'exactly as documented' (99 links; 97 are supported).
 - **Proposed fix:** Remove the two links, change 99 to 97, and drop 'even fruit' (or cite a source for it).
 
-### F110. Small demersal fish are probably drawn eating the wrong animal, and one carangid link is missing
+### F110. Small demersal fish are drawn eating the wrong animal, and one carangid link is missing
 
 - **Where:** golfo-dulce
-- **Evidence:** Wolff et al. 1996 Table 3, checked against the authors' model in EcoBase (model 53). Small demersals: web has serranids-scorpaenids 0.10 and no crabs; EcoBase has no serranids and portunid crabs 0.04. Carangids: EcoBase has benthos <1 cm 0.02, which the web lacks. These are exactly the two columns that the note says do not add up as read from the page scan (1.06 and 0.98); with the EcoBase cells both add to 1.00. Trophic levels move with it: small demersals 4.30 in the web, 3.95 in EcoBase; serranids 4.78 against 4.66; nine other levels differ by 0.04 to 0.14. All other cells match, except snappers-grunts eating small demersals (web 0.10, EcoBase 0.011), where the web's column adds to 1.00 and EcoBase looks like the slip. Repeat: eco.py golfo-dulce 53 12=small-demersals 16=epibenthos -b -q.
-- **Proposed fix:** Re-read the two columns of Table 3 (p. 224) on the open PDF. If they agree with EcoBase, change serranids 0.10 to portunid crabs 0.04, add benthos-small to carangids 0.02, and recompute the levels.
+- **Evidence:** CONFIRMED on the printed Table 3 (p. 224, page image of the journal PDF, opened 2026-12-31): column 12 (demersals < 20 cm) has nothing in the serranids row and 0.04 in the portunid crabs row; column 3 (carangids) has 0.02 for benthos < 1 cm. Both columns then add to 1.00. So the note's statement that they are 1.06 and 0.98 'exactly as printed' is wrong too. Wolff et al. 1996 Table 3, checked against the authors' model in EcoBase (model 53). Small demersals: web has serranids-scorpaenids 0.10 and no crabs; EcoBase has no serranids and portunid crabs 0.04. Carangids: EcoBase has benthos <1 cm 0.02, which the web lacks. These are exactly the two columns that the note says do not add up as read from the page scan (1.06 and 0.98); with the EcoBase cells both add to 1.00. Trophic levels move with it: small demersals 4.30 in the web, 3.95 in EcoBase; serranids 4.78 against 4.66; nine other levels differ by 0.04 to 0.14. All other cells match, except snappers-grunts eating small demersals (web 0.10, EcoBase 0.011), where the web's column adds to 1.00 and EcoBase looks like the slip. Repeat: eco.py golfo-dulce 53 12=small-demersals 16=epibenthos -b -q.
+- **Proposed fix:** Change serranids 0.10 to portunid crabs 0.04 for small demersals, add benthos-small 0.02 to carangids, recompute the levels, and rewrite the two descriptions and the note.
 
 ### F111. Cod: saithe share looks filed under benthic piscivores
 
@@ -156,7 +156,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** The note says the food web 'is Figure 9 on page 683', keeps 'the 21 source nodes' and says plankton and detritus are pooled 'as the source does'. Figure 9 (read at 600 dpi) has 18 boxes: no phytoplankton, no zooplankton, no detritus. Its arrows give 28 links, all in the web. The other 13 are only in the database copy: phytoplankton and detritus -> zooplankton; detritus -> both urchins; phytoplankton and detritus -> puffball sponge; detritus and zooplankton -> piddock; phytoplankton and zooplankton -> sea squirt; detritus -> hermit crab; zooplankton and purple urchin -> Tealia anemone. The last one looks like a misreading: the two lines that leave the bottom of the Tealia box line up with the arrows from Astrometis and Dermasterias to the purple urchin, passing behind it (slopes 0.88/0.84 and 0.65/0.66). The paper's text on Tealia (p. 681) says nothing about it eating urchins. The web's text says the anemone 'catches ... also purple urchins' and that the urchin is 'eaten by 5 hunters'.
 - **Proposed fix:** Remove purple-sea-urchin -> tealia-anemone unless another source supports it, and fix both descriptions and the levels above it. For the other 12 links and 3 nodes, say plainly that they come from the database, not the figure, and set the badge to composite if they cannot be found in the paper.
 
-## Medium (40)
+## Medium (41)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -398,7 +398,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Figure 4B, 1994/95 (Alcorlo 2004, p. 46): clay with bacteria -> Fabrea salina is drawn and is missing from the web. Detritus -> Hexarthra fennica is in the web and is not drawn; Hexarthra receives only clay with bacteria, algae and Fabrea there, and only clay and algae in the 1995/96 panel. Counting the figure's arrows gives 38, the number in Table 4. The web follows the database copy of the 2001 paper, but the note says the links were 'cross-checked link-by-link against Figure 4B'. The note and agabus-nebulosus also report an Agabus cannibalism arrow; that curve is the Nematoda -> Agabus arrow, cut in two by the '1994/95' label (Table 4 counts one cannibal, Hexarthra).
 - **Proposed fix:** Check the 2001 paper's matrix. If it agrees with Figure 4B, swap the link and recompute the levels of Hexarthra, Branchinectella and Agabus. Delete the two sentences about Agabus cannibalism.
 
-## Low (78)
+### F144. Fish eaten by top predators is 1,000 times too small
+
+- **Where:** golfo-dulce
+- **Evidence:** small-pelagics: 'The pelagic fish consumed annually by the top predators amount to about 1.13 t for the whole 750 km2 gulf'. The abstract (p. 215) and p. 224 give about 1133 t; the paper's own rates agree: carangids 0.65 + birds 0.64 + dolphins 0.22 = 1.51 g/m2 x 750 km2 = 1,133 t.
+- **Proposed fix:** Write 'about 1,133 t'.
+
+## Low (79)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -867,3 +873,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** high-himalaya-aeolian,gom-seep-macrobenthos,gulf-of-california-islands
 - **Evidence:** high-himalaya: two passages in quotation marks are reworded ('living on the bare rubble ... surviving'; the article prints 'could live on the bare rubble ... surviving'; 'is supplied by air-borne nutrients' starts the quote before the article's 'life is supplied'). gom-seep note: AC601 depth '~2,384-2,391 m'; Table 3.1 has one core, 2,391 m. gulf-of-california nesting-seabirds: western grebe is listed in the 1996 paper (p. 403) only among beached carcasses, not among the colony birds on p. 405.
 - **Proposed fix:** Quote exactly; use 2,391 m; move western grebe out of the nesting list.
+
+### F145. Two small slips about Figure 2
+
+- **Where:** jiron-dog-carrion
+- **Evidence:** ants: 'draws at two levels with dashed lines'; only the arrow to the carcass is dashed, the one to the fly larvae is solid. The paper's text (p. 163) also lists chilopods (centipedes) among the predators; they are not in the figure and the note does not say they were left out.
+- **Proposed fix:** Correct the ants text and add a sentence on chilopods.

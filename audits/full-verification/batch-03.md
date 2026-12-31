@@ -90,14 +90,15 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/golfo-dulce.json`: 21 nodes, 110 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: NEEDS FIXES. 107 of 110 links agree with EcoBase model 53; 1 link probably wrong and 2 missing. The paper's Table 3 page (revistas.ucr.ac.cr) still has to be opened
-- Citations: NEEDS FIXES. Paper confirmed by EcoBase 53, but its title is 'A pilot trophic model for Golfo Dulce'; the web drops 'pilot'
-- Text: NEEDS FIXES. See F046, F110, F128
+- Source and links: NEEDS FIXES. Paper opened: 107 of 110 links match the printed Table 3; 1 wrong link, 2 missing (F110). Tables 1-2 biomasses and rates match
+- Citations: NEEDS FIXES. Paper opened: the printed title is 'A pilot trophic model for Golfo Dulce...'; the web drops 'pilot'
+- Text: NEEDS FIXES. See F046, F110, F128, F144
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F046 (Medium): Descriptions make false claims about who eats whom
 - F053 (Medium): Shared pages mix animals that are not equivalent
-- F110 (High): Small demersal fish are probably drawn eating the wrong animal, and one carangid link is missing
+- F110 (High): Small demersal fish are drawn eating the wrong animal, and one carangid link is missing
 - F128 (Low): The cited paper title drops a word
+- F144 (Medium): Fish eaten by top predators is 1,000 times too small
 
 ## gulf-of-nicoya
 
