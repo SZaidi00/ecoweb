@@ -1,0 +1,121 @@
+# Batch 14
+
+Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `findings.jsonl` by `scripts/batches.py`.
+
+| Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
+|---|---|---|---|---|---|
+| `celtic-sea-shelf` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
+| `chatham-rise` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `chengjiang-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
+| `danajon-reef` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `east-bass-strait` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `east-scotia-ridge-vents` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
+| `eastern-bering-sea` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `eastern-chukchi-sea` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `eastern-scotian-shelf-1980` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+
+## celtic-sea-shelf
+
+`data/webs/marine/celtic-sea-shelf.json`: 25 nodes, 230 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: FAIL. 73 of 230 weights and 15 links differ from paper Table B2; built from another version (EcoBase 754, blocked here)
+- Citations: PASS. 3 DOI citation(s) match the record; source without DOI opened
+- Text: NEEDS FIXES. See F025, F085
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F024 (High): Diet numbers do not match the paper the web cites
+- F025 (Low): Detritus is drawn eating phytoplankton
+- F085 (Low): Empty, garbled or out-of-date passages in source notes
+
+## chatham-rise
+
+`data/webs/marine/chatham-rise.json`: 25 nodes, 118 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Text: NEEDS FIXES. See F064, F079, F085, F090, F100
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F064 (High): Biomass is shown in the wrong unit for 16 webs (285 nodes)
+- F079 (Medium): Empirical badge justified by a rule that contradicts the docs
+- F085 (Low): Empty, garbled or out-of-date passages in source notes
+- F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
+- F100 (Low): Build notes and unfinished template text in public descriptions
+
+## chengjiang-shale-web
+
+`data/webs/marine/chengjiang-shale-web.json`: 25 nodes, 65 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: PASS. 65 links rebuilt from Table S6 (559 links); self 20, within 60; TLs reproduce with the disclosed Table S8 fix
+- Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: PASS. All text read and recomputed from the web; source table opened.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## danajon-reef
+
+`data/webs/marine/danajon-reef.json`: 25 nodes, 208 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Text: NEEDS FIXES. See F079, F088
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F079 (Medium): Empirical badge justified by a rule that contradicts the docs
+- F088 (Low): Source button opens raw data, not something a visitor can read
+
+## del-mar-kelp-bed-web
+
+`data/webs/marine/del-mar-kelp-bed-web.json`: 21 nodes, 41 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
+- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## east-bass-strait
+
+`data/webs/marine/east-bass-strait.json`: 25 nodes, 170 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Text: NEEDS FIXES. See F079, F085, F100
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F079 (Medium): Empirical badge justified by a rule that contradicts the docs
+- F085 (Low): Empty, garbled or out-of-date passages in source notes
+- F100 (Low): Build notes and unfinished template text in public descriptions
+
+## east-scotia-ridge-vents
+
+`data/webs/marine/east-scotia-ridge-vents.json`: 15 nodes, 12 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: NEEDS FIXES. 12 links supported by Reid 2013/Marsh 2012; isotope figures match Table 3; densities and sightings belong to field E9, not E2
+- Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F021, F085
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F021 (Medium): Field E9 observations are presented as field E2
+- F085 (Low): Empty, garbled or out-of-date passages in source notes
+
+## eastern-bering-sea
+
+`data/webs/marine/eastern-bering-sea.json`: 25 nodes, 179 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## eastern-chukchi-sea
+
+`data/webs/marine/eastern-chukchi-sea.json`: 25 nodes, 155 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## eastern-scotian-shelf-1980
+
+`data/webs/marine/eastern-scotian-shelf-1980.json`: 25 nodes, 245 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: PARTIAL. Report opened (Table 59 is an image); the web uses EcoBase #40; needs that file for a full comparison
+- Citations: PASS. 0 DOI citation(s) match the record; source without DOI opened
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

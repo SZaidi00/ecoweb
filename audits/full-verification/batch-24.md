@@ -1,0 +1,117 @@
+# Batch 24
+
+Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `findings.jsonl` by `scripts/batches.py`.
+
+| Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
+|---|---|---|---|---|---|
+| `bylot-island-tundra` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `herschel-island-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `high-himalaya-aeolian` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `midtdalsbreen-pioneer` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `nenets-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `qassinnguit-glacier-foreland` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `svalbard-metaweb` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `yamal-tundra-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `zackenberg-arctic-web` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `baia-da-onca` | **PASS** | PASS | PASS | PASS | PASS |
+
+## bylot-island-tundra
+
+`data/webs/tundra/bylot-island-tundra.json`: 19 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F098
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F098 (Low): 198 descriptions open by only repeating the node's name
+
+## herschel-island-tundra
+
+`data/webs/tundra/herschel-island-tundra.json`: 23 nodes, 55 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: PASS. Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py)
+- Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F093
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F093 (Low): The same insects are placed at different levels in three webs from one paper
+
+## high-himalaya-aeolian
+
+`data/webs/tundra/high-himalaya-aeolian.json`: 25 nodes, 30 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
+- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Text: NEEDS FIXES. See F090, F096
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
+- F096 (Medium): Descriptions that give an animal the wrong name or group
+
+## midtdalsbreen-pioneer
+
+`data/webs/tundra/midtdalsbreen-pioneer.json`: 24 nodes, 37 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PASS. 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F090
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
+
+## nenets-tundra
+
+`data/webs/tundra/nenets-tundra.json`: 24 nodes, 71 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: PASS. Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py)
+- Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F093, F103
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F093 (Low): The same insects are placed at different levels in three webs from one paper
+- F103 (Low): Pins that fall outside the habitat they stand for
+
+## qassinnguit-glacier-foreland
+
+`data/webs/tundra/qassinnguit-glacier-foreland.json`: 16 nodes, 32 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: not started. 
+- Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F046, F096
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F046 (Medium): Descriptions make false claims about who eats whom
+- F096 (Medium): Descriptions that give an animal the wrong name or group
+
+## svalbard-metaweb
+
+`data/webs/tundra/svalbard-metaweb.json`: 24 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: not started. 
+- Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## yamal-tundra-web
+
+`data/webs/tundra/yamal-tundra-web.json`: 22 nodes, 64 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: PASS. Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py)
+- Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: NEEDS FIXES. See F093
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F093 (Low): The same insects are placed at different levels in three webs from one paper
+
+## zackenberg-arctic-web
+
+`data/webs/tundra/zackenberg-arctic-web.json`: 25 nodes, 86 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
+
+- Source and links: not started. 
+- Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+
+## baia-da-onca
+
+`data/webs/wetland/baia-da-onca.json`: 24 nodes, 123 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
+
+- Source and links: PASS. 123/123 links equal pooled Annex A Table A1 (210 cells, dl_misc.py)
+- Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
+- Text: PASS. All text read and recomputed from the web; source table opened.
+- App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F071 (Low): Text runs out of the card for 92 webs, and 6 cards are cut by the map edge

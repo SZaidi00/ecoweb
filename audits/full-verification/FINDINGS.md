@@ -126,7 +126,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** data/webs/grassland/magellanic-rabbit-steppe.json has shrubs -> foxes and small-native-carnivores -> foxes. Source: Mann-Vollrath et al. (2024) Supplementary Table 1S. Lycalopex culpaeus (20) prey: 1,10,18,28,30,31,46,47,165-169,262. Lycalopex griseus (22) prey: 1,5,10,14,18,28,30,31,38,46,47,165-169,173,179,181. No plant id and none of the small-carnivore ids (16 Geoffroy's cat, 17 pampas cat, 23 Patagonian weasel, 381 river otter) is in either list; 262 is the skunk Conepatus chinga, already drawn as armadillos-skunks -> foxes. Rebuild of the whole table: 70 other non-plant links all match, none missing. The foxes description also says they take 'even fruit', which the table does not record. licenseNote says every link is kept 'exactly as documented' (99 links; 97 are supported).
 - **Proposed fix:** Remove the two links, change 99 to 97, and drop 'even fruit' (or cite a source for it).
 
-## Medium (29)
+## Medium (30)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -301,6 +301,12 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** western-antarctic-peninsula
 - **Evidence:** meta lat -64.98, lng -60.01. On that latitude the Natural Earth 1:10m coastline has land from about 63.2W to 61.0W, so 60.01W is 16 km off the EAST coast, in the Weddell Sea. The web is the western shelf. The licenseNote says the pin is the centre of a bounding box.
 - **Proposed fix:** Move the pin to the western shelf, for example near the Palmer LTER grid, and say it is representative.
+
+### F108. With a biome filter on, faded pins still catch the click and open webs you filtered out
+
+- **Where:** app: map biome filter (apps/web/src/components/MapLanding.tsx)
+- **Evidence:** MapPin sets opacity 0.15, tabIndex -1 and aria-hidden when dimmed, but keeps onClick and pointer events. At 1440 px, 81 shown pins are covered at their centre by a faded pin of another biome: marine 16 of 100, estuary 17 of 49, freshwater 24 of 53, forest 11 of 15, grassland 4 of 8, tundra 2 of 9, desert 2 of 5, wetland 5 of 11. Real click with only Estuary on: clicking the Aiguillon Cove pin opened western-channel-ecopath, a marine web. Repeat: e2e_filter_click.cjs. The filter counts, card text on all 8 biome pages and the grid (250 cards) match the web files with no fault (e2e_biomes.cjs).
+- **Proposed fix:** Give faded pins pointer-events: none (or do not draw them), and draw the shown pins last.
 
 ## Low (58)
 

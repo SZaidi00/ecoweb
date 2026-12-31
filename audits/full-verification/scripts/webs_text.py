@@ -10,7 +10,7 @@ for f in glob.glob(os.path.join(R,'../../data/webs/*/*.json')):
     if 'meta' in w: ids.append(w['meta']['id'])
 F=[json.loads(l) for l in open(os.path.join(R,'findings.jsonl'))]
 # findings about links, citations, species pages, About, ledger or the app are recorded in their own sections
-OTHER={1,2,3,7,8,14,15,16,17,24,34,36,41,44,49,50,51,52,53,54,57,58,59,60,61,62,63,65,66,67,68,69,70,71,72,73,74,87,94}
+OTHER={1,2,3,7,8,14,15,16,17,24,34,36,41,44,49,50,51,52,53,54,57,58,59,60,61,62,63,65,66,67,68,69,70,71,72,73,74,87,94,107}
 S=json.load(open(os.path.join(R,'status.json')))
 hit={i:[] for i in ids}
 for k,x in enumerate(F,1):

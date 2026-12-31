@@ -11,7 +11,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 |---|---|---|---|---|---|---|---|---|
 | A. Web: source links and weights rebuilt | 250 | 93 | 9 | 10 | 0 | 73 | 1 | 64 |
 | A. Web: citations and DOIs | 250 | 153 | 6 | 1 | 0 | 90 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 61 | 114 | 0 | 0 | 75 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 62 | 116 | 0 | 0 | 72 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 149 | 16 | 1 | 0 | 84 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 4660 | 395 | 14 | 0 | 1294 | 1 | 64 |
+| **Total** | 6428 | 4661 | 397 | 14 | 0 | 1291 | 1 | 64 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -648,7 +648,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | NEEDS FIXES | See F056, F085 |
 | ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | NEEDS FIXES | See F064 |
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | NEEDS FIXES | See F096 |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | NEEDS FIXES | See F096, F105 |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | All text read and recomputed from the web; source table opened. |
 | scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | NEEDS FIXES | See F078, F096 |
 | serengeti | data/webs/grassland/serengeti.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
@@ -723,7 +723,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | PASS | All text read and recomputed from the web; source table opened. |
 | potter-cove | data/webs/marine/potter-cove.json | NEEDS FIXES | See F098 |
 | prince-william-sound | data/webs/marine/prince-william-sound.json | NEEDS FIXES | See F079 |
-| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | NEEDS FIXES | See F079, F085, F098 |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | NEEDS FIXES | See F079, F085, F098, F106 |
 | ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | NEEDS FIXES | See F022 |
 | san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | NEEDS FIXES | See F048, F101 |
@@ -752,7 +752,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | NEEDS FIXES | See F098 |
 | western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | NEEDS FIXES | See F098, F102 |
 | western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101 |
-| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | NEEDS FIXES | See F108 |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | NEEDS FIXES | See F085 |
 | chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | See F097 |
 | duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
@@ -766,7 +766,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | NEEDS FIXES | See F046, F090 |
 | sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | PASS | All text read and recomputed from the web; source table opened. |
 | trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | NEEDS FIXES | See F098 |
 | herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | NEEDS FIXES | See F093 |
@@ -783,7 +783,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | All text read and recomputed from the web; source table opened. |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | NEEDS FIXES | See F035 |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | NEEDS FIXES | See F104 |
 | los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | NEEDS FIXES | See F055 |
@@ -2071,7 +2071,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | apps/web/src/components/ChainOverlay.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/GraphCanvas.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/LegendBar.tsx |  | PASS | Read; behaviour checked in the browser or by script |
-| apps/web/src/components/MapLanding.tsx |  | NEEDS FIXES | Overlapping pins; card overflow |
+| apps/web/src/components/MapLanding.tsx |  | NEEDS FIXES | See F070 and F107 |
 | apps/web/src/components/PixiCanvas.tsx |  | NEEDS FIXES | Unused |
 | apps/web/src/components/ProvenanceBadge.tsx |  | NEEDS FIXES | Tooltip cut off |
 | apps/web/src/components/SimilarWebsTag.tsx |  | PASS | Read; behaviour checked in the browser or by script |
