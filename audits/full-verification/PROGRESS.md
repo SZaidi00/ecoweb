@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 92 | 9 | 8 | 0 | 67 | 1 | 73 |
+| A. Web: source links and weights rebuilt | 250 | 93 | 9 | 10 | 0 | 73 | 1 | 64 |
 | A. Web: citations and DOIs | 250 | 153 | 6 | 1 | 0 | 90 | 0 | 0 |
 | A. Web: nodes, text, place and badge | 250 | 61 | 114 | 0 | 0 | 75 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 4659 | 395 | 12 | 0 | 1288 | 1 | 73 |
+| **Total** | 6428 | 4660 | 395 | 14 | 0 | 1294 | 1 | 64 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -28,11 +28,11 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| australian-brown-web | data/webs/desert/australian-brown-web.json | not started |  |
+| australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | Herbivore densities match Table S1; fauna_data.csv is on Dryad (403) and paper text is closed |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
 | gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | DEFERRED | The 1995 article is only a page scan on PMC and the 1996 article's open copy is at ib.berkeley.edu, which this session cannot reach |
-| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PARTIAL | Taxa match supplement Appendix 1; diet Tables 2-4 are on nature.com (blocked) |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | 197/197 links equal the pooled supplement table (supp2.py) |
 | bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
@@ -125,7 +125,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | PARTIAL | Paper Table ESM3 compared: all 104 printed links present and equal except Arapaima (4 stages in EcoBase 744) and the detritus row, which the paper prints rounded to whole numbers; EcoBase version not yet opened |
 | skipwith-pond | data/webs/freshwater/skipwith-pond.json | PARTIAL | 145 of 158 links match GATEWAy; the other 13 (11 moss-mite links + 2) are disclosed and need the GlobalWeb web 351 copy |
 | tapajos-river | data/webs/freshwater/tapajos-river.json | PASS | 154/154 links equal the pooled supplement table (supp2.py) |
 | tuesday-lake | data/webs/freshwater/tuesday-lake.json | NEEDS FIXES | 50/50 links match GATEWAy Tuesday Lake 1984; location wrong; trophic levels follow no stated method |
@@ -138,7 +138,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | not started |  |
 | ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | PASS | 53 links in Fig.1 p.254 all match; 21 biomasses match Table 1 |
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | FAIL | Table 1S rebuilt: 70 non-plant links match, 2 fox links not in source |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | 36 links equal Added Table 2 for the groups present in the authors' dataset file (soil.py) |
 | scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
 | serengeti | data/webs/grassland/serengeti.json | not started |  |
@@ -213,7 +213,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
 | potter-cove | data/webs/marine/potter-cove.json | not started |  |
 | prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
-| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | not started |  |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | PARTIAL | Paper Tables S1-S3 compared: 107 of 108 printed links present, 103 equal; web uses the EcoBase 758 version (not yet opened) |
 | ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | PARTIAL | 38 links = Mangal 930 (44) after pooling; Fig. 5 of Smith 2007 not opened (image host blocked) |
 | san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
@@ -254,9 +254,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
 | oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | not started |  |
-| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | not started |  |
-| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | not started |  |
+| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | PARTIAL | Guild-to-group pooling matches Supplementary Table 5 (3/3/2/6/11/7 guilds) and every food type drawn is allowed there; plot ROM13 weights need figshare 31700881 |
+| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PARTIAL | Compared at the paper's own block level (Source Data): standing weights of birds, canopy and soil arthropods equal; earthworm 4.491 = paper's 5.133 x 7/8 (one site without worms); soil diets agree within 0.03; earthworm diet equal. Per-node links need figshare 24648438 |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | PASS | Rebuilt from supplement sheet VB: 42 of 42 links, 0 missing, 0 extra; all levels match |
 | trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | not started |  |
 | herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
@@ -273,7 +273,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | PASS | Thesis Appendix 3.4 matrix rebuilt: 166 species, 2,082 links pool to exactly the 110 drawn links; all trophic levels recompute (caricaie.py) |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | not started |  |
-| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | not started |  |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | FAIL | Appendix Table A1: all other diet shares match; caddisfly 0.17 should be 0.07, mayfly 0.60 should be bacteria |
 | los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | not started |  |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | not started |  |

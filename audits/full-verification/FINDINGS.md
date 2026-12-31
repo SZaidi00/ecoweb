@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (16)
+## High (18)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -113,6 +113,18 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** app: world map (apps/web/src/components/MapLanding.tsx)
 - **Evidence:** At 1440 px wide, clicking the centre of 131 of 250 pins hits a different pin on top (e.g. clicking 'North Sea in 1981' opens ythan-estuary; 'Gironde Estuary' opens western-channel-ecopath; both clicked in a real browser). For 25 pins no clickable spot was found on a 25x25 grid, including Celtic Sea Shelf, Broadstone Stream, Mill Stream and Apalachicola Bay. At phone width it is 154 and 58. Each pin has an invisible 15-unit click circle twice as wide as the pin, the spreading of close pins only works for webs in the same 0.1 degree cell and moves them about 5 units, and pins grow with the zoom (13.9 px at zoom 1, 69.6 px at maximum), so zooming in never separates them. Grid view and keyboard still reach every web. Repeat: e2e_pages.cjs, case pins; e2e_pinclick.cjs.
 - **Proposed fix:** Keep pins the same screen size when zooming, shrink the click circle, and spread or group close pins.
+
+### F104. Laramie wetland: caddisfly diet mixes two lake types and mayfly food points to the wrong node
+
+- **Where:** webs: laramie-basin-saline-wetlands
+- **Evidence:** data/webs/wetland/laramie-basin-saline-wetlands.json. Source: Lovvorn (2023) Ecosystems, electronic supplement 1, Appendix Table A1 (Trichoptera, Ephemeroptera, Coleoptera entries). (1) zooplankton -> caddisfly-larvae is 0.17. The oligosaline column gives Cladocera 7%; the extra 10% is Copepoda in the MESOSALINE column, a wetland type the web says it does not use. The oligosaline column adds to 100 with 7 (25+6+10+7+21+20+11); the web's column adds to 1.04, or 1.10 with the 6% self-feeding it leaves out, while licenseNote says such columns sit at 0.94-0.96. (2) detritus -> mayfly-nymphs is 0.60. The source reads '60 detritus (assumed to be amorphous detritus = bacteria and their exopolymer secretions)', the same material the web sends through the bacteria node for amphipods (0.865), chironomids (0.425) and caddisflies (0.21), and licenseNote says it is routed there 'exactly as the model routes it'. So the mayfly link belongs to bacteria; the mayfly level (2.0) and those of caddisflies, water boatmen and diving beetles are therefore also off.
+- **Proposed fix:** Set zooplankton -> caddisfly-larvae to 0.07, change detritus -> mayfly-nymphs to bacteria -> mayfly-nymphs, recompute levels, correct the 0.94-0.96 sentence.
+
+### F105. Magellanic steppe: two fox links are not in the source table
+
+- **Where:** webs: magellanic-rabbit-steppe
+- **Evidence:** data/webs/grassland/magellanic-rabbit-steppe.json has shrubs -> foxes and small-native-carnivores -> foxes. Source: Mann-Vollrath et al. (2024) Supplementary Table 1S. Lycalopex culpaeus (20) prey: 1,10,18,28,30,31,46,47,165-169,262. Lycalopex griseus (22) prey: 1,5,10,14,18,28,30,31,38,46,47,165-169,173,179,181. No plant id and none of the small-carnivore ids (16 Geoffroy's cat, 17 pampas cat, 23 Patagonian weasel, 381 river otter) is in either list; 262 is the skunk Conepatus chinga, already drawn as armadillos-skunks -> foxes. Rebuild of the whole table: 70 other non-plant links all match, none missing. The foxes description also says they take 'even fruit', which the table does not record. licenseNote says every link is kept 'exactly as documented' (99 links; 97 are supported).
+- **Proposed fix:** Remove the two links, change 99 to 97, and drop 'even fruit' (or cite a source for it).
 
 ## Medium (29)
 
@@ -290,7 +302,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** meta lat -64.98, lng -60.01. On that latitude the Natural Earth 1:10m coastline has land from about 63.2W to 61.0W, so 60.01W is 16 km off the EAST coast, in the Weddell Sea. The web is the western shelf. The licenseNote says the pin is the centre of a bounding box.
 - **Proposed fix:** Move the pin to the western shelf, for example near the Palmer LTER grid, and say it is representative.
 
-## Low (56)
+## Low (58)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -627,3 +639,15 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** tasmanian-waters, northern-benguela, northern-south-china-sea-1970, nenets-tundra, kerguelen-plateau
 - **Evidence:** Measured with scripts/pins.py. tasmanian-waters (sea web) 31 km inland in Tasmania. northern-benguela (sea web) 10 km inland in Namibia. northern-south-china-sea-1970 (sea web) on land in Hong Kong. nenets-tundra (land web) 44 km out in the Pechora Sea; that is the database's own coordinate. kerguelen-plateau: name and place text say Northern plateau, but -53.0, 73.5 is 1 km from Heard Island in the south.
 - **Proposed fix:** Move each to a representative point in the habitat, or say in the note that it is a box centre.
+
+### F106. Rocas Atoll: cephalopod node said to pool squids; one printed link not in the deposit version
+
+- **Where:** webs: rocas-atoll-reef
+- **Evidence:** nodes.cephalopods: 'octopuses and squids pooled by the source'. ESM Table S1 lists only Octopus insularis and Octopus vulgaris. Also, the paper's Table S2 gives lemon shark 0.01 turtles, which the web (EcoBase version) lacks; and five groups differ in level between the web and Table S3 (e.g. Noronha wrasse 2.39 vs 2.71, black triggerfish 2.26 vs 2.67). licenseNote says the two versions differ but does not say the level or link differences.
+- **Proposed fix:** Say 'two octopus species'. Mention the turtle link and level differences in licenseNote.
+
+### F107. Sumatra tagline says 'about 13 times'; the paper says about 14
+
+- **Where:** webs: sumatra-rainforest-energy-web
+- **Evidence:** Tagline: soil animals take in 'about 13 times' as much energy. That is the re-run's 292.3/22.0 = 13.3. The paper prints 295.8 and 21.6 (13.7) and calls it 'ca. 14-fold' (Peer Review File, supplement 3). licenseNote gives both pairs but the tagline does not say the figure is the re-run's.
+- **Proposed fix:** Say 'about 14 times', the published figure.
