@@ -1,0 +1,408 @@
+{
+  "meta": {
+    "id": "gatun-lake-pre-invasion",
+    "name": "Gatun Lake (before peacock bass)",
+    "location": "Gatun Lake, Panama Canal, Panama",
+    "biome": "freshwater",
+    "lat": 9.1,
+    "lng": -79.8,
+    "provenance": "empirical",
+    "tagline": "The Panama Canal's lake before the peacock bass, when one small silverside fed terns, sleepers and tarpon",
+    "citations": [
+      "Zaret, T.M. & Paine, R.T. (1973). Species introduction in a tropical lake. Science 182(4111): 449–455. https://doi.org/10.1126/science.182.4111.449",
+      "Mangal ecological interactions database, network 1511 (zaret_paine_1973). https://mangal.io/api/v2/network/1511 (digital copy of the food web)",
+      "GlobalWeb food web database, web 117 (Gatun Lake, Panama, without Cichla). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1126/science.182.4111.449",
+    "licenseNote": "Source & rights: the paper is behind a paywall. The links come from the open Mangal database (dataset 127, network 1511, https://mangal.io/api/v2/network/1511), which digitised the paper's generalised food web for lake areas without peacock bass.\nHow far it was checked: a second open copy, web 117 in the GlobalWeb database, was compared link by link and gives the same 32 links once its pooled boxes are expanded. The figure itself (Fig. 3) was not available, so the arrows were not checked against the original drawing.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nLinks: 32 qualitative edges, none weighted, no self-feeding. The figure uses thick and thin arrows for major and minor foods; neither database keeps that difference, so all links are drawn alike.\nNodes: the 17 Mangal nodes are kept one to one. The paper's figure has 12 boxes; Mangal splits three of them (herons and kingfishers, four characin fishes, two livebearers) into the members the paper names. The members of a split box share the same links, so their separate diets were not measured one by one.\nKnown conflict: the figure key calls Poecilia mexicana \"exclusively herbivorous\", but both databases link the livebearers only to terrestrial insects. The database link is kept and no plant link is invented. A reader with access to Fig. 3 should settle this.\nTerrestrial insects have no recorded food in Mangal. GlobalWeb marks an assumed link to land plants, which it does not count as a feeding link. They are placed at trophic level 2 here.\nNames: Mangal prints \"Tarpon alanticus\" and \"Gambusia nicaraguagensis\"; these are corrected to Tarpon atlanticus and Gambusia nicaraguensis. Mangal's automatic species matching is ignored (it files the green algae under a moth).\nScope: the web describes the lake before the peacock bass (Cichla ocellaris), introduced in 1967, reached an area. The invader and the links it later formed are not included. Mangal dates the network 1969. It lists the method as field observation and gut contents.\nMap pin: Mangal gives no coordinates, so the pin is a representative point on the lake.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "atlantic-tarpon",
+      "displayName": "Atlantic tarpon",
+      "kind": "species",
+      "trophicLevel": 4.5,
+      "functionalRole": "top-consumer",
+      "description": "A large sea fish (Tarpon atlanticus, now Megalops atlanticus) that enters the lake to hunt. It became scarcer in the areas the peacock bass invaded. Eats: Bigmouth sleeper, Melaniris chagresi. Trophic level 4.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Tarpon atlanticus",
+        "Megalops atlanticus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "black-tern",
+      "displayName": "Black tern",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A small migratory bird (Chlidonias niger) that picks fish from the water surface. Its only food in this web is the silverside Melaniris chagresi, so it depends entirely on one fish. Eats: Melaniris chagresi. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Chlidonias niger"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 81.7
+      }
+    },
+    {
+      "id": "herons",
+      "displayName": "Herons",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Wading birds that catch small fish at the lake edge. Functional group pooling several heron species that the source does not name. The paper draws herons and kingfishers as one box. Eats: Astyanax ruberrimus, Compsura gorgonae, Pseudocheirodon affinis, Roeboides guatemalensis, Poecilia mexicana, Gambusia nicaraguensis, Cichlasoma maculicauda. Trophic level 3.86 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 78.3
+      }
+    },
+    {
+      "id": "kingfishers",
+      "displayName": "Kingfishers",
+      "kind": "functional-group",
+      "trophicLevel": 3.86,
+      "functionalRole": "top-consumer",
+      "description": "Birds that dive for small fish. Functional group pooling several kingfisher species that the source does not name. The paper draws herons and kingfishers as one box. Eats: Astyanax ruberrimus, Compsura gorgonae, Pseudocheirodon affinis, Roeboides guatemalensis, Poecilia mexicana, Gambusia nicaraguensis, Cichlasoma maculicauda. Trophic level 3.86 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 86,
+        "y": 78.3
+      }
+    },
+    {
+      "id": "bigmouth-sleeper",
+      "displayName": "Bigmouth sleeper",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A bottom-dwelling predatory fish (Gobiomorus dormitor). Its only food in this web is the silverside Melaniris chagresi. Eats: Melaniris chagresi. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gobiomorus dormitor"
+      ],
+      "layout": {
+        "x": 38,
+        "y": 81.7
+      }
+    },
+    {
+      "id": "melaniris-chagresi",
+      "displayName": "Melaniris chagresi",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silverside fish (now called Atherinella chagresi) and the pivot of the open water: the tern, the sleeper and the tarpon all feed on it. It declined sharply after the peacock bass arrived. Eats: Zooplankton, Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Atherinella chagresi"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "astyanax-ruberrimus",
+      "displayName": "Astyanax ruberrimus",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small characin fish. One of four common characin species that the paper draws as a single box; Mangal lists them separately with the same links. Eats: Zooplankton, Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "compsura-gorgonae",
+      "displayName": "Compsura gorgonae",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small characin fish. One of four common characin species that the paper draws as a single box; Mangal lists them separately with the same links. Eats: Zooplankton, Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 56,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "pseudocheirodon-affinis",
+      "displayName": "Pseudocheirodon affinis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small characin fish. One of four common characin species that the paper draws as a single box; Mangal lists them separately with the same links. Eats: Zooplankton, Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "roeboides-guatemalensis",
+      "displayName": "Roeboides guatemalensis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small characin fish. One of four common characin species that the paper draws as a single box; Mangal lists them separately with the same links. Eats: Zooplankton, Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 80,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "poecilia-mexicana",
+      "displayName": "Poecilia mexicana",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small livebearing fish, the shortfin molly. One of two common livebearers that the paper draws as a single box. The figure key calls this one exclusively plant-eating, but both databases record only insects as its food; see the data note. Eats: Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Shortfin molly"
+      ],
+      "layout": {
+        "x": 90,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "gambusia-nicaraguensis",
+      "displayName": "Gambusia nicaraguensis",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small livebearing fish related to the mosquitofish. One of two common livebearers that the paper draws as a single box. The figure key calls this one exclusively insect-eating, which fits its single link. Eats: Terrestrial insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 12,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "cichlasoma-maculicauda",
+      "displayName": "Cichlasoma maculicauda",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "An algae-eating cichlid (now called Vieja maculicauda). It is the only fish in this web that lives on plants alone. Eats: Filamentous green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Vieja maculicauda"
+      ],
+      "layout": {
+        "x": 92,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals that graze the smallest algae. Functional group pooling all zooplankton, which the source draws as one box. Eats: Nannophytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 42,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "terrestrial-insects",
+      "displayName": "Terrestrial insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Land insects that fall on the water, an outside food supply for seven small fishes. Functional group pooling all such insects, which the source draws as one box. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 66,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "nannophytoplankton",
+      "displayName": "Nannophytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest drifting algae, food of the zooplankton. Functional group pooling all of these algae, which the source draws as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 42,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "filamentous-green-algae",
+      "displayName": "Filamentous green algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Thread-like algae growing in the shallows. Functional group pooling all of them, which the source draws as one box. Trophic level 1 by definition.",
+      "layout": {
+        "x": 92,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "bigmouth-sleeper",
+      "predator": "atlantic-tarpon",
+      "qualitative": true
+    },
+    {
+      "prey": "melaniris-chagresi",
+      "predator": "atlantic-tarpon",
+      "qualitative": true
+    },
+    {
+      "prey": "melaniris-chagresi",
+      "predator": "black-tern",
+      "qualitative": true
+    },
+    {
+      "prey": "astyanax-ruberrimus",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "compsura-gorgonae",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "pseudocheirodon-affinis",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "roeboides-guatemalensis",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "poecilia-mexicana",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "gambusia-nicaraguensis",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "cichlasoma-maculicauda",
+      "predator": "herons",
+      "qualitative": true
+    },
+    {
+      "prey": "astyanax-ruberrimus",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "compsura-gorgonae",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "pseudocheirodon-affinis",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "roeboides-guatemalensis",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "poecilia-mexicana",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "gambusia-nicaraguensis",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "cichlasoma-maculicauda",
+      "predator": "kingfishers",
+      "qualitative": true
+    },
+    {
+      "prey": "melaniris-chagresi",
+      "predator": "bigmouth-sleeper",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "melaniris-chagresi",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "melaniris-chagresi",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "astyanax-ruberrimus",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "astyanax-ruberrimus",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "compsura-gorgonae",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "compsura-gorgonae",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pseudocheirodon-affinis",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "pseudocheirodon-affinis",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "roeboides-guatemalensis",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "roeboides-guatemalensis",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "poecilia-mexicana",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-insects",
+      "predator": "gambusia-nicaraguensis",
+      "qualitative": true
+    },
+    {
+      "prey": "filamentous-green-algae",
+      "predator": "cichlasoma-maculicauda",
+      "qualitative": true
+    },
+    {
+      "prey": "nannophytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    }
+  ]
+}

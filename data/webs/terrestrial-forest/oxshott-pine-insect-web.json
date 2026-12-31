@@ -1,0 +1,593 @@
+{
+  "meta": {
+    "id": "oxshott-pine-insect-web",
+    "name": "Oxshott Heath Pines",
+    "location": "Oxshott Heath, Surrey, England",
+    "biome": "terrestrial-forest",
+    "lat": 51.3387,
+    "lng": -0.3667,
+    "provenance": "empirical",
+    "tagline": "Ants, ladybirds, spiders and a spider-hunting wasp, all living off the aphids and caterpillars of young pines",
+    "citations": [
+      "Richards, O.W. (1926). Studies on the ecology of English heaths: III. Animal communities of the felling and burn successions at Oxshott Heath, Surrey. Journal of Ecology 14(2): 244–281. https://doi.org/10.2307/2256021",
+      "Mangal ecological interactions database, network 1566 (richards_1926). https://mangal.io/api/v2/network/1566 (digital copy of the food web)",
+      "GlobalWeb food web database, web 151 (young pines, Oxshott Heath, UK). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/2256021",
+    "licenseNote": "Source & rights: Richards (1926) is behind a paywall and was not read. The links come from the open Mangal database (dataset 154, network 1566, https://mangal.io/api/v2/network/1566).\nHow far it was checked: a second open copy, web 151 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 23 source nodes are kept one to one. None was merged or split.\nLinks: 48 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation\" for every link.\nOld names: the paper is from 1926 and many of its insect names have changed. Each description gives the name in the source and the name used today.\nHoneydew: the source keeps it as a separate food. The link from the aphid to its own honeydew is not a feeding link and is not drawn.\nParasites: the four links of the ichneumon wasps are marked as parasitism in the database and are drawn like the others.\nPin: the point given by Mangal, on the heath.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to field observation in one study of this heath.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "young-pines",
+      "displayName": "Young pines",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pines growing back on felled and burnt heath. Functional group for the genus Pinus, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "aphid-honeydew",
+      "displayName": "Aphid honeydew",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "The sugary waste of the pine aphid, a food in its own right for ants and wasps. Functional group for the droplets as one box, as the source does. It has no recorded food, so it sits at the base, although it really comes from the aphid. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "pine-aphid",
+      "displayName": "Pine aphid",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A sap-sucking insect (Dilachnus pini in the source, now Cinara pini), eaten by 8 kinds of animal here, the most of any prey. Eats: Young pines. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Cinara pini",
+        "Dilachnus pini"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "pine-shoot-moth",
+      "displayName": "Pine shoot moth",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A moth (Retinia buoliana in the source, now Rhyacionia buoliana) whose caterpillars bore into pine shoots. Eats: Young pines. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhyacionia buoliana"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "pine-beauty-moth",
+      "displayName": "Pine beauty moth",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A moth (Panolis griseovariegata in the source, now Panolis flammea) whose caterpillars eat pine needles. Eats: Young pines. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Panolis flammea"
+      ],
+      "layout": {
+        "x": 74,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "pine-needle-miner",
+      "displayName": "Ocnerostoma needle-miner",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny moth (Oenerostoma piniariella in the source) whose caterpillars live inside pine needles. Eats: Young pines. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "pine-bud-moth",
+      "displayName": "Pine bud moth",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small moth (Gelechia dodecella in the source, now Exoteleia dodecella) whose caterpillars bore into buds. Eats: Young pines. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Exoteleia dodecella"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "silky-ant",
+      "displayName": "Formica fusca ant",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A dark ground-nesting ant that collects honeydew from the aphids. Eats: Aphid honeydew. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Formica fusca"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "black-garden-ant",
+      "displayName": "Black garden ant",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The common black ant (Acanthomyops niger in the source, now Lasius niger), here for the honeydew. Eats: Aphid honeydew. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lasius niger"
+      ],
+      "layout": {
+        "x": 16,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "psen-wasps",
+      "displayName": "Psen wasps",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small solitary wasps recorded taking honeydew. Functional group for the genus Psen, because the source gives no species name. Eats: Aphid honeydew. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "spiny-digger-wasp",
+      "displayName": "Common spiny digger wasp",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small wasp of sandy ground (Oxybelus uniglumis), recorded taking honeydew. Eats: Aphid honeydew. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Oxybelus uniglumis"
+      ],
+      "layout": {
+        "x": 45,
+        "y": 26.6
+      }
+    },
+    {
+      "id": "crossocerus-wesmaeli",
+      "displayName": "Crossocerus wesmaeli",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small solitary wasp, recorded taking honeydew. Eats: Aphid honeydew. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 36.6
+      }
+    },
+    {
+      "id": "pine-ladybird",
+      "displayName": "Pine ladybird",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small black ladybird with four red spots (Exochomus quadripustulatus), feeding on aphids. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Exochomus quadripustulatus"
+      ],
+      "layout": {
+        "x": 19,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "seven-spot-ladybird",
+      "displayName": "Seven-spot ladybird",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The familiar red ladybird, feeding on aphids. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Coccinella septempunctata"
+      ],
+      "layout": {
+        "x": 31,
+        "y": 50.3
+      }
+    },
+    {
+      "id": "two-spot-ladybird",
+      "displayName": "Two-spot ladybird",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small, very variable ladybird, feeding on aphids. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Adalia bipunctata"
+      ],
+      "layout": {
+        "x": 44,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "eyed-ladybird",
+      "displayName": "Eyed ladybird",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The largest British ladybird, a pine specialist whose spots are ringed with yellow. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Anatis ocellata"
+      ],
+      "layout": {
+        "x": 56,
+        "y": 50.3
+      }
+    },
+    {
+      "id": "syrphus-hoverfly-larvae",
+      "displayName": "Syrphus vitripennis hoverfly",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hoverfly whose legless larvae eat aphids. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Syrphus vitripennis"
+      ],
+      "layout": {
+        "x": 69,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "common-flower-bug",
+      "displayName": "Common flower bug",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A tiny bug (Anthocoris nemorum) that sucks aphids dry. Eats: Pine aphid. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Anthocoris nemorum"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 50.3
+      }
+    },
+    {
+      "id": "ichneumon-wasps",
+      "displayName": "Ichneumon wasps",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Parasites that lay their eggs in caterpillars. Functional group pooling all of them, as the source does; it names no species. Eats: Pine shoot moth, Pine beauty moth, Ocnerostoma needle-miner, Pine bud moth. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 81,
+        "y": 50.3
+      }
+    },
+    {
+      "id": "red-banded-sand-wasp",
+      "displayName": "Red-banded sand wasp",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A thin-waisted wasp (Sphex sabulosa in the source, now Ammophila sabulosa) that drags paralysed caterpillars to its burrow. Eats: Pine shoot moth, Pine beauty moth, Ocnerostoma needle-miner, Pine bud moth. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ammophila sabulosa"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "sheet-web-spider",
+      "displayName": "Common hammock-weaver spider",
+      "kind": "species",
+      "trophicLevel": 3.64,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small spider (Linyphia triangularis) that slings flat webs between the shoots. It is recorded with 11 kinds of prey. Eats: Pine aphid, Psen wasps, Common spiny digger wasp, Crossocerus wesmaeli, Pine ladybird, Seven-spot ladybird, Two-spot ladybird, Eyed ladybird, Syrphus vitripennis hoverfly, Ichneumon wasps, Red-banded sand wasp. Trophic level 3.64 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Linyphia triangularis"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 70.4
+      }
+    },
+    {
+      "id": "labyrinth-spider",
+      "displayName": "Labyrinth spider",
+      "kind": "species",
+      "trophicLevel": 3.64,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large spider (Agelena labyrinthica) that waits in a funnel of silk. The source gives it the same prey as the hammock-weaver. Eats: Pine aphid, Psen wasps, Common spiny digger wasp, Crossocerus wesmaeli, Pine ladybird, Seven-spot ladybird, Two-spot ladybird, Eyed ladybird, Syrphus vitripennis hoverfly, Ichneumon wasps, Red-banded sand wasp. Trophic level 3.64 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Agelena labyrinthica"
+      ],
+      "layout": {
+        "x": 67,
+        "y": 70.4
+      }
+    },
+    {
+      "id": "spider-hunting-wasp",
+      "displayName": "Black-banded spider wasp",
+      "kind": "species",
+      "trophicLevel": 4.64,
+      "functionalRole": "top-consumer",
+      "description": "A wasp (Psammochares fuscus in the source, now Anoplius viaticus) that paralyses spiders to feed its young. It is the top of this web. Eats: Common hammock-weaver spider, Labyrinth spider. Trophic level 4.64 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Anoplius viaticus"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "young-pines",
+      "predator": "pine-aphid",
+      "qualitative": true
+    },
+    {
+      "prey": "young-pines",
+      "predator": "pine-shoot-moth",
+      "qualitative": true
+    },
+    {
+      "prey": "young-pines",
+      "predator": "pine-beauty-moth",
+      "qualitative": true
+    },
+    {
+      "prey": "young-pines",
+      "predator": "pine-needle-miner",
+      "qualitative": true
+    },
+    {
+      "prey": "young-pines",
+      "predator": "pine-bud-moth",
+      "qualitative": true
+    },
+    {
+      "prey": "aphid-honeydew",
+      "predator": "silky-ant",
+      "qualitative": true
+    },
+    {
+      "prey": "aphid-honeydew",
+      "predator": "black-garden-ant",
+      "qualitative": true
+    },
+    {
+      "prey": "aphid-honeydew",
+      "predator": "psen-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "aphid-honeydew",
+      "predator": "spiny-digger-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "aphid-honeydew",
+      "predator": "crossocerus-wesmaeli",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "pine-ladybird",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "seven-spot-ladybird",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "two-spot-ladybird",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "eyed-ladybird",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "syrphus-hoverfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "common-flower-bug",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-shoot-moth",
+      "predator": "ichneumon-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-beauty-moth",
+      "predator": "ichneumon-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-needle-miner",
+      "predator": "ichneumon-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-bud-moth",
+      "predator": "ichneumon-wasps",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-shoot-moth",
+      "predator": "red-banded-sand-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-beauty-moth",
+      "predator": "red-banded-sand-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-needle-miner",
+      "predator": "red-banded-sand-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-bud-moth",
+      "predator": "red-banded-sand-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "psen-wasps",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "spiny-digger-wasp",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "crossocerus-wesmaeli",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-ladybird",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "seven-spot-ladybird",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "two-spot-ladybird",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "eyed-ladybird",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "syrphus-hoverfly-larvae",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "ichneumon-wasps",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "red-banded-sand-wasp",
+      "predator": "sheet-web-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-aphid",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "psen-wasps",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "spiny-digger-wasp",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "crossocerus-wesmaeli",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "pine-ladybird",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "seven-spot-ladybird",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "two-spot-ladybird",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "eyed-ladybird",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "syrphus-hoverfly-larvae",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "ichneumon-wasps",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "red-banded-sand-wasp",
+      "predator": "labyrinth-spider",
+      "qualitative": true
+    },
+    {
+      "prey": "sheet-web-spider",
+      "predator": "spider-hunting-wasp",
+      "qualitative": true
+    },
+    {
+      "prey": "labyrinth-spider",
+      "predator": "spider-hunting-wasp",
+      "qualitative": true
+    }
+  ]
+}

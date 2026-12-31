@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "id": "cape-flattery-intertidal-web",
+    "name": "Cape Flattery Rocky Shore",
+    "location": "Cape Flattery, Washington, USA",
+    "biome": "marine",
+    "lat": 48.3853,
+    "lng": -124.7287,
+    "provenance": "empirical",
+    "tagline": "The wave-beaten coast where one starfish, holding back the mussels, became the first keystone species",
+    "citations": [
+      "Paine, R.T. (1980). Food webs: linkage, interaction strength and community infrastructure. Journal of Animal Ecology 49(3): 667–685. https://doi.org/10.2307/4220",
+      "Mangal ecological interactions database, network 1487 (paine_19630601_1487). https://mangal.io/api/v2/network/1487 (digital copy of the food web)",
+      "GlobalWeb food web database, web 53 (rocky shore, Cape Flattery, Washington). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/4220",
+    "licenseNote": "Source & rights: Paine (1980) is behind a paywall and was not read. The links come from the open Mangal database (dataset 111, network 1487, https://mangal.io/api/v2/network/1487).\nHow far it was checked: a second open copy, web 53 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: 27 source nodes become 25, to fit the page limit. The two whelks named Thais are pooled, and so are the two chitons Katharina and Tonicella.\nLinks: 39 qualitative edges, none weighted.\nMethod: Mangal gives \"field observation/experiments\" for every link.\nLinks lost in the merges: 2 of the 41 source links become repeats.\nPage range: Crossref lists 666 as the first page of the paper; the printed first page is 667.\nDates: the database dates the field record to 1963. The food web was published in 1980.\nWhat the page cannot show: the simulation shows prey released when the ochre star is removed. It cannot show the mussels then crowding out other species, because that is competition for space, not feeding.\nPin: the point given by Mangal, just off the cape.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to field observation and experiments by one author on this shore.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "benthic-algae",
+      "displayName": "Attached algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seaweeds and algal films on the rock. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plankton",
+      "displayName": "Plankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting life brought in by the waves, eaten by the filter feeders. Functional group pooling all of it, as the source does. It is placed at the base because the source gives it no food. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Bits of dead matter in the water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "sea-urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Spiny grazers of seaweed, eaten here by the sunflower star. Functional group pooling all of them, as the source does. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "limpets",
+      "displayName": "Limpets",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Grazing snails with cap-shaped shells. Functional group pooling all of them except the whitecap limpet, which the source keeps apart. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 38,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "littorina-snails",
+      "displayName": "Littorina periwinkles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small snails of the upper shore. Functional group for the genus Littorina, because the source gives no species name. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 14,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "chitons",
+      "displayName": "Chitons",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Grazers with eight shell plates. Functional group pooling two source nodes, Katharina and Tonicella, to fit the page limit. The predators are recorded only for Katharina. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 30,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "barnacles",
+      "displayName": "Barnacles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Filter feeders cemented to the rock and food for 5 kinds of hunter here. Functional group pooling all of them, as the source does. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "spirorbis-worms",
+      "displayName": "Spirorbis worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny worms in coiled white tubes. Functional group for the genus Spirorbis, because the source gives no species name. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 62,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "bay-mussel",
+      "displayName": "Bay mussel",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small mussel (Mytilus edulis in the source) eaten by the ochre star and by whelks. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Mytilus edulis"
+      ],
+      "layout": {
+        "x": 78,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "california-mussel",
+      "displayName": "California mussel",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A large mussel (Mytilus californianus) that can crowd other animals off the rock when nothing eats it. The ochre star is its only hunter in this web. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Mytilus californianus"
+      ],
+      "layout": {
+        "x": 70,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "anemones",
+      "displayName": "Anemones",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Soft-bodied animals fixed to the rock, recorded here as living on plankton and detritus. Functional group pooling all of them, as the source does. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 86,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "halichondria-sponge",
+      "displayName": "Halichondria sponge",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A crumbly encrusting sponge. Functional group for the genus Halichondria, because the source gives no species name. Eats: Plankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "tegula-snails",
+      "displayName": "Tegula turban snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Grazing snails with rounded shells. Functional group for the genus Tegula, because the source gives no species name. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 46,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "whitecap-limpet",
+      "displayName": "Whitecap limpet",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tall white limpet (Acmaea mitra), kept apart by the source. No hunter is recorded for it. Eats: Attached algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Acmaea mitra"
+      ],
+      "layout": {
+        "x": 22,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "sunflower-star",
+      "displayName": "Pycnopodia sunflower star",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A very large, fast starfish with many arms (Pycnopodia helianthoides, the only species in its genus). In this web it eats sea urchins. Eats: Sea urchins. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pycnopodia helianthoides"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "searlesia-whelk",
+      "displayName": "Searlesia whelk",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A hunting snail that eats chitons, limpets and periwinkles here. Functional group for the genus Searlesia, because the source gives no species name. Eats: Limpets, Littorina periwinkles, Chitons. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 16,
+        "y": 98
+      }
+    },
+    {
+      "id": "thais-whelks",
+      "displayName": "Thais whelks",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Snails that drill into barnacles and mussels. Functional group pooling two source nodes, Thais canaliculata and Thais sp., to fit the page limit. Only Thais canaliculata is recorded eating mussels. Eats: Barnacles, Bay mussel. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "emplectonema-worm",
+      "displayName": "Emplectonema ribbon worm",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A ribbon worm that hunts barnacles. Functional group for the genus Emplectonema, because the source gives no species name. Eats: Barnacles. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 45,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "ceratostoma-whelk",
+      "displayName": "Ceratostoma whelk",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A snail with a winged shell that eats barnacles here. Functional group for the genus Ceratostoma, because the source gives no species name. Eats: Barnacles. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 55,
+        "y": 98
+      }
+    },
+    {
+      "id": "leptasterias-star",
+      "displayName": "Leptasterias star",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A small six-armed starfish with four kinds of prey here. Functional group for the genus Leptasterias, because the source gives no species name. Eats: Limpets, Littorina periwinkles, Barnacles, Spirorbis worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 26,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "leather-star",
+      "displayName": "Dermasterias leather star",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A smooth, slippery starfish (Dermasterias imbricata, the only species in its genus) that eats anemones in this web. Eats: Anemones. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Dermasterias imbricata"
+      ],
+      "layout": {
+        "x": 74,
+        "y": 98
+      }
+    },
+    {
+      "id": "blood-star",
+      "displayName": "Henricia blood star",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A slender, often red starfish that feeds on sponge here. Functional group for the genus Henricia, because the source gives no species name. Eats: Halichondria sponge. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 84,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "archidoris-sea-slug",
+      "displayName": "Archidoris sea slug",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A sea slug that grazes on sponge. Functional group for the genus Archidoris, because the source gives no species name. Eats: Halichondria sponge. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 98
+      }
+    },
+    {
+      "id": "ochre-star",
+      "displayName": "Pisaster ochre star",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "The starfish that gave ecology the idea of a keystone species, after Robert Paine removed it from rocks on this coast and mussels took over. It has 6 kinds of prey here, the most of any hunter. Functional group for the genus Pisaster, because the source gives no species name. Eats: Limpets, Chitons, Barnacles, Bay mussel, California mussel, Tegula turban snails. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 98
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-algae",
+      "predator": "sea-urchins",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "limpets",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "littorina-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "chitons",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "barnacles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "barnacles",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "spirorbis-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "spirorbis-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "bay-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bay-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "california-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "california-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "plankton",
+      "predator": "halichondria-sponge",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "halichondria-sponge",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "tegula-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "whitecap-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "sunflower-star",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "searlesia-whelk",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-snails",
+      "predator": "searlesia-whelk",
+      "qualitative": true
+    },
+    {
+      "prey": "chitons",
+      "predator": "searlesia-whelk",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "thais-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "bay-mussel",
+      "predator": "thais-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "emplectonema-worm",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "ceratostoma-whelk",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "leptasterias-star",
+      "qualitative": true
+    },
+    {
+      "prey": "littorina-snails",
+      "predator": "leptasterias-star",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "leptasterias-star",
+      "qualitative": true
+    },
+    {
+      "prey": "spirorbis-worms",
+      "predator": "leptasterias-star",
+      "qualitative": true
+    },
+    {
+      "prey": "anemones",
+      "predator": "leather-star",
+      "qualitative": true
+    },
+    {
+      "prey": "halichondria-sponge",
+      "predator": "blood-star",
+      "qualitative": true
+    },
+    {
+      "prey": "halichondria-sponge",
+      "predator": "archidoris-sea-slug",
+      "qualitative": true
+    },
+    {
+      "prey": "limpets",
+      "predator": "ochre-star",
+      "qualitative": true
+    },
+    {
+      "prey": "chitons",
+      "predator": "ochre-star",
+      "qualitative": true
+    },
+    {
+      "prey": "barnacles",
+      "predator": "ochre-star",
+      "qualitative": true
+    },
+    {
+      "prey": "bay-mussel",
+      "predator": "ochre-star",
+      "qualitative": true
+    },
+    {
+      "prey": "california-mussel",
+      "predator": "ochre-star",
+      "qualitative": true
+    },
+    {
+      "prey": "tegula-snails",
+      "predator": "ochre-star",
+      "qualitative": true
+    }
+  ]
+}

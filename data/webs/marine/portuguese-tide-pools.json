@@ -1,0 +1,842 @@
+{
+  "meta": {
+    "id": "portuguese-tide-pools",
+    "name": "Lourinhã Coast Tide Pool",
+    "location": "Atlantic coast near Lourinhã, Portugal",
+    "biome": "marine",
+    "lat": 39.241,
+    "lng": -9.3435,
+    "provenance": "composite",
+    "tagline": "Ten seaweeds, three small fish and two sea anemones share one rock pool on Portugal’s surf coast",
+    "citations": [
+      "Mendonça, V., Madeira, C., Dias, M., Vermandele, F., Archambault, P., Dissanayake, A., Canning-Clode, J., Flores, A.A.V., Silva, A. & Vinagre, C. (2018). What’s in a tide pool? Just as much food web network complexity as in large open ecosystems. PLOS ONE 13(7): e0200066. https://doi.org/10.1371/journal.pone.0200066",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0200066",
+    "licenseNote": "Source & rights: Mendonça et al. (2018), open access (CC BY). The links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"L3P2\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nWhich pool: L3P2, one of 32 pools on the mainland coast of Portugal in the study. The others were not mixed in.\nHow far it was checked: no second copy of this pool was found, so the table was read twice by separate scripts and compared.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: the 23 source nodes are kept one to one. None was merged or split.\nLinks: 100 qualitative edges, none weighted. 5 cases of a group eating its own kind are left out: Zooplankton, Rock goby, Shanny, Montagu’s blenny, Nucella dog whelks.\nBroad diets: all ten seaweeds have exactly the same 7 eaters in the source, because it gives grazers seaweed in general rather than chosen kinds.\nWhat is missing: the source has no detritus or microbes.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: the position given in the database, on the coast near Lourinhã.\nBadge: composite. The animals and plants were collected in the pool, but the paper took who eats whom from published literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae washed in by the tide. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "sea-lettuce",
+      "displayName": "Sea lettuce",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A thin bright green seaweed (Ulva lactuca). Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Ulva lactuca"
+      ],
+      "layout": {
+        "x": 15,
+        "y": 13.0
+      }
+    },
+    {
+      "id": "cystoseira",
+      "displayName": "Cystoseira",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A bushy brown seaweed. Functional group for the genus Cystoseira, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "dictyota-dichotoma",
+      "displayName": "Dictyota dichotoma",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A flat brown seaweed that forks again and again. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 13.0
+      }
+    },
+    {
+      "id": "dictyopteris-polypodioides",
+      "displayName": "Dictyopteris polypodioides",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A flat brown seaweed with a midrib, like a small fern. Trophic level 1 by definition.",
+      "layout": {
+        "x": 41,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "harpoon-weed",
+      "displayName": "Harpoon weed",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A pink feathery seaweed (Asparagopsis armata) that came to Europe from the southern hemisphere. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Asparagopsis armata"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 13.0
+      }
+    },
+    {
+      "id": "ellisolandia-elongata",
+      "displayName": "Ellisolandia elongata",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A pink seaweed stiffened with chalk. Trophic level 1 by definition.",
+      "layout": {
+        "x": 59,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "jania",
+      "displayName": "Jania coralline algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Small pink seaweeds stiffened with chalk. Functional group for the genus Jania, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 68,
+        "y": 13.0
+      }
+    },
+    {
+      "id": "heterosiphonia",
+      "displayName": "Heterosiphonia",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A fine, branched red seaweed. Functional group for the genus Heterosiphonia, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "irish-moss",
+      "displayName": "Irish moss",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A fan-shaped red seaweed (Chondrus crispus). Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Chondrus crispus"
+      ],
+      "layout": {
+        "x": 85,
+        "y": 13.0
+      }
+    },
+    {
+      "id": "dulse",
+      "displayName": "Dulse",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "A flat red seaweed (Palmaria palmata) that people also eat. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Palmaria palmata"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 3.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals, eaten by the mussel and the rock goby here. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "mediterranean-mussel",
+      "displayName": "Mediterranean mussel",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A dark mussel (Mytilus galloprovincialis), recorded here with zooplankton as its only food. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Mytilus galloprovincialis"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 73.6
+      }
+    },
+    {
+      "id": "purple-sea-urchin",
+      "displayName": "European purple sea urchin",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A spiny grazer (Paracentrotus lividus) that eats all ten seaweeds here. Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Paracentrotus lividus"
+      ],
+      "layout": {
+        "x": 67,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "china-limpet",
+      "displayName": "China limpet",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A grazing limpet of low, wet rock (Patella ulyssiponensis). Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Patella ulyssiponensis"
+      ],
+      "layout": {
+        "x": 93,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "purple-top-shell",
+      "displayName": "Purple top shell",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A grazing snail with purple stripes (Gibbula umbilicalis, also placed in Steromphala). Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gibbula umbilicalis",
+        "Steromphala umbilicalis"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 40.8
+      }
+    },
+    {
+      "id": "nucella-whelks",
+      "displayName": "Nucella dog whelks",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Snails that drill into mussels and limpets. Functional group for the genus Nucella, because the source gives no species name. Eats: Mediterranean mussel, China limpet. Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 90.1
+      }
+    },
+    {
+      "id": "dog-whelks-nassariidae",
+      "displayName": "Netted dog whelks",
+      "kind": "functional-group",
+      "trophicLevel": 3.37,
+      "functionalRole": "top-consumer",
+      "description": "Scavenging snails, recorded here eating the three small fish. Functional group pooling the family Nassariidae, as the source does. Eats: Rock goby, Shanny, Montagu’s blenny. Trophic level 3.37 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 85.8
+      }
+    },
+    {
+      "id": "rock-goby",
+      "displayName": "Rock goby",
+      "kind": "species",
+      "trophicLevel": 2.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "A dark bottom fish of rocky shores (Gobius paganellus). Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse, Zooplankton, Shanny. Trophic level 2.22 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gobius paganellus"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 48.0
+      }
+    },
+    {
+      "id": "shanny",
+      "displayName": "Shanny",
+      "kind": "species",
+      "trophicLevel": 2.59,
+      "functionalRole": "top-consumer",
+      "description": "A tough little blenny (Lipophrys pholis) with 17 kinds of food here, more than any other animal in the pool. Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse, Mediterranean mussel, European purple sea urchin, China limpet, Purple top shell, Nucella dog whelks, Rock goby, Montagu’s blenny. Trophic level 2.59 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lipophrys pholis"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 60.2
+      }
+    },
+    {
+      "id": "montagus-blenny",
+      "displayName": "Montagu’s blenny",
+      "kind": "species",
+      "trophicLevel": 2.29,
+      "functionalRole": "top-consumer",
+      "description": "A small blenny (Coryphoblennius galerita) with a fringed crest on its head. Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse, China limpet, Rock goby, Shanny. Trophic level 2.29 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Coryphoblennius galerita"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 50.3
+      }
+    },
+    {
+      "id": "beadlet-anemone",
+      "displayName": "Beadlet anemone",
+      "kind": "species",
+      "trophicLevel": 2.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "A red sea anemone (Actinia equina). The source gives it seaweeds, mussels and snails as food, and nothing is recorded eating it. Eats: Sea lettuce, Cystoseira, Dictyota dichotoma, Dictyopteris polypodioides, Harpoon weed, Ellisolandia elongata, Jania coralline algae, Heterosiphonia, Irish moss, Dulse, Mediterranean mussel, China limpet, Purple top shell. Trophic level 2.31 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Actinia equina"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "snakelocks-anemone",
+      "displayName": "Snakelocks anemone",
+      "kind": "species",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "A sea anemone with long wavy tentacles (Anemonia sulcata, also called Anemonia viridis). It catches fish and snails, and nothing is recorded eating it. Eats: Mediterranean mussel, China limpet, Purple top shell, Nucella dog whelks, Netted dog whelks, Rock goby, Shanny, Montagu’s blenny. Trophic level 3.62 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Anemonia sulcata",
+        "Anemonia viridis"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mediterranean-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "purple-sea-urchin",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "china-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "purple-top-shell",
+      "qualitative": true
+    },
+    {
+      "prey": "mediterranean-mussel",
+      "predator": "nucella-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "china-limpet",
+      "predator": "nucella-whelks",
+      "qualitative": true
+    },
+    {
+      "prey": "rock-goby",
+      "predator": "dog-whelks-nassariidae",
+      "qualitative": true
+    },
+    {
+      "prey": "shanny",
+      "predator": "dog-whelks-nassariidae",
+      "qualitative": true
+    },
+    {
+      "prey": "montagus-blenny",
+      "predator": "dog-whelks-nassariidae",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "shanny",
+      "predator": "rock-goby",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "mediterranean-mussel",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "purple-sea-urchin",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "china-limpet",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "purple-top-shell",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "nucella-whelks",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "rock-goby",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "montagus-blenny",
+      "predator": "shanny",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "china-limpet",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "rock-goby",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "shanny",
+      "predator": "montagus-blenny",
+      "qualitative": true
+    },
+    {
+      "prey": "sea-lettuce",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "cystoseira",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyota-dichotoma",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "dictyopteris-polypodioides",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "harpoon-weed",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "ellisolandia-elongata",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "jania",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "heterosiphonia",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "irish-moss",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "dulse",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "mediterranean-mussel",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "china-limpet",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "purple-top-shell",
+      "predator": "beadlet-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "mediterranean-mussel",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "china-limpet",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "purple-top-shell",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "nucella-whelks",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "dog-whelks-nassariidae",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "rock-goby",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "shanny",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    },
+    {
+      "prey": "montagus-blenny",
+      "predator": "snakelocks-anemone",
+      "qualitative": true
+    }
+  ]
+}
