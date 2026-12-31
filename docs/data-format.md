@@ -144,10 +144,10 @@ Grouping is **exact normalized display name plus curator-asserted synonyms only 
   "synonyms": [
     {
       "members": [
-        { "web": "little-rock-lake", "node": "minnows" },
-        { "web": "tuesday-lake", "node": "umbra-limi" }
+        { "web": "eastern-chukchi-sea", "node": "arctic-cod" },
+        { "web": "barents-sea", "node": "polar-cod" }
       ],
-      "note": "one-line curator justification of the overlap"
+      "note": "Both source nodes are the single species Boreogadus saida, under different common names."
     }
   ]
 }

@@ -51,11 +51,6 @@ const webSources = [
     note: 'Carpenter & Kitchell 1996; redistributed via the cheddar R package, GPL.',
   },
   {
-    name: 'Little Rock Lake',
-    href: 'https://networks.skewed.de/net/foodweb_little_rock',
-    note: 'Martinez 1991, Ecological Monographs.',
-  },
-  {
     name: 'Shortgrass Prairie',
     href: 'https://sete-moulis-cnrs.fr/fr/component/flexicontent/download/525/826/30',
     note: 'Hunt et al. 1987; Olff et al. 2009; van Altena et al. 2016, CC-BY.',
@@ -72,8 +67,8 @@ const webSources = [
   },
   {
     name: 'Weddell Sea',
-    href: 'https://doi.org/10.1016/B978-0-12-386475-8.00005-8',
-    note: 'Jacob et al. 2011, Advances in Ecological Research; curated composite.',
+    href: 'https://networks.skewed.de/net/gateway_foodwebs',
+    note: 'Jacob et al. 2011 via GATEWAy v1.0 (Brose 2018, CC BY 4.0); all 490 source taxa pooled to 25 nodes, 164 qualitative links.',
   },
   {
     name: 'Tapajós River',

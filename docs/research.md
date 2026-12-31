@@ -17,8 +17,7 @@ Food Web Explorer is an open-source interactive atlas of **real, published food 
 | Prince William Sound, Alaska | Marine | N. America | Empirical (foodwebviz / Web of Life) | Weighted flows |
 | Serengeti, Tanzania | Grassland | Africa | Empirical (de Visser et al. 2011) | Qualitative |
 | Chesapeake Bay, USA | Estuary | N. America | Empirical (NOAA CBFEM Ecopath model) | Weighted diet %s |
-| Little Rock Lake, Wisconsin | Freshwater lake | N. America | Empirical (Martinez 1991) | Qualitative |
-| Weddell Sea, Antarctica | Polar marine | Antarctica | Composite (Jacob et al. 2011) | Mostly qualitative |
+| Weddell Sea, Antarctica | Polar marine | Antarctica | Composite (Jacob et al. 2011; GATEWAy) | Qualitative |
 
 ### Design and data constraints (these define what counts as a valid web)
 
