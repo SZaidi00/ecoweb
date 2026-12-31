@@ -14,13 +14,13 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
-| B4-B6. Documents | 388 | 0 | 0 | 0 | 0 | 0 | 0 | 388 |
-| B8. Code and config files | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 96 |
+| B4-B6. Documents | 388 | 5 | 8 | 0 | 0 | 0 | 0 | 375 |
+| B8. Code and config files | 96 | 37 | 13 | 0 | 0 | 0 | 0 | 46 |
 | B3, B7, B9. Commands and rules | 11 | 8 | 1 | 0 | 0 | 0 | 0 | 2 |
-| B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
+| B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 1085 | 32 | 10 | 0 | 854 | 1 | 4446 |
+| **Total** | 6428 | 1381 | 55 | 11 | 0 | 854 | 1 | 4126 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -1658,13 +1658,13 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| .github/PULL_REQUEST_TEMPLATE.md |  | not started |  |
-| CITATION.cff |  | not started |  |
-| CONTRIBUTING.md |  | not started |  |
-| ECOSYSTEMS.md |  | not started |  |
-| LICENSE |  | not started |  |
-| README.md |  | not started |  |
-| REGION-CANDIDATES.md |  | not started |  |
+| .github/PULL_REQUEST_TEMPLATE.md |  | NEEDS FIXES | Missing step |
+| CITATION.cff |  | PASS | Read |
+| CONTRIBUTING.md |  | NEEDS FIXES | Missing steps, labels |
+| ECOSYSTEMS.md |  | NEEDS FIXES | See findings |
+| LICENSE |  | PASS | Read |
+| README.md |  | PASS | Counts, commands and links checked |
+| REGION-CANDIDATES.md |  | NEEDS FIXES | See finding |
 | audits/2026-12-20-santa-barbara-kelp-forest.md |  | not started |  |
 | audits/AUDIT-REGISTER.md |  | not started |  |
 | blocked/central-africa-forest-research.md |  | not started |  |
@@ -1689,9 +1689,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | blocked/upper-guinea-coast.md |  | not started |  |
 | blocked/vietnam-research.md |  | not started |  |
 | blocked/vietnam.md |  | not started |  |
-| docs/data-format.md |  | not started |  |
-| docs/region-checklist.md |  | not started |  |
-| docs/research.md |  | not started |  |
+| docs/data-format.md |  | NEEDS FIXES | Map text |
+| docs/region-checklist.md |  | PASS | Read |
+| docs/research.md |  | NEEDS FIXES | Outdated copy |
 | implemented/researched/africa-research.md |  | not started |  |
 | implemented/researched/alaska-interior-research.md |  | not started |  |
 | implemented/researched/alpine-europe-research.md |  | not started |  |
@@ -2043,85 +2043,85 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | researched/second-pass-dutch.md |  | not started |  |
 | researched/second-pass-italian.md |  | not started |  |
 | researched/second-pass-spanish.md |  | not started |  |
-| scripts/pipeline/README.md |  | not started |  |
-| verified/iceland-research.md |  | not started |  |
-| verified/iceland.md |  | not started |  |
+| scripts/pipeline/README.md |  | PASS | Read; commands run |
+| verified/iceland-research.md |  | NEEDS FIXES | Should be archived |
+| verified/iceland.md |  | NEEDS FIXES | Should be archived |
 
 ## B8. Code and config files (96)
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| .github/ISSUE_TEMPLATE/bug_report.yml |  | not started |  |
-| .github/ISSUE_TEMPLATE/ecosystem_submission.yml |  | not started |  |
-| .github/workflows/ci.yml |  | not started |  |
-| .github/workflows/deploy.yml |  | not started |  |
+| .github/ISSUE_TEMPLATE/bug_report.yml |  | PASS | Read; behaviour checked in the browser or by script |
+| .github/ISSUE_TEMPLATE/ecosystem_submission.yml |  | PASS | Read; behaviour checked in the browser or by script |
+| .github/workflows/ci.yml |  | NEEDS FIXES | No build step |
+| .github/workflows/deploy.yml |  | NEEDS FIXES | Does not wait for CI |
 | apps/web/index.html |  | not started |  |
 | apps/web/mockup/index.html |  | not started |  |
-| apps/web/package.json |  | not started |  |
+| apps/web/package.json |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/postcss.config.js |  | not started |  |
 | apps/web/public/favicon.svg |  | not started |  |
 | apps/web/public/robots.txt |  | not started |  |
-| apps/web/src/App.tsx |  | not started |  |
+| apps/web/src/App.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/assets/land-110m.json |  | not started |  |
-| apps/web/src/components/AppHeader.tsx |  | not started |  |
-| apps/web/src/components/BiomeGrid.tsx |  | not started |  |
-| apps/web/src/components/Breadcrumbs.tsx |  | not started |  |
-| apps/web/src/components/CascadePanel.tsx |  | not started |  |
+| apps/web/src/components/AppHeader.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/BiomeGrid.tsx |  | NEEDS FIXES | "functional groups" |
+| apps/web/src/components/Breadcrumbs.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/CascadePanel.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/CascadeStateIcon.tsx |  | not started |  |
-| apps/web/src/components/ChainOverlay.tsx |  | not started |  |
-| apps/web/src/components/GraphCanvas.tsx |  | not started |  |
-| apps/web/src/components/LegendBar.tsx |  | not started |  |
-| apps/web/src/components/MapLanding.tsx |  | not started |  |
-| apps/web/src/components/PixiCanvas.tsx |  | not started |  |
-| apps/web/src/components/ProvenanceBadge.tsx |  | not started |  |
-| apps/web/src/components/SimilarWebsTag.tsx |  | not started |  |
-| apps/web/src/components/SpeciesPanel.tsx |  | not started |  |
-| apps/web/src/components/WebPanel.tsx |  | not started |  |
-| apps/web/src/graph/GraphView.ts |  | not started |  |
+| apps/web/src/components/ChainOverlay.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/GraphCanvas.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/LegendBar.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/MapLanding.tsx |  | NEEDS FIXES | Overlapping pins; card overflow |
+| apps/web/src/components/PixiCanvas.tsx |  | NEEDS FIXES | Unused |
+| apps/web/src/components/ProvenanceBadge.tsx |  | NEEDS FIXES | Tooltip cut off |
+| apps/web/src/components/SimilarWebsTag.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/components/SpeciesPanel.tsx |  | NEEDS FIXES | Wrong biomass unit |
+| apps/web/src/components/WebPanel.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/graph/GraphView.ts |  | NEEDS FIXES | Camera not fitted after deep link |
 | apps/web/src/graph/geometry.ts |  | not started |  |
 | apps/web/src/index.css |  | not started |  |
-| apps/web/src/lib/biomes.ts |  | not started |  |
-| apps/web/src/lib/speciesData.ts |  | not started |  |
-| apps/web/src/lib/synthWeb.ts |  | not started |  |
-| apps/web/src/lib/webData.ts |  | not started |  |
-| apps/web/src/lib/webIndex.ts |  | not started |  |
-| apps/web/src/main.tsx |  | not started |  |
-| apps/web/src/pages/AboutPage.tsx |  | not started |  |
-| apps/web/src/pages/BiomePage.tsx |  | not started |  |
+| apps/web/src/lib/biomes.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/lib/speciesData.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/lib/synthWeb.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/lib/webData.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/lib/webIndex.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/main.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/pages/AboutPage.tsx |  | NEEDS FIXES | Databases not credited; 10 names differ |
+| apps/web/src/pages/BiomePage.tsx |  | NEEDS FIXES | "functional groups" |
 | apps/web/src/pages/DebugPerfPage.tsx |  | not started |  |
 | apps/web/src/pages/DebugWebsPage.tsx |  | not started |  |
-| apps/web/src/pages/ExplorePage.tsx |  | not started |  |
-| apps/web/src/pages/SpeciesEntryPage.tsx |  | not started |  |
-| apps/web/src/pages/SpeciesIndexPage.tsx |  | not started |  |
-| apps/web/src/pages/WebPage.tsx |  | not started |  |
-| apps/web/src/theme/tokens.ts |  | not started |  |
+| apps/web/src/pages/ExplorePage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/pages/SpeciesEntryPage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/pages/SpeciesIndexPage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
+| apps/web/src/pages/WebPage.tsx |  | NEEDS FIXES | Phone layout; removal state kept on Back |
+| apps/web/src/theme/tokens.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/vite-env.d.ts |  | not started |  |
 | apps/web/tailwind.config.js |  | not started |  |
 | apps/web/tsconfig.json |  | not started |  |
 | apps/web/vite.config.ts |  | not started |  |
-| data/species/index.json |  | not started |  |
-| data/species/synonyms.json |  | not started |  |
-| data/webs/index.json |  | not started |  |
+| data/species/index.json |  | PASS | Read; behaviour checked in the browser or by script |
+| data/species/synonyms.json |  | NEEDS FIXES | Joins that are not equivalent |
+| data/webs/index.json |  | PASS | Read; behaviour checked in the browser or by script |
 | eslint.config.js |  | not started |  |
-| package.json |  | not started |  |
-| packages/cascade/package.json |  | not started |  |
+| package.json |  | PASS | Read; behaviour checked in the browser or by script |
+| packages/cascade/package.json |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/src/cascade.test.ts |  | not started |  |
-| packages/cascade/src/cascade.ts |  | not started |  |
+| packages/cascade/src/cascade.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/src/focus.test.ts |  | not started |  |
-| packages/cascade/src/focus.ts |  | not started |  |
+| packages/cascade/src/focus.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/src/graph-model.test.ts |  | not started |  |
-| packages/cascade/src/graph-model.ts |  | not started |  |
+| packages/cascade/src/graph-model.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/src/index.test.ts |  | not started |  |
 | packages/cascade/src/index.ts |  | not started |  |
 | packages/cascade/src/layout.test.ts |  | not started |  |
-| packages/cascade/src/layout.ts |  | not started |  |
+| packages/cascade/src/layout.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/tsconfig.json |  | not started |  |
-| packages/schema/package.json |  | not started |  |
+| packages/schema/package.json |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/schema/schema/ecosystem-web.schema.json |  | not started |  |
 | packages/schema/src/index.ts |  | not started |  |
-| packages/schema/src/species-index.ts |  | not started |  |
-| packages/schema/src/types.ts |  | not started |  |
-| packages/schema/src/validator.ts |  | not started |  |
+| packages/schema/src/species-index.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| packages/schema/src/types.ts |  | PASS | Read; behaviour checked in the browser or by script |
+| packages/schema/src/validator.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/schema/test/fixtures/invalid-edge-both.web.json |  | not started |  |
 | packages/schema/test/fixtures/invalid-edge-neither.web.json |  | not started |  |
 | packages/schema/test/fixtures/invalid-extra-property.web.json |  | not started |  |
@@ -2134,9 +2134,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | packages/schema/test/fixtures/valid-similar-to.web.json |  | not started |  |
 | packages/schema/test/roundtrip.test.ts |  | not started |  |
 | packages/schema/tsconfig.json |  | not started |  |
-| scripts/pipeline/build_index.py |  | not started |  |
-| scripts/pipeline/build_species_index.py |  | not started |  |
-| scripts/pipeline/convert_template.py |  | not started |  |
+| scripts/pipeline/build_index.py |  | PASS | Read; behaviour checked in the browser or by script |
+| scripts/pipeline/build_species_index.py |  | PASS | Read; behaviour checked in the browser or by script |
+| scripts/pipeline/convert_template.py |  | PASS | Read; behaviour checked in the browser or by script |
 | scripts/pipeline/requirements.txt |  | not started |  |
 | scripts/pipeline/tests/fixtures/invalid-26-nodes.web.json |  | not started |  |
 | scripts/pipeline/tests/fixtures/invalid-dangling-edge.web.json |  | not started |  |
@@ -2146,7 +2146,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | scripts/pipeline/tests/fixtures/warnings-only.web.json |  | not started |  |
 | scripts/pipeline/tests/test_build_species_index.py |  | not started |  |
 | scripts/pipeline/tests/test_validate.py |  | not started |  |
-| scripts/pipeline/validate.py |  | not started |  |
+| scripts/pipeline/validate.py |  | NEEDS FIXES | Gaps, see finding on validator |
 
 ## B3, B7, B9. Commands and rules (11)
 
@@ -2168,261 +2168,261 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| web page: australian-brown-web |  | not started |  |
-| web page: chihuahuan-rabbit-carrion |  | not started |  |
-| web page: freeling-springs |  | not started |  |
-| web page: gulf-of-california-islands |  | not started |  |
-| web page: namib-fog-oasis |  | not started |  |
-| web page: aiguillon-cove |  | not started |  |
-| web page: apalachicola-bay-ewe |  | not started |  |
-| web page: bahia-falsa-san-quintin-parasite-web |  | not started |  |
-| web page: bahia-malaga |  | not started |  |
-| web page: bamboung |  | not started |  |
-| web page: bandon-bay |  | not started |  |
-| web page: barnegat-bay-ewe |  | not started |  |
-| web page: brouage-mudflat |  | not started |  |
-| web page: caete-mangrove-estuary |  | not started |  |
-| web page: cape-ann-tidal-inlet-webs |  | not started |  |
-| web page: carpinteria-salt-marsh-parasite-web |  | not started |  |
-| web page: carretas-pereyra |  | not started |  |
-| web page: celestun-lagoon |  | not started |  |
-| web page: chantuto-panzacola |  | not started |  |
-| web page: chesapeake-bay |  | not started |  |
-| web page: coorong-south-lagoon |  | not started |  |
-| web page: crystal-river-power-plant-web |  | not started |  |
-| web page: ebrie-lagoon-ecopath |  | not started |  |
-| web page: elkhorn-slough-macginitie-web |  | not started |  |
-| web page: florida-bay-ewe |  | not started |  |
-| web page: gazi-bay |  | not started |  |
-| web page: gironde-estuary |  | not started |  |
-| web page: golfo-dulce |  | not started |  |
-| web page: gulf-of-nicoya |  | not started |  |
-| web page: huizache-caimanero |  | not started |  |
-| web page: knysna-estuary-web |  | not started |  |
-| web page: long-island-ddt-estuary-web |  | not started |  |
-| web page: mae-klong-estuary |  | not started |  |
-| web page: mandinga-lagoon |  | not started |  |
-| web page: mondego-benthic |  | not started |  |
-| web page: mont-saint-michel-bay |  | not started |  |
-| web page: narragansett-bay |  | not started |  |
-| web page: nokoue-lagoon-ecopath |  | not started |  |
-| web page: otago-harbour-intertidal |  | not started |  |
-| web page: pamlico-oligohaline-web |  | not started |  |
-| web page: pearl-river-estuary |  | not started |  |
-| web page: port-phillip-bay |  | not started |  |
-| web page: rio-de-la-plata |  | not started |  |
-| web page: san-simon-bay |  | not started |  |
-| web page: sapelo-salt-marsh-web |  | not started |  |
-| web page: seine-southern-channel |  | not started |  |
-| web page: sirinhaem-estuary |  | not started |  |
-| web page: st-marks-seagrass-web |  | not started |  |
-| web page: tapong-bay-lagoon-ecopath |  | not started |  |
-| web page: terminos-seagrass-mangrove |  | not started |  |
-| web page: xinhuwei-estuary-dolphin-ecopath |  | not started |  |
-| web page: yellow-river-estuary |  | not started |  |
-| web page: ythan-estuary |  | not started |  |
-| web page: zuari-estuary-ecopath |  | not started |  |
-| web page: atlantic-rainforest-streams |  | not started |  |
-| web page: bridge-brook-lake |  | not started |  |
-| web page: broadstone-stream |  | not started |  |
-| web page: chassahowitzka-spring-river-ecopath |  | not started |  |
-| web page: danjiangkou-reservoir |  | not started |  |
-| web page: deep-creek-desert-stream |  | not started |  |
-| web page: duffin-creek-seasonal-webs |  | not started |  |
-| web page: es-george-amphibian-pond-web |  | not started |  |
-| web page: gatun-lake-pre-invasion |  | not started |  |
-| web page: great-slave-lake |  | not started |  |
-| web page: gredos-alpine-lakes |  | not started |  |
-| web page: hardknott-gill-acid-stream-web |  | not started |  |
-| web page: hengill-stream-webs |  | not started |  |
-| web page: itaipu-reservoir |  | not started |  |
-| web page: ivishak-spring-stream |  | not started |  |
-| web page: kentucky-springbrook-web |  | not started |  |
-| web page: laguna-de-bay-fishpen-ecopath |  | not started |  |
-| web page: lake-chad |  | not started |  |
-| web page: lake-constance-pelagic |  | not started |  |
-| web page: lake-hayq |  | not started |  |
-| web page: lake-malawi-rocky-shore |  | not started |  |
-| web page: lake-malawi |  | not started |  |
-| web page: lake-ontario-offshore-web |  | not started |  |
-| web page: lake-qiandaohu |  | not started |  |
-| web page: lake-texoma-cove-web |  | not started |  |
-| web page: lake-trichonis-ecopath |  | not started |  |
-| web page: lake-victoria |  | not started |  |
-| web page: lake-vortsjarv |  | not started |  |
-| web page: lerderderg-intermittent-stream |  | not started |  |
-| web page: linesville-creek-web |  | not started |  |
-| web page: little-rock-lake |  | not started |  |
-| web page: llanos-stream-fish-webs |  | not started |  |
-| web page: maine-forest-stream-web |  | not started |  |
-| web page: mill-stream-chalk-web |  | not started |  |
-| web page: minneriya-reservoir-fish-web |  | not started |  |
-| web page: mulgrave-river |  | not started |  |
-| web page: nz-pine-harvest-stream-webs |  | not started |  |
-| web page: nz-stream-webs |  | not started |  |
-| web page: ovre-heimdalsvatn |  | not started |  |
-| web page: peri-lake-coastal-web |  | not started |  |
-| web page: potreirinho-creek |  | not started |  |
-| web page: rheidol-stream-web |  | not started |  |
-| web page: river-cam-fish-web |  | not started |  |
-| web page: sitios-novos-reservoir |  | not started |  |
-| web page: skipwith-pond |  | not started |  |
-| web page: tapajos-river |  | not started |  |
-| web page: tuesday-lake |  | not started |  |
-| web page: upper-mississippi-dam19-web |  | not started |  |
-| web page: upper-peirce-reservoir |  | not started |  |
-| web page: vilas-temporary-pond-webs |  | not started |  |
-| web page: welsh-dee-tributaries-web |  | not started |  |
-| web page: yellowstone-thermal-spring |  | not started |  |
-| web page: yorkshire-streams-percival-web |  | not started |  |
-| web page: azerbaijan-tetrapod-mosaic |  | not started |  |
-| web page: ex-arable-heathland-succession |  | not started |  |
-| web page: ithaca-dung-insect-web |  | not started |  |
-| web page: magellanic-rabbit-steppe |  | not started |  |
-| web page: schiermonnikoog-soil-succession |  | not started |  |
-| web page: scotch-broom-silwood |  | not started |  |
-| web page: serengeti |  | not started |  |
-| web page: shortgrass-prairie |  | not started |  |
-| web page: aleutian-islands-1963 |  | not started |  |
-| web page: angola-shelf |  | not started |  |
-| web page: azores-open-ocean-ewe |  | not started |  |
-| web page: baffin-bay |  | not started |  |
-| web page: baltic-sea |  | not started |  |
-| web page: banc-darguin |  | not started |  |
-| web page: barents-sea |  | not started |  |
-| web page: barra-del-chuy-sandy-beach-ecopath |  | not started |  |
-| web page: beaufort-sea |  | not started |  |
-| web page: bolinao-reef-flat-ecopath |  | not started |  |
-| web page: burgess-shale-web |  | not started |  |
-| web page: cape-flattery-intertidal-web |  | not started |  |
-| web page: cape-sandy-beach-web |  | not started |  |
-| web page: cape-verde-shelf-ecopath |  | not started |  |
-| web page: ceara-tide-pool-gjbp1 |  | not started |  |
-| web page: celtic-sea-shelf |  | not started |  |
-| web page: chatham-rise |  | not started |  |
-| web page: chengjiang-shale-web |  | not started |  |
-| web page: danajon-reef |  | not started |  |
-| web page: del-mar-kelp-bed-web |  | not started |  |
-| web page: east-bass-strait |  | not started |  |
-| web page: east-scotia-ridge-vents |  | not started |  |
-| web page: eastern-bering-sea |  | not started |  |
-| web page: eastern-chukchi-sea |  | not started |  |
-| web page: eastern-scotian-shelf-1980 |  | not started |  |
-| web page: eastern-tropical-pacific-tuna-ecopath |  | not started |  |
-| web page: eritrea-reef-ecopath |  | not started |  |
-| web page: falkland-shelf-squid-ewe |  | not started |  |
-| web page: faroe-shelf-ecopath |  | not started |  |
-| web page: french-frigate-shoals |  | not started |  |
-| web page: gom-seep-macrobenthos |  | not started |  |
-| web page: guaymas-seep-clam-bed |  | not started |  |
-| web page: gulf-of-corinth-ecopath |  | not started |  |
-| web page: gulf-of-gabes-ecopath |  | not started |  |
-| web page: gulf-of-maine-1977-ecopath |  | not started |  |
-| web page: gulf-of-thailand |  | not started |  |
-| web page: hauraki-gulf |  | not started |  |
-| web page: hudson-bay |  | not started |  |
-| web page: icelandic-waters-ecopath |  | not started |  |
-| web page: independencia-bay-enso-ewe |  | not started |  |
-| web page: java-sea |  | not started |  |
-| web page: karnataka-arabian-sea |  | not started |  |
-| web page: kerguelen-plateau |  | not started |  |
-| web page: kzn-bight-thukela-ecopath |  | not started |  |
-| web page: lesser-antilles-pelagic-ecopath |  | not started |  |
-| web page: leyte-gulf-reef-ecopath |  | not started |  |
-| web page: lough-hyne |  | not started |  |
-| web page: madeira-oceanic-ewe |  | not started |  |
-| web page: madeira-tidepool-webs |  | not started |  |
-| web page: maputo-tide-pool-webs |  | not started |  |
-| web page: monterey-rocky-intertidal-webs |  | not started |  |
-| web page: moreton-bay |  | not started |  |
-| web page: ne-venezuela-shelf-ecopath |  | not started |  |
-| web page: newfoundland-labrador-shelf-1985 |  | not started |  |
-| web page: north-sea-1981-ecopath |  | not started |  |
-| web page: north-west-shelf |  | not started |  |
-| web page: northern-benguela |  | not started |  |
-| web page: northern-california-current-webs |  | not started |  |
-| web page: northern-gulf-st-lawrence-1985 |  | not started |  |
-| web page: northern-humboldt-enso-ewe |  | not started |  |
-| web page: northern-oman-sea |  | not started |  |
-| web page: northern-south-china-sea-1970 |  | not started |  |
-| web page: oregon-washington-upwelling-pelagic-web |  | not started |  |
-| web page: pacific-upwelling-plankton-web |  | not started |  |
-| web page: pagasitikos-gulf-ecopath |  | not started |  |
-| web page: plymouth-rockpool-webs |  | not started |  |
-| web page: portuguese-continental-shelf |  | not started |  |
-| web page: portuguese-tide-pools |  | not started |  |
-| web page: potter-cove |  | not started |  |
-| web page: prince-william-sound |  | not started |  |
-| web page: rocas-atoll-reef |  | not started |  |
-| web page: ross-sea-shelf-web |  | not started |  |
-| web page: san-diego-sand-bottom-web |  | not started |  |
-| web page: san-jorge-gulf |  | not started |  |
-| web page: sanak-intertidal |  | not started |  |
-| web page: santa-barbara-kelp-forest |  | not started |  |
-| web page: sao-paulo-tide-pool-cgp3 |  | not started |  |
-| web page: sao-paulo-tide-pool-pgubp3 |  | not started |  |
-| web page: sechura-bay-enso-ewe |  | not started |  |
-| web page: sene-gambian-shelf |  | not started |  |
-| web page: south-georgia-krill-foodweb |  | not started |  |
-| web page: southern-benguela |  | not started |  |
-| web page: southern-scotia-sea-web |  | not started |  |
-| web page: st-lawrence-tide-pool-pp2i3 |  | not started |  |
-| web page: strait-of-georgia-orca-salmon-ecopath |  | not started |  |
-| web page: taputeranga-reef |  | not started |  |
-| web page: tasmanian-seamounts |  | not started |  |
-| web page: tasmanian-waters |  | not started |  |
-| web page: thermaikos-gulf-ecopath |  | not started |  |
-| web page: torch-bay-intertidal-web |  | not started |  |
-| web page: tropical-epipelagic-parin-web |  | not started |  |
-| web page: uvea-atoll |  | not started |  |
-| web page: visayan-sea-ewe |  | not started |  |
-| web page: weddell-sea |  | not started |  |
-| web page: west-greenland-shelf |  | not started |  |
-| web page: west-hawaii-reefs |  | not started |  |
-| web page: western-aleutians-otter-web |  | not started |  |
-| web page: western-antarctic-peninsula |  | not started |  |
-| web page: western-bering-sea |  | not started |  |
-| web page: western-channel-ecopath |  | not started |  |
-| web page: bialowieza-seasonal-vertebrate-web |  | not started |  |
-| web page: chaco-serrano-fragmentation |  | not started |  |
-| web page: duke-forest-rotting-log-webs |  | not started |  |
-| web page: gearagh-forest-floor |  | not started |  |
-| web page: hainich-beech-soil |  | not started |  |
-| web page: hulshorsterzand-soil-succession |  | not started |  |
-| web page: jiron-dog-carrion |  | not started |  |
-| web page: nepenthes-albomarginata-web |  | not started |  |
-| web page: nepenthes-ampullaria-web |  | not started |  |
-| web page: osa-wet-toad-carrion |  | not started |  |
-| web page: oxshott-pine-insect-web |  | not started |  |
-| web page: rasca-forest-soil |  | not started |  |
-| web page: sumatra-rainforest-energy-web |  | not started |  |
-| web page: team-tropical-mammal-webs |  | not started |  |
-| web page: trelease-woods-bird-web |  | not started |  |
-| web page: bylot-island-tundra |  | not started |  |
-| web page: herschel-island-tundra |  | not started |  |
-| web page: high-himalaya-aeolian |  | not started |  |
-| web page: midtdalsbreen-pioneer |  | not started |  |
-| web page: nenets-tundra |  | not started |  |
-| web page: qassinnguit-glacier-foreland |  | not started |  |
-| web page: svalbard-metaweb |  | not started |  |
-| web page: yamal-tundra-web |  | not started |  |
-| web page: zackenberg-arctic-web |  | not started |  |
-| web page: baia-da-onca |  | not started |  |
-| web page: culbin-sands-lagoon |  | not started |  |
-| web page: cypress-wetland |  | not started |  |
-| web page: florida-keys-mangrove-island-webs |  | not started |  |
-| web page: grand-caricaie-cladietum-control |  | not started |  |
-| web page: hwange-plankton-metaweb |  | not started |  |
-| web page: laramie-basin-saline-wetlands |  | not started |  |
-| web page: los-monegros-salt-lakes |  | not started |  |
-| web page: middle-parana-floodplain |  | not started |  |
-| web page: veta-la-palma-wetland |  | not started |  |
-| web page: white-river-peatland-soils |  | not started |  |
-| landing map |  | not started |  |
-| biome cards and grid |  | not started |  |
-| phone-sized screen |  | not started |  |
-| keyboard use |  | not started |  |
-| species index page |  | not started |  |
-| species entry pages (all) |  | not started |  |
-| About page |  | not started |  |
+| web page: australian-brown-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chihuahuan-rabbit-carrion |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: freeling-springs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-california-islands |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: namib-fog-oasis |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: aiguillon-cove |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: apalachicola-bay-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bahia-falsa-san-quintin-parasite-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bahia-malaga |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bamboung |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bandon-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: barnegat-bay-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: brouage-mudflat |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: caete-mangrove-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: cape-ann-tidal-inlet-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: carpinteria-salt-marsh-parasite-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: carretas-pereyra |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: celestun-lagoon |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chantuto-panzacola |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chesapeake-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: coorong-south-lagoon |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: crystal-river-power-plant-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ebrie-lagoon-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: elkhorn-slough-macginitie-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: florida-bay-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gazi-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gironde-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: golfo-dulce |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-nicoya |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: huizache-caimanero |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: knysna-estuary-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: long-island-ddt-estuary-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mae-klong-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mandinga-lagoon |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mondego-benthic |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mont-saint-michel-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: narragansett-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nokoue-lagoon-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: otago-harbour-intertidal |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: pamlico-oligohaline-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: pearl-river-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: port-phillip-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: rio-de-la-plata |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: san-simon-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sapelo-salt-marsh-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: seine-southern-channel |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sirinhaem-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: st-marks-seagrass-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tapong-bay-lagoon-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: terminos-seagrass-mangrove |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: xinhuwei-estuary-dolphin-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: yellow-river-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ythan-estuary |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: zuari-estuary-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: atlantic-rainforest-streams |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bridge-brook-lake |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: broadstone-stream |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chassahowitzka-spring-river-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: danjiangkou-reservoir |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: deep-creek-desert-stream |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: duffin-creek-seasonal-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: es-george-amphibian-pond-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gatun-lake-pre-invasion |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: great-slave-lake |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gredos-alpine-lakes |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hardknott-gill-acid-stream-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hengill-stream-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: itaipu-reservoir |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ivishak-spring-stream |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: kentucky-springbrook-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: laguna-de-bay-fishpen-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-chad |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-constance-pelagic |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-hayq |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-malawi-rocky-shore |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-malawi |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-ontario-offshore-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-qiandaohu |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-texoma-cove-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-trichonis-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-victoria |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lake-vortsjarv |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lerderderg-intermittent-stream |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: linesville-creek-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: little-rock-lake |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: llanos-stream-fish-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: maine-forest-stream-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mill-stream-chalk-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: minneriya-reservoir-fish-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: mulgrave-river |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nz-pine-harvest-stream-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nz-stream-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ovre-heimdalsvatn |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: peri-lake-coastal-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: potreirinho-creek |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: rheidol-stream-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: river-cam-fish-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sitios-novos-reservoir |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: skipwith-pond |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tapajos-river |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tuesday-lake |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: upper-mississippi-dam19-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: upper-peirce-reservoir |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: vilas-temporary-pond-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: welsh-dee-tributaries-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: yellowstone-thermal-spring |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: yorkshire-streams-percival-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: azerbaijan-tetrapod-mosaic |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ex-arable-heathland-succession |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ithaca-dung-insect-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: magellanic-rabbit-steppe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: schiermonnikoog-soil-succession |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: scotch-broom-silwood |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: serengeti |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: shortgrass-prairie |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: aleutian-islands-1963 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: angola-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: azores-open-ocean-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: baffin-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: baltic-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: banc-darguin |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: barents-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: barra-del-chuy-sandy-beach-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: beaufort-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bolinao-reef-flat-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: burgess-shale-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: cape-flattery-intertidal-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: cape-sandy-beach-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: cape-verde-shelf-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ceara-tide-pool-gjbp1 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: celtic-sea-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chatham-rise |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chengjiang-shale-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: danajon-reef |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: del-mar-kelp-bed-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: east-bass-strait |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: east-scotia-ridge-vents |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: eastern-bering-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: eastern-chukchi-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: eastern-scotian-shelf-1980 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: eastern-tropical-pacific-tuna-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: eritrea-reef-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: falkland-shelf-squid-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: faroe-shelf-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: french-frigate-shoals |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gom-seep-macrobenthos |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: guaymas-seep-clam-bed |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-corinth-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-gabes-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-maine-1977-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gulf-of-thailand |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hauraki-gulf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hudson-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: icelandic-waters-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: independencia-bay-enso-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: java-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: karnataka-arabian-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: kerguelen-plateau |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: kzn-bight-thukela-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lesser-antilles-pelagic-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: leyte-gulf-reef-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: lough-hyne |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: madeira-oceanic-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: madeira-tidepool-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: maputo-tide-pool-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: monterey-rocky-intertidal-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: moreton-bay |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ne-venezuela-shelf-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: newfoundland-labrador-shelf-1985 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: north-sea-1981-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: north-west-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-benguela |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-california-current-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-gulf-st-lawrence-1985 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-humboldt-enso-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-oman-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: northern-south-china-sea-1970 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: oregon-washington-upwelling-pelagic-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: pacific-upwelling-plankton-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: pagasitikos-gulf-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: plymouth-rockpool-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: portuguese-continental-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: portuguese-tide-pools |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: potter-cove |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: prince-william-sound |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: rocas-atoll-reef |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: ross-sea-shelf-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: san-diego-sand-bottom-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: san-jorge-gulf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sanak-intertidal |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: santa-barbara-kelp-forest |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sao-paulo-tide-pool-cgp3 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sao-paulo-tide-pool-pgubp3 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sechura-bay-enso-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sene-gambian-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: south-georgia-krill-foodweb |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: southern-benguela |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: southern-scotia-sea-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: st-lawrence-tide-pool-pp2i3 |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: strait-of-georgia-orca-salmon-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: taputeranga-reef |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tasmanian-seamounts |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tasmanian-waters |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: thermaikos-gulf-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: torch-bay-intertidal-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: tropical-epipelagic-parin-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: uvea-atoll |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: visayan-sea-ewe |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: weddell-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: west-greenland-shelf |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: west-hawaii-reefs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: western-aleutians-otter-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: western-antarctic-peninsula |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: western-bering-sea |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: western-channel-ecopath |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bialowieza-seasonal-vertebrate-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: chaco-serrano-fragmentation |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: duke-forest-rotting-log-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: gearagh-forest-floor |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hainich-beech-soil |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hulshorsterzand-soil-succession |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: jiron-dog-carrion |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nepenthes-albomarginata-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nepenthes-ampullaria-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: osa-wet-toad-carrion |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: oxshott-pine-insect-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: rasca-forest-soil |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: sumatra-rainforest-energy-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: team-tropical-mammal-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: trelease-woods-bird-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: bylot-island-tundra |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: herschel-island-tundra |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: high-himalaya-aeolian |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: midtdalsbreen-pioneer |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: nenets-tundra |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: qassinnguit-glacier-foreland |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: svalbard-metaweb |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: yamal-tundra-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: zackenberg-arctic-web |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: baia-da-onca |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: culbin-sands-lagoon |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: cypress-wetland |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: florida-keys-mangrove-island-webs |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: grand-caricaie-cladietum-control |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: hwange-plankton-metaweb |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: laramie-basin-saline-wetlands |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: los-monegros-salt-lakes |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: middle-parana-floodplain |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: veta-la-palma-wetland |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| web page: white-river-peatland-soils |  | PASS | Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip |
+| landing map |  | NEEDS FIXES | 131 pin centres covered, 25 pins not clickable; card text overflow |
+| biome cards and grid |  | NEEDS FIXES | Says "functional groups" for every node |
+| phone-sized screen |  | FAIL | Food web only 50 px wide; other pages fit |
+| keyboard use |  | PASS | Pins, every node, Enter, Escape, removal |
+| species index page |  | PASS | 3,735 entries listed |
+| species entry pages (all) |  | PASS | All 3,735 opened; name, text, links and counts match |
+| About page |  | PASS | Opens; 250 sources |
 

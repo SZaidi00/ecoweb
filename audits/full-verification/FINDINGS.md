@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (12)
+## High (16)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -90,7 +90,31 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** data/species/entries/pinfish.json joins st-marks and chassahowitzka 'Pinfish' (Lagodon rhomboides) with terminos-seagrass-mangrove 'sparidae', which its own text names as Archosargus rhomboidalis (the western Atlantic seabream). Different genus and species; the page shows them as one animal in 3 webs. Cause: the Terminos node's display name is 'Pinfish'.
 - **Proposed fix:** Rename the Terminos node (e.g. 'Sea bream (Archosargus rhomboidalis)') and rebuild the index.
 
-## Medium (19)
+### F064. Biomass is shown in the wrong unit for 16 webs (285 nodes)
+
+- **Where:** app: Species panel, Scientific details (apps/web/src/components/SpeciesPanel.tsx)
+- **Evidence:** The panel prints the fixed label 'Biomass (t/km² wet weight)' for every web. 16 webs store another unit, as their own text says: grams of carbon per m² (aiguillon-cove, brouage-mudflat, seine-southern-channel, chatham-rise, hauraki-gulf, taputeranga-reef, white-river-peatland-soils), mg C/m² (chesapeake-bay), kg C/km² (gironde-estuary), kg C/ha (ex-arable-heathland-succession, shortgrass-prairie), kg/km² (french-frigate-shoals), mg/m² (broadstone-stream), t/km² dry (yellow-river-estuary), g ash-free dry/m² (culbin-sands-lagoon) and thousand tonnes (icelandic-waters-ecopath). Example: herring in icelandic-waters-ecopath is stored as 322.215 (thousand tonnes) and shown as 322.215 t/km²; lobsters in french-frigate-shoals are 2,311 kg/km² (= 2.3 t/km²) and shown as 2311 t/km²; menhaden in chesapeake-bay are 31.525 mg C/m² and shown as 31.525 t/km². Respiration, import and export are shown with no unit.
+- **Proposed fix:** Add a unit field to the web file (or drop the unit from the label) and show that.
+
+### F066. On a phone the food web cannot be seen or used
+
+- **Where:** app: web page on a phone (apps/web/src/pages/WebPage.tsx)
+- **Evidence:** At iPhone 13 size (390 px wide) the side panel keeps its fixed 340 px width, so the food-web canvas is 50 px wide. The hint and buttons cover the panel text. Measured on #/web/serengeti; the layout is the same for all 250 webs. Repeat: e2e_cases.cjs, case phone.
+- **Proposed fix:** Stack the panel under the canvas on narrow screens.
+
+### F067. The result of removing a species in one web is shown on another web
+
+- **Where:** app: web page, browser Back during a removal (WebPage.tsx)
+- **Evidence:** Open moreton-bay, then serengeti, remove Giraffe, press Back. The page shows Moreton Bay's web with the panel 'giraffe removed ... likely increases: trees-shrubs'. Moreton Bay has no giraffe. The removal state is not reset when the web in the address changes. Repeat: e2e_cases.cjs, case stale.
+- **Proposed fix:** Reset the cascade state when webId changes.
+
+### F070. Many map pins open the wrong web, and 25 cannot be opened with the mouse at all
+
+- **Where:** app: world map (apps/web/src/components/MapLanding.tsx)
+- **Evidence:** At 1440 px wide, clicking the centre of 131 of 250 pins hits a different pin on top (e.g. clicking 'North Sea in 1981' opens ythan-estuary; 'Gironde Estuary' opens western-channel-ecopath; both clicked in a real browser). For 25 pins no clickable spot was found on a 25x25 grid, including Celtic Sea Shelf, Broadstone Stream, Mill Stream and Apalachicola Bay. At phone width it is 154 and 58. Each pin has an invisible 15-unit click circle twice as wide as the pin, the spreading of close pins only works for webs in the same 0.1 degree cell and moves them about 5 units, and pins grow with the zoom (13.9 px at zoom 1, 69.6 px at maximum), so zooming in never separates them. Grid view and keyboard still reach every web. Repeat: e2e_pages.cjs, case pins; e2e_pinclick.cjs.
+- **Proposed fix:** Keep pins the same screen size when zooming, shrink the click circle, and spread or group close pins.
+
+## Medium (20)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -206,7 +230,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** 'Biome balance (current web counts)' adds to 90 webs (marine 34, estuary 24, wetland 8, forest 7, grassland 5, desert 4, tundra 4, freshwater 4); real counts are 250 (marine 100, freshwater 53, estuary 49, forest 15, wetland 11, tundra 9, grassland 8, desert 5), so its 'freshwater: highest priority' advice is wrong. A1 shows yellow-river-estuary, nepenthes-ampullaria, white-river, schiermonnikoog, hulshorsterzand and mondego-benthic as not built; all six are built. Part B still lists 16 built webs as waiting (e.g. bridge-brook-lake, skipwith-pond, lake-victoria, gredos-alpine-lakes). A2 lists karnataka-arabian-sea and beaufort-sea as blocked; both are built. The introduction says 'Part C: sweep new sub-regions' and 'every row in Part C: UNRESEARCHED', but Part C is now the already-swept list and new regions are Part D. 19 links to researched/<name>.md point to files that were moved (e.g. researched/italy.md, researched/angola.md).
 - **Proposed fix:** Regenerate counts and statuses from the ledger; fix the part letters and paths.
 
-## Low (30)
+### F068. After opening a species link, clearing the species can leave the web cut off
+
+- **Where:** app: web page opened on a species (GraphView.ts, fitView and viewBeforeFocus)
+- **Evidence:** Every link on a species page opens a web with ?focus=. The view saves its camera before the first fit (scale 1, position 0,0) and returns to that when the species is cleared. At 1100x700 the fit scale is 0.647 but the view returns to scale 1 at 0,0, so the lower lanes and the right side are off screen. Also seen at 1440x900 (fit 0.949); not at 1920x1080 in one run. Repeat: e2e_cases.cjs, case deep.
+- **Proposed fix:** Fit the view before the first applyState call.
+
+## Low (36)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -387,3 +417,39 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** verified/iceland.md, verified/iceland-research.md, implemented/verified/turkey.md
 - **Evidence:** Iceland: both buildable candidates (icelandic-waters-ecopath, hengill-stream-webs) are implemented, the other 4 rows are rejected or record-only, so by the ledger's own rule both files belong in implemented/. Turkey: no web was built and the only open candidate (anatolian-tetrapod-metaweb) is blocked, so its files belong in blocked/, not implemented/. The other 372 research files are in the right folder; 42 'nothing found' sweeps have no ledger row, 38 of them are in REGION-CANDIDATES only.
 - **Proposed fix:** Move the files and update the paths.
+
+### F065. Cards call every node a functional group
+
+- **Where:** app: BiomePage.tsx, BiomeGrid.tsx
+- **Evidence:** The cards say '<n> functional groups' for all webs, but 188 of 250 webs contain single-species nodes (1,192 of 5,574 nodes), and all nodes of team-tropical-mammal-webs are species.
+- **Proposed fix:** Say 'nodes' or 'species and groups'.
+
+### F069. The badge explanation is cut off
+
+- **Where:** app: badge tooltip and side panel (ProvenanceBadge.tsx)
+- **Evidence:** The 240 px tooltip opens to the right from a badge at the right edge of the panel, so its text is cut off at the side and top (seen on icelandic-waters-ecopath). It also makes the panel scroll sideways in all 249 webs measured so far.
+- **Proposed fix:** Align the tooltip to the right and let it open downwards.
+
+### F071. Text runs out of the card for 92 webs, and 6 cards are cut by the map edge
+
+- **Where:** app: world map hover card (MapLanding.tsx)
+- **Evidence:** The card is a fixed 200 units wide. Names or places of 92 webs are wider, e.g. 'Azerbaijan Forest–Steppe Mosaic' by 30 px and the baia-da-onca place by 163 px. Cards cut by the edge: Chatham Rise, French Frigate Shoals, Hauraki Gulf, Puako Reef, Taputeranga, Uvea Atoll. Clustered pins with different places are labelled only 'representative point'.
+- **Proposed fix:** Wrap or shorten text and shift cards near the edges.
+
+### F072. The steps for adding a web leave out two things that are needed
+
+- **Where:** CONTRIBUTING.md, .github/PULL_REQUEST_TEMPLATE.md, docs/data-format.md
+- **Evidence:** The workflow lists 'npm run build:index' but never 'npm run build:species-index', although CI fails without it (ci.yml, step 'Species index is up to date'). Neither says to add the web to webSources in AboutPage.tsx, which ECOSYSTEMS.md calls part of done. CONTRIBUTING names the labels 'new-ecosystem' and 'good-first-issue'; neither exists on GitHub (only 'good first issue'), so the issue form cannot set its label. data-format.md still says lat/lng are 'for a future map view'; the map exists.
+- **Proposed fix:** Add both steps, create the labels, correct the map text.
+
+### F073. Old planning text is presented as current
+
+- **Where:** docs/research.md, ECOSYSTEMS.md sections 1, 6, 8, 9
+- **Evidence:** docs/research.md is an old copy of ECOSYSTEMS.md: it keeps the retired biome-saturation rule, says to write files to research/ (the folder is researched/) and lists 5 webs as current. Both files define 'empirical' as 'single published dataset', which contradicts docs/data-format.md. Both describe the shipped Chesapeake web as a 45-group NOAA model reduced to 22 groups; the web is Baird & Ulanowicz 1989 (36 compartments). Section 8 lists Ythan, Bridge Brook, Barents Sea, Skipwith Pond and other built webs as leads still to build. Section 9 links researched/north-america-great-plains.md and researched/north-america.md, which have moved. The Santa Barbara audit names scripts (scripts/e2e.cjs, cascade.ts, chain2.ts) that are not in the repository.
+- **Proposed fix:** Delete docs/research.md or mark it as history; correct the sections.
+
+### F074. Unused file
+
+- **Where:** apps/web/src/components/PixiCanvas.tsx
+- **Evidence:** No file imports PixiCanvas; its own comment says it is a placeholder for Phase 2.
+- **Proposed fix:** Delete it.
