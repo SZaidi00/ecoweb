@@ -1,6 +1,6 @@
 # Verification — Indonesia: Bird's Head & Papua (Stage 2)
 
-**Verified:** 2026-12-24 · **Research file:** `verified/indonesia-papua-research.md` (moved from `researched/indonesia-papua.md`)
+**Verified:** 2026-12-24 · **Research file:** `blocked/indonesia-papua-research.md` (moved from `researched/indonesia-papua.md`)
 **Outcome:** the single Tier 2 candidate `raja-ampat-reef-ecopath` survives as an actionable `verified` row with verdict **corrected**. Its full weighted diet matrix was **obtained and audited from official EcoBase model data** for both states (400 = 1990, 401 = 2005; `dissemination_allow=true`), so the matrix hard gate is **closed**. Stage 1's headline counts (98 groups, 91 groups with positive diet columns, 2,444 non-zero cells, diet + `diet_imp` sums = 1 ± 0.02, crown-of-thorns / giant triton link) all check out. Corrections concern `diet_imp` scale and its layout/weight consequences, the composition of the 7 non-eating basal groups, coral/diet structure, differences between the two model states' diets, the EcoBase box/pin offset, and story-framing precision. Tier 2 stands (score **11**). Zero `blocked` rows, so normal conveyor path to `verified/`.
 
 ## Access & provenance of evidence this session (2026-12-24)
@@ -125,5 +125,5 @@ None (Stage 2 conducted no new candidate sweep per stage scope). Note only that 
 
 ## Ledger & conveyor actions (this stage only)
 
-- Row `raja-ampat-reef-ecopath` in `ECOSYSTEMS.md`: Verified column → `verified (corrected) — verified/indonesia-papua.md (...)`, Researched column path updated to `verified/indonesia-papua-research.md`, tier `2` unchanged. No `implemented` column touched. No `blocked` row needed.
-- `researched/indonesia-papua.md` → `verified/indonesia-papua-research.md`. `REGION-CANDIDATES.md` row `indonesia-papua` status updated to point at moved files.
+- Row `raja-ampat-reef-ecopath` in `ECOSYSTEMS.md`: Verified column → `verified (corrected) — blocked/indonesia-papua.md (...)`, Researched column path updated to `blocked/indonesia-papua-research.md`, tier `2` unchanged. No `implemented` column touched. No `blocked` row needed.
+- `researched/indonesia-papua.md` → `blocked/indonesia-papua-research.md`. `REGION-CANDIDATES.md` row `indonesia-papua` status updated to point at moved files.
