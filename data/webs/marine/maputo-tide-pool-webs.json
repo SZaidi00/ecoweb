@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "id": "maputo-tide-pool-webs",
+    "name": "Inhaca Island Tide Pool",
+    "location": "Praia do Farol, Inhaca Island, Mozambique",
+    "biome": "marine",
+    "lat": -25.9709,
+    "lng": 32.9925,
+    "provenance": "composite",
+    "tagline": "One rock pool on an Indian Ocean island, where 16 kinds of seaweed feed everything from snails to blennies",
+    "citations": [
+      "Gauzens, B., Rall, B.C., Mendonça, V., Vinagre, C. & Brose, U. (2020). Biodiversity of intertidal food webs in response to warming across latitudes. Nature Climate Change 10(3): 264–269. https://doi.org/10.1038/s41558-020-0698-z",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1038/s41558-020-0698-z",
+    "licenseNote": "Source & rights: the links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"F1P2\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba).\nWhich study: the database credits these pools to Mendonça et al. (2018), but that paper has no pools in Mozambique. They were added by Gauzens et al. (2020), whose accepted manuscript is open at https://hal.science/hal-04404724v1.\nWhich web: one of eight tide pools sampled on two beaches at Praia do Farol. The others were not mixed in.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: 48 source nodes become 25, to fit the page limit. Only nodes with exactly the same foods and predators are merged, so nothing is lost.\nLinks: 43 qualitative edges from the 257 in the database. 4 self-feeding links are left out (zooplankton, bristle worms, oligochaete worms and the skeleton shrimp); the rest are repeats created by the merges. None is weighted.\nHow the links were found: the animals were counted in the pool, but who eats whom was taken from published diets. Seaweed eaters are linked to all 16 seaweeds alike, which shows what they could eat rather than what was seen.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nProvenance: composite, because the diets come from many published studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae washed in with each tide. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seaweeds",
+      "displayName": "Seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The green, red and brown seaweeds that line the pool, such as Halimeda, Hypnea and Sargassum. Functional group pooling 16 source nodes, to fit the page limit; their foods and predators in the source are the same. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals washed in with each tide, food for 13 other groups. Functional group pooling all of them, as the source does. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "goby",
+      "displayName": "Istigobius goby",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "A small bottom-living fish with the widest diet in the pool. Functional group for the genus Istigobius, because the source gives no species name. Eats: Seaweeds, Zooplankton, Sphaeromatid isopods, Bristle worms, Skeleton shrimp. Trophic level 3.30 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 73.9
+      }
+    },
+    {
+      "id": "blennies",
+      "displayName": "Rockpool blennies",
+      "kind": "functional-group",
+      "trophicLevel": 2.75,
+      "functionalRole": "top-consumer",
+      "description": "Small fishes that scrape seaweed and pick off isopods. Functional group pooling two source nodes (Antennablennius bifilum and Istiblennius edentulus), to fit the page limit; their foods and predators in the source are the same. Eats: Seaweeds, Sphaeromatid isopods. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 70,
+        "y": 58.2
+      }
+    },
+    {
+      "id": "sphaeromatid-isopods",
+      "displayName": "Sphaeromatid isopods",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small crustaceans that can roll into a ball, eaten by all three fishes. Functional group pooling the family Sphaeromatidae, as the source does. Eats: Seaweeds, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 83,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "chthamalus-dentatus",
+      "displayName": "Chthamalus dentatus",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small barnacle that strains plankton from the water. Only the whelk is recorded eating it. Eats: Phytoplankton, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "sea-squirts",
+      "displayName": "Sea squirts",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Soft colonies on the rock that pump water through their bodies to strain out plankton. Functional group pooling two source nodes (Diplosoma modestum and Aplidium lubricum), to fit the page limit; their foods and predators in the source are the same. Eats: Phytoplankton, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 17,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "sea-cucumber",
+      "displayName": "Holothuria cinerascens",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A sea cucumber that wedges itself under rocks and catches plankton with its tentacles. Eats: Phytoplankton, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "zoanthid-and-ostracods",
+      "displayName": "Zoanthid & ostracods",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two very different small animals that both live on plankton. Functional group pooling two source nodes (the coral-like Isaurus tuberculatus and the seed shrimps, Ostracoda), to fit the page limit; their foods and predators in the source are the same. Eats: Phytoplankton, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 39,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "bryozoans",
+      "displayName": "Bryozoans",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Moss-like colonies of tiny animals. The source records seaweeds as well as plankton as their food. Functional group pooling all of them, as the source does. Eats: Phytoplankton, Seaweeds, Zooplankton. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 51,
+        "y": 41.1
+      }
+    },
+    {
+      "id": "sponges",
+      "displayName": "Sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Sponges that strain phytoplankton from the water. Functional group pooling two source nodes (Hymeniacidon and Haliclona), to fit the page limit; their foods and predators in the source are the same. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "mussels",
+      "displayName": "Rock mussels",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small mussels among the seaweed, food for the whelk and the sea anemone. Functional group pooling two source nodes (Musculus and Septifer bilocularis), to fit the page limit; their foods and predators in the source are the same. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Worms in the seaweed and sand of the pool, food for 4 other animals. Functional group pooling all polychaetes, as the source does. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "oligochaete-worms",
+      "displayName": "Oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Small worms in the sand of the pool. Functional group pooling all of them, as the source does. The source records them eating each other, which is not drawn. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "brittle-stars",
+      "displayName": "Brittle stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Starfish relatives with long thin arms. Functional group pooling all Ophiurida, as the source does. Eats: Seaweeds, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "shore-crab",
+      "displayName": "Metopograpsus messor",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A quick flat crab of rocky shores that feeds mostly on seaweed. Eats: Seaweeds, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "pen-shells-and-worm-snail",
+      "displayName": "Pen shells & worm snails",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two molluscs that stay in one place and catch plankton. Functional group pooling two source nodes (the pen shell family Pinnidae and the worm snail Dendropoma tholia), to fit the page limit; their foods and predators in the source are the same. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "keyhole-limpet",
+      "displayName": "Diodora keyhole limpets",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Limpets with a hole at the top of the shell, feeding on seaweeds and sponges. Functional group for the genus Diodora, because the source gives no species name. Eats: Seaweeds, Sponges. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "starfish",
+      "displayName": "Parvulastra exigua",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny starfish that grazes on seaweeds. Eats: Seaweeds. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 40,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "hermit-crab-and-snails",
+      "displayName": "Hermit crab & small snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small grazers of the pool. Functional group pooling three source nodes (the hermit crab Clibanarius virescens and the snail families Rissoidae and Littorinidae), to fit the page limit; their foods and predators in the source are the same. Eats: Seaweeds. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 36.7
+      }
+    },
+    {
+      "id": "skeleton-shrimp",
+      "displayName": "Skeleton shrimp",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A thin, stick-like amphipod that clings to seaweed (Orthoprotella mayeri). The source also records it eating its own kind, which is not drawn. Eats: Seaweeds, Sponges, Bristle worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Orthoprotella mayeri"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "thalessa-savignyi",
+      "displayName": "Thalessa savignyi",
+      "kind": "species",
+      "trophicLevel": 3.83,
+      "functionalRole": "top-consumer",
+      "description": "A whelk that drills into mussels and barnacles. Eats: Chthamalus dentatus, Rock mussels, Bristle worms. Trophic level 3.83 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 89.1
+      }
+    },
+    {
+      "id": "conus-tinianus",
+      "displayName": "Conus tinianus",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A cone snail that hunts bristle worms with a venomous dart. Worms are its only recorded prey. Eats: Bristle worms. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "anemonia-natalensis",
+      "displayName": "Anemonia natalensis",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A sea anemone that catches small animals with stinging tentacles. Eats: Rock mussels, Skeleton shrimp. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "goby",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "goby",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "goby",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "goby",
+      "qualitative": true
+    },
+    {
+      "prey": "skeleton-shrimp",
+      "predator": "goby",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "sphaeromatid-isopods",
+      "predator": "blennies",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sphaeromatid-isopods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "chthamalus-dentatus",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "chthamalus-dentatus",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sea-squirts",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-squirts",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sea-cucumber",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sea-cucumber",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zoanthid-and-ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "zoanthid-and-ostracods",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bryozoans",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "bryozoans",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bryozoans",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sponges",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "brittle-stars",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "brittle-stars",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "pen-shells-and-worm-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "keyhole-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "keyhole-limpet",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "starfish",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "hermit-crab-and-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "skeleton-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "skeleton-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "skeleton-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "chthamalus-dentatus",
+      "predator": "thalessa-savignyi",
+      "qualitative": true
+    },
+    {
+      "prey": "mussels",
+      "predator": "thalessa-savignyi",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "thalessa-savignyi",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "conus-tinianus",
+      "qualitative": true
+    },
+    {
+      "prey": "mussels",
+      "predator": "anemonia-natalensis",
+      "qualitative": true
+    },
+    {
+      "prey": "skeleton-shrimp",
+      "predator": "anemonia-natalensis",
+      "qualitative": true
+    }
+  ]
+}

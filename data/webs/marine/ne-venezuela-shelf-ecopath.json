@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "id": "ne-venezuela-shelf-ecopath",
+    "name": "Northeastern Venezuela Shelf",
+    "location": "Caribbean shelf of north-eastern Venezuela, from Cariaco to Paria",
+    "biome": "marine",
+    "lat": 10.75,
+    "lng": -64.0,
+    "provenance": "composite",
+    "tagline": "Where the trade winds pull up cold water, sardines carry the plankton’s energy to jacks, barracudas and sharks",
+    "citations": [
+      "Mendoza, J.J. (1993). A preliminary biomass budget for the northeastern Venezuela shelf ecosystem. In: Christensen, V. & Pauly, D. (eds), Trophic Models of Aquatic Ecosystems. ICLARM Conference Proceedings 26, Manila, pp. 285–297. https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf"
+    ],
+    "sourceUrl": "https://s3-us-west-2.amazonaws.com/legacy.seaaroundus/doc/Researcher%20Publications/dpauly/PDF/1993/Books%20and%20Chapters/TrophicModelsAquaticEcosystems.pdf",
+    "licenseNote": "Source & rights: Mendoza (1993), a chapter in an open conference volume. The diets are its Table 4 on page 292, and biomass is its Table 1.\nHow it was read: the volume is a scan. The table was read from the page image and then compared with the text layer of the scan by a separate script.\nNodes: the 16 source groups are kept one to one. None was merged or split.\nLinks: 61 weighted edges, none qualitative. 9 shares eaten within a group are left out: Small sharks 3%, Spanish mackerels & barracudas 2%, Snappers & groupers 2%, Jacks & scads 4%, Chub mackerel 3%, Squid 2%, Other bottom fishes 5%, Zooplankton 4%, Bottom invertebrates 13%. Another 2 shares are printed as .00 and are left out: Spanish mackerels & barracudas eats Other bottom fishes; Spanish mackerels & barracudas eats Croakers.\nWeights are not rescaled. The table is rounded to two decimals, so drawn diets add up to 0.87–1.00.\nHow sure the diets are: the author says most food studies in the area only describe what is eaten, so turning them into amounts took some guesswork, and the diets are only a guide.\nTrophic levels: calculated as 1 plus the diet-weighted mean level of the foods, including food within the group.\nBiomass: tonnes per square kilometre.\nA slip in the source: its Table 5 swaps the numbers of zooplankton and bottom animals. Table 4 and Table 1 agree with each other and are used here.\nPin: a point on the shelf between Margarita Island and the Araya and Paria peninsulas.\nBadge: composite, because the author drew the diets from many earlier studies.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "small-sharks",
+      "displayName": "Small sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.82,
+      "functionalRole": "top-consumer",
+      "description": "Smooth-hounds and similar sharks (the source takes the smalleye smooth-hound, Mustelus higmani, as an example). Large sharks and tunas also hunt here, but the source left them out for lack of data. Functional group pooling all of them, as the source does. Biomass metric: 0.082 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Bottom invertebrates 32%, Sardines & other small pelagic fishes 25%, Jacks & scads 15%, Croakers 7%, Snappers & groupers 6%, Other bottom fishes 6%, Spanish mackerels & barracudas 3%, Sea catfishes 2%, Grunts 2%. The table also gives 3% of feeding within the group itself, which is not drawn. Trophic level 3.82 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.082
+      },
+      "layout": {
+        "x": 71,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "mackerels-and-barracudas",
+      "displayName": "Spanish mackerels & barracudas",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters of the open water. Small pelagic fishes make up 74% of their diet. Functional group pooling both, called scombrids and barracudas in the source. Biomass metric: 0.55 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Sardines & other small pelagic fishes 74%, Jacks & scads 10%, Chub mackerel 6%, Squid 2%, Bottom invertebrates 2%, Snappers & groupers 1%, Sea catfishes 1%, Grunts 1%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 3.75 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.55
+      },
+      "layout": {
+        "x": 60,
+        "y": 91.9
+      }
+    },
+    {
+      "id": "snappers-and-groupers",
+      "displayName": "Snappers & groupers",
+      "kind": "functional-group",
+      "trophicLevel": 3.58,
+      "functionalRole": "top-consumer",
+      "description": "Prized food fishes of rocky bottoms. Functional group pooling all of them, as the source does. Biomass metric: 0.75 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Sardines & other small pelagic fishes 40%, Bottom invertebrates 40%, Jacks & scads 8%, Other bottom fishes 3%, Squid 2%, Sea catfishes 2%, Grunts 2%, Chub mackerel 1%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 3.58 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.75
+      },
+      "layout": {
+        "x": 37,
+        "y": 86.7
+      }
+    },
+    {
+      "id": "jacks",
+      "displayName": "Jacks & scads",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling hunters of plankton and small fish. Functional group pooling the family Carangidae, as the source does. Biomass metric: 6.67 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Zooplankton 50%, Sardines & other small pelagic fishes 37%, Bottom invertebrates 10%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 3.31 is calculated from this diet.",
+      "metrics": {
+        "biomass": 6.67
+      },
+      "layout": {
+        "x": 35,
+        "y": 78.4
+      }
+    },
+    {
+      "id": "chub-mackerel",
+      "displayName": "Chub mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "A schooling fish that eats plankton and small fish. The source bases this group on the chub mackerel (Scomber japonicus). Functional group, named only mackerel in the source. Biomass metric: 0.8 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Zooplankton 59%, Sardines & other small pelagic fishes 39%. The table also gives 3% of feeding within the group itself, which is not drawn. Trophic level 3.29 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.8
+      },
+      "layout": {
+        "x": 6,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Short-lived, fast-growing hunters. Functional group pooling all of them, as the source does. Biomass metric: 0.267 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Zooplankton 46%, Sardines & other small pelagic fishes 41%, Bottom invertebrates 11%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 3.31 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.267
+      },
+      "layout": {
+        "x": 21,
+        "y": 78.4
+      }
+    },
+    {
+      "id": "other-bottom-fishes",
+      "displayName": "Other bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Goatfishes and other fishes of the seabed. Functional group pooling all of them, as the source does. Biomass metric: 0.85 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Bottom invertebrates 62%, Sardines & other small pelagic fishes 18%, Seabed plants & algae 8%, Zooplankton 6%, Detritus 2%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 3.20 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.85
+      },
+      "layout": {
+        "x": 65,
+        "y": 75.1
+      }
+    },
+    {
+      "id": "catfishes",
+      "displayName": "Sea catfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Whiskered fishes that search muddy bottoms. Functional group pooling all of them, as the source does. Biomass metric: 0.38 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Bottom invertebrates 58%, Sardines & other small pelagic fishes 26%, Zooplankton 11%, Seabed plants & algae 2%, Detritus 2%, Other bottom fishes 1%. Trophic level 3.25 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.38
+      },
+      "layout": {
+        "x": 79,
+        "y": 76.6
+      }
+    },
+    {
+      "id": "grunts",
+      "displayName": "Grunts",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes named for the noise they make by grinding their teeth. Functional group pooling all of them, as the source does. Biomass metric: 0.48 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Bottom invertebrates 61%, Sardines & other small pelagic fishes 23%, Zooplankton 10%, Other bottom fishes 5%, Squid 1%. Trophic level 3.34 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.48
+      },
+      "layout": {
+        "x": 50,
+        "y": 79.4
+      }
+    },
+    {
+      "id": "croakers",
+      "displayName": "Croakers",
+      "kind": "functional-group",
+      "trophicLevel": 3.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom fishes that drum with their swim bladders. Functional group pooling all of them, as the source does. Biomass metric: 0.23 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Bottom invertebrates 68%, Sardines & other small pelagic fishes 20%, Zooplankton 10%, Other bottom fishes 2%. Trophic level 3.29 is calculated from this diet.",
+      "metrics": {
+        "biomass": 0.23
+      },
+      "layout": {
+        "x": 94,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "small-pelagic-fishes",
+      "displayName": "Sardines & other small pelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "The link between plankton and most of the hunters here. The Spanish sardine leads this group and the local fishery. Functional group pooling all of them, as the source does. Biomass metric: 33.3 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Zooplankton 56%, Phytoplankton 44%. Trophic level 2.58 is calculated from this diet.",
+      "metrics": {
+        "biomass": 33.3
+      },
+      "layout": {
+        "x": 32,
+        "y": 56.2
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.04,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Biomass metric: 8.16 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 95%, Seabed plants & algae 1%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 2.04 is calculated from this diet.",
+      "metrics": {
+        "biomass": 8.16
+      },
+      "layout": {
+        "x": 41,
+        "y": 39.7
+      }
+    },
+    {
+      "id": "bottom-animals",
+      "displayName": "Bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.21,
+      "functionalRole": "primary-consumer",
+      "description": "Shellfish, worms, crabs and other animals of the seabed. Functional group pooling all of them, called heterotrophic benthos in the source. Biomass metric: 13.4 t/km² (Table 1 of the source). Diet by weight, from Table 4 of the source: Seabed plants & algae 37%, Detritus 25%, Phytoplankton 20%, Zooplankton 5%. The table also gives 13% of feeding within the group itself, which is not drawn. Trophic level 2.21 is calculated from this diet.",
+      "metrics": {
+        "biomass": 13.4
+      },
+      "layout": {
+        "x": 67,
+        "y": 44.9
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, fed by cold deep water that the trade winds draw up along this coast. Functional group pooling all of it, as the source does. Biomass metric: 45 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 45.0
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bottom-plants",
+      "displayName": "Seabed plants & algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Plants and algae that grow on the bottom. Functional group pooling all of them, called benthic producers in the source. Biomass metric: 11.2 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 11.2
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter on the seabed. Functional group pooling all of it, as the source does. Biomass metric: 135 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 135.0
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "mackerels-and-barracudas",
+      "predator": "small-sharks",
+      "weight": 0.03
+    },
+    {
+      "prey": "snappers-and-groupers",
+      "predator": "small-sharks",
+      "weight": 0.06
+    },
+    {
+      "prey": "jacks",
+      "predator": "small-sharks",
+      "weight": 0.15
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "small-sharks",
+      "weight": 0.06
+    },
+    {
+      "prey": "catfishes",
+      "predator": "small-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "grunts",
+      "predator": "small-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "croakers",
+      "predator": "small-sharks",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "small-sharks",
+      "weight": 0.25
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "small-sharks",
+      "weight": 0.32
+    },
+    {
+      "prey": "snappers-and-groupers",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.01
+    },
+    {
+      "prey": "jacks",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.1
+    },
+    {
+      "prey": "chub-mackerel",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.06
+    },
+    {
+      "prey": "squid",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.02
+    },
+    {
+      "prey": "catfishes",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.01
+    },
+    {
+      "prey": "grunts",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.74
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "mackerels-and-barracudas",
+      "weight": 0.02
+    },
+    {
+      "prey": "jacks",
+      "predator": "snappers-and-groupers",
+      "weight": 0.08
+    },
+    {
+      "prey": "chub-mackerel",
+      "predator": "snappers-and-groupers",
+      "weight": 0.01
+    },
+    {
+      "prey": "squid",
+      "predator": "snappers-and-groupers",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "snappers-and-groupers",
+      "weight": 0.03
+    },
+    {
+      "prey": "catfishes",
+      "predator": "snappers-and-groupers",
+      "weight": 0.02
+    },
+    {
+      "prey": "grunts",
+      "predator": "snappers-and-groupers",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "snappers-and-groupers",
+      "weight": 0.4
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "snappers-and-groupers",
+      "weight": 0.4
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "jacks",
+      "weight": 0.37
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jacks",
+      "weight": 0.5
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "jacks",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "chub-mackerel",
+      "weight": 0.39
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "chub-mackerel",
+      "weight": 0.59
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "squid",
+      "weight": 0.41
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "squid",
+      "weight": 0.46
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "squid",
+      "weight": 0.11
+    },
+    {
+      "prey": "squid",
+      "predator": "grunts",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "grunts",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "grunts",
+      "weight": 0.23
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "grunts",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "grunts",
+      "weight": 0.61
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "other-bottom-fishes",
+      "weight": 0.18
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-bottom-fishes",
+      "weight": 0.06
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-bottom-fishes",
+      "weight": 0.62
+    },
+    {
+      "prey": "bottom-plants",
+      "predator": "other-bottom-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "catfishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "catfishes",
+      "weight": 0.26
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "catfishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "catfishes",
+      "weight": 0.58
+    },
+    {
+      "prey": "bottom-plants",
+      "predator": "catfishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "detritus",
+      "predator": "catfishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "croakers",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "croakers",
+      "weight": 0.2
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "croakers",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "croakers",
+      "weight": 0.68
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.56
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.44
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.95
+    },
+    {
+      "prey": "bottom-plants",
+      "predator": "zooplankton",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-animals",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-animals",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-plants",
+      "predator": "bottom-animals",
+      "weight": 0.37
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-animals",
+      "weight": 0.25
+    }
+  ]
+}
