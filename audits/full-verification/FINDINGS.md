@@ -13,10 +13,10 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 ### F033. The species names in the source file do not belong to its links, so almost every link in this web is attached to the wrong animal
 
 - **Where:** little-rock-lake
-- **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by about 90 taxa, as detritus should be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
+- **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (7)
+## High (8)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -59,6 +59,12 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** tuesday-lake
 - **Evidence:** Web location 'Tuesday Lake, Wisconsin, USA'; the note says cheddar's 'Tuesday Lake, Michigan' is wrong and that the literature places it in Vilas County, Wisconsin. The web's own cited paper, Cohen, Jonsson & Carpenter (2003), abstract: 'a small lake: Tuesday Lake, Michigan, United States' (PMC149910).
 - **Proposed fix:** Set the location to Michigan, USA and delete the sentence that calls the source wrong. Recheck the pin (46.23, -89.53; the dataset gives 46.2167, -89.5333).
+
+### F034. Built from the authors' draft diets although the finished diet table is open to download
+
+- **Where:** azores-open-ocean-ewe
+- **Evidence:** licenseNote: 'The finished table is a separate supplement that could not be opened'. It opens: Supplementary Table 1 (Table 1.docx, sha256 9519966b...e8fe1fc, listed by the journal's own supplement service for article 217514); the table is two pictures whose text can be read by script (scripts/azores.py). It has 406 entries, every column adds to 0.996-1.002, and it returns all 45 printed trophic levels within 0.02. Pooled the way the web pools, it gives 170 links against the web's 163: 12 links are missing (e.g. small open-water fish -> shore fish 0.057, tunas -> silver scabbardfish & others 0.100), 5 drawn links are not in it (shore fish and small open-water fish -> alfonsinos, small open-water fish -> blackspot seabream, seabirds and dolphins -> toothed whales) and 25 weights differ by more than 0.02 (e.g. slope fish -> silver scabbardfish & others 0.353 in the web, 0.147 in the table).
+- **Proposed fix:** Rebuild the web from Supplementary Table 1 and rewrite the note.
 
 ## Medium (8)
 

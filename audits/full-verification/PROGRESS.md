@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 56 | 8 | 6 | 0 | 56 | 0 | 124 |
+| A. Web: source links and weights rebuilt | 250 | 59 | 9 | 6 | 0 | 58 | 0 | 118 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 64 | 9 | 6 | 0 | 56 | 0 | 6293 |
+| **Total** | 6428 | 67 | 10 | 6 | 0 | 58 | 0 | 6287 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -81,7 +81,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | PASS | 78 links and weights rebuilt from Table S4: 0 differences. |
 | yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | PASS | 90 links rebuilt from Table 2 p.151; 0 differences |
 | ythan-estuary | data/webs/estuary/ythan-estuary.json | NEEDS FIXES | 127/127 links and trophic levels match GATEWAy's copy; the web read cheddar. Low text findings |
-| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
+| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | PASS | 148/148 weights and all trophic levels equal Tables 2 and 4 (zuari.py) |
 | atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
 | bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | broadstone-stream | data/webs/freshwater/broadstone-stream.json | PARTIAL | GATEWAy holds a different version (107 links); the web uses cheddar pHWebs, still to open |
@@ -91,7 +91,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| great-slave-lake | data/webs/freshwater/great-slave-lake.json | not started |  |
+| great-slave-lake | data/webs/freshwater/great-slave-lake.json | PASS | 77/77 weights and all trophic levels equal Tables 2-3 (great_slave.py) |
 | gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | PASS | 108 links rebuilt from S3 (534 links) + corrected S1 names; self 3, within 2; TLs and counts match |
 | hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
@@ -145,7 +145,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PARTIAL | 38 links match Olff 2009 Fig 5a; Hunt 1987 and van Altena Table A1 (biomass) not opened |
 | aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | not started |  |
 | angola-shelf | data/webs/marine/angola-shelf.json | not started |  |
-| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | not started |  |
+| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | NEEDS FIXES | Draft diets in Data Sheet 1 are transcribed correctly, but the finished table (Supp. Table 1) is open and differs: 12 links missing, 5 extra, 25 weights off (azores.py) |
 | baffin-bay | data/webs/marine/baffin-bay.json | not started |  |
 | baltic-sea | data/webs/marine/baltic-sea.json | NEEDS FIXES | 48 links rebuilt from Table S2: weights match; 2 undisclosed tiny omissions. |
 | banc-darguin | data/webs/marine/banc-darguin.json | NEEDS FIXES | 188 links rebuilt from Table S2: weights match within 0.0026; 10 undisclosed tiny omissions. |
@@ -167,7 +167,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | NEEDS FIXES | 12 links supported by Reid 2013/Marsh 2012; isotope figures match Table 3; densities and sightings belong to field E9, not E2 |
 | eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
 | eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
-| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
+| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | PARTIAL | Report opened (Table 59 is an image); the web uses EcoBase #40; needs that file for a full comparison |
 | eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | 170 links rebuilt from Table 3a; the 5 misplaced printed cells confirmed on the page and disclosed; 0 differences |
 | eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | NEEDS FIXES | 157 links and weights rebuilt exactly from Table S2 csv + Table 4; 1 disclosed tiny omission; 'Diet by weight' wording wrong |
@@ -184,7 +184,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | PASS | 204 links rebuilt from Tables 30-32; 0 differences; 10 rounded-away shares disclosed |
 | independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
 | java-sea | data/webs/marine/java-sea.json | PASS | 174 links rebuilt from Table 3 p.306; 0 differences; misprint handling and trace cells disclosed |
-| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | PASS | Typed from the scanned Table 3; the disclosed column repair makes every column sum to 1 and returns every printed trophic level (karnataka.py) |
 | kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | PASS | 134 links/weights rebuilt exactly from Data Sheet 1 Tables A1/A2 |
 | kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | PASS | 141 links and weights rebuilt from S3 Table: 0 differences. |
 | lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | PASS | 171 links rebuilt from Table 3; 0 weight differences; one 0.004% share dropped without saying so |
@@ -201,7 +201,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | north-west-shelf | data/webs/marine/north-west-shelf.json | PASS | 182 links rebuilt from Table 4.5.1; 0 differences; TLs and biomass match Table 7.2.1 |
 | northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
 | northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PARTIAL | Report tables opened: the drawn diets are close to but not equal to the report's estimates (e.g. large cod: capelin+sand lance 60.8% vs 56.5%). The web uses EcoBase #116; needs that file |
 | northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | not started |  |
 | northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
 | northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
