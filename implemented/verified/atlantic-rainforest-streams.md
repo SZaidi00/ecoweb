@@ -1,6 +1,6 @@
 # Verification — Atlantic Forest streams, Cananéia (Stage 2 of 3)
 
-**Verified:** 2026-12-21 · **Research file:** `verified/atlantic-rainforest-streams-research.md` (moved from `researched/atlantic-rainforest-streams.md`) · **Previous record:** appendix-tier confirmation in `verified/tropical-terrestrial.md` (superseded for this candidate; that file retains the other tropical-terrestrial verdicts).
+**Verified:** 2026-12-21 · **Research file:** `verified/atlantic-rainforest-streams-research.md` (moved from `researched/atlantic-rainforest-streams.md`) · **Previous record:** appendix-tier confirmation in `implemented/verified/tropical-terrestrial.md` (superseded for this candidate; that file retains the other tropical-terrestrial verdicts).
 
 ## Verdict table
 

@@ -1,0 +1,999 @@
+{
+  "meta": {
+    "id": "eritrea-reef-ecopath",
+    "name": "Eritrean Red Sea Reefs",
+    "location": "Dahlak Archipelago, Eritrea",
+    "biome": "marine",
+    "lat": 15.7,
+    "lng": 40.1,
+    "provenance": "composite",
+    "tagline": "Coral reefs in the Red Sea where dead organic matter feeds 13 of the 16 animal groups",
+    "citations": [
+      "Tsehaye, I. & Nagelkerke, L.A.J. (2008). Exploring optimal fishing scenarios for the multispecies artisanal fisheries of Eritrea using a trophic model. Ecological Modelling 212(3–4): 319–333. https://doi.org/10.1016/j.ecolmodel.2007.10.044",
+      "Tsehaye, I. (2007). Monitoring fisheries in data-limited situations: a case study of the artisanal reef fisheries of Eritrea. PhD thesis, Wageningen University, Chapter 5. https://edepot.wur.nl/121917"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2007.10.044",
+    "licenseNote": "Source & rights: the journal paper is behind a paywall. The same text is Chapter 5 of the first author’s open PhD thesis (https://edepot.wur.nl/121917, PDF of 3,497,801 bytes), marked as in press. All values come from the thesis and are given as facts with full attribution.\nWhere the links come from: Table 2 (printed p. 118), the diet matrix. Rows are prey and columns are predators. Every column adds up to 1.00; crustaceans add up to 1.001 because of rounding.\nNodes: the 19 model groups are kept one to one. None was merged or split. Some group names are put into plainer words.\nLinks: 138 weighted edges, none qualitative. 12 self-feeding cells are left out by house convention: Groupers, snappers & emperors 1%, Jacks & sharks 0.5%, Mackerels, tunas & barracudas 2%, Carnivorous reef fishes 1%, Small omnivorous reef fishes 0.9%, Cephalopods 10%, Echinoderms 1%, Crustaceans 1%, Molluscs & worms 1%, Meiobenthos 6%, Decomposers & microfauna 5%, Corals & other attached animals 1%. Weights are not rescaled, so drawn diets add up to 0.90–1.00.\nTrophic levels and biomass: as printed in Table 1 (printed p. 114). Biomass is in t/km²; for most of the invertebrate groups it was estimated by the model, not measured. The diets give back every printed level to within 0.01.\nPeriod: 1998. The model covers about 6,000 km² of reefs and nearby waters. The pin is a representative point in the Dahlak islands, where most of the reefs are.\nProvenance: composite. The authors examined the stomachs of the main fish species themselves, and took the diets of all other animals from studies of reefs elsewhere.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "large-reef-hunters",
+      "displayName": "Groupers, snappers & emperors",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Big bottom-living fishes of the reef, a main target of the local fishery. They hunt other fishes, crustaceans and squid. Functional group pooling the \"large reef demersals\", as the source does. Biomass metric: 3.4 t/km² (Table 1). Diet by weight, from Table 2: Carnivorous reef fishes 20%, Small plant-eating reef fishes 17%, Small omnivorous reef fishes 14%, Crustaceans 13.7%, Large plant-eating reef fishes 13%, Plankton-eating reef fishes 13%, Molluscs & worms 3.3%, Jacks & sharks 2%, Cephalopods 2%, Mackerels, tunas & barracudas 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.79 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 3.4
+      },
+      "layout": {
+        "x": 63,
+        "y": 88.0
+      }
+    },
+    {
+      "id": "near-reef-pelagics",
+      "displayName": "Jacks & sharks",
+      "kind": "functional-group",
+      "trophicLevel": 3.67,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters that swim in open water close to the reef and hunt fishes, crustaceans, molluscs and worms. Functional group pooling the \"near-reef pelagics\", as the source does. Biomass metric: 3 t/km² (Table 1). Diet by weight, from Table 2: Molluscs & worms 28.3%, Crustaceans 16.9%, Large plant-eating reef fishes 13%, Small omnivorous reef fishes 13%, Carnivorous reef fishes 10.9%, Plankton-eating reef fishes 8.7%, Mackerels, tunas & barracudas 3.3%, Cephalopods 2.2%, Groupers, snappers & emperors 2.1%, Small plant-eating reef fishes 1.1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.67 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 3.0
+      },
+      "layout": {
+        "x": 37,
+        "y": 84.5
+      }
+    },
+    {
+      "id": "large-pelagics",
+      "displayName": "Mackerels, tunas & barracudas",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The highest hunters of the web, living mostly on smaller fishes. Functional group pooling the \"large pelagics\", as the source does. Biomass metric: 3.9 t/km² (Table 1). Diet by weight, from Table 2: Plankton-eating reef fishes 34.8%, Small omnivorous reef fishes 21.7%, Crustaceans 12.3%, Carnivorous reef fishes 11.2%, Large plant-eating reef fishes 9.8%, Groupers, snappers & emperors 2%, Jacks & sharks 2%, Cephalopods 2%, Small plant-eating reef fishes 1.1%, Molluscs & worms 1.1%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 4 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 3.9
+      },
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "carnivorous-reef-fishes",
+      "displayName": "Carnivorous reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Wrasses, grunts, goatfishes and squirrelfishes, with the widest diet in the web, taking 15 other kinds of food. Functional group pooling the \"carnivorous fish\", as the source does. Biomass metric: 9 t/km² (Table 1). Diet by weight, from Table 2: Crustaceans 25.4%, Molluscs & worms 20%, Meiobenthos 14%, Decomposers & microfauna 12%, Detritus 10%, Small omnivorous reef fishes 7%, Corals & other attached animals 5%, Large plant-eating reef fishes 1.1%, Small plant-eating reef fishes 1.1%, Echinoderms 1.1%, Plankton-eating reef fishes 1%, Cephalopods 1%, Groupers, snappers & emperors 0.1%, Jacks & sharks 0.1%, Mackerels, tunas & barracudas 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.22 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 9.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 71.6
+      }
+    },
+    {
+      "id": "large-herbivorous-reef-fishes",
+      "displayName": "Large plant-eating reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.27,
+      "functionalRole": "primary-consumer",
+      "description": "Mainly parrotfishes, which graze algae from the reef and also take dead matter and small animals. Functional group pooling the large herbivorous reef fishes, as the source does. Biomass metric: 3.45 t/km² (Table 1). Diet by weight, from Table 2: Bottom-living algae 56.6%, Detritus 20%, Crustaceans 5%, Molluscs & worms 4%, Echinoderms 3%, Phytoplankton 3%, Meiobenthos 2%, Decomposers & microfauna 2%, Corals & other attached animals 2%, Zooplankton 2%, Small omnivorous reef fishes 0.1%, Small plant-eating reef fishes 0.1%, Plankton-eating reef fishes 0.1%, Cephalopods 0.1%. Trophic level 2.27 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 3.45
+      },
+      "layout": {
+        "x": 45,
+        "y": 44.4
+      }
+    },
+    {
+      "id": "small-omnivorous-reef-fishes",
+      "displayName": "Small omnivorous reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Butterflyfishes, angelfishes and damselfishes, which eat a bit of nearly everything on the reef. Functional group pooling the small omnivorous reef fishes, as the source does. Biomass metric: 10.38 t/km² (Table 1). Diet by weight, from Table 2: Detritus 30.4%, Molluscs & worms 16%, Bottom-living algae 10%, Corals & other attached animals 9.4%, Crustaceans 8%, Meiobenthos 5%, Decomposers & microfauna 5%, Zooplankton 4.5%, Echinoderms 4%, Cephalopods 3%, Plankton-eating reef fishes 2%, Small plant-eating reef fishes 1.8%. The table also gives 0.9% of feeding within the group itself, which is not drawn. Trophic level 2.79 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 10.38
+      },
+      "layout": {
+        "x": 32,
+        "y": 59.3
+      }
+    },
+    {
+      "id": "small-herbivorous-reef-fishes",
+      "displayName": "Small plant-eating reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Surgeonfishes and rabbitfishes, small grazers that live on bottom algae and dead matter. Functional group pooling the small herbivorous reef fishes, as the source does. Biomass metric: 7.3 t/km² (Table 1). Diet by weight, from Table 2: Bottom-living algae 55%, Detritus 20%, Molluscs & worms 8%, Crustaceans 5%, Echinoderms 3%, Meiobenthos 2%, Decomposers & microfauna 2%, Corals & other attached animals 2%, Zooplankton 2%, Phytoplankton 1%. Trophic level 2.3 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 7.3
+      },
+      "layout": {
+        "x": 79,
+        "y": 45.3
+      }
+    },
+    {
+      "id": "plankton-eating-fishes",
+      "displayName": "Plankton-eating reef fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fusiliers, chromis, soldierfishes, cardinalfishes and sweepers, which pick zooplankton and crustaceans from the water. Functional group pooling the planktivorous fishes, as the source does. Biomass metric: 7.95 t/km² (Table 1). Diet by weight, from Table 2: Zooplankton 58%, Crustaceans 32%, Meiobenthos 6%, Detritus 2%, Molluscs & worms 1%, Decomposers & microfauna 1%. Trophic level 3.3 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 7.95
+      },
+      "layout": {
+        "x": 54,
+        "y": 73.9
+      }
+    },
+    {
+      "id": "cephalopods",
+      "displayName": "Cephalopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.38,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squids and octopuses, hunting mostly molluscs, worms and zooplankton. Functional group pooling all of them, as the source does. Biomass metric: 7.61 t/km² (Table 1). Diet by weight, from Table 2: Molluscs & worms 27%, Zooplankton 20%, Crustaceans 15%, Meiobenthos 10%, Plankton-eating reef fishes 7%, Decomposers & microfauna 5%, Detritus 5%, Small omnivorous reef fishes 1%. The table also gives 10% of feeding within the group itself, which is not drawn. Trophic level 3.38 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 7.61
+      },
+      "layout": {
+        "x": 80,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea urchins, starfish and sea cucumbers. Functional group pooling all of them, as the source does. Biomass metric: 22.35 t/km² (Table 1). Diet by weight, from Table 2: Detritus 37%, Bottom-living algae 30%, Corals & other attached animals 9%, Meiobenthos 8%, Decomposers & microfauna 7%, Crustaceans 4%, Molluscs & worms 4%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.39 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 22.35
+      },
+      "layout": {
+        "x": 24,
+        "y": 47.8
+      }
+    },
+    {
+      "id": "crustaceans",
+      "displayName": "Crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.57,
+      "functionalRole": "intermediate-consumer",
+      "description": "Everything from small sandhoppers to shrimps, lobsters and crabs, food for 11 other groups. Functional group pooling all of them, as the source does. Biomass metric: 47.48 t/km² (Table 1). Diet by weight, from Table 2: Detritus 36.9%, Meiobenthos 20%, Decomposers & microfauna 12.4%, Bottom-living algae 10%, Phytoplankton 6%, Zooplankton 5.4%, Corals & other attached animals 2.7%, Small plant-eating reef fishes 1.7%, Small omnivorous reef fishes 1%, Cephalopods 1%, Echinoderms 1%, Molluscs & worms 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.57 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 47.48
+      },
+      "layout": {
+        "x": 68,
+        "y": 53.0
+      }
+    },
+    {
+      "id": "molluscs-and-worms",
+      "displayName": "Molluscs & worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Snails, bivalves and worms, living mainly on dead matter. Functional group pooling all of them, as the source does. Biomass metric: 18.8 t/km² (Table 1). Diet by weight, from Table 2: Detritus 80%, Bottom-living algae 5.7%, Meiobenthos 4%, Corals & other attached animals 4%, Decomposers & microfauna 2.7%, Echinoderms 1%, Crustaceans 1%, Zooplankton 0.6%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.17 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 18.8
+      },
+      "layout": {
+        "x": 55,
+        "y": 41.5
+      }
+    },
+    {
+      "id": "meiobenthos",
+      "displayName": "Meiobenthos",
+      "kind": "functional-group",
+      "trophicLevel": 2.14,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny animals of the sand, mainly bristle worms and roundworms. Functional group pooling all of them, as the source does. Biomass metric: 42.04 t/km² (Table 1). Diet by weight, from Table 2: Detritus 84%, Zooplankton 4%, Bottom-living algae 4%, Decomposers & microfauna 1%, Corals & other attached animals 1%. The table also gives 6% of feeding within the group itself, which is not drawn. Trophic level 2.14 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 42.04
+      },
+      "layout": {
+        "x": 69,
+        "y": 40.7
+      }
+    },
+    {
+      "id": "decomposers",
+      "displayName": "Decomposers & microfauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Bacteria and foraminiferans that break down dead matter, which is 90% of their diet. Functional group pooling all of them, as the source does. Biomass metric: 50 t/km² (Table 1). Diet by weight, from Table 2: Detritus 90%, Zooplankton 5%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.12 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 50.0
+      },
+      "layout": {
+        "x": 6,
+        "y": 40.1
+      }
+    },
+    {
+      "id": "sessile-animals",
+      "displayName": "Corals & other attached animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Corals, sponges, sea anemones and sea squirts fixed to the reef, with the largest biomass of any animal group here. The model gives them a diet of 85% dead matter; it does not describe the food corals get from algae inside them. Functional group pooling all sessile animals, as the source does. Biomass metric: 500 t/km² (Table 1). Diet by weight, from Table 2: Detritus 85%, Phytoplankton 5%, Bottom-living algae 5%, Zooplankton 2%, Meiobenthos 1%, Decomposers & microfauna 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.06 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 500.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 38.4
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.22,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals that eat algae and dead matter. Functional group pooling all of them, as the source does. Biomass metric: 24 t/km² (Table 1). Diet by weight, from Table 2: Phytoplankton 50%, Detritus 30%, Decomposers & microfauna 20%. Trophic level 2.22 is the value printed in Table 1.",
+      "metrics": {
+        "biomass": 24.0
+      },
+      "layout": {
+        "x": 94,
+        "y": 43.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae. Functional group pooling all of it, as the source does. Biomass metric: 20.5 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 20.5
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "benthic-algae",
+      "displayName": "Bottom-living algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seaweeds, turf algae and crusts growing on and around the reef. Functional group pooling all benthic algae, as the source does. Biomass metric: 740 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 740.0
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter, eaten directly by 13 of the 16 animal groups. Functional group pooling all of it, as the source does. Biomass metric: 800 t/km² (Table 1). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 800.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "near-reef-pelagics",
+      "predator": "large-reef-hunters",
+      "weight": 0.02
+    },
+    {
+      "prey": "large-pelagics",
+      "predator": "large-reef-hunters",
+      "weight": 0.01
+    },
+    {
+      "prey": "carnivorous-reef-fishes",
+      "predator": "large-reef-hunters",
+      "weight": 0.2
+    },
+    {
+      "prey": "large-herbivorous-reef-fishes",
+      "predator": "large-reef-hunters",
+      "weight": 0.13
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "large-reef-hunters",
+      "weight": 0.14
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "large-reef-hunters",
+      "weight": 0.17
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "large-reef-hunters",
+      "weight": 0.13
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-reef-hunters",
+      "weight": 0.02
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "large-reef-hunters",
+      "weight": 0.137
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "large-reef-hunters",
+      "weight": 0.033
+    },
+    {
+      "prey": "large-reef-hunters",
+      "predator": "near-reef-pelagics",
+      "weight": 0.021
+    },
+    {
+      "prey": "large-pelagics",
+      "predator": "near-reef-pelagics",
+      "weight": 0.033
+    },
+    {
+      "prey": "carnivorous-reef-fishes",
+      "predator": "near-reef-pelagics",
+      "weight": 0.109
+    },
+    {
+      "prey": "large-herbivorous-reef-fishes",
+      "predator": "near-reef-pelagics",
+      "weight": 0.13
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "near-reef-pelagics",
+      "weight": 0.13
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "near-reef-pelagics",
+      "weight": 0.011
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "near-reef-pelagics",
+      "weight": 0.087
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "near-reef-pelagics",
+      "weight": 0.022
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "near-reef-pelagics",
+      "weight": 0.169
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "near-reef-pelagics",
+      "weight": 0.283
+    },
+    {
+      "prey": "large-reef-hunters",
+      "predator": "large-pelagics",
+      "weight": 0.02
+    },
+    {
+      "prey": "near-reef-pelagics",
+      "predator": "large-pelagics",
+      "weight": 0.02
+    },
+    {
+      "prey": "carnivorous-reef-fishes",
+      "predator": "large-pelagics",
+      "weight": 0.112
+    },
+    {
+      "prey": "large-herbivorous-reef-fishes",
+      "predator": "large-pelagics",
+      "weight": 0.098
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "large-pelagics",
+      "weight": 0.217
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "large-pelagics",
+      "weight": 0.011
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "large-pelagics",
+      "weight": 0.348
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-pelagics",
+      "weight": 0.02
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "large-pelagics",
+      "weight": 0.123
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "large-pelagics",
+      "weight": 0.011
+    },
+    {
+      "prey": "large-reef-hunters",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "near-reef-pelagics",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "large-pelagics",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "large-herbivorous-reef-fishes",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.011
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.254
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.14
+    },
+    {
+      "prey": "decomposers",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.12
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "carnivorous-reef-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "decomposers",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.566
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-herbivorous-reef-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.16
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "decomposers",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.094
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.045
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-omnivorous-reef-fishes",
+      "weight": 0.304
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "decomposers",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.55
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-herbivorous-reef-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.32
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.06
+    },
+    {
+      "prey": "decomposers",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.58
+    },
+    {
+      "prey": "detritus",
+      "predator": "plankton-eating-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "cephalopods",
+      "weight": 0.01
+    },
+    {
+      "prey": "plankton-eating-fishes",
+      "predator": "cephalopods",
+      "weight": 0.07
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.15
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "cephalopods",
+      "weight": 0.27
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "cephalopods",
+      "weight": 0.1
+    },
+    {
+      "prey": "decomposers",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "echinoderms",
+      "weight": 0.04
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "echinoderms",
+      "weight": 0.04
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "echinoderms",
+      "weight": 0.08
+    },
+    {
+      "prey": "decomposers",
+      "predator": "echinoderms",
+      "weight": 0.07
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "echinoderms",
+      "weight": 0.09
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "echinoderms",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.37
+    },
+    {
+      "prey": "small-omnivorous-reef-fishes",
+      "predator": "crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-herbivorous-reef-fishes",
+      "predator": "crustaceans",
+      "weight": 0.017
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "molluscs-and-worms",
+      "predator": "crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "crustaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "decomposers",
+      "predator": "crustaceans",
+      "weight": 0.124
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "crustaceans",
+      "weight": 0.027
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crustaceans",
+      "weight": 0.054
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crustaceans",
+      "weight": 0.06
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "crustaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "crustaceans",
+      "weight": 0.369
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "molluscs-and-worms",
+      "weight": 0.01
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "molluscs-and-worms",
+      "weight": 0.01
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "molluscs-and-worms",
+      "weight": 0.04
+    },
+    {
+      "prey": "decomposers",
+      "predator": "molluscs-and-worms",
+      "weight": 0.027
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "molluscs-and-worms",
+      "weight": 0.04
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "molluscs-and-worms",
+      "weight": 0.006
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "molluscs-and-worms",
+      "weight": 0.057
+    },
+    {
+      "prey": "detritus",
+      "predator": "molluscs-and-worms",
+      "weight": 0.8
+    },
+    {
+      "prey": "decomposers",
+      "predator": "meiobenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "sessile-animals",
+      "predator": "meiobenthos",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "meiobenthos",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "meiobenthos",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "meiobenthos",
+      "weight": 0.84
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "decomposers",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "decomposers",
+      "weight": 0.9
+    },
+    {
+      "prey": "meiobenthos",
+      "predator": "sessile-animals",
+      "weight": 0.01
+    },
+    {
+      "prey": "decomposers",
+      "predator": "sessile-animals",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sessile-animals",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "sessile-animals",
+      "weight": 0.05
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "sessile-animals",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "sessile-animals",
+      "weight": 0.85
+    },
+    {
+      "prey": "decomposers",
+      "predator": "zooplankton",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.3
+    }
+  ]
+}

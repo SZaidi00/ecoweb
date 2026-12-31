@@ -1,0 +1,932 @@
+{
+  "meta": {
+    "id": "north-sea-1981-ecopath",
+    "name": "North Sea in 1981",
+    "location": "North Sea between Britain, Norway, Denmark, Germany and the Netherlands",
+    "biome": "marine",
+    "lat": 55.5,
+    "lng": 3.855,
+    "provenance": "composite",
+    "tagline": "Built on 55,000 fish stomachs opened in 1981, the North Sea’s “Year of the Stomach”",
+    "citations": [
+      "Christensen, V. (1995). A model of trophic interactions in the North Sea in 1981, the Year of the Stomach. Dana 11(1): 1–28."
+    ],
+    "sourceUrl": "https://www.aqua.dtu.dk/-/media/56720210475242fba5d937efba37a577.pdf",
+    "licenseNote": "Source & rights: Christensen (1995), open report series of the Danish fisheries institute. Only its numbers are used here.\nDiets: Table 2 (page 7) for fish and larger animals, and Appendix 1 (pages 27–28) for the three groups of single-celled consumers. Biomass and food intake: Table 1.\nNodes: 29 source groups become 25. Echinoderms, polychaete worms and other bottom animals are joined, and so are plaice and sole, and the two smallest groups of algae.\nLinks: 103 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 2 nodes (Atlantic cod 1.7%, Whiting (Merlangius merlangus) 1.8%). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.98–1.00. The gaps are the parts left out, and the printed columns are rounded.\nTrophic levels: the source shows them only in a figure, so they are calculated here from its diets.\nBiomass: tonnes per square kilometre, which is the same number as the grams per square metre of the source. Copepods have none, because the source calls theirs an assumed value.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. Fish diets for cod, whiting, saithe, mackerel and haddock rest on about 55,000 stomachs sampled in 1981.\nPin: the middle of the model area. The North Sea is shared by several countries; this web is filed with England and Wales.\nBadge: composite. Many of the other diets come from earlier studies or qualified guesses, as Appendix 1 says.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "large-algae",
+      "displayName": "Larger drifting algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Diatoms and other algae of 0.02 to 0.2 millimetres. Functional group pooling all of them, called phytoplankton in the source. Biomass metric: 43 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 43.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tiny-algae",
+      "displayName": "Tiniest drifting algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae too small for copepods to catch in this model. Functional group pooling two source groups, photosynthetic nanoplankton and photosynthetic picoplankton. Biomass metric: 3.93 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 3.93
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter, including what dissolves in the water. It is the only food of the tiniest single-celled consumers here. Functional group pooling all of it, as the source does. Biomass metric: 50 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 50.0
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "tiny-grazers",
+      "displayName": "Bacteria-sized consumers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Single cells under two thousandths of a millimetre that live on dead matter. Functional group pooling all of them, called phagotrophic picoplankton in the source. Biomass metric: 1.4 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Detritus 100%. Trophic level 2.00 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 1.4
+      },
+      "layout": {
+        "x": 41,
+        "y": 29.1
+      }
+    },
+    {
+      "id": "small-flagellates",
+      "displayName": "Tiny hunting flagellates",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Single-celled hunters that eat still smaller cells. Functional group pooling all of them, called phagotrophic nanoplankton in the source. Biomass metric: 4.4 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Bacteria-sized consumers 60%, Tiniest drifting algae 40%. Trophic level 2.60 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 4.4
+      },
+      "layout": {
+        "x": 24,
+        "y": 41.8
+      }
+    },
+    {
+      "id": "ciliates",
+      "displayName": "Ciliates & other single-celled hunters",
+      "kind": "functional-group",
+      "trophicLevel": 2.96,
+      "functionalRole": "intermediate-consumer",
+      "description": "The link between the tiniest cells and the copepods. Functional group pooling ciliates, dinoflagellates and some very small animals, called phagotrophic microplankton in the source. Biomass metric: 11 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Tiny hunting flagellates 60%, Tiniest drifting algae 40%. Trophic level 2.96 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 11.0
+      },
+      "layout": {
+        "x": 41,
+        "y": 49.4
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small drifting crustaceans that feed the young and small fish. They are 70% of the food of sprat. Functional group pooling all of them, as the source does. Diet by weight, from Table 2 and Appendix 1 of the source: Larger drifting algae 47.5%, Ciliates & other single-celled hunters 47.5%, Detritus 5%. Trophic level 2.93 is calculated from the diets in the source.",
+      "layout": {
+        "x": 15,
+        "y": 48.8
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill",
+      "kind": "functional-group",
+      "trophicLevel": 3.85,
+      "functionalRole": "top-consumer",
+      "description": "Shrimp-like swimmers. They are 57.5% of the food of herring. Functional group pooling all krill, called euphausiids in the source. Biomass metric: 9.1 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Copepods 70%, Other invertebrates 20%, Shrimps, crabs & other crustaceans 10%. Trophic level 3.85 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 9.1
+      },
+      "layout": {
+        "x": 24,
+        "y": 68.2
+      }
+    },
+    {
+      "id": "other-crustaceans",
+      "displayName": "Shrimps, crabs & other crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hard-shelled animals of the sea floor and the water above it. 12 other groups eat them, more than any other animal group here. Functional group pooling all crustaceans except copepods and krill, as the source does. Biomass metric: 16 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Detritus 55%, Worms, sea stars, clams & other bottom animals 15%, Larger drifting algae 15%, Ciliates & other single-celled hunters 15%. Trophic level 2.47 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 16.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 39.1
+      }
+    },
+    {
+      "id": "bottom-animals",
+      "displayName": "Worms, sea stars, clams & other bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.23,
+      "functionalRole": "primary-consumer",
+      "description": "The largest animal stock of the North Sea. Functional group pooling three source groups: echinoderms, polychaete worms and other macrobenthos. The source describes them together and gives them the same growth and feeding rates. Diets and trophic levels are averaged by how much each eats. Biomass metric: 105 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Detritus 76.76%, Larger drifting algae 11.62%, Ciliates & other single-celled hunters 11.62%. Trophic level 2.23 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 105.0
+      },
+      "layout": {
+        "x": 67,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "other-invertebrates",
+      "displayName": "Other invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.73,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the animals without backbones that have no group of their own, including the tiny ones that live between sand grains, as the source does. Biomass metric: 13 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Worms, sea stars, clams & other bottom animals 35%, Detritus 35%, Larger drifting algae 15%, Ciliates & other single-celled hunters 15%. Trophic level 2.73 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 13.0
+      },
+      "layout": {
+        "x": 76,
+        "y": 44.6
+      }
+    },
+    {
+      "id": "young-fish",
+      "displayName": "Young fish of all species",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.87,
+      "functionalRole": "top-consumer",
+      "description": "Life-stage group: all young fish are pooled here, as the source does. The source calls this group poorly known and based mostly on qualified guesses. Biomass metric: 2 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Copepods 80%, Shrimps, crabs & other crustaceans 10%, Other invertebrates 10%. Trophic level 3.87 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 2.0
+      },
+      "layout": {
+        "x": 6,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "sandeel",
+      "displayName": "Sandeels (Ammodytes)",
+      "kind": "functional-group",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "Thin fish that hide in sand. They are 18.8% of the food of mackerel. Functional group pooling the sandeels of the genus Ammodytes, as the source does. Biomass metric: 2.58 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Copepods 50%, Shrimps, crabs & other crustaceans 49%, Young fish of all species 1%. Trophic level 3.72 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 2.58
+      },
+      "layout": {
+        "x": 41,
+        "y": 65.5
+      }
+    },
+    {
+      "id": "norway-pout",
+      "displayName": "Norway pout (Trisopterus esmarkii)",
+      "kind": "species",
+      "trophicLevel": 4.44,
+      "functionalRole": "top-consumer",
+      "description": "A small relative of the cod. It is 46.5% of the food of saithe. Biomass metric: 1.94 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Krill 51.5%, Copepods 33.5%, Shrimps, crabs & other crustaceans 7.5%, Young fish of all species 7.5%. Trophic level 4.44 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 1.94
+      },
+      "layout": {
+        "x": 72,
+        "y": 80.7
+      }
+    },
+    {
+      "id": "herring",
+      "displayName": "Atlantic herring",
+      "kind": "species",
+      "trophicLevel": 4.51,
+      "functionalRole": "top-consumer",
+      "description": "A schooling fish (Clupea harengus) that follows the plankton. Biomass metric: 0.84 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Krill 57.5%, Copepods 20.1%, Shrimps, crabs & other crustaceans 11.3%, Young fish of all species 11.1%. Trophic level 4.51 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Clupea harengus"
+      ],
+      "metrics": {
+        "biomass": 0.84
+      },
+      "layout": {
+        "x": 28,
+        "y": 82.2
+      }
+    },
+    {
+      "id": "sprat",
+      "displayName": "European sprat",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "A small relative of the herring (Sprattus sprattus). Biomass metric: 0.55 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Copepods 70%, Shrimps, crabs & other crustaceans 30%. Trophic level 3.79 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Sprattus sprattus"
+      ],
+      "metrics": {
+        "biomass": 0.55
+      },
+      "layout": {
+        "x": 59,
+        "y": 67.0
+      }
+    },
+    {
+      "id": "other-prey-fish",
+      "displayName": "Dab & other prey fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom fish. Functional group pooling the prey fish without a group of their own, about two thirds of them dab (Limanda limanda), as the source does. Biomass metric: 4.4 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Worms, sea stars, clams & other bottom animals 70%, Detritus 20%, Other invertebrates 10%. Trophic level 2.97 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 4.4
+      },
+      "layout": {
+        "x": 93,
+        "y": 49.6
+      }
+    },
+    {
+      "id": "flatfish",
+      "displayName": "Plaice & sole",
+      "kind": "functional-group",
+      "trophicLevel": 3.15,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling two source groups, plaice (Pleuronectes platessa) and sole (Solea solea). Nothing eats the grown fish in this model. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.72 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Worms, sea stars, clams & other bottom animals 91.64%, Other invertebrates 8.358%. Trophic level 3.15 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 0.72
+      },
+      "layout": {
+        "x": 67,
+        "y": 53.4
+      }
+    },
+    {
+      "id": "ray",
+      "displayName": "Starry ray",
+      "kind": "species",
+      "trophicLevel": 3.81,
+      "functionalRole": "top-consumer",
+      "description": "A small ray (Raja radiata in the source, now Amblyraja radiata). Nothing eats it in this model. Biomass metric: 0.53 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Shrimps, crabs & other crustaceans 54.2%, Sandeels (Ammodytes) 18.9%, Dab & other prey fish 12.5%, Worms, sea stars, clams & other bottom animals 9.2%, Haddock 3.8%, Whiting (Merlangius merlangus) 1.1%, Atlantic cod 0.3%. Trophic level 3.81 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Amblyraja radiata",
+        "Raja radiata"
+      ],
+      "metrics": {
+        "biomass": 0.53
+      },
+      "layout": {
+        "x": 94,
+        "y": 67.4
+      }
+    },
+    {
+      "id": "mackerel",
+      "displayName": "Atlantic mackerel",
+      "kind": "species",
+      "trophicLevel": 4.47,
+      "functionalRole": "top-consumer",
+      "description": "A fast fish (Scomber scombrus) that eats both plankton and small fish. Nothing eats it in this model. Biomass metric: 0.46 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Krill 36.5%, Copepods 21.4%, Sandeels (Ammodytes) 18.8%, Other invertebrates 11.4%, Shrimps, crabs & other crustaceans 3.1%, Norway pout (Trisopterus esmarkii) 3.1%, Atlantic herring 2.1%, European sprat 1.9%, Dab & other prey fish 1.2%, Worms, sea stars, clams & other bottom animals 0.5%. Trophic level 4.47 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Scomber scombrus"
+      ],
+      "metrics": {
+        "biomass": 0.46
+      },
+      "layout": {
+        "x": 50,
+        "y": 81.3
+      }
+    },
+    {
+      "id": "horse-mackerel-group",
+      "displayName": "Horse mackerel & other hunting fish",
+      "kind": "functional-group",
+      "trophicLevel": 4.48,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling the hunting fish without a group of their own, about 95% of them horse mackerel (Trachurus trachurus), as the source does. Nothing eats them in this model. Biomass metric: 1.5 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Young fish of all species 71.2%, Shrimps, crabs & other crustaceans 24.4%, Copepods 4.4%. Trophic level 4.48 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 1.5
+      },
+      "layout": {
+        "x": 6,
+        "y": 81.5
+      }
+    },
+    {
+      "id": "haddock",
+      "displayName": "Haddock",
+      "kind": "species",
+      "trophicLevel": 3.82,
+      "functionalRole": "top-consumer",
+      "description": "A bottom-feeding relative of the cod (Melanogrammus aeglefinus). Biomass metric: 0.83 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Worms, sea stars, clams & other bottom animals 33.7%, Dab & other prey fish 28.6%, Krill 9.9%, Shrimps, crabs & other crustaceans 9.9%, Sandeels (Ammodytes) 7.8%, Other invertebrates 7.2%, Norway pout (Trisopterus esmarkii) 2.9%, European sprat 0.1%. Trophic level 3.82 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Melanogrammus aeglefinus"
+      ],
+      "metrics": {
+        "biomass": 0.83
+      },
+      "layout": {
+        "x": 76,
+        "y": 67.6
+      }
+    },
+    {
+      "id": "whiting",
+      "displayName": "Whiting (Merlangius merlangus)",
+      "kind": "species",
+      "trophicLevel": 4.48,
+      "functionalRole": "top-consumer",
+      "description": "A slim hunter. Small fish (sandeels, Norway pout, sprat and herring) are 47.6% of its food. Biomass metric: 0.66 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Sandeels (Ammodytes) 25.3%, Dab & other prey fish 18.7%, Norway pout (Trisopterus esmarkii) 11.8%, Krill 9.9%, Shrimps, crabs & other crustaceans 9.9%, European sprat 7.7%, Worms, sea stars, clams & other bottom animals 5.9%, Other invertebrates 3.1%, Haddock 3.1%, Atlantic herring 2.8%, Atlantic cod 0.1%. The table also gives 1.8% of feeding within the group itself, which is not drawn. Trophic level 4.48 is calculated from the diets in the source.",
+      "metrics": {
+        "biomass": 0.66
+      },
+      "layout": {
+        "x": 94,
+        "y": 81.5
+      }
+    },
+    {
+      "id": "saithe",
+      "displayName": "Saithe",
+      "kind": "species",
+      "trophicLevel": 5.07,
+      "functionalRole": "top-consumer",
+      "description": "A dark relative of the cod (Pollachius virens). Nothing eats it in this model. Biomass metric: 0.65 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Norway pout (Trisopterus esmarkii) 46.5%, Krill 35.8%, Haddock 5.6%, Sandeels (Ammodytes) 5%, Dab & other prey fish 2.9%, Other invertebrates 2.2%, Atlantic herring 0.8%, European sprat 0.8%, Whiting (Merlangius merlangus) 0.3%, Atlantic cod 0.1%. Trophic level 5.07 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Pollachius virens"
+      ],
+      "metrics": {
+        "biomass": 0.65
+      },
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "cod",
+      "displayName": "Atlantic cod",
+      "kind": "species",
+      "trophicLevel": 4.13,
+      "functionalRole": "top-consumer",
+      "description": "The best-known fish of the North Sea (Gadus morhua). In 1981 its food was a mix of 11 groups, from shrimps to whiting. Biomass metric: 0.57 t/km² (Table 1 of the source). Diet by weight, from Table 2 and Appendix 1 of the source: Shrimps, crabs & other crustaceans 32%, Dab & other prey fish 18.8%, Worms, sea stars, clams & other bottom animals 9.8%, Sandeels (Ammodytes) 7.9%, Norway pout (Trisopterus esmarkii) 7.2%, Haddock 5.8%, Whiting (Merlangius merlangus) 5.1%, Krill 5%, Atlantic herring 2.3%, Other invertebrates 2.2%, European sprat 2.2%. The table also gives 1.7% of feeding within the group itself, which is not drawn. Trophic level 4.13 is calculated from the diets in the source.",
+      "alsoKnownAs": [
+        "Gadus morhua"
+      ],
+      "metrics": {
+        "biomass": 0.57
+      },
+      "layout": {
+        "x": 68,
+        "y": 74.1
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "whiting",
+      "predator": "cod",
+      "weight": 0.051
+    },
+    {
+      "prey": "haddock",
+      "predator": "cod",
+      "weight": 0.058
+    },
+    {
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.023
+    },
+    {
+      "prey": "sprat",
+      "predator": "cod",
+      "weight": 0.022
+    },
+    {
+      "prey": "norway-pout",
+      "predator": "cod",
+      "weight": 0.072
+    },
+    {
+      "prey": "sandeel",
+      "predator": "cod",
+      "weight": 0.079
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "cod",
+      "weight": 0.188
+    },
+    {
+      "prey": "krill",
+      "predator": "cod",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "cod",
+      "weight": 0.32
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "cod",
+      "weight": 0.098
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "cod",
+      "weight": 0.022
+    },
+    {
+      "prey": "cod",
+      "predator": "whiting",
+      "weight": 0.001
+    },
+    {
+      "prey": "haddock",
+      "predator": "whiting",
+      "weight": 0.031
+    },
+    {
+      "prey": "herring",
+      "predator": "whiting",
+      "weight": 0.028
+    },
+    {
+      "prey": "sprat",
+      "predator": "whiting",
+      "weight": 0.077
+    },
+    {
+      "prey": "norway-pout",
+      "predator": "whiting",
+      "weight": 0.118
+    },
+    {
+      "prey": "sandeel",
+      "predator": "whiting",
+      "weight": 0.253
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "whiting",
+      "weight": 0.187
+    },
+    {
+      "prey": "krill",
+      "predator": "whiting",
+      "weight": 0.099
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "whiting",
+      "weight": 0.099
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "whiting",
+      "weight": 0.059
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "whiting",
+      "weight": 0.031
+    },
+    {
+      "prey": "cod",
+      "predator": "saithe",
+      "weight": 0.001
+    },
+    {
+      "prey": "whiting",
+      "predator": "saithe",
+      "weight": 0.003
+    },
+    {
+      "prey": "haddock",
+      "predator": "saithe",
+      "weight": 0.056
+    },
+    {
+      "prey": "herring",
+      "predator": "saithe",
+      "weight": 0.008
+    },
+    {
+      "prey": "sprat",
+      "predator": "saithe",
+      "weight": 0.008
+    },
+    {
+      "prey": "norway-pout",
+      "predator": "saithe",
+      "weight": 0.465
+    },
+    {
+      "prey": "sandeel",
+      "predator": "saithe",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "saithe",
+      "weight": 0.029
+    },
+    {
+      "prey": "krill",
+      "predator": "saithe",
+      "weight": 0.358
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "saithe",
+      "weight": 0.022
+    },
+    {
+      "prey": "herring",
+      "predator": "mackerel",
+      "weight": 0.021
+    },
+    {
+      "prey": "sprat",
+      "predator": "mackerel",
+      "weight": 0.019
+    },
+    {
+      "prey": "norway-pout",
+      "predator": "mackerel",
+      "weight": 0.031
+    },
+    {
+      "prey": "sandeel",
+      "predator": "mackerel",
+      "weight": 0.188
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "mackerel",
+      "weight": 0.012
+    },
+    {
+      "prey": "copepods",
+      "predator": "mackerel",
+      "weight": 0.214
+    },
+    {
+      "prey": "krill",
+      "predator": "mackerel",
+      "weight": 0.365
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "mackerel",
+      "weight": 0.031
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "mackerel",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "mackerel",
+      "weight": 0.114
+    },
+    {
+      "prey": "sprat",
+      "predator": "haddock",
+      "weight": 0.001
+    },
+    {
+      "prey": "norway-pout",
+      "predator": "haddock",
+      "weight": 0.029
+    },
+    {
+      "prey": "sandeel",
+      "predator": "haddock",
+      "weight": 0.078
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "haddock",
+      "weight": 0.286
+    },
+    {
+      "prey": "krill",
+      "predator": "haddock",
+      "weight": 0.099
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "haddock",
+      "weight": 0.099
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "haddock",
+      "weight": 0.337
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "haddock",
+      "weight": 0.072
+    },
+    {
+      "prey": "young-fish",
+      "predator": "herring",
+      "weight": 0.111
+    },
+    {
+      "prey": "copepods",
+      "predator": "herring",
+      "weight": 0.201
+    },
+    {
+      "prey": "krill",
+      "predator": "herring",
+      "weight": 0.575
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "herring",
+      "weight": 0.113
+    },
+    {
+      "prey": "copepods",
+      "predator": "sprat",
+      "weight": 0.7
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "sprat",
+      "weight": 0.3
+    },
+    {
+      "prey": "young-fish",
+      "predator": "norway-pout",
+      "weight": 0.075
+    },
+    {
+      "prey": "copepods",
+      "predator": "norway-pout",
+      "weight": 0.335
+    },
+    {
+      "prey": "krill",
+      "predator": "norway-pout",
+      "weight": 0.515
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "norway-pout",
+      "weight": 0.075
+    },
+    {
+      "prey": "young-fish",
+      "predator": "sandeel",
+      "weight": 0.01
+    },
+    {
+      "prey": "copepods",
+      "predator": "sandeel",
+      "weight": 0.5
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "sandeel",
+      "weight": 0.49
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "flatfish",
+      "weight": 0.9164
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "flatfish",
+      "weight": 0.0836
+    },
+    {
+      "prey": "cod",
+      "predator": "ray",
+      "weight": 0.003
+    },
+    {
+      "prey": "whiting",
+      "predator": "ray",
+      "weight": 0.011
+    },
+    {
+      "prey": "haddock",
+      "predator": "ray",
+      "weight": 0.038
+    },
+    {
+      "prey": "sandeel",
+      "predator": "ray",
+      "weight": 0.189
+    },
+    {
+      "prey": "other-prey-fish",
+      "predator": "ray",
+      "weight": 0.125
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "ray",
+      "weight": 0.542
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "ray",
+      "weight": 0.092
+    },
+    {
+      "prey": "young-fish",
+      "predator": "horse-mackerel-group",
+      "weight": 0.712
+    },
+    {
+      "prey": "copepods",
+      "predator": "horse-mackerel-group",
+      "weight": 0.044
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "horse-mackerel-group",
+      "weight": 0.244
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-prey-fish",
+      "weight": 0.7
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "other-prey-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-prey-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "copepods",
+      "predator": "young-fish",
+      "weight": 0.8
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "young-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "young-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-algae",
+      "predator": "copepods",
+      "weight": 0.475
+    },
+    {
+      "prey": "ciliates",
+      "predator": "copepods",
+      "weight": 0.475
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.05
+    },
+    {
+      "prey": "copepods",
+      "predator": "krill",
+      "weight": 0.7
+    },
+    {
+      "prey": "other-crustaceans",
+      "predator": "krill",
+      "weight": 0.1
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "krill",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-crustaceans",
+      "weight": 0.15
+    },
+    {
+      "prey": "large-algae",
+      "predator": "other-crustaceans",
+      "weight": 0.15
+    },
+    {
+      "prey": "ciliates",
+      "predator": "other-crustaceans",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-crustaceans",
+      "weight": 0.55
+    },
+    {
+      "prey": "large-algae",
+      "predator": "bottom-animals",
+      "weight": 0.1162
+    },
+    {
+      "prey": "ciliates",
+      "predator": "bottom-animals",
+      "weight": 0.1162
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-animals",
+      "weight": 0.7676
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-invertebrates",
+      "weight": 0.35
+    },
+    {
+      "prey": "large-algae",
+      "predator": "other-invertebrates",
+      "weight": 0.15
+    },
+    {
+      "prey": "ciliates",
+      "predator": "other-invertebrates",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-invertebrates",
+      "weight": 0.35
+    },
+    {
+      "prey": "small-flagellates",
+      "predator": "ciliates",
+      "weight": 0.6
+    },
+    {
+      "prey": "tiny-algae",
+      "predator": "ciliates",
+      "weight": 0.4
+    },
+    {
+      "prey": "tiny-grazers",
+      "predator": "small-flagellates",
+      "weight": 0.6
+    },
+    {
+      "prey": "tiny-algae",
+      "predator": "small-flagellates",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "tiny-grazers",
+      "weight": 1.0
+    }
+  ]
+}

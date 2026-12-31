@@ -1,0 +1,1036 @@
+{
+  "meta": {
+    "id": "bahia-falsa-san-quintin-parasite-web",
+    "name": "Bahía Falsa, San Quintín",
+    "location": "Baja California, Mexico",
+    "biome": "estuary",
+    "lat": 30.445,
+    "lng": -116.025,
+    "provenance": "composite",
+    "tagline": "A Mexican lagoon with its hidden half drawn in: 52 parasites living on snails, crabs, fish and birds",
+    "citations": [
+      "Hechinger, R.F., Lafferty, K.D., McLaughlin, J.P., Fredensborg, B.L., Huspeni, T.C., Lorda, J., Sandhu, P.K., Shaw, J.C., Torchin, M.E., Whitney, K.L. & Kuris, A.M. (2011). Food webs including parasites, biomass, body sizes, and life stages for three California/Baja California estuaries. Ecology 92(3): 791. https://doi.org/10.1890/10-1383.1",
+      "Dunne, J.A., Lafferty, K.D., Dobson, A.P., Hechinger, R.F., Kuris, A.M., Martinez, N.D., McLaughlin, J.P., Mouritsen, K.N., Poulin, R., Reise, K., Stouffer, D.B., Thieltges, D.W., Williams, R.J. & Zander, C.D. (2013). Parasites affect food web structure primarily through increased diversity and complexity. PLoS Biology 11(6): e1001579. https://doi.org/10.1371/journal.pbio.1001579 (data: https://zenodo.org/records/4987955, CC0)"
+    ],
+    "sourceUrl": "https://doi.org/10.1890/10-1383.1",
+    "licenseNote": "Source & rights: the workbook \"Dunne2013PBioSupData.xlsx\" is public domain (CC0) on Zenodo, record 4987955. The bay was surveyed by Hechinger et al. (2011); the workbook goes with Dunne et al. (2013).\nWhere the links come from: sheet \"Bahia Falsa links\", list \"FalsPar.web\". First column is the consumer, second is what it feeds on.\nWhich list: the workbook has three for this bay: without parasites, with parasites, and with parasites swallowed inside their hosts. This web uses the second. Fluke stages eaten by accident inside a host are therefore not shown.\nNodes: 171 source nodes (119 free-living and 52 parasites) become 25, to fit the page limit. Every group names or counts its members, and no group mixes parasites with free-living animals. A leech and the mosquitoes count as free-living, as in the source.\nLinks: 140 qualitative edges from the 2234 in the list. 179 links inside one group are left out (2 of them are animals eating their own kind), and the rest are repeats created by pooling. None is weighted. 35 of the edges have a parasite at one end.\nParasite stages: the 2011 study lists each life stage of a parasite apart. Dunne et al. joined the stages, so one fluke has all its hosts together.\nReading the parasites: for a parasite, \"eats\" means that it lives on or in the other animal. The app treats it like any other eater.\nTrophic levels: calculated as 1 plus the mean level of everything a group feeds on, counting each equally. Parasites therefore stand at the level of their hosts or above.\nPin: the middle of the study area given in the metadata of the 2011 data paper (30.43–30.46° N, 116.02–116.03° W).\nProvenance: composite. The authors sampled the bay and added links from published studies and from what is known of the animals’ biology.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "fish-eating-birds",
+      "displayName": "Fish-hunting birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Birds that hunt mostly fish by wading, diving or plunging, among them the osprey, the brown pelican and the reddish egret. No animal in the source hunts them, but mosquitoes and parasites feed on them. Functional group pooling 19 source nodes (herons, egrets, grebes, terns, a loon, a cormorant, a kingfisher, a merganser, the brown pelican and the osprey), to fit the page limit. Eats: Mudsucker & turbot, Small gobies & pipefish, California killifish, Topsmelt, Mullet, Striped shore crab, Small crustaceans, Marsh insects & hoppers. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 40,
+        "y": 83.8
+      }
+    },
+    {
+      "id": "sharks-and-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Bottom hunters that crush crabs and ghost shrimps. Functional group pooling five source nodes (the sicklefin smoothhound, the bat ray, the thornback ray, the shovelnose guitarfish and Haller’s round ray), to fit the page limit. Eats: Mudsucker & turbot, Small gobies & pipefish, California killifish, Topsmelt, Striped shore crab, California ghost shrimp, Hunting worms & sea anemones. Trophic level 4.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 90.7
+      }
+    },
+    {
+      "id": "shorebirds-and-rail",
+      "displayName": "Shorebirds & clapper rail",
+      "kind": "functional-group",
+      "trophicLevel": 3.56,
+      "functionalRole": "top-consumer",
+      "description": "Birds that probe the mud and marsh for worms, snails and crustaceans. Functional group pooling 14 source nodes (13 kinds of shorebirds, such as the willet and the dunlin, and the clapper rail), to fit the page limit. Eats: Mudsucker & turbot, Small gobies & pipefish, California killifish, Striped shore crab, California ghost shrimp, Mosquitoes & leech, Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Snails of mud & marsh, Blue mussel, Mud worms & other small animals, Seaweeds & mud algae. Trophic level 3.56 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 51,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "gulls-of-the-bay",
+      "displayName": "Gulls of the bay",
+      "kind": "functional-group",
+      "trophicLevel": 3.41,
+      "functionalRole": "top-consumer",
+      "description": "Gulls that take mussels, crabs, fish and dead animals. Functional group pooling three source nodes (the California, ring-billed and western gulls), to fit the page limit. Eats: California killifish, Topsmelt, Striped shore crab, Blue mussel, Dead plants & animals. Trophic level 3.41 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 74.4
+      }
+    },
+    {
+      "id": "ducks-and-brant",
+      "displayName": "Ducks & brant",
+      "kind": "functional-group",
+      "trophicLevel": 3.09,
+      "functionalRole": "top-consumer",
+      "description": "Water birds that eat eelgrass, marsh plants and small animals. Functional group pooling five source nodes (the brant, the American wigeon, the northern pintail and two scaups), to fit the page limit. Eats: Striped shore crab, Mosquitoes & leech, Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Snails of mud & marsh, Seaweeds & mud algae, Phytoplankton, Marsh plants & eelgrass. Trophic level 3.09 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 65.6
+      }
+    },
+    {
+      "id": "mudsucker-and-turbot",
+      "displayName": "Mudsucker & turbot",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "Two fishes of the bottom that eat crabs, smaller fishes and worms. Functional group pooling two source nodes (the long-jawed mudsucker and the diamond turbot), to fit the page limit. Eats: Small gobies & pipefish, California killifish, Striped shore crab, California ghost shrimp, Flukes (parasites), Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Mud worms & other small animals, Seaweeds & mud algae. Trophic level 3.54 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 78.0
+      }
+    },
+    {
+      "id": "gobies-and-pipefish",
+      "displayName": "Small gobies & pipefish",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom fishes. They eat worms, small crustaceans and the free stages of parasites. Functional group pooling three source nodes (the arrow goby, the shadow goby and a pipefish), to fit the page limit. Eats: Flukes (parasites), Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Blue mussel, Mud worms & other small animals. Trophic level 3.46 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 75.8
+      }
+    },
+    {
+      "id": "california-killifish",
+      "displayName": "California killifish",
+      "kind": "species",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small fish of the marsh creeks, hunted by herons and other birds. The source records 13 kinds of flukes living in it. Eats: Flukes (parasites), Mosquitoes & leech, Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Snails of mud & marsh, Blue mussel, Mud worms & other small animals, Seaweeds & mud algae. Trophic level 3.42 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Fundulus parvipinnis"
+      ],
+      "layout": {
+        "x": 28,
+        "y": 74.7
+      }
+    },
+    {
+      "id": "topsmelt",
+      "displayName": "Topsmelt",
+      "kind": "species",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silver fish that swims in schools and eats algae, dead matter, worms and plankton. Eats: Hunting worms & sea anemones, Small crustaceans, Blue mussel, Mud worms & other small animals, Seaweeds & mud algae, Dead plants & animals. Trophic level 2.83 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Atherinops affinis"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 58.4
+      }
+    },
+    {
+      "id": "mullet",
+      "displayName": "Mullet",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A fish that sucks up mud and algae. Functional group pooling all mullet, as the source does. Eats: Seaweeds & mud algae, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 21,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "striped-shore-crab",
+      "displayName": "Striped shore crab",
+      "kind": "species",
+      "trophicLevel": 2.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "A crab that eats almost anything: 9 of the groups here. 6 groups of birds and fishes hunt it. Eats: Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Snails of mud & marsh, Blue mussel, Mud worms & other small animals, Seaweeds & mud algae, Marsh plants & eelgrass, Dead plants & animals. Trophic level 2.77 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pachygrapsus crassipes"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "ghost-shrimp",
+      "displayName": "California ghost shrimp",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A pale shrimp that digs deep burrows in the mud. It is a main food of the rays. Eats: Phytoplankton, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Neotrypaea californiensis"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "other-parasites",
+      "displayName": "Other parasites",
+      "kind": "functional-group",
+      "trophicLevel": 4.12,
+      "functionalRole": "top-consumer",
+      "description": "Parasites other than flukes, which live on or in their hosts. One of them is Plasmodium, the malaria parasite, recorded in every bird of the source. Functional group pooling 19 source nodes (single-celled parasites, tapeworms, roundworms, thorny-headed worms, parasitic isopods and a skin fluke), to fit the page limit. Lives on: Fish-hunting birds, Sharks & rays, Shorebirds & clapper rail, Gulls of the bay, Ducks & brant, Mudsucker & turbot, Small gobies & pipefish, California killifish, Topsmelt, Mullet, Striped shore crab, California ghost shrimp, Mosquitoes & leech, Hunting worms & sea anemones, Small crustaceans. Trophic level 4.12 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "flukes",
+      "displayName": "Flukes (parasites)",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatworms that live inside other animals and change hosts as they grow, often from snail to fish or crab to bird. 19 of the kinds here live in the California horn snail. Small animals and fishes eat their free-swimming young. Functional group pooling 33 source nodes (all the parasites whose names show that they are flukes), to fit the page limit. Lives on: Fish-hunting birds, Shorebirds & clapper rail, Gulls of the bay, Ducks & brant, Mudsucker & turbot, Small gobies & pipefish, California killifish, Topsmelt, Mullet, Striped shore crab, California ghost shrimp, Hunting worms & sea anemones, Small crustaceans, Marsh insects & hoppers, Snails of mud & marsh, Mud worms & other small animals. Trophic level 3.80 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 85.2
+      }
+    },
+    {
+      "id": "blood-feeders",
+      "displayName": "Mosquitoes & leech",
+      "kind": "functional-group",
+      "trophicLevel": 4.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "Animals that drink blood. The source links both mosquitoes to every kind of bird. They also live on dead matter as young. Functional group pooling three source nodes (the black salt marsh mosquito, the western encephalitis mosquito and a leech found on the mudsucker), to fit the page limit. Eats: Fish-hunting birds, Shorebirds & clapper rail, Gulls of the bay, Ducks & brant, Mudsucker & turbot, Dead plants & animals. Trophic level 4.06 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 92.3
+      }
+    },
+    {
+      "id": "hunting-worms-and-anemones",
+      "displayName": "Hunting worms & sea anemones",
+      "kind": "functional-group",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom animals that catch other small animals, including young flukes. Functional group pooling five source nodes (three bristle worms, a ribbon worm and sea anemones), to fit the page limit. Eats: Flukes (parasites), Small crustaceans, Blue mussel, Mud worms & other small animals, Phytoplankton, Dead plants & animals. Trophic level 2.97 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 77,
+        "y": 62.3
+      }
+    },
+    {
+      "id": "small-crustaceans",
+      "displayName": "Small crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans of the mud, seaweed and water, eaten by 9 groups. Functional group pooling 13 source nodes (amphipods, copepods, seed shrimps, isopods and similar animals), to fit the page limit. Eats: Seaweeds & mud algae, Phytoplankton, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "marsh-insects-and-hoppers",
+      "displayName": "Marsh insects & hoppers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small animals of the marsh that live on dead matter and algae. Functional group pooling five source nodes (two kinds of beetles, shore flies, a water boatman and the salt marsh hopper), to fit the page limit. Eats: Seaweeds & mud algae, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "mud-snails",
+      "displayName": "Snails of mud & marsh",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails that graze on algae and dead matter. The California horn snail carries 19 of the 33 kinds of flukes. Functional group pooling five source nodes (the California horn snail, the salt marsh snail and three smaller kinds), to fit the page limit. Eats: Seaweeds & mud algae, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "blue-mussel",
+      "displayName": "Blue mussel",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A mussel that strains drifting algae from the water. Gulls and small bottom hunters eat it. Eats: Phytoplankton. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "worms-and-small-bottom-feeders",
+      "displayName": "Mud worms & other small animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small animals that swallow mud and pick out food. They feed 7 groups. Functional group pooling 14 source nodes (12 kinds of worms, foraminifera and a brittle star), to fit the page limit. Eats: Seaweeds & mud algae, Phytoplankton, Dead plants & animals. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 79,
+        "y": 35.6
+      }
+    },
+    {
+      "id": "bottom-algae",
+      "displayName": "Seaweeds & mud algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Seaweeds and the thin film of algae on the mud. Functional group pooling two source nodes (macroalgae and epipelic algae), to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "marsh-plants-and-eelgrass",
+      "displayName": "Marsh plants & eelgrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Eelgrass under water, with cordgrass and pickleweeds on the shore. Functional group pooling eleven source nodes (ten marsh plants and eelgrass), to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dead-matter",
+      "displayName": "Dead plants & animals",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter of the bay and the marsh. Only gulls, shore crabs and shore flies use the dead animals. Functional group pooling three source nodes (marine detritus, land detritus and carrion), to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "topsmelt",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "fish-eating-birds",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "topsmelt",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "sharks-and-rays",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "blood-feeders",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "shorebirds-and-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "gulls-of-the-bay",
+      "qualitative": true
+    },
+    {
+      "prey": "topsmelt",
+      "predator": "gulls-of-the-bay",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "gulls-of-the-bay",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "gulls-of-the-bay",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "gulls-of-the-bay",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "blood-feeders",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-plants-and-eelgrass",
+      "predator": "ducks-and-brant",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "flukes",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "mudsucker-and-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "flukes",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "gobies-and-pipefish",
+      "qualitative": true
+    },
+    {
+      "prey": "flukes",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "blood-feeders",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "california-killifish",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "topsmelt",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "mullet",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-plants-and-eelgrass",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "striped-shore-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ghost-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "ghost-shrimp",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-eating-birds",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "sharks-and-rays",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds-and-rail",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "gulls-of-the-bay",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "ducks-and-brant",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "topsmelt",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "blood-feeders",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "other-parasites",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-eating-birds",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds-and-rail",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "gulls-of-the-bay",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "ducks-and-brant",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "gobies-and-pipefish",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "california-killifish",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "topsmelt",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "mullet",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "striped-shore-crab",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "ghost-shrimp",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-worms-and-anemones",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-insects-and-hoppers",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-snails",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "flukes",
+      "qualitative": true
+    },
+    {
+      "prey": "fish-eating-birds",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds-and-rail",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "gulls-of-the-bay",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "ducks-and-brant",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsucker-and-turbot",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "blood-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "flukes",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "small-crustaceans",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "blue-mussel",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "worms-and-small-bottom-feeders",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "hunting-worms-and-anemones",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "small-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "marsh-insects-and-hoppers",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "marsh-insects-and-hoppers",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "mud-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "mud-snails",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "blue-mussel",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-algae",
+      "predator": "worms-and-small-bottom-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "worms-and-small-bottom-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "dead-matter",
+      "predator": "worms-and-small-bottom-feeders",
+      "qualitative": true
+    }
+  ]
+}

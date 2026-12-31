@@ -1,0 +1,1028 @@
+{
+  "meta": {
+    "id": "kzn-bight-thukela-ecopath",
+    "name": "Thukela Mouth, KwaZulu-Natal Bight",
+    "location": "Off the Thukela River, South Africa",
+    "biome": "marine",
+    "lat": -29.32,
+    "lng": 31.59,
+    "provenance": "composite",
+    "tagline": "Muddy sea bed off the Thukela River, where river-borne dead matter feeds prawns and sharks hunt at the top",
+    "citations": [
+      "Scharler, U.M. & Ayers, M.J. (2019). Stoichiometric multitrophic networks reveal significance of land-sea interaction to ecosystem function in a subtropical nutrient-poor bight, South Africa. PLOS ONE 14(1): e0210295. https://doi.org/10.1371/journal.pone.0210295 (CC BY 4.0)"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pone.0210295",
+    "licenseNote": "Source & rights: the paper and its tables are open under CC BY 4.0.\nWhere the links come from: S3 Table, \"Diet compositions used in initial unbalanced Ecopath carbon networks\". These are the authors’ starting diets. They later adjusted them to balance the model, but the adjusted diets were not published.\nWhich part of the bight: the paper models three areas. Their diets are the same except for large sharks, where the table prints two values; this web uses the second, which stands for the Thukela Mouth and Richards Bay.\nNodes: the 32 model groups become 25, to fit the page limit. 6 nodes pool two or three groups and each names its members; the rest are one model group each.\nHow diets were pooled: shares of prey in one group are added. Diets of predators in one group are averaged equally, because the paper prints no biomass per group for this area.\nLinks: 141 weighted edges, none qualitative. 11 shares eaten within a node are left out: Large sharks 20%, Large open-water fishes 10.1%, Skates, rays & small sharks 0.95%, Gurnards 0.2%, Flatfishes 1%, Cuttlefish, squids & octopuses 12.3%, Large crustaceans 0.5%, Echinoderms 0.2%, Small bottom invertebrates 5%, Large zooplankton 1.2%, Copepods 9.333%. Cells printed as 0.000 are also left out.\nFood from outside the area: Large sharks 13.5%, Dolphins & whales 2%, Large open-water fishes 0.8%. These shares are left out. Weights are not rescaled, so drawn diets add up to 0.66–1.00. The printed columns, with everything in, add up to 0.99–1.00.\nTrophic levels: the paper does not print them for each group, so they are calculated as 1 plus the diet-weighted mean level of the food taken in the area.\nPin: the centre of the Thukela Mouth area, read off Fig. 1 of the paper.\nProvenance: composite. The diets come from a study of this coast and from published literature, much of it about other seas.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "large-sharks",
+      "displayName": "Large sharks",
+      "kind": "functional-group",
+      "trophicLevel": 5.2,
+      "functionalRole": "top-consumer",
+      "description": "The highest hunters of the web, taking fishes, rays, smaller sharks, dolphins and other large sharks. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Skates, rays & small sharks 21.6%, Small shoaling fishes 16.2%, Dolphins & whales 7.6%, Other near-bottom fishes 7.3%, Large open-water fishes 5.6%, Cuttlefish, squids & octopuses 3.7%, Lizardfish & other bottom hunters 2.6%, Pinky grunt 0.5%, Red tjor-tjor 0.3%, Flatfishes 0.2%, Large crustaceans 0.2%. The table also gives 20% of feeding within the group itself, which is not drawn. Another 13.5% comes from outside the area (import), which is not drawn. Trophic level 5.2 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "cetaceans",
+      "displayName": "Dolphins & whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.65,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small shoaling fishes are 42.8% of their food. Large sharks hunt them. Functional group pooling all cetaceans, as the source does. Diet by weight, from S3 Table: Small shoaling fishes 42.8%, Cuttlefish, squids & octopuses 24.5%, Other near-bottom fishes 11.7%, Pinky grunt 6%, Large open-water fishes 5.4%, Lizardfish & other bottom hunters 4.5%, Red tjor-tjor 2%, Skates, rays & small sharks 0.7%, Flatfishes 0.4%. Another 2% comes from outside the area (import), which is not drawn. Trophic level 4.65 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 41,
+        "y": 82.7
+      }
+    },
+    {
+      "id": "large-pelagic-fishes",
+      "displayName": "Large open-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fast hunters that live mostly on small shoaling fishes. Functional group pooling the large pelagic fishes, as the source does. Diet by weight, from S3 Table: Small shoaling fishes 71.9%, Other near-bottom fishes 8.5%, Red tjor-tjor 4.2%, Cuttlefish, squids & octopuses 3.3%, Large crustaceans 0.6%, Small bottom invertebrates 0.3%, Prawns & shrimps 0.2%, Pinky grunt 0.1%. The table also gives 10.1% of feeding within the group itself, which is not drawn. Another 0.8% comes from outside the area (import), which is not drawn. Trophic level 4.45 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 67,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "skates-and-small-sharks",
+      "displayName": "Skates, rays & small sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters of the sea bed that eat squids, crustaceans and other bottom animals. Functional group pooling two model groups (skates and rays, and small benthic sharks), to fit the page limit. Diet by weight, from S3 Table: Cuttlefish, squids & octopuses 19.05%, Small bottom invertebrates 16.05%, Large suspension feeders 15.15%, Large crustaceans 10.2%, Small shoaling fishes 7.25%, Prawns & shrimps 6.9%, Other near-bottom fishes 6.85%, Lizardfish & other bottom hunters 6.45%, Flatfishes 5.9%, Dead matter on the sea bed 2.85%, Echinoderms 1.05%, Gurnards 0.7%, Bottom-living molluscs 0.7%. The table also gives 0.95% of feeding within the group itself, which is not drawn. Trophic level 4.16 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 6,
+        "y": 72.7
+      }
+    },
+    {
+      "id": "red-tjor-tjor",
+      "displayName": "Red tjor-tjor",
+      "kind": "species",
+      "trophicLevel": 4.29,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small pink seabream (Pagellus natalensis). The table gives it a diet of 84.2% other fishes, taken from a study elsewhere. Diet by weight, from S3 Table: Other near-bottom fishes 84.2%, Small bottom invertebrates 6.9%, Large zooplankton 4.9%, Echinoderms 2.5%, Large crustaceans 0.9%, Prawns & shrimps 0.4%, Large suspension feeders 0.2%. Trophic level 4.29 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 94,
+        "y": 75.4
+      }
+    },
+    {
+      "id": "pinky-grunt",
+      "displayName": "Pinky grunt",
+      "kind": "species",
+      "trophicLevel": 3.88,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silver fish of the sea bed (Pomadasys olivaceum). It eats bottom animals and prawns. Diet by weight, from S3 Table: Large suspension feeders 39.9%, Prawns & shrimps 25.7%, Large crustaceans 11.3%, Small bottom invertebrates 10.5%, Cuttlefish, squids & octopuses 6.9%, Large zooplankton 4.5%, Other near-bottom fishes 1.1%, Echinoderms 0.1%. Trophic level 3.88 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 64,
+        "y": 67.0
+      }
+    },
+    {
+      "id": "lizardfish-and-other-hunters",
+      "displayName": "Lizardfish & other bottom hunters",
+      "kind": "functional-group",
+      "trophicLevel": 4.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that lie on the bottom and grab passing prey. Functional group pooling two model groups (the lizardfish Saurida undosquamis and other benthic carnivorous fishes), to fit the page limit. The source gives both the same diet. Diet by weight, from S3 Table: Small bottom invertebrates 27.5%, Prawns & shrimps 19.6%, Other near-bottom fishes 14.7%, Large crustaceans 12.7%, Gurnards 9.8%, Cuttlefish, squids & octopuses 6.8%, Flatfishes 5.9%, Large suspension feeders 2.9%. Trophic level 4.04 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 28,
+        "y": 70.2
+      }
+    },
+    {
+      "id": "gurnards",
+      "displayName": "Gurnards",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that walk over the sea bed on finger-like fin rays. Flatfishes are 40.1% of their diet in the table. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Flatfishes 40.1%, Small bottom invertebrates 28.7%, Large crustaceans 13.1%, Skates, rays & small sharks 8.1%, Prawns & shrimps 4.1%, Lizardfish & other bottom hunters 3.6%, Cuttlefish, squids & octopuses 1.1%, Small shoaling fishes 0.9%, Bottom-living molluscs 0.1%, Large zooplankton 0.1%. The table also gives 0.2% of feeding within the group itself, which is not drawn. Trophic level 4.22 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 50,
+        "y": 73.9
+      }
+    },
+    {
+      "id": "flatfishes",
+      "displayName": "Flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.59,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fishes that lie flat on the sand and eat small bottom animals. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Small bottom invertebrates 63%, Large crustaceans 11.6%, Bottom-living molluscs 8%, Echinoderms 5.7%, Prawns & shrimps 5%, Large zooplankton 3%, Other near-bottom fishes 1%, Small shoaling fishes 1%, Dead matter on the sea bed 0.7%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.59 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 41,
+        "y": 61.0
+      }
+    },
+    {
+      "id": "other-near-bottom-fishes",
+      "displayName": "Other near-bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Kobs and other fishes that swim just above the bottom, eaten by 8 other groups. Functional group pooling the other benthopelagic fishes, as the source does. Diet by weight, from S3 Table: Small bottom invertebrates 55%, Copepods 28.3%, Prawns & shrimps 8.8%, Dead matter on the sea bed 5.5%, Large zooplankton 2.5%. Trophic level 3.4 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 76,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "small-pelagic-fishes",
+      "displayName": "Small shoaling fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.26,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes of the open water that live mostly on copepods and feed 7 other groups. Functional group pooling the small pelagic fishes, as the source does. Diet by weight, from S3 Table: Copepods 69.9%, Small bottom invertebrates 10%, Large zooplankton 8.4%, Suspended dead matter 7.6%, Phytoplankton 3.1%, Dead matter on the sea bed 1%, Prawns & shrimps 0.1%. Trophic level 3.26 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 50,
+        "y": 54.3
+      }
+    },
+    {
+      "id": "cuttlefish-and-squids",
+      "displayName": "Cuttlefish, squids & octopuses",
+      "kind": "functional-group",
+      "trophicLevel": 4.04,
+      "functionalRole": "intermediate-consumer",
+      "description": "Quick hunters of crustaceans and small bottom animals, eaten by 7 other groups. Functional group pooling two model groups (cuttlefish and other cephalopods), to fit the page limit. Diet by weight, from S3 Table: Small bottom invertebrates 37.3%, Large crustaceans 28.7%, Lizardfish & other bottom hunters 9.15%, Prawns & shrimps 6.45%, Small shoaling fishes 4%, Large suspension feeders 2.05%. The table also gives 12.3% of feeding within the group itself, which is not drawn. Trophic level 4.04 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 75,
+        "y": 70.2
+      }
+    },
+    {
+      "id": "large-crustaceans",
+      "displayName": "Large crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 3.23,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabs and other large crustaceans that live mostly on smaller bottom animals. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Small bottom invertebrates 54.3%, Dead matter on the sea bed 21.5%, Large suspension feeders 18.8%, Echinoderms 2%, Bottom-living molluscs 1.9%, Prawns & shrimps 1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 3.23 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 24,
+        "y": 53.7
+      }
+    },
+    {
+      "id": "prawns-and-shrimps",
+      "displayName": "Prawns & shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.43,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom crustaceans that live mostly on dead matter from the sea bed in the model. For this area the survey names a mantis shrimp (Harpiosquilla harpax). Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Dead matter on the sea bed 60%, Small bottom invertebrates 20%, Phytoplankton 10%, Copepods 9.9%. Trophic level 2.43 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 63,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Bottom-living molluscs",
+      "kind": "functional-group",
+      "trophicLevel": 2.52,
+      "functionalRole": "primary-consumer",
+      "description": "Snails and other molluscs, without the cephalopods. They live mostly on dead matter. Functional group pooling all non-cephalopod molluscs, as the source does. Diet by weight, from S3 Table: Dead matter on the sea bed 36%, Suspended dead matter 30%, Small bottom invertebrates 18.9%, Large suspension feeders 10%, Bacteria & microplankton 5%, Echinoderms 0.1%. Trophic level 2.52 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 11,
+        "y": 39.1
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Echinoderms",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea urchins and their relatives. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Dead matter on the sea bed 32%, Small bottom invertebrates 30.1%, Bacteria & microplankton 13%, Suspended dead matter 12.3%, Large suspension feeders 10.3%, Phytoplankton 2%. The table also gives 0.2% of feeding within the group itself, which is not drawn. Trophic level 2.76 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 28,
+        "y": 44.0
+      }
+    },
+    {
+      "id": "large-suspension-feeders",
+      "displayName": "Large suspension feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.93,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom animals such as feather stars that strain their food from the water, here almost only bacteria and microplankton. Functional group pooling all of them, as the source does. Diet by weight, from S3 Table: Bacteria & microplankton 92.7%, Phytoplankton 7.2%. Trophic level 2.93 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 54,
+        "y": 47.5
+      }
+    },
+    {
+      "id": "small-bottom-invertebrates",
+      "displayName": "Small bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.43,
+      "functionalRole": "primary-consumer",
+      "description": "Worms and other small animals of the sea bed, the most widely eaten food in the web (14 other groups). Functional group pooling all small macrobenthos, as the source does. Diet by weight, from S3 Table: Dead matter on the sea bed 45.8%, Bacteria & microplankton 36%, Phytoplankton 9.8%, Suspended dead matter 3.3%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.43 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 37,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.96,
+      "functionalRole": "intermediate-consumer",
+      "description": "Larger drifting animals that eat bacteria and copepods. Functional group pooling all zooplankton other than copepods, as the source does. Diet by weight, from S3 Table: Bacteria & microplankton 64%, Copepods 22%, Phytoplankton 10%, Suspended dead matter 2.8%. The table also gives 1.2% of feeding within the group itself, which is not drawn. Trophic level 2.96 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 80,
+        "y": 48.1
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.42,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting crustaceans that eat algae and bacteria. Functional group pooling three model groups (small, medium and large copepods), to fit the page limit. Diet by weight, from S3 Table: Phytoplankton 51.33%, Bacteria & microplankton 31%, Suspended dead matter 4.333%, Dead matter on the sea bed 4%. The table also gives 9.333% of feeding within the group itself, which is not drawn. Trophic level 2.42 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 89,
+        "y": 37.1
+      }
+    },
+    {
+      "id": "bacteria-and-microplankton",
+      "displayName": "Bacteria & microplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest consumers, living on dissolved organic matter. Functional group pooling two model groups (bacteria and heterotrophic microplankton), to fit the page limit. The source gives both the same diet. Diet by weight, from S3 Table: Dissolved organic matter 92%, Suspended dead matter 4%, Phytoplankton 3%, Dead matter on the sea bed 1%. Trophic level 2 is calculated from the S3 Table diet.",
+      "layout": {
+        "x": 68,
+        "y": 28.5
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic drifting algae. Functional group pooling two model groups (diatoms and flagellates), to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "suspended-dead-matter",
+      "displayName": "Suspended dead matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter in the water, part of it washed down by the Thukela River. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "settled-dead-matter",
+      "displayName": "Dead matter on the sea bed",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter that has settled, eaten by 11 groups. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dissolved-organic-matter",
+      "displayName": "Dissolved organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Organic matter dissolved in the water, used only by bacteria and microplankton. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "large-crustaceans",
+      "predator": "large-sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "large-sharks",
+      "weight": 0.037
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "large-sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "lizardfish-and-other-hunters",
+      "predator": "large-sharks",
+      "weight": 0.026
+    },
+    {
+      "prey": "red-tjor-tjor",
+      "predator": "large-sharks",
+      "weight": 0.003
+    },
+    {
+      "prey": "pinky-grunt",
+      "predator": "large-sharks",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "large-sharks",
+      "weight": 0.073
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "large-sharks",
+      "weight": 0.162
+    },
+    {
+      "prey": "large-pelagic-fishes",
+      "predator": "large-sharks",
+      "weight": 0.056
+    },
+    {
+      "prey": "skates-and-small-sharks",
+      "predator": "large-sharks",
+      "weight": 0.216
+    },
+    {
+      "prey": "cetaceans",
+      "predator": "large-sharks",
+      "weight": 0.076
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "cetaceans",
+      "weight": 0.245
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "cetaceans",
+      "weight": 0.004
+    },
+    {
+      "prey": "lizardfish-and-other-hunters",
+      "predator": "cetaceans",
+      "weight": 0.045
+    },
+    {
+      "prey": "red-tjor-tjor",
+      "predator": "cetaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "pinky-grunt",
+      "predator": "cetaceans",
+      "weight": 0.06
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "cetaceans",
+      "weight": 0.117
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "cetaceans",
+      "weight": 0.428
+    },
+    {
+      "prey": "large-pelagic-fishes",
+      "predator": "cetaceans",
+      "weight": 0.054
+    },
+    {
+      "prey": "skates-and-small-sharks",
+      "predator": "cetaceans",
+      "weight": 0.007
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.002
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.006
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.033
+    },
+    {
+      "prey": "red-tjor-tjor",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.042
+    },
+    {
+      "prey": "pinky-grunt",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.085
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "large-pelagic-fishes",
+      "weight": 0.719
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.1605
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.1515
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.0105
+    },
+    {
+      "prey": "molluscs",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.007
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.069
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.1905
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.059
+    },
+    {
+      "prey": "gurnards",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.007
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.0685
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.0285
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.102
+    },
+    {
+      "prey": "lizardfish-and-other-hunters",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.0645
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "skates-and-small-sharks",
+      "weight": 0.0725
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "red-tjor-tjor",
+      "weight": 0.049
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "red-tjor-tjor",
+      "weight": 0.069
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "red-tjor-tjor",
+      "weight": 0.002
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "red-tjor-tjor",
+      "weight": 0.025
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "red-tjor-tjor",
+      "weight": 0.004
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "red-tjor-tjor",
+      "weight": 0.009
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "red-tjor-tjor",
+      "weight": 0.842
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "pinky-grunt",
+      "weight": 0.045
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "pinky-grunt",
+      "weight": 0.105
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "pinky-grunt",
+      "weight": 0.399
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "pinky-grunt",
+      "weight": 0.001
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "pinky-grunt",
+      "weight": 0.257
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "pinky-grunt",
+      "weight": 0.113
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "pinky-grunt",
+      "weight": 0.069
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "pinky-grunt",
+      "weight": 0.011
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.275
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.029
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.196
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.127
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.068
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.059
+    },
+    {
+      "prey": "gurnards",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.098
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "lizardfish-and-other-hunters",
+      "weight": 0.147
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "gurnards",
+      "weight": 0.001
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "gurnards",
+      "weight": 0.287
+    },
+    {
+      "prey": "molluscs",
+      "predator": "gurnards",
+      "weight": 0.001
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "gurnards",
+      "weight": 0.041
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "gurnards",
+      "weight": 0.131
+    },
+    {
+      "prey": "cuttlefish-and-squids",
+      "predator": "gurnards",
+      "weight": 0.011
+    },
+    {
+      "prey": "flatfishes",
+      "predator": "gurnards",
+      "weight": 0.401
+    },
+    {
+      "prey": "lizardfish-and-other-hunters",
+      "predator": "gurnards",
+      "weight": 0.036
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "gurnards",
+      "weight": 0.009
+    },
+    {
+      "prey": "skates-and-small-sharks",
+      "predator": "gurnards",
+      "weight": 0.081
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "flatfishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "flatfishes",
+      "weight": 0.63
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "flatfishes",
+      "weight": 0.057
+    },
+    {
+      "prey": "molluscs",
+      "predator": "flatfishes",
+      "weight": 0.08
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "flatfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "flatfishes",
+      "weight": 0.116
+    },
+    {
+      "prey": "other-near-bottom-fishes",
+      "predator": "flatfishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "flatfishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "flatfishes",
+      "weight": 0.007
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-near-bottom-fishes",
+      "weight": 0.283
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "other-near-bottom-fishes",
+      "weight": 0.025
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "other-near-bottom-fishes",
+      "weight": 0.55
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "other-near-bottom-fishes",
+      "weight": 0.088
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "other-near-bottom-fishes",
+      "weight": 0.055
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.031
+    },
+    {
+      "prey": "copepods",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.699
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.084
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.076
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "small-pelagic-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.373
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.0205
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.0645
+    },
+    {
+      "prey": "large-crustaceans",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.287
+    },
+    {
+      "prey": "lizardfish-and-other-hunters",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.0915
+    },
+    {
+      "prey": "small-pelagic-fishes",
+      "predator": "cuttlefish-and-squids",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "large-crustaceans",
+      "weight": 0.543
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "large-crustaceans",
+      "weight": 0.188
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "large-crustaceans",
+      "weight": 0.02
+    },
+    {
+      "prey": "molluscs",
+      "predator": "large-crustaceans",
+      "weight": 0.019
+    },
+    {
+      "prey": "prawns-and-shrimps",
+      "predator": "large-crustaceans",
+      "weight": 0.01
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "large-crustaceans",
+      "weight": 0.215
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "prawns-and-shrimps",
+      "weight": 0.1
+    },
+    {
+      "prey": "copepods",
+      "predator": "prawns-and-shrimps",
+      "weight": 0.099
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "prawns-and-shrimps",
+      "weight": 0.2
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "prawns-and-shrimps",
+      "weight": 0.6
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "molluscs",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "molluscs",
+      "weight": 0.189
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "molluscs",
+      "weight": 0.1
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "molluscs",
+      "weight": 0.001
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "molluscs",
+      "weight": 0.3
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "molluscs",
+      "weight": 0.36
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "echinoderms",
+      "weight": 0.02
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "echinoderms",
+      "weight": 0.13
+    },
+    {
+      "prey": "small-bottom-invertebrates",
+      "predator": "echinoderms",
+      "weight": 0.301
+    },
+    {
+      "prey": "large-suspension-feeders",
+      "predator": "echinoderms",
+      "weight": 0.103
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "echinoderms",
+      "weight": 0.123
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "echinoderms",
+      "weight": 0.32
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-suspension-feeders",
+      "weight": 0.072
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "large-suspension-feeders",
+      "weight": 0.927
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-bottom-invertebrates",
+      "weight": 0.098
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "small-bottom-invertebrates",
+      "weight": 0.36
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "small-bottom-invertebrates",
+      "weight": 0.033
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "small-bottom-invertebrates",
+      "weight": 0.458
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.64
+    },
+    {
+      "prey": "copepods",
+      "predator": "large-zooplankton",
+      "weight": 0.22
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "large-zooplankton",
+      "weight": 0.028
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.5133
+    },
+    {
+      "prey": "bacteria-and-microplankton",
+      "predator": "copepods",
+      "weight": 0.31
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "copepods",
+      "weight": 0.0433
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "copepods",
+      "weight": 0.04
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bacteria-and-microplankton",
+      "weight": 0.03
+    },
+    {
+      "prey": "suspended-dead-matter",
+      "predator": "bacteria-and-microplankton",
+      "weight": 0.04
+    },
+    {
+      "prey": "settled-dead-matter",
+      "predator": "bacteria-and-microplankton",
+      "weight": 0.01
+    },
+    {
+      "prey": "dissolved-organic-matter",
+      "predator": "bacteria-and-microplankton",
+      "weight": 0.92
+    }
+  ]
+}

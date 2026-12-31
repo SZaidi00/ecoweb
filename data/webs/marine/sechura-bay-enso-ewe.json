@@ -1,0 +1,710 @@
+{
+  "meta": {
+    "id": "sechura-bay-enso-ewe",
+    "name": "Sechura Bay",
+    "location": "Sechura Bay, northern Peru",
+    "biome": "marine",
+    "lat": -5.7,
+    "lng": -80.97,
+    "provenance": "composite",
+    "tagline": "Anchoveta, scallops, snails and octopus of a warm bay in northern Peru",
+    "citations": [
+      "Taylor, M.H., Wolff, M., Vadas, F. & Yamashiro, C. (2008). Trophic and environmental drivers of the Sechura Bay Ecosystem (Peru) over an ENSO cycle. Helgoland Marine Research 62(Suppl 1): S15–S32. https://doi.org/10.1007/s10152-007-0093-4"
+    ],
+    "sourceUrl": "https://doi.org/10.1007/s10152-007-0093-4",
+    "licenseNote": "Source & rights: Taylor and others (2008), Helgoland Marine Research, © Springer-Verlag and AWI. Free copy at the Alfred Wegener Institute (epic.awi.de).\nDiets: Table 4 of the paper. Biomass, food intake and trophic levels: Table 3. Group members: Table 1.\nNodes: all 21 source groups, one node each.\nLinks: 75 weighted edges, none qualitative.\nLeft out: feeding within a node, in 6 nodes (up to 23.5%, for large hunting snails). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.77–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table differ from the printed ones by at most 0.021.\nThree shares printed as 0.000 are not drawn.\nMethod: Ecopath, a computer model that balances what is eaten against what grows, followed by a routine (Ecoranger) that tries many values and keeps the best fit. It describes 1996, a normal year before the 1997–98 El Niño.\nPin: the middle of the bay, from the area given for this model in the EcoBase database.\nBadge: composite. The authors write that direct diet studies for the bay are limited. Diets are their own estimates, from the literature and FishBase, adjusted to how much of each food there was.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, and 90.1% of what anchovies and other small schooling fish eat. Functional group pooling all of them, as the source does. Biomass metric: 21.335 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 21.335
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seaweeds",
+      "displayName": "Seaweeds (mostly Caulerpa)",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling all large algae, called macroalgae in the source. Caulerpa makes up 99.4% of it. Biomass metric: 284.607 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 284.607
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter in the water and on the sea floor. 12 groups feed on it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.18,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals. 6 other groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 27.874 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 76.4%, Detritus 8.7%. The table also gives 14.9% of feeding within the group itself, which is not drawn. Trophic level 2.18 comes from the source.",
+      "metrics": {
+        "biomass": 27.874
+      },
+      "layout": {
+        "x": 79,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Bristle worms (polychaetes)",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the bay floor, such as Lumbrineris and Magelona. Functional group pooling all of them, as the source does. Biomass metric: 45.897 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Detritus 62.2%, Phytoplankton 32.7%, Zooplankton 5.2%. Trophic level 2.06 comes from the source.",
+      "metrics": {
+        "biomass": 45.897
+      },
+      "layout": {
+        "x": 65,
+        "y": 41.3
+      }
+    },
+    {
+      "id": "scallops",
+      "displayName": "Peruvian scallop (Argopecten purpuratus)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A shellfish that divers catch here. Phytoplankton is 78.8% of its food. Biomass metric: 23.689 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 78.8%, Detritus 21.2%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 23.689
+      },
+      "layout": {
+        "x": 21,
+        "y": 39.4
+      }
+    },
+    {
+      "id": "sea-urchins",
+      "displayName": "Sea urchins",
+      "kind": "functional-group",
+      "trophicLevel": 2.11,
+      "functionalRole": "primary-consumer",
+      "description": "Mostly Arbacia. Seaweeds are 80% of their food. Functional group pooling all of them, as the source does. Biomass metric: 22.798 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Seaweeds (mostly Caulerpa) 80%, Bristle worms (polychaetes) 10.2%, Detritus 9.7%. Trophic level 2.11 comes from the source.",
+      "metrics": {
+        "biomass": 22.798
+      },
+      "layout": {
+        "x": 50,
+        "y": 42.8
+      }
+    },
+    {
+      "id": "grazing-snails",
+      "displayName": "Sea hares & grazing snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling plant-eating snails, half of them sea hares (Aplysia), called herbivorous gastropods in the source. Biomass metric: 25.258 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Seaweeds (mostly Caulerpa) 80.8%, Detritus 19.2%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 25.258
+      },
+      "layout": {
+        "x": 6,
+        "y": 39.4
+      }
+    },
+    {
+      "id": "bottom-scavengers",
+      "displayName": "Sand dollars, hermit crabs & other detritus eaters",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Dead matter is 80.2% of their food. Functional group pooling the bottom animals called benthic detritivores in the source. Biomass metric: 36.795 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Detritus 80.2%, Seaweeds (mostly Caulerpa) 19.8%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 36.795
+      },
+      "layout": {
+        "x": 35,
+        "y": 39.4
+      }
+    },
+    {
+      "id": "filter-feeders",
+      "displayName": "Sea anemones & clams",
+      "kind": "functional-group",
+      "trophicLevel": 2.24,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling animals that take food from the water, called miscellaneous filter feeders in the source. Biomass metric: 22.064 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 70.1%, Zooplankton 19.7%, Detritus 10.1%. Trophic level 2.24 comes from the source.",
+      "metrics": {
+        "biomass": 22.064
+      },
+      "layout": {
+        "x": 32,
+        "y": 46.9
+      }
+    },
+    {
+      "id": "small-carnivores",
+      "displayName": "Small hunting snails",
+      "kind": "functional-group",
+      "trophicLevel": 2.87,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling small meat-eating snails such as Crassilabrum and Polinices, called small carnivores in the source. Biomass metric: 14.669 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Detritus 20.6%, Sea urchins 20.6%, Sand dollars, hermit crabs & other detritus eaters 17.8%, Bristle worms (polychaetes) 12.5%, Peruvian scallop (Argopecten purpuratus) 10.5%, Sea anemones & clams 8.4%, Sea hares & grazing snails 7.3%. The table also gives 2.3% of feeding within the group itself, which is not drawn. Trophic level 2.87 comes from the source.",
+      "metrics": {
+        "biomass": 14.669
+      },
+      "layout": {
+        "x": 41,
+        "y": 66.7
+      }
+    },
+    {
+      "id": "predatory-snails",
+      "displayName": "Large hunting snails",
+      "kind": "functional-group",
+      "trophicLevel": 3.07,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sinum cymba, Thais chocolata and other large snails, called predatory gastropods in the source. The heaviest hunters of the bay floor. Functional group pooling all of them, as the source does. Biomass metric: 37.297 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Detritus 21.5%, Sand dollars, hermit crabs & other detritus eaters 17.1%, Bristle worms (polychaetes) 10.8%, Peruvian scallop (Argopecten purpuratus) 9.8%, Sea hares & grazing snails 8.3%, Sea anemones & clams 7%, Small hunting snails 2.1%. The table also gives 23.5% of feeding within the group itself, which is not drawn. Trophic level 3.07 comes from the source.",
+      "metrics": {
+        "biomass": 37.297
+      },
+      "layout": {
+        "x": 6,
+        "y": 73.0
+      }
+    },
+    {
+      "id": "sea-stars",
+      "displayName": "Sea star (Luidia magallanica)",
+      "kind": "species",
+      "trophicLevel": 3.15,
+      "functionalRole": "intermediate-consumer",
+      "description": "A sea star that hunts snails, shellfish and other bottom animals. Biomass metric: 1.033 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Sand dollars, hermit crabs & other detritus eaters 17.4%, Sea urchins 17.3%, Large hunting snails 15.3%, Peruvian scallop (Argopecten purpuratus) 10.6%, Bristle worms (polychaetes) 10.3%, Detritus 9.9%, Sea hares & grazing snails 9%, Sea anemones & clams 7.8%, Small hunting snails 2.2%. Trophic level 3.15 comes from the source.",
+      "metrics": {
+        "biomass": 1.033
+      },
+      "layout": {
+        "x": 24,
+        "y": 75.5
+      }
+    },
+    {
+      "id": "crabs",
+      "displayName": "Rock crabs & swimming crabs",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "Mostly Cancer porteri. Hunters of the bay floor, called predatory crabs in the source. Functional group pooling all of them, as the source does. Biomass metric: 7.379 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Detritus 19.6%, Sand dollars, hermit crabs & other detritus eaters 15.7%, Large hunting snails 14%, Bristle worms (polychaetes) 9.7%, Peruvian scallop (Argopecten purpuratus) 8.5%, Sea hares & grazing snails 7.9%, Sea anemones & clams 6.1%, Small hunting snails 1.8%, Sea star (Luidia magallanica) 0.8%. The table also gives 15.9% of feeding within the group itself, which is not drawn. Trophic level 3.20 comes from the source.",
+      "metrics": {
+        "biomass": 7.379
+      },
+      "layout": {
+        "x": 41,
+        "y": 77.1
+      }
+    },
+    {
+      "id": "octopus",
+      "displayName": "Octopus (Octopus mimus)",
+      "kind": "species",
+      "trophicLevel": 3.74,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level in this bay, 3.74. It hunts snails, crabs, sea urchins and shellfish. Biomass metric: 0.015 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Rock crabs & swimming crabs 17.6%, Sand dollars, hermit crabs & other detritus eaters 17.1%, Large hunting snails 16.8%, Peruvian scallop (Argopecten purpuratus) 10.9%, Sea hares & grazing snails 9.2%, Sea anemones & clams 8.4%, Small hunting snails 2.5%. The table also gives 17.5% of feeding within the group itself, which is not drawn. Trophic level 3.74 comes from the source.",
+      "metrics": {
+        "biomass": 0.015
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "shore-fish",
+      "displayName": "Weakfish, croakers & other shore fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "intermediate-consumer",
+      "description": "More than half are Peruvian weakfish. Called littoral fish in the source. Functional group pooling all of them, as the source does. Biomass metric: 2.613 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Zooplankton 50.2%, Seaweeds (mostly Caulerpa) 25.9%, Bristle worms (polychaetes) 18.9%, Detritus 4.3%, Sand dollars, hermit crabs & other detritus eaters 0.3%, Large hunting snails 0.1%, Rock crabs & swimming crabs 0.1%, Anchoveta & other small schooling fish 0.1%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 2.81 comes from the source.",
+      "metrics": {
+        "biomass": 2.613
+      },
+      "layout": {
+        "x": 67,
+        "y": 64.8
+      }
+    },
+    {
+      "id": "anchovies",
+      "displayName": "Anchoveta & other small schooling fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.12,
+      "functionalRole": "primary-consumer",
+      "description": "Mostly the Peruvian anchoveta. The heaviest animal group here, and 69.9% to 89.5% of what sea lions and seabirds eat. Called small pelagic fish in the source. Functional group pooling all of them, as the source does. Biomass metric: 82.134 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 90.1%, Zooplankton 9.9%. Trophic level 2.12 comes from the source.",
+      "metrics": {
+        "biomass": 82.134
+      },
+      "layout": {
+        "x": 94,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "smooth-hounds",
+      "displayName": "Smooth-hounds & chub mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.15,
+      "functionalRole": "top-consumer",
+      "description": "Mostly small sharks (Mustelus and Triakis), called pelagic predatory fish in the source. Functional group pooling all of them, as the source does. Biomass metric: 1.161 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Anchoveta & other small schooling fish 51.7%, Zooplankton 48.3%. Trophic level 3.15 comes from the source.",
+      "metrics": {
+        "biomass": 1.161
+      },
+      "layout": {
+        "x": 59,
+        "y": 75.5
+      }
+    },
+    {
+      "id": "squids",
+      "displayName": "Squids",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "top-consumer",
+      "description": "The Patagonian squid and the jumbo squid, called cephalopods in the source. Nothing here eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.371 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Anchoveta & other small schooling fish 70%, Zooplankton 30%. Trophic level 3.14 comes from the source.",
+      "metrics": {
+        "biomass": 0.371
+      },
+      "layout": {
+        "x": 94,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "sea-lions",
+      "displayName": "Sea lions & fur seals",
+      "kind": "functional-group",
+      "trophicLevel": 3.34,
+      "functionalRole": "top-consumer",
+      "description": "South American sea lions and fur seals. Nothing here eats them. Functional group pooling all of them, as the source does. Biomass metric: 0.019 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Anchoveta & other small schooling fish 69.9%, Weakfish, croakers & other shore fish 25.2%, Smooth-hounds & chub mackerel 4.8%. Trophic level 3.34 comes from the source.",
+      "metrics": {
+        "biomass": 0.019
+      },
+      "layout": {
+        "x": 67,
+        "y": 81.4
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Guanay cormorants, boobies & pelicans",
+      "kind": "functional-group",
+      "trophicLevel": 3.19,
+      "functionalRole": "top-consumer",
+      "description": "The guano birds of Peru. Small schooling fish are 89.5% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.02 t/km² (Table 3 of the source). Diet by weight, from Table 4 of the source: Anchoveta & other small schooling fish 89.5%, Weakfish, croakers & other shore fish 10.5%. Trophic level 3.19 comes from the source.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 77,
+        "y": 76.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.764
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.087
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "polychaetes",
+      "weight": 0.327
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "polychaetes",
+      "weight": 0.052
+    },
+    {
+      "prey": "detritus",
+      "predator": "polychaetes",
+      "weight": 0.622
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "scallops",
+      "weight": 0.788
+    },
+    {
+      "prey": "detritus",
+      "predator": "scallops",
+      "weight": 0.212
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "filter-feeders",
+      "weight": 0.701
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeders",
+      "weight": 0.197
+    },
+    {
+      "prey": "detritus",
+      "predator": "filter-feeders",
+      "weight": 0.101
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "anchovies",
+      "weight": 0.901
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anchovies",
+      "weight": 0.099
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "sea-urchins",
+      "weight": 0.8
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "sea-urchins",
+      "weight": 0.102
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-urchins",
+      "weight": 0.097
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "grazing-snails",
+      "weight": 0.808
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazing-snails",
+      "weight": 0.192
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "bottom-scavengers",
+      "weight": 0.198
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-scavengers",
+      "weight": 0.802
+    },
+    {
+      "prey": "seaweeds",
+      "predator": "shore-fish",
+      "weight": 0.259
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shore-fish",
+      "weight": 0.502
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "shore-fish",
+      "weight": 0.189
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "shore-fish",
+      "weight": 0.003
+    },
+    {
+      "prey": "predatory-snails",
+      "predator": "shore-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "crabs",
+      "predator": "shore-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "anchovies",
+      "predator": "shore-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "shore-fish",
+      "weight": 0.043
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "smooth-hounds",
+      "weight": 0.483
+    },
+    {
+      "prey": "anchovies",
+      "predator": "smooth-hounds",
+      "weight": 0.517
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "squids",
+      "weight": 0.3
+    },
+    {
+      "prey": "anchovies",
+      "predator": "squids",
+      "weight": 0.7
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "predatory-snails",
+      "weight": 0.108
+    },
+    {
+      "prey": "scallops",
+      "predator": "predatory-snails",
+      "weight": 0.098
+    },
+    {
+      "prey": "grazing-snails",
+      "predator": "predatory-snails",
+      "weight": 0.083
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "predatory-snails",
+      "weight": 0.171
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "predatory-snails",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-carnivores",
+      "predator": "predatory-snails",
+      "weight": 0.021
+    },
+    {
+      "prey": "detritus",
+      "predator": "predatory-snails",
+      "weight": 0.215
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "small-carnivores",
+      "weight": 0.125
+    },
+    {
+      "prey": "scallops",
+      "predator": "small-carnivores",
+      "weight": 0.105
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "small-carnivores",
+      "weight": 0.206
+    },
+    {
+      "prey": "grazing-snails",
+      "predator": "small-carnivores",
+      "weight": 0.073
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "small-carnivores",
+      "weight": 0.178
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "small-carnivores",
+      "weight": 0.084
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-carnivores",
+      "weight": 0.206
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "crabs",
+      "weight": 0.097
+    },
+    {
+      "prey": "scallops",
+      "predator": "crabs",
+      "weight": 0.085
+    },
+    {
+      "prey": "grazing-snails",
+      "predator": "crabs",
+      "weight": 0.079
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "crabs",
+      "weight": 0.157
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "crabs",
+      "weight": 0.061
+    },
+    {
+      "prey": "predatory-snails",
+      "predator": "crabs",
+      "weight": 0.14
+    },
+    {
+      "prey": "small-carnivores",
+      "predator": "crabs",
+      "weight": 0.018
+    },
+    {
+      "prey": "sea-stars",
+      "predator": "crabs",
+      "weight": 0.008
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs",
+      "weight": 0.196
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "sea-stars",
+      "weight": 0.103
+    },
+    {
+      "prey": "scallops",
+      "predator": "sea-stars",
+      "weight": 0.106
+    },
+    {
+      "prey": "sea-urchins",
+      "predator": "sea-stars",
+      "weight": 0.173
+    },
+    {
+      "prey": "grazing-snails",
+      "predator": "sea-stars",
+      "weight": 0.09
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "sea-stars",
+      "weight": 0.174
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "sea-stars",
+      "weight": 0.078
+    },
+    {
+      "prey": "predatory-snails",
+      "predator": "sea-stars",
+      "weight": 0.153
+    },
+    {
+      "prey": "small-carnivores",
+      "predator": "sea-stars",
+      "weight": 0.022
+    },
+    {
+      "prey": "detritus",
+      "predator": "sea-stars",
+      "weight": 0.099
+    },
+    {
+      "prey": "scallops",
+      "predator": "octopus",
+      "weight": 0.109
+    },
+    {
+      "prey": "grazing-snails",
+      "predator": "octopus",
+      "weight": 0.092
+    },
+    {
+      "prey": "bottom-scavengers",
+      "predator": "octopus",
+      "weight": 0.171
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "octopus",
+      "weight": 0.084
+    },
+    {
+      "prey": "predatory-snails",
+      "predator": "octopus",
+      "weight": 0.168
+    },
+    {
+      "prey": "small-carnivores",
+      "predator": "octopus",
+      "weight": 0.025
+    },
+    {
+      "prey": "crabs",
+      "predator": "octopus",
+      "weight": 0.176
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "sea-lions",
+      "weight": 0.252
+    },
+    {
+      "prey": "anchovies",
+      "predator": "sea-lions",
+      "weight": 0.699
+    },
+    {
+      "prey": "smooth-hounds",
+      "predator": "sea-lions",
+      "weight": 0.048
+    },
+    {
+      "prey": "shore-fish",
+      "predator": "seabirds",
+      "weight": 0.105
+    },
+    {
+      "prey": "anchovies",
+      "predator": "seabirds",
+      "weight": 0.895
+    }
+  ]
+}
