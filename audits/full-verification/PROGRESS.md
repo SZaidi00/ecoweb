@@ -11,7 +11,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 |---|---|---|---|---|---|---|---|---|
 | A. Web: source links and weights rebuilt | 250 | 92 | 9 | 8 | 0 | 67 | 1 | 73 |
 | A. Web: citations and DOIs | 250 | 153 | 6 | 1 | 0 | 90 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
+| A. Web: nodes, text, place and badge | 250 | 61 | 114 | 0 | 0 | 75 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 149 | 16 | 1 | 0 | 84 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 4598 | 281 | 12 | 0 | 1213 | 1 | 323 |
+| **Total** | 6428 | 4659 | 395 | 12 | 0 | 1288 | 1 | 73 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -538,256 +538,256 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| australian-brown-web | data/webs/desert/australian-brown-web.json | not started |  |
-| chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | not started |  |
-| freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
-| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | not started |  |
-| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
-| aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
-| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | not started |  |
-| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
-| bahia-malaga | data/webs/estuary/bahia-malaga.json | not started |  |
-| bamboung | data/webs/estuary/bamboung.json | not started |  |
-| bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
-| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | not started |  |
-| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | not started |  |
-| caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | not started |  |
-| cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | not started |  |
-| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
-| carretas-pereyra | data/webs/estuary/carretas-pereyra.json | not started |  |
-| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | not started |  |
-| chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | not started |  |
-| chesapeake-bay | data/webs/estuary/chesapeake-bay.json | not started |  |
-| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | not started |  |
-| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | not started |  |
-| ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | not started |  |
-| elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | not started |  |
-| florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | not started |  |
-| gazi-bay | data/webs/estuary/gazi-bay.json | not started |  |
-| gironde-estuary | data/webs/estuary/gironde-estuary.json | not started |  |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | not started |  |
-| gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | not started |  |
-| huizache-caimanero | data/webs/estuary/huizache-caimanero.json | not started |  |
-| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | not started |  |
-| long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | not started |  |
-| mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | not started |  |
-| mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | not started |  |
-| mondego-benthic | data/webs/estuary/mondego-benthic.json | not started |  |
-| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | not started |  |
-| narragansett-bay | data/webs/estuary/narragansett-bay.json | not started |  |
-| nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | not started |  |
-| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
-| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | not started |  |
-| pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
-| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | not started |  |
-| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | not started |  |
-| san-simon-bay | data/webs/estuary/san-simon-bay.json | not started |  |
-| sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | not started |  |
-| seine-southern-channel | data/webs/estuary/seine-southern-channel.json | not started |  |
-| sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | not started |  |
-| st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | not started |  |
-| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | not started |  |
-| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | not started |  |
-| xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | not started |  |
-| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | not started |  |
-| ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
-| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
-| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
-| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | not started |  |
-| broadstone-stream | data/webs/freshwater/broadstone-stream.json | not started |  |
-| chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | not started |  |
-| danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
-| deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | not started |  |
-| duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | not started |  |
-| es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | not started |  |
-| gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | not started |  |
-| great-slave-lake | data/webs/freshwater/great-slave-lake.json | not started |  |
-| gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | not started |  |
-| hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | not started |  |
-| hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | not started |  |
-| itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | not started |  |
-| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | not started |  |
-| kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | not started |  |
-| laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | not started |  |
-| lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
-| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | not started |  |
-| lake-hayq | data/webs/freshwater/lake-hayq.json | not started |  |
-| lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | not started |  |
-| lake-malawi | data/webs/freshwater/lake-malawi.json | not started |  |
-| lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | not started |  |
-| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | not started |  |
-| lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | not started |  |
-| lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | not started |  |
-| lake-victoria | data/webs/freshwater/lake-victoria.json | not started |  |
-| lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
-| lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | not started |  |
-| linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | not started |  |
-| little-rock-lake | data/webs/freshwater/little-rock-lake.json | not started |  |
-| llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | not started |  |
-| maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | not started |  |
-| mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | not started |  |
-| minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | not started |  |
-| mulgrave-river | data/webs/freshwater/mulgrave-river.json | not started |  |
-| nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | not started |  |
-| nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | not started |  |
-| ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | not started |  |
-| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | not started |  |
-| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | not started |  |
-| rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | not started |  |
-| river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | not started |  |
-| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
-| skipwith-pond | data/webs/freshwater/skipwith-pond.json | not started |  |
-| tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
-| tuesday-lake | data/webs/freshwater/tuesday-lake.json | not started |  |
-| upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | not started |  |
-| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
-| vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | not started |  |
-| welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | not started |  |
-| yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | not started |  |
-| yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | not started |  |
-| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | not started |  |
-| ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | not started |  |
-| ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | not started |  |
-| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
-| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | not started |  |
-| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
-| serengeti | data/webs/grassland/serengeti.json | not started |  |
-| shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | not started |  |
-| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | not started |  |
-| angola-shelf | data/webs/marine/angola-shelf.json | not started |  |
-| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | not started |  |
-| baffin-bay | data/webs/marine/baffin-bay.json | not started |  |
-| baltic-sea | data/webs/marine/baltic-sea.json | not started |  |
-| banc-darguin | data/webs/marine/banc-darguin.json | not started |  |
-| barents-sea | data/webs/marine/barents-sea.json | not started |  |
-| barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | not started |  |
-| beaufort-sea | data/webs/marine/beaufort-sea.json | not started |  |
-| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | not started |  |
-| burgess-shale-web | data/webs/marine/burgess-shale-web.json | not started |  |
-| cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | not started |  |
-| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | not started |  |
-| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | not started |  |
-| ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | not started |  |
-| celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | not started |  |
-| chatham-rise | data/webs/marine/chatham-rise.json | not started |  |
-| chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | not started |  |
-| danajon-reef | data/webs/marine/danajon-reef.json | not started |  |
-| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | not started |  |
-| east-bass-strait | data/webs/marine/east-bass-strait.json | not started |  |
-| east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | not started |  |
-| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
-| eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
-| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
-| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | not started |  |
-| eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
-| falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | not started |  |
-| faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | not started |  |
-| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | not started |  |
-| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | not started |  |
-| guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | not started |  |
-| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | not started |  |
-| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
-| gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | not started |  |
-| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
-| hauraki-gulf | data/webs/marine/hauraki-gulf.json | not started |  |
-| hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
-| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | not started |  |
-| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
-| java-sea | data/webs/marine/java-sea.json | not started |  |
-| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
-| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | not started |  |
-| kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | not started |  |
-| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | not started |  |
-| leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | not started |  |
-| lough-hyne | data/webs/marine/lough-hyne.json | not started |  |
-| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
-| madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | not started |  |
-| maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | not started |  |
-| monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | not started |  |
-| moreton-bay | data/webs/marine/moreton-bay.json | not started |  |
-| ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | not started |  |
-| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | not started |  |
-| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | not started |  |
-| north-west-shelf | data/webs/marine/north-west-shelf.json | not started |  |
-| northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
-| northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | not started |  |
-| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
-| northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | not started |  |
-| northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
-| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
-| oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | not started |  |
-| pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | not started |  |
-| pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | not started |  |
-| plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | not started |  |
-| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | not started |  |
-| portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | not started |  |
-| potter-cove | data/webs/marine/potter-cove.json | not started |  |
-| prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
-| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | not started |  |
-| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | not started |  |
-| san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | not started |  |
-| san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
-| sanak-intertidal | data/webs/marine/sanak-intertidal.json | not started |  |
-| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
-| sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | not started |  |
-| sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | not started |  |
-| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | not started |  |
-| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | not started |  |
-| south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | not started |  |
-| southern-benguela | data/webs/marine/southern-benguela.json | not started |  |
-| southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | not started |  |
-| st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | not started |  |
-| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | not started |  |
-| taputeranga-reef | data/webs/marine/taputeranga-reef.json | not started |  |
-| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
-| tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
-| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
-| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | not started |  |
-| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | not started |  |
-| uvea-atoll | data/webs/marine/uvea-atoll.json | not started |  |
-| visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | not started |  |
-| weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
-| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | not started |  |
-| west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
-| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | not started |  |
-| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | not started |  |
-| western-bering-sea | data/webs/marine/western-bering-sea.json | not started |  |
-| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | not started |  |
-| bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | not started |  |
-| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | not started |  |
-| duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | not started |  |
-| gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | not started |  |
-| hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | not started |  |
-| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | not started |  |
-| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | not started |  |
-| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | not started |  |
-| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | not started |  |
-| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
-| oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | not started |  |
-| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | not started |  |
-| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | not started |  |
-| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | not started |  |
-| trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | not started |  |
-| bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | not started |  |
-| herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | not started |  |
-| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | not started |  |
-| midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | not started |  |
-| nenets-tundra | data/webs/tundra/nenets-tundra.json | not started |  |
-| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | not started |  |
-| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | not started |  |
-| yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | not started |  |
-| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | not started |  |
-| baia-da-onca | data/webs/wetland/baia-da-onca.json | not started |  |
-| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | not started |  |
-| cypress-wetland | data/webs/wetland/cypress-wetland.json | not started |  |
-| florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | not started |  |
-| grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | not started |  |
-| hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | not started |  |
-| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | not started |  |
-| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | not started |  |
-| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | not started |  |
-| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | not started |  |
-| white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | not started |  |
+| australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| freeling-springs | data/webs/desert/freeling-springs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | NEEDS FIXES | See F091 |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| aiguillon-cove | data/webs/estuary/aiguillon-cove.json | NEEDS FIXES | See F064, F076 |
+| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | NEEDS FIXES | See F047 |
+| bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| bamboung | data/webs/estuary/bamboung.json | PASS | All text read and recomputed from the web; source table opened. |
+| bandon-bay | data/webs/estuary/bandon-bay.json | NEEDS FIXES | See F056, F098 |
+| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | NEEDS FIXES | See F064 |
+| caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | NEEDS FIXES | See F039, F040, F076, F078, F088 |
+| cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | NEEDS FIXES | See F047 |
+| carretas-pereyra | data/webs/estuary/carretas-pereyra.json | NEEDS FIXES | See F038, F045, F078 |
+| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | NEEDS FIXES | See F079 |
+| chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | NEEDS FIXES | See F037, F038, F045 |
+| chesapeake-bay | data/webs/estuary/chesapeake-bay.json | NEEDS FIXES | See F064 |
+| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | PASS | All text read and recomputed from the web; source table opened. |
+| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | NEEDS FIXES | See F088 |
+| ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| gazi-bay | data/webs/estuary/gazi-bay.json | NEEDS FIXES | See F046, F079, F091, F096 |
+| gironde-estuary | data/webs/estuary/gironde-estuary.json | NEEDS FIXES | See F010, F056, F064 |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | See F046 |
+| gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | NEEDS FIXES | See F047, F076, F101 |
+| huizache-caimanero | data/webs/estuary/huizache-caimanero.json | NEEDS FIXES | See F045, F089, F096 |
+| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | NEEDS FIXES | See F088 |
+| long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | NEEDS FIXES | See F079 |
+| mondego-benthic | data/webs/estuary/mondego-benthic.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | NEEDS FIXES | See F091 |
+| narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | All text read and recomputed from the web; source table opened. |
+| nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | NEEDS FIXES | See F088 |
+| pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | NEEDS FIXES | See F048, F077, F098 |
+| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | NEEDS FIXES | See F076, F078, F088 |
+| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | NEEDS FIXES | See F042, F056, F078, F085, F096 |
+| san-simon-bay | data/webs/estuary/san-simon-bay.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| seine-southern-channel | data/webs/estuary/seine-southern-channel.json | NEEDS FIXES | See F064 |
+| sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | NEEDS FIXES | See F098 |
+| st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | NEEDS FIXES | See F019 |
+| xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | NEEDS FIXES | See F064 |
+| ythan-estuary | data/webs/estuary/ythan-estuary.json | NEEDS FIXES | See F031 |
+| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | NEEDS FIXES | See F088 |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | NEEDS FIXES | See F064 |
+| chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | NEEDS FIXES | See F079, F082 |
+| deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| great-slave-lake | data/webs/freshwater/great-slave-lake.json | NEEDS FIXES | See F098, F100 |
+| gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | PASS | All text read and recomputed from the web; source table opened. |
+| hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | PASS | All text read and recomputed from the web; source table opened. |
+| hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | NEEDS FIXES | See F085, F098 |
+| kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| lake-chad | data/webs/freshwater/lake-chad.json | PASS | All text read and recomputed from the web; source table opened. |
+| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | PASS | All text read and recomputed from the web; source table opened. |
+| lake-hayq | data/webs/freshwater/lake-hayq.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lake-malawi | data/webs/freshwater/lake-malawi.json | PASS | All text read and recomputed from the web; source table opened. |
+| lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | NEEDS FIXES | See F004, F078, F082, F086, F088, F100 |
+| lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lake-victoria | data/webs/freshwater/lake-victoria.json | PASS | All text read and recomputed from the web; source table opened. |
+| lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | NEEDS FIXES | See F088 |
+| linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| little-rock-lake | data/webs/freshwater/little-rock-lake.json | NEEDS FIXES | See F033 |
+| llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | NEEDS FIXES | See F013 |
+| maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | NEEDS FIXES | See F100 |
+| mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | NEEDS FIXES | See F012 |
+| minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | PASS | All text read and recomputed from the web; source table opened. |
+| mulgrave-river | data/webs/freshwater/mulgrave-river.json | NEEDS FIXES | See F088 |
+| nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | NEEDS FIXES | See F088, F096 |
+| rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | NEEDS FIXES | See F055, F086 |
+| river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | NEEDS FIXES | See F086 |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | NEEDS FIXES | See F079, F098 |
+| skipwith-pond | data/webs/freshwater/skipwith-pond.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| tapajos-river | data/webs/freshwater/tapajos-river.json | PASS | All text read and recomputed from the web; source table opened. |
+| tuesday-lake | data/webs/freshwater/tuesday-lake.json | NEEDS FIXES | See F030 |
+| upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | NEEDS FIXES | See F078, F100 |
+| vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | NEEDS FIXES | See F056, F085 |
+| ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | NEEDS FIXES | See F064 |
+| ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | NEEDS FIXES | See F096 |
+| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | All text read and recomputed from the web; source table opened. |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | NEEDS FIXES | See F078, F096 |
+| serengeti | data/webs/grassland/serengeti.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | NEEDS FIXES | See F064, F079, F090 |
+| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | NEEDS FIXES | See F098 |
+| angola-shelf | data/webs/marine/angola-shelf.json | NEEDS FIXES | See F101 |
+| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| baffin-bay | data/webs/marine/baffin-bay.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| baltic-sea | data/webs/marine/baltic-sea.json | NEEDS FIXES | See F005, F078 |
+| banc-darguin | data/webs/marine/banc-darguin.json | NEEDS FIXES | See F009, F046 |
+| barents-sea | data/webs/marine/barents-sea.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| beaufort-sea | data/webs/marine/beaufort-sea.json | NEEDS FIXES | See F045 |
+| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| burgess-shale-web | data/webs/marine/burgess-shale-web.json | PASS | All text read and recomputed from the web; source table opened. |
+| cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | PASS | All text read and recomputed from the web; source table opened. |
+| celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | NEEDS FIXES | See F025, F085 |
+| chatham-rise | data/webs/marine/chatham-rise.json | NEEDS FIXES | See F064, F079, F085, F090, F100 |
+| chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | PASS | All text read and recomputed from the web; source table opened. |
+| danajon-reef | data/webs/marine/danajon-reef.json | NEEDS FIXES | See F079, F088 |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| east-bass-strait | data/webs/marine/east-bass-strait.json | NEEDS FIXES | See F079, F085, F100 |
+| east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | NEEDS FIXES | See F021, F085 |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | NEEDS FIXES | See F023 |
+| faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | NEEDS FIXES | See F046, F064, F095 |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | NEEDS FIXES | See F020 |
+| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | NEEDS FIXES | See F006, F045, F088 |
+| hauraki-gulf | data/webs/marine/hauraki-gulf.json | NEEDS FIXES | See F064, F085, F101 |
+| hudson-bay | data/webs/marine/hudson-bay.json | PASS | All text read and recomputed from the web; source table opened. |
+| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | NEEDS FIXES | See F064 |
+| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| java-sea | data/webs/marine/java-sea.json | NEEDS FIXES | See F056 |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | PASS | All text read and recomputed from the web; source table opened. |
+| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | NEEDS FIXES | See F085 |
+| kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | NEEDS FIXES | See F018 |
+| leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| lough-hyne | data/webs/marine/lough-hyne.json | NEEDS FIXES | See F028, F029, F056, F080 |
+| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | NEEDS FIXES | See F043 |
+| madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| moreton-bay | data/webs/marine/moreton-bay.json | PASS | All text read and recomputed from the web; source table opened. |
+| ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| north-west-shelf | data/webs/marine/north-west-shelf.json | NEEDS FIXES | See F056, F085 |
+| northern-benguela | data/webs/marine/northern-benguela.json | NEEDS FIXES | See F048 |
+| northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| northern-oman-sea | data/webs/marine/northern-oman-sea.json | NEEDS FIXES | See F079, F091, F101 |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | NEEDS FIXES | See F098 |
+| oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | PASS | All text read and recomputed from the web; source table opened. |
+| pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | PASS | All text read and recomputed from the web; source table opened. |
+| portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | PASS | All text read and recomputed from the web; source table opened. |
+| potter-cove | data/webs/marine/potter-cove.json | NEEDS FIXES | See F098 |
+| prince-william-sound | data/webs/marine/prince-william-sound.json | NEEDS FIXES | See F079 |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | NEEDS FIXES | See F079, F085, F098 |
+| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | NEEDS FIXES | See F022 |
+| san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | NEEDS FIXES | See F048, F101 |
+| sanak-intertidal | data/webs/marine/sanak-intertidal.json | PASS | All text read and recomputed from the web; source table opened. |
+| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | NEEDS FIXES | See F084, F085 |
+| sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | NEEDS FIXES | See F047, F089 |
+| sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | NEEDS FIXES | See F011, F083, F089 |
+| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | PASS | All text read and recomputed from the web; source table opened. |
+| southern-benguela | data/webs/marine/southern-benguela.json | NEEDS FIXES | See F026, F027, F101 |
+| southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | NEEDS FIXES | See F081 |
+| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| taputeranga-reef | data/webs/marine/taputeranga-reef.json | NEEDS FIXES | See F064, F085, F101 |
+| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | NEEDS FIXES | See F079, F088 |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | NEEDS FIXES | See F079, F088, F098, F099 |
+| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
+| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | NEEDS FIXES | See F098 |
+| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | NEEDS FIXES | See F088 |
+| uvea-atoll | data/webs/marine/uvea-atoll.json | NEEDS FIXES | See F096 |
+| visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
+| weddell-sea | data/webs/marine/weddell-sea.json | NEEDS FIXES | See F032 |
+| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | NEEDS FIXES | See F098 |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | NEEDS FIXES | See F098 |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101 |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | NEEDS FIXES | See F085 |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | See F097 |
+| duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All text read and recomputed from the web; source table opened. |
+| hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | NEEDS FIXES | See F090 |
+| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | All text read and recomputed from the web; source table opened. |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | NEEDS FIXES | See F090 |
+| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | NEEDS FIXES | See F090 |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | NEEDS FIXES | See F046, F090 |
+| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | NEEDS FIXES | See F098 |
+| herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | NEEDS FIXES | See F093 |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | NEEDS FIXES | See F090, F096 |
+| midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | NEEDS FIXES | See F090 |
+| nenets-tundra | data/webs/tundra/nenets-tundra.json | NEEDS FIXES | See F093 |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | See F046, F096 |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | NEEDS FIXES | See F093 |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | All text read and recomputed from the web; source table opened. |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | NEEDS FIXES | See F056, F064 |
+| cypress-wetland | data/webs/wetland/cypress-wetland.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | All text read and recomputed from the web; source table opened. |
+| grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | NEEDS FIXES | See F035 |
+| hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | NEEDS FIXES | See F055 |
+| white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | NEEDS FIXES | See F064, F075, F090 |
 
 ## B1. Species pages joining more than one web (605)
 

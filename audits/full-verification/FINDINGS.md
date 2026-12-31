@@ -114,7 +114,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** At 1440 px wide, clicking the centre of 131 of 250 pins hits a different pin on top (e.g. clicking 'North Sea in 1981' opens ythan-estuary; 'Gironde Estuary' opens western-channel-ecopath; both clicked in a real browser). For 25 pins no clickable spot was found on a 25x25 grid, including Celtic Sea Shelf, Broadstone Stream, Mill Stream and Apalachicola Bay. At phone width it is 154 and 58. Each pin has an invisible 15-unit click circle twice as wide as the pin, the spreading of close pins only works for webs in the same 0.1 degree cell and moves them about 5 units, and pins grow with the zoom (13.9 px at zoom 1, 69.6 px at maximum), so zooming in never separates them. Grid view and keyboard still reach every web. Repeat: e2e_pages.cjs, case pins; e2e_pinclick.cjs.
 - **Proposed fix:** Keep pins the same screen size when zooming, shrink the click circle, and spread or group close pins.
 
-## Medium (26)
+## Medium (28)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -244,7 +244,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 
 ### F079. Empirical badge justified by a rule that contradicts the docs
 
-- **Where:** danjiangkou-reservoir,rocas-atoll-reef,tasmanian-seamounts,tasmanian-waters,chatham-rise,east-bass-strait,danajon-reef,ythan-estuary
+- **Where:** danjiangkou-reservoir,rocas-atoll-reef,tasmanian-seamounts,tasmanian-waters,chatham-rise,east-bass-strait,danajon-reef
 - **Evidence:** licenseNotes give 'single published Ecopath model' as the reason for the empirical badge: danjiangkou-reservoir ("'empirical' = single published Ecopath model of one reservoir (repo convention)"), rocas-atoll-reef ('single-study Ecopath model house convention'), tasmanian-seamounts ('comes from this single published model'), tasmanian-waters ('single study/model'), chatham-rise ('one balanced model study'), east-bass-strait ('single published Ecopath model from one FRDC report'), danajon-reef ('single published Ecopath model of one place'). docs/data-format.md says the opposite: one paper is not enough, the diets must come from that study's own fieldwork. The papers' diet-source tables could not be opened, so whether each badge is wrong is not settled; sitios-novos-reservoir, northern-oman-sea, prince-william-sound, gazi-bay, celestun-lagoon, mandinga-lagoon and shortgrass-prairie are Ecopath or compiled models with the empirical badge and no reason given.
 - **Proposed fix:** Check where the diets came from in each paper. Unless all came from that study's own fieldwork, change to composite.
 
@@ -272,7 +272,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** docs/data-format.md:23,54, README.md:10 and the About page: empirical only if the study's own fieldwork supplied every link. ECOSYSTEMS.md:30 and docs/research.md:29: 'empirical (single published dataset)'. packages/schema/schema/ecosystem-web.schema.json: 'one published study measured this web; composite = curated from multiple sources'. packages/schema/src/types.ts:44: 'one published study'. The looser rule is what the wrong badges in F078 and F079 follow.
 - **Proposed fix:** Use the data-format.md wording in all four places.
 
-## Low (50)
+### F095. Reef fishes text describes a different fish group
+
+- **Where:** french-frigate-shoals
+- **Evidence:** data/webs/marine/french-frigate-shoals.json, node reef-fishes: says it is the community 'excluding the snappers, groupers and carangids', then names as its members opakapaka, kalekale, gindai, onaga, ehu, uku, hapuupuu, kahala and butaguchi 'dominated by the deep-slope eteline snappers'. Those are the snappers, groupers and carangids, and the same species are listed in the web's own Bottom fishes node. It also calls 23,941 kg/km2 'close to' 15,000 (it is 60% higher). Monk seal text calls the seal 'one of only two predators not eaten by anything' and in the same sentence says the tiger shark eats it; link tiger-sharks -> monk-seals 8% exists. Green turtle text gives the 90/10 diet split as a 'density'. Seabird text: 'peak population of 6 months' residence'.
+- **Proposed fix:** Rewrite the four texts from the paper; move the deep-slope species list to Bottom fishes only.
+
+### F096. Descriptions that give an animal the wrong name or group
+
+- **Where:** several webs
+- **Evidence:** Each checked against a reference database. high-himalaya-aeolian yellow-billed-chough: says Pyrrhocorax graculus is 'usually called the red-billed chough' and that a name 'must be off'; P. graculus IS the yellow-billed (alpine) chough, red-billed is P. pyrrhocorax, so the mirror is right and the caveat is wrong. uvea-atoll large-pelagic-planktivores: 'bluespine unicornfish (Naso annulatus)'; paper prints only the Latin name, N. annulatus is whitemargin, bluespine is N. unicornis. rio-de-la-plata hake-and-other-marine-fishes: 'kingklip (Percophis brasiliensis)'; it is Brazilian flathead. gazi-bay seabirds: 'great cormorant (Phalacrocorax africanus)'; it is the reed (long-tailed) cormorant. magellanic-rabbit-steppe native-rodents: 'tuco-tucos (Chelemys, Eligmodontia)'; both are mice, tuco-tucos are Ctenomys. scotch-broom-silwood predatory-bugs: 'shield bug Halysia'; Halyzia sedecimguttata is the orange ladybird, a beetle, listed as a bug. potreirinho-creek ept-larvae: two Petrophyla labels called caddisflies; Petrophila is an aquatic moth (Crambidae). qassinnguit-glacier-foreland: 'fungus gnats Rymosia lacki and Ormosia fascipennis'; Ormosia is a crane fly (Limoniidae). chaco-serrano ichneumonid-wasp: Leptomeraporus is a pteromalid genus (GBIF); the web says the family comes from the paper's Table S1, not yet opened, so the paper itself may print it that way. huizache-caimanero: Elops shown as 'Tarpons'; Elops are ladyfish/tenpounders, tarpons are Megalops. (The st-lawrence limpet is F081.)
+- **Proposed fix:** Correct each name; for scotch-broom, potreirinho and chaco say what the source printed and what the animal is.
+
+## Low (55)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -573,3 +585,33 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** 142 research files in blocked/, implemented/, researched/
 - **Evidence:** 185 paths inside 142 research files do not exist any more, for example researched/tundra-boreal.md (6 files), researched/netherlands.md, researched/nile-lower-egypt.md. The files were moved to implemented/ or blocked/ and the cross-references inside them were not updated. ECOSYSTEMS.md:185 has the same fault (researched/north-america-great-plains.md).
 - **Proposed fix:** Update the paths with a script when files are archived.
+
+### F097. Two leaf-miner texts say '0 individuals' where another node gives the count
+
+- **Where:** chaco-serrano-fragmentation
+- **Evidence:** nepticulid-moths: 'reared exclusively from climbers (0 individuals)', but forest-climbers says nepticulids 11. leaf-mining-sawfly: 'Reared from forest herbs (0 individuals)', but forest-herbs says sawflies 12.
+- **Proposed fix:** Replace the zeros with 11 and 12 after checking raw_interaction_data.csv.
+
+### F098. 198 descriptions open by only repeating the node's name
+
+- **Where:** 15 webs
+- **Evidence:** Count of nodes whose first sentence equals displayName: northern-south-china-sea-1970 25, tasmanian-waters 25, aleutian-islands-1963 24, torch-bay-intertidal-web 24, ivishak-spring-stream 18, sirinhaem-estuary 17, western-aleutians-otter-web 15, pearl-river-estuary 12, rocas-atoll-reef 9, bylot-island-tundra 8, sitios-novos-reservoir 5, great-slave-lake 5, bandon-bay 5, western-antarctic-peninsula 5, potter-cove 1. Example: 'Birds: Birds.'
+- **Proposed fix:** Give each a plain sentence saying what the group is.
+
+### F099. Raw HTML code shown to readers
+
+- **Where:** tasmanian-waters
+- **Evidence:** '&amp;' appears four times in the web's text; no other web contains an HTML entity.
+- **Proposed fix:** Replace with 'and'.
+
+### F100. Build notes and unfinished template text in public descriptions
+
+- **Where:** about 109 webs
+- **Evidence:** A pattern scan for words such as emitted, verbatim, GBIF, curator, deposit, API and § matched 1,071 descriptions in 109 webs; I read them all. Worst: great-slave-lake Phytoplankton and Detritus 'emitted diet weights (0 weighted links, sum 0.00): .'; upper-peirce-reservoir 'Food sources (0): .'; lake-qiandaohu Detritus '(exact consumer list computed below)'; kentucky-springbrook 'full name was not checked in the paper'; maine-forest-stream-web 'Neither was opened'; mulgrave '(verified via GBIF species match API)'; bialowieza cites script and CSV file names; azerbaijan prints internal ids such as 'cats-hyena'; east-bass-strait, chatham-rise, kerguelen and taputeranga 'so none is invented here'.
+- **Proposed fix:** Move provenance to licenseNote and delete unfinished fragments.
+
+### F101. Small wrong or garbled statements in descriptions
+
+- **Where:** several webs
+- **Evidence:** gulf-of-nicoya small demersal fish: says it is eaten by 'sea & shore birds (10%)', no such link (all 113 links match the source, so the text is wrong). san-jorge-gulf sharks: 'soupfin, school shark' listed as two; one species, Galeorhinus galeus. hauraki-gulf sharks-rig: 'school shark, Mustelus lenticulatus'; the report gives M. lenticulatus as rig and Galeorhinus galeus as school shark. southern-benguela african-penguin: 'listed as Endangered'; Critically Endangered since 2024, and 'all in this ecosystem' ignores the species' other colonies (32 sites from central Namibia to the Eastern Cape). taputeranga-reef limpets: includes Ischnochiton maorianus and Plaxiphora obtecta, which the paper lists as Ischnochitonidae and Mopaliidae (chitons). angola-shelf 'Sardinella round and flat sardinellas'; northern-oman-sea 'highest ecotrophic efficiency story'; western-bering-sea copepods 'rival phytoplankton-eating zooplankton anywhere'; azerbaijan 'steppe eagle relative booted eagle', 'marmots' relatives'. veta-la-palma g-affinis: 'may be G. heteroclitus'; the look-alike in Spain is Gambusia holbrooki (paper not opened, so whose slip is unknown).
+- **Proposed fix:** Correct each sentence.
