@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (8)
+## High (10)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -66,7 +66,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** licenseNote: 'The finished table is a separate supplement that could not be opened'. It opens: Supplementary Table 1 (Table 1.docx, sha256 9519966b...e8fe1fc, listed by the journal's own supplement service for article 217514); the table is two pictures whose text can be read by script (scripts/azores.py). It has 406 entries, every column adds to 0.996-1.002, and it returns all 45 printed trophic levels within 0.02. Pooled the way the web pools, it gives 170 links against the web's 163: 12 links are missing (e.g. small open-water fish -> shore fish 0.057, tunas -> silver scabbardfish & others 0.100), 5 drawn links are not in it (shore fish and small open-water fish -> alfonsinos, small open-water fish -> blackspot seabream, seabirds and dolphins -> toothed whales) and 25 weights differ by more than 0.02 (e.g. slope fish -> silver scabbardfish & others 0.353 in the web, 0.147 in the table).
 - **Proposed fix:** Rebuild the web from Supplementary Table 1 and rewrite the note.
 
-## Medium (8)
+### F036. Five numbers put in the wrong column: 2 links missing, 2 links invented, 1 weight wrong
+
+- **Where:** chantuto-panzacola
+- **Evidence:** Table 4 (Hydrobiologia 827:234-236, thesis PDF pages 34-36), read by position: all 32 diet columns add to 0.995-1.000. The web: (1) leaves out crocodilians eating water birds, 0.045; (2) draws snappers eating Macrobrachium 0.033, which the table gives only to the gar A. tropicus (column 19; web has it there too, so it is counted twice); (3) draws gobies & mojarras eating Litopenaeus 0.015 and gives benthic-feeding fishes only 0.089 of it, because 0.031 printed for flatfishes (column 14) was put under gerreids (13) - correct value 0.105; (4) leaves out crabs eaten by benthic-feeding fishes, 0.0075 (0.015 Callinectes under flatfishes). The licenseNote blames 'the source's own rounding' for the odd column sums (0.955, 1.030, 0.952, 1.032); the source's columns sum to 1. This is also the answer to the 'UNRESOLVED' KNOWN_EXCEPTIONS entry for snappers in scripts/pipeline/validate.py:107. (chiapas.py)
+- **Proposed fix:** Fix the five cells, correct the note and delete the validator exception.
+
+### F041. Adult striped weakfish is drawn eating plankton; the source says shrimps (17%)
+
+- **Where:** rio-de-la-plata
+- **Evidence:** Damiano & Lercari 2022 Table 2A (page pictures, journal pp. 415-416; values typed by hand and checked against the printed sums and trophic levels). Cynoscion guatucupa adult column: 0.17133 is on the Shrimps row and 0.00902 on the Pelagic fishes and Other benthic invertebrates rows; the zooplankton and phytoplankton rows are blank. Web: zooplankton 0.171, phytoplankton 0.009, no shrimps. With shrimps the diet returns the printed trophic level (2.8). The note presents the web's own slip as a 'SOURCE CAVEAT' about an odd diet for a predator. Other slips in the same table: flatfishes->Brazilian codling 0.005 does not exist (0.00500 is on the Heleobia row and is also counted there); coastal sharks & rays->hake group 0.022, source 0.00999; mussels->demersal bottom fishes 0.0046 missing (Mytilidae 0.05716 of the hard-bottom fish diet; note says 0.00014); zooplankton->juvenile weakfish 0.090, source 0.100.
+- **Proposed fix:** Correct the six cells, the weakfish description and the note.
+
+## Medium (11)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -116,7 +128,25 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Otter 'takes crabs, bottom fish': in the source it eats sea trout, 15-spined stickleback, salmon, Nephrops, lobster, purple urchin and eel. Gobies: 'eleven gobies' but 9 are listed and pooled (9+3 blennies=12). 'bass' and 'oystercatchers' are named as predators but are not in the source web. 'Occasional mass strandings of squid-hunting whales', 'invasive wireweed Sargassum-mimic' and 'Falkenstein's Lesueurigobius' have no source given.
 - **Proposed fix:** Rewrite these descriptions from the source list only.
 
-## Low (17)
+### F038. Badge says empirical, but many diets come from other studies
+
+- **Where:** carretas-pereyra
+- **Evidence:** provenance: empirical. The source's own Supplementary Table 1 (thesis p. 75) credits diets to literature for water birds (Arreguin-Sanchez 2007), crocodylians, D. latifrons, all shrimps, crabs, insects, bivalves, infauna, worms, zooplankton (Zetina-Rejon 2003, from a lagoon in the Gulf of California) and others. docs/data-format.md: 'If any link or diet came from other studies or from literature ... the web is composite'. Its sister web chantuto-panzacola, by the same authors with the same method, is composite.
+- **Proposed fix:** Change provenance to composite and add a Badge line to the note.
+
+### F040. Badge says empirical, but data were completed from other mangrove systems
+
+- **Where:** caete-mangrove-estuary
+- **Evidence:** provenance: empirical, justified in the note as 'house convention for single-study Ecopath models'. docs/data-format.md now says the opposite: any diet from literature makes a web composite, 'even when one paper published it'. Wolff (2006) p. 73: 'Additional information was taken from the literature on other mangrove systems'. The web also uses diets altered by an automatic balancing routine.
+- **Proposed fix:** Change provenance to composite.
+
+### F042. Several diet percentages in the descriptions are wrong
+
+- **Where:** rio-de-la-plata
+- **Evidence:** Recomputed from Tables 1A and 2A with the web's own weighting (rio_plata.py), and different from the web's own links too: zooplankton 'phytoplankton ~39%' -> 58%; coastal sharks & rays 'other benthic invertebrates and polychaetes ~37%, shrimps ~17%' -> 18% and 8.4% (largest food is detritus, 42%, not mentioned); demersal bottom fishes 'benthos ~40%, shrimps ~19%, detritus ~13%' -> 31%, 9.6%, 29%; polychaetes & benthos 'detritus ~53%, phytoplankton ~41%' -> 62%, 30%; bivalves 'phytoplankton ~81%, detritus ~18%' -> 76%, 22%. Adult croakers do not eat Corbicula ('chiefly Corbicula and other estuarine bivalves') and Large Gastropoda do not eat the Asian clam (description of asian-clam): both cells are blank.
+- **Proposed fix:** Recompute the percentages from the links and drop the two false statements.
+
+## Low (19)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -219,3 +249,15 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** grand-caricaie-cladietum-control
 - **Evidence:** licenseNote: '105 non-self intra-group links in hunting-spiders 60, rove-litter-beetles 21, dragonflies-caddisflies 19, micro-predators 6, predatory-biting-flies 6 and sap-sucking-insects 3' - these sum to 115, because they include the 10 cannibalism cells counted separately in the same sentence. Recount from the thesis matrix: 52, 20, 19, 5, 6, 3 = 105.
 - **Proposed fix:** Use the corrected counts.
+
+### F037. White shrimp is not the largest invertebrate stock eaten by fish
+
+- **Where:** chantuto-panzacola
+- **Evidence:** litopenaeus description: '14.4 g/m2, the largest fish-eaten invertebrate stock'. Table 3 gives bivalves 16.83 g/m2, and Table 4 has bivalves eaten by seven fish groups (e.g. pufferfish, flatfish, mojarras).
+- **Proposed fix:** Say 'the largest shrimp stock' or drop the claim.
+
+### F039. Note calls a correct value in the paper an anomaly
+
+- **Where:** caete-mangrove-estuary
+- **Evidence:** licenseNote: 'Table 2 EE=0 print is an anomaly inconsistent with birds' predation mortality'. In Wolff (2006) Table 2 no animal eats birds (row 18 is empty), so an ecotrophic efficiency of 0 is exactly right. Birds are eaten only in the EcoBase version, through the birds->mammals link that the balancing routine added and the web keeps.
+- **Proposed fix:** Correct the sentence; consider dropping the machine-added link birds->mammals (0.0063).
