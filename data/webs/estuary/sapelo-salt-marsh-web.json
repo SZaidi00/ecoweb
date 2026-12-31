@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "id": "sapelo-salt-marsh-web",
+    "name": "Sapelo Island Salt Marsh",
+    "location": "Sapelo Island, Georgia, USA",
+    "biome": "estuary",
+    "lat": 31.4601,
+    "lng": -81.2616,
+    "provenance": "composite",
+    "tagline": "Cordgrass, algae and bacteria feed the crabs and snails of a marsh made famous by a study of energy flow",
+    "citations": [
+      "Teal, J.M. (1962). Energy flow in the salt marsh ecosystem of Georgia. Ecology 43(4): 614–624. https://doi.org/10.2307/1933451",
+      "Mangal ecological interactions database, network 3259 (teal_1962). https://mangal.io/api/v2/network/3259 (digital copy of the food web)",
+      "GlobalWeb food web database, web 5 (salt marsh, Georgia). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1933451",
+    "licenseNote": "Source & rights: Teal (1962) is behind a paywall and was not read beyond its abstract. The links come from the open Mangal database (dataset 177, network 3259, https://mangal.io/api/v2/network/3259).\nHow far it was checked: a second open copy, web 5 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 20 source nodes are kept one to one. None was merged or split.\nLinks: 60 qualitative edges, none weighted.\nMethod: Mangal gives \"field sampling and literature\" for every link.\nRegular pattern: the source gives all eight mud animals the same three foods, gives rail, raccoon and mud crab all eight of them, and gives spiders, dragonflies and songbirds the same three insects. These are broad diets for groups, not separate records for each animal.\nDead matter: most cordgrass is eaten after it dies and rots. The source has no node for it, so that path runs through bacteria.\nPin: the point given by Mangal, on Sapelo Island.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database says the links come partly from literature.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "cordgrass",
+      "displayName": "Spartina cordgrass",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The tall grass that covers the marsh. It is food for 11 of the 17 animals here. Functional group for the genus Spartina, because the source gives no species name. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "algae",
+      "displayName": "Mud algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae living on the surface of the mud. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Microbes that break down dead cordgrass. Functional group pooling all of them, as the source does. They are placed at the base because the source gives them no food; the source has no separate node for dead matter. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fiddler-crabs",
+      "displayName": "Fiddler crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crabs that sift the mud at low tide; the males wave one giant claw. Functional group for the genus Uca, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "sesarma-marsh-crabs",
+      "displayName": "Sesarma marsh crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Burrowing crabs that also chew living cordgrass. Functional group for the genus Sesarma, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "marsh-mussels",
+      "displayName": "Marsh mussels",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Mussels half buried among the cordgrass stems. Functional group for the genus Modiolus, an old name for the ribbed mussel, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 50,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "periwinkles",
+      "displayName": "Marsh periwinkles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Snails that climb the cordgrass when the tide comes in. Functional group for the genus Littorina, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 59,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "oligochaete-worms",
+      "displayName": "Oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms of the marsh mud. Functional group pooling all of them, as the source does. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 68,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "streblospio-worms",
+      "displayName": "Streblospio worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small tube-building bristle worms. Functional group for the genus Streblospio, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "capitella-worms",
+      "displayName": "Capitella worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Thin red bristle worms that thrive in rich mud. Functional group for the genus Capitella, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 85,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "manayunkia-worms",
+      "displayName": "Manayunkia worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny bristle worms with a crown of tentacles. Functional group for the genus Manayunkia, because the source gives no species name. Eats: Spartina cordgrass, Mud algae, Bacteria. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "planthoppers",
+      "displayName": "Prokelisia planthoppers",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny insects that suck cordgrass sap. Functional group for the genus Prokelisia, because the source gives no species name. Eats: Spartina cordgrass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "meadow-katydids",
+      "displayName": "Orchelimum katydids",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Grasshopper-like insects that chew cordgrass leaves. Functional group for the genus Orchelimum, because the source gives no species name. Eats: Spartina cordgrass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 15,
+        "y": 56.0
+      }
+    },
+    {
+      "id": "other-plant-eating-insects",
+      "displayName": "Other plant-eating insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The rest of the insects that feed on cordgrass. Functional group pooling all of them, as the source does. Eats: Spartina cordgrass. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 46.0
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Marsh spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Hunters of the insects on the grass. Functional group pooling all of them, as the source does. Eats: Prokelisia planthoppers, Orchelimum katydids, Other plant-eating insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "dragonflies",
+      "displayName": "Dragonflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Fast fliers that catch insects over the marsh. Functional group pooling all of them, as the source does. Eats: Prokelisia planthoppers, Orchelimum katydids, Other plant-eating insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "songbirds",
+      "displayName": "Marsh songbirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Small perching birds that pick insects off the grass. Functional group pooling all of them, named passerines in the source. Eats: Prokelisia planthoppers, Orchelimum katydids, Other plant-eating insects. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "clapper-rail",
+      "displayName": "Clapper rail",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A shy, long-billed marsh bird that hunts crabs, snails and worms. Eats: Fiddler crabs, Sesarma marsh crabs, Marsh mussels, Marsh periwinkles, Oligochaete worms, Streblospio worms, Capitella worms, Manayunkia worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rallus longirostris",
+        "Rallus crepitans"
+      ],
+      "layout": {
+        "x": 59,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "eurytium-mud-crab",
+      "displayName": "Eurytium mud crab",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A predatory crab that lives in burrows in the mud. Functional group for the genus Eurytium, because the source gives no species name. Eats: Fiddler crabs, Sesarma marsh crabs, Marsh mussels, Marsh periwinkles, Oligochaete worms, Streblospio worms, Capitella worms, Manayunkia worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 76,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "raccoon",
+      "displayName": "Raccoon",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "Comes into the marsh at low tide to dig for crabs and mussels. Eats: Fiddler crabs, Sesarma marsh crabs, Marsh mussels, Marsh periwinkles, Oligochaete worms, Streblospio worms, Capitella worms, Manayunkia worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Procyon lotor"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "cordgrass",
+      "predator": "fiddler-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "fiddler-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "fiddler-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "sesarma-marsh-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "sesarma-marsh-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "sesarma-marsh-crabs",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "marsh-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "marsh-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "marsh-mussels",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "periwinkles",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "periwinkles",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "periwinkles",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "streblospio-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "streblospio-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "streblospio-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "capitella-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "capitella-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "capitella-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "manayunkia-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "algae",
+      "predator": "manayunkia-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "manayunkia-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "planthoppers",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "meadow-katydids",
+      "qualitative": true
+    },
+    {
+      "prey": "cordgrass",
+      "predator": "other-plant-eating-insects",
+      "qualitative": true
+    },
+    {
+      "prey": "planthoppers",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "meadow-katydids",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "other-plant-eating-insects",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "planthoppers",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "meadow-katydids",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-plant-eating-insects",
+      "predator": "dragonflies",
+      "qualitative": true
+    },
+    {
+      "prey": "planthoppers",
+      "predator": "songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "meadow-katydids",
+      "predator": "songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "other-plant-eating-insects",
+      "predator": "songbirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fiddler-crabs",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "sesarma-marsh-crabs",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-mussels",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "periwinkles",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "streblospio-worms",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "capitella-worms",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "manayunkia-worms",
+      "predator": "clapper-rail",
+      "qualitative": true
+    },
+    {
+      "prey": "fiddler-crabs",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "sesarma-marsh-crabs",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-mussels",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "periwinkles",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "streblospio-worms",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "capitella-worms",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "manayunkia-worms",
+      "predator": "eurytium-mud-crab",
+      "qualitative": true
+    },
+    {
+      "prey": "fiddler-crabs",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "sesarma-marsh-crabs",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "marsh-mussels",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "periwinkles",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "streblospio-worms",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "capitella-worms",
+      "predator": "raccoon",
+      "qualitative": true
+    },
+    {
+      "prey": "manayunkia-worms",
+      "predator": "raccoon",
+      "qualitative": true
+    }
+  ]
+}

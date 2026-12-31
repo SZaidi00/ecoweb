@@ -1,0 +1,1535 @@
+{
+  "meta": {
+    "id": "sumatra-rainforest-energy-web",
+    "name": "Sumatra Lowland Rainforest",
+    "location": "Jambi Province, Sumatra, Indonesia",
+    "biome": "terrestrial-forest",
+    "lat": -2.03,
+    "lng": 103.0,
+    "provenance": "composite",
+    "tagline": "In this rainforest, soil animals take in about 13 times as much energy as life in the treetops",
+    "citations": [
+      "Potapov, A.M., Drescher, J., Darras, K., Wenzel, A., Janotta, N., Nazarreta, R., Kasmiatun, Laurent, V., Mawan, A., Utari, E.H., Pollierer, M.M., Rembold, K., Widyastuti, R., Buchori, D., Hidayat, P., Turner, E., Grass, I., Westphal, C., Tscharntke, T. & Scheu, S. (2024). Rainforest transformation reallocates energy from green to brown food webs. Nature 627(8002): 116–122. https://doi.org/10.1038/s41586-024-07083-y (CC BY 4.0)",
+      "Potapov, A. et al. (2023). Densities, biomasses, body masses of canopy and soil arthropods, birds, and earthworms from rainforest and plantations in Sumatra, Indonesia. figshare, version 2. https://doi.org/10.6084/m9.figshare.24648438 (data and program)",
+      "Gauzens, B., Barnes, A., Giling, D.P. et al. (2019). fluxweb: An R package to easily estimate energy fluxes in food webs. Methods in Ecology and Evolution 10(2): 270–279. https://doi.org/10.1111/2041-210X.13109 (energy formula)"
+    ],
+    "sourceUrl": "https://doi.org/10.1038/s41586-024-07083-y",
+    "licenseNote": "These links are worked out by a model. Nobody watched or recorded who eats whom in this forest.\nSource & rights: Potapov et al. (2024), open access (CC BY 4.0). Their measurements and program are at https://doi.org/10.6084/m9.figshare.24648438. That page names no licence of its own.\nHow the model works: the authors measured how many animals of each kind live at each site and how heavy they are. Their program then shares out each group’s food by five things: what such animals are known to eat (from literature), body size, the prey’s defences, the layer of the forest they share, and how common the prey is. It then works out how much energy each group must eat to stay alive.\nWhat was done here: the authors’ own program was run for the 8 rainforest sites in Jambi, Bukit Duabelas and Harapan, in 2013. Small fixes were needed so that it reads the right data sheets and one renamed column. The energy step was rebuilt from its published formula, because its software package could not be fetched. The plantation sites are not mixed in.\nHow well it matches: energy eaten above ground comes to 22.0 and below ground to 292.3 milliwatts per square metre. The paper prints 21.6 and 295.8. The small gap could not be explained.\nWeights: each food’s share of the energy a group takes in, averaged over the 8 sites. A site counts by how much the group eats there.\nNodes: 57 animal groups and 5 basic foods are pooled into 25 nodes. The source has no such grouping, so the pools were chosen here by kind of animal, diet and forest layer. Every source group is in exactly one node.\nLinks: 230 weighted edges, none qualitative. Food eaten within a node is left out: Canopy flies, wasps & rove beetles 2.4%, Canopy beetles, bugs, crickets & mites 5.55%, Canopy spiders 3.13%, Canopy ants 2.2%, Ground cockroaches & termites 0.91%, Fly larvae & small soil hunters 3.14%, Soil plant-eating insects 0.19%, Soil spiders & their kin 10.88%, Centipedes 9.13%, Soil beetles 5.05%, Springtails & other small decomposers 1.47%, Ground-dwelling ants 9.62%, Predatory mites 5.35%, Moss mites 0.4%. Weights are not rescaled, so drawn diets add up to 0.890–1.000.\nShares of 0.05% or less are left out: Canopy flies, wasps & rove beetles eating soil spiders & their kin; Canopy beetles, bugs, crickets & mites eating soil spiders & their kin; Ground cockroaches & termites eating moss mites; Fruit- & nectar-eating birds eating predatory mites; Insect-eating birds eating moss mites and predatory mites; Moss mites eating earthworms; Omnivorous birds eating centipedes, earthworms, moss mites and predatory mites; Soil spiders & their kin eating canopy ants, canopy flies, wasps & rove beetles, canopy beetles, bugs, crickets & mites, canopy plant-eating insects and canopy spiders; Soil plant-eating insects eating canopy ants, canopy flies, wasps & rove beetles, canopy beetles, bugs, crickets & mites, canopy spiders, earthworms, millipedes & woodlice, moss mites and predatory mites; Springtails & other small decomposers eating earthworms.\nTrophic levels: worked out from the diets of all 62 source groups and averaged within a node by energy eaten. Fungi and bacteria are set at 2, because the source gives them no food. In many links the eater sits a little lower than its food, because the model gives most animals small shares of almost every other animal.\nBiomass: living weight in grams per square metre, averaged over the 8 sites.\nPin: a point between the two forests.\nBadge: composite. Body weights and numbers were measured at the sites, but food preferences come from literature and the links come from a model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "canopy-hunters",
+      "displayName": "Canopy flies, wasps & rove beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Small hunters and parasites of the treetops. The model lets the flies feed on birds, as biting flies do. Functional group pooling three source groups: canopy flies, parasitic wasps and rove beetles. Biomass metric: 0.056 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Fruit- & nectar-eating birds 23.5%, Insect-eating birds 22.44%, Canopy beetles, bugs, crickets & mites 14.95%, Canopy plant-eating insects 12.09%, Omnivorous birds 10.08%, Canopy spiders 5.405%, Canopy ants 3.692%, Ground cockroaches & termites 3.648%, Fly larvae & small soil hunters 1.045%, Soil plant-eating insects 0.7234%. The table also gives 2.395% of feeding within the group itself, which is not drawn. Trophic level 3.70 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.056
+      },
+      "layout": {
+        "x": 34,
+        "y": 77.9
+      }
+    },
+    {
+      "id": "canopy-spiders",
+      "displayName": "Canopy spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.65,
+      "functionalRole": "top-consumer",
+      "description": "Spiders living in the treetops. Functional group pooling all of them, as the source does. Biomass metric: 0.075 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Canopy plant-eating insects 34.04%, Canopy beetles, bugs, crickets & mites 23.15%, Canopy ants 16.68%, Canopy flies, wasps & rove beetles 12.32%, Fly larvae & small soil hunters 5.404%, Ground cockroaches & termites 3.444%, Soil plant-eating insects 1.662%, Soil spiders & their kin 0.1676%. The table also gives 3.129% of feeding within the group itself, which is not drawn. Trophic level 3.65 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 0.075
+      },
+      "layout": {
+        "x": 44,
+        "y": 76.6
+      }
+    },
+    {
+      "id": "insect-birds",
+      "displayName": "Insect-eating birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.43,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups of insect-eating birds: those of the treetops, of the ground, and of all layers. Biomass metric: 0.035 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 24.16%, Canopy beetles, bugs, crickets & mites 17.59%, Canopy plant-eating insects 17.31%, Canopy spiders 8.075%, Ground-dwelling ants 6.309%, Canopy flies, wasps & rove beetles 6.212%, Ground cockroaches & termites 4.29%, Soil beetles 4.065%, Canopy ants 3.179%, Soil plant-eating insects 2.619%, Soil spiders & their kin 2.007%, Fly larvae & small soil hunters 1.448%, Earthworms 0.9884%, Millipedes & woodlice 0.6213%, Springtails & other small decomposers 0.6168%, Centipedes 0.4716%. Trophic level 3.43 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.035
+      },
+      "layout": {
+        "x": 67,
+        "y": 70.9
+      }
+    },
+    {
+      "id": "omnivore-birds",
+      "displayName": "Omnivorous birds",
+      "kind": "functional-group",
+      "trophicLevel": 2.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "Birds that eat both plants and small animals. Functional group pooling two source groups: those of the treetops and those of the ground. Biomass metric: 0.014 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 62.9%, Canopy plant-eating insects 9.187%, Canopy beetles, bugs, crickets & mites 9.12%, Canopy spiders 4.364%, Ground cockroaches & termites 3.259%, Canopy flies, wasps & rove beetles 2.995%, Ground-dwelling ants 2.164%, Soil plant-eating insects 1.553%, Canopy ants 1.533%, Soil beetles 1.094%, Soil spiders & their kin 0.8418%, Fly larvae & small soil hunters 0.407%, Millipedes & woodlice 0.3555%, Springtails & other small decomposers 0.2006%. Trophic level 2.66 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.014
+      },
+      "layout": {
+        "x": 50,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "fruit-birds",
+      "displayName": "Fruit- & nectar-eating birds",
+      "kind": "functional-group",
+      "trophicLevel": 2.16,
+      "functionalRole": "primary-consumer",
+      "description": "Large and small birds that live mostly on fruit and nectar. Plants are 91.6% of their food. Functional group pooling two source groups, big and small. Biomass metric: 0.26 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 91.59%, Canopy plant-eating insects 2.015%, Canopy beetles, bugs, crickets & mites 1.966%, Canopy spiders 0.851%, Canopy flies, wasps & rove beetles 0.8081%, Ground-dwelling ants 0.5365%, Ground cockroaches & termites 0.4985%, Canopy ants 0.4683%, Fly larvae & small soil hunters 0.2963%, Soil beetles 0.2826%, Soil plant-eating insects 0.2465%, Soil spiders & their kin 0.243%, Springtails & other small decomposers 0.1305%, Millipedes & woodlice 0.06674%. Trophic level 2.16 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.26
+      },
+      "layout": {
+        "x": 31,
+        "y": 38.0
+      }
+    },
+    {
+      "id": "canopy-ants",
+      "displayName": "Canopy ants",
+      "kind": "functional-group",
+      "trophicLevel": 2.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Ants of the treetops, eating plant food and other insects. Functional group pooling all of them, as the source does. Biomass metric: 0.047 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 53.86%, Canopy plant-eating insects 16.42%, Canopy beetles, bugs, crickets & mites 10.79%, Canopy flies, wasps & rove beetles 5.932%, Canopy spiders 5.323%, Fly larvae & small soil hunters 3.053%, Ground cockroaches & termites 1.617%, Soil plant-eating insects 0.741%, Soil spiders & their kin 0.06242%. The table also gives 2.196% of feeding within the group itself, which is not drawn. Trophic level 2.79 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 0.047
+      },
+      "layout": {
+        "x": 28,
+        "y": 54.4
+      }
+    },
+    {
+      "id": "canopy-mixed",
+      "displayName": "Canopy beetles, bugs, crickets & mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.58,
+      "functionalRole": "intermediate-consumer",
+      "description": "Treetop insects and mites that eat both plants and animals. Functional group pooling five source groups: click beetles, other beetles, true bugs, grasshoppers and crickets, and mites. Biomass metric: 0.183 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 66.59%, Canopy plant-eating insects 10.64%, Canopy ants 5.674%, Canopy flies, wasps & rove beetles 4.16%, Canopy spiders 3.743%, Fly larvae & small soil hunters 2.122%, Ground cockroaches & termites 0.9792%, Soil plant-eating insects 0.5039%. The table also gives 5.55% of feeding within the group itself, which is not drawn. Trophic level 2.58 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.183
+      },
+      "layout": {
+        "x": 6,
+        "y": 48.9
+      }
+    },
+    {
+      "id": "canopy-plant-eaters",
+      "displayName": "Canopy plant-eating insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects of the treetops that the source gives plant food only. Functional group pooling seven source groups: cockroaches, leaf beetles, weevils, springtails, moths and caterpillars, barklice and thrips. Biomass metric: 0.086 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 100%. Trophic level 2.00 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.086
+      },
+      "layout": {
+        "x": 6,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "centipedes",
+      "displayName": "Centipedes",
+      "kind": "functional-group",
+      "trophicLevel": 4.32,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters of the soil. Functional group pooling all of them, as the source does. Biomass metric: 0.78 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Springtails & other small decomposers 21.54%, Soil spiders & their kin 16.24%, Ground-dwelling ants 12.05%, Soil beetles 9.925%, Soil plant-eating insects 7.224%, Fly larvae & small soil hunters 6.54%, Millipedes & woodlice 5.923%, Earthworms 5.042%, Predatory mites 2.999%, Ground cockroaches & termites 2.022%, Moss mites 1.356%. The table also gives 9.134% of feeding within the group itself, which is not drawn. Trophic level 4.32 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 0.78
+      },
+      "layout": {
+        "x": 80,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "ground-ants",
+      "displayName": "Ground-dwelling ants",
+      "kind": "functional-group",
+      "trophicLevel": 4.25,
+      "functionalRole": "top-consumer",
+      "description": "Hunting and scavenging ants of the forest floor, which feed on nearly every other small animal here. Functional group pooling all of them, as the source does. Biomass metric: 1.624 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Springtails & other small decomposers 17.97%, Soil spiders & their kin 14.63%, Soil beetles 13.47%, Soil plant-eating insects 12.89%, Fly larvae & small soil hunters 9.884%, Centipedes 5.883%, Ground cockroaches & termites 5.259%, Millipedes & woodlice 4.383%, Predatory mites 3.538%, Moss mites 1.39%, Earthworms 1.096%. The table also gives 9.618% of feeding within the group itself, which is not drawn. Trophic level 4.25 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 1.624
+      },
+      "layout": {
+        "x": 28,
+        "y": 92.2
+      }
+    },
+    {
+      "id": "soil-arachnids",
+      "displayName": "Soil spiders & their kin",
+      "kind": "functional-group",
+      "trophicLevel": 4.26,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling four source groups: spiders, harvestmen, pseudoscorpions and short-tailed whip scorpions. Biomass metric: 0.232 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Springtails & other small decomposers 30.28%, Ground-dwelling ants 10.58%, Fly larvae & small soil hunters 8.98%, Centipedes 8.136%, Predatory mites 7.246%, Soil beetles 7.106%, Soil plant-eating insects 6.123%, Moss mites 4.002%, Millipedes & woodlice 3.686%, Ground cockroaches & termites 1.445%, Earthworms 1.292%, Living plants 0.1491%. The table also gives 10.88% of feeding within the group itself, which is not drawn. Trophic level 4.26 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.232
+      },
+      "layout": {
+        "x": 54,
+        "y": 92.4
+      }
+    },
+    {
+      "id": "predatory-mites",
+      "displayName": "Predatory mites",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny hunters that also eat fungi. Functional group pooling two source groups, Mesostigmata and Prostigmata. Biomass metric: 0.063 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Springtails & other small decomposers 28.05%, Fungi 21.06%, Moss mites 13.72%, Soil spiders & their kin 7.239%, Fly larvae & small soil hunters 6.505%, Soil beetles 4.652%, Soil plant-eating insects 4.638%, Centipedes 2.849%, Ground-dwelling ants 2.27%, Millipedes & woodlice 1.143%, Ground cockroaches & termites 1.013%, Bacteria 0.729%, Living plants 0.729%, Earthworms 0.05359%. The table also gives 5.354% of feeding within the group itself, which is not drawn. Trophic level 3.79 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.063
+      },
+      "layout": {
+        "x": 63,
+        "y": 80.3
+      }
+    },
+    {
+      "id": "other-soil-hunters",
+      "displayName": "Fly larvae & small soil hunters",
+      "kind": "functional-group",
+      "trophicLevel": 3.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling four source groups: flies of the soil, hunting two-pronged bristletails, hunting true bugs and parasitic wasps. Biomass metric: 0.118 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Fungi 22.96%, Dead leaves & roots 22.96%, Springtails & other small decomposers 13.52%, Living plants 7.745%, Soil spiders & their kin 5.101%, Soil beetles 4.71%, Ground-dwelling ants 3.794%, Predatory mites 3.765%, Soil plant-eating insects 3.242%, Moss mites 2.463%, Centipedes 1.918%, Ground cockroaches & termites 1.327%, Millipedes & woodlice 1.186%, Canopy plant-eating insects 0.6036%, Canopy beetles, bugs, crickets & mites 0.4537%, Canopy ants 0.3694%, Canopy flies, wasps & rove beetles 0.2953%, Earthworms 0.2312%, Canopy spiders 0.2089%. The table also gives 3.144% of feeding within the group itself, which is not drawn. Trophic level 3.24 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.118
+      },
+      "layout": {
+        "x": 37,
+        "y": 66.0
+      }
+    },
+    {
+      "id": "soil-beetles",
+      "displayName": "Soil beetles",
+      "kind": "functional-group",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: beetles that hunt, that eat plants, and that eat dead matter. Biomass metric: 0.833 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Fungi 29.65%, Living plants 29.65%, Springtails & other small decomposers 7.372%, Ground-dwelling ants 5.239%, Dead leaves & roots 4.619%, Soil spiders & their kin 3.966%, Fly larvae & small soil hunters 3.754%, Soil plant-eating insects 2.596%, Centipedes 2.342%, Predatory mites 1.962%, Millipedes & woodlice 1.3%, Moss mites 1.266%, Ground cockroaches & termites 0.9293%, Earthworms 0.2917%. The table also gives 5.055% of feeding within the group itself, which is not drawn. Trophic level 3.13 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.833
+      },
+      "layout": {
+        "x": 63,
+        "y": 63.2
+      }
+    },
+    {
+      "id": "cockroaches-termites",
+      "displayName": "Ground cockroaches & termites",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "intermediate-consumer",
+      "description": "Close relatives that live mostly on dead leaves and wood. Functional group pooling two source groups. Biomass metric: 0.746 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Dead leaves & roots 61.04%, Fungi 12.21%, Living plants 12.21%, Soil organic matter 5.058%, Ground-dwelling ants 2.215%, Bacteria 1.012%, Soil plant-eating insects 0.8947%, Soil beetles 0.7969%, Fly larvae & small soil hunters 0.5911%, Springtails & other small decomposers 0.58%, Soil spiders & their kin 0.5063%, Canopy plant-eating insects 0.3731%, Millipedes & woodlice 0.345%, Canopy beetles, bugs, crickets & mites 0.3247%, Centipedes 0.2785%, Canopy spiders 0.169%, Canopy ants 0.1675%, Predatory mites 0.1211%, Canopy flies, wasps & rove beetles 0.0825%, Earthworms 0.0719%. The table also gives 0.9122% of feeding within the group itself, which is not drawn. Trophic level 2.33 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.746
+      },
+      "layout": {
+        "x": 45,
+        "y": 42.5
+      }
+    },
+    {
+      "id": "springtails-kin",
+      "displayName": "Springtails & other small decomposers",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "The busiest animals of this forest. They take in 23.1% of all the energy that animals eat here. Functional group pooling six source groups: springtails, proturans, pauropods, symphylans, plant-eating two-pronged bristletails and barklice of the soil. Biomass metric: 0.245 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Fungi 42.86%, Dead leaves & roots 29.53%, Living plants 15.4%, Bacteria 6.335%, Soil spiders & their kin 0.812%, Predatory mites 0.5374%, Soil organic matter 0.5329%, Fly larvae & small soil hunters 0.4532%, Centipedes 0.4508%, Moss mites 0.3925%, Soil beetles 0.3666%, Soil plant-eating insects 0.336%, Ground-dwelling ants 0.2515%, Millipedes & woodlice 0.1394%, Ground cockroaches & termites 0.1118%. The table also gives 1.467% of feeding within the group itself, which is not drawn. Trophic level 2.61 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.245
+      },
+      "layout": {
+        "x": 72,
+        "y": 49.7
+      }
+    },
+    {
+      "id": "moss-mites",
+      "displayName": "Moss mites",
+      "kind": "functional-group",
+      "trophicLevel": 2.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "Slow, armoured mites (Oribatida) that eat fungi and dead leaves. Functional group pooling all of them, as the source does. Biomass metric: 0.074 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Fungi 42.17%, Dead leaves & roots 42.17%, Bacteria 8.434%, Springtails & other small decomposers 2.571%, Predatory mites 1.668%, Soil spiders & their kin 0.5786%, Soil beetles 0.5197%, Fly larvae & small soil hunters 0.504%, Soil plant-eating insects 0.3965%, Centipedes 0.2551%, Ground-dwelling ants 0.1428%, Ground cockroaches & termites 0.09997%, Millipedes & woodlice 0.09457%. The table also gives 0.4001% of feeding within the group itself, which is not drawn. Trophic level 2.66 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 0.074
+      },
+      "layout": {
+        "x": 94,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "soil-plant-eaters",
+      "displayName": "Soil plant-eating insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling six source groups: leafhoppers, plant-eating true bugs, aphids and scale insects, caterpillars, crickets, and thrips of the soil. Biomass metric: 0.092 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Living plants 72.21%, Fungi 20.28%, Dead leaves & roots 5.452%, Ground-dwelling ants 0.4624%, Springtails & other small decomposers 0.2826%, Soil spiders & their kin 0.2212%, Soil beetles 0.181%, Fly larvae & small soil hunters 0.1762%, Ground cockroaches & termites 0.1325%, Centipedes 0.1304%, Canopy plant-eating insects 0.05589%. The table also gives 0.1896% of feeding within the group itself, which is not drawn. Trophic level 2.25 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.092
+      },
+      "layout": {
+        "x": 21,
+        "y": 40.4
+      }
+    },
+    {
+      "id": "millipedes-woodlice",
+      "displayName": "Millipedes & woodlice",
+      "kind": "functional-group",
+      "trophicLevel": 2.24,
+      "functionalRole": "primary-consumer",
+      "description": "Armoured eaters of dead leaves. Functional group pooling two source groups. Biomass metric: 0.173 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Dead leaves & roots 54.09%, Fungi 21.58%, Living plants 10.82%, Soil organic matter 10.82%, Bacteria 2.691%. Trophic level 2.24 is worked out from the diets of all source groups and averaged over this node’s members by energy eaten.",
+      "metrics": {
+        "biomass": 0.173
+      },
+      "layout": {
+        "x": 76,
+        "y": 40.1
+      }
+    },
+    {
+      "id": "earthworms",
+      "displayName": "Earthworms",
+      "kind": "functional-group",
+      "trophicLevel": 2.15,
+      "functionalRole": "primary-consumer",
+      "description": "They make up 43.9% of the animal weight in this web and eat dead leaves and the soil itself. Functional group pooling all of them, as the source does. Biomass metric: 4.491 g/m² (mean of the eight sites). Diet by weight, from the model’s energy flows: Dead leaves & roots 38.46%, Soil organic matter 38.46%, Fungi 7.692%, Bacteria 7.692%, Living plants 7.692%. Trophic level 2.15 is worked out from the diets of all source groups.",
+      "metrics": {
+        "biomass": 4.491
+      },
+      "layout": {
+        "x": 55,
+        "y": 37.8
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Threads and fruiting bodies in soil, wood and dead leaves. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for this group.",
+      "layout": {
+        "x": 72,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest decomposers of the soil. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for this group.",
+      "layout": {
+        "x": 94,
+        "y": 33.9
+      }
+    },
+    {
+      "id": "plants",
+      "displayName": "Living plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Leaves, fruit, nectar, roots and algae of the rainforest. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "litter",
+      "displayName": "Dead leaves & roots",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fallen leaves, wood and dead roots. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "soil-matter",
+      "displayName": "Soil organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Old, broken-down remains and droppings mixed into the soil. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "fruit-birds",
+      "predator": "canopy-hunters",
+      "weight": 0.235
+    },
+    {
+      "prey": "insect-birds",
+      "predator": "canopy-hunters",
+      "weight": 0.2244
+    },
+    {
+      "prey": "omnivore-birds",
+      "predator": "canopy-hunters",
+      "weight": 0.1008
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "canopy-hunters",
+      "weight": 0.1495
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "canopy-hunters",
+      "weight": 0.054
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "canopy-hunters",
+      "weight": 0.1209
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "canopy-hunters",
+      "weight": 0.0369
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "canopy-hunters",
+      "weight": 0.0365
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "canopy-hunters",
+      "weight": 0.0104
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "canopy-hunters",
+      "weight": 0.0072
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "fruit-birds",
+      "weight": 0.0197
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "fruit-birds",
+      "weight": 0.0085
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "fruit-birds",
+      "weight": 0.0202
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "fruit-birds",
+      "weight": 0.0081
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "fruit-birds",
+      "weight": 0.0047
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "fruit-birds",
+      "weight": 0.0024
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "fruit-birds",
+      "weight": 0.005
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "fruit-birds",
+      "weight": 0.0028
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "fruit-birds",
+      "weight": 0.0013
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "fruit-birds",
+      "weight": 0.0007
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "fruit-birds",
+      "weight": 0.003
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "fruit-birds",
+      "weight": 0.0054
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "fruit-birds",
+      "weight": 0.0025
+    },
+    {
+      "prey": "plants",
+      "predator": "fruit-birds",
+      "weight": 0.9159
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "insect-birds",
+      "weight": 0.1759
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "insect-birds",
+      "weight": 0.0808
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "insect-birds",
+      "weight": 0.1731
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "insect-birds",
+      "weight": 0.0621
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "insect-birds",
+      "weight": 0.0318
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "insect-birds",
+      "weight": 0.0201
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "insect-birds",
+      "weight": 0.0429
+    },
+    {
+      "prey": "centipedes",
+      "predator": "insect-birds",
+      "weight": 0.0047
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "insect-birds",
+      "weight": 0.0406
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "insect-birds",
+      "weight": 0.0062
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "insect-birds",
+      "weight": 0.0062
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "insect-birds",
+      "weight": 0.0145
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "insect-birds",
+      "weight": 0.0631
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "insect-birds",
+      "weight": 0.0262
+    },
+    {
+      "prey": "plants",
+      "predator": "insect-birds",
+      "weight": 0.2416
+    },
+    {
+      "prey": "earthworms",
+      "predator": "insect-birds",
+      "weight": 0.0099
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "omnivore-birds",
+      "weight": 0.0912
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "omnivore-birds",
+      "weight": 0.0436
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "omnivore-birds",
+      "weight": 0.0919
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "omnivore-birds",
+      "weight": 0.0299
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "omnivore-birds",
+      "weight": 0.0153
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "omnivore-birds",
+      "weight": 0.0084
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "omnivore-birds",
+      "weight": 0.0326
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "omnivore-birds",
+      "weight": 0.0109
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "omnivore-birds",
+      "weight": 0.002
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "omnivore-birds",
+      "weight": 0.0036
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "omnivore-birds",
+      "weight": 0.0041
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "omnivore-birds",
+      "weight": 0.0216
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "omnivore-birds",
+      "weight": 0.0155
+    },
+    {
+      "prey": "plants",
+      "predator": "omnivore-birds",
+      "weight": 0.629
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "canopy-mixed",
+      "weight": 0.0374
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "canopy-mixed",
+      "weight": 0.1064
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "canopy-mixed",
+      "weight": 0.0416
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "canopy-mixed",
+      "weight": 0.0567
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "canopy-mixed",
+      "weight": 0.0098
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "canopy-mixed",
+      "weight": 0.0212
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "canopy-mixed",
+      "weight": 0.005
+    },
+    {
+      "prey": "plants",
+      "predator": "canopy-mixed",
+      "weight": 0.6659
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "canopy-spiders",
+      "weight": 0.2315
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "canopy-spiders",
+      "weight": 0.3404
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "canopy-spiders",
+      "weight": 0.1232
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "canopy-spiders",
+      "weight": 0.1668
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "canopy-spiders",
+      "weight": 0.0344
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "canopy-spiders",
+      "weight": 0.054
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "canopy-spiders",
+      "weight": 0.0166
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "canopy-spiders",
+      "weight": 0.0017
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "canopy-ants",
+      "weight": 0.1079
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "canopy-ants",
+      "weight": 0.0532
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "canopy-ants",
+      "weight": 0.1642
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "canopy-ants",
+      "weight": 0.0593
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "canopy-ants",
+      "weight": 0.0162
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "canopy-ants",
+      "weight": 0.0305
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "canopy-ants",
+      "weight": 0.0074
+    },
+    {
+      "prey": "plants",
+      "predator": "canopy-ants",
+      "weight": 0.5386
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "canopy-ants",
+      "weight": 0.0006
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "cockroaches-termites",
+      "weight": 0.0032
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "cockroaches-termites",
+      "weight": 0.0017
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "cockroaches-termites",
+      "weight": 0.0037
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "cockroaches-termites",
+      "weight": 0.0008
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "cockroaches-termites",
+      "weight": 0.0017
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "cockroaches-termites",
+      "weight": 0.0051
+    },
+    {
+      "prey": "centipedes",
+      "predator": "cockroaches-termites",
+      "weight": 0.0028
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "cockroaches-termites",
+      "weight": 0.008
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "cockroaches-termites",
+      "weight": 0.0058
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "cockroaches-termites",
+      "weight": 0.0035
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "cockroaches-termites",
+      "weight": 0.0059
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "cockroaches-termites",
+      "weight": 0.0222
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "cockroaches-termites",
+      "weight": 0.0089
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "cockroaches-termites",
+      "weight": 0.0012
+    },
+    {
+      "prey": "plants",
+      "predator": "cockroaches-termites",
+      "weight": 0.1221
+    },
+    {
+      "prey": "litter",
+      "predator": "cockroaches-termites",
+      "weight": 0.6104
+    },
+    {
+      "prey": "fungi",
+      "predator": "cockroaches-termites",
+      "weight": 0.1221
+    },
+    {
+      "prey": "soil-matter",
+      "predator": "cockroaches-termites",
+      "weight": 0.0506
+    },
+    {
+      "prey": "bacteria",
+      "predator": "cockroaches-termites",
+      "weight": 0.0101
+    },
+    {
+      "prey": "earthworms",
+      "predator": "cockroaches-termites",
+      "weight": 0.0007
+    },
+    {
+      "prey": "canopy-mixed",
+      "predator": "other-soil-hunters",
+      "weight": 0.0045
+    },
+    {
+      "prey": "canopy-spiders",
+      "predator": "other-soil-hunters",
+      "weight": 0.0021
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "other-soil-hunters",
+      "weight": 0.006
+    },
+    {
+      "prey": "canopy-hunters",
+      "predator": "other-soil-hunters",
+      "weight": 0.003
+    },
+    {
+      "prey": "canopy-ants",
+      "predator": "other-soil-hunters",
+      "weight": 0.0037
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "other-soil-hunters",
+      "weight": 0.051
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "other-soil-hunters",
+      "weight": 0.0133
+    },
+    {
+      "prey": "centipedes",
+      "predator": "other-soil-hunters",
+      "weight": 0.0192
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "other-soil-hunters",
+      "weight": 0.0471
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "other-soil-hunters",
+      "weight": 0.1352
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "other-soil-hunters",
+      "weight": 0.0119
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "other-soil-hunters",
+      "weight": 0.0379
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "other-soil-hunters",
+      "weight": 0.0324
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "other-soil-hunters",
+      "weight": 0.0377
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "other-soil-hunters",
+      "weight": 0.0246
+    },
+    {
+      "prey": "plants",
+      "predator": "other-soil-hunters",
+      "weight": 0.0774
+    },
+    {
+      "prey": "litter",
+      "predator": "other-soil-hunters",
+      "weight": 0.2296
+    },
+    {
+      "prey": "fungi",
+      "predator": "other-soil-hunters",
+      "weight": 0.2296
+    },
+    {
+      "prey": "earthworms",
+      "predator": "other-soil-hunters",
+      "weight": 0.0023
+    },
+    {
+      "prey": "canopy-plant-eaters",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0006
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0022
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0013
+    },
+    {
+      "prey": "centipedes",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0013
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0018
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0028
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0018
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0046
+    },
+    {
+      "prey": "plants",
+      "predator": "soil-plant-eaters",
+      "weight": 0.7221
+    },
+    {
+      "prey": "litter",
+      "predator": "soil-plant-eaters",
+      "weight": 0.0545
+    },
+    {
+      "prey": "fungi",
+      "predator": "soil-plant-eaters",
+      "weight": 0.2028
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "soil-arachnids",
+      "weight": 0.0144
+    },
+    {
+      "prey": "centipedes",
+      "predator": "soil-arachnids",
+      "weight": 0.0814
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "soil-arachnids",
+      "weight": 0.0711
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "soil-arachnids",
+      "weight": 0.3028
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "soil-arachnids",
+      "weight": 0.0369
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "soil-arachnids",
+      "weight": 0.0898
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "soil-arachnids",
+      "weight": 0.1058
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "soil-arachnids",
+      "weight": 0.0612
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "soil-arachnids",
+      "weight": 0.0725
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "soil-arachnids",
+      "weight": 0.04
+    },
+    {
+      "prey": "earthworms",
+      "predator": "soil-arachnids",
+      "weight": 0.0129
+    },
+    {
+      "prey": "plants",
+      "predator": "soil-arachnids",
+      "weight": 0.0015
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "centipedes",
+      "weight": 0.1624
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "centipedes",
+      "weight": 0.0202
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "centipedes",
+      "weight": 0.0992
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "centipedes",
+      "weight": 0.2154
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "centipedes",
+      "weight": 0.0592
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "centipedes",
+      "weight": 0.0654
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "centipedes",
+      "weight": 0.1205
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "centipedes",
+      "weight": 0.0722
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "centipedes",
+      "weight": 0.03
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "centipedes",
+      "weight": 0.0136
+    },
+    {
+      "prey": "earthworms",
+      "predator": "centipedes",
+      "weight": 0.0504
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "soil-beetles",
+      "weight": 0.0397
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "soil-beetles",
+      "weight": 0.0093
+    },
+    {
+      "prey": "centipedes",
+      "predator": "soil-beetles",
+      "weight": 0.0234
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "soil-beetles",
+      "weight": 0.0737
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "soil-beetles",
+      "weight": 0.013
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "soil-beetles",
+      "weight": 0.0375
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "soil-beetles",
+      "weight": 0.0524
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "soil-beetles",
+      "weight": 0.026
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "soil-beetles",
+      "weight": 0.0196
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "soil-beetles",
+      "weight": 0.0127
+    },
+    {
+      "prey": "plants",
+      "predator": "soil-beetles",
+      "weight": 0.2965
+    },
+    {
+      "prey": "litter",
+      "predator": "soil-beetles",
+      "weight": 0.0462
+    },
+    {
+      "prey": "fungi",
+      "predator": "soil-beetles",
+      "weight": 0.2965
+    },
+    {
+      "prey": "earthworms",
+      "predator": "soil-beetles",
+      "weight": 0.0029
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "springtails-kin",
+      "weight": 0.0081
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "springtails-kin",
+      "weight": 0.0011
+    },
+    {
+      "prey": "centipedes",
+      "predator": "springtails-kin",
+      "weight": 0.0045
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "springtails-kin",
+      "weight": 0.0037
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "springtails-kin",
+      "weight": 0.0014
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "springtails-kin",
+      "weight": 0.0045
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "springtails-kin",
+      "weight": 0.0025
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "springtails-kin",
+      "weight": 0.0034
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "springtails-kin",
+      "weight": 0.0054
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "springtails-kin",
+      "weight": 0.0039
+    },
+    {
+      "prey": "plants",
+      "predator": "springtails-kin",
+      "weight": 0.154
+    },
+    {
+      "prey": "litter",
+      "predator": "springtails-kin",
+      "weight": 0.2953
+    },
+    {
+      "prey": "soil-matter",
+      "predator": "springtails-kin",
+      "weight": 0.0053
+    },
+    {
+      "prey": "bacteria",
+      "predator": "springtails-kin",
+      "weight": 0.0633
+    },
+    {
+      "prey": "fungi",
+      "predator": "springtails-kin",
+      "weight": 0.4286
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "ground-ants",
+      "weight": 0.1463
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "ground-ants",
+      "weight": 0.0526
+    },
+    {
+      "prey": "centipedes",
+      "predator": "ground-ants",
+      "weight": 0.0588
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "ground-ants",
+      "weight": 0.1347
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "ground-ants",
+      "weight": 0.1797
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "ground-ants",
+      "weight": 0.0438
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "ground-ants",
+      "weight": 0.0988
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "ground-ants",
+      "weight": 0.1289
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "ground-ants",
+      "weight": 0.0354
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "ground-ants",
+      "weight": 0.0139
+    },
+    {
+      "prey": "earthworms",
+      "predator": "ground-ants",
+      "weight": 0.011
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "predatory-mites",
+      "weight": 0.0724
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "predatory-mites",
+      "weight": 0.0101
+    },
+    {
+      "prey": "centipedes",
+      "predator": "predatory-mites",
+      "weight": 0.0285
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "predatory-mites",
+      "weight": 0.0465
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "predatory-mites",
+      "weight": 0.2805
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "predatory-mites",
+      "weight": 0.0114
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "predatory-mites",
+      "weight": 0.0651
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "predatory-mites",
+      "weight": 0.0227
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "predatory-mites",
+      "weight": 0.0464
+    },
+    {
+      "prey": "moss-mites",
+      "predator": "predatory-mites",
+      "weight": 0.1372
+    },
+    {
+      "prey": "fungi",
+      "predator": "predatory-mites",
+      "weight": 0.2106
+    },
+    {
+      "prey": "earthworms",
+      "predator": "predatory-mites",
+      "weight": 0.0005
+    },
+    {
+      "prey": "plants",
+      "predator": "predatory-mites",
+      "weight": 0.0073
+    },
+    {
+      "prey": "bacteria",
+      "predator": "predatory-mites",
+      "weight": 0.0073
+    },
+    {
+      "prey": "soil-arachnids",
+      "predator": "moss-mites",
+      "weight": 0.0058
+    },
+    {
+      "prey": "cockroaches-termites",
+      "predator": "moss-mites",
+      "weight": 0.001
+    },
+    {
+      "prey": "centipedes",
+      "predator": "moss-mites",
+      "weight": 0.0026
+    },
+    {
+      "prey": "soil-beetles",
+      "predator": "moss-mites",
+      "weight": 0.0052
+    },
+    {
+      "prey": "springtails-kin",
+      "predator": "moss-mites",
+      "weight": 0.0257
+    },
+    {
+      "prey": "millipedes-woodlice",
+      "predator": "moss-mites",
+      "weight": 0.0009
+    },
+    {
+      "prey": "other-soil-hunters",
+      "predator": "moss-mites",
+      "weight": 0.005
+    },
+    {
+      "prey": "ground-ants",
+      "predator": "moss-mites",
+      "weight": 0.0014
+    },
+    {
+      "prey": "soil-plant-eaters",
+      "predator": "moss-mites",
+      "weight": 0.004
+    },
+    {
+      "prey": "predatory-mites",
+      "predator": "moss-mites",
+      "weight": 0.0167
+    },
+    {
+      "prey": "litter",
+      "predator": "moss-mites",
+      "weight": 0.4217
+    },
+    {
+      "prey": "bacteria",
+      "predator": "moss-mites",
+      "weight": 0.0843
+    },
+    {
+      "prey": "fungi",
+      "predator": "moss-mites",
+      "weight": 0.4217
+    },
+    {
+      "prey": "plants",
+      "predator": "canopy-plant-eaters",
+      "weight": 1.0
+    },
+    {
+      "prey": "plants",
+      "predator": "millipedes-woodlice",
+      "weight": 0.1082
+    },
+    {
+      "prey": "litter",
+      "predator": "millipedes-woodlice",
+      "weight": 0.5409
+    },
+    {
+      "prey": "soil-matter",
+      "predator": "millipedes-woodlice",
+      "weight": 0.1082
+    },
+    {
+      "prey": "bacteria",
+      "predator": "millipedes-woodlice",
+      "weight": 0.0269
+    },
+    {
+      "prey": "fungi",
+      "predator": "millipedes-woodlice",
+      "weight": 0.2158
+    },
+    {
+      "prey": "plants",
+      "predator": "earthworms",
+      "weight": 0.0769
+    },
+    {
+      "prey": "litter",
+      "predator": "earthworms",
+      "weight": 0.3846
+    },
+    {
+      "prey": "soil-matter",
+      "predator": "earthworms",
+      "weight": 0.3846
+    },
+    {
+      "prey": "bacteria",
+      "predator": "earthworms",
+      "weight": 0.0769
+    },
+    {
+      "prey": "fungi",
+      "predator": "earthworms",
+      "weight": 0.0769
+    }
+  ]
+}
