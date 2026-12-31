@@ -66,9 +66,9 @@ Stage 2 verification.
 
 | Candidate | Region | Tier | Stage reached |
 |---|---|---|---|
-| `sumatra-rainforest-energy-web` | Indonesia — Sumatra lowland rainforest (Jambi) | 1 | verified |
+| `sumatra-rainforest-energy-web` | Indonesia — Sumatra lowland rainforest (Jambi) | 1 | implemented 2026-12-28 |
 | `bci-seed-predators` | Panama — Barro Colorado Island | 2 | verified |
-| `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | verified |
+| `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | implemented 2026-12-28 |
 | `el-yunque-understory-web` | Puerto Rico — experimental understory | 2 | verified |
 | `zackenberg-arctic-web` | Greenland — NE High Arctic tundra | 1 | verified |
 | `varanger-peninsula-coat` | Norway — sub-Arctic tundra | 2 | verified |
