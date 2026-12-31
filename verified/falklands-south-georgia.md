@@ -8,7 +8,7 @@
 
 - **NORA open:** `https://nora.nerc.ac.uk/id/eprint/16891/` serves the **Accepted Version** PDF `HILL et al 2012 DSRII Foodweb model.pdf` openly (402,071 B). Full text read; Tables 3, 4a, 4b extracted by word `(xMin, yMin)` coordinates and verified by column sums.
 - **EcoBase live hosts down/unreachable from here:** `ecobase.org` 301-redirects to a domain-for-sale lander; `ecobase.ecopath.org` and `sirs.agrocampus-ouest.fr` web-service URLs timed out on TCP connect (one registry card for #772 succeeded via `FetchURL` before the host stopped responding). Crossref API and Mangal API worked normally.
-- **EcoBase workaround used (same pinned mirror as `verified/italy.md`):** GitHub repo `idocarmel1/GlobalPPREstimation`, commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`**:
+- **EcoBase workaround used (same pinned mirror as `blocked/italy.md`):** GitHub repo `idocarmel1/GlobalPPREstimation`, commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`**:
   - Metadata: `common_reference_data/ecobase/source_data/model_metadatas.json` (`num_group`, `reference`, `doi`, `model_year`, `geographic_extent`, `dissemination_allow`).
   - Input diet cache: per-model files `common_reference_data/ecobase/models/<file>.json` (`group` records with `group_name`, `group_seq`, `diet_imp`, `diet_descr.diet[].proportion` and `prey_seq`). All `prey_seq` values resolve to `group_seq` values (0 dangling references). **Map consumers and prey strictly by `group_seq` ↔ `prey_seq` — the JSON `group` list order is scrambled.**
   - Balanced output (`tl` etc.): `common_reference_data/ecobase/source_data/model_datas.json` (confirmed `group[].tl` present for #772).
