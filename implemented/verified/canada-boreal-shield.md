@@ -1,6 +1,6 @@
 # VERIFICATION — Canada: Boreal forest & Canadian Shield
 
-**Verified:** 2026-12-16 (Stage 2, adversarial pass over `verified/canada-boreal-shield-research.md`)
+**Verified:** 2026-12-16 (Stage 2, adversarial pass over `implemented/researched/canada-boreal-shield-research.md`)
 **Candidates checked:** Tier 1: 1 (confirmed 1) · Tier 2: 1 (spot check, confirmed) · appendix: 4 (all confirmed, record only)
 **Rejections:** none · **Blocked rows added:** none
 

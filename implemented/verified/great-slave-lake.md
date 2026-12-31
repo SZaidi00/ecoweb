@@ -11,7 +11,7 @@
 
 ## Missed candidates
 
-None. Great Bear Lake Ecopath (CTRFAS 3137) surfaced in searches but is already ledgered (`great-bear-lake`, 13 groups < 15, `verified/canada-boreal-shield.md`).
+None. Great Bear Lake Ecopath (CTRFAS 3137) surfaced in searches but is already ledgered (`great-bear-lake`, 13 groups < 15, `implemented/verified/canada-boreal-shield.md`).
 
 ## Ledger & conveyor
 
