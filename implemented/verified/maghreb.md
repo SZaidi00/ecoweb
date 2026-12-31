@@ -6,7 +6,7 @@
 
 ## Access environment notes (verified this session)
 
-- **Live EcoBase hosts unreachable / domain lapsed** (same as recorded in `verified/italy.md`):
+- **Live EcoBase hosts unreachable / domain lapsed** (same as recorded in `blocked/italy.md`):
   - `http://www.ecobase.org/` redirects to `https://www.buydomains.com/lander/ecobase.org?...` (domain-for-sale lander; final HTTP 403).
   - `https://ecobase.ecopath.org/` and `http://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php` both time out on TCP connect (6 s connect timeout exceeded).
 - **Working EcoBase access route = pinned public mirror of official EcoBase SOAP caches** (GitHub `idocarmel1/GlobalPPREstimation` at commit **`7b2989fa2afce05130a198f67901d94c48cf7eec`**, 2026-10-04; re-downloaded and sha256-verified this session):
