@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "id": "faroe-shelf-ecopath",
+    "name": "Faroe Islands Shelf",
+    "location": "Faroe Islands, north-east Atlantic",
+    "biome": "marine",
+    "lat": 62.0,
+    "lng": -7.6,
+    "provenance": "composite",
+    "tagline": "Small fish, seabed animals and plankton feed the cod, haddock and saithe of an island nation",
+    "citations": [
+      "Zeller, D. & Reinert, J. (2004). Modelling spatial closures and fishing effort restrictions in the Faroe Islands marine ecosystem. Ecological Modelling 172(2–4): 403–420. https://doi.org/10.1016/j.ecolmodel.2003.09.020"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2003.09.020",
+    "licenseNote": "Source & rights: Zeller & Reinert (2004). The diets are its Table 2, read from the open copy at https://www.vliz.be/imisdocs/publications/ocrd/55274.pdf. Trophic levels and biomass are its Table 1.\nWhich model: the 1997 model of the seas around the Faroe Islands, fishing area Vb, about 190,200 square kilometres.\nNodes: the 20 source groups are kept one to one. The paper speaks of 19 groups because it does not count detritus.\nLinks: 119 weighted edges, none qualitative. 7 shares eaten within a group are left out: Toothed whales & dolphins 0.1%, Other bottom fishes 2.7%, Other deep-water fishes 5%, Mackerel 1%, Seabed animals 20%, Large zooplankton 5%, Small zooplankton 5%. Weights are not rescaled, so drawn diets add up to 0.80–1.00.\nTrophic levels: taken from the source, which prints them to one decimal. Detritus is set at 1.\nBiomass: tonnes per square kilometre. The source estimated some of these values with the model itself.\nPin: a point on the shelf by the islands.\nBadge: composite. Table 3 of the paper lists where each diet came from: models of Iceland and the North Sea, FishBase, published studies and personal communications.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Giant filter feeders passing through Faroese seas. Functional group pooling all of them, as the source does. Biomass metric: 0.059 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 66.7%, Other bottom fishes 10.5%, Herring 9.5%, Other deep-water fishes 4.8%, Squid 4.8%, Other open-water fishes 2.4%, Blue whiting 1%, Mackerel 0.5%. Trophic level 4.0 comes from the source.",
+      "metrics": {
+        "biomass": 0.059
+      },
+      "layout": {
+        "x": 94,
+        "y": 77.7
+      }
+    },
+    {
+      "id": "toothed-mammals",
+      "displayName": "Toothed whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.7,
+      "functionalRole": "top-consumer",
+      "description": "Hunters of squid and fish. Pilot whales and white-sided dolphins were the two kinds caught by the islanders in 1997. Functional group pooling all of them, called toothed mammals in the source. Biomass metric: 0.085 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Squid 40.2%, Other bottom fishes 33.7%, Herring 7.2%, Seabed animals 6.2%, Other open-water fishes 5.3%, Other deep-water fishes 4%, Blue whiting 0.8%, Atlantic cod 0.6%, Redfish 0.6%, Haddock 0.5%, Mackerel 0.4%, Saithe 0.2%, Baleen whales 0.1%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 4.7 comes from the source.",
+      "metrics": {
+        "biomass": 0.085
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Birds that feed on small fish and on animals of the seabed. Functional group pooling all of them, as the source does. Biomass metric: 0.017 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Other open-water fishes 40.1%, Seabed animals 39.7%, Large zooplankton 7.7%, Detritus 6%, Squid 4%, Blue whiting 1%, Mackerel 1%, Herring 0.5%. Trophic level 3.8 comes from the source.",
+      "metrics": {
+        "biomass": 0.017
+      },
+      "layout": {
+        "x": 79,
+        "y": 73.1
+      }
+    },
+    {
+      "id": "cod",
+      "displayName": "Atlantic cod",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "The best-known catch of the islands (Gadus morhua). Small open-water fish are 27.2% of its food. Biomass metric: 0.57 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Other open-water fishes 27.2%, Seabed animals 22.1%, Large zooplankton 20.5%, Other bottom fishes 8.7%, Squid 8.5%, Redfish 5.2%, Blue whiting 5%, Saithe 1.3%, Haddock 0.5%, Greenland halibut 0.5%, Herring 0.5%. Trophic level 4.1 comes from the source.",
+      "alsoKnownAs": [
+        "Gadus morhua"
+      ],
+      "metrics": {
+        "biomass": 0.57
+      },
+      "layout": {
+        "x": 6,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "haddock",
+      "displayName": "Haddock",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom feeder (Melanogrammus aeglefinus). Seabed animals are 56.7% of its food. Biomass metric: 0.723 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Seabed animals 56.7%, Large zooplankton 31%, Other open-water fishes 10%, Squid 1.3%, Other bottom fishes 0.7%, Redfish 0.3%. Trophic level 3.6 comes from the source.",
+      "alsoKnownAs": [
+        "Melanogrammus aeglefinus"
+      ],
+      "metrics": {
+        "biomass": 0.723
+      },
+      "layout": {
+        "x": 21,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "saithe",
+      "displayName": "Saithe",
+      "kind": "species",
+      "trophicLevel": 4.1,
+      "functionalRole": "top-consumer",
+      "description": "A fast relative of the cod (Pollachius virens). Large zooplankton is 34.4% of its food. Biomass metric: 0.611 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 34.4%, Squid 26%, Other open-water fishes 15%, Blue whiting 9.1%, Seabed animals 8%, Mackerel 5%, Haddock 1%, Redfish 1%, Other bottom fishes 0.3%, Herring 0.1%, Detritus 0.1%. Trophic level 4.1 comes from the source.",
+      "alsoKnownAs": [
+        "Pollachius virens"
+      ],
+      "metrics": {
+        "biomass": 0.611
+      },
+      "layout": {
+        "x": 28,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "redfish",
+      "displayName": "Redfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "Red, slow-growing fishes of deeper water. Functional group for the genus Sebastes, as the source does. Biomass metric: 2.133 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 74.2%, Seabed animals 16.3%, Other open-water fishes 5%, Squid 4%, Other bottom fishes 0.5%. Trophic level 3.7 comes from the source.",
+      "metrics": {
+        "biomass": 2.133
+      },
+      "layout": {
+        "x": 6,
+        "y": 70.8
+      }
+    },
+    {
+      "id": "greenland-halibut",
+      "displayName": "Greenland halibut",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "A deep-water flatfish (Reinhardtius hippoglossoides). Zeller and Reinert describe its stock as low at the time. Biomass metric: 0.115 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 30%, Squid 25%, Large zooplankton 13%, Seabed animals 9%, Other open-water fishes 6%, Redfish 4%, Herring 4%, Blue whiting 4%, Other bottom fishes 3%, Atlantic cod 2%. Trophic level 3.6 comes from the source.",
+      "alsoKnownAs": [
+        "Reinhardtius hippoglossoides"
+      ],
+      "metrics": {
+        "biomass": 0.115
+      },
+      "layout": {
+        "x": 35,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "other-bottom-fishes",
+      "displayName": "Other bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "Sandeels, wolffish, tusk, plaice, skates, sharks and many more. Functional group pooling all bottom fishes without a group of their own, called other demersal fish in the source. Biomass metric: 2.602 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Squid 48%, Seabed animals 22.1%, Detritus 12%, Large zooplankton 4%, Other open-water fishes 3.7%, Blue whiting 3%, Redfish 2%, Mackerel 1%, Atlantic cod 0.5%, Haddock 0.5%, Saithe 0.5%. The table also gives 2.7% of feeding within the group itself, which is not drawn. Trophic level 4.0 comes from the source.",
+      "metrics": {
+        "biomass": 2.602
+      },
+      "layout": {
+        "x": 50,
+        "y": 77.7
+      }
+    },
+    {
+      "id": "other-deep-water-fishes",
+      "displayName": "Other deep-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "Fishes of the deep slopes, such as ling, blue ling, monkfish, black scabbardfish and silver smelt. Functional group pooling all of them, as the source does. Biomass metric: 0.908 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Other open-water fishes 27.2%, Large zooplankton 20.5%, Seabed animals 17.1%, Other bottom fishes 8.7%, Squid 8.5%, Redfish 5.2%, Blue whiting 5%, Saithe 1.3%, Haddock 0.5%, Greenland halibut 0.5%, Herring 0.5%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 4.2 comes from the source.",
+      "metrics": {
+        "biomass": 0.908
+      },
+      "layout": {
+        "x": 72,
+        "y": 82.4
+      }
+    },
+    {
+      "id": "herring",
+      "displayName": "Herring",
+      "kind": "species",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "A silver plankton eater (Clupea harengus) that visits on its feeding travels. Biomass metric: 3.111 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 80%, Small zooplankton 10%, Phytoplankton 10%. Trophic level 3.4 comes from the source.",
+      "alsoKnownAs": [
+        "Clupea harengus"
+      ],
+      "metrics": {
+        "biomass": 3.111
+      },
+      "layout": {
+        "x": 71,
+        "y": 63.8
+      }
+    },
+    {
+      "id": "blue-whiting",
+      "displayName": "Blue whiting",
+      "kind": "species",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small open-water relative of the cod (Micromesistius poutassou). 90% of its food is large zooplankton. Biomass metric: 3.851 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 90%, Small zooplankton 10%. Trophic level 3.6 comes from the source.",
+      "alsoKnownAs": [
+        "Micromesistius poutassou"
+      ],
+      "metrics": {
+        "biomass": 3.851
+      },
+      "layout": {
+        "x": 61,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "mackerel",
+      "displayName": "Mackerel",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fast, striped plankton eater (Scomber scombrus). Biomass metric: 1.142 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 61%, Other open-water fishes 22%, Small zooplankton 11.9%, Herring 2.1%, Blue whiting 1%, Squid 1%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 3.7 comes from the source.",
+      "alsoKnownAs": [
+        "Scomber scombrus"
+      ],
+      "metrics": {
+        "biomass": 1.142
+      },
+      "layout": {
+        "x": 94,
+        "y": 70.8
+      }
+    },
+    {
+      "id": "other-open-water-fishes",
+      "displayName": "Other open-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "Capelin, smelt, horse mackerel, Norway pout and tunas. They have the largest mass of any fish group here. Functional group pooling all of them, called other pelagic fish in the source. Biomass metric: 13.671 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 60%, Small zooplankton 20%, Phytoplankton 20%. Trophic level 3.2 comes from the source.",
+      "metrics": {
+        "biomass": 13.671
+      },
+      "layout": {
+        "x": 41,
+        "y": 59.1
+      }
+    },
+    {
+      "id": "seabed-animals",
+      "displayName": "Seabed animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Shellfish, worms, crabs and other animals of the bottom. Functional group pooling all of them, called benthos in the source. Biomass metric: 8.737 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Detritus 40%, Small zooplankton 20%, Phytoplankton 20%. The table also gives 20% of feeding within the group itself, which is not drawn. Trophic level 2.5 comes from the source.",
+      "metrics": {
+        "biomass": 8.737
+      },
+      "layout": {
+        "x": 37,
+        "y": 42.9
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "intermediate-consumer",
+      "description": "Quick hunters of large zooplankton and small fish. Squid are 40.2% of the food of toothed whales and dolphins. Functional group pooling all of them, as the source does. Biomass metric: 9.983 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Large zooplankton 75%, Other open-water fishes 10.1%, Small zooplankton 10%, Seabed animals 3.4%, Herring 1.5%. Trophic level 3.6 comes from the source.",
+      "metrics": {
+        "biomass": 9.983
+      },
+      "layout": {
+        "x": 50,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Bigger drifting animals. Functional group pooling all of them, as the source does. Biomass metric: 16.193 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Small zooplankton 50%, Phytoplankton 45%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.6 comes from the source.",
+      "metrics": {
+        "biomass": 16.193
+      },
+      "layout": {
+        "x": 63,
+        "y": 45.2
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest drifting animals, which live almost entirely on algae. Functional group pooling all of them, as the source does. Biomass metric: 11.698 t/km² (Table 1 of the source). Diet by weight, from Table 2 of the source: Phytoplankton 95%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.1 comes from the source.",
+      "metrics": {
+        "biomass": 11.698
+      },
+      "layout": {
+        "x": 68,
+        "y": 33.6
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae, the start of nearly all food here. Functional group pooling all of it, as the source does. Biomass metric: 54.36 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 54.36
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter from all living things. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "baleen-whales",
+      "predator": "toothed-mammals",
+      "weight": 0.001
+    },
+    {
+      "prey": "cod",
+      "predator": "toothed-mammals",
+      "weight": 0.006
+    },
+    {
+      "prey": "haddock",
+      "predator": "toothed-mammals",
+      "weight": 0.005
+    },
+    {
+      "prey": "saithe",
+      "predator": "toothed-mammals",
+      "weight": 0.002
+    },
+    {
+      "prey": "redfish",
+      "predator": "toothed-mammals",
+      "weight": 0.006
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "toothed-mammals",
+      "weight": 0.337
+    },
+    {
+      "prey": "other-deep-water-fishes",
+      "predator": "toothed-mammals",
+      "weight": 0.04
+    },
+    {
+      "prey": "herring",
+      "predator": "toothed-mammals",
+      "weight": 0.072
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "toothed-mammals",
+      "weight": 0.008
+    },
+    {
+      "prey": "mackerel",
+      "predator": "toothed-mammals",
+      "weight": 0.004
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "toothed-mammals",
+      "weight": 0.053
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "toothed-mammals",
+      "weight": 0.062
+    },
+    {
+      "prey": "squid",
+      "predator": "toothed-mammals",
+      "weight": 0.402
+    },
+    {
+      "prey": "cod",
+      "predator": "greenland-halibut",
+      "weight": 0.02
+    },
+    {
+      "prey": "redfish",
+      "predator": "greenland-halibut",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "greenland-halibut",
+      "weight": 0.03
+    },
+    {
+      "prey": "herring",
+      "predator": "greenland-halibut",
+      "weight": 0.04
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "greenland-halibut",
+      "weight": 0.04
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "greenland-halibut",
+      "weight": 0.06
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "greenland-halibut",
+      "weight": 0.09
+    },
+    {
+      "prey": "squid",
+      "predator": "greenland-halibut",
+      "weight": 0.25
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "greenland-halibut",
+      "weight": 0.13
+    },
+    {
+      "prey": "detritus",
+      "predator": "greenland-halibut",
+      "weight": 0.3
+    },
+    {
+      "prey": "cod",
+      "predator": "other-bottom-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "haddock",
+      "predator": "other-bottom-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "saithe",
+      "predator": "other-bottom-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "redfish",
+      "predator": "other-bottom-fishes",
+      "weight": 0.02
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "other-bottom-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "mackerel",
+      "predator": "other-bottom-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "other-bottom-fishes",
+      "weight": 0.037
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "other-bottom-fishes",
+      "weight": 0.221
+    },
+    {
+      "prey": "squid",
+      "predator": "other-bottom-fishes",
+      "weight": 0.48
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "other-bottom-fishes",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-fishes",
+      "weight": 0.12
+    },
+    {
+      "prey": "haddock",
+      "predator": "cod",
+      "weight": 0.005
+    },
+    {
+      "prey": "saithe",
+      "predator": "cod",
+      "weight": 0.013
+    },
+    {
+      "prey": "redfish",
+      "predator": "cod",
+      "weight": 0.052
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "cod",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "cod",
+      "weight": 0.087
+    },
+    {
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.005
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "cod",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "cod",
+      "weight": 0.272
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "cod",
+      "weight": 0.221
+    },
+    {
+      "prey": "squid",
+      "predator": "cod",
+      "weight": 0.085
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cod",
+      "weight": 0.205
+    },
+    {
+      "prey": "haddock",
+      "predator": "saithe",
+      "weight": 0.01
+    },
+    {
+      "prey": "redfish",
+      "predator": "saithe",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "saithe",
+      "weight": 0.003
+    },
+    {
+      "prey": "herring",
+      "predator": "saithe",
+      "weight": 0.001
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "saithe",
+      "weight": 0.091
+    },
+    {
+      "prey": "mackerel",
+      "predator": "saithe",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "saithe",
+      "weight": 0.15
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "saithe",
+      "weight": 0.08
+    },
+    {
+      "prey": "squid",
+      "predator": "saithe",
+      "weight": 0.26
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "saithe",
+      "weight": 0.344
+    },
+    {
+      "prey": "detritus",
+      "predator": "saithe",
+      "weight": 0.001
+    },
+    {
+      "prey": "haddock",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "saithe",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.013
+    },
+    {
+      "prey": "redfish",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.052
+    },
+    {
+      "prey": "greenland-halibut",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.087
+    },
+    {
+      "prey": "herring",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.272
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.171
+    },
+    {
+      "prey": "squid",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.085
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "other-deep-water-fishes",
+      "weight": 0.205
+    },
+    {
+      "prey": "redfish",
+      "predator": "haddock",
+      "weight": 0.003
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "haddock",
+      "weight": 0.007
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "haddock",
+      "weight": 0.1
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "haddock",
+      "weight": 0.567
+    },
+    {
+      "prey": "squid",
+      "predator": "haddock",
+      "weight": 0.013
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "haddock",
+      "weight": 0.31
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.105
+    },
+    {
+      "prey": "other-deep-water-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.048
+    },
+    {
+      "prey": "herring",
+      "predator": "baleen-whales",
+      "weight": 0.095
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "baleen-whales",
+      "weight": 0.01
+    },
+    {
+      "prey": "mackerel",
+      "predator": "baleen-whales",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.024
+    },
+    {
+      "prey": "squid",
+      "predator": "baleen-whales",
+      "weight": 0.048
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.667
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "redfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "redfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "redfish",
+      "weight": 0.163
+    },
+    {
+      "prey": "squid",
+      "predator": "redfish",
+      "weight": 0.04
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "redfish",
+      "weight": 0.742
+    },
+    {
+      "prey": "herring",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "mackerel",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "seabirds",
+      "weight": 0.401
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "seabirds",
+      "weight": 0.397
+    },
+    {
+      "prey": "squid",
+      "predator": "seabirds",
+      "weight": 0.04
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.077
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabirds",
+      "weight": 0.06
+    },
+    {
+      "prey": "herring",
+      "predator": "mackerel",
+      "weight": 0.021
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "mackerel",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "mackerel",
+      "weight": 0.22
+    },
+    {
+      "prey": "squid",
+      "predator": "mackerel",
+      "weight": 0.01
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.61
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.119
+    },
+    {
+      "prey": "herring",
+      "predator": "squid",
+      "weight": 0.015
+    },
+    {
+      "prey": "other-open-water-fishes",
+      "predator": "squid",
+      "weight": 0.101
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "squid",
+      "weight": 0.034
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "squid",
+      "weight": 0.75
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "squid",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "seabed-animals",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "seabed-animals",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabed-animals",
+      "weight": 0.4
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "herring",
+      "weight": 0.8
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "herring",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "herring",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "blue-whiting",
+      "weight": 0.9
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "blue-whiting",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "other-open-water-fishes",
+      "weight": 0.6
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "other-open-water-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "other-open-water-fishes",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.45
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-zooplankton",
+      "weight": 0.95
+    }
+  ]
+}

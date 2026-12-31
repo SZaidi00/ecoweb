@@ -1,0 +1,1003 @@
+{
+  "meta": {
+    "id": "madeira-oceanic-ewe",
+    "name": "Madeira Open Ocean",
+    "location": "Deep waters around Madeira, northeast Atlantic",
+    "biome": "marine",
+    "lat": 32.9,
+    "lng": -17.0,
+    "provenance": "composite",
+    "tagline": "Squid feed sperm whales, and black scabbardfish hunt in the dark, off Madeira",
+    "citations": [
+      "Romero, J., Alonso, H., Freitas, L. & Granadeiro, J.P. (2024). Food web of the oceanic region of the archipelago of Madeira: the role of marine megafauna in the subtropical northeast Atlantic ecosystem. Marine Environmental Research 195: 106382. https://doi.org/10.1016/j.marenvres.2024.106382"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.marenvres.2024.106382",
+    "licenseNote": "Source & rights: Romero and others (2024), Marine Environmental Research, © Elsevier. The supplement is free to read; the paper itself was not opened, only its abstract.\nDiets: Table S2 of the supplement. Species in each group and the studies behind each diet: Table S1.\nNodes: 51 source groups become 25. Joined, because they are related or eat similar food: toothed whales with the sperm whale, the three bird groups, the three tuna groups with large and medium open-water fish, seven groups of bottom fish and rays, the three deep-water fish groups, the three cephalopod groups, the two mackerels, lanternfish with other small fish of the middle water, crabs with shrimps, four groups of bottom animals, and two groups of larger drifting crustaceans.\nLinks: 136 weighted edges, none qualitative.\nHow diets were joined: members of a node count equally, because the source gives no biomass for most groups in the files opened here.\nLeft out: feeding within a node, in 9 nodes (up to 17.86%, for rays, groupers, congers & scorpionfish). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.82–1.00; the gaps are the parts left out.\nCheck: the supplement prints no trophic levels, so they are calculated here from the diet table.\nMethod: Ecopath, a computer model that balances what is eaten against what grows.\nPin: a point in the sea off Madeira, chosen by the curator. The model covers 454,495 km² of ocean around the islands.\nBadge: composite. Table S1 names the studies behind each diet. They come from many places.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae of the open ocean. They are 70% of what small zooplankton eats. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "macroalgae",
+      "displayName": "Seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Large algae of the island shores, called macroalgae in the source. 7 groups eat them. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter that sinks from the surface. 9 groups feed on it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals shorter than 5 mm. 14 other groups eat them, more than any other food here. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Phytoplankton 70%, Seaweeds 15%, Detritus 15%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 41,
+        "y": 30.9
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton, krill & mysids",
+      "kind": "functional-group",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals longer than 5 mm, and small crustaceans that live just above the sea floor. 13 other groups eat them. Functional group pooling 2 source groups: suprabenthic zooplankton and large zooplankton. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Detritus 75%, Small zooplankton 7.5%, Phytoplankton 5%, Seaweeds 5%. The table also gives 7.5% of feeding within the group itself, which is not drawn. Trophic level 2.17 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 67,
+        "y": 34.8
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.08,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting stingers. They are 65% of the food of loggerhead turtles. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Small zooplankton 70%, Large zooplankton, krill & mysids 30%. Trophic level 3.08 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 93,
+        "y": 55.6
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Worms, snails, sea urchins, corals & sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.48,
+      "functionalRole": "primary-consumer",
+      "description": "Animals of the sea floor without fast legs. Functional group pooling 4 source groups: echinoderms, mollusks, other benthos and sessile filter feeders. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Detritus 45%, Large zooplankton, krill & mysids 16.25%, Seaweeds 11.25%, Small zooplankton 6.25%, Phytoplankton 5%. The table also gives 16.25% of feeding within the group itself, which is not drawn. Trophic level 2.48 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 37,
+        "y": 41.9
+      }
+    },
+    {
+      "id": "crabs-shrimps",
+      "displayName": "Crabs & shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.73,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom and deep-water crustaceans. 10 groups eat them. Functional group pooling 2 source groups: crabs and shrimps. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Detritus 40%, Worms, snails, sea urchins, corals & sponges 25%, Large zooplankton, krill & mysids 17.5%, Small zooplankton 15%, Seaweeds 2.5%. Trophic level 2.73 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 60,
+        "y": 47.6
+      }
+    },
+    {
+      "id": "lanternfish",
+      "displayName": "Lanternfish, hatchetfish & bristlemouths",
+      "kind": "functional-group",
+      "trophicLevel": 3.02,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish of the dark middle water, called myctophids and small mesopelagic fish in the source. 13 other groups eat them. Functional group pooling 2 source groups: myctophids (lanternfish) and small mesopelagic fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Small zooplankton 72.5%, Large zooplankton, krill & mysids 10%, Phytoplankton 5%, Worms, snails, sea urchins, corals & sponges 5%, Crabs & shrimps 5%, Detritus 2.5%. Trophic level 3.02 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 15,
+        "y": 54.2
+      }
+    },
+    {
+      "id": "squids",
+      "displayName": "Oceanic squids & octopuses",
+      "kind": "functional-group",
+      "trophicLevel": 3.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "From small surface squids to giant squids. They are 85% of the food of sperm, pilot and beaked whales. Functional group pooling 3 source groups: small epipelagic cephalopods, small and medium mesopelagic cephalopods and large mesopelagic cephalopods. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Lanternfish, hatchetfish & bristlemouths 36.67%, Small zooplankton 16.67%, Grenadiers, cutthroat eels & other deep-water fish 15.83%, Large zooplankton, krill & mysids 6.667%, Crabs & shrimps 5%, Rays, groupers, congers & scorpionfish 2.5%. The table also gives 16.67% of feeding within the group itself, which is not drawn. Trophic level 3.97 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 69,
+        "y": 75.9
+      }
+    },
+    {
+      "id": "small-pelagic-fish",
+      "displayName": "Sardines, bogue & flyingfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small surface fish. Zooplankton is their main food. Functional group pooling 2 source groups: small pelagic fish and epipelagic fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Small zooplankton 65%, Large zooplankton, krill & mysids 10%, Seaweeds 5%, Detritus 5%, Phytoplankton 2.5%. The table also gives 12.5% of feeding within the group itself, which is not drawn. Trophic level 3.01 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 41,
+        "y": 54.0
+      }
+    },
+    {
+      "id": "mackerels",
+      "displayName": "Chub mackerel & blue jack mackerel",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "Schooling fish. Small zooplankton is 41.25% of their food, and they are 37% of what tunas and other big surface hunters eat. Functional group pooling 2 source groups: chub mackerel and blue jack mackerel. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Small zooplankton 41.25%, Sardines, bogue & flyingfish 30%, Large zooplankton, krill & mysids 10%, Detritus 5%, Lanternfish, hatchetfish & bristlemouths 5%, Oceanic squids & octopuses 5%, Phytoplankton 2.5%, Seaweeds 1.25%. Trophic level 3.35 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 32,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "reef-fish",
+      "displayName": "Seabreams, parrotfish & damselfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.82,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish of rocky shores, called medium and small reef fish in the source. Functional group pooling 2 source groups: medium reef fish and small reef fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Seaweeds 32.5%, Worms, snails, sea urchins, corals & sponges 27.5%, Small zooplankton 25%, Detritus 7.5%, Crabs & shrimps 7.5%. Trophic level 2.82 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 70,
+        "y": 49.6
+      }
+    },
+    {
+      "id": "bottom-fish",
+      "displayName": "Rays, groupers, congers & scorpionfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Bottom fish of many kinds, from the shore down the slope. Functional group pooling 7 source groups: rays, large reef fish, benthopelagic fish, benthic fish, large demersal fish, medium demersal fish and small demersal fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Crabs & shrimps 20%, Worms, snails, sea urchins, corals & sponges 13.93%, Seabreams, parrotfish & damselfish 13.93%, Small zooplankton 9.286%, Large zooplankton, krill & mysids 7.5%, Sardines, bogue & flyingfish 5.714%, Grenadiers, cutthroat eels & other deep-water fish 4.643%, Lanternfish, hatchetfish & bristlemouths 4.286%, Oceanic squids & octopuses 1.429%, Detritus 0.7143%, Chub mackerel & blue jack mackerel 0.7143%. The table also gives 17.86% of feeding within the group itself, which is not drawn. Trophic level 3.80 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 50,
+        "y": 72.0
+      }
+    },
+    {
+      "id": "deep-fish",
+      "displayName": "Grenadiers, cutthroat eels & other deep-water fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.72,
+      "functionalRole": "top-consumer",
+      "description": "Fish of the deep slope and abyss, called deepwater fish in the source. Functional group pooling 3 source groups: large deepwater fish, medium deepwater fish and small deepwater fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Large zooplankton, krill & mysids 19.17%, Lanternfish, hatchetfish & bristlemouths 17.5%, Small zooplankton 15.83%, Worms, snails, sea urchins, corals & sponges 10%, Crabs & shrimps 8.333%, Oceanic squids & octopuses 5.833%, Rays, groupers, congers & scorpionfish 2.5%, Jellyfish 2.5%, Phytoplankton 1.667%, Sardines, bogue & flyingfish 1.667%, Chub mackerel & blue jack mackerel 0.8333%. The table also gives 14.17% of feeding within the group itself, which is not drawn. Trophic level 3.72 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 28,
+        "y": 70.2
+      }
+    },
+    {
+      "id": "black-scabbardfish",
+      "displayName": "Black scabbardfish",
+      "kind": "functional-group",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "The deep-sea fish that Madeira is known for (Aphanopus carbo and A. intermedius). Longlines catch it far below the surface. Other deep-water fish are 45% of its food. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Grenadiers, cutthroat eels & other deep-water fish 45%, Oceanic squids & octopuses 25%, Lanternfish, hatchetfish & bristlemouths 15%, Rays, groupers, congers & scorpionfish 15%. Trophic level 4.60 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 37,
+        "y": 90.3
+      }
+    },
+    {
+      "id": "tunas-marlins",
+      "displayName": "Tunas, marlins, dolphinfish & amberjacks",
+      "kind": "functional-group",
+      "trophicLevel": 4.27,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters of the surface. Functional group pooling 5 source groups: bigeye tuna, skipjack tuna, other tunas, large pelagic fish and medium pelagic fish. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Chub mackerel & blue jack mackerel 37%, Sardines, bogue & flyingfish 20%, Oceanic squids & octopuses 12%, Lanternfish, hatchetfish & bristlemouths 8%, Grenadiers, cutthroat eels & other deep-water fish 6.5%, Large zooplankton, krill & mysids 4%, Rays, groupers, congers & scorpionfish 3.5%, Crabs & shrimps 3%, Seabreams, parrotfish & damselfish 3%, Small zooplankton 1%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 4.27 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 50,
+        "y": 82.8
+      }
+    },
+    {
+      "id": "deep-sea-sharks",
+      "displayName": "Gulper sharks & chimaeras",
+      "kind": "functional-group",
+      "trophicLevel": 4.69,
+      "functionalRole": "top-consumer",
+      "description": "Sharks and their relatives of the deep slope, called deep-sea sharks in the source. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Grenadiers, cutthroat eels & other deep-water fish 35%, Oceanic squids & octopuses 30%, Lanternfish, hatchetfish & bristlemouths 10%, Rays, groupers, congers & scorpionfish 10%, Black scabbardfish 5%. The table also gives 10% of feeding within the group itself, which is not drawn. Trophic level 4.69 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 63,
+        "y": 92.4
+      }
+    },
+    {
+      "id": "pelagic-sharks",
+      "displayName": "Blue shark, mako & hammerheads",
+      "kind": "functional-group",
+      "trophicLevel": 4.58,
+      "functionalRole": "top-consumer",
+      "description": "Open-water sharks, called pelagic sharks in the source. The authors list them among the key species of this web. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Oceanic squids & octopuses 30%, Crabs & shrimps 15%, Chub mackerel & blue jack mackerel 15%, Grenadiers, cutthroat eels & other deep-water fish 10%, Dolphins 10%, Rays, groupers, congers & scorpionfish 7.5%, Lanternfish, hatchetfish & bristlemouths 5%, Sardines, bogue & flyingfish 5%, Loggerhead turtle 2.5%. Trophic level 4.58 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 89,
+        "y": 89.9
+      }
+    },
+    {
+      "id": "loggerhead-turtle",
+      "displayName": "Loggerhead turtle",
+      "kind": "species",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "A sea turtle (Caretta caretta) that feeds on jellyfish in the open ocean. Diet by weight, from Table S2 of the source: Jellyfish 65%, Large zooplankton, krill & mysids 10%, Crabs & shrimps 10%, Lanternfish, hatchetfish & bristlemouths 5%, Oceanic squids & octopuses 5%, Seabreams, parrotfish & damselfish 5%. Trophic level 3.98 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 94,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Fin, sei & Bryde’s whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.73,
+      "functionalRole": "intermediate-consumer",
+      "description": "Whales that filter small animals and fish from the water. Zooplankton of all sizes and small schooling fish are most of their food. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Small zooplankton 30%, Sardines, bogue & flyingfish 20%, Chub mackerel & blue jack mackerel 20%, Lanternfish, hatchetfish & bristlemouths 15%, Large zooplankton, krill & mysids 10%, Oceanic squids & octopuses 5%. Trophic level 3.73 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 6,
+        "y": 70.4
+      }
+    },
+    {
+      "id": "sperm-beaked-whales",
+      "displayName": "Sperm, pilot & beaked whales",
+      "kind": "functional-group",
+      "trophicLevel": 4.76,
+      "functionalRole": "top-consumer",
+      "description": "Deep divers that hunt squid in the dark. Functional group pooling 2 source groups: toothed whales and sperm whale. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Oceanic squids & octopuses 85%, Lanternfish, hatchetfish & bristlemouths 12.5%, Grenadiers, cutthroat eels & other deep-water fish 2.5%. Trophic level 4.76 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 11,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "dolphins",
+      "displayName": "Dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Common, striped, spotted, rough-toothed and bottlenose dolphins. Functional group pooling all of them, as the source does. Diet by weight, from Table S2 of the source: Chub mackerel & blue jack mackerel 30%, Lanternfish, hatchetfish & bristlemouths 25%, Rays, groupers, congers & scorpionfish 17.5%, Sardines, bogue & flyingfish 15%, Oceanic squids & octopuses 10%, Grenadiers, cutthroat eels & other deep-water fish 2.5%. Trophic level 4.30 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 67,
+        "y": 83.5
+      }
+    },
+    {
+      "id": "monk-seal",
+      "displayName": "Mediterranean monk seal",
+      "kind": "species",
+      "trophicLevel": 4.21,
+      "functionalRole": "top-consumer",
+      "description": "A rare seal (Monachus monachus) with a small colony on these islands. Bottom fish are 45% of its food. Diet by weight, from Table S2 of the source: Rays, groupers, congers & scorpionfish 45%, Crabs & shrimps 17.5%, Seabreams, parrotfish & damselfish 15%, Worms, snails, sea urchins, corals & sponges 15%, Oceanic squids & octopuses 5%, Loggerhead turtle 2.5%. Trophic level 4.21 is calculated from the source’s diet table.",
+      "layout": {
+        "x": 80,
+        "y": 81.4
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Shearwaters, petrels, gulls & terns",
+      "kind": "functional-group",
+      "trophicLevel": 4.01,
+      "functionalRole": "top-consumer",
+      "description": "Birds that feed at the surface, far out at sea or along the coast. Functional group pooling 3 source groups: shearwaters, small petrels and coastal birds. Diets and trophic levels are plain averages: every member counts equally. Diet by weight, from Table S2 of the source: Lanternfish, hatchetfish & bristlemouths 21.67%, Oceanic squids & octopuses 16.67%, Chub mackerel & blue jack mackerel 15%, Sardines, bogue & flyingfish 14.67%, Crabs & shrimps 11.67%, Large zooplankton, krill & mysids 10%, Small zooplankton 3.333%, Worms, snails, sea urchins, corals & sponges 3.333%, Seabreams, parrotfish & damselfish 1.667%, Grenadiers, cutthroat eels & other deep-water fish 1.667%. The table also gives 0.3333% of feeding within the group itself, which is not drawn. Trophic level 4.01 is calculated from the source’s diet table, as the average of its members, each counted equally.",
+      "layout": {
+        "x": 24,
+        "y": 76.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "dolphins",
+      "predator": "pelagic-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "loggerhead-turtle",
+      "predator": "pelagic-sharks",
+      "weight": 0.025
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "pelagic-sharks",
+      "weight": 0.075
+    },
+    {
+      "prey": "mackerels",
+      "predator": "pelagic-sharks",
+      "weight": 0.15
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "pelagic-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "pelagic-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "pelagic-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "squids",
+      "predator": "pelagic-sharks",
+      "weight": 0.3
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "pelagic-sharks",
+      "weight": 0.15
+    },
+    {
+      "prey": "mackerels",
+      "predator": "seabirds",
+      "weight": 0.15
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.1467
+    },
+    {
+      "prey": "reef-fish",
+      "predator": "seabirds",
+      "weight": 0.0167
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "seabirds",
+      "weight": 0.2167
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "seabirds",
+      "weight": 0.0167
+    },
+    {
+      "prey": "squids",
+      "predator": "seabirds",
+      "weight": 0.1667
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "seabirds",
+      "weight": 0.1167
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.0333
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.0333
+    },
+    {
+      "prey": "loggerhead-turtle",
+      "predator": "monk-seal",
+      "weight": 0.025
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "monk-seal",
+      "weight": 0.45
+    },
+    {
+      "prey": "reef-fish",
+      "predator": "monk-seal",
+      "weight": 0.15
+    },
+    {
+      "prey": "squids",
+      "predator": "monk-seal",
+      "weight": 0.05
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "monk-seal",
+      "weight": 0.175
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "monk-seal",
+      "weight": 0.15
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "deep-sea-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "black-scabbardfish",
+      "predator": "deep-sea-sharks",
+      "weight": 0.05
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "deep-sea-sharks",
+      "weight": 0.1
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "deep-sea-sharks",
+      "weight": 0.35
+    },
+    {
+      "prey": "squids",
+      "predator": "deep-sea-sharks",
+      "weight": 0.3
+    },
+    {
+      "prey": "mackerels",
+      "predator": "tunas-marlins",
+      "weight": 0.37
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "tunas-marlins",
+      "weight": 0.2
+    },
+    {
+      "prey": "reef-fish",
+      "predator": "tunas-marlins",
+      "weight": 0.03
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "tunas-marlins",
+      "weight": 0.035
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "tunas-marlins",
+      "weight": 0.08
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "tunas-marlins",
+      "weight": 0.065
+    },
+    {
+      "prey": "squids",
+      "predator": "tunas-marlins",
+      "weight": 0.12
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "tunas-marlins",
+      "weight": 0.03
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "tunas-marlins",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "tunas-marlins",
+      "weight": 0.01
+    },
+    {
+      "prey": "mackerels",
+      "predator": "baleen-whales",
+      "weight": 0.2
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "baleen-whales",
+      "weight": 0.2
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "baleen-whales",
+      "weight": 0.15
+    },
+    {
+      "prey": "squids",
+      "predator": "baleen-whales",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.3
+    },
+    {
+      "prey": "mackerels",
+      "predator": "dolphins",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "dolphins",
+      "weight": 0.15
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "dolphins",
+      "weight": 0.175
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "dolphins",
+      "weight": 0.25
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "dolphins",
+      "weight": 0.025
+    },
+    {
+      "prey": "squids",
+      "predator": "dolphins",
+      "weight": 0.1
+    },
+    {
+      "prey": "mackerels",
+      "predator": "bottom-fish",
+      "weight": 0.0071
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "bottom-fish",
+      "weight": 0.0571
+    },
+    {
+      "prey": "reef-fish",
+      "predator": "bottom-fish",
+      "weight": 0.1393
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "bottom-fish",
+      "weight": 0.0429
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "bottom-fish",
+      "weight": 0.0464
+    },
+    {
+      "prey": "squids",
+      "predator": "bottom-fish",
+      "weight": 0.0143
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "bottom-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "bottom-fish",
+      "weight": 0.1393
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "bottom-fish",
+      "weight": 0.075
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "bottom-fish",
+      "weight": 0.0929
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-fish",
+      "weight": 0.0071
+    },
+    {
+      "prey": "mackerels",
+      "predator": "deep-fish",
+      "weight": 0.0083
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "deep-fish",
+      "weight": 0.0167
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "deep-fish",
+      "weight": 0.025
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "deep-fish",
+      "weight": 0.175
+    },
+    {
+      "prey": "squids",
+      "predator": "deep-fish",
+      "weight": 0.0583
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "deep-fish",
+      "weight": 0.0833
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "deep-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "deep-fish",
+      "weight": 0.1917
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "deep-fish",
+      "weight": 0.025
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "deep-fish",
+      "weight": 0.1583
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "deep-fish",
+      "weight": 0.0167
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "mackerels",
+      "weight": 0.3
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "mackerels",
+      "weight": 0.05
+    },
+    {
+      "prey": "squids",
+      "predator": "mackerels",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "mackerels",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "mackerels",
+      "weight": 0.4125
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "mackerels",
+      "weight": 0.0125
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mackerels",
+      "weight": 0.025
+    },
+    {
+      "prey": "detritus",
+      "predator": "mackerels",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.1
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.65
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "small-pelagic-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.025
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-pelagic-fish",
+      "weight": 0.05
+    },
+    {
+      "prey": "reef-fish",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "squids",
+      "predator": "loggerhead-turtle",
+      "weight": 0.05
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "loggerhead-turtle",
+      "weight": 0.1
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "loggerhead-turtle",
+      "weight": 0.65
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "loggerhead-turtle",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "black-scabbardfish",
+      "weight": 0.15
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "black-scabbardfish",
+      "weight": 0.15
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "black-scabbardfish",
+      "weight": 0.45
+    },
+    {
+      "prey": "squids",
+      "predator": "black-scabbardfish",
+      "weight": 0.25
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "squids",
+      "weight": 0.025
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "squids",
+      "weight": 0.3667
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "squids",
+      "weight": 0.1583
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "squids",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "squids",
+      "weight": 0.0667
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "squids",
+      "weight": 0.1667
+    },
+    {
+      "prey": "lanternfish",
+      "predator": "sperm-beaked-whales",
+      "weight": 0.125
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "sperm-beaked-whales",
+      "weight": 0.025
+    },
+    {
+      "prey": "squids",
+      "predator": "sperm-beaked-whales",
+      "weight": 0.85
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "reef-fish",
+      "weight": 0.075
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "reef-fish",
+      "weight": 0.275
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "reef-fish",
+      "weight": 0.25
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "reef-fish",
+      "weight": 0.325
+    },
+    {
+      "prey": "detritus",
+      "predator": "reef-fish",
+      "weight": 0.075
+    },
+    {
+      "prey": "crabs-shrimps",
+      "predator": "lanternfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "lanternfish",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "lanternfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "lanternfish",
+      "weight": 0.725
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "lanternfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "lanternfish",
+      "weight": 0.025
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "crabs-shrimps",
+      "weight": 0.25
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "crabs-shrimps",
+      "weight": 0.175
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "crabs-shrimps",
+      "weight": 0.15
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "crabs-shrimps",
+      "weight": 0.025
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-shrimps",
+      "weight": 0.4
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.1625
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.0625
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "bottom-invertebrates",
+      "weight": 0.1125
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "weight": 0.45
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.075
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "large-zooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-zooplankton",
+      "weight": 0.75
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.3
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.7
+    },
+    {
+      "prey": "macroalgae",
+      "predator": "small-zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-zooplankton",
+      "weight": 0.7
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-zooplankton",
+      "weight": 0.15
+    }
+  ]
+}

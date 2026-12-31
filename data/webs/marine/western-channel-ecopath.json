@@ -1,0 +1,1236 @@
+{
+  "meta": {
+    "id": "western-channel-ecopath",
+    "name": "Western English Channel (1994)",
+    "location": "Western English Channel, between England and France",
+    "biome": "marine",
+    "lat": 49.5,
+    "lng": -4.0,
+    "provenance": "composite",
+    "tagline": "A sea at the meeting point of cold and warm water, where cuttlefish feed sharks and dolphins",
+    "citations": [
+      "Araújo, J.N. (2006). Modelling trophic interactions, fishing and climatic variations affecting the western English Channel ecosystem. PhD thesis, University of Leicester.",
+      "Araújo, J.N., Mackinson, S., Ellis, J.R. & Hart, P.J.B. (2005). An Ecopath model of the western English Channel ecosystem with an exploration of its dynamic properties. Science Series Technical Report 125. Cefas, Lowestoft."
+    ],
+    "sourceUrl": "https://figshare.le.ac.uk/articles/thesis/Modelling_trophic_interactions_fishing_and_climatic_variations_affecting_the_western_English_Channel_ecosystem/10164158",
+    "licenseNote": "Source & rights: Araújo (2006), PhD thesis, all rights reserved, free to read in the University of Leicester’s archive. Only facts (diet shares) are used here. The same model was first published as Cefas report 125.\nDiets: Table 4 of the thesis, the balanced 1994 model. The numbers in brackets there belong to the version before balancing and are not used. Biomass, food intake and trophic levels: Table 2.\nNodes: 52 source groups become 25. The node texts say which groups are joined.\nLinks: 168 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 11 nodes (up to 12.67%, for copepods, krill & other zooplankton); food from outside the area (import), for 2 nodes (up to 70%, for basking shark). 5 shares under 0.005% (starfish, sea urchins & whelks in crabs & lobsters, dragonets, solenettes & other small bottom fish in crabs & lobsters, phytoplankton & seaweeds in dragonets, solenettes & other small bottom fish, starfish, sea urchins & whelks in anglerfish, conger, John Dory & large flatfish, sole, plaice, dab & lemon sole in mackerel & scad). Weights are not rescaled.\nDiet totals: drawn diets add up to 0.30–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table match the printed ones (largest gap 0.01).\nThe thesis is a scan. Table 4 was read from the page pictures: every column adds up to 100, and the trophic levels calculated from it equal the printed ones.\nA basking shark gets 70% of its food from outside the Channel, and seabirds 6%. These shares are left out, so their links add up to less than 1.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes 1993 to 1995, a warm period. The author also made a model of 1973, a cold period, which is not used.\nPin: the middle of the western Channel, chosen by the curator.\nBadge: composite. Most diets come from other studies, many of them from other seas, and from an older model of the whole Channel.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "algae",
+      "displayName": "Phytoplankton & seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, seaweeds and tiny algae on the sea floor, called primary producers in the source. Functional group pooling all of them, as the source does. Biomass metric: 118.9 t/km² (Table 2 of the thesis). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 118.9
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 6 groups feed on it. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "discards",
+      "displayName": "Fish thrown back by fishing boats",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Called discarded catch in the source. It is 23.1% of the food of seabirds here. Functional group pooling all of it, as the source does. Biomass metric: 0.3 t/km² (Table 2 of the thesis). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals that eat almost only algae. Functional group pooling all of them, as the source does. Biomass metric: 2.629 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Phytoplankton & seaweeds 94.7%. The table also gives 5.3% of feeding within the group itself, which is not drawn. Trophic level 2.06 comes from the source.",
+      "metrics": {
+        "biomass": 2.629
+      },
+      "layout": {
+        "x": 67,
+        "y": 34.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Copepods, krill & other zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.24,
+      "functionalRole": "primary-consumer",
+      "description": "Mesozooplankton and macrozooplankton in the source. The larger ones hunt the smaller ones. Functional group pooling 2 source groups: mesozooplankton and macrozooplankton. Diets and trophic levels are averaged by how much each eats. Biomass metric: 6.971 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Phytoplankton & seaweeds 71.9%, Microzooplankton 8.999%, Detritus 6.428%. The table also gives 12.67% of feeding within the group itself, which is not drawn. Trophic level 2.24 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 6.971
+      },
+      "layout": {
+        "x": 93,
+        "y": 38.5
+      }
+    },
+    {
+      "id": "worms-small-invertebrates",
+      "displayName": "Worms, snails & amphipods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Bottom animals that live on detritus, called deposit feeders in the source. 16 other groups eat them, more than any other food here. Functional group pooling all of them, as the source does. Biomass metric: 13.642 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Detritus 100%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 13.642
+      },
+      "layout": {
+        "x": 41,
+        "y": 32.6
+      }
+    },
+    {
+      "id": "filter-feeders",
+      "displayName": "Mussels, scallops, sponges & other filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Animals that filter food from the water. Three source groups: bivalves, scallops, and suspension feeders such as sponges, sea squirts and anemones. Bivalves make up most of the weight. Functional group pooling 3 source groups: suspension feeders, bivalves and scallops. Diets and trophic levels are averaged by how much each eats. Biomass metric: 23.002 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Detritus 49.18%, Phytoplankton & seaweeds 47.83%, Copepods, krill & other zooplankton 1.63%, Microzooplankton 0.815%, Worms, snails & amphipods 0.5434%. Trophic level 2.03 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 23.002
+      },
+      "layout": {
+        "x": 15,
+        "y": 33.3
+      }
+    },
+    {
+      "id": "shrimps-prawns",
+      "displayName": "Shrimps & prawns",
+      "kind": "functional-group",
+      "trophicLevel": 2.43,
+      "functionalRole": "primary-consumer",
+      "description": "10 other groups eat them. Detritus is 52.5% of their food. Functional group pooling all of them, as the source does. Biomass metric: 5.549 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Detritus 52.5%, Copepods, krill & other zooplankton 23.5%, Microzooplankton 12.5%, Phytoplankton & seaweeds 8.5%, Worms, snails & amphipods 3%. Trophic level 2.43 comes from the source.",
+      "metrics": {
+        "biomass": 5.549
+      },
+      "layout": {
+        "x": 76,
+        "y": 43.1
+      }
+    },
+    {
+      "id": "echinoderms-whelks",
+      "displayName": "Starfish, sea urchins & whelks",
+      "kind": "functional-group",
+      "trophicLevel": 2.27,
+      "functionalRole": "primary-consumer",
+      "description": "Two source groups, echinoderms and whelks. Functional group pooling 2 source groups: whelks and echinoderms. Diets and trophic levels are averaged by how much each eats. Biomass metric: 9.191 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Detritus 69.95%, Worms, snails & amphipods 14.04%, Mussels, scallops, sponges & other filter feeders 5.856%, Phytoplankton & seaweeds 4.867%, Shrimps & prawns 0.2557%, Crabs & lobsters 0.1872%. The table also gives 4.837% of feeding within the group itself, which is not drawn. Trophic level 2.27 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 9.191
+      },
+      "layout": {
+        "x": 24,
+        "y": 39.2
+      }
+    },
+    {
+      "id": "crabs-lobsters",
+      "displayName": "Crabs & lobsters",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "Three source groups: small to medium crabs, large crabs (edible crab and spider crab) and lobsters. The small crabs make up almost all of the weight. Functional group pooling 3 source groups: small-medium crabs, large crab and lobster. Diets and trophic levels are averaged by how much each eats. Biomass metric: 5.678 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Detritus 75.75%, Shrimps & prawns 14.61%, Mussels, scallops, sponges & other filter feeders 8.769%, Worms, snails & amphipods 0.01008%, Phytoplankton & seaweeds 0.007287%. The table also gives 0.7537% of feeding within the group itself, which is not drawn. Trophic level 2.30 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 5.678
+      },
+      "layout": {
+        "x": 50,
+        "y": 39.9
+      }
+    },
+    {
+      "id": "small-bottom-fish",
+      "displayName": "Dragonets, solenettes & other small bottom fish",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish that bigger fish eat. They live mainly on worms, called small-medium demersals in the source. Functional group pooling all of them, as the source does. Biomass metric: 1.825 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Worms, snails & amphipods 59.1%, Mussels, scallops, sponges & other filter feeders 14.14%, Shrimps & prawns 11.5%, Starfish, sea urchins & whelks 11.4%, Crabs & lobsters 2.4%, Copepods, krill & other zooplankton 0.04%, Microzooplankton 0.01%. The table also gives 1.4% of feeding within the group itself, which is not drawn. Trophic level 3.10 comes from the source.",
+      "metrics": {
+        "biomass": 1.825
+      },
+      "layout": {
+        "x": 5,
+        "y": 59.6
+      }
+    },
+    {
+      "id": "poor-cod-bib",
+      "displayName": "Poor cod & bib",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small relatives of the cod, called small gadoids in the source. They are 26.23% of the food of the anglerfish and conger node. Functional group pooling all of them, as the source does. Biomass metric: 1.417 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Shrimps & prawns 48.9%, Crabs & lobsters 21.5%, Mussels, scallops, sponges & other filter feeders 8.6%, Worms, snails & amphipods 6.8%, Dragonets, solenettes & other small bottom fish 5.6%, Copepods, krill & other zooplankton 3.1%, Microzooplankton 2.8%, Cuttlefish & squid 1.9%, Herring, sprat & pilchard 0.4%, Cod, whiting, pollack & hake 0.1%, Sandeels (Western Channel) 0.1%, Starfish, sea urchins & whelks 0.03%. The table also gives 0.3% of feeding within the group itself, which is not drawn. Trophic level 3.39 comes from the source.",
+      "metrics": {
+        "biomass": 1.417
+      },
+      "layout": {
+        "x": 59,
+        "y": 66.7
+      }
+    },
+    {
+      "id": "small-flatfish",
+      "displayName": "Sole, plaice, dab & lemon sole",
+      "kind": "functional-group",
+      "trophicLevel": 3.06,
+      "functionalRole": "intermediate-consumer",
+      "description": "Flatfish with small mouths that live on worms and bivalves. The source splits sole and plaice into young and adult fish. Functional group pooling 6 source groups: juvenile sole, adult sole, juvenile plaice, adult plaice, dab and lemon sole. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.211 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Worms, snails & amphipods 65.96%, Mussels, scallops, sponges & other filter feeders 28.44%, Sandeels (Western Channel) 2.01%, Starfish, sea urchins & whelks 0.7654%, Crabs & lobsters 0.7043%, Shrimps & prawns 0.6689%, Cuttlefish & squid 0.5048%, Herring, sprat & pilchard 0.371%, Copepods, krill & other zooplankton 0.359%, Microzooplankton 0.2154%. Trophic level 3.06 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.211
+      },
+      "layout": {
+        "x": 28,
+        "y": 58.6
+      }
+    },
+    {
+      "id": "gurnards-mullet-bream-bass",
+      "displayName": "Gurnards, red mullet, seabreams & bass",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Four source groups that search the sea floor for worms, shrimps and crabs. Functional group pooling 4 source groups: red mullet, gurnards, seabreams and bass. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.638 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Worms, snails & amphipods 42.72%, Shrimps & prawns 30.28%, Crabs & lobsters 15.4%, Dragonets, solenettes & other small bottom fish 6.942%, Cuttlefish & squid 3.383%, Mussels, scallops, sponges & other filter feeders 0.5848%, Starfish, sea urchins & whelks 0.4804%, Cod, whiting, pollack & hake 0.2416%. Trophic level 3.31 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.638
+      },
+      "layout": {
+        "x": 15,
+        "y": 64.8
+      }
+    },
+    {
+      "id": "cod-whiting-hake",
+      "displayName": "Cod, whiting, pollack & hake",
+      "kind": "functional-group",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "Hunters of other fish. The source splits cod and whiting into young and adult fish, gives hake its own group, and has pollack with saithe, blue whiting and haddock as “other gadoids”. Functional group pooling 6 source groups: juvenile whiting, adult whiting, juvenile cod, adult cod, hake and other gadoids. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.512 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Sandeels (Western Channel) 27.04%, Shrimps & prawns 16.28%, Poor cod & bib 14.4%, Worms, snails & amphipods 10.79%, Copepods, krill & other zooplankton 8.55%, Herring, sprat & pilchard 7.139%, Crabs & lobsters 4.248%, Starfish, sea urchins & whelks 2.533%, Mackerel & scad 1.856%, Microzooplankton 1.228%, Dragonets, solenettes & other small bottom fish 1.123%, Cuttlefish & squid 0.9249%, Mussels, scallops, sponges & other filter feeders 0.7725%, Sole, plaice, dab & lemon sole 0.2155%, Phytoplankton & seaweeds 0.04538%, Gurnards, red mullet, seabreams & bass 0.02997%, Anglerfish, conger, John Dory & large flatfish 0.01873%. The table also gives 2.794% of feeding within the group itself, which is not drawn. Trophic level 3.79 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.512
+      },
+      "layout": {
+        "x": 68,
+        "y": 76.6
+      }
+    },
+    {
+      "id": "anglerfish-conger",
+      "displayName": "Anglerfish, conger, John Dory & large flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 4.05,
+      "functionalRole": "top-consumer",
+      "description": "Hunters that hide and wait. Four source groups: anglerfish, large bottom fishes such as conger and ling, John Dory, and large flatfish such as turbot, brill and megrim. Functional group pooling 4 source groups: large flatfish, anglerfish, large bottom fishes and john Dory. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.337 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Poor cod & bib 26.23%, Dragonets, solenettes & other small bottom fish 25.21%, Herring, sprat & pilchard 19.32%, Crabs & lobsters 12.61%, Shrimps & prawns 7.025%, Cod, whiting, pollack & hake 2.267%, Mackerel & scad 1.825%, Cuttlefish & squid 1.73%, Worms, snails & amphipods 1.489%, Sandeels (Western Channel) 1.046%, Sole, plaice, dab & lemon sole 0.9962%, Mussels, scallops, sponges & other filter feeders 0.03331%, Microzooplankton 0.005224%, Copepods, krill & other zooplankton 0.005224%. The table also gives 0.2365% of feeding within the group itself, which is not drawn. Trophic level 4.05 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.337
+      },
+      "layout": {
+        "x": 32,
+        "y": 82.9
+      }
+    },
+    {
+      "id": "dogfish-rays",
+      "displayName": "Dogfish & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom sharks and rays. Crabs are 45.25% of their food. Functional group pooling 2 source groups: dogfish and rays. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.486 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Crabs & lobsters 45.25%, Worms, snails & amphipods 22.56%, Shrimps & prawns 9.128%, Dragonets, solenettes & other small bottom fish 5.108%, Cuttlefish & squid 3.799%, Poor cod & bib 3.483%, Starfish, sea urchins & whelks 2.894%, Mussels, scallops, sponges & other filter feeders 2.473%, Herring, sprat & pilchard 2.198%, Sandeels (Western Channel) 1.079%, Cod, whiting, pollack & hake 0.6897%, Sole, plaice, dab & lemon sole 0.6051%, Copepods, krill & other zooplankton 0.538%, Mackerel & scad 0.269%. Trophic level 3.42 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.486
+      },
+      "layout": {
+        "x": 41,
+        "y": 67.5
+      }
+    },
+    {
+      "id": "sandeels",
+      "displayName": "Sandeels (Western Channel)",
+      "kind": "species",
+      "trophicLevel": 3.13,
+      "functionalRole": "intermediate-consumer",
+      "description": "Thin fish (Ammodytes tobianus) that hide in the sand. 9 other groups eat them. Biomass metric: 2.936 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Copepods, krill & other zooplankton 80.5%, Worms, snails & amphipods 19.5%. Trophic level 3.13 comes from the source.",
+      "metrics": {
+        "biomass": 2.936
+      },
+      "layout": {
+        "x": 50,
+        "y": 60.3
+      }
+    },
+    {
+      "id": "herring-sprat-pilchard",
+      "displayName": "Herring, sprat & pilchard",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fish in big schools, living on zooplankton. 10 other groups eat them. Functional group pooling 3 source groups: herring, sprat and pilchard. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.281 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Copepods, krill & other zooplankton 59.44%, Microzooplankton 40.56%. Trophic level 3.12 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.281
+      },
+      "layout": {
+        "x": 72,
+        "y": 60.1
+      }
+    },
+    {
+      "id": "mackerel-scad",
+      "displayName": "Mackerel & scad",
+      "kind": "functional-group",
+      "trophicLevel": 3.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fast swimmers in schools. Zooplankton is 54.66% of their food, and sandeels 16.63%. Functional group pooling 2 source groups: mackerel and scad. Diets and trophic levels are averaged by how much each eats. Biomass metric: 2.067 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Copepods, krill & other zooplankton 54.66%, Sandeels (Western Channel) 16.63%, Shrimps & prawns 13.34%, Worms, snails & amphipods 3.781%, Poor cod & bib 3.371%, Microzooplankton 3.153%, Herring, sprat & pilchard 2.46%, Crabs & lobsters 1.014%, Cuttlefish & squid 0.941%, Cod, whiting, pollack & hake 0.2197%, Dragonets, solenettes & other small bottom fish 0.1942%, Gurnards, red mullet, seabreams & bass 0.1942%. The table also gives 0.06763% of feeding within the group itself, which is not drawn. Trophic level 3.49 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 2.067
+      },
+      "layout": {
+        "x": 76,
+        "y": 69.2
+      }
+    },
+    {
+      "id": "cuttlefish-squid",
+      "displayName": "Cuttlefish & squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.54,
+      "functionalRole": "intermediate-consumer",
+      "description": "They are 55.9% of the food of sharks and 38.05% of the food of the dolphin and seal node. Called cephalopods in the source. Functional group pooling all of them, as the source does. Biomass metric: 0.466 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Crabs & lobsters 60.4%, Dragonets, solenettes & other small bottom fish 16.4%, Sandeels (Western Channel) 8.1%, Phytoplankton & seaweeds 5.3%, Poor cod & bib 4.4%, Gurnards, red mullet, seabreams & bass 1.4%, Mackerel & scad 1%, Worms, snails & amphipods 0.3%, Herring, sprat & pilchard 0.1%, Sole, plaice, dab & lemon sole 0.03%. The table also gives 2.7% of feeding within the group itself, which is not drawn. Trophic level 3.54 comes from the source.",
+      "metrics": {
+        "biomass": 0.466
+      },
+      "layout": {
+        "x": 24,
+        "y": 70.4
+      }
+    },
+    {
+      "id": "sharks",
+      "displayName": "Tope, smooth-hound, porbeagle & blue shark",
+      "kind": "functional-group",
+      "trophicLevel": 4.44,
+      "functionalRole": "top-consumer",
+      "description": "Large hunting sharks. They eat 13 other groups in this model. Functional group pooling all of them, as the source does. Biomass metric: 0.002 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Cuttlefish & squid 55.9%, Mackerel & scad 19.4%, Dragonets, solenettes & other small bottom fish 4.9%, Gurnards, red mullet, seabreams & bass 3.5%, Poor cod & bib 3.4%, Herring, sprat & pilchard 3.3%, Sole, plaice, dab & lemon sole 2.8%, Seals, dolphins & porpoises 1.7%, Fish thrown back by fishing boats 1.5%, Dogfish & rays 1.1%, Worms, snails & amphipods 1%, Starfish, sea urchins & whelks 0.2%, Gannets, fulmars & other seabirds 0.1%. The table also gives 1.1% of feeding within the group itself, which is not drawn. Trophic level 4.44 comes from the source.",
+      "metrics": {
+        "biomass": 0.002
+      },
+      "layout": {
+        "x": 67,
+        "y": 92.5
+      }
+    },
+    {
+      "id": "basking-shark",
+      "displayName": "Basking shark",
+      "kind": "species",
+      "trophicLevel": 3.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "A giant (Cetorhinus maximus) that filters zooplankton. The model takes 70% of its food from outside the Channel, so only 30% is shown here. Biomass metric: 0.034 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Copepods, krill & other zooplankton 30%. Another 70% comes from outside the area (import), which is not drawn. Trophic level 3.16 comes from the source.",
+      "metrics": {
+        "biomass": 0.034
+      },
+      "layout": {
+        "x": 94,
+        "y": 61.1
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Gannets, fulmars & other seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.55,
+      "functionalRole": "top-consumer",
+      "description": "Sandeels are 38.2% of their food. The source also lists shearwaters, storm petrels, cormorants, skuas and gulls. Functional group pooling all of them, as the source does. Biomass metric: 0.001 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Sandeels (Western Channel) 38.2%, Fish thrown back by fishing boats 23.1%, Mackerel & scad 11.4%, Herring, sprat & pilchard 11%, Worms, snails & amphipods 3.4%, Crabs & lobsters 3.4%, Copepods, krill & other zooplankton 2.4%, Cod, whiting, pollack & hake 1%, Poor cod & bib 0.1%. Another 6.2% comes from outside the area (import), which is not drawn. Trophic level 3.55 comes from the source.",
+      "metrics": {
+        "biomass": 0.001
+      },
+      "layout": {
+        "x": 94,
+        "y": 70.7
+      }
+    },
+    {
+      "id": "seals-dolphins",
+      "displayName": "Seals, dolphins & porpoises",
+      "kind": "functional-group",
+      "trophicLevel": 4.5,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level here, 4.50. The source has seals and toothed cetaceans as two groups. Functional group pooling 2 source groups: toothed cetaceans and seals. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.00584 t/km² (Table 2 of the thesis). Diet by weight, from Table 4 of the thesis: Cuttlefish & squid 38.05%, Anglerfish, conger, John Dory & large flatfish 16.45%, Mackerel & scad 14.07%, Herring, sprat & pilchard 12.17%, Sandeels (Western Channel) 6.411%, Gurnards, red mullet, seabreams & bass 4.85%, Cod, whiting, pollack & hake 3.51%, Sole, plaice, dab & lemon sole 2.92%, Dragonets, solenettes & other small bottom fish 1.208%, Poor cod & bib 0.3357%, Mussels, scallops, sponges & other filter feeders 0.06643%. Trophic level 4.50 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.00584
+      },
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "algae",
+      "predator": "microzooplankton",
+      "weight": 0.947
+    },
+    {
+      "prey": "algae",
+      "predator": "zooplankton",
+      "weight": 0.719
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "zooplankton",
+      "weight": 0.09
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.0643
+    },
+    {
+      "prey": "detritus",
+      "predator": "worms-small-invertebrates",
+      "weight": 1.0
+    },
+    {
+      "prey": "algae",
+      "predator": "filter-feeders",
+      "weight": 0.4783
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "filter-feeders",
+      "weight": 0.0082
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "filter-feeders",
+      "weight": 0.0163
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "filter-feeders",
+      "weight": 0.0054
+    },
+    {
+      "prey": "detritus",
+      "predator": "filter-feeders",
+      "weight": 0.4918
+    },
+    {
+      "prey": "algae",
+      "predator": "shrimps-prawns",
+      "weight": 0.085
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "shrimps-prawns",
+      "weight": 0.125
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shrimps-prawns",
+      "weight": 0.235
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "shrimps-prawns",
+      "weight": 0.03
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps-prawns",
+      "weight": 0.525
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "echinoderms-whelks",
+      "weight": 0.1404
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "echinoderms-whelks",
+      "weight": 0.0026
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "echinoderms-whelks",
+      "weight": 0.0586
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "echinoderms-whelks",
+      "weight": 0.0019
+    },
+    {
+      "prey": "algae",
+      "predator": "echinoderms-whelks",
+      "weight": 0.0487
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms-whelks",
+      "weight": 0.6995
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "crabs-lobsters",
+      "weight": 0.1461
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "crabs-lobsters",
+      "weight": 0.0877
+    },
+    {
+      "prey": "detritus",
+      "predator": "crabs-lobsters",
+      "weight": 0.7575
+    },
+    {
+      "prey": "algae",
+      "predator": "crabs-lobsters",
+      "weight": 0.0001
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "crabs-lobsters",
+      "weight": 0.0001
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "small-bottom-fish",
+      "weight": 0.0001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-bottom-fish",
+      "weight": 0.0004
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "small-bottom-fish",
+      "weight": 0.591
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "small-bottom-fish",
+      "weight": 0.1414
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "small-bottom-fish",
+      "weight": 0.115
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "small-bottom-fish",
+      "weight": 0.114
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "small-bottom-fish",
+      "weight": 0.024
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "poor-cod-bib",
+      "weight": 0.028
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "poor-cod-bib",
+      "weight": 0.031
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "poor-cod-bib",
+      "weight": 0.068
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "poor-cod-bib",
+      "weight": 0.489
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "poor-cod-bib",
+      "weight": 0.0003
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "poor-cod-bib",
+      "weight": 0.086
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "poor-cod-bib",
+      "weight": 0.215
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "poor-cod-bib",
+      "weight": 0.056
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "poor-cod-bib",
+      "weight": 0.001
+    },
+    {
+      "prey": "sandeels",
+      "predator": "poor-cod-bib",
+      "weight": 0.001
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "poor-cod-bib",
+      "weight": 0.004
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "poor-cod-bib",
+      "weight": 0.019
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.4272
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.3028
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.0048
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.0058
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.154
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.0694
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.0024
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "gurnards-mullet-bream-bass",
+      "weight": 0.0338
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "small-flatfish",
+      "weight": 0.6596
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "small-flatfish",
+      "weight": 0.2844
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "small-flatfish",
+      "weight": 0.007
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "small-flatfish",
+      "weight": 0.0067
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "small-flatfish",
+      "weight": 0.0077
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "small-flatfish",
+      "weight": 0.005
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "small-flatfish",
+      "weight": 0.0022
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-flatfish",
+      "weight": 0.0036
+    },
+    {
+      "prey": "sandeels",
+      "predator": "small-flatfish",
+      "weight": 0.0201
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "small-flatfish",
+      "weight": 0.0037
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "anglerfish-conger",
+      "weight": 0.0001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anglerfish-conger",
+      "weight": 0.0001
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "anglerfish-conger",
+      "weight": 0.0149
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "anglerfish-conger",
+      "weight": 0.0003
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "anglerfish-conger",
+      "weight": 0.0703
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "anglerfish-conger",
+      "weight": 0.1261
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "anglerfish-conger",
+      "weight": 0.2521
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "anglerfish-conger",
+      "weight": 0.1932
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "anglerfish-conger",
+      "weight": 0.2623
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "anglerfish-conger",
+      "weight": 0.01
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "anglerfish-conger",
+      "weight": 0.0227
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "anglerfish-conger",
+      "weight": 0.0183
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "anglerfish-conger",
+      "weight": 0.0173
+    },
+    {
+      "prey": "sandeels",
+      "predator": "anglerfish-conger",
+      "weight": 0.0105
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "cod-whiting-hake",
+      "weight": 0.1079
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "cod-whiting-hake",
+      "weight": 0.1628
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0425
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0123
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0855
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0077
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0253
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "cod-whiting-hake",
+      "weight": 0.144
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0022
+    },
+    {
+      "prey": "sandeels",
+      "predator": "cod-whiting-hake",
+      "weight": 0.2704
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0714
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0186
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0092
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0112
+    },
+    {
+      "prey": "anglerfish-conger",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0002
+    },
+    {
+      "prey": "gurnards-mullet-bream-bass",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0003
+    },
+    {
+      "prey": "algae",
+      "predator": "cod-whiting-hake",
+      "weight": 0.0005
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "dogfish-rays",
+      "weight": 0.2256
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "dogfish-rays",
+      "weight": 0.0247
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "dogfish-rays",
+      "weight": 0.0913
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "dogfish-rays",
+      "weight": 0.0289
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "dogfish-rays",
+      "weight": 0.4525
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "dogfish-rays",
+      "weight": 0.0511
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "dogfish-rays",
+      "weight": 0.0348
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "dogfish-rays",
+      "weight": 0.0061
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "dogfish-rays",
+      "weight": 0.0069
+    },
+    {
+      "prey": "sandeels",
+      "predator": "dogfish-rays",
+      "weight": 0.0108
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "dogfish-rays",
+      "weight": 0.022
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "dogfish-rays",
+      "weight": 0.038
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "dogfish-rays",
+      "weight": 0.0054
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "dogfish-rays",
+      "weight": 0.0027
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sandeels",
+      "weight": 0.805
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "sandeels",
+      "weight": 0.195
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "herring-sprat-pilchard",
+      "weight": 0.4056
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "herring-sprat-pilchard",
+      "weight": 0.5944
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mackerel-scad",
+      "weight": 0.0315
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mackerel-scad",
+      "weight": 0.5466
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "mackerel-scad",
+      "weight": 0.0378
+    },
+    {
+      "prey": "shrimps-prawns",
+      "predator": "mackerel-scad",
+      "weight": 0.1334
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "mackerel-scad",
+      "weight": 0.0101
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "mackerel-scad",
+      "weight": 0.0337
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "mackerel-scad",
+      "weight": 0.0022
+    },
+    {
+      "prey": "sandeels",
+      "predator": "mackerel-scad",
+      "weight": 0.1663
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "mackerel-scad",
+      "weight": 0.0246
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "mackerel-scad",
+      "weight": 0.0094
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "mackerel-scad",
+      "weight": 0.0019
+    },
+    {
+      "prey": "gurnards-mullet-bream-bass",
+      "predator": "mackerel-scad",
+      "weight": 0.0019
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "sharks",
+      "weight": 0.01
+    },
+    {
+      "prey": "echinoderms-whelks",
+      "predator": "sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "sharks",
+      "weight": 0.049
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "sharks",
+      "weight": 0.034
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "sharks",
+      "weight": 0.028
+    },
+    {
+      "prey": "gurnards-mullet-bream-bass",
+      "predator": "sharks",
+      "weight": 0.035
+    },
+    {
+      "prey": "dogfish-rays",
+      "predator": "sharks",
+      "weight": 0.011
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "sharks",
+      "weight": 0.033
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "sharks",
+      "weight": 0.194
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "sharks",
+      "weight": 0.559
+    },
+    {
+      "prey": "seabirds",
+      "predator": "sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "seals-dolphins",
+      "predator": "sharks",
+      "weight": 0.017
+    },
+    {
+      "prey": "discards",
+      "predator": "sharks",
+      "weight": 0.015
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "basking-shark",
+      "weight": 0.3
+    },
+    {
+      "prey": "algae",
+      "predator": "cuttlefish-squid",
+      "weight": 0.053
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "cuttlefish-squid",
+      "weight": 0.003
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "cuttlefish-squid",
+      "weight": 0.604
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "cuttlefish-squid",
+      "weight": 0.164
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "cuttlefish-squid",
+      "weight": 0.044
+    },
+    {
+      "prey": "gurnards-mullet-bream-bass",
+      "predator": "cuttlefish-squid",
+      "weight": 0.014
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "cuttlefish-squid",
+      "weight": 0.0003
+    },
+    {
+      "prey": "sandeels",
+      "predator": "cuttlefish-squid",
+      "weight": 0.081
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "cuttlefish-squid",
+      "weight": 0.001
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "cuttlefish-squid",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.024
+    },
+    {
+      "prey": "worms-small-invertebrates",
+      "predator": "seabirds",
+      "weight": 0.034
+    },
+    {
+      "prey": "crabs-lobsters",
+      "predator": "seabirds",
+      "weight": 0.034
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "seabirds",
+      "weight": 0.001
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "sandeels",
+      "predator": "seabirds",
+      "weight": 0.382
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "seabirds",
+      "weight": 0.11
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "seabirds",
+      "weight": 0.114
+    },
+    {
+      "prey": "discards",
+      "predator": "seabirds",
+      "weight": 0.231
+    },
+    {
+      "prey": "filter-feeders",
+      "predator": "seals-dolphins",
+      "weight": 0.0007
+    },
+    {
+      "prey": "cod-whiting-hake",
+      "predator": "seals-dolphins",
+      "weight": 0.0351
+    },
+    {
+      "prey": "gurnards-mullet-bream-bass",
+      "predator": "seals-dolphins",
+      "weight": 0.0485
+    },
+    {
+      "prey": "herring-sprat-pilchard",
+      "predator": "seals-dolphins",
+      "weight": 0.1217
+    },
+    {
+      "prey": "mackerel-scad",
+      "predator": "seals-dolphins",
+      "weight": 0.1407
+    },
+    {
+      "prey": "cuttlefish-squid",
+      "predator": "seals-dolphins",
+      "weight": 0.3805
+    },
+    {
+      "prey": "small-bottom-fish",
+      "predator": "seals-dolphins",
+      "weight": 0.0121
+    },
+    {
+      "prey": "poor-cod-bib",
+      "predator": "seals-dolphins",
+      "weight": 0.0034
+    },
+    {
+      "prey": "small-flatfish",
+      "predator": "seals-dolphins",
+      "weight": 0.0292
+    },
+    {
+      "prey": "anglerfish-conger",
+      "predator": "seals-dolphins",
+      "weight": 0.1645
+    },
+    {
+      "prey": "sandeels",
+      "predator": "seals-dolphins",
+      "weight": 0.0641
+    }
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "id": "san-diego-sand-bottom-web",
+    "name": "Sealab II Sand Bottom",
+    "location": "Sea floor at 61 m, off La Jolla, San Diego, California, USA",
+    "biome": "marine",
+    "lat": 32.869956,
+    "lng": -117.267107,
+    "provenance": "composite",
+    "tagline": "People living in an undersea lab, 61 metres down, saw which fish came to the sand around it",
+    "citations": [
+      "Clarke, T.A., Flechsig, A.O. & Grigg, R.W. (1967). Ecological studies during Project Sealab II. Science 157(3795): 1381–1389. https://doi.org/10.1126/science.157.3795.1381",
+      "Mangal ecological interactions database, network 83 (clarke_1967_19650831_83). https://mangal.io/api/v2/network/83 (digital copy of the food web)",
+      "GlobalWeb food web database, web 37 (marine sublittoral, southern California). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1126/science.157.3795.1381",
+    "licenseNote": "Source & rights: Clarke and co-authors (1967) is behind a paywall and was not read. The links come from the open Mangal database (dataset 19, network 83, https://mangal.io/api/v2/network/83).\nHow far it was checked: a second open copy, web 37 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 24 source nodes are kept one to one. None was merged or split.\nLinks: 42 qualitative edges, none weighted.\nMethod: Mangal gives no method for the links.\nLevels set by the curator: octopus is set at 2, because the source records no food for it.\nScientific names: the source gives common names. The scientific names are the usual match and were added by the curator.\nAuthor name: Crossref spells the second author Fleehsig. PubMed and other lists give Flechsig, which is used here.\nPin: the point given by Mangal, off La Jolla.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: composite, because the database gives no method, so it could not be confirmed that the study’s own dives supplied every link.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter that sinks to the sand. It is the only base of this web, because the source draws no plants or algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 32,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals, food for 8 kinds of fish here. Functional group pooling all of them, as the source does. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 45.8
+      }
+    },
+    {
+      "id": "near-bottom-crustaceans",
+      "displayName": "Crustaceans just above the sand",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans that swim just above the sea floor. Functional group pooling all of them, called hypoplanktonic crustacea in the source. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 35.8
+      }
+    },
+    {
+      "id": "bottom-crustaceans",
+      "displayName": "Bottom-living crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small crustaceans in and on the sand, eaten by three kinds of flatfish. Functional group pooling all of them, called benthic crustacea in the source. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 19,
+        "y": 45.8
+      }
+    },
+    {
+      "id": "bristle-worms",
+      "displayName": "Bristle worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the sand. Functional group pooling all of them, called polychaetes in the source. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 31,
+        "y": 35.8
+      }
+    },
+    {
+      "id": "brittle-stars",
+      "displayName": "Brittle stars",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Relatives of starfish with thin arms, eaten by the longfin sanddab. Functional group pooling all of them, called ophiuroids in the source. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 44,
+        "y": 45.8
+      }
+    },
+    {
+      "id": "small-fish-invertebrates",
+      "displayName": "Small fish & invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling small animals of many kinds, as the source does. Nothing is drawn eating them. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 56,
+        "y": 35.8
+      }
+    },
+    {
+      "id": "octopus",
+      "displayName": "Octopus",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Food for cabezon and scorpionfish. Octopuses hunt, but the source draws no food for them. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 81,
+        "y": 35.8
+      }
+    },
+    {
+      "id": "northern-anchovy",
+      "displayName": "Northern anchovy",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small schooling fish. 6 kinds of animal eat it here, sea lions among them. Eats: Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Engraulis mordax"
+      ],
+      "layout": {
+        "x": 69,
+        "y": 45.8
+      }
+    },
+    {
+      "id": "jack-mackerel",
+      "displayName": "Pacific jack mackerel",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "A schooling fish that eats zooplankton and is also linked to detritus here. Eats: Detritus, Zooplankton. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Trachurus symmetricus"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 57.2
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Squid that eat anchovies and feed 4 larger hunters here. Functional group pooling all of them, as the source does. Eats: Northern anchovy. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "white-croaker",
+      "displayName": "White croaker (Genyonemus)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fish that eats zooplankton and anchovies in this web. Eats: Zooplankton, Northern anchovy. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Genyonemus lineatus"
+      ],
+      "layout": {
+        "x": 45,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "pacific-sanddab",
+      "displayName": "Pacific sanddab",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small flatfish that eats crustaceans on and just above the sand. Eats: Crustaceans just above the sand, Bottom-living crustaceans. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Citharichthys sordidus"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "longfin-sanddab",
+      "displayName": "Longfin sanddab",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small flatfish that eats brittle stars, worms and crustaceans. Eats: Bottom-living crustaceans, Bristle worms, Brittle stars. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Citharichthys xanthostigma"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "hornyhead-turbot",
+      "displayName": "Hornyhead turbot",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A flatfish that eats worms and crustaceans here. Eats: Crustaceans just above the sand, Bottom-living crustaceans, Bristle worms. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Pleuronichthys verticalis"
+      ],
+      "layout": {
+        "x": 16,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "blacksmith",
+      "displayName": "Blacksmith",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A dark blue reef fish. It eats only zooplankton in this web, and nothing is recorded eating it. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Chromis punctipinnis"
+      ],
+      "layout": {
+        "x": 55,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "black-perch",
+      "displayName": "Black perch",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A surfperch. It eats only zooplankton in this web, and nothing is recorded eating it. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Embiotoca jacksoni"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "shiner-perch",
+      "displayName": "Shiner perch",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silvery surfperch. It eats only zooplankton in this web, and nothing is recorded eating it. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Cymatogaster aggregata"
+      ],
+      "layout": {
+        "x": 74,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "rubberlip-seaperch",
+      "displayName": "Rubberlip seaperch",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large surfperch with thick pale lips. It eats only zooplankton in this web, and nothing is recorded eating it. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhacochilus toxotes"
+      ],
+      "layout": {
+        "x": 84,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "sharpnose-seaperch",
+      "displayName": "Sharpnose seaperch",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A surfperch. It eats only zooplankton in this web, and nothing is recorded eating it. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Phanerodon atripes"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 78.6
+      }
+    },
+    {
+      "id": "vermilion-rockfish",
+      "displayName": "Vermilion rockfish",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "A bright red rockfish with 5 kinds of food here. Eats: Zooplankton, Northern anchovy, Pacific jack mackerel, Squid, White croaker (Genyonemus). Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sebastes miniatus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 90.1
+      }
+    },
+    {
+      "id": "scorpionfish",
+      "displayName": "California scorpionfish",
+      "kind": "species",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "A spiny, venomous bottom fish with 5 kinds of food here. Eats: Octopus, Northern anchovy, Pacific jack mackerel, Squid, White croaker (Genyonemus). Trophic level 3.50 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Scorpaena guttata"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 90.1
+      }
+    },
+    {
+      "id": "cabezon",
+      "displayName": "Cabezon",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "A large sculpin that eats squid, octopus and anchovies here. Eats: Octopus, Northern anchovy, Squid. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Scorpaenichthys marmoratus"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 84.5
+      }
+    },
+    {
+      "id": "sea-lion",
+      "displayName": "California sea lion",
+      "kind": "species",
+      "trophicLevel": 3.62,
+      "functionalRole": "top-consumer",
+      "description": "The only mammal in this web. It eats squid, anchovies, jack mackerel and white croaker. Eats: Northern anchovy, Pacific jack mackerel, Squid, White croaker (Genyonemus). Trophic level 3.62 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Zalophus californianus"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "near-bottom-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-crustaceans",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "bristle-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "brittle-stars",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-fish-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "northern-anchovy",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "jack-mackerel",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "jack-mackerel",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "squid",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "white-croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "white-croaker",
+      "qualitative": true
+    },
+    {
+      "prey": "near-bottom-crustaceans",
+      "predator": "pacific-sanddab",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-crustaceans",
+      "predator": "pacific-sanddab",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-crustaceans",
+      "predator": "longfin-sanddab",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "longfin-sanddab",
+      "qualitative": true
+    },
+    {
+      "prey": "brittle-stars",
+      "predator": "longfin-sanddab",
+      "qualitative": true
+    },
+    {
+      "prey": "near-bottom-crustaceans",
+      "predator": "hornyhead-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "bottom-crustaceans",
+      "predator": "hornyhead-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "bristle-worms",
+      "predator": "hornyhead-turbot",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "blacksmith",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "black-perch",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shiner-perch",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rubberlip-seaperch",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "sharpnose-seaperch",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "vermilion-rockfish",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "vermilion-rockfish",
+      "qualitative": true
+    },
+    {
+      "prey": "jack-mackerel",
+      "predator": "vermilion-rockfish",
+      "qualitative": true
+    },
+    {
+      "prey": "squid",
+      "predator": "vermilion-rockfish",
+      "qualitative": true
+    },
+    {
+      "prey": "white-croaker",
+      "predator": "vermilion-rockfish",
+      "qualitative": true
+    },
+    {
+      "prey": "octopus",
+      "predator": "scorpionfish",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "scorpionfish",
+      "qualitative": true
+    },
+    {
+      "prey": "jack-mackerel",
+      "predator": "scorpionfish",
+      "qualitative": true
+    },
+    {
+      "prey": "squid",
+      "predator": "scorpionfish",
+      "qualitative": true
+    },
+    {
+      "prey": "white-croaker",
+      "predator": "scorpionfish",
+      "qualitative": true
+    },
+    {
+      "prey": "octopus",
+      "predator": "cabezon",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "cabezon",
+      "qualitative": true
+    },
+    {
+      "prey": "squid",
+      "predator": "cabezon",
+      "qualitative": true
+    },
+    {
+      "prey": "northern-anchovy",
+      "predator": "sea-lion",
+      "qualitative": true
+    },
+    {
+      "prey": "jack-mackerel",
+      "predator": "sea-lion",
+      "qualitative": true
+    },
+    {
+      "prey": "squid",
+      "predator": "sea-lion",
+      "qualitative": true
+    },
+    {
+      "prey": "white-croaker",
+      "predator": "sea-lion",
+      "qualitative": true
+    }
+  ]
+}

@@ -203,6 +203,29 @@ def test_unregistered_web_file_is_rejected(tmp_path: Path) -> None:
     assert "not registered" in result.stdout
 
 
+def _set_similar_to(tmp_path: Path, ids: list[str]) -> None:
+    web = _copy_valid_web(tmp_path)
+    web["meta"]["similarTo"] = ids
+    path = next(p for p in tmp_path.rglob("*.json") if p.name != "index.json")
+    path.write_text(json.dumps(web), encoding="utf-8")
+    _write_index(tmp_path, _entry_for(web))
+
+
+def test_similar_to_itself_is_rejected(tmp_path: Path) -> None:
+    web_id = json.loads((FIXTURES / "valid.web.json").read_text(encoding="utf-8"))["meta"]["id"]
+    _set_similar_to(tmp_path, [web_id])
+    result = run_validate("--webs-dir", str(tmp_path))
+    assert result.returncode == 1
+    assert "names this web itself" in result.stdout
+
+
+def test_similar_to_unknown_web_is_a_warning(tmp_path: Path) -> None:
+    _set_similar_to(tmp_path, ["no-such-web"])
+    result = run_validate("--webs-dir", str(tmp_path))
+    assert result.returncode == 0, result.stdout
+    assert "'no-such-web' matches no web file" in result.stdout
+
+
 def test_empty_webs_dir_with_empty_index_passes(tmp_path: Path) -> None:
     (tmp_path / "index.json").write_text('{"webs": []}', encoding="utf-8")
     result = run_validate("--webs-dir", str(tmp_path))
