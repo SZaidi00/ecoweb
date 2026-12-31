@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "id": "hengill-stream-webs",
+    "name": "Hengill Warm Stream",
+    "location": "Hengill geothermal area, south-west Iceland",
+    "biome": "freshwater",
+    "lat": 64.056648,
+    "lng": -21.307716,
+    "provenance": "composite",
+    "tagline": "A stream warmed by volcanic heat, where a film of algae supports a short chain up to brown trout",
+    "citations": [
+      "O’Gorman, E.J., Pichler, D.E., Adams, G. et al. (2012). Impacts of Warming on the Structure and Functioning of Aquatic Communities: Individual- to Ecosystem-Level Responses. Advances in Ecological Research 47: 81–176. https://doi.org/10.1016/B978-0-12-398315-2.00002-8",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/B978-0-12-398315-2.00002-8",
+    "licenseNote": "Source & rights: the links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"Iceland stream IS8 April 2009\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba). The database credits them to O’Gorman et al. (2012), whose accepted manuscript is open at https://repository.essex.ac.uk/32560/.\nWhich web: one warm stream (IS8) in one month (April 2009). The study also covers a cold stream and a summer visit; they were not mixed in.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: 37 source nodes become 17. The only merge is 21 diatoms into one group; all eight grazers eat all 21, so nothing is lost.\nLinks: 56 qualitative edges from the 216 in the database. The other 160 are repeats created by that merge. None is weighted, and there is no self-feeding.\nSize mismatch: Table 3 of the paper gives 35 species and 194 links for this stream and month, while the database holds 37 and 216. The database version is used, because it is the one that lists the links.\nBacteria and fungi: the source records no food for them, so they are placed at trophic level 2, as living consumers of dead matter.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nTrout: the link from land debris to trout is kept as recorded.\nProvenance: composite. The paper says its links come from \"a combination of gut content analysis and literature research\", and the trout diet was pooled over the whole valley, not this stream alone.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "benthic-diatoms",
+      "displayName": "Benthic diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The film of algae on the stones, food for all eight grazers. Functional group pooling the 21 diatoms in the source, so that the web fits on one page. Every grazer is recorded eating all 21, so no difference between grazers is lost. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "water-plants",
+      "displayName": "Water plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Larger plants rooted in the stream. Functional group pooling all macrophytes, as the source does. Only the pond snail is recorded eating them. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fine-detritus",
+      "displayName": "Fine organic particles",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter (FPOM) drifting in or settling from the water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "coarse-detritus",
+      "displayName": "Coarse organic particles",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Larger pieces of dead plants (CPOM). Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-detritus",
+      "displayName": "Debris from land",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter that falls or washes in from the land. Functional group pooling all of it, as the source does. Only the trout is recorded eating it. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "bacteria",
+      "displayName": "Bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Microbes in the film on the stones, eaten by all eight grazers. Functional group pooling all bacteria, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 41,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "fungi",
+      "displayName": "Aquatic fungi",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Fungi growing on dead matter and stones, eaten by all eight grazers. Functional group pooling all fungi, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 67,
+        "y": 43.4
+      }
+    },
+    {
+      "id": "pond-snail",
+      "displayName": "Pond snail",
+      "kind": "species",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "A freshwater snail (Radix balthica), common in the warm streams of this valley. It has the widest diet of the grazers. Eats: Benthic diatoms, Water plants, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Radix balthica"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 55.1
+      }
+    },
+    {
+      "id": "simulium-vittatum",
+      "displayName": "Simulium vittatum",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A blackfly whose larvae filter food from the current. Eats: Benthic diatoms, Fine organic particles, Bacteria, Aquatic fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 36,
+        "y": 61.1
+      }
+    },
+    {
+      "id": "cricotopus",
+      "displayName": "Cricotopus midges",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Midge larvae grazing on the stream bed. Functional group for one unnamed kind, called Cricotopus sp. A in the source. Eats: Benthic diatoms, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 24,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "diamesa-zernyi",
+      "displayName": "Diamesa zernyi",
+      "kind": "species",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "A midge whose larvae graze on the stream bed. Eats: Benthic diatoms, Fine organic particles, Bacteria, Aquatic fungi. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 61.1
+      }
+    },
+    {
+      "id": "eukiefferiella-claripennis",
+      "displayName": "Eukiefferiella claripennis",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A midge whose larvae graze on the stream bed. Eats: Benthic diatoms, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 46,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "eukiefferiella-minor",
+      "displayName": "Eukiefferiella minor",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A midge whose larvae graze on the stream bed. Eats: Benthic diatoms, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 57,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "micropsectra-atrofasciata",
+      "displayName": "Micropsectra atrofasciata",
+      "kind": "species",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "A midge whose larvae graze on the stream bed. Eats: Benthic diatoms, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 78,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "oligochaete-worms",
+      "displayName": "Oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms in the stream bed. Functional group pooling all of them, because the source could not identify them further. Eats: Benthic diatoms, Fine organic particles, Coarse organic particles, Bacteria, Aquatic fungi. Trophic level 2.40 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 94,
+        "y": 57.5
+      }
+    },
+    {
+      "id": "limnophora-riparia",
+      "displayName": "Limnophora riparia",
+      "kind": "species",
+      "trophicLevel": 3.43,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fly whose larvae hunt other insect larvae and worms. It is the only predatory invertebrate here. Eats: Simulium vittatum, Cricotopus midges, Diamesa zernyi, Eukiefferiella claripennis, Eukiefferiella minor, Micropsectra atrofasciata, Oligochaete worms. Trophic level 3.43 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "brown-trout",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.38,
+      "functionalRole": "top-consumer",
+      "description": "The only fish in this stream web, and its top predator. It eats every animal here except itself. Eats: Debris from land, Pond snail, Simulium vittatum, Cricotopus midges, Diamesa zernyi, Eukiefferiella claripennis, Eukiefferiella minor, Micropsectra atrofasciata, Oligochaete worms, Limnophora riparia. Trophic level 3.38 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 92.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "benthic-diatoms",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "water-plants",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "pond-snail",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "simulium-vittatum",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "simulium-vittatum",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "simulium-vittatum",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "simulium-vittatum",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "cricotopus",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "cricotopus",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "cricotopus",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "cricotopus",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "cricotopus",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "diamesa-zernyi",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "diamesa-zernyi",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "diamesa-zernyi",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "diamesa-zernyi",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "eukiefferiella-claripennis",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "eukiefferiella-claripennis",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "eukiefferiella-claripennis",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "eukiefferiella-claripennis",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "eukiefferiella-claripennis",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "eukiefferiella-minor",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "eukiefferiella-minor",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "eukiefferiella-minor",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "eukiefferiella-minor",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "eukiefferiella-minor",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "micropsectra-atrofasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "micropsectra-atrofasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "micropsectra-atrofasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "micropsectra-atrofasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "micropsectra-atrofasciata",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-diatoms",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "fine-detritus",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "coarse-detritus",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "bacteria",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "fungi",
+      "predator": "oligochaete-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "simulium-vittatum",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "cricotopus",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "diamesa-zernyi",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "eukiefferiella-claripennis",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "eukiefferiella-minor",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "micropsectra-atrofasciata",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "limnophora-riparia",
+      "qualitative": true
+    },
+    {
+      "prey": "land-detritus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "pond-snail",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "simulium-vittatum",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "cricotopus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "diamesa-zernyi",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "eukiefferiella-claripennis",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "eukiefferiella-minor",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "micropsectra-atrofasciata",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "limnophora-riparia",
+      "predator": "brown-trout",
+      "qualitative": true
+    }
+  ]
+}

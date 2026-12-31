@@ -1,0 +1,1022 @@
+{
+  "meta": {
+    "id": "south-georgia-krill-foodweb",
+    "name": "South Georgia Shelf",
+    "location": "Shelf around South Georgia, Southern Ocean",
+    "biome": "marine",
+    "lat": -54.0,
+    "lng": -36.5,
+    "provenance": "composite",
+    "tagline": "One small animal, the Antarctic krill, feeds the whales, seals and penguins of a remote island",
+    "citations": [
+      "Hill, S.L., Keeble, K., Atkinson, A. & Murphy, E.J. (2012). A foodweb model to explore uncertainties in the South Georgia shelf pelagic ecosystem. Deep-Sea Research Part II 59–60: 237–252. https://doi.org/10.1016/j.dsr2.2011.09.001",
+      "Accepted version of Hill et al. (2012), NERC Open Research Archive, eprint 16891. https://nora.nerc.ac.uk/id/eprint/16891/"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.dsr2.2011.09.001",
+    "licenseNote": "Source & rights: Hill et al. (2012). The diets are its Tables 4a and 4b, read from the free accepted copy at https://nora.nerc.ac.uk/id/eprint/16891/. Biomass and eating rates are its Table 3, and trophic levels its Table 6.\nWhich model: the balanced \"base model\". The four what-if versions with less krill were not used.\nNodes: the 30 living groups and detritus are pooled into 25 nodes. Four pools join close relatives or, for the smallest life, bacteria and microplankton. Each source group is in exactly one node. Prey shares are added, and predator diets are averaged by how much each group eats.\nLinks: 121 weighted edges, none qualitative. Food eaten within a node is left out: Hunting & scavenging birds 0.1%, Other icefishes 0.5%, Rock cods, rays & other shelf fishes 1.0%, Bottom animals 8.9%, Microscopic animals & bacteria 27.4%. Three cells printed as 0.0 are also left out, and so are 2 shares under 0.005%, which round to zero: Toothed whales eats Leopard seal; Other flying seabirds eats Other icefishes.\nFood from outside: ten source groups also feed beyond the shelf, on krill and other prey the source counts as imports. No node is drawn for that food. Its share of each diet: Southern elephant seal 91%, King penguin 90%, Black-browed & grey-headed albatross 90%, Other flying seabirds 81%, Toothed whales 80%, Antarctic fur seal 56%, Hunting & scavenging birds 52%, Macaroni & chinstrap penguins 25%.\nWeights are not rescaled, so drawn diets add up to as little as 0.09 (elephant seal) and at most 1.00. In the simulation these animals depend only on their share of local food, which overstates how much they need it.\nTrophic levels: taken from the source. A pooled node has the average of its members, weighted by how much they eat.\nBiomass: tonnes per square kilometre.\nPin: a point on the shelf by South Georgia.\nBadge: composite. The authors gathered the diets from published and unpublished studies, expert opinion and similar species elsewhere.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales",
+      "kind": "functional-group",
+      "trophicLevel": 5.1,
+      "functionalRole": "top-consumer",
+      "description": "Whales with teeth, which hunt fish, squid, seals and penguins. Functional group pooling all of them, as the source does. Biomass metric: 0.016 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Lanternfishes & other open-water fishes 7.3%, Rock cods, rays & other shelf fishes 5.344%, Mackerel icefish 4.1%, Squid 2%, Antarctic fur seal 0.59%, Other icefishes 0.55%, King penguin 0.2%. Another 80% comes from outside the area (import), which is not drawn. Trophic level 5.10 comes from the source.",
+      "metrics": {
+        "biomass": 0.016
+      },
+      "layout": {
+        "x": 54,
+        "y": 93.4
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.71,
+      "functionalRole": "top-consumer",
+      "description": "Giants that strain krill from the water. Whaling at South Georgia killed them in huge numbers in the last century. Functional group pooling all of them, as the source does. Biomass metric: 0.3 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 80%, Copepods 20%. Trophic level 3.71 comes from the source.",
+      "metrics": {
+        "biomass": 0.3
+      },
+      "layout": {
+        "x": 94,
+        "y": 64.4
+      }
+    },
+    {
+      "id": "southern-elephant-seal",
+      "displayName": "Southern elephant seal",
+      "kind": "species",
+      "trophicLevel": 5.11,
+      "functionalRole": "top-consumer",
+      "description": "The largest seal in the world (Mirounga leonina). It comes ashore here to breed and moult but feeds mostly far away. Biomass metric: 0.41 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Squid 3.2%, Lanternfishes & other open-water fishes 3%, Rock cods, rays & other shelf fishes 2%, Mackerel icefish 0.5%, Other icefishes 0.35%. Another 91% comes from outside the area (import), which is not drawn. Trophic level 5.11 comes from the source.",
+      "alsoKnownAs": [
+        "Mirounga leonina"
+      ],
+      "metrics": {
+        "biomass": 0.41
+      },
+      "layout": {
+        "x": 80,
+        "y": 93.6
+      }
+    },
+    {
+      "id": "leopard-seal",
+      "displayName": "Leopard seal",
+      "kind": "species",
+      "trophicLevel": 4.37,
+      "functionalRole": "top-consumer",
+      "description": "A hunter of seals and penguins (Hydrurga leptonyx). Krill still makes up 45% of its diet here. Biomass metric: 0.00018 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 45%, Antarctic fur seal 33%, Gentoo penguin 21%, Macaroni & chinstrap penguins 0.7%, Southern elephant seal 0.3%. Trophic level 4.37 comes from the source.",
+      "alsoKnownAs": [
+        "Hydrurga leptonyx"
+      ],
+      "metrics": {
+        "biomass": 0.00018
+      },
+      "layout": {
+        "x": 46,
+        "y": 78.2
+      }
+    },
+    {
+      "id": "antarctic-fur-seal",
+      "displayName": "Antarctic fur seal",
+      "kind": "species",
+      "trophicLevel": 3.91,
+      "functionalRole": "top-consumer",
+      "description": "A krill eater (Arctocephalus gazella) that breeds on these beaches in huge numbers. Biomass metric: 0.2 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 37%, Lanternfishes & other open-water fishes 3.7%, Rock cods, rays & other shelf fishes 1.44%, Mackerel icefish 1.3%, Other icefishes 0.27%, Squid 0.077%. Another 55.6% comes from outside the area (import), which is not drawn. Trophic level 3.91 comes from the source.",
+      "alsoKnownAs": [
+        "Arctocephalus gazella"
+      ],
+      "metrics": {
+        "biomass": 0.2
+      },
+      "layout": {
+        "x": 5,
+        "y": 68.6
+      }
+    },
+    {
+      "id": "king-penguin",
+      "displayName": "King penguin",
+      "kind": "species",
+      "trophicLevel": 5.13,
+      "functionalRole": "top-consumer",
+      "description": "The second-largest penguin (Aptenodytes patagonicus). It dives deep for small fish, mostly beyond the shelf. Biomass metric: 0.15 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Lanternfishes & other open-water fishes 7.5%, Rock cods, rays & other shelf fishes 1.5%, Mackerel icefish 1%. Another 90% comes from outside the area (import), which is not drawn. Trophic level 5.13 comes from the source.",
+      "alsoKnownAs": [
+        "Aptenodytes patagonicus"
+      ],
+      "metrics": {
+        "biomass": 0.15
+      },
+      "layout": {
+        "x": 28,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "gentoo-penguin",
+      "displayName": "Gentoo penguin",
+      "kind": "species",
+      "trophicLevel": 3.94,
+      "functionalRole": "top-consumer",
+      "description": "A penguin (Pygoscelis papua) that feeds close to home all year. Biomass metric: 0.045 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 79%, Mackerel icefish 20%, Rock cods, rays & other shelf fishes 0.61%, Hunting zooplankton 0.06%, Lanternfishes & other open-water fishes 0.05%. Trophic level 3.94 comes from the source.",
+      "alsoKnownAs": [
+        "Pygoscelis papua"
+      ],
+      "metrics": {
+        "biomass": 0.045
+      },
+      "layout": {
+        "x": 46,
+        "y": 69.2
+      }
+    },
+    {
+      "id": "macaroni-and-chinstrap-penguins",
+      "displayName": "Macaroni & chinstrap penguins",
+      "kind": "functional-group",
+      "trophicLevel": 4.23,
+      "functionalRole": "top-consumer",
+      "description": "Two krill-eating penguins. Functional group pooling two source groups, one for each species. Nearly all of the mass is macaroni penguins. Biomass metric: 0.15047 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 41.97%, Mackerel icefish 11.97%, Rock cods, rays & other shelf fishes 8.981%, Lanternfishes & other open-water fishes 6.093%, Hunting zooplankton 5.882%, Squid 0.1298%. Another 25.11% comes from outside the area (import), which is not drawn. Trophic level 4.23 comes from the source.",
+      "metrics": {
+        "biomass": 0.15047
+      },
+      "layout": {
+        "x": 56,
+        "y": 75.3
+      }
+    },
+    {
+      "id": "albatrosses",
+      "displayName": "Black-browed & grey-headed albatross",
+      "kind": "functional-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "top-consumer",
+      "description": "Ocean wanderers that nest on the island’s slopes. Functional group pooling two source groups, one for each species. Biomass metric: 0.035 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 7.794%, Mackerel icefish 1.414%, Rock cods, rays & other shelf fishes 1.091%. Another 89.71% comes from outside the area (import), which is not drawn. Trophic level 3.98 comes from the source.",
+      "metrics": {
+        "biomass": 0.035
+      },
+      "layout": {
+        "x": 67,
+        "y": 70.1
+      }
+    },
+    {
+      "id": "hunting-and-scavenging-birds",
+      "displayName": "Hunting & scavenging birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Birds that hunt or scavenge. In this model they eat penguins, smaller seabirds, fish and krill. Functional group pooling all of them, called predatory-scavenging birds in the source. Biomass metric: 0.0025 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Detritus 17%, Other flying seabirds 8.4%, Antarctic krill 7.9%, King penguin 5.4%, Macaroni & chinstrap penguins 5.1%, Gentoo penguin 2.6%, Rock cods, rays & other shelf fishes 0.66%, Black-browed & grey-headed albatross 0.39%, Antarctic fur seal 0.39%, Southern elephant seal 0.13%. Another 52% comes from outside the area (import), which is not drawn. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.0025
+      },
+      "layout": {
+        "x": 77,
+        "y": 66.3
+      }
+    },
+    {
+      "id": "other-flying-seabirds",
+      "displayName": "Other flying seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.52,
+      "functionalRole": "top-consumer",
+      "description": "Petrels, prions and others that pick small animals from the sea. Functional group pooling all of them, as the source does. Biomass metric: 0.25 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 9.8%, Copepods 4.9%, Detritus 3.1%, Hunting zooplankton 0.73%, Lanternfishes & other open-water fishes 0.62%, Rock cods, rays & other shelf fishes 0.0338%, Mackerel icefish 0.013%, Squid 0.013%. Another 81% comes from outside the area (import), which is not drawn. Trophic level 3.52 comes from the source.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 67,
+        "y": 60.5
+      }
+    },
+    {
+      "id": "mackerel-icefish",
+      "displayName": "Mackerel icefish",
+      "kind": "species",
+      "trophicLevel": 3.88,
+      "functionalRole": "intermediate-consumer",
+      "description": "A pale fish (Champsocephalus gunnari) with clear blood. In this model it eats more of the shelf’s krill than any other group. Biomass metric: 11 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 77%, Hunting zooplankton 18%, Rock cods, rays & other shelf fishes 3%, Other icefishes 2%. Trophic level 3.88 comes from the source.",
+      "alsoKnownAs": [
+        "Champsocephalus gunnari"
+      ],
+      "metrics": {
+        "biomass": 11.0
+      },
+      "layout": {
+        "x": 26,
+        "y": 68.0
+      }
+    },
+    {
+      "id": "other-icefishes",
+      "displayName": "Other icefishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.11,
+      "functionalRole": "top-consumer",
+      "description": "More clear-blooded fish of cold water. Functional group pooling all of them, as the source does. Biomass metric: 1.8 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 40%, Bottom animals 24%, Rock cods, rays & other shelf fishes 18.9%, Mackerel icefish 11%, Hunting zooplankton 3.8%, Lanternfishes & other open-water fishes 1%. Trophic level 4.11 comes from the source.",
+      "metrics": {
+        "biomass": 1.8
+      },
+      "layout": {
+        "x": 36,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "other-shelf-fishes",
+      "displayName": "Rock cods, rays & other shelf fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.09,
+      "functionalRole": "top-consumer",
+      "description": "Fish that live on or near the bottom. Functional group pooling four source groups: small rock cod, young Patagonian toothfish, rays and other shelf fish. Biomass metric: 14.496 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Antarctic krill 39.87%, Hunting zooplankton 35.72%, Salps 9.448%, Lanternfishes & other open-water fishes 4.907%, Mackerel icefish 4.519%, Bottom animals 2.438%, Copepods 1.045%, Other icefishes 0.6908%, Squid 0.03086%, Detritus 0.008811%. Trophic level 4.09 comes from the source.",
+      "metrics": {
+        "biomass": 14.496
+      },
+      "layout": {
+        "x": 15,
+        "y": 72.3
+      }
+    },
+    {
+      "id": "open-water-fishes",
+      "displayName": "Lanternfishes & other open-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.19,
+      "functionalRole": "top-consumer",
+      "description": "Small fish of deep and open water. Functional group pooling all of them, called pelagic fish in the source. Biomass metric: 9.2 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Hunting zooplankton 70%, Antarctic krill 14%, Copepods 14%, Salps 1.7%, Grazing zooplankton 0.15%. Trophic level 4.19 comes from the source.",
+      "metrics": {
+        "biomass": 9.2
+      },
+      "layout": {
+        "x": 77,
+        "y": 74.4
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 4.07,
+      "functionalRole": "top-consumer",
+      "description": "Fast hunters of krill, copepods and fish. Functional group pooling all of them, as the source does. Biomass metric: 0.058 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Copepods 30%, Antarctic krill 25%, Rock cods, rays & other shelf fishes 15%, Bottom animals 15%, Hunting zooplankton 10%, Lanternfishes & other open-water fishes 5%. Trophic level 4.07 comes from the source.",
+      "metrics": {
+        "biomass": 0.058
+      },
+      "layout": {
+        "x": 94,
+        "y": 71.9
+      }
+    },
+    {
+      "id": "bottom-animals",
+      "displayName": "Bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.6,
+      "functionalRole": "primary-consumer",
+      "description": "Everything living on the seabed. Functional group pooling all of it, called benthos in the source. Biomass metric: 72 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Phytoplankton 51%, Microscopic animals & bacteria 39%, Detritus 1.5%, Hunting zooplankton 0.047%, Grazing zooplankton 0.047%, Copepods 0.024%. Trophic level 2.60 comes from the source.",
+      "metrics": {
+        "biomass": 72.0
+      },
+      "layout": {
+        "x": 6,
+        "y": 41.3
+      }
+    },
+    {
+      "id": "antarctic-krill",
+      "displayName": "Antarctic krill",
+      "kind": "species",
+      "trophicLevel": 2.69,
+      "functionalRole": "primary-consumer",
+      "description": "The key food of this sea (Euphausia superba). It is carried to South Georgia by ocean currents. Biomass metric: 33 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Microscopic animals & bacteria 45%, Phytoplankton 42%, Detritus 10%, Copepods 1.5%, Hunting zooplankton 1%, Grazing zooplankton 0.5%. Trophic level 2.69 comes from the source.",
+      "alsoKnownAs": [
+        "Euphausia superba"
+      ],
+      "metrics": {
+        "biomass": 33.0
+      },
+      "layout": {
+        "x": 50,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "meat-eating-zooplankton",
+      "displayName": "Hunting zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drifting hunters such as the amphipod Themisto. Functional group pooling all of them, called carnivorous zooplankton in the source. Biomass metric: 10 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Copepods 54%, Grazing zooplankton 15%, Microscopic animals & bacteria 10%, Phytoplankton 10%, Detritus 10%, Salps 1%. Trophic level 3.39 comes from the source.",
+      "metrics": {
+        "biomass": 10.0
+      },
+      "layout": {
+        "x": 41,
+        "y": 57.8
+      }
+    },
+    {
+      "id": "plant-eating-zooplankton",
+      "displayName": "Grazing zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.78,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting grazers. Functional group pooling all of them, called herbivorous zooplankton in the source. Biomass metric: 6.9 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Microscopic animals & bacteria 58%, Phytoplankton 40%, Detritus 2%. Trophic level 2.78 comes from the source.",
+      "metrics": {
+        "biomass": 6.9
+      },
+      "layout": {
+        "x": 72,
+        "y": 45.1
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 2.78,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny crustaceans, the most abundant animals of the plankton. Functional group pooling all plant- and detritus-eating copepods, as the source does. Biomass metric: 28 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Microscopic animals & bacteria 58%, Phytoplankton 40%, Detritus 2%. Trophic level 2.78 comes from the source.",
+      "metrics": {
+        "biomass": 28.0
+      },
+      "layout": {
+        "x": 94,
+        "y": 45.1
+      }
+    },
+    {
+      "id": "salps",
+      "displayName": "Salps",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "primary-consumer",
+      "description": "See-through, barrel-shaped animals that filter the water. Functional group pooling all of them, as the source does. Biomass metric: 1 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Microscopic animals & bacteria 51%, Phytoplankton 45%, Grazing zooplankton 2%, Copepods 2%. Trophic level 2.76 comes from the source.",
+      "metrics": {
+        "biomass": 1.0
+      },
+      "layout": {
+        "x": 28,
+        "y": 44.6
+      }
+    },
+    {
+      "id": "microscopic-animals-and-bacteria",
+      "displayName": "Microscopic animals & bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 2.27,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest eaters in the sea. Functional group pooling two source groups: heterotrophic microplankton and heterotrophic bacteria. Biomass metric: 42 t/km² (Table 3 of the source). Diet by weight, from Tables 4a and 4b of the source: Phytoplankton 41.08%, Detritus 31.54%. Trophic level 2.27 comes from the source.",
+      "metrics": {
+        "biomass": 42.0
+      },
+      "layout": {
+        "x": 68,
+        "y": 34.4
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae that bloom around the island in summer. Functional group pooling all primary producers, as the source does. Biomass metric: 45 t/km² (Table 3 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 45.0
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter, from dissolved scraps to the remains of large animals. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "antarctic-fur-seal",
+      "predator": "toothed-whales",
+      "weight": 0.0059
+    },
+    {
+      "prey": "king-penguin",
+      "predator": "toothed-whales",
+      "weight": 0.002
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "toothed-whales",
+      "weight": 0.041
+    },
+    {
+      "prey": "other-icefishes",
+      "predator": "toothed-whales",
+      "weight": 0.0055
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.0534
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.073
+    },
+    {
+      "prey": "squid",
+      "predator": "toothed-whales",
+      "weight": 0.02
+    },
+    {
+      "prey": "antarctic-fur-seal",
+      "predator": "leopard-seal",
+      "weight": 0.33
+    },
+    {
+      "prey": "southern-elephant-seal",
+      "predator": "leopard-seal",
+      "weight": 0.003
+    },
+    {
+      "prey": "gentoo-penguin",
+      "predator": "leopard-seal",
+      "weight": 0.21
+    },
+    {
+      "prey": "macaroni-and-chinstrap-penguins",
+      "predator": "leopard-seal",
+      "weight": 0.007
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "leopard-seal",
+      "weight": 0.45
+    },
+    {
+      "prey": "antarctic-fur-seal",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.0039
+    },
+    {
+      "prey": "southern-elephant-seal",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.0013
+    },
+    {
+      "prey": "king-penguin",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.054
+    },
+    {
+      "prey": "gentoo-penguin",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.026
+    },
+    {
+      "prey": "macaroni-and-chinstrap-penguins",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.051
+    },
+    {
+      "prey": "albatrosses",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.0039
+    },
+    {
+      "prey": "other-flying-seabirds",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.084
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.0066
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.079
+    },
+    {
+      "prey": "detritus",
+      "predator": "hunting-and-scavenging-birds",
+      "weight": 0.17
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.013
+    },
+    {
+      "prey": "other-icefishes",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.0027
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.0144
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.037
+    },
+    {
+      "prey": "squid",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.0008
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "antarctic-fur-seal",
+      "weight": 0.37
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "southern-elephant-seal",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-icefishes",
+      "predator": "southern-elephant-seal",
+      "weight": 0.0035
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "southern-elephant-seal",
+      "weight": 0.02
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "southern-elephant-seal",
+      "weight": 0.03
+    },
+    {
+      "prey": "squid",
+      "predator": "southern-elephant-seal",
+      "weight": 0.032
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "king-penguin",
+      "weight": 0.01
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "king-penguin",
+      "weight": 0.015
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "king-penguin",
+      "weight": 0.075
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "gentoo-penguin",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "gentoo-penguin",
+      "weight": 0.0061
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "gentoo-penguin",
+      "weight": 0.0005
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "gentoo-penguin",
+      "weight": 0.79
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "gentoo-penguin",
+      "weight": 0.0006
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.1197
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.0898
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.0609
+    },
+    {
+      "prey": "squid",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.0013
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.4197
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "macaroni-and-chinstrap-penguins",
+      "weight": 0.0588
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "albatrosses",
+      "weight": 0.0141
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "albatrosses",
+      "weight": 0.0109
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "albatrosses",
+      "weight": 0.0779
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "other-flying-seabirds",
+      "weight": 0.0001
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "other-flying-seabirds",
+      "weight": 0.0003
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "other-flying-seabirds",
+      "weight": 0.0062
+    },
+    {
+      "prey": "squid",
+      "predator": "other-flying-seabirds",
+      "weight": 0.0001
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-flying-seabirds",
+      "weight": 0.098
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "other-flying-seabirds",
+      "weight": 0.0073
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-flying-seabirds",
+      "weight": 0.049
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-flying-seabirds",
+      "weight": 0.031
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "other-icefishes",
+      "weight": 0.11
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "other-icefishes",
+      "weight": 0.189
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "other-icefishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-icefishes",
+      "weight": 0.24
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-icefishes",
+      "weight": 0.4
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "other-icefishes",
+      "weight": 0.038
+    },
+    {
+      "prey": "mackerel-icefish",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0452
+    },
+    {
+      "prey": "other-icefishes",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0069
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0491
+    },
+    {
+      "prey": "squid",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0003
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0244
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-shelf-fishes",
+      "weight": 0.3987
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "other-shelf-fishes",
+      "weight": 0.3572
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0104
+    },
+    {
+      "prey": "salps",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0945
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-shelf-fishes",
+      "weight": 0.0001
+    },
+    {
+      "prey": "other-icefishes",
+      "predator": "mackerel-icefish",
+      "weight": 0.02
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "mackerel-icefish",
+      "weight": 0.03
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "mackerel-icefish",
+      "weight": 0.77
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "mackerel-icefish",
+      "weight": 0.18
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "baleen-whales",
+      "weight": 0.8
+    },
+    {
+      "prey": "copepods",
+      "predator": "baleen-whales",
+      "weight": 0.2
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "open-water-fishes",
+      "weight": 0.14
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "open-water-fishes",
+      "weight": 0.7
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "open-water-fishes",
+      "weight": 0.0015
+    },
+    {
+      "prey": "copepods",
+      "predator": "open-water-fishes",
+      "weight": 0.14
+    },
+    {
+      "prey": "salps",
+      "predator": "open-water-fishes",
+      "weight": 0.017
+    },
+    {
+      "prey": "other-shelf-fishes",
+      "predator": "squid",
+      "weight": 0.15
+    },
+    {
+      "prey": "open-water-fishes",
+      "predator": "squid",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "squid",
+      "weight": 0.15
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "squid",
+      "weight": 0.25
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "squid",
+      "weight": 0.1
+    },
+    {
+      "prey": "copepods",
+      "predator": "squid",
+      "weight": 0.3
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "bottom-animals",
+      "weight": 0.0005
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "bottom-animals",
+      "weight": 0.0005
+    },
+    {
+      "prey": "copepods",
+      "predator": "bottom-animals",
+      "weight": 0.0002
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "bottom-animals",
+      "weight": 0.39
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-animals",
+      "weight": 0.51
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-animals",
+      "weight": 0.015
+    },
+    {
+      "prey": "meat-eating-zooplankton",
+      "predator": "antarctic-krill",
+      "weight": 0.01
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "antarctic-krill",
+      "weight": 0.005
+    },
+    {
+      "prey": "copepods",
+      "predator": "antarctic-krill",
+      "weight": 0.015
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "antarctic-krill",
+      "weight": 0.45
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "antarctic-krill",
+      "weight": 0.42
+    },
+    {
+      "prey": "detritus",
+      "predator": "antarctic-krill",
+      "weight": 0.1
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "copepods",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.54
+    },
+    {
+      "prey": "salps",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.01
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "meat-eating-zooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "plant-eating-zooplankton",
+      "predator": "salps",
+      "weight": 0.02
+    },
+    {
+      "prey": "copepods",
+      "predator": "salps",
+      "weight": 0.02
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "salps",
+      "weight": 0.51
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "salps",
+      "weight": 0.45
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "plant-eating-zooplankton",
+      "weight": 0.58
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "plant-eating-zooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-eating-zooplankton",
+      "weight": 0.02
+    },
+    {
+      "prey": "microscopic-animals-and-bacteria",
+      "predator": "copepods",
+      "weight": 0.58
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "copepods",
+      "weight": 0.02
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microscopic-animals-and-bacteria",
+      "weight": 0.4108
+    },
+    {
+      "prey": "detritus",
+      "predator": "microscopic-animals-and-bacteria",
+      "weight": 0.3154
+    }
+  ]
+}

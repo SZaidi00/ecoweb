@@ -1,0 +1,1198 @@
+{
+  "meta": {
+    "id": "cape-verde-shelf-ecopath",
+    "name": "Cape Verde Shelf",
+    "location": "Island shelves of Cape Verde, West Africa",
+    "biome": "marine",
+    "lat": 16.0,
+    "lng": -24.0,
+    "provenance": "composite",
+    "tagline": "Tuna, scads, turtles and sharks around Atlantic islands off West Africa",
+    "citations": [
+      "Stobberup, K.A., Ramos, V.D.M. & Coelho, M.L. (2004). Ecopath model of the Cape Verde coastal ecosystem. In: Palomares, M.L.D. & Pauly, D. (eds.) West African marine ecosystems: models and fisheries impacts. Fisheries Centre Research Reports 12(7): 39–56. University of British Columbia, Vancouver."
+    ],
+    "sourceUrl": "http://www.seaaroundus.org/doc/publications/books-and-reports/2004/Palomares-et-al-west-africa-ecosystems.pdf",
+    "licenseNote": "Source & rights: Stobberup, Ramos & Coelho (2004), in a report of the University of British Columbia. Free to read at the Sea Around Us project.\nDiets: Table 4 of the chapter. Biomass, food intake and trophic levels: Table 2. Main species of each group: Table 3.\nNodes: 31 source groups become 25. Six pairs with similar food are joined: heterotrophic benthos with microfauna, demersal fish with flatfish, small tuna with jacks, demersal sharks with rays, demersal predators with moray eels, and billfish with pelagic predators.\nLinks: 160 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 9 nodes (up to 1.64%, for smooth-hounds, sharpnose sharks & rays); food from outside the area (import), for 7 nodes (up to 50%, for flyingfish). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.50–1.00; the gaps are the parts left out.\nCheck: trophic levels calculated from the diet table match the printed ones, which have one decimal (largest gap 0.050).\nMissing in the source: the printed diet of pelagic sharks adds up to only 0.947. One food of 5.3% seems to have been lost in print. It is not drawn, because the table does not say which food it was.\nMethod: Ecopath, a computer model that balances what is eaten against what grows. It describes 1981–1985.\nPin: a point between the islands, chosen by the curator. The model covers the shelves of all the islands.\nBadge: composite. Only the scad diet comes from Cape Verde. The other diets come from the literature on the same or similar species, and the invertebrate diets from a model of Caribbean reefs.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. They are 90% of what zooplankton eats. Functional group pooling all of them, as the source does. Biomass metric: 2.7 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 2.7
+      },
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "benthic-autotrophs",
+      "displayName": "Seaweeds & other plants of the sea floor",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Functional group pooling everything that grows on the sea floor, called benthic autotrophs in the source. Biomass metric: 20.464 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 20.464
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 10 groups feed on it. Functional group pooling all of it, as the source does. Biomass metric: 300.8 t/km² (Table 2 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 300.8
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals. 17 groups eat them, more than any other food here. Functional group pooling all of them, as the source does. Biomass metric: 2.848 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Phytoplankton 90%, Detritus 10%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 2.848
+      },
+      "layout": {
+        "x": 80,
+        "y": 31.9
+      }
+    },
+    {
+      "id": "bottom-animals",
+      "displayName": "Heterotrophic benthos & microfauna",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small and fixed animals of the sea floor that live mostly on dead matter. Functional group pooling 2 source groups: heterotrophic benthos and microfauna. Diets and trophic levels are averaged by how much each eats. Biomass metric: 13.282 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Detritus 91.25%, Seaweeds & other plants of the sea floor 5.29%, Zooplankton 1.574%, Phytoplankton 0.6927%. The table also gives 1.197% of feeding within the group itself, which is not drawn. Trophic level 2.00 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 13.282
+      },
+      "layout": {
+        "x": 54,
+        "y": 31.9
+      }
+    },
+    {
+      "id": "molluscs-worms",
+      "displayName": "Snails, bivalves & worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.3,
+      "functionalRole": "primary-consumer",
+      "description": "The heaviest animal group in the model. Functional group pooling molluscs and worms, as the source does. Biomass metric: 25.842 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Detritus 42.5%, Heterotrophic benthos & microfauna 22.9%, Seaweeds & other plants of the sea floor 17.9%, Phytoplankton 12.1%, Zooplankton 4.6%. Trophic level 2.30 comes from the source.",
+      "metrics": {
+        "biomass": 25.842
+      },
+      "layout": {
+        "x": 63,
+        "y": 39.1
+      }
+    },
+    {
+      "id": "echinoderms",
+      "displayName": "Sea urchins, sea stars & relatives",
+      "kind": "functional-group",
+      "trophicLevel": 2.4,
+      "functionalRole": "primary-consumer",
+      "description": "Called echinoderms in the source. Plants of the sea floor are 55.4% of their food. Functional group pooling all of them, as the source does. Biomass metric: 15.042 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Seaweeds & other plants of the sea floor 55.4%, Heterotrophic benthos & microfauna 24.2%, Detritus 10.2%, Snails, bivalves & worms 9.6%, Phytoplankton 0.3%, Zooplankton 0.3%. Trophic level 2.40 comes from the source.",
+      "metrics": {
+        "biomass": 15.042
+      },
+      "layout": {
+        "x": 37,
+        "y": 41.4
+      }
+    },
+    {
+      "id": "crustaceans",
+      "displayName": "Crabs, shrimps & lobsters",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling all crustaceans of the sea floor, as the source does. 13 groups eat them. Biomass metric: 13.048 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Snails, bivalves & worms 32%, Seaweeds & other plants of the sea floor 20%, Detritus 13.4%, Heterotrophic benthos & microfauna 12%, Sea urchins, sea stars & relatives 12%, Zooplankton 10.1%, Phytoplankton 0.5%. Trophic level 2.80 comes from the source.",
+      "metrics": {
+        "biomass": 13.048
+      },
+      "layout": {
+        "x": 6,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "herbivorous-fish",
+      "displayName": "Parrotfish & surgeonfish",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Reef fish that graze plants of the sea floor, called herbivores in the source. Functional group pooling all of them, as the source does. Biomass metric: 0.968 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Seaweeds & other plants of the sea floor 99.6%, Detritus 0.2%, Snails, bivalves & worms 0.1%, Crabs, shrimps & lobsters 0.1%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 0.968
+      },
+      "layout": {
+        "x": 28,
+        "y": 31.9
+      }
+    },
+    {
+      "id": "flyingfish",
+      "displayName": "Flyingfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that glide above the waves. Half of their food comes from the open ocean outside the model. Functional group pooling all of them, as the source does. Biomass metric: 0.646 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Zooplankton 50%. Another 50% comes from outside the area (import), which is not drawn. Trophic level 3.00 comes from the source.",
+      "metrics": {
+        "biomass": 0.646
+      },
+      "layout": {
+        "x": 94,
+        "y": 55.8
+      }
+    },
+    {
+      "id": "scads",
+      "displayName": "Mackerel scad & bigeye scad",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "The heaviest fish group in these waters, called small pelagics in the source. Zooplankton is 93.8% of their food. Functional group pooling all of them, as the source does. Biomass metric: 12.05 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Zooplankton 93.8%, Detritus 5%, Crabs, shrimps & lobsters 0.8%, Heterotrophic benthos & microfauna 0.3%, Snails, bivalves & worms 0.1%. Trophic level 3.00 comes from the source.",
+      "metrics": {
+        "biomass": 12.05
+      },
+      "layout": {
+        "x": 72,
+        "y": 55.8
+      }
+    },
+    {
+      "id": "sparids",
+      "displayName": "Seabreams",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "Seabreams such as Diplodus and the sand steenbras, called sparids in the source. Functional group pooling all of them, as the source does. Biomass metric: 1.841 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Seaweeds & other plants of the sea floor 47.9%, Crabs, shrimps & lobsters 28.8%, Snails, bivalves & worms 22.5%, Parrotfish & surgeonfish 0.4%, Soldierfish, squirrelfish & hogfish 0.1%. The table also gives 0.3% of feeding within the group itself, which is not drawn. Trophic level 2.80 comes from the source.",
+      "metrics": {
+        "biomass": 1.841
+      },
+      "layout": {
+        "x": 28,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "other-bottom-fish",
+      "displayName": "Boarfish & flying gurnard",
+      "kind": "functional-group",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "Bottom fish that eat small animals, called other demersal fish in the source. Functional group pooling all of them, as the source does. Biomass metric: 1.893 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Crabs, shrimps & lobsters 31.6%, Snails, bivalves & worms 27%, Detritus 20%, Heterotrophic benthos & microfauna 17.3%, Zooplankton 4.1%. Trophic level 3.10 comes from the source.",
+      "metrics": {
+        "biomass": 1.893
+      },
+      "layout": {
+        "x": 37,
+        "y": 58.2
+      }
+    },
+    {
+      "id": "bottom-fish",
+      "displayName": "Grunts, bigeyes, goatfish & flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that search the sea floor for shellfish and crabs. Functional group pooling 2 source groups: demersal fish and flatfish. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.458 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Crabs, shrimps & lobsters 41.68%, Snails, bivalves & worms 21.82%, Zooplankton 10.23%, Sea urchins, sea stars & relatives 6.292%, Boarfish & flying gurnard 4.992%, Seaweeds & other plants of the sea floor 4.792%, Mackerel scad & bigeye scad 2.995%, Heterotrophic benthos & microfauna 2.899%, Parrotfish & surgeonfish 2.895%, Seabreams 0.6988%, Soldierfish, squirrelfish & hogfish 0.599%, Detritus 0.008542%. The table also gives 0.006834% of feeding within the group itself, which is not drawn. Trophic level 3.50 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.458
+      },
+      "layout": {
+        "x": 53,
+        "y": 67.7
+      }
+    },
+    {
+      "id": "reef-hunters",
+      "displayName": "Soldierfish, squirrelfish & hogfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Reef fish that eat bottom animals, called reef feeders in the source. Functional group pooling all of them, as the source does. Biomass metric: 0.396 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Sea urchins, sea stars & relatives 37.1%, Crabs, shrimps & lobsters 28.4%, Zooplankton 21.6%, Snails, bivalves & worms 11.7%, Heterotrophic benthos & microfauna 1%, Seaweeds & other plants of the sea floor 0.2%. Trophic level 3.40 comes from the source.",
+      "metrics": {
+        "biomass": 0.396
+      },
+      "layout": {
+        "x": 28,
+        "y": 65.3
+      }
+    },
+    {
+      "id": "loggerhead-turtle",
+      "displayName": "Loggerhead turtle (Caretta caretta)",
+      "kind": "functional-group",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "In this table it eats fixed bottom animals and plants, with some shellfish and crabs. Functional group for all turtles in the source, where the loggerhead is the main one. Biomass metric: 0.126 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Heterotrophic benthos & microfauna 40%, Seaweeds & other plants of the sea floor 39%, Crabs, shrimps & lobsters 12.5%, Snails, bivalves & worms 4.5%, Sea urchins, sea stars & relatives 4%. Trophic level 2.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.126
+      },
+      "layout": {
+        "x": 50,
+        "y": 51.0
+      }
+    },
+    {
+      "id": "small-tuna-jacks",
+      "displayName": "Little tunny & jacks",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fast coastal hunters of small fish and zooplankton. Functional group pooling 2 source groups: small tuna and jacks. Diets and trophic levels are averaged by how much each eats. Biomass metric: 1.371 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Zooplankton 48.62%, Mackerel scad & bigeye scad 18.63%, Snails, bivalves & worms 8.251%, Heterotrophic benthos & microfauna 6.614%, Flyingfish 5.08%, Crabs, shrimps & lobsters 2.624%, Seabreams 0.7609%, Soldierfish, squirrelfish & hogfish 0.3805%. The table also gives 0.6195% of feeding within the group itself, which is not drawn. Another 8.424% comes from outside the area (import), which is not drawn. Trophic level 3.30 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.371
+      },
+      "layout": {
+        "x": 64,
+        "y": 62.9
+      }
+    },
+    {
+      "id": "large-tuna",
+      "displayName": "Yellowfin & skipjack tuna",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "The most important catch of the islands, called large tuna in the source. They pass through on migration. Functional group pooling all of them, as the source does. Biomass metric: 2.225 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Mackerel scad & bigeye scad 31%, Zooplankton 18%, Crabs, shrimps & lobsters 6.5%, Snails, bivalves & worms 4.2%, Little tunny & jacks 1.8%, Seabreams 1.6%, Heterotrophic benthos & microfauna 1%, Boarfish & flying gurnard 1%, Grunts, bigeyes, goatfish & flatfish 1%, Flyingfish 0.5%. The table also gives 0.4% of feeding within the group itself, which is not drawn. Another 33% comes from outside the area (import), which is not drawn. Trophic level 3.60 comes from the source.",
+      "metrics": {
+        "biomass": 2.225
+      },
+      "layout": {
+        "x": 79,
+        "y": 70.1
+      }
+    },
+    {
+      "id": "rays-sharks",
+      "displayName": "Smooth-hounds, sharpnose sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Sharks and rays that hunt near the sea floor. Functional group pooling 2 source groups: demersal sharks and rays. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.16 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Crabs, shrimps & lobsters 35.54%, Sea urchins, sea stars & relatives 13.9%, Heterotrophic benthos & microfauna 11.98%, Groupers & moray eels 10.66%, Boarfish & flying gurnard 5.36%, Grunts, bigeyes, goatfish & flatfish 5.1%, Snails, bivalves & worms 4.489%, Detritus 3.524%, Parrotfish & surgeonfish 2.46%, Alfonsinos & scorpionfish 2.46%, Zooplankton 1.164%, Seabreams 0.8201%, Soldierfish, squirrelfish & hogfish 0.8201%, Seaweeds & other plants of the sea floor 0.08201%. The table also gives 1.64% of feeding within the group itself, which is not drawn. Trophic level 3.75 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.16
+      },
+      "layout": {
+        "x": 37,
+        "y": 73.7
+      }
+    },
+    {
+      "id": "groupers-morays",
+      "displayName": "Groupers & moray eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.81,
+      "functionalRole": "top-consumer",
+      "description": "Hunters that hide among rocks, called demersal predators and moray eels in the source. Functional group pooling 2 source groups: demersal predators and moray eels. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.376 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Crabs, shrimps & lobsters 18.79%, Grunts, bigeyes, goatfish & flatfish 15.66%, Seabreams 13.76%, Boarfish & flying gurnard 13.68%, Snails, bivalves & worms 12.05%, Seaweeds & other plants of the sea floor 6.084%, Parrotfish & surgeonfish 5.469%, Alfonsinos & scorpionfish 5.21%, Soldierfish, squirrelfish & hogfish 5%, Sea urchins, sea stars & relatives 1.683%, Heterotrophic benthos & microfauna 0.6473%, Little tunny & jacks 0.3236%, Zooplankton 0.1295%. The table also gives 1.481% of feeding within the group itself, which is not drawn. Trophic level 3.81 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.376
+      },
+      "layout": {
+        "x": 60,
+        "y": 75.1
+      }
+    },
+    {
+      "id": "deep-fish",
+      "displayName": "Alfonsinos & scorpionfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Fish of the deeper slope, called bathydemersal fish in the source. Crustaceans are 44.3% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.255 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Crabs, shrimps & lobsters 44.3%, Boarfish & flying gurnard 21.5%, Grunts, bigeyes, goatfish & flatfish 14%, Zooplankton 13.5%, Heterotrophic benthos & microfauna 3.8%, Snails, bivalves & worms 1.6%, Soldierfish, squirrelfish & hogfish 1.2%, Sea urchins, sea stars & relatives 0.1%. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.255
+      },
+      "layout": {
+        "x": 11,
+        "y": 74.9
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.8,
+      "functionalRole": "top-consumer",
+      "description": "Scads are 37.5% of their food. Functional group pooling all of them, as the source does. Biomass metric: 0.02 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Mackerel scad & bigeye scad 37.5%, Zooplankton 14.1%, Seabreams 6.5%, Little tunny & jacks 4%, Flyingfish 1%, Grunts, bigeyes, goatfish & flatfish 1%, Yellowfin & skipjack tuna 0.6%, Parrotfish & surgeonfish 0.5%, Groupers & moray eels 0.5%, Swordfish, sailfish & wahoo 0.3%. Another 34% comes from outside the area (import), which is not drawn. Trophic level 3.80 comes from the source.",
+      "metrics": {
+        "biomass": 0.02
+      },
+      "layout": {
+        "x": 90,
+        "y": 74.9
+      }
+    },
+    {
+      "id": "billfish-wahoo",
+      "displayName": "Swordfish, sailfish & wahoo",
+      "kind": "functional-group",
+      "trophicLevel": 4.03,
+      "functionalRole": "top-consumer",
+      "description": "Large open-water hunters. Scads are 34.45% of their food. Functional group pooling 2 source groups: billfish and pelagic predators. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.418 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Mackerel scad & bigeye scad 34.45%, Yellowfin & skipjack tuna 16.73%, Zooplankton 12.77%, Little tunny & jacks 7.325%, Boarfish & flying gurnard 3.451%, Seabreams 2.675%, Flyingfish 2.412%, Grunts, bigeyes, goatfish & flatfish 1.726%. The table also gives 0.8644% of feeding within the group itself, which is not drawn. Another 17.61% comes from outside the area (import), which is not drawn. Trophic level 4.03 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.418
+      },
+      "layout": {
+        "x": 71,
+        "y": 80.4
+      }
+    },
+    {
+      "id": "dolphins",
+      "displayName": "Dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.3,
+      "functionalRole": "top-consumer",
+      "description": "Bottlenose, spinner, spotted and common dolphins, called mammals in the source. Functional group pooling all of them, as the source does. Biomass metric: 0.034 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Mackerel scad & bigeye scad 26.3%, Little tunny & jacks 12.2%, Yellowfin & skipjack tuna 10%, Swordfish, sailfish & wahoo 7%, Grunts, bigeyes, goatfish & flatfish 6%, Flyingfish 1.1%, Groupers & moray eels 1%, Parrotfish & surgeonfish 0.2%, Seabreams 0.2%. Another 36% comes from outside the area (import), which is not drawn. Trophic level 4.30 comes from the source.",
+      "metrics": {
+        "biomass": 0.034
+      },
+      "layout": {
+        "x": 32,
+        "y": 86.8
+      }
+    },
+    {
+      "id": "open-water-sharks",
+      "displayName": "Tiger, hammerhead & requiem sharks",
+      "kind": "functional-group",
+      "trophicLevel": 4.6,
+      "functionalRole": "top-consumer",
+      "description": "The highest trophic level here, 4.60. They eat 13 of the other groups, even seabirds and dolphins. Functional group pooling all of them, as the source does. Biomass metric: 0.045 t/km² (Table 2 of the source). Diet by weight, from Table 4 of the source: Smooth-hounds, sharpnose sharks & rays 25.8%, Swordfish, sailfish & wahoo 16%, Little tunny & jacks 7%, Zooplankton 4.2%, Crabs, shrimps & lobsters 4.1%, Groupers & moray eels 4%, Loggerhead turtle (Caretta caretta) 3.7%, Grunts, bigeyes, goatfish & flatfish 2%, Seabirds 1.3%, Dolphins 0.6%, Mackerel scad & bigeye scad 0.2%, Heterotrophic benthos & microfauna 0.1%, Snails, bivalves & worms 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Another 24.6% comes from outside the area (import), which is not drawn. Trophic level 4.60 comes from the source.",
+      "metrics": {
+        "biomass": 0.045
+      },
+      "layout": {
+        "x": 68,
+        "y": 94.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "seabirds",
+      "predator": "open-water-sharks",
+      "weight": 0.013
+    },
+    {
+      "prey": "dolphins",
+      "predator": "open-water-sharks",
+      "weight": 0.006
+    },
+    {
+      "prey": "billfish-wahoo",
+      "predator": "open-water-sharks",
+      "weight": 0.16
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "open-water-sharks",
+      "weight": 0.07
+    },
+    {
+      "prey": "rays-sharks",
+      "predator": "open-water-sharks",
+      "weight": 0.258
+    },
+    {
+      "prey": "groupers-morays",
+      "predator": "open-water-sharks",
+      "weight": 0.04
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "open-water-sharks",
+      "weight": 0.02
+    },
+    {
+      "prey": "scads",
+      "predator": "open-water-sharks",
+      "weight": 0.002
+    },
+    {
+      "prey": "loggerhead-turtle",
+      "predator": "open-water-sharks",
+      "weight": 0.037
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "open-water-sharks",
+      "weight": 0.041
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "open-water-sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "open-water-sharks",
+      "weight": 0.001
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "open-water-sharks",
+      "weight": 0.042
+    },
+    {
+      "prey": "large-tuna",
+      "predator": "seabirds",
+      "weight": 0.006
+    },
+    {
+      "prey": "billfish-wahoo",
+      "predator": "seabirds",
+      "weight": 0.003
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "seabirds",
+      "weight": 0.04
+    },
+    {
+      "prey": "groupers-morays",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "scads",
+      "predator": "seabirds",
+      "weight": 0.375
+    },
+    {
+      "prey": "sparids",
+      "predator": "seabirds",
+      "weight": 0.065
+    },
+    {
+      "prey": "flyingfish",
+      "predator": "seabirds",
+      "weight": 0.01
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "seabirds",
+      "weight": 0.005
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "seabirds",
+      "weight": 0.141
+    },
+    {
+      "prey": "large-tuna",
+      "predator": "dolphins",
+      "weight": 0.1
+    },
+    {
+      "prey": "billfish-wahoo",
+      "predator": "dolphins",
+      "weight": 0.07
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "dolphins",
+      "weight": 0.122
+    },
+    {
+      "prey": "groupers-morays",
+      "predator": "dolphins",
+      "weight": 0.01
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "dolphins",
+      "weight": 0.06
+    },
+    {
+      "prey": "scads",
+      "predator": "dolphins",
+      "weight": 0.263
+    },
+    {
+      "prey": "sparids",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "flyingfish",
+      "predator": "dolphins",
+      "weight": 0.011
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "dolphins",
+      "weight": 0.002
+    },
+    {
+      "prey": "large-tuna",
+      "predator": "billfish-wahoo",
+      "weight": 0.1673
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "billfish-wahoo",
+      "weight": 0.0733
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "billfish-wahoo",
+      "weight": 0.0345
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "billfish-wahoo",
+      "weight": 0.0173
+    },
+    {
+      "prey": "scads",
+      "predator": "billfish-wahoo",
+      "weight": 0.3445
+    },
+    {
+      "prey": "sparids",
+      "predator": "billfish-wahoo",
+      "weight": 0.0267
+    },
+    {
+      "prey": "flyingfish",
+      "predator": "billfish-wahoo",
+      "weight": 0.0241
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "billfish-wahoo",
+      "weight": 0.1277
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "large-tuna",
+      "weight": 0.018
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "large-tuna",
+      "weight": 0.01
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "large-tuna",
+      "weight": 0.01
+    },
+    {
+      "prey": "scads",
+      "predator": "large-tuna",
+      "weight": 0.31
+    },
+    {
+      "prey": "sparids",
+      "predator": "large-tuna",
+      "weight": 0.016
+    },
+    {
+      "prey": "flyingfish",
+      "predator": "large-tuna",
+      "weight": 0.005
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "large-tuna",
+      "weight": 0.065
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "large-tuna",
+      "weight": 0.042
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "large-tuna",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "large-tuna",
+      "weight": 0.18
+    },
+    {
+      "prey": "scads",
+      "predator": "small-tuna-jacks",
+      "weight": 0.1863
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0038
+    },
+    {
+      "prey": "sparids",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0076
+    },
+    {
+      "prey": "flyingfish",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0508
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0262
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0825
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "small-tuna-jacks",
+      "weight": 0.0661
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "small-tuna-jacks",
+      "weight": 0.4862
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "groupers-morays",
+      "weight": 0.0521
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "groupers-morays",
+      "weight": 0.1368
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "groupers-morays",
+      "weight": 0.1566
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "groupers-morays",
+      "weight": 0.05
+    },
+    {
+      "prey": "sparids",
+      "predator": "groupers-morays",
+      "weight": 0.1376
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "groupers-morays",
+      "weight": 0.0547
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "groupers-morays",
+      "weight": 0.1879
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "groupers-morays",
+      "weight": 0.1205
+    },
+    {
+      "prey": "small-tuna-jacks",
+      "predator": "groupers-morays",
+      "weight": 0.0032
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "groupers-morays",
+      "weight": 0.0168
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "groupers-morays",
+      "weight": 0.0065
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "groupers-morays",
+      "weight": 0.0013
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "groupers-morays",
+      "weight": 0.0608
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "deep-fish",
+      "weight": 0.215
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "deep-fish",
+      "weight": 0.14
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "deep-fish",
+      "weight": 0.012
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "deep-fish",
+      "weight": 0.443
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "deep-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "deep-fish",
+      "weight": 0.016
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "deep-fish",
+      "weight": 0.038
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "deep-fish",
+      "weight": 0.135
+    },
+    {
+      "prey": "groupers-morays",
+      "predator": "rays-sharks",
+      "weight": 0.1066
+    },
+    {
+      "prey": "deep-fish",
+      "predator": "rays-sharks",
+      "weight": 0.0246
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "rays-sharks",
+      "weight": 0.0536
+    },
+    {
+      "prey": "bottom-fish",
+      "predator": "rays-sharks",
+      "weight": 0.051
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "rays-sharks",
+      "weight": 0.0082
+    },
+    {
+      "prey": "sparids",
+      "predator": "rays-sharks",
+      "weight": 0.0082
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "rays-sharks",
+      "weight": 0.0246
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "rays-sharks",
+      "weight": 0.3554
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "rays-sharks",
+      "weight": 0.139
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "rays-sharks",
+      "weight": 0.0449
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "rays-sharks",
+      "weight": 0.1198
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "rays-sharks",
+      "weight": 0.0116
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "rays-sharks",
+      "weight": 0.0008
+    },
+    {
+      "prey": "detritus",
+      "predator": "rays-sharks",
+      "weight": 0.0352
+    },
+    {
+      "prey": "other-bottom-fish",
+      "predator": "bottom-fish",
+      "weight": 0.0499
+    },
+    {
+      "prey": "scads",
+      "predator": "bottom-fish",
+      "weight": 0.0299
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "bottom-fish",
+      "weight": 0.006
+    },
+    {
+      "prey": "sparids",
+      "predator": "bottom-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "bottom-fish",
+      "weight": 0.029
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "bottom-fish",
+      "weight": 0.4168
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "bottom-fish",
+      "weight": 0.0629
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "bottom-fish",
+      "weight": 0.2182
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "bottom-fish",
+      "weight": 0.029
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-fish",
+      "weight": 0.1023
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "bottom-fish",
+      "weight": 0.0479
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-fish",
+      "weight": 0.0001
+    },
+    {
+      "prey": "reef-hunters",
+      "predator": "sparids",
+      "weight": 0.001
+    },
+    {
+      "prey": "herbivorous-fish",
+      "predator": "sparids",
+      "weight": 0.004
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "sparids",
+      "weight": 0.288
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "sparids",
+      "weight": 0.225
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "sparids",
+      "weight": 0.479
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "other-bottom-fish",
+      "weight": 0.316
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "other-bottom-fish",
+      "weight": 0.27
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "other-bottom-fish",
+      "weight": 0.173
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-bottom-fish",
+      "weight": 0.041
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-fish",
+      "weight": 0.2
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "scads",
+      "weight": 0.008
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "scads",
+      "weight": 0.001
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "scads",
+      "weight": 0.003
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "scads",
+      "weight": 0.938
+    },
+    {
+      "prey": "detritus",
+      "predator": "scads",
+      "weight": 0.05
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "reef-hunters",
+      "weight": 0.284
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "reef-hunters",
+      "weight": 0.371
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "reef-hunters",
+      "weight": 0.117
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "reef-hunters",
+      "weight": 0.01
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "reef-hunters",
+      "weight": 0.216
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "reef-hunters",
+      "weight": 0.002
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "flyingfish",
+      "weight": 0.5
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "herbivorous-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "herbivorous-fish",
+      "weight": 0.001
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "herbivorous-fish",
+      "weight": 0.996
+    },
+    {
+      "prey": "detritus",
+      "predator": "herbivorous-fish",
+      "weight": 0.002
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "loggerhead-turtle",
+      "weight": 0.125
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "loggerhead-turtle",
+      "weight": 0.04
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "loggerhead-turtle",
+      "weight": 0.045
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "loggerhead-turtle",
+      "weight": 0.4
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "loggerhead-turtle",
+      "weight": 0.39
+    },
+    {
+      "prey": "echinoderms",
+      "predator": "crustaceans",
+      "weight": 0.12
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "crustaceans",
+      "weight": 0.32
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "crustaceans",
+      "weight": 0.12
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "crustaceans",
+      "weight": 0.101
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "crustaceans",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "crustaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "crustaceans",
+      "weight": 0.134
+    },
+    {
+      "prey": "molluscs-worms",
+      "predator": "echinoderms",
+      "weight": 0.096
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "echinoderms",
+      "weight": 0.242
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "echinoderms",
+      "weight": 0.003
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "echinoderms",
+      "weight": 0.003
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "echinoderms",
+      "weight": 0.554
+    },
+    {
+      "prey": "detritus",
+      "predator": "echinoderms",
+      "weight": 0.102
+    },
+    {
+      "prey": "bottom-animals",
+      "predator": "molluscs-worms",
+      "weight": 0.229
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "molluscs-worms",
+      "weight": 0.046
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "molluscs-worms",
+      "weight": 0.121
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "molluscs-worms",
+      "weight": 0.179
+    },
+    {
+      "prey": "detritus",
+      "predator": "molluscs-worms",
+      "weight": 0.425
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-animals",
+      "weight": 0.0157
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-animals",
+      "weight": 0.0069
+    },
+    {
+      "prey": "benthic-autotrophs",
+      "predator": "bottom-animals",
+      "weight": 0.0529
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-animals",
+      "weight": 0.9125
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.9
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.1
+    }
+  ]
+}

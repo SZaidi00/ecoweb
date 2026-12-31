@@ -1,0 +1,837 @@
+{
+  "meta": {
+    "id": "mondego-benthic",
+    "name": "Mondego Eelgrass Meadow",
+    "location": "Mondego estuary, Figueira da Foz, Portugal",
+    "biome": "estuary",
+    "lat": 40.13,
+    "lng": -8.84,
+    "provenance": "composite",
+    "tagline": "Worms, cockles and shore crabs of a Portuguese eelgrass meadow in the year after a great flood",
+    "citations": [
+      "Baeta, A., Niquil, N., Marques, J.C. & Patrício, J. (2011). Modelling the effects of eutrophication, mitigation measures and an extreme flood event on estuarine benthic food webs. Ecological Modelling 222(6): 1209–1221. https://doi.org/10.1016/j.ecolmodel.2010.12.010",
+      "GlobalWeb food web database, web 259 (Zostera 2001/02, Mondego estuarine ecosystem, Portugal). https://github.com/globalbioticinteractions/globalwebdb (digital copy of the diet table)",
+      "Mangal ecological interactions database, network 1066 (baeta_2011). https://mangal.io/api/v2/network/1066 (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2010.12.010",
+    "licenseNote": "Source & rights: Baeta et al. (2011) is behind a paywall and was not read beyond its abstract. The diets come from web 259 in the open GlobalWeb database, which copies the paper’s table.\nHow far it was checked: a second open copy, Mangal network 1066, was compared link by link and gives the same links and the same weights. Its written description calls this the bare-mud site; the eelgrass row in the table shows that it is the eelgrass meadow, as GlobalWeb says.\nWhich model: the paper has six, for an eelgrass meadow and a bare mudflat in three periods. This page uses only the meadow in 2001/02, after the great winter flood. The others were not mixed in.\nNodes: the 24 source groups are kept one to one. The database spells one amphipod two ways (Ampithoe and Amphithoe valida); both are one node.\nLinks: 98 weighted edges, none qualitative. 3 shares eaten within a group are left out: Zooplankton 2%, Shore crab 6%, Brown shrimp 1%.\nFood from outside: Shore crab (18%) and Brown shrimp (6%) also have food from outside the area. It is not drawn.\nWeights are not rescaled, so all drawn diets add up to 1 except Zooplankton (0.98), Shore crab (0.76), Brown shrimp (0.93).\nTrophic levels: calculated as 1 plus the diet-weighted mean level of the drawn foods.\nWhat it covers: only plants and bottom animals. Fishes and birds are not in the model.\nPin: the southern arm of the Mondego estuary.\nBadge: composite, because this is an Ecopath model and the database lists its diets as model values. The paper was not read, so the origin of each diet is not known.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 6,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "mud-algae",
+      "displayName": "Mud algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae that coat the mud. Functional group pooling all microphytobenthos, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 28,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "green-seaweeds",
+      "displayName": "Green seaweeds",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Fast-growing seaweeds that smothered this estuary in the years when it was over-fed by fertiliser. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dwarf-eelgrass",
+      "displayName": "Dwarf eelgrass",
+      "kind": "species",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The seagrass that forms the meadow. Very little of it is eaten alive: only the periwinkle and one isopod graze it here. Trophic level 1 by definition.",
+      "alsoKnownAs": [
+        "Zostera noltii"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead plant and animal matter in the mud, part of every diet here except the zooplankton’s. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 72,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Diet by weight, from the diet table of the source: Phytoplankton 98%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 6,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "ampithoe-valida",
+      "displayName": "Ampithoe valida",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small amphipod that lives among seaweeds. The database spells it two ways, and both are this one animal. Diet by weight, from the diet table of the source: Detritus 75%, Green seaweeds 15%, Mud algae 10%. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 44,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "melita-palmata",
+      "displayName": "Melita palmata",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small amphipod found under stones and weed. Diet by weight, from the diet table of the source: Detritus 75%, Green seaweeds 15%, Mud algae 10%. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 50,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "common-cockle",
+      "displayName": "Common cockle",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A round ribbed clam, gathered for food in Portugal. Diet by weight, from the diet table of the source: Phytoplankton 80%, Mud algae 10%, Detritus 10%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Cerastoderma edule"
+      ],
+      "layout": {
+        "x": 12,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "peppery-furrow-shell",
+      "displayName": "Peppery furrow shell",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A flat clam (Scrobicularia plana) that sucks food off the mud with a long tube. Diet by weight, from the diet table of the source: Detritus 60%, Phytoplankton 20%, Mud algae 20%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Scrobicularia plana"
+      ],
+      "layout": {
+        "x": 21,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "mudsnail",
+      "displayName": "Laver spire shell",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A snail about the size of a grain of rice (Hydrobia ulvae in the source, now Peringia ulvae), living in huge numbers on the mud. Diet by weight, from the diet table of the source: Detritus 68%, Mud algae 32%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Hydrobia ulvae",
+        "Peringia ulvae"
+      ],
+      "layout": {
+        "x": 23,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "common-periwinkle",
+      "displayName": "Common periwinkle",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A grazing snail, and the main eater of live eelgrass here. Diet by weight, from the diet table of the source: Green seaweeds 40%, Detritus 35%, Dwarf eelgrass 20%, Mud algae 5%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Littorina littorea"
+      ],
+      "layout": {
+        "x": 65,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "idotea-chelipes",
+      "displayName": "Idotea chelipes",
+      "kind": "species",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "A slender isopod that clings to seaweed and eelgrass. Diet by weight, from the diet table of the source: Detritus 45%, Green seaweeds 15%, Oligochaete worms 15%, Mud algae 10%, Heteromastus filiformis 10%, Dwarf eelgrass 5%. Trophic level 2.25 is calculated from the drawn diet.",
+      "layout": {
+        "x": 65,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "tentacled-lagoon-worm",
+      "displayName": "Tentacled lagoon worm",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny tube-dwelling worm of brackish mud (Alkmaria romijni). Diet by weight, from the diet table of the source: Detritus 90%, Phytoplankton 10%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Alkmaria romijni"
+      ],
+      "layout": {
+        "x": 35,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "gallery-worm",
+      "displayName": "Gallery worm",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A thin red worm (Capitella capitata) that thrives in polluted mud. It eats only detritus here. Diet by weight, from the diet table of the source: Detritus 100%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Capitella capitata"
+      ],
+      "layout": {
+        "x": 87,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "heteromastus-filiformis",
+      "displayName": "Heteromastus filiformis",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A thread-like red worm that feeds deep in the mud. Diet by weight, from the diet table of the source: Detritus 100%. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 75,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "trumpet-worm",
+      "displayName": "Trumpet worm",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A worm (Lagis koreni) that builds a neat cone of single sand grains. Diet by weight, from the diet table of the source: Detritus 100%. Trophic level 2.00 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Lagis koreni"
+      ],
+      "layout": {
+        "x": 54,
+        "y": 55.0
+      }
+    },
+    {
+      "id": "streblospio-shrubsolii",
+      "displayName": "Streblospio shrubsolii",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny tube-building bristle worm. Diet by weight, from the diet table of the source: Detritus 100%. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 94,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "oligochaete-worms",
+      "displayName": "Oligochaete worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms of the mud. Functional group pooling all of them, as the source does. Diet by weight, from the diet table of the source: Detritus 100%. Trophic level 2.00 is calculated from the drawn diet.",
+      "layout": {
+        "x": 79,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "ragworm",
+      "displayName": "Ragworm",
+      "kind": "species",
+      "trophicLevel": 2.17,
+      "functionalRole": "primary-consumer",
+      "description": "A large worm (Hediste diversicolor) that eats almost anything, and the main living food of crabs and shrimps here. Diet by weight, from the diet table of the source: Detritus 74%, Laver spire shell 9.5%, Peppery furrow shell 5.5%, Phytoplankton 5%, Mud algae 4%, Gallery worm 0.5%, Heteromastus filiformis 0.5%, Common cockle 0.2%, Streblospio shrubsolii 0.2%, Oligochaete worms 0.2%, Ampithoe valida 0.1%, Melita palmata 0.1%, Tentacled lagoon worm 0.1%, Mista picta 0.1%. Trophic level 2.17 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Hediste diversicolor"
+      ],
+      "layout": {
+        "x": 33,
+        "y": 57.1
+      }
+    },
+    {
+      "id": "cyathura-carinata",
+      "displayName": "Cyathura carinata",
+      "kind": "species",
+      "trophicLevel": 2.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "A worm-shaped isopod that hunts in the mud. Diet by weight, from the diet table of the source: Detritus 75%, Ragworm 16.1%, Shore crab 7%, Gallery worm 0.7%, Heteromastus filiformis 0.5%, Oligochaete worms 0.2%, Ampithoe valida 0.1%, Melita palmata 0.1%, Idotea chelipes 0.1%, Tentacled lagoon worm 0.1%, Streblospio shrubsolii 0.1%. Trophic level 2.35 is calculated from the drawn diet.",
+      "layout": {
+        "x": 75,
+        "y": 64.6
+      }
+    },
+    {
+      "id": "mista-picta",
+      "displayName": "Mista picta",
+      "kind": "species",
+      "trophicLevel": 3.05,
+      "functionalRole": "top-consumer",
+      "description": "A paddle-worm that hunts other worms. Ragworms make up 86% of its diet, which puts it at the top of this web. Diet by weight, from the diet table of the source: Ragworm 86%, Detritus 10%, Gallery worm 2%, Heteromastus filiformis 1%, Streblospio shrubsolii 0.5%, Oligochaete worms 0.5%. Trophic level 3.05 is calculated from the drawn diet.",
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "brown-shrimp",
+      "displayName": "Brown shrimp",
+      "kind": "species",
+      "trophicLevel": 2.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "A sandy-coloured shrimp with 18 kinds of food here, the most of any animal. Diet by weight, from the diet table of the source: Detritus 30%, Ragworm 23%, Peppery furrow shell 14%, Zooplankton 8%, Green seaweeds 5%, Laver spire shell 5%, Cyathura carinata 4%, Gallery worm 1.1%, Shore crab 1%, Common cockle 0.5%, Heteromastus filiformis 0.5%, Oligochaete worms 0.3%, Ampithoe valida 0.1%, Melita palmata 0.1%, Common periwinkle 0.1%, Idotea chelipes 0.1%, Tentacled lagoon worm 0.1%, Trumpet worm 0.1%. The table also gives 1% of feeding within the group itself, which is not drawn. Another 6% comes from outside the area (import), which is not drawn. Trophic level 2.69 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Crangon crangon"
+      ],
+      "layout": {
+        "x": 32,
+        "y": 78.9
+      }
+    },
+    {
+      "id": "shore-crab",
+      "displayName": "Shore crab",
+      "kind": "species",
+      "trophicLevel": 3.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "A greedy green crab with 17 kinds of food here. Ragworms are the largest share. Diet by weight, from the diet table of the source: Ragworm 26%, Brown shrimp 14%, Peppery furrow shell 11%, Detritus 10%, Zooplankton 6%, Green seaweeds 4%, Laver spire shell 2%, Common cockle 1%, Cyathura carinata 1%, Common periwinkle 0.2%, Mista picta 0.2%, Ampithoe valida 0.1%, Melita palmata 0.1%, Idotea chelipes 0.1%, Heteromastus filiformis 0.1%, Trumpet worm 0.1%, Oligochaete worms 0.1%. The table also gives 6% of feeding within the group itself, which is not drawn. Another 18% comes from outside the area (import), which is not drawn. Trophic level 3.01 is calculated from the drawn diet.",
+      "alsoKnownAs": [
+        "Carcinus maenas"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 92.3
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.98
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "common-cockle",
+      "weight": 0.8
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "common-cockle",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "common-cockle",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "peppery-furrow-shell",
+      "weight": 0.2
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "peppery-furrow-shell",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "peppery-furrow-shell",
+      "weight": 0.6
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "tentacled-lagoon-worm",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "tentacled-lagoon-worm",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "ragworm",
+      "weight": 0.05
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "ragworm",
+      "weight": 0.04
+    },
+    {
+      "prey": "ampithoe-valida",
+      "predator": "ragworm",
+      "weight": 0.001
+    },
+    {
+      "prey": "melita-palmata",
+      "predator": "ragworm",
+      "weight": 0.001
+    },
+    {
+      "prey": "common-cockle",
+      "predator": "ragworm",
+      "weight": 0.002
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "ragworm",
+      "weight": 0.055
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "ragworm",
+      "weight": 0.095
+    },
+    {
+      "prey": "tentacled-lagoon-worm",
+      "predator": "ragworm",
+      "weight": 0.001
+    },
+    {
+      "prey": "gallery-worm",
+      "predator": "ragworm",
+      "weight": 0.005
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "ragworm",
+      "weight": 0.005
+    },
+    {
+      "prey": "mista-picta",
+      "predator": "ragworm",
+      "weight": 0.001
+    },
+    {
+      "prey": "streblospio-shrubsolii",
+      "predator": "ragworm",
+      "weight": 0.002
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "ragworm",
+      "weight": 0.002
+    },
+    {
+      "prey": "detritus",
+      "predator": "ragworm",
+      "weight": 0.74
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "ampithoe-valida",
+      "weight": 0.1
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "ampithoe-valida",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "ampithoe-valida",
+      "weight": 0.75
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "melita-palmata",
+      "weight": 0.1
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "melita-palmata",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "melita-palmata",
+      "weight": 0.75
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "mudsnail",
+      "weight": 0.32
+    },
+    {
+      "prey": "detritus",
+      "predator": "mudsnail",
+      "weight": 0.68
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "common-periwinkle",
+      "weight": 0.05
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "common-periwinkle",
+      "weight": 0.4
+    },
+    {
+      "prey": "dwarf-eelgrass",
+      "predator": "common-periwinkle",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "common-periwinkle",
+      "weight": 0.35
+    },
+    {
+      "prey": "mud-algae",
+      "predator": "idotea-chelipes",
+      "weight": 0.1
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "idotea-chelipes",
+      "weight": 0.15
+    },
+    {
+      "prey": "dwarf-eelgrass",
+      "predator": "idotea-chelipes",
+      "weight": 0.05
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "idotea-chelipes",
+      "weight": 0.1
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "idotea-chelipes",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "idotea-chelipes",
+      "weight": 0.45
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "shore-crab",
+      "weight": 0.04
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "shore-crab",
+      "weight": 0.06
+    },
+    {
+      "prey": "ampithoe-valida",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "melita-palmata",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "common-cockle",
+      "predator": "shore-crab",
+      "weight": 0.01
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "shore-crab",
+      "weight": 0.11
+    },
+    {
+      "prey": "brown-shrimp",
+      "predator": "shore-crab",
+      "weight": 0.14
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "shore-crab",
+      "weight": 0.02
+    },
+    {
+      "prey": "common-periwinkle",
+      "predator": "shore-crab",
+      "weight": 0.002
+    },
+    {
+      "prey": "cyathura-carinata",
+      "predator": "shore-crab",
+      "weight": 0.01
+    },
+    {
+      "prey": "idotea-chelipes",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "ragworm",
+      "predator": "shore-crab",
+      "weight": 0.26
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "trumpet-worm",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "mista-picta",
+      "predator": "shore-crab",
+      "weight": 0.002
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "shore-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "detritus",
+      "predator": "shore-crab",
+      "weight": 0.1
+    },
+    {
+      "prey": "green-seaweeds",
+      "predator": "brown-shrimp",
+      "weight": 0.05
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "brown-shrimp",
+      "weight": 0.08
+    },
+    {
+      "prey": "ampithoe-valida",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "melita-palmata",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "common-cockle",
+      "predator": "brown-shrimp",
+      "weight": 0.005
+    },
+    {
+      "prey": "peppery-furrow-shell",
+      "predator": "brown-shrimp",
+      "weight": 0.14
+    },
+    {
+      "prey": "shore-crab",
+      "predator": "brown-shrimp",
+      "weight": 0.01
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "brown-shrimp",
+      "weight": 0.05
+    },
+    {
+      "prey": "common-periwinkle",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "cyathura-carinata",
+      "predator": "brown-shrimp",
+      "weight": 0.04
+    },
+    {
+      "prey": "idotea-chelipes",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "tentacled-lagoon-worm",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "gallery-worm",
+      "predator": "brown-shrimp",
+      "weight": 0.011
+    },
+    {
+      "prey": "ragworm",
+      "predator": "brown-shrimp",
+      "weight": 0.23
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "brown-shrimp",
+      "weight": 0.005
+    },
+    {
+      "prey": "trumpet-worm",
+      "predator": "brown-shrimp",
+      "weight": 0.001
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "brown-shrimp",
+      "weight": 0.003
+    },
+    {
+      "prey": "detritus",
+      "predator": "brown-shrimp",
+      "weight": 0.3
+    },
+    {
+      "prey": "ampithoe-valida",
+      "predator": "cyathura-carinata",
+      "weight": 0.001
+    },
+    {
+      "prey": "melita-palmata",
+      "predator": "cyathura-carinata",
+      "weight": 0.001
+    },
+    {
+      "prey": "shore-crab",
+      "predator": "cyathura-carinata",
+      "weight": 0.07
+    },
+    {
+      "prey": "idotea-chelipes",
+      "predator": "cyathura-carinata",
+      "weight": 0.001
+    },
+    {
+      "prey": "tentacled-lagoon-worm",
+      "predator": "cyathura-carinata",
+      "weight": 0.001
+    },
+    {
+      "prey": "gallery-worm",
+      "predator": "cyathura-carinata",
+      "weight": 0.007
+    },
+    {
+      "prey": "ragworm",
+      "predator": "cyathura-carinata",
+      "weight": 0.161
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "cyathura-carinata",
+      "weight": 0.005
+    },
+    {
+      "prey": "streblospio-shrubsolii",
+      "predator": "cyathura-carinata",
+      "weight": 0.001
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "cyathura-carinata",
+      "weight": 0.002
+    },
+    {
+      "prey": "detritus",
+      "predator": "cyathura-carinata",
+      "weight": 0.75
+    },
+    {
+      "prey": "gallery-worm",
+      "predator": "mista-picta",
+      "weight": 0.02
+    },
+    {
+      "prey": "ragworm",
+      "predator": "mista-picta",
+      "weight": 0.86
+    },
+    {
+      "prey": "heteromastus-filiformis",
+      "predator": "mista-picta",
+      "weight": 0.01
+    },
+    {
+      "prey": "streblospio-shrubsolii",
+      "predator": "mista-picta",
+      "weight": 0.005
+    },
+    {
+      "prey": "oligochaete-worms",
+      "predator": "mista-picta",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "mista-picta",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "gallery-worm",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "heteromastus-filiformis",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "trumpet-worm",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "streblospio-shrubsolii",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "oligochaete-worms",
+      "weight": 1.0
+    }
+  ]
+}
