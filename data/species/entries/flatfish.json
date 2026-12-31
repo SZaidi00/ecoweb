@@ -1,9 +1,9 @@
 {
   "slug": "flatfish",
   "name": "Flatfish",
-  "kind": "life-stage-group",
-  "description": "Flatfish across juvenile and adult stages. Life-stage-group aggregation pooling source compartments 19 Juvenile Flatfish and 20 Flatfish (cohort-split life stages of the modelled flatfish pool) with diets dominated by deposit feeders, scavengers and other benthic invertebrates. Trophic level (3.32) is the Q (B x Q/B) consumption-weighted mean of official balanced EcoBase TLs rounded to 2 decimals. Biomass metric: 3.45272 t/km2 wet weight (sum of constituent domain biomass values from EcoBase #431). Emitted weighted edges sum to 0.963547 of unrounded pooled diet (emitted weights rounded to 6 decimals). Omitted without renormalisation: within-pool/cannibalism 3.645%. Diet-weight provenance: EcoBase #431 balanced diet matrix (Fulton & Smith 2002 model; verified mirror copy). Life-stage aggregation of juvenile and adult source cohorts measured separately in the model.",
-  "sourceWeb": "port-phillip-bay",
+  "kind": "functional-group",
+  "description": "Functional group pooling three source groups: flatfish that feed in the water, flatfish that feed on the bottom, and small flatfish. Diets are averaged, counting each member equally. Diet by weight, from the Mangal copy of the source: Crabs, clams & other seabed animals 45.29%, Bottom shrimps & mysids 18.34%, Krill 6.697%, Pacific sardine 5.93%, Pacific hake 5%, Sablefish, lingcod, cod & other bottom fish 4.54%, Herring, anchovy, smelt & other small fish 2.737%, Copepods 1.967%, Young rockfish & other young fish 1.67%, Eggs & larvae of small animals 1.057%, Adult salmon 0.8333%, Detritus & fishing waste 0.77%, Other large zooplankton & shrimps 0.7%, Rockfish 0.6667%, Squid & octopus 0.5%, Jellyfish 0.1133%, Young salmon 0.07667%. The table also gives 3.1% of feeding within the group itself, which is not drawn. Trophic level 3.70 is calculated from the diets in the source.",
+  "sourceWeb": "northern-california-current-webs",
   "occurrences": [
     {
       "web": "gironde-estuary",
@@ -51,6 +51,24 @@
       }
     },
     {
+      "web": "northern-california-current-webs",
+      "webName": "Northern California Current, 2003",
+      "biome": "marine",
+      "node": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.7
+    },
+    {
+      "web": "pagasitikos-gulf-ecopath",
+      "webName": "Pagasitikos Gulf",
+      "biome": "marine",
+      "node": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.63
+    },
+    {
       "web": "port-phillip-bay",
       "webName": "Port Phillip Bay",
       "biome": "estuary",
@@ -67,6 +85,15 @@
       "displayName": "Flatfish",
       "kind": "functional-group",
       "trophicLevel": 2.99
+    },
+    {
+      "web": "thermaikos-gulf-ecopath",
+      "webName": "Thermaikos Gulf",
+      "biome": "marine",
+      "node": "flatfish",
+      "displayName": "Flatfish",
+      "kind": "functional-group",
+      "trophicLevel": 4.01
     }
   ]
 }
