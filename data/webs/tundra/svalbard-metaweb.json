@@ -1,0 +1,640 @@
+{
+  "meta": {
+    "id": "svalbard-metaweb",
+    "name": "Svalbard Tundra & Sea",
+    "location": "Svalbard archipelago, Norwegian Arctic",
+    "biome": "tundra",
+    "lat": 78.2,
+    "lng": 15.6,
+    "provenance": "composite",
+    "tagline": "Seabirds and seals carry food from the sea to foxes and bears on land",
+    "citations": [
+      "Zhemchuzhnikov, M.K., Roslin, T., Coulson, S.J., Bêty, J. & Traveset, A. (2026). Assessing the ecological network of Svalbard through scaled interaction strength data: insights from a century of research. Ecology and Evolution 16(4): e73318. https://doi.org/10.1002/ece3.73318"
+    ],
+    "sourceUrl": "https://doi.org/10.1002/ece3.73318",
+    "licenseNote": "Source & rights: Zhemchuzhnikov and others (2026), Ecology and Evolution, CC BY 4.0. The links come from Table S3 of the supplement.\nNodes: 24, following the source’s own groups. The source calls all of these consumers or resources.\nLinks: 61 qualitative edges, none weighted. The source scores each link from 0 to 8 for how much it matters to the eater. A score is not a share of the diet, so it is not used as a weight. A link is drawn if any species of the group has a score above 0 in summer or winter.\nLeft out: 4 rows about stealing food, 4 about pollination, and 3 with a food too vague for one node (cached food, plants, pinnipeds).\nNo recorded food: sea crustaceans, molluscs, bristle worms, fish, flies and other invertebrates are placed at trophic level 2 by the curator, because the source does not say what they eat. Many of the fish really stand higher.\nWhat it shows: a summary of about a hundred years of studies all over the islands. The authors call it a blueprint, not the web of one place. Some links are carried over from summer to winter, or from other Arctic sites.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nPin: Longyearbyen area on Spitsbergen, chosen by the curator. The web covers the whole archipelago.\nBadge: composite, because the links come from many studies by different people.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "mosses",
+      "displayName": "Mosses",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Low plants of the wet tundra, called bryophytes in the source. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "grasses-sedges",
+      "displayName": "Grasses & sedges",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Called graminoids in the source. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "forbs",
+      "displayName": "Tundra herbs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Flowering herbs, called forbs in the source. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "dwarf-shrubs",
+      "displayName": "Creeping dwarf shrubs",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Woody plants a few centimetres tall, such as polar willow. They are the main winter food of ptarmigan. Functional group pooling all of them, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "crustaceans",
+      "displayName": "Sea crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Krill, amphipods and other crustaceans. 6 groups eat them, and the little auk eats almost nothing else. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 61,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "molluscs",
+      "displayName": "Sea snails, clams & squid",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Called molluscs in the source. They are the main food of the walrus. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 83,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "polychaetes",
+      "displayName": "Bristle worms (Svalbard)",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Worms of the sea floor and open water, called polychaetes in the source. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 94,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "fish",
+      "displayName": "Fish (Svalbard seas)",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "6 groups eat them. The source does not separate the species. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 72,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "flies-midges",
+      "displayName": "Flies & midges",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "The main food of snow buntings in summer. Called Diptera in the source. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 6,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "other-invertebrates",
+      "displayName": "Other insects & invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2,
+      "functionalRole": "primary-consumer",
+      "description": "Functional group pooling two source resources, other invertebrates and other arthropods. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 17,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "spiders",
+      "displayName": "Tundra spiders",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters of the tundra floor. Their food is suggested from other Arctic sites, not seen in Svalbard. Functional group pooling all of them, as the source does. Eats: Flies & midges, Other insects & invertebrates. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 11,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "geese",
+      "displayName": "Barnacle, pink-footed & brent geese",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Summer visitors that graze the tundra. Functional group pooling three species, as the source does. Eats: Mosses, Grasses & sedges, Tundra herbs, Creeping dwarf shrubs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 39,
+        "y": 44.7
+      }
+    },
+    {
+      "id": "svalbard-reindeer",
+      "displayName": "Svalbard reindeer",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The only large plant eater of the islands, a short-legged reindeer that lives nowhere else. Arctic foxes eat dead ones, most of all in winter. Eats: Mosses, Grasses & sedges, Tundra herbs, Creeping dwarf shrubs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rangifer tarandus platyrhynchus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "rock-ptarmigan",
+      "displayName": "Rock ptarmigan",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A grouse that stays on the islands all winter. Eats: Mosses, Grasses & sedges, Tundra herbs, Creeping dwarf shrubs. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Lagopus muta"
+      ],
+      "layout": {
+        "x": 28,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "snow-bunting",
+      "displayName": "Snow bunting",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small songbird that raises its young on the summer tundra. Eats: Flies & midges, Other insects & invertebrates. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Plectrophenax nivalis"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "shorebirds",
+      "displayName": "Shorebirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.25,
+      "functionalRole": "intermediate-consumer",
+      "description": "Diet data exist only for the grey phalarope, which eats flies, spiders and crustaceans. Functional group pooling all shorebirds, as the source does. Eats: Sea crustaceans, Flies & midges, Other insects & invertebrates, Tundra spiders. Trophic level 3.25 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 79.4
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Auks, kittiwakes, fulmars & other seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.2,
+      "functionalRole": "intermediate-consumer",
+      "description": "They bring food from the sea to the land. Functional group pooling 14 species, among them the little auk, two guillemots, the kittiwake, the northern fulmar and the common eider. Eats: Sea crustaceans, Sea snails, clams & squid, Bristle worms (Svalbard), Fish (Svalbard seas), Ringed, bearded, harp & harbour seals. Trophic level 3.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 72,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "glaucous-gull",
+      "displayName": "Glaucous gull",
+      "kind": "species",
+      "trophicLevel": 3.3,
+      "functionalRole": "top-consumer",
+      "description": "The top hunter among the birds. In summer, seabirds are its most important food. Eats: Sea crustaceans, Fish (Svalbard seas), Barnacle, pink-footed & brent geese, Auks, kittiwakes, fulmars & other seabirds. Trophic level 3.30 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Larus hyperboreus"
+      ],
+      "layout": {
+        "x": 28,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "other-gulls",
+      "displayName": "Other gulls & skuas",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling the common, herring, ivory and great black-backed gulls and the skuas, as the source does. The glaucous gull has its own node. Eats: Sea crustaceans, Sea snails, clams & squid, Fish (Svalbard seas), Barnacle, pink-footed & brent geese, Svalbard reindeer. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "true-seals",
+      "displayName": "Ringed, bearded, harp & harbour seals",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Seals that hunt fish and crustaceans. Functional group pooling four species, called true seals in the source. Eats: Sea crustaceans, Sea snails, clams & squid, Bristle worms (Svalbard), Fish (Svalbard seas). Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 89,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "walrus",
+      "displayName": "Atlantic walrus",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "It digs for clams, and now and then takes a seal or a goose. Eats: Sea snails, clams & squid, Barnacle, pink-footed & brent geese, Ringed, bearded, harp & harbour seals. Trophic level 3.33 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Odobenus rosmarus"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 81.9
+      }
+    },
+    {
+      "id": "greenland-shark",
+      "displayName": "Greenland shark",
+      "kind": "species",
+      "trophicLevel": 3.2,
+      "functionalRole": "top-consumer",
+      "description": "A slow, long-lived shark that eats mostly fish, and some seals. Eats: Sea crustaceans, Sea snails, clams & squid, Bristle worms (Svalbard), Fish (Svalbard seas), Ringed, bearded, harp & harbour seals. Trophic level 3.20 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Somniosus microcephalus"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "arctic-fox",
+      "displayName": "Arctic fox",
+      "kind": "species",
+      "trophicLevel": 3.71,
+      "functionalRole": "top-consumer",
+      "description": "It has 10 recorded foods, the most in this web. It lives on seabirds and geese in summer, and on dead reindeer and seals in winter. Eats: Fish (Svalbard seas), Barnacle, pink-footed & brent geese, Svalbard reindeer, Rock ptarmigan, Snow bunting, Shorebirds, Auks, kittiwakes, fulmars & other seabirds, Glaucous gull, Ringed, bearded, harp & harbour seals, Atlantic walrus. Trophic level 3.71 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Vulpes lagopus"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "polar-bear",
+      "displayName": "Polar bear",
+      "kind": "species",
+      "trophicLevel": 3.7,
+      "functionalRole": "top-consumer",
+      "description": "Seals are its main food by far: this link has the highest score in the source, in summer and in winter. Eats: Barnacle, pink-footed & brent geese, Svalbard reindeer, Auks, kittiwakes, fulmars & other seabirds, Glaucous gull, Ringed, bearded, harp & harbour seals. Trophic level 3.70 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Ursus maritimus"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 93.7
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "flies-midges",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "spiders",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "geese",
+      "qualitative": true
+    },
+    {
+      "prey": "grasses-sedges",
+      "predator": "geese",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "geese",
+      "qualitative": true
+    },
+    {
+      "prey": "dwarf-shrubs",
+      "predator": "geese",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "svalbard-reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "grasses-sedges",
+      "predator": "svalbard-reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "svalbard-reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "dwarf-shrubs",
+      "predator": "svalbard-reindeer",
+      "qualitative": true
+    },
+    {
+      "prey": "mosses",
+      "predator": "rock-ptarmigan",
+      "qualitative": true
+    },
+    {
+      "prey": "grasses-sedges",
+      "predator": "rock-ptarmigan",
+      "qualitative": true
+    },
+    {
+      "prey": "forbs",
+      "predator": "rock-ptarmigan",
+      "qualitative": true
+    },
+    {
+      "prey": "dwarf-shrubs",
+      "predator": "rock-ptarmigan",
+      "qualitative": true
+    },
+    {
+      "prey": "flies-midges",
+      "predator": "snow-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "snow-bunting",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "flies-midges",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "other-invertebrates",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "spiders",
+      "predator": "shorebirds",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "true-seals",
+      "predator": "seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "glaucous-gull",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "glaucous-gull",
+      "qualitative": true
+    },
+    {
+      "prey": "geese",
+      "predator": "glaucous-gull",
+      "qualitative": true
+    },
+    {
+      "prey": "seabirds",
+      "predator": "glaucous-gull",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "other-gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "other-gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "other-gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "geese",
+      "predator": "other-gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "svalbard-reindeer",
+      "predator": "other-gulls",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "true-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "true-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "true-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "true-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "walrus",
+      "qualitative": true
+    },
+    {
+      "prey": "geese",
+      "predator": "walrus",
+      "qualitative": true
+    },
+    {
+      "prey": "true-seals",
+      "predator": "walrus",
+      "qualitative": true
+    },
+    {
+      "prey": "crustaceans",
+      "predator": "greenland-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "molluscs",
+      "predator": "greenland-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "greenland-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "greenland-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "true-seals",
+      "predator": "greenland-shark",
+      "qualitative": true
+    },
+    {
+      "prey": "fish",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "geese",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "svalbard-reindeer",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "rock-ptarmigan",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "snow-bunting",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "shorebirds",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "seabirds",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "glaucous-gull",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "true-seals",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "walrus",
+      "predator": "arctic-fox",
+      "qualitative": true
+    },
+    {
+      "prey": "geese",
+      "predator": "polar-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "svalbard-reindeer",
+      "predator": "polar-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "seabirds",
+      "predator": "polar-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "glaucous-gull",
+      "predator": "polar-bear",
+      "qualitative": true
+    },
+    {
+      "prey": "true-seals",
+      "predator": "polar-bear",
+      "qualitative": true
+    }
+  ]
+}
