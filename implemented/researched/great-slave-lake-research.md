@@ -1,13 +1,13 @@
-**Revisit of:** verified/canada-boreal-shield-research.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** implemented/researched/canada-boreal-shield-research.md (Part B, saturation gate lapsed 2026-12-20)
 
 # Great Slave Lake, Northwest Territories, Canada — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`great-slave-lake`), REGION-CANDIDATES.md Part B1.
 
 **Previous record:**
-- **Stage 1:** Tier `appendix (freshwater saturation)` in `verified/canada-boreal-shield-research.md`: "19 Ecopath groups
+- **Stage 1:** Tier `appendix (freshwater saturation)` in `implemented/researched/canada-boreal-shield-research.md`: "19 Ecopath groups
   | ASSUMED strong; open report Table 3 diet matrix | 3, 3, 1, 3, 2 | 12". The Methods resolved 19 (not 23) groups.
-- **Stage 2** (`verified/canada-boreal-shield.md`) confirmed it record-only: Janjua & Tallman 2015, *Can. Tech. Rep.
+- **Stage 2** (`implemented/verified/canada-boreal-shield.md`) confirmed it record-only: Janjua & Tallman 2015, *Can. Tech. Rep.
   Fish. Aquat. Sci.* **3138** (Fs97-6/3138E-PDF), with the report number corrected. "Freshwater-saturation gate stands;
   not opened further."
 
