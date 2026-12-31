@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 130 | 13 | 10 | 24 | 72 | 1 | 0 |
+| A. Web: source links and weights rebuilt | 250 | 131 | 13 | 10 | 23 | 72 | 1 | 0 |
 | A. Web: citations and DOIs | 250 | 224 | 7 | 1 | 0 | 18 | 0 | 0 |
 | A. Web: nodes, text, place and badge | 250 | 72 | 125 | 0 | 0 | 53 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
-| **Total** | 6428 | 4862 | 432 | 14 | 24 | 1095 | 1 | 0 |
+| **Total** | 6428 | 4863 | 432 | 14 | 23 | 1095 | 1 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -82,7 +82,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | PASS | 90 links rebuilt from Table 2 p.151; 0 differences |
 | ythan-estuary | data/webs/estuary/ythan-estuary.json | NEEDS FIXES | 127/127 links and trophic levels match GATEWAy's copy; the web read cheddar. Low text findings |
 | zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | PASS | 148/148 weights and all trophic levels equal Tables 2 and 4 (zuari.py) |
-| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | UNVERIFIED | Zenodo record 11242668 (rate-limited all session) |
+| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | PASS | 146 of 146 links rebuilt from the Zenodo spreadsheets: 47 gut, 121 literature, 22 in both; 145 fish, 115 and 273 pairs; levels right |
 | bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | broadstone-stream | data/webs/freshwater/broadstone-stream.json | PASS | 86 of 86 links rebuilt from cheddar pHWebs Broadstone (178 rows, 6 self-links); file SHA-256 equals the one in the note; both poolings are lossless |
 | chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | PASS | 132 links and weights rebuilt from Table 4: 0 differences. |
