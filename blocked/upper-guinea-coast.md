@@ -1,6 +1,6 @@
 # Upper Guinea coast — Stage 2 verification
 
-**Verified:** 2026-12-25 · **Research file:** `verified/upper-guinea-coast-research.md` (conveyed from `researched/`) · **Region row:** `upper-guinea-coast` (P3)
+**Verified:** 2026-12-25 · **Research file:** `blocked/upper-guinea-coast-research.md` (conveyed from `researched/`) · **Region row:** `upper-guinea-coast` (P3)
 
 **Bottom line:** One actionable candidate survives: `guinea-shelf-ewe` (Tier 2, score 9) — its full weighted diet matrix for **both** 1985 and 2004 is published in an open FCRR PDF and was transcribed and checksummed here, independent of EcoBase. `sierra-leone-shelf-ecopath` is rejected for access right now because its full diet matrix is **not** in the open FCRR chapter and EcoBase (`ecobase.ecopath.org`) timed out at TCP connect for every host we tried (local machine and Jina's remote servers) on 2026-12-25; a `blocked` ledger row is recorded for revisit when EcoBase recovers.
 
