@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 4 | 2 | 0 | 0 | 53 | 0 | 191 |
+| A. Web: source links and weights rebuilt | 250 | 21 | 2 | 2 | 0 | 53 | 0 | 172 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 12 | 3 | 0 | 0 | 53 | 0 | 6360 |
+| **Total** | 6428 | 29 | 3 | 2 | 0 | 53 | 0 | 6341 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -40,21 +40,21 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | bamboung | data/webs/estuary/bamboung.json | not started |  |
 | bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
 | barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | not started |  |
-| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | not started |  |
+| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | PASS | all shares recomputed from Table 6 flows; 0 differences |
 | caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | not started |  |
 | cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
 | carretas-pereyra | data/webs/estuary/carretas-pereyra.json | not started |  |
-| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | not started |  |
+| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | FAIL | 2 printed links missing and the note explains the gap wrongly (Table 2 p.241) |
 | chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | not started |  |
 | chesapeake-bay | data/webs/estuary/chesapeake-bay.json | not started |  |
-| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | not started |  |
+| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | PASS | 151 links rebuilt from Appendix C at 6 decimals; 0 differences; TLs and biomass match Table 4 |
 | crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | not started |  |
 | elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | not started |  |
 | gazi-bay | data/webs/estuary/gazi-bay.json | not started |  |
-| gironde-estuary | data/webs/estuary/gironde-estuary.json | not started |  |
+| gironde-estuary | data/webs/estuary/gironde-estuary.json | PASS | 67 links rebuilt from Table 3; 0 differences |
 | golfo-dulce | data/webs/estuary/golfo-dulce.json | not started |  |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | not started |  |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -64,7 +64,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | not started |  |
 | mondego-benthic | data/webs/estuary/mondego-benthic.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | not started |  |
-| narragansett-bay | data/webs/estuary/narragansett-bay.json | not started |  |
+| narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | 2018 block of Table 2 compared cell by cell by eye; 0 differences |
 | nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | not started |  |
 | otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
 | pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -77,9 +77,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | not started |  |
 | st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | not started |  |
+| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | PASS | 70 links rebuilt from Table 2 p.249; 0 differences; TLs match Table 1 |
 | xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | PASS | 78 links and weights rebuilt from Table S4: 0 differences. |
-| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | not started |  |
+| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | PASS | 90 links rebuilt from Table 2 p.151; 0 differences |
 | ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
 | zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
 | atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
@@ -156,7 +156,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | burgess-shale-web | data/webs/marine/burgess-shale-web.json | not started |  |
 | cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | not started |  |
+| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | PASS | 160 links rebuilt from Table 4; 0 differences |
 | ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | not started |  |
 | celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | not started |  |
 | chatham-rise | data/webs/marine/chatham-rise.json | not started |  |
@@ -168,7 +168,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
 | eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
 | eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
-| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | not started |  |
+| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | 170 links rebuilt from Table 3a; the 5 misplaced printed cells confirmed on the page and disclosed; 0 differences |
 | eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | not started |  |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | not started |  |
@@ -179,26 +179,26 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
 | gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | not started |  |
 | gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
-| hauraki-gulf | data/webs/marine/hauraki-gulf.json | not started |  |
+| hauraki-gulf | data/webs/marine/hauraki-gulf.json | PASS | 119 weighted + 13 trace links rebuilt from Table A10; 0 differences |
 | hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
-| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | not started |  |
+| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | PASS | 204 links rebuilt from Tables 30-32; 0 differences; 10 rounded-away shares disclosed |
 | independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
-| java-sea | data/webs/marine/java-sea.json | not started |  |
+| java-sea | data/webs/marine/java-sea.json | PASS | 174 links rebuilt from Table 3 p.306; 0 differences; misprint handling and trace cells disclosed |
 | karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
 | kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | not started |  |
 | kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | PASS | 141 links and weights rebuilt from S3 Table: 0 differences. |
-| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | not started |  |
+| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | PASS | 171 links rebuilt from Table 3; 0 weight differences; one 0.004% share dropped without saying so |
 | leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | not started |  |
 | lough-hyne | data/webs/marine/lough-hyne.json | not started |  |
 | madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
 | madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | not started |  |
 | maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | not started |  |
 | monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | not started |  |
-| moreton-bay | data/webs/marine/moreton-bay.json | not started |  |
+| moreton-bay | data/webs/marine/moreton-bay.json | PASS | 51 links rebuilt from S2 Table E; 0 differences |
 | ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | not started |  |
 | newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | not started |  |
-| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | not started |  |
-| north-west-shelf | data/webs/marine/north-west-shelf.json | not started |  |
+| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | PASS | 103 links rebuilt from Table 2 and Appendix 1; 0 differences |
+| north-west-shelf | data/webs/marine/north-west-shelf.json | PASS | 182 links rebuilt from Table 4.5.1; 0 differences; TLs and biomass match Table 7.2.1 |
 | northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
 | northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
@@ -227,17 +227,17 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | southern-benguela | data/webs/marine/southern-benguela.json | not started |  |
 | southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | not started |  |
-| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | not started |  |
+| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | PASS | 142 links rebuilt from Table 2; 0 differences |
 | taputeranga-reef | data/webs/marine/taputeranga-reef.json | not started |  |
 | tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
 | tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
 | thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
 | torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| uvea-atoll | data/webs/marine/uvea-atoll.json | not started |  |
+| uvea-atoll | data/webs/marine/uvea-atoll.json | PASS | 93 links rebuilt from Appendix B p.162; 0 differences |
 | visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | not started |  |
 | weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
-| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | not started |  |
+| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | FAIL | 1 printed link missing (Table 2 p.117) |
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | not started |  |
