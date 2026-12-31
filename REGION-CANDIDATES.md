@@ -218,7 +218,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `magela-creek` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/magela-creek.md` | 2026-12-21 |
 | `murray-billabongs` | rejected (no matrix in source) | inaccessible (no matrix in source) | `researched/notbuildable/murray-billabongs.md` | 2026-12-21 |
 | `lake-victoria` | 1 | verified (Moreau et al. 1993 Table 2 transcribed); implemented 2026-12-27 | `implemented/researched/lake-victoria-research.md` (Stage 2: `implemented/verified/lake-victoria.md`) | 2026-12-21 |
-| `lake-malawi` | 2 | assumed — local-retry for weighted upgrade | `researched/lake-malawi.md` | 2026-12-21 |
+| `lake-malawi` | 2 | verified (GATEWAy copy used; weighted thesis table still out of reach here); implemented 2026-12-27 | `implemented/researched/lake-malawi-research.md` (Stage 2: `implemented/verified/lake-malawi.md`) | 2026-12-21 |
 | `lake-tanganyika` | rejected (7 groups < 15) | assumed | `researched/notbuildable/lake-tanganyika.md` | 2026-12-21 |
 | `lake-turkana` | rejected (8 groups < 15) | assumed | `researched/notbuildable/lake-turkana.md` | 2026-12-21 |
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
