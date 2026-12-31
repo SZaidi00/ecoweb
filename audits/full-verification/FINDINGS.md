@@ -114,7 +114,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** At 1440 px wide, clicking the centre of 131 of 250 pins hits a different pin on top (e.g. clicking 'North Sea in 1981' opens ythan-estuary; 'Gironde Estuary' opens western-channel-ecopath; both clicked in a real browser). For 25 pins no clickable spot was found on a 25x25 grid, including Celtic Sea Shelf, Broadstone Stream, Mill Stream and Apalachicola Bay. At phone width it is 154 and 58. Each pin has an invisible 15-unit click circle twice as wide as the pin, the spreading of close pins only works for webs in the same 0.1 degree cell and moves them about 5 units, and pins grow with the zoom (13.9 px at zoom 1, 69.6 px at maximum), so zooming in never separates them. Grid view and keyboard still reach every web. Repeat: e2e_pages.cjs, case pins; e2e_pinclick.cjs.
 - **Proposed fix:** Keep pins the same screen size when zooming, shrink the click circle, and spread or group close pins.
 
-## Medium (28)
+## Medium (29)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -284,7 +284,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Each checked against a reference database. high-himalaya-aeolian yellow-billed-chough: says Pyrrhocorax graculus is 'usually called the red-billed chough' and that a name 'must be off'; P. graculus IS the yellow-billed (alpine) chough, red-billed is P. pyrrhocorax, so the mirror is right and the caveat is wrong. uvea-atoll large-pelagic-planktivores: 'bluespine unicornfish (Naso annulatus)'; paper prints only the Latin name, N. annulatus is whitemargin, bluespine is N. unicornis. rio-de-la-plata hake-and-other-marine-fishes: 'kingklip (Percophis brasiliensis)'; it is Brazilian flathead. gazi-bay seabirds: 'great cormorant (Phalacrocorax africanus)'; it is the reed (long-tailed) cormorant. magellanic-rabbit-steppe native-rodents: 'tuco-tucos (Chelemys, Eligmodontia)'; both are mice, tuco-tucos are Ctenomys. scotch-broom-silwood predatory-bugs: 'shield bug Halysia'; Halyzia sedecimguttata is the orange ladybird, a beetle, listed as a bug. potreirinho-creek ept-larvae: two Petrophyla labels called caddisflies; Petrophila is an aquatic moth (Crambidae). qassinnguit-glacier-foreland: 'fungus gnats Rymosia lacki and Ormosia fascipennis'; Ormosia is a crane fly (Limoniidae). chaco-serrano ichneumonid-wasp: Leptomeraporus is a pteromalid genus (GBIF); the web says the family comes from the paper's Table S1, not yet opened, so the paper itself may print it that way. huizache-caimanero: Elops shown as 'Tarpons'; Elops are ladyfish/tenpounders, tarpons are Megalops. (The st-lawrence limpet is F081.)
 - **Proposed fix:** Correct each name; for scotch-broom, potreirinho and chaco say what the source printed and what the animal is.
 
-## Low (55)
+### F102. Map pin is on the wrong side of the Antarctic Peninsula
+
+- **Where:** western-antarctic-peninsula
+- **Evidence:** meta lat -64.98, lng -60.01. On that latitude the Natural Earth 1:10m coastline has land from about 63.2W to 61.0W, so 60.01W is 16 km off the EAST coast, in the Weddell Sea. The web is the western shelf. The licenseNote says the pin is the centre of a bounding box.
+- **Proposed fix:** Move the pin to the western shelf, for example near the Palmer LTER grid, and say it is representative.
+
+## Low (56)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -615,3 +621,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** several webs
 - **Evidence:** gulf-of-nicoya small demersal fish: says it is eaten by 'sea & shore birds (10%)', no such link (all 113 links match the source, so the text is wrong). san-jorge-gulf sharks: 'soupfin, school shark' listed as two; one species, Galeorhinus galeus. hauraki-gulf sharks-rig: 'school shark, Mustelus lenticulatus'; the report gives M. lenticulatus as rig and Galeorhinus galeus as school shark. southern-benguela african-penguin: 'listed as Endangered'; Critically Endangered since 2024, and 'all in this ecosystem' ignores the species' other colonies (32 sites from central Namibia to the Eastern Cape). taputeranga-reef limpets: includes Ischnochiton maorianus and Plaxiphora obtecta, which the paper lists as Ischnochitonidae and Mopaliidae (chitons). angola-shelf 'Sardinella round and flat sardinellas'; northern-oman-sea 'highest ecotrophic efficiency story'; western-bering-sea copepods 'rival phytoplankton-eating zooplankton anywhere'; azerbaijan 'steppe eagle relative booted eagle', 'marmots' relatives'. veta-la-palma g-affinis: 'may be G. heteroclitus'; the look-alike in Spain is Gambusia holbrooki (paper not opened, so whose slip is unknown).
 - **Proposed fix:** Correct each sentence.
+
+### F103. Pins that fall outside the habitat they stand for
+
+- **Where:** tasmanian-waters, northern-benguela, northern-south-china-sea-1970, nenets-tundra, kerguelen-plateau
+- **Evidence:** Measured with scripts/pins.py. tasmanian-waters (sea web) 31 km inland in Tasmania. northern-benguela (sea web) 10 km inland in Namibia. northern-south-china-sea-1970 (sea web) on land in Hong Kong. nenets-tundra (land web) 44 km out in the Pechora Sea; that is the database's own coordinate. kerguelen-plateau: name and place text say Northern plateau, but -53.0, 73.5 is 1 km from Heard Island in the south.
+- **Proposed fix:** Move each to a representative point in the habitat, or say in the note that it is a box centre.

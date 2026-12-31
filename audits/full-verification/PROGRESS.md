@@ -695,7 +695,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | java-sea | data/webs/marine/java-sea.json | NEEDS FIXES | See F056 |
 | karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | PASS | All text read and recomputed from the web; source table opened. |
-| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | NEEDS FIXES | See F085 |
+| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | NEEDS FIXES | See F085, F103 |
 | kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | NEEDS FIXES | See F018 |
 | leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
@@ -709,12 +709,12 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | north-west-shelf | data/webs/marine/north-west-shelf.json | NEEDS FIXES | See F056, F085 |
-| northern-benguela | data/webs/marine/northern-benguela.json | NEEDS FIXES | See F048 |
+| northern-benguela | data/webs/marine/northern-benguela.json | NEEDS FIXES | See F048, F103 |
 | northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | northern-oman-sea | data/webs/marine/northern-oman-sea.json | NEEDS FIXES | See F079, F091, F101 |
-| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | NEEDS FIXES | See F098 |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | NEEDS FIXES | See F098, F103 |
 | oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | PASS | All text read and recomputed from the web; source table opened. |
 | pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
@@ -740,7 +740,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | taputeranga-reef | data/webs/marine/taputeranga-reef.json | NEEDS FIXES | See F064, F085, F101 |
 | tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | NEEDS FIXES | See F079, F088 |
-| tasmanian-waters | data/webs/marine/tasmanian-waters.json | NEEDS FIXES | See F079, F088, F098, F099 |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | NEEDS FIXES | See F079, F088, F098, F099, F103 |
 | thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | NEEDS FIXES | See F098 |
 | tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | NEEDS FIXES | See F088 |
@@ -750,7 +750,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | NEEDS FIXES | See F098 |
-| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | NEEDS FIXES | See F098 |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | NEEDS FIXES | See F098, F102 |
 | western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101 |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | NEEDS FIXES | See F085 |
@@ -772,7 +772,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | NEEDS FIXES | See F093 |
 | high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | NEEDS FIXES | See F090, F096 |
 | midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | NEEDS FIXES | See F090 |
-| nenets-tundra | data/webs/tundra/nenets-tundra.json | NEEDS FIXES | See F093 |
+| nenets-tundra | data/webs/tundra/nenets-tundra.json | NEEDS FIXES | See F093, F103 |
 | qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | See F046, F096 |
 | svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | NEEDS FIXES | See F093 |
