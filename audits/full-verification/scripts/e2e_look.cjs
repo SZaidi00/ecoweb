@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
 // Look at the main views once. usage: node e2e_look.cjs OUTDIR [BASE]
 const {chromium}=require('playwright');const O=process.argv[2],B=process.argv[3]||'http://127.0.0.1:4173/';
 (async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:1440,height:900}});const p=await c.newPage();

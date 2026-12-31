@@ -1,6 +1,8 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
+/* global KeyboardEvent, document, location, window */
 // Drive the real app (vite dev server) for every web: page text, badge, legend, labels, focus on every node, chips,
 // chain view, removal of every node compared with an independent calculation. usage: node e2e_all.cjs OUT.jsonl SHARD N [ids...]
-const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const {chromium}=require('playwright');const fs=require('fs');
 const [,,OUT,SH,N,...ids]=process.argv;const B='http://127.0.0.1:5199/';const R='data/webs';
 let webs=[];for(const b of fs.readdirSync(R))if(fs.statSync(R+'/'+b).isDirectory())for(const f of fs.readdirSync(R+'/'+b))webs.push(JSON.parse(fs.readFileSync(`${R}/${b}/${f}`)));
 webs.sort((a,b)=>a.meta.id<b.meta.id?-1:1);if(ids.length)webs=webs.filter(w=>ids.includes(w.meta.id));else webs=webs.filter((_,i)=>i%N==SH);
@@ -15,7 +17,7 @@ await p.goto(B+'#/about');await p.waitForSelector('main h2');
 await p.evaluate(async()=>{const m=await import('/src/graph/GraphView.ts');const o=m.GraphView.create;m.GraphView.create=async function(x){const v=await o.call(m.GraphView,x);window.__v=v;return v};window.raf=()=>new Promise(r=>setTimeout(r,0));});
 for(const w of webs){errs=[];const id=w.meta.id,iss=[];const t0=Date.now();
  try{await p.evaluate(h=>{window.__v=null;location.hash='#/about';setTimeout(()=>{location.hash=h},30)},'#/web/'+id);await p.waitForFunction(i=>window.__v&&window.__v.model.web.meta.id===i&&window.__v.app,id,{timeout:20000});await p.waitForTimeout(120);
- const res=await p.evaluate(async w=>{const iss=[];const v=window.__v;const t=()=>new Promise(r=>setTimeout(r,0));const T=s=>s.replace(/\s+/g,' ').trim();
+ const res=await p.evaluate(async w=>{const iss=[];const v=window.__v;const T=s=>s.replace(/\s+/g,' ').trim();
   v.app.ticker.stop();const aside=document.querySelector('aside');const txt=T(aside.innerText);const need=(s,l)=>{if(!txt.includes(T(s)))iss.push('panel lacks '+l)};
   need(w.meta.name,'name');need(w.meta.location,'location');need(w.meta.tagline+'.','tagline');if(!txt.toLowerCase().includes(w.meta.provenance==='empirical'?'empirical study':'curated composite'))iss.push('badge');for(const c of w.meta.citations)need(c,'citation '+c.slice(0,40));
   if(aside.scrollWidth>aside.clientWidth+1)iss.push('panel overflows sideways by '+(aside.scrollWidth-aside.clientWidth)+'px');
@@ -30,8 +32,6 @@ for(const w of webs){errs=[];const id=w.meta.id,iss=[];const t0=Date.now();
     if(i!==j){const dx=Math.max(a.x-b.cx.x,0,b.cx.x-a.x-a.w),dy=Math.max(a.y-b.cx.y,0,b.cx.y-a.y-a.h);if(Math.hypot(dx,dy)<9*s)on.push([a.n,b.n])}}}
   if(ov.length)iss.push('labels overlap: '+JSON.stringify(ov));if(on.length)iss.push('label on another node: '+JSON.stringify(on));
   for(let i=0;i<v.nodeViews.length;i++)for(let j=i+1;j<v.nodeViews.length;j++){const a=v.nodeViews[i].layout,b=v.nodeViews[j].layout;if(Math.hypot(a.x-b.x,a.y-b.y)<22)iss.push('nodes overlap '+a.id+' '+b.id)}
-  const btn=()=>[...document.querySelectorAll('ul[aria-label="Species list"] button')];
-  const name=Object.fromEntries(w.nodes.map(n=>[n.id,n.displayName]));const order=v.nodeViews.map(x=>x.layout.id);
   return{iss,font:+(11*s).toFixed(1)}},w);
  iss.push(...res.iss);
  const f=await p.evaluate(async({w,exp})=>{const iss=[];const v=window.__v;const wait=async(fn,ms=3000)=>{const t=Date.now();while(!fn()){if(Date.now()-t>ms)return false;await new Promise(r=>setTimeout(r,4))}return true};const T=s=>s.replace(/\s+/g,' ').trim();

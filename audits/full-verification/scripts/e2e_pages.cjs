@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
+/* global document, innerWidth, location */
 // Map pins reachable by mouse, hover-card text overflow, keyboard, species and About pages, phone pages. usage: node e2e_pages.cjs OUTDIR case
 const {chromium,devices}=require('playwright');const fs=require('fs');const O=process.argv[2],B='http://127.0.0.1:5199/';const idx=JSON.parse(fs.readFileSync('data/webs/index.json')).webs;
 const T={

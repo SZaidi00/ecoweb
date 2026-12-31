@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
+/* global document, getComputedStyle */
 // Biome grid cards, biome pages and the map biome filter compared with the web files themselves. usage: node e2e_biomes.cjs
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const B='http://127.0.0.1:5199/';
 const W=[];for(const d of fs.readdirSync('data/webs'))if(fs.statSync('data/webs/'+d).isDirectory())for(const f of fs.readdirSync('data/webs/'+d)){const w=JSON.parse(fs.readFileSync(path.join('data/webs',d,f)));W.push({...w.meta,dir:d,n:w.nodes.length})}

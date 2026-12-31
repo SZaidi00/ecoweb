@@ -1,3 +1,5 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
+/* global document, location */
 // Open every species entry page in the app and compare it with data/species and the web files. usage: node e2e_species.cjs SHARD N
 const {chromium}=require('playwright');const fs=require('fs');const [,,SH,N]=process.argv;const B='http://127.0.0.1:5199/';
 const E=JSON.parse(fs.readFileSync('data/species/index.json')).entries.filter((_,i)=>i%N==SH);const web={};for(const w of JSON.parse(fs.readFileSync('data/webs/index.json')).webs)web[w.id]=JSON.parse(fs.readFileSync(`data/webs/${w.biome}/${w.id}.json`));

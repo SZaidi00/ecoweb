@@ -24,7 +24,7 @@ f"FAIL means a Critical or High finding, or a failed source check. UNVERIFIED me
 '| Finding severity | Count |','|---|---|',*[f'| {k} | {S[k]} |' for k in('Critical','High','Medium','Low')],'',
 '| Area | Items | Final verdict | '+' | '.join(order)+' |','|---|---|---|---|---|---|---|---|',*T,'',
 'PARTIAL means some of the check was done. For most ECOSYSTEMS.md rows it means the paths, DOIs and numbers agree with the linked note, but the decision to accept or reject the web was not made again.','',
-'All commands finish without errors: `npm ci`, `build`, `test`, `lint`, `validate:data` (250 webs, 2,037 warnings) and `test:pipeline` (33 passed). `index.json` and `data/species` match the build output exactly. The removal simulation agreed with a separate implementation on the end state of all 5,574 single removals; the percentages it shows do not (F001).','',
+'At the audited commit all commands finish without errors: `npm ci`, `build`, `test`, `lint`, `validate:data` (250 webs, 2,037 warnings) and `test:pipeline` (33 passed). `index.json` and `data/species` match the build output exactly. The removal simulation agreed with a separate implementation on the end state of all 5,574 single removals; the percentages it shows do not (F001).','',
 '## Webs to fix first','',*[f'- `{i}`: '+(', '.join(f'F{k:03d}' for k,x in enumerate(F,1) if x['sev'] in('Critical','High') and re.search(r'(?<![\w-])'+re.escape(i)+r'(?![\w-])',str(x['item']))) or ST['webs-source'][i][1]) for i in sorted(fails)],'',
 '## All findings, ranked','','Full evidence for each is in [FINDINGS.md](FINDINGS.md) under the same number.','']
 for sv in('Critical','High','Medium','Low'):

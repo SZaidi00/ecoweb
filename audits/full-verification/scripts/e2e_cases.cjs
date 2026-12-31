@@ -1,9 +1,11 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- plain CommonJS script run directly with node */
+/* global document, innerWidth, location, window */
 // Targeted checks: badge tooltip, stale removal after Back, deep-linked focus then clear, phone size, keyboard, map pins, names, species and About pages.
 const {chromium,devices}=require('playwright');const O=process.argv[2],B='http://127.0.0.1:5199/';
 const hook=p=>p.evaluate(async()=>{const m=await import('/src/graph/GraphView.ts');const o=m.GraphView.create;m.GraphView.create=async function(x){const v=await o.call(m.GraphView,x);window.__v=v;return v}});
 const T={
 async tooltip(b){const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto(B+'#/web/icelandic-waters-ecopath');await p.waitForSelector('canvas');await p.locator('aside .cursor-help').hover();await p.waitForTimeout(400);await p.screenshot({path:O+'/tooltip.png',clip:{x:1000,y:90,width:440,height:300}});},
-async stale(b){const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto(B+'#/web/moreton-bay');await p.waitForSelector('canvas');const h0=await p.locator('aside h2').first().textContent();
+async stale(b){const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto(B+'#/web/moreton-bay');await p.waitForSelector('canvas');
  await p.evaluate(()=>{location.hash='#/web/serengeti'});await p.waitForFunction(()=>/Serengeti/.test(document.querySelector('aside h2')?.textContent));await p.getByRole('button',{name:'Simulate a removal'}).click();await p.locator('ul[aria-label="Species list"] button',{hasText:'Giraffe'}).focus();await p.keyboard.press('Enter');await p.waitForTimeout(3500);
  await p.goBack();await p.waitForTimeout(1500);console.log('stale: url',await p.evaluate(()=>location.hash),'crumb',await p.locator('nav[aria-label=Breadcrumb]').innerText().then(s=>s.replace(/\n/g,' ')),'| panel:',(await p.locator('aside').innerText()).slice(0,200).replace(/\n/g,' '));await p.screenshot({path:O+'/stale.png'});},
 async deep(b){for(const vp of [{width:1440,height:900},{width:1920,height:1080},{width:1100,height:700}]){const p=await b.newPage({viewport:vp});await p.goto(B+'#/about');await hook(p);await p.evaluate(()=>{location.hash='#/web/serengeti?focus=lion'});await p.waitForFunction(()=>window.__v?.app);await p.waitForTimeout(1200);await p.keyboard.press('Escape');await p.waitForTimeout(1200);

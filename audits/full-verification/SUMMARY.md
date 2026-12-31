@@ -38,7 +38,7 @@ FAIL means a Critical or High finding, or a failed source check. UNVERIFIED mean
 
 PARTIAL means some of the check was done. For most ECOSYSTEMS.md rows it means the paths, DOIs and numbers agree with the linked note, but the decision to accept or reject the web was not made again.
 
-All commands finish without errors: `npm ci`, `build`, `test`, `lint`, `validate:data` (250 webs, 2,037 warnings) and `test:pipeline` (33 passed). `index.json` and `data/species` match the build output exactly. The removal simulation agreed with a separate implementation on the end state of all 5,574 single removals; the percentages it shows do not (F001).
+At the audited commit all commands finish without errors: `npm ci`, `build`, `test`, `lint`, `validate:data` (250 webs, 2,037 warnings) and `test:pipeline` (33 passed). `index.json` and `data/species` match the build output exactly. The removal simulation agreed with a separate implementation on the end state of all 5,574 single removals; the percentages it shows do not (F001).
 
 ## Webs to fix first
 

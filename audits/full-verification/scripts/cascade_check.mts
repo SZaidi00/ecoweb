@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any -- one-off audit script reading untyped JSON */
 // Independent cascade implementation vs packages/cascade, every node of every web.
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { simulateRemoval } from '../../../packages/cascade/src/cascade.ts'
