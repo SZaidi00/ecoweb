@@ -18,7 +18,7 @@
 | L220 la-parguera (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L221 banco-chinchorro (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L222 global-reef-fish-webs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L223 global-reef-fish-webs (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L223 global-reef-fish-webs (blocked) |  | PASS | Reason re-tested on the authors' file (GitHub ChloePZS/foodweb): 53-78 nodes per site, shark families only in 2 sites, 5.7-16.2% unnamed fish links: all true |
 | L224 west-hawaii-reefs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L225 danajon-reef |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L226 opitz-caribbean-reef |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -923,7 +923,7 @@
 | L1125 atlantic-canada-zostera-webs |  | NEEDS FIXES | A stray / gives the row 7 columns |
 | L1126 peri-lake-coastal-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1127 dorset-drought-stream-webs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1128 dorset-drought-stream-webs (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1128 dorset-drought-stream-webs (blocked) |  | PASS | Reason re-tested on the paper's files (PMC open data): 83-90% of rows list a basal food as 'Consumer', so direction cannot be trusted |
 | L1129 bahia-falsa-san-quintin-parasite-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1130 estero-punta-banda-parasite-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1131 cape-kelp-forest-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |

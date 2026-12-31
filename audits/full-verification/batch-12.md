@@ -4,12 +4,12 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `magellanic-rabbit-steppe` | **FAIL** | FAIL | PARTIAL | NEEDS FIXES | PASS |
+| `magellanic-rabbit-steppe` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `schiermonnikoog-soil-succession` | **PASS** | PASS | PASS | PASS | PASS |
-| `scotch-broom-silwood` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `scotch-broom-silwood` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `serengeti` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `shortgrass-prairie` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `aleutian-islands-1963` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `aleutian-islands-1963` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `angola-shelf` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `azores-open-ocean-ewe` | **FAIL** | NEEDS FIXES | PASS | PARTIAL | PASS |
 | `baffin-bay` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
@@ -20,7 +20,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/grassland/magellanic-rabbit-steppe.json`: 24 nodes, 99 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: FAIL. Table 1S rebuilt: 70 non-plant links match, 2 fox links not in source
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI matches; the GitHub deposit was opened
 - Text: NEEDS FIXES. See F096, F105
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F096 (Medium): Descriptions that give an animal the wrong name or group
@@ -40,7 +40,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/grassland/scotch-broom-silwood.json`: 20 nodes, 49 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: not started. 
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. Both works found in Crossref with the same title, year and pages
 - Text: NEEDS FIXES. See F078, F096
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F078 (Medium): More webs marked empirical although their diets come from several studies
@@ -76,7 +76,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/aleutian-islands-1963.json`: 25 nodes, 179 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 179 of 179 links rebuilt from EcoBase model 252 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F098 (Low): 198 descriptions open by only repeating the node's name

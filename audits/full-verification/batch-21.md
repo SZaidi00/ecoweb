@@ -5,11 +5,11 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `taputeranga-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `tasmanian-seamounts` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
-| `tasmanian-waters` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `tasmanian-seamounts` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `tasmanian-waters` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `thermaikos-gulf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `torch-bay-intertidal-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `tropical-epipelagic-parin-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `torch-bay-intertidal-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `tropical-epipelagic-parin-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `uvea-atoll` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `visayan-sea-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `weddell-sea` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
@@ -32,7 +32,7 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/tasmanian-seamounts.json`: 25 nodes, 110 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 110 of 110 links rebuilt from EcoBase model 407 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F079, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F079 (Medium): Empirical badge justified by a rule that contradicts the docs
@@ -43,7 +43,7 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/tasmanian-waters.json`: 25 nodes, 144 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 144 of 144 links rebuilt from EcoBase model 703 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F079, F088, F098, F099, F103, F114
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F079 (Medium): Empirical badge justified by a rule that contradicts the docs
@@ -67,7 +67,7 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/torch-bay-intertidal-web.json`: 25 nodes, 43 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F098 (Low): 198 descriptions open by only repeating the node's name
@@ -77,7 +77,7 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/tropical-epipelagic-parin-web.json`: 19 nodes, 52 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
 - Text: NEEDS FIXES. See F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F088 (Low): Source button opens raw data, not something a visitor can read

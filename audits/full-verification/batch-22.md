@@ -5,12 +5,12 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `west-hawaii-reefs` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
-| `western-aleutians-otter-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `western-antarctic-peninsula` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `western-aleutians-otter-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `western-antarctic-peninsula` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `western-bering-sea` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `western-channel-ecopath` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `bialowieza-seasonal-vertebrate-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `chaco-serrano-fragmentation` | **NEEDS FIXES** | not started | NEEDS FIXES | NEEDS FIXES | PASS |
+| `chaco-serrano-fragmentation` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
 | `duke-forest-rotting-log-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `gearagh-forest-floor` | **PASS** | PASS | PASS | PASS | PASS |
 | `hainich-beech-soil` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -29,7 +29,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/western-aleutians-otter-web.json`: 15 nodes, 26 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F098 (Low): 198 descriptions open by only repeating the node's name
@@ -39,7 +39,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/western-antarctic-peninsula.json`: 25 nodes, 114 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 114 of 114 links rebuilt from EcoBase model 756 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F098, F102
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F098 (Low): 198 descriptions open by only repeating the node's name
@@ -61,7 +61,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/western-channel-ecopath.json`: 25 nodes, 168 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PASS. 168 of 168 links agree with the author's model (EcoBase 403) within 0.003; the 5 tiny omitted links are listed in the note; levels match. Thesis scan not needed for the numbers
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PARTIAL. CEFAS report 125 confirmed by EcoBase 403; the 2006 thesis not opened
 - Text: NEEDS FIXES. See F108
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F108 (Medium): With a biome filter on, faded pins still catch the click and open webs you filtered out
@@ -80,12 +80,13 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/chaco-serrano-fragmentation.json`: 19 nodes, 37 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. Raw data opened (checksum matches): 82 rows, 97 species, 37/37 links and all totals right. The code-to-species names are in Table S1 (jane13998-sup-0001-Supinfo.docx, onlinelibrary.wiley.com), still to be opened
 - Citations: NEEDS FIXES. zenodo.8277940 does not exist
-- Text: NEEDS FIXES. See F097
+- Text: NEEDS FIXES. See F097, F127
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F003 (Medium): A cited dataset DOI does not exist
 - F097 (Low): Two leaf-miner texts say '0 individuals' where another node gives the count
+- F127 (Low): Two leaf-miner groups are said to have '0 individuals'
 
 ## duke-forest-rotting-log-webs
 

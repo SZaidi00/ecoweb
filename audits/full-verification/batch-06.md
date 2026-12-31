@@ -9,7 +9,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `ythan-estuary` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `zuari-estuary-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `atlantic-rainforest-streams` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
-| `bridge-brook-lake` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `bridge-brook-lake` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `broadstone-stream` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `chassahowitzka-spring-river-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `danjiangkou-reservoir` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
@@ -68,7 +68,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/bridge-brook-lake.json`: 24 nodes, 96 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F060 (Low): 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns

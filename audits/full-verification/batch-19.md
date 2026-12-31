@@ -9,8 +9,8 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `portuguese-tide-pools` | **PASS** | PASS | PASS | PASS | PASS |
 | `potter-cove` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `prince-william-sound` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
-| `rocas-atoll-reef` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
-| `ross-sea-shelf-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `rocas-atoll-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `ross-sea-shelf-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `san-diego-sand-bottom-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `san-jorge-gulf` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sanak-intertidal` | **PASS** | PASS | PASS | PASS | PASS |
@@ -70,7 +70,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/rocas-atoll-reef.json`: 25 nodes, 111 links, badge empirical, label "Agent C (foodweb-implement)"
 
 - Source and links: PASS. 111 of 111 links rebuilt from EcoBase model 758 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F079, F085, F098, F106
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F079 (Medium): Empirical badge justified by a rule that contradicts the docs
@@ -83,7 +83,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/ross-sea-shelf-web.json`: 24 nodes, 38 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. 38 links = Mangal 930 (44) after pooling; Fig. 5 of Smith 2007 not opened (image host blocked)
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F022
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F022 (Low): Two descriptions name foods the web does not draw

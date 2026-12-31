@@ -12,7 +12,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `hardknott-gill-acid-stream-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `hengill-stream-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `itaipu-reservoir` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
-| `ivishak-spring-stream` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `ivishak-spring-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `kentucky-springbrook-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
 ## duffin-creek-seasonal-webs
@@ -97,7 +97,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/ivishak-spring-stream.json`: 18 nodes, 48 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. 48/48 links equal Mangal network 1526; the paper itself is behind a paywall
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F085, F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F085 (Low): Empty, garbled or out-of-date passages in source notes

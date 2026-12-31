@@ -4,7 +4,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `knysna-estuary-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `knysna-estuary-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `long-island-ddt-estuary-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `mae-klong-estuary` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `mandinga-lagoon` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -12,15 +12,15 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `mont-saint-michel-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `narragansett-bay` | **PASS** | PASS | PASS | PASS | PASS |
 | `nokoue-lagoon-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `otago-harbour-intertidal` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
-| `pamlico-oligohaline-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `otago-harbour-intertidal` | **PASS** | PASS | PASS | PASS | PASS |
+| `pamlico-oligohaline-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 
 ## knysna-estuary-web
 
 `data/webs/estuary/knysna-estuary-web.json`: 15 nodes, 26 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
 - Text: NEEDS FIXES. See F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F088 (Low): Source button opens raw data, not something a visitor can read
@@ -95,9 +95,9 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/otago-harbour-intertidal.json`: 25 nodes, 173 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. Rebuilt from the original data files (checksums equal the official archive): 173/173 links, 1,865 source rows; pooling and polychaete rule reproduced
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## pamlico-oligohaline-web
@@ -105,7 +105,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/pamlico-oligohaline-web.json`: 18 nodes, 38 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
 - Text: NEEDS FIXES. See F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F088 (Low): Source button opens raw data, not something a visitor can read

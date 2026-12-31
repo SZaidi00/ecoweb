@@ -8,7 +8,7 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `sao-paulo-tide-pool-cgp3` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sao-paulo-tide-pool-pgubp3` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `sechura-bay-enso-ewe` | **PASS** | PASS | PASS | PASS | PASS |
-| `sene-gambian-shelf` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
+| `sene-gambian-shelf` | **PASS** | PASS | PASS | PASS | PASS |
 | `south-georgia-krill-foodweb` | **PASS** | PASS | PASS | PASS | PASS |
 | `southern-benguela` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `southern-scotia-sea-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -63,7 +63,7 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/sene-gambian-shelf.json`: 17 nodes, 58 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. All 58 links are in the authors' model (EcoBase 133); 54 weights equal. In the other 4, EcoBase moves 0.025 to 0.10 to discards; the paper's printed levels (3.8, 3.4, 3.3, 3.3) fit the web's values
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

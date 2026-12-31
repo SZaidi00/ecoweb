@@ -5,7 +5,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `culbin-sands-lagoon` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `cypress-wetland` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
+| `cypress-wetland` | **PASS** | PASS | PASS | PASS | PASS |
 | `florida-keys-mangrove-island-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `grand-caricaie-cladietum-control` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `hwange-plankton-metaweb` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
@@ -31,7 +31,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/wetland/cypress-wetland.json`: 22 nodes, 94 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 94 of 94 links rebuilt from the wet-season flow file; the 38 others fall under the stated 0.005 cut-off
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Both given in the igraphdata manual that was opened
 - Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F060 (Low): 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns

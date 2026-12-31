@@ -69,7 +69,7 @@ Webs 141-150 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/gom-seep-macrobenthos.json`: 16 nodes, 28 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: not started. 
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PARTIAL. DOI matches; the USGS report chapter (pubs.usgs.gov) not opened
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

@@ -6,12 +6,12 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 |---|---|---|---|---|---|
 | `australian-brown-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
 | `chihuahuan-rabbit-carrion` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `freeling-springs` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `freeling-springs` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `gulf-of-california-islands` | **NEEDS FIXES** | DEFERRED | PASS | NEEDS FIXES | PASS |
-| `namib-fog-oasis` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `namib-fog-oasis` | **PASS** | PASS | PASS | PASS | PASS |
 | `aiguillon-cove` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `apalachicola-bay-ewe` | **PASS** | PASS | PASS | PASS | PASS |
-| `bahia-falsa-san-quintin-parasite-web` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `bahia-falsa-san-quintin-parasite-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `bahia-malaga` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `bamboung` | **PASS** | PASS | PASS | PASS | PASS |
 
@@ -20,7 +20,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 `data/webs/desert/australian-brown-web.json`: 19 nodes, 29 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Herbivore densities match Table S1; fauna_data.csv is on Dryad (403) and paper text is closed
-- Citations: PARTIAL. 4 DOI citation(s) match; 10 citation(s) without DOI not opened yet
+- Citations: PARTIAL. 4 DOI and 9 other works match Crossref; the UNSW news page not opened
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -37,11 +37,12 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 
 `data/webs/desert/freeling-springs.json`: 17 nodes, 48 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
-- Citations: PARTIAL. 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PARTIAL. Paper opened: basal links and the predator guild follow Table 2 as the note says, goby-snail links are in the text. Which taxa and isotope values belong to Freeling needs the Dryad file 10.5061/dryad.j18jt4n (login)
+- Citations: PASS. The works without DOI are in the opened paper's own reference list
+- Text: NEEDS FIXES. See F125
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F060 (Low): 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns
+- F125 (Low): Water scavenger beetles are said to sit on the spring side; the table puts them on the river side
 
 ## gulf-of-california-islands
 
@@ -57,9 +58,9 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 
 `data/webs/desert/namib-fog-oasis.json`: 25 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Taxa match supplement Appendix 1; diet Tables 2-4 are on nature.com (blocked)
-- Citations: PARTIAL. 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. Paper opened (PMC open data): all 55 weights equal Tables 3 and 4 exactly; every unweighted link and the lizard, lark and adder links are in the text
+- Citations: PASS. The works without DOI are in the opened paper's own reference list
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## aiguillon-cove
@@ -86,7 +87,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 
 `data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json`: 25 nodes, 140 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PASS. Rebuilt from the original 2011 dataset (Hechinger et al.): 2,234 species links give the same 140 links; levels and counts right
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F047
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

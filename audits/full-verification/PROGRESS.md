@@ -9,18 +9,18 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 121 | 11 | 10 | 2 | 71 | 1 | 34 |
-| A. Web: citations and DOIs | 250 | 188 | 6 | 1 | 0 | 55 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 68 | 122 | 0 | 0 | 60 | 0 | 0 |
+| A. Web: source links and weights rebuilt | 250 | 130 | 13 | 10 | 2 | 72 | 1 | 22 |
+| A. Web: citations and DOIs | 250 | 224 | 7 | 1 | 0 | 18 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 72 | 125 | 0 | 0 | 53 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
-| B2. About page sources | 250 | 149 | 16 | 1 | 0 | 84 | 0 | 0 |
+| B2. About page sources | 250 | 215 | 16 | 1 | 0 | 18 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
 | B8. Code and config files | 96 | 82 | 14 | 0 | 0 | 0 | 0 | 0 |
 | B3, B7, B9. Commands and rules | 11 | 9 | 2 | 0 | 0 | 0 | 0 | 0 |
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
-| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 243 | 27 | 0 | 0 | 671 | 0 | 0 |
-| **Total** | 6428 | 4738 | 423 | 14 | 2 | 1216 | 1 | 34 |
+| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 245 | 27 | 0 | 0 | 669 | 0 | 0 |
+| **Total** | 6428 | 4855 | 429 | 14 | 2 | 1105 | 1 | 22 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -30,20 +30,20 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 |---|---|---|---|
 | australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | Herbivore densities match Table S1; fauna_data.csv is on Dryad (403) and paper text is closed |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
+| freeling-springs | data/webs/desert/freeling-springs.json | PARTIAL | Paper opened: basal links and the predator guild follow Table 2 as the note says, goby-snail links are in the text. Which taxa and isotope values belong to Freeling needs the Dryad file 10.5061/dryad.j18jt4n (login) |
 | gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | DEFERRED | The 1995 article is only a page scan on PMC and the 1996 article's open copy is at ib.berkeley.edu, which this session cannot reach |
-| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PARTIAL | Taxa match supplement Appendix 1; diet Tables 2-4 are on nature.com (blocked) |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PASS | Paper opened (PMC open data): all 55 weights equal Tables 3 and 4 exactly; every unweighted link and the lizard, lark and adder links are in the text |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | 197/197 links equal the pooled supplement table (supp2.py) |
-| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
+| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | PASS | Rebuilt from the original 2011 dataset (Hechinger et al.): 2,234 species links give the same 140 links; levels and counts right |
 | bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | Web diets return all 17 trophic levels printed in the journal supplement; main-text Table 3 itself (link.springer.com/article/10.1007/s10750-017-3300-6/tables/3) needs idp.springer.com |
 | bamboung | data/webs/estuary/bamboung.json | PASS | 205 links rebuilt from Annexe 5; only the 2 disclosed trace links undrawn |
-| bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
+| bandon-bay | data/webs/estuary/bandon-bay.json | PASS | All 137 links rebuilt from Table 5 (2016) of the open paper: 0 different; all 26 trophic levels reproduced |
 | barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | PARTIAL | 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) still to be opened |
 | brouage-mudflat | data/webs/estuary/brouage-mudflat.json | PASS | all shares recomputed from Table 6 flows; 0 differences |
 | caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | PASS | 71 of 71 links, biomasses and levels equal EcoBase model 189 |
 | cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
+| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | PASS | Rebuilt from the original 2011 dataset (Hechinger et al.): 2,187 species links give the same 152 links; levels, bird, fluke and mosquito counts right |
 | carretas-pereyra | data/webs/estuary/carretas-pereyra.json | PASS | 134/134 links equal Supplementary Table 2 (chiapas.py); badge is a separate finding |
 | celestun-lagoon | data/webs/estuary/celestun-lagoon.json | FAIL | 2 printed links missing and the note explains the gap wrongly (Table 2 p.241) |
 | chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | FAIL | 2 links missing, 2 not in the source, 1 weight wrong; note blames the source for the web's own column slips (chiapas.py) |
@@ -66,7 +66,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | PASS | 59/59 links equal Table 3 (humboldt_msm.py) |
 | narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | 2018 block of Table 2 compared cell by cell by eye; 0 differences |
 | nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | PASS | 181/181 links equal Tables 2 and 4 of the open manuscript (lagoons.py) |
-| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PASS | Rebuilt from the original data files (checksums equal the official archive): 173/173 links, 1,865 source rows; pooling and polychaete rule reproduced |
 | pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
 | port-phillip-bay | data/webs/estuary/port-phillip-bay.json | PASS | 164 of 164 links rebuilt from EcoBase model 431 with 0 differences; biomasses and official levels match |
@@ -121,7 +121,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | not started |  |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | PASS | All 928 January links of Appendix S2 rebuilt and pooled: 143 of 143 match; 418 gut and 510 literature links, 97 source nodes, levels match the drawn web |
 | potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -130,7 +130,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | tapajos-river | data/webs/freshwater/tapajos-river.json | PASS | 154/154 links equal the pooled supplement table (supp2.py) |
 | tuesday-lake | data/webs/freshwater/tuesday-lake.json | NEEDS FIXES | 50/50 links match GATEWAy Tuesday Lake 1984; location wrong; trophic levels follow no stated method |
 | upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
+| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | PASS | Authors' own matrix (supplement 2, checksum matches) opened: all 101 weights exact, levels reproduced |
 | vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -244,7 +244,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | western-bering-sea | data/webs/marine/western-bering-sea.json | PARTIAL | All 156 links are in the authors' model (EcoBase 175), most weights equal; forage fish and squid diets differ from EcoBase but the printed level (3.4) fits the web. NOAA report table B5 still to be opened |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PASS | 168 of 168 links agree with the author's model (EcoBase 403) within 0.003; the 5 tiny omitted links are listed in the note; levels match. Thesis scan not needed for the numbers |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | PASS | 69 of 69 links and weights rebuilt from the authors' archive on GitHub (tag v1.1; same archive as Zenodo 3720260): 441 summer links, 21 predators, 115 prey. Levels are curator baselines, as the note says |
-| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | not started |  |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | PARTIAL | Raw data opened (checksum matches): 82 rows, 97 species, 37/37 links and all totals right. The code-to-species names are in Table S1 (jane13998-sup-0001-Supinfo.docx, onlinelibrary.wiley.com), still to be opened |
 | duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
@@ -252,7 +252,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | NEEDS FIXES | Paper opened: 15 links match Fig. 1; scarab-to-ant link missing, and 'fly eggs eat the toad' is not in the figure. The 39 listed species add up to the paper's 39 |
 | oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | PARTIAL | Guild-to-group pooling matches Supplementary Table 5 (3/3/2/6/11/7 guilds) and every food type drawn is allowed there; plot ROM13 weights need figshare 31700881 |
 | sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PARTIAL | Compared at the paper's own block level (Source Data): standing weights of birds, canopy and soil arthropods equal; earthworm 4.491 = paper's 5.133 x 7/8 (one site without worms); soil diets agree within 0.03; earthworm diet equal. Per-node links need figshare 24648438 |
@@ -263,10 +263,10 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | not started |  |
 | nenets-tundra | data/webs/tundra/nenets-tundra.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
-| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | not started |  |
-| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | not started |  |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | Figure 6 re-read (14, 22 and 37 prey as printed): 30 of 32 links right, 5 missing, 2 not in the source |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | PASS | All 61 links rebuilt by hand from supplement Table S3: 0 missing, 0 extra; 11 omitted rows as stated |
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
-| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | not started |  |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | All 230 animal links (Table S1) and 21 plant links (own reading of Roslin Fig 2A) rebuilt: 86 of 86 match, all trophic levels match |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | 123/123 links equal pooled Annex A Table A1 (210 cells, dl_misc.py) |
 | culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | not started |  |
 | cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | 94 of 94 links rebuilt from the wet-season flow file; the 38 others fall under the stated 0.005 cut-off |
@@ -283,11 +283,11 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | 4 DOI citation(s) match; 10 citation(s) without DOI not opened yet |
+| australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | 4 DOI and 9 other works match Crossref; the UNSW news page not opened |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
-| freeling-springs | data/webs/desert/freeling-springs.json | PARTIAL | 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| freeling-springs | data/webs/desert/freeling-springs.json | PASS | The works without DOI are in the opened paper's own reference list |
 | gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PARTIAL | 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PASS | The works without DOI are in the opened paper's own reference list |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -304,16 +304,16 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | NEEDS FIXES | paper title is not the real title |
 | chesapeake-bay | data/webs/estuary/chesapeake-bay.json | NEEDS FIXES | foodwebviz year/volume/pages wrong |
 | coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
-| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | gazi-bay | data/webs/estuary/gazi-bay.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | gironde-estuary | data/webs/estuary/gironde-estuary.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | Paper confirmed by EcoBase 53, but its title is 'A pilot trophic model for Golfo Dulce'; the web drops 'pilot' |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
@@ -322,9 +322,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | san-simon-bay | data/webs/estuary/san-simon-bay.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
@@ -338,7 +338,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ythan-estuary | data/webs/estuary/ythan-estuary.json | PASS | 5 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | broadstone-stream | data/webs/freshwater/broadstone-stream.json | PASS | 6 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -351,16 +351,16 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | lake-chad | data/webs/freshwater/lake-chad.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| lake-hayq | data/webs/freshwater/lake-hayq.json | PARTIAL | 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| lake-hayq | data/webs/freshwater/lake-hayq.json | PARTIAL | DOI and Mangal entry match; the Vienna dissertation not opened |
 | lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | lake-malawi | data/webs/freshwater/lake-malawi.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
-| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | PARTIAL | 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | lake-victoria | data/webs/freshwater/lake-victoria.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
@@ -372,15 +372,15 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| mulgrave-river | data/webs/freshwater/mulgrave-river.json | PARTIAL | 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| mulgrave-river | data/webs/freshwater/mulgrave-river.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | skipwith-pond | data/webs/freshwater/skipwith-pond.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | tapajos-river | data/webs/freshwater/tapajos-river.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | tuesday-lake | data/webs/freshwater/tuesday-lake.json | PASS | 2 DOI citation(s) match the record; source without DOI opened |
@@ -393,31 +393,31 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | FAIL | 2 dataset DOIs, incl. the source link, do not exist |
 | ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
-| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | PASS | DOI matches; the GitHub deposit was opened |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | PASS | Both works found in Crossref with the same title, year and pages |
 | serengeti | data/webs/grassland/serengeti.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | angola-shelf | data/webs/marine/angola-shelf.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | baffin-bay | data/webs/marine/baffin-bay.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | baltic-sea | data/webs/marine/baltic-sea.json | PASS | 6 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | banc-darguin | data/webs/marine/banc-darguin.json | PASS | 2 DOI citation(s) match the record; source without DOI opened |
-| barents-sea | data/webs/marine/barents-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| barents-sea | data/webs/marine/barents-sea.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | beaufort-sea | data/webs/marine/beaufort-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | burgess-shale-web | data/webs/marine/burgess-shale-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
-| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | PASS | 3 DOI citation(s) match the record; source without DOI opened |
 | chatham-rise | data/webs/marine/chatham-rise.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| danajon-reef | data/webs/marine/danajon-reef.json | PARTIAL | 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| danajon-reef | data/webs/marine/danajon-reef.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | east-bass-strait | data/webs/marine/east-bass-strait.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
@@ -428,12 +428,12 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PARTIAL | DOI matches; the USGS report chapter (pubs.usgs.gov) not opened |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
-| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | PARTIAL | 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | PARTIAL | DOI and EcoBase 412 match; the 1993 and 2003 book chapters not opened |
 | hauraki-gulf | data/webs/marine/hauraki-gulf.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | hudson-bay | data/webs/marine/hudson-bay.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
@@ -451,15 +451,15 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | moreton-bay | data/webs/marine/moreton-bay.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
-| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | north-west-shelf | data/webs/marine/north-west-shelf.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
-| northern-benguela | data/webs/marine/northern-benguela.json | PARTIAL | 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| northern-benguela | data/webs/marine/northern-benguela.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
-| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | northern-oman-sea | data/webs/marine/northern-oman-sea.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -468,8 +468,8 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | potter-cove | data/webs/marine/potter-cove.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | prince-william-sound | data/webs/marine/prince-william-sound.json | NEEDS FIXES | foodwebviz year/volume/pages wrong |
-| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | PARTIAL | 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
+| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | sanak-intertidal | data/webs/marine/sanak-intertidal.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -477,27 +477,27 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | southern-benguela | data/webs/marine/southern-benguela.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | taputeranga-reef | data/webs/marine/taputeranga-reef.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| tasmanian-waters | data/webs/marine/tasmanian-waters.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | PARTIAL | 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
+| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
 | uvea-atoll | data/webs/marine/uvea-atoll.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | weddell-sea | data/webs/marine/weddell-sea.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | PARTIAL | 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
 | western-bering-sea | data/webs/marine/western-bering-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | CEFAS report 125 confirmed by EcoBase 403; the 2006 thesis not opened |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | zenodo.8277940 does not exist |
 | duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
@@ -505,9 +505,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PARTIAL | 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PASS | DOIs match; Netzschleuder entry opened (20 nodes, 44 links) |
+| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | NEEDS FIXES | Potapov pages wrong |
 | sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -524,7 +524,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | PARTIAL | 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| cypress-wetland | data/webs/wetland/cypress-wetland.json | PARTIAL | 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | Both given in the igraphdata manual that was opened |
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | PASS | 2 DOI citation(s) match the record; source without DOI opened |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -540,15 +540,15 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 |---|---|---|---|
 | australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| freeling-springs | data/webs/desert/freeling-springs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| freeling-springs | data/webs/desert/freeling-springs.json | NEEDS FIXES | See F125 |
 | gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | NEEDS FIXES | See F091 |
-| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PASS | All text read and recomputed from the web; source table opened. |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | NEEDS FIXES | See F064, F076 |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | NEEDS FIXES | See F047 |
 | bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | bamboung | data/webs/estuary/bamboung.json | PASS | All text read and recomputed from the web; source table opened. |
-| bandon-bay | data/webs/estuary/bandon-bay.json | NEEDS FIXES | See F056, F098 |
+| bandon-bay | data/webs/estuary/bandon-bay.json | NEEDS FIXES | See F056, F098, F121 |
 | barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | NEEDS FIXES | See F112 |
 | brouage-mudflat | data/webs/estuary/brouage-mudflat.json | NEEDS FIXES | See F064 |
 | caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | NEEDS FIXES | See F039, F040, F076, F078, F088 |
@@ -565,7 +565,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | gazi-bay | data/webs/estuary/gazi-bay.json | NEEDS FIXES | See F046, F079, F091, F096 |
 | gironde-estuary | data/webs/estuary/gironde-estuary.json | NEEDS FIXES | See F010, F056, F064 |
-| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | See F046, F110 |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | NEEDS FIXES | See F046, F110, F128 |
 | gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | NEEDS FIXES | See F047, F076, F101 |
 | huizache-caimanero | data/webs/estuary/huizache-caimanero.json | NEEDS FIXES | See F045, F089, F096 |
 | knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | NEEDS FIXES | See F088 |
@@ -576,7 +576,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | NEEDS FIXES | See F091 |
 | narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | All text read and recomputed from the web; source table opened. |
 | nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
-| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PASS | All text read and recomputed from the web; source table opened. |
 | pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | NEEDS FIXES | See F088 |
 | pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | NEEDS FIXES | See F048, F077, F098 |
 | port-phillip-bay | data/webs/estuary/port-phillip-bay.json | NEEDS FIXES | See F076, F078, F088 |
@@ -631,7 +631,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | PASS | All text read and recomputed from the web; source table opened. |
 | ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | PASS | All text read and recomputed from the web; source table opened. |
 | potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | NEEDS FIXES | See F088, F096 |
 | rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | NEEDS FIXES | See F055, F086 |
 | river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | NEEDS FIXES | See F086 |
@@ -754,7 +754,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101 |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | NEEDS FIXES | See F108 |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | NEEDS FIXES | See F085 |
-| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | See F097 |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | See F097, F127 |
 | duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All text read and recomputed from the web; source table opened. |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | NEEDS FIXES | See F090 |
@@ -762,7 +762,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | NEEDS FIXES | See F090 |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | NEEDS FIXES | See F090 |
-| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | NEEDS FIXES | See F126 |
 | oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | NEEDS FIXES | See F046, F090 |
 | sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
@@ -773,10 +773,10 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | NEEDS FIXES | See F090, F096 |
 | midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | NEEDS FIXES | See F090 |
 | nenets-tundra | data/webs/tundra/nenets-tundra.json | NEEDS FIXES | See F093, F103 |
-| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | See F046, F096 |
-| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | See F046, F096, F123, F124 |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | NEEDS FIXES | See F122 |
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | NEEDS FIXES | See F093 |
-| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | All text read and recomputed from the web; source table opened. |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | All text read and recomputed from the web; source table opened. |
 | culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | NEEDS FIXES | See F056, F064 |
 | cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | All text read and recomputed from the web; source table opened. |
@@ -1409,16 +1409,16 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Little Rock Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Shortgrass Prairie |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Serengeti |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Cypress Wetland |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Cypress Wetland |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Weddell Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Tapajós River |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Southern Benguela |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Northern Benguela |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Northern Benguela |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Banc d'Arguin & Mauritanian Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Sene-Gambian Shelf |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Magellanic/Fuegian Steppe |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Sene-Gambian Shelf |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Magellanic/Fuegian Steppe |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Bamboung Bolong |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Namib Fog-Plant Oases |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Namib Fog-Plant Oases |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Gazi Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | San José Dog Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
 | Celestún Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1427,8 +1427,8 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Carretas-Pereyra Lagoons |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Huizache-Caimanero Lagoons |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Mandinga Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Osa Toad Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Barents Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Osa Toad Carrion |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Barents Sea |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Uvea Atoll |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | French Frigate Shoals |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Mont Saint Michel Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1440,7 +1440,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Western Bering Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | Beaufort Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | Midtdalsbreen Glacier Foreland |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Freeling Springs |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Freeling Springs |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Gulf of California Desert Islands |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Boolcoomatta Brown Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 4 DOI citation(s) match; 10 citation(s) without DOI not opened yet |
 | Gironde Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1467,7 +1467,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Guaymas Basin Seep Clam Bed |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Baltic Sea (Baltic Proper) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Gulf of Mexico Cold-Seep Macrobenthos |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Scotch Broom Scrub (Silwood Park) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Scotch Broom Scrub (Silwood Park) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | San Jorge Gulf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Hainich Beech Forest Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Río de la Plata |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1477,7 +1477,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Middle Paraná Floodplain |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Bylot Island Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Azerbaijan Forest–Steppe Mosaic |  | FAIL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 dataset DOIs, incl. the source link, do not exist |
-| Nepenthes albomarginata Pitcher Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Nepenthes albomarginata Pitcher Web |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Laramie Basin Saline Wetlands |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Bandon Bay (2016) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Hauraki Gulf (baseline model) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1489,48 +1489,48 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Chatham Rise |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | Mae Klong Estuary (2005–2006) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Puakō Reef (West Hawaiʻi) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Danajon Bank Reef |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Danajon Bank Reef |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Białowieża Summer Vertebrate Predator–Prey Web |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Santa Barbara Channel Kelp Forest |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Baía da Onça Oxbow Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Itaipu Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Ivishak Spring Stream |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Western Aleutians Sea Otter–Urchin Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Aleutian Islands (1963) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Torch Bay Rocky Intertidal |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Ivishak Spring Stream |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Western Aleutians Sea Otter–Urchin Web |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Aleutian Islands (1963) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Torch Bay Rocky Intertidal |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Grande Cariçaie Marsh (Unmown Cladietum) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Angolan Shelf (1986) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Ross Sea Continental Shelf |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
-| Western Antarctic Peninsula (late 1990s baseline) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Western Antarctic Peninsula (late 1990s baseline) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Potter Cove |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Cananéia Atlantic Forest Streams |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Coorong South Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Port Phillip Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet Link differs from the web source link. |
+| Port Phillip Bay |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Lerderderg River (Site A, May 1985) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Moreton Bay (1990 baseline) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | Mulgrave River (Wet Tropics) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
-| Tasmanian Seamounts Marine Reserve |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet Link differs from the web source link. |
-| Tasmanian Waters |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet Link differs from the web source link. |
+| Tasmanian Seamounts Marine Reserve |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Tasmanian Waters |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Caeté Mangrove Estuary |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: one cited title altered Link differs from the web source link. |
-| Potreirinho Creek |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Potreirinho Creek |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | São Paulo Tide Pool CGP3 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Ubatuba Tide Pool PGUBP3 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Rocas Atoll Reef (2012 baseline) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | Sirinhaém River Estuary (2013) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | Sítios Novos Reservoir (EcoBase #744 static model) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | Ceará Tide Pool GJBP1 (Guajirú) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Bridge Brook Lake |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Bridge Brook Lake |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Broadstone Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Upper Peirce Reservoir (Singapore) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | Herschel Island Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Eastern Scotian Shelf 1980–1985 |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
-| Newfoundland–Labrador Shelf 2J3KL (1985–1987) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Newfoundland–Labrador Shelf 2J3KL (1985–1987) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Northern Gulf of St. Lawrence 1985–1987 |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
 | St. Lawrence Tide Pool PP2I3 (Pointe-au-Père) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | White River Sphagnum Fen Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Northern South China Sea Continental Shelf (1970s) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Northern South China Sea Continental Shelf (1970s) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Danjiangkou Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Lake Qiandaohu |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Lake Qiandaohu |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | River Cam Fish Community |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Yellow River Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Great Slave Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1553,7 +1553,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Gulf of Corinth |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Gearagh Forest Floor |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | South Georgia Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Southern Scotia Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Southern Scotia Sea |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Falkland Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Sanak Island Shore |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Narragansett Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1567,55 +1567,55 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Cape Verde Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Madeira Open Ocean |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Azores Open Ocean (1997) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Mondego Eelgrass Meadow |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Mondego Eelgrass Meadow |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Lourinhã Coast Tide Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Portuguese Continental Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Xin-Huwei River Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Tapong Bay Lagoon |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Lake Malawi Rocky Shore |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Oxshott Heath Pines |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Welsh Dee Tributaries |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Yorkshire River Beds, 1929 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Tapong Bay Lagoon |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Lake Malawi Rocky Shore |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Oxshott Heath Pines |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Welsh Dee Tributaries |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Yorkshire River Beds, 1929 |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Hardknott Gill |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Mill Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Mount Batten Rock Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | North Sea in 1981 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Western English Channel (1994) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Tropical Open Ocean |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Tropical Open Ocean |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Eastern Tropical Pacific Tuna Grounds |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Pacific Upwelling Plankton |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Skipwith Pond |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| Crystal River Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
-| St. Marks Seagrass Meadow, Winter |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Pacific Upwelling Plankton |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Skipwith Pond |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Crystal River Bay |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| St. Marks Seagrass Meadow, Winter |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Florida Keys Mangrove Island E2 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Apalachicola Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Florida Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Sapelo Island Salt Marsh |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Long Island Estuary, 1967 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Cape Ann Mudflat |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Pamlico River Estuary |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Sapelo Island Salt Marsh |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Long Island Estuary, 1967 |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Cape Ann Mudflat |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Pamlico River Estuary |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Barnegat Bay (1981) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | Gulf of Maine (1977–1986) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Cape Flattery Rocky Shore |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Northern California Current, 2003 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Cape Flattery Rocky Shore |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Northern California Current, 2003 |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Oregon & Washington Coast in the 1983 El Niño |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Strait of Georgia (1950) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Upper Mississippi, Dam 19 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Kentucky Spring Brook |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Michigan Salamander Ponds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Lake Texoma Cove |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Linesville Creek |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Vilas County Temporary Ponds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Upper Mississippi, Dam 19 |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Kentucky Spring Brook |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Michigan Salamander Ponds |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Lake Texoma Cove |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Linesville Creek |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Vilas County Temporary Ponds |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Peri Lake in January |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Minneriya Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Thukela Mouth, KwaZulu-Natal Bight |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Knysna Estuary |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
-| Lake Ontario Offshore (2001–2005) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Duffin Creek Riffle |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Knysna Estuary |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Lake Ontario Offshore (2001–2005) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Duffin Creek Riffle |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Chassahowitzka Spring River |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Duke Forest Rotting Pine Log |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Martins Stream, Maine |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Ithaca Cow Pat, Day One |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Duke Forest Rotting Pine Log |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Martins Stream, Maine |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Ithaca Cow Pat, Day One |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Laguna Grande de Gredos |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Eritrean Red Sea Reefs |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Lesser Antilles Open Ocean |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1623,13 +1623,13 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Arabian Sea off Karnataka |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Ébrié Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Lake Nokoué |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Venlaw Stream After Logging |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Venlaw Stream After Logging |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Inhaca Island Tide Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Trelease Woods Summer Birds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Cape Peninsula Sandy Beaches |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
-| Del Mar Kelp Bed |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
-| Elkhorn Slough |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Sealab II Sand Bottom |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Trelease Woods Summer Birds |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Cape Peninsula Sandy Beaches |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Del Mar Kelp Bed |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Elkhorn Slough |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Sealab II Sand Bottom |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Monterey Bay Barnacle & Seaweed Belt |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Carpinteria Salt Marsh |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Burgess Shale |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
@@ -1637,18 +1637,18 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | Schiermonnikoog Dune Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Dutch Heathland Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Hulshorsterzand Pine Forest Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Nepenthes ampullaria Pitcher Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Nepenthes ampullaria Pitcher Web |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Bahía Falsa, San Quintín |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Dempsters Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Yamal Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Hengill Warm Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Chihuahuan Rabbit Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Chihuahuan Rabbit Carrion |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Lake Constance (open water) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Øvre Heimdalsvatn |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Yellowstone Thermal Spring |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
-| Deep Creek (Curlew Valley) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Øvre Heimdalsvatn |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Yellowstone Thermal Spring |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
+| Deep Creek (Curlew Valley) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Nenets Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
-| Gatun Lake (before peacock bass) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Gatun Lake (before peacock bass) |  | PASS | One row; link is one of the web sources; authors, years and citation agree |
 | Lake Võrtsjärv |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 | Lake Hayq |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
 | Lake Chad (1970–1972) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |

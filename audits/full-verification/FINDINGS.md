@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (20)
+## High (22)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -137,6 +137,18 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** barents-sea
 - **Evidence:** Blanchard et al. 2002 Table 4, checked against the authors' 1995 model in EcoBase (model 64): 140 of the web's 147 links agree to 0.001 and 6 more within rounding of the printed table. The exception is cod. EcoBase: juvenile cod eats juvenile saithe 0.048, so pooled cod eats saithe 0.024 and benthic piscivores 0.013. Web: saithe-to-cod link missing, benthic piscivores 0.037 = 0.013 + 0.024. The authors' 1990 model (EcoBase 63) has the same saithe share in juvenile cod. Repeat: eco.py barents-sea 64 with the mapping in batch file.
 - **Proposed fix:** Re-read the juvenile cod column of Table 4 (pp. 23-25, CEFAS report 117). If it agrees with EcoBase, add saithe-to-cod 0.024 and lower benthic-piscivores-to-cod to 0.013.
+
+### F123. 7 of the 32 links are wrong: 5 missing, 2 invented, including the beetle and spider eating each other
+
+- **Where:** qassinnguit-glacier-foreland
+- **Evidence:** Source: Figure 6 of the paper (PDF page 11, 300 dpi image; red = eaten by Nebria, brown = Mitopus, purple = Collinsia). My reading gives 14, 22 and 37 prey, exactly the totals the text prints for the three predators. MISSING: collinsia-holmgreni > nebria-rufescens (thick red line), nebria-rufescens > collinsia-holmgreni (thick purple line), trombidiform-mites > nebria-rufescens (thin red line to the unidentified Eupodoidea; Table A6 path 25 confirms it, 7% of larvae), acleris-arcticana > mitopus-morio and pemphigus-sp > mitopus-morio (brown lines). NOT IN THE SOURCE: acleris-arcticana > nebria-rufescens (the moth has one line and it is brown) and sarcoptiform-mites > collinsia-holmgreni (no purple line reaches those three mites). Text that is wrong as a result: 'the web's only moth and an exclusive resource of Nebria rufescens', mites 'in harvestman and spider guts only', the three money spiders 'also appeared in ground-beetle guts' (only Oreoneta did) and 'B. eumenis additionally in harvestman guts' (it has only a purple line). Script: scripts/qassinnguit.py.
+- **Proposed fix:** Add the 5 links, remove the 2, rewrite the four descriptions, recalculate the levels, and re-run the cascade text.
+
+### F126. One observed feeding link is missing and one link is not in the source
+
+- **Where:** osa-wet-toad-carrion
+- **Evidence:** Cornaby 1974, Fig. 1 lower panel, p. 54 (paper opened on Zenodo 10740541): a solid arrow runs from Scarabaeids to Formicids, i.e. ants eating scarab beetles, and the caption says a solid line is one feeding observation. The web has no scarab-to-ant link and does not say so. The web draws toad-carrion -> dipteran-eggs; the figure has no arrow from the toad to 'eggs' (eggs do not feed), only eggs -> Staphylinids. The other 15 links match.
+- **Proposed fix:** Add scarab -> ant links (Deltochilum and other scarabs to the ant nodes, stating the source gives groups only) and remove toad-carrion -> dipteran-eggs, or show eggs as a stage without a feeding link and say so.
 
 ## Medium (35)
 
@@ -350,7 +362,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** L700 and blocked/lithuania.md:52 say the Maiorano range layer (MASTER.bin10000_opthab_tresh0) is in no public archive; L633 says the same. Five days later implemented/verified/azerbaijan.md:51 records that the same layer was deposited in Galiana et al. 2022 (Zenodo 5759911) under the name _allhab_, and azerbaijan-tetrapod-mosaic was built from it. The two older rows were never updated. (Zenodo refused downloads during this audit, so the layer itself was not re-opened.)
 - **Proposed fix:** Re-test both rows against the Galiana archive, or say why the all-habitat version is not acceptable there when it was for Azerbaijan.
 
-## Low (63)
+## Low (69)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -729,3 +741,39 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** ECOSYSTEMS.md L313
 - **Evidence:** Row L313 karnataka-arabian-sea (blocked) keeps the old refusal; row L312 and data/webs/marine/karnataka-arabian-sea.json show it was built on 2026-12-28.
 - **Proposed fix:** Delete the old row or mark it as history.
+
+### F121. The note says croakers eat 5% crabs; the paper and the web both say 10%
+
+- **Where:** bandon-bay
+- **Evidence:** licenseNote (3) says the PDF gives Sciaenidae's crab share as 0.05 and that the online table's 0.10 is misaligned; note (7) repeats 'Sciaenidae eats crabs at 0.05'. In Table 5 the value is 0.10: the column adds up to 1.00 only with 0.10, and the printed trophic level 3.25 is reproduced with it. The web link crabs>croakers is 0.10 and the croaker text says 10%.
+- **Proposed fix:** Remove the claim about the misaligned online table and write 0.10 in note (7).
+
+### F122. Seabirds node says 14 species; the table the links come from has 13
+
+- **Where:** svalbard-metaweb
+- **Evidence:** Table S3 lists 13 kinds under 'Other seabirds' (three guillemots, kittiwake, little auk, fulmar, Arctic tern, puffin, eider, shag, cormorant, gannet, razorbill). The 14 comes from Table S1, which counts regular breeders with every bird except the glaucous gull, a different grouping (it also counts 3 true seals where the web says four).
+- **Proposed fix:** Write 13, or say the 14 is the study's count of breeding species.
+
+### F124. Two claims in the descriptions contradict the paper's own numbers
+
+- **Where:** qassinnguit-glacier-foreland
+- **Evidence:** isotomid-springtails: 'roughly half of all three predators' guts' is followed by 'about a quarter in beetles'; the paper gives 50%, 44% and 25/18.8%. nebria-rufescens: 'the single most-eaten prey of the web' (87.5% of bare-soil harvestmen), but Oreoneta frigida was in 94% of spiders from vegetated patches. collinsia-holmgreni: '94% of screened individuals' should say those from vegetated patches only.
+- **Proposed fix:** Correct the three sentences.
+
+### F125. Water scavenger beetles are said to sit on the spring side; the table puts them on the river side
+
+- **Where:** freeling-springs
+- **Evidence:** The description says the source places the unknown Hydrophilidae 'on the spring side of the community split'. In Table 2 their NMDS1 score is -0.1632, the same sign as the river beetles (Berosus -0.56, Eretes -0.58); spring taxa score +0.44 to +0.65, and the text says rivers were associated with beetles.
+- **Proposed fix:** Delete the sentence.
+
+### F127. Two leaf-miner groups are said to have '0 individuals'
+
+- **Where:** chaco-serrano-fragmentation
+- **Evidence:** Transect rebuilt from raw_interaction_data.csv (Zenodo 8277940, checksum equal to the note's): nepticulid moths on climbers = 11 individuals, leaf-mining sawfly on herbs = 12. Their descriptions say '(0 individuals)', while the climber and herb descriptions correctly say 11 and 12.
+- **Proposed fix:** Write 11 and 12.
+
+### F128. The cited paper title drops a word
+
+- **Where:** golfo-dulce
+- **Evidence:** Citation says 'A trophic model for Golfo Dulce, a fjord-like tropical embayment, Costa Rica'. EcoBase model 53 and the project's own implemented/researched/costa-rica-research.md:45 give 'A pilot trophic model for Golfo Dulce...'.
+- **Proposed fix:** Add 'pilot'.

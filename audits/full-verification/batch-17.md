@@ -12,7 +12,7 @@ Webs 161-170 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `monterey-rocky-intertidal-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `moreton-bay` | **PASS** | PASS | PASS | PASS | PASS |
 | `ne-venezuela-shelf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `newfoundland-labrador-shelf-1985` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
+| `newfoundland-labrador-shelf-1985` | **PASS** | PASS | PASS | PASS | PASS |
 | `north-sea-1981-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## leyte-gulf-reef-ecopath
@@ -97,7 +97,7 @@ Webs 161-170 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/newfoundland-labrador-shelf-1985.json`: 25 nodes, 189 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 189 of 189 links rebuilt from EcoBase model 655 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

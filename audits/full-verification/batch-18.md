@@ -5,12 +5,12 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `north-west-shelf` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `northern-benguela` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `northern-benguela` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `northern-california-current-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `northern-gulf-st-lawrence-1985` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
+| `northern-gulf-st-lawrence-1985` | **PASS** | PASS | PASS | PASS | PASS |
 | `northern-humboldt-enso-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `northern-oman-sea` | **FAIL** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `northern-south-china-sea-1970` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `northern-south-china-sea-1970` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `oregon-washington-upwelling-pelagic-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `pacific-upwelling-plankton-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `pagasitikos-gulf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
@@ -31,7 +31,7 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/northern-benguela.json`: 24 nodes, 148 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 148 of 148 links equal EcoBase model 115; 13 shares of 0.00025 or less not drawn
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F048, F103, F113
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F048 (Low): Notes say diets were rescaled when they were not; 'single most-eaten prey' claim tied
@@ -52,7 +52,7 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/northern-gulf-st-lawrence-1985.json`: 25 nodes, 177 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 177 of 177 links rebuilt from EcoBase model 116 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -83,7 +83,7 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/northern-south-china-sea-1970.json`: 25 nodes, 225 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 225 of 225 links rebuilt from EcoBase model 410 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F098, F103
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F098 (Low): 198 descriptions open by only repeating the node's name

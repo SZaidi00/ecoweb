@@ -7,8 +7,8 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `celtic-sea-shelf` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `chatham-rise` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
 | `chengjiang-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
-| `danajon-reef` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
-| `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `danajon-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `east-bass-strait` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `east-scotia-ridge-vents` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `eastern-bering-sea` | **UNVERIFIED** | UNVERIFIED | PARTIAL | PARTIAL | PASS |
@@ -55,7 +55,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/danajon-reef.json`: 25 nodes, 208 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 208 of 208 links rebuilt from EcoBase model 711 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F079, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F079 (Medium): Empirical badge justified by a rule that contradicts the docs
@@ -66,7 +66,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/del-mar-kelp-bed-web.json`: 21 nodes, 41 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

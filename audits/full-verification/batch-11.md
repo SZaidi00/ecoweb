@@ -6,7 +6,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 |---|---|---|---|---|---|
 | `tuesday-lake` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `upper-mississippi-dam19-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `upper-peirce-reservoir` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `upper-peirce-reservoir` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `vilas-temporary-pond-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `welsh-dee-tributaries-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `yellowstone-thermal-spring` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -39,7 +39,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/freshwater/upper-peirce-reservoir.json`: 22 nodes, 101 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. Authors' own matrix (supplement 2, checksum matches) opened: all 101 weights exact, levels reproduced
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F078, F100
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

@@ -20,7 +20,7 @@ Webs 151-160 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/gulf-of-thailand.json`: 25 nodes, 112 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 112 of 112 links rebuilt from EcoBase model 412 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PARTIAL. DOI and EcoBase 412 match; the 1993 and 2003 book chapters not opened
 - Text: NEEDS FIXES. See F006, F045, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F006 (Medium): Predator counts and percentages in the text do not match the web

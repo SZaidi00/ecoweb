@@ -13,7 +13,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `maine-forest-stream-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `mill-stream-chalk-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `minneriya-reservoir-fish-web` | **PASS** | PASS | PASS | PASS | PASS |
-| `mulgrave-river` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `mulgrave-river` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 
 ## lake-victoria
 
@@ -108,7 +108,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/mulgrave-river.json`: 24 nodes, 82 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F088 (Low): Source button opens raw data, not something a visitor can read

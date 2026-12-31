@@ -6,9 +6,9 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 |---|---|---|---|---|---|
 | `hulshorsterzand-soil-succession` | **PASS** | PASS | PASS | PASS | PASS |
 | `jiron-dog-carrion` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `nepenthes-albomarginata-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `nepenthes-ampullaria-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `osa-wet-toad-carrion` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `nepenthes-albomarginata-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `nepenthes-ampullaria-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `osa-wet-toad-carrion` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `oxshott-pine-insect-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `rasca-forest-soil` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
 | `sumatra-rainforest-energy-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -38,7 +38,7 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/terrestrial-forest/nepenthes-albomarginata-web.json`: 20 nodes, 44 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOIs match; Netzschleuder entry opened (20 nodes, 44 links)
 - Text: NEEDS FIXES. See F090
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
@@ -48,7 +48,7 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/terrestrial-forest/nepenthes-ampullaria-web.json`: 19 nodes, 55 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
 - Text: NEEDS FIXES. See F090
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
@@ -57,10 +57,11 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/osa-wet-toad-carrion.json`: 17 nodes, 17 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: NEEDS FIXES. Paper opened: 15 links match Fig. 1; scarab-to-ant link missing, and 'fly eggs eat the toad' is not in the figure. The 39 listed species add up to the paper's 39
+- Citations: PASS. DOI citation matches Crossref; the Mangal entry was opened and names the same paper
+- Text: NEEDS FIXES. See F126
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F126 (High): One observed feeding link is missing and one link is not in the source
 
 ## oxshott-pine-insect-web
 

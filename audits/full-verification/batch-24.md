@@ -9,10 +9,10 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `high-himalaya-aeolian` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `midtdalsbreen-pioneer` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `nenets-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `qassinnguit-glacier-foreland` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `svalbard-metaweb` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `qassinnguit-glacier-foreland` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
+| `svalbard-metaweb` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `yamal-tundra-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `zackenberg-arctic-web` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `zackenberg-arctic-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `baia-da-onca` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## bylot-island-tundra
@@ -71,21 +71,24 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/qassinnguit-glacier-foreland.json`: 16 nodes, 32 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: NEEDS FIXES. Figure 6 re-read (14, 22 and 37 prey as printed): 30 of 32 links right, 5 missing, 2 not in the source
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F046, F096
+- Text: NEEDS FIXES. See F046, F096, F123, F124
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F046 (Medium): Descriptions make false claims about who eats whom
 - F096 (Medium): Descriptions that give an animal the wrong name or group
+- F123 (High): 7 of the 32 links are wrong: 5 missing, 2 invented, including the beetle and spider eating each other
+- F124 (Low): Two claims in the descriptions contradict the paper's own numbers
 
 ## svalbard-metaweb
 
 `data/webs/tundra/svalbard-metaweb.json`: 24 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PASS. All 61 links rebuilt by hand from supplement Table S3: 0 missing, 0 extra; 11 omitted rows as stated
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F122
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F122 (Low): Seabirds node says 14 species; the table the links come from has 13
 
 ## yamal-tundra-web
 
@@ -101,9 +104,9 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/zackenberg-arctic-web.json`: 25 nodes, 86 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PASS. All 230 animal links (Table S1) and 21 plant links (own reading of Roslin Fig 2A) rebuilt: 86 of 86 match, all trophic levels match
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## baia-da-onca

@@ -4,12 +4,12 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `bandon-bay` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `bandon-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `barnegat-bay-ewe` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `brouage-mudflat` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `caete-mangrove-estuary` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
 | `cape-ann-tidal-inlet-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `carpinteria-salt-marsh-parasite-web` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `carpinteria-salt-marsh-parasite-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `carretas-pereyra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `celestun-lagoon` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `chantuto-panzacola` | **FAIL** | FAIL | NEEDS FIXES | NEEDS FIXES | PASS |
@@ -19,12 +19,13 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/bandon-bay.json`: 25 nodes, 137 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. All 137 links rebuilt from Table 5 (2016) of the open paper: 0 different; all 26 trophic levels reproduced
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F056, F098
+- Text: NEEDS FIXES. See F056, F098, F121
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F056 (Low): Misspelt Latin and common names shown without a note
 - F098 (Low): 198 descriptions open by only repeating the node's name
+- F121 (Low): The note says croakers eat 5% crabs; the paper and the web both say 10%
 
 ## barnegat-bay-ewe
 
@@ -74,7 +75,7 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/carpinteria-salt-marsh-parasite-web.json`: 25 nodes, 152 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PASS. Rebuilt from the original 2011 dataset (Hechinger et al.): 2,187 species links give the same 152 links; levels, bird, fluke and mosquito counts right
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F047
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

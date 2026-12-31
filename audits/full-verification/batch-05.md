@@ -5,7 +5,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `pearl-river-estuary` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `port-phillip-bay` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `port-phillip-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `rio-de-la-plata` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `san-simon-bay` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `sapelo-salt-marsh-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -32,7 +32,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/port-phillip-bay.json`: 25 nodes, 164 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: PASS. 164 of 164 links rebuilt from EcoBase model 431 with 0 differences; biomasses and official levels match
-- Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F076, F078, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F076 (Low): Source notes shown to visitors contain build notes meant for developers

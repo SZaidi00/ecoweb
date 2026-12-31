@@ -5,13 +5,13 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `banc-darguin` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `barents-sea` | **FAIL** | NEEDS FIXES | PARTIAL | NEEDS FIXES | PASS |
+| `barents-sea` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `barra-del-chuy-sandy-beach-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `beaufort-sea` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
 | `bolinao-reef-flat-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `burgess-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `cape-flattery-intertidal-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `cape-sandy-beach-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `cape-sandy-beach-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `cape-verde-shelf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `ceara-tide-pool-gjbp1` | **PASS** | PASS | PASS | PASS | PASS |
 
@@ -32,7 +32,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/barents-sea.json`: 25 nodes, 147 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
 - Source and links: NEEDS FIXES. 146 of 147 links agree with the authors' 1995 model (EcoBase 64); cod is probably missing saithe. Table 4 of CEFAS report 117 still to be opened
-- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
+- Citations: PASS. EcoBase metadata opened: model number, name, year, groups, author and the cited report agree
 - Text: NEEDS FIXES. See F111
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F111 (High): Cod: saithe share looks filed under benthic piscivores
@@ -89,7 +89,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/cape-sandy-beach-web.json`: 21 nodes, 35 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
