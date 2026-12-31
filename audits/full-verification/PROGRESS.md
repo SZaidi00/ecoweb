@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 88 | 9 | 8 | 0 | 66 | 1 | 78 |
+| A. Web: source links and weights rebuilt | 250 | 92 | 9 | 8 | 0 | 66 | 1 | 74 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 96 | 10 | 8 | 0 | 66 | 1 | 6247 |
+| **Total** | 6428 | 100 | 10 | 8 | 0 | 66 | 1 | 6243 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -139,7 +139,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | PASS | 53 links in Fig.1 p.254 all match; 21 biomasses match Table 1 |
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
-| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | not started |  |
+| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | 36 links equal Added Table 2 for the groups present in the authors' dataset file (soil.py) |
 | scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
 | serengeti | data/webs/grassland/serengeti.json | not started |  |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PARTIAL | 38 links match Olff 2009 Fig 5a; Hunt 1987 and van Altena Table A1 (biomass) not opened |
@@ -182,7 +182,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | hauraki-gulf | data/webs/marine/hauraki-gulf.json | PASS | 119 weighted + 13 trace links rebuilt from Table A10; 0 differences |
 | hudson-bay | data/webs/marine/hudson-bay.json | PASS | 182/182 links equal the percentages printed in supplement S.1 (hudson.py) |
 | icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | PASS | 204 links rebuilt from Tables 30-32; 0 differences; 10 rounded-away shares disclosed |
-| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
+| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | PASS | 73/73 links equal Table 4 (1996) of the free AWI copy (taylor.py) |
 | java-sea | data/webs/marine/java-sea.json | PASS | 174 links rebuilt from Table 3 p.306; 0 differences; misprint handling and trace cells disclosed |
 | karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | PASS | Typed from the scanned Table 3; the disclosed column repair makes every column sum to 1 and returns every printed trophic level (karnataka.py) |
 | kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | PASS | 134 links/weights rebuilt exactly from Data Sheet 1 Tables A1/A2 |
@@ -221,7 +221,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
 | sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | NEEDS FIXES | Every link matches GATEWAy PGUBP3; one Low text finding |
-| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | not started |  |
+| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | PASS | 75/75 links equal Table 4 (1996) of the free AWI copy (taylor.py) |
 | sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | not started |  |
 | south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | PASS | 121/121 links equal pooled Tables 4a-4b, base model (south_georgia.py); 2 traces of 0.00002 left out, disclosed |
 | southern-benguela | data/webs/marine/southern-benguela.json | NEEDS FIXES | 161 weights match Table S4; 8 tiny links dropped without saying so; seabird TL too low |
@@ -248,7 +248,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
 | hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
-| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | not started |  |
+| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | PASS | 34 links equal Added Table 2 for the groups present in the authors' dataset file (soil.py) |
 | jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
