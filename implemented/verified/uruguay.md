@@ -1,6 +1,6 @@
 # Uruguay — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `verified/uruguay-research.md` (moved from `researched/uruguay.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/uruguay-research.md` (moved from `researched/uruguay.md`)
 **Stance:** research treated as wrong until proven right. Citations re-checked against Crossref, RePEc abstracts, OpenAlex and Unpaywall; EcoBase models re-parsed from the official XML JSON mirror and cross-checked against open Udelar theses downloaded in full (MD5-verified) and read from page coordinates.
 
 ## Verdict table
