@@ -4,7 +4,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 
 ## Critical (0)
 
-## High (4)
+## High (5)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -30,7 +30,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Source Table 2 p.117: Grl. halibut 5+ = 0.040 of the diet of predator 2 (toothed mammals). The web has no such link; drawn toothed-whale diet sums to 0.73, while licenseNote says 0.770 and says the table was transcribed cell by cell. Adult Greenland halibut therefore wrongly appears to have no predator.
 - **Proposed fix:** Add the link with weight 0.04.
 
-## Medium (5)
+### F024. Diet numbers do not match the paper the web cites
+
+- **Where:** celtic-sea-shelf
+- **Evidence:** Hernvann et al. 2020 Data Sheet 1, Table B2 (1985 diet matrix) and Table B4: rebuilt with the web's own node grouping, 73 of 230 weights differ by more than 0.004 and 12 links in the paper are not drawn, 3 drawn links are not in it. Single-group examples (no pooling involved): toothed whales & seals <- cephalopods 0.285 in the web, 0.563 in Table B2 (0.124+0.439); <- pouts & sandeels 0.222 vs 0.080; baleen whales <- benthivorous demersal fish 0.108 vs 0.169, <- pouts & sandeels 0.031 vs none; mackerel <- cephalopods 0.001 vs 0.006; blue whiting <- cephalopods 0.004 vs 0.015. Pooled: cephalopods <- benthic filter/deposit feeders 0.025 vs 0.159. Biomass differs too: cephalopods 0.175 in the web, 0.32 in Table B4. The web was filled from EcoBase model 754, an evidently different version, but the note says it corresponds to the paper's Supplementary Appendix SB.
+- **Proposed fix:** Rebuild the web from Table B2/B4 of the paper (or state plainly that EcoBase holds a different version, and why it is preferred).
+
+## Medium (7)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -62,7 +68,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Tested by changing valid files one at a time. Accepted without error: file name different from meta.id, a date of 2026-13-45, a sourceUrl that is not a URL, a producer at trophic level 3, a producer that eats an animal, layout heights that contradict trophic levels, and a citation made only of spaces.
 - **Proposed fix:** Add checks for each.
 
-## Low (10)
+### F021. Field E9 observations are presented as field E2
+
+- **Where:** east-scotia-ridge-vents
+- **Evidence:** The web is scoped to vent field E2. Marsh et al. 2012 surveyed only E9 (E2 is named once, in the Fig. 1 map caption; E9 48 times). Yet lepetodrilus-limpet says 'at E2 it occurs at extraordinary densities on the barnacle beds' (Marsh Fig. 6A, E9: 20,172-56,904 per m2); the yeti crab (>700), snail (>1,500) and anemone (>30 per m2) densities are also E9 values given without saying so; the seastar-crab and sea spider-anemone sightings were at E9 too.
+- **Proposed fix:** Say in the note and in the four descriptions that these counts and sightings are from the E9 field, 440 km away.
+
+### F023. Descriptions say 'Diet by weight', but the source used frequency of occurrence
+
+- **Where:** falkland-shelf-squid-ewe
+- **Evidence:** 22 descriptions say 'Diet by weight, from Table S2'. Buring et al. 2024, Methods: 'The diet of each functional group was taken from the literature: Frequency of occurrence values were averaged from different studies'.
+- **Proposed fix:** Replace 'Diet by weight' with 'Diet shares (from how often each food was found)', and say so in the note.
+
+## Low (15)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -123,3 +141,33 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** terminos-seagrass-mangrove
 - **Evidence:** Tagline says leaf litter 'drives 82% of flow'; note repeats 5,797.7 t/km2/yr as 82% of total flows next to a total throughput of 9.47 t/km2/yr. The source prints both, but 82% of 9.47 is 7.8, so they cannot both be right. Zooplankton eats 1.34 t/km2/yr and is the largest consumer in Table 1.
 - **Proposed fix:** Say that the source figures contradict each other, or drop them from the tagline.
+
+### F020. Four animals drawn with no food, and the note does not say so
+
+- **Where:** guaymas-seep-clam-bed
+- **Evidence:** Provanna laevis, Nicomache venticola, Sirsoe grasslei and Ophiura sp. are described as living on microbial production (S1 Table: 'B' bacterivore) but have no food link; licenseNote mentions only the deposit-feeding molluscs as unlinked. In the app they behave like the base of the web.
+- **Proposed fix:** Name these four in the licenseNote.
+
+### F022. Two descriptions name foods the web does not draw
+
+- **Where:** ross-sea-shelf-web
+- **Evidence:** emperor-penguin says 'feeding on small fish and crystal krill' but its only link is small-fish; weddell-seal says it feeds on 'toothfish ... and silverfish' but its only link is antarctic-toothfish (small-fish not linked). Mangal 930 has only the drawn links.
+- **Proposed fix:** Reword the two descriptions, or say that the figure omits these foods.
+
+### F025. Detritus is drawn eating phytoplankton
+
+- **Where:** celtic-sea-shelf
+- **Evidence:** Bacteria are pooled into the detritus node, so the web has a link phytoplankton -> detritus 0.05 while the node is shown at trophic level 1. The note discloses it.
+- **Proposed fix:** Give bacteria their own place (e.g. with small zooplankton) or drop the link and say so.
+
+### F026. Eight very small links left out without saying so; anchovy/sardine sentence contradicts itself
+
+- **Where:** southern-benguela
+- **Evidence:** Table S4, after the web's pooling: sardine->horse mackerel 0.0005, sardine->deep-water hake 0.0005, snoek->deep-water hake 0.0005, African penguin->sharks & rays 0.0003, Cape gannet->sharks & rays 0.0003, other seabirds->sharks & rays 0.00003, linefish->marine mammals 0.0005, marine mammals->other seabirds 0.0005. The note says only 'rounded to 3 decimals'. It also says sardine is pooled (juvenile+adult) and later that sardine maps one-to-one onto a source compartment.
+- **Proposed fix:** List the omitted links; correct the one-to-one sentence.
+
+### F027. Trophic level of 'Other seabirds' is an arithmetic artefact
+
+- **Where:** southern-benguela
+- **Evidence:** Web 3.83. The two pooled source groups print 3.771 and 4.535 (mean 4.15; Table 2). The web's value comes from counting the 25% imported food as trophic level 0; scaling the diet to 1 gives 4.23.
+- **Proposed fix:** Use 4.15 (mean of printed values) or 4.23.

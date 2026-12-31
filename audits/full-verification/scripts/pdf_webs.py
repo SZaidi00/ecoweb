@@ -328,5 +328,31 @@ def lape():
     g={'seabirds':[1],'baleen-whales':[2],'deep-diving-whales':[3],'killer-whales':[4],'small-dolphins-and-whales':[5],'swordfish-and-marlins':[6,7],'large-tunas':[8,10,11],'small-tunas':[9,12],'other-offshore-hunters':[13],'mackerels-and-wahoo':[14,15],'dolphinfish':[16],'pelagic-sharks':[17],'flyingfish':[18],'coastal-hunters':[19],'small-offshore-fishes':[20],'small-coastal-fishes':[21],'lanternfishes':[22],'large-midwater-fishes':[23],'sea-turtles':[24,25],'small-squids':[26],'large-squids':[27],'small-zooplankton':[28],'large-zooplankton':[29],'phytoplankton':[30],'detritus':[31]}
     q={k:B[k]*Q[k] or 1e-9 for k in B};tl={n:round(sum(T[str(k)]*q[str(k)] for k in v)/sum(q[str(k)] for k in v),2) for n,v in g.items()}
     compare('lesser-antilles-pelagic-ecopath',D,{str(k):n for n,v in g.items() for k in v},q,tol=6e-5,tl=tl)
+def bamboung():
+    import re
+    f=SRC+'/bamboung/src';t=subprocess.run(['pdftotext','-layout','-f','61','-l','64',f,'-'],capture_output=True,text=True).stdout
+    G=['Requins','Dauphins','Oiseaux','Raies','Otolithes','Barracudas','Grand capitaine','Vivaneaux','Tétrodon','Petit capitaine','Pompaneau','Carangues','Mâchoirons','Elops','Breton','Sole-langue','Sardinelle','Gerres','Ethmalose','Mulets','Pomadasys','Tilapias','Petits benthoph','Crevettes','Crabes','Macrobenthos','Meiobenthos','Zooplancton','Phytoplancton','Microphytobenth','Detritus','Import']
+    D={};base=0;hdrs=[]
+    for blk in re.split(r'mod[èe]le 2003 ',t)[1:]:
+        L=blk.split('\n');hdrs.append(L[0]);n=0;R={}
+        for l in L[1:]:
+            for g in G:
+                if l.strip().startswith(g):
+                    v=re.findall(r'(?<=\s)\d+(?:[.,]\d+)?(?=\s|$)',l[len(g):].replace(' + ','   ').replace(' +','  '));(v and g not in R) and R.__setitem__(g,[float(x.replace(',','.')) for x in v])
+        n=max(len(v) for v in R.values());bad={g:len(v) for g,v in R.items() if len(v)!=n}
+        if bad: print('ragged',n,bad)
+        for i in range(n): D[G[base+i]]={g:R[g][i] for g in R if R[g][i]}
+        base+=n
+    pages=t.split('\f')
+    for pg in pages[1:4]:
+        rows=[[float(x) for x in l.split()] for l in pg.split('\n') if re.fullmatch(r'\s*\d[\d.]*(\s+\d[\d.]*)+\s*',l)]
+        assert len(rows)==33,len(rows)
+        for i in range(len(rows[0])): D[G[base+i]]={G[r]:rows[r][i] for r in range(32) if rows[r][i]}
+        base+=len(rows[0])
+    print(hdrs,base);print({c:round(sum(d.values()),4) for c,d in D.items()})
+    ids=dict(zip(G,'sharks dolphins birds rays croakers-catfish barracudas threadfin snappers-groupers puffers-pompanos jacks-grunts puffers-pompanos jacks-grunts croakers-catfish ladyfish flatfish-moonies flatfish-moonies sardinellas small-benthic-fish ethmalose mullets small-benthic-fish tilapias small-benthic-fish shrimps crabs macrobenthos meiobenthos zooplankton phytoplankton microphytobenthos detritus'.split()))
+    for d in D.values(): d.pop('Import',None)
+    compare('bamboung',D,ids)
+    BQ=dict(zip(G,[.004*4.991,1,1,1,1.26*7.124,1.87*7.613,2.77*4.035,.76*4.83,1.22*6.153,1.24*9.493,.79*6.411,.75*20.308,7.01*9.729,1,.66*18.269,.8*6.513,1,3.35*13.636,1,1,1.88*9.939,1,1,1,1,1,1,1,1,1,1]))
 if __name__=='__main__':
     for f in sys.argv[2:]: globals()[f]()
