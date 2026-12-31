@@ -7,7 +7,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `west-hawaii-reefs` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `western-aleutians-otter-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `western-antarctic-peninsula` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `western-bering-sea` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `western-bering-sea` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `western-channel-ecopath` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `bialowieza-seasonal-vertebrate-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `chaco-serrano-fragmentation` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
@@ -49,12 +49,13 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/western-bering-sea.json`: 25 nodes, 156 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. All 156 links are in the authors' model (EcoBase 175), most weights equal; forage fish and squid diets differ from EcoBase but the printed level (3.4) fits the web. NOAA report table B5 still to be opened
-- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F045, F101
+- Source and links: PASS. NOAA report opened: 156 of 156 links and all weights rebuilt from Tables B5 and B2; Table 4 trophic levels match
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F045, F101, F138
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F045 (Low): Percentages in descriptions refer to one member of a pool, not the node shown
 - F101 (Low): Small wrong or garbled statements in descriptions
+- F138 (Low): Wrong 'largest' claims and one weight
 
 ## western-channel-ecopath
 

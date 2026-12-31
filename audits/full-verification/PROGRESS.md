@@ -9,9 +9,9 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 144 | 14 | 10 | 14 | 67 | 1 | 0 |
-| A. Web: citations and DOIs | 250 | 224 | 7 | 1 | 0 | 18 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 74 | 127 | 0 | 0 | 49 | 0 | 0 |
+| A. Web: source links and weights rebuilt | 250 | 145 | 16 | 10 | 13 | 66 | 0 | 0 |
+| A. Web: citations and DOIs | 250 | 229 | 7 | 1 | 0 | 13 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 74 | 132 | 0 | 0 | 44 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 215 | 16 | 1 | 0 | 18 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
-| **Total** | 6428 | 4878 | 435 | 14 | 14 | 1086 | 1 | 0 |
+| **Total** | 6428 | 4884 | 442 | 14 | 13 | 1075 | 0 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -31,7 +31,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | Herbivore densities match Table S1; fauna_data.csv is on Dryad (403) and paper text is closed |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | freeling-springs | data/webs/desert/freeling-springs.json | PARTIAL | Paper opened: basal links and the predator guild follow Table 2 as the note says, goby-snail links are in the text. Which taxa and isotope values belong to Freeling needs the Dryad file 10.5061/dryad.j18jt4n (login) |
-| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | DEFERRED | The 1995 article is only a page scan on PMC and the 1996 article's open copy is at ib.berkeley.edu, which this session cannot reach |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | PARTIAL | 1996 paper opened (scan, all 28 pages): Table 1, Table 2, Appendix lists, p. 405-414 observations all match. The link diagram, Figure 2 of the 1995 paper, is only a page scan on PMC behind a bot check, not opened |
 | namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PASS | Paper opened (PMC open data): all 55 weights equal Tables 3 and 4 exactly; every unweighted link and the lizard, lark and adder links are in the text |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | UNVERIFIED | Degre et al. 2006, Table 5 (sciencedirect.com, Estuar Coast Shelf Sci). Paywalled PDF needed |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | 197/197 links equal the pooled supplement table (supp2.py) |
@@ -162,7 +162,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | chatham-rise | data/webs/marine/chatham-rise.json | UNVERIFIED | Pinkerton 2013, Appendix 22 of the Chatham Rock Phosphate application (epa.govt.nz refuses) |
 | chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | PASS | 65 links rebuilt from Table S6 (559 links); self 20, within 60; TLs reproduce with the disclosed Table S8 fix |
 | danajon-reef | data/webs/marine/danajon-reef.json | PASS | 208 of 208 links rebuilt from EcoBase model 711 with 0 differences; biomasses and official levels match |
-| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | NEEDS FIXES | Paper opened: 28 of 41 links match Figure 9 (p. 683). 13 links and 3 nodes are not in that figure; they come from the database copy, and one of them looks like a misread line |
 | east-bass-strait | data/webs/marine/east-bass-strait.json | PARTIAL | Same groups as EcoBase 406, but that is the 2009 re-balanced version (squid, zooplankton and others changed), as the note says. FRDC report 2002-028 needed |
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | NEEDS FIXES | 12 links supported by Reid 2013/Marsh 2012; isotope figures match Table 3; densities and sightings belong to field E9, not E2 |
 | eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PASS | NOAA report opened: 179 of 179 links rebuilt from Table B4, one weight off by 0.003; self shares and Table 4 trophic levels match |
@@ -173,7 +173,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | NEEDS FIXES | 157 links and weights rebuilt exactly from Table S2 csv + Table 4; 1 disclosed tiny omission; 'Diet by weight' wording wrong |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | 119/119 links equal Table 2 (laytxt.py) |
 | french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | PASS | Paper opened: every drawn link and weight equals Table 1 p. 6; five self shares and all biomasses match Tables 3-4 (bottom fishes 377 confirmed from Fig. 1) |
-| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | UNVERIFIED | USGS Open-File Report 2012-1032, chapters 3-4 (pubs.usgs.gov, blocked here) |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PASS | USGS report opened (ch. 3-4): every feeding link follows the isotope text in sections 3.3.3 and 3.4; site depths, positions, core counts and abundance shares match Tables 3.1-3.2 and section 4.3 |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | PASS | 18 links match Table 4 and p. text for S_VesA; every isotope figure matches S1 Table |
 | gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | 183/183 links equal Table S2 pooled (greek.py) |
 | gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | 157/157 links equal the pooled supplement table (supp2.py) |
@@ -260,7 +260,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | PASS | 61 of 61 links equal Table A2 panel A (figshare 3553761, checksum matches); the one self share 0.16 left out as stated |
 | herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
-| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | PARTIAL | Every link rebuilt from the open Mangal copy, and Swan's Himalayan Journal article opened: it supports the aeolian half (debris, fungi, springtails, flies, spider, glacier flea). The 1961 Scientific American article itself not opened |
 | midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | UNVERIFIED | Hagvar & Pedersen 2015, Tables 1-3 (tandfonline.com, AAAR0014-046). Companion paper opened: its midge and springtail prey agree with the web |
 | nenets-tundra | data/webs/tundra/nenets-tundra.json | PASS | Every node and link matches the open GATEWAy copy one-to-one (gateway_1to1.py) |
 | qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | Figure 6 re-read (14, 22 and 37 prey as printed): 30 of 32 links right, 5 missing, 2 not in the source |
@@ -274,7 +274,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | PASS | Thesis Appendix 3.4 matrix rebuilt: 166 species, 2,082 links pool to exactly the 110 drawn links; all trophic levels recompute (caricaie.py) |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | NEEDS FIXES | All 2,537 cells rebuilt: 147 of 147 links match, levels right. Two text problems in the findings |
 | laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | FAIL | Appendix Table A1: all other diet shares match; caddisfly 0.17 should be 0.07, mayfly 0.60 should be bacteria |
-| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | NEEDS FIXES | 2004 paper opened: 36 of 37 links match Figure 4B; one link in the figure is missing and one link in the web is not in it. The 2001 paper itself not opened |
 | middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PASS | Paper opened: all 67 links follow Table 1 (or Fig. 2 for pirapita, as the note says); the macrophyte removal is the paper's own |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | UNVERIFIED | Walton et al. 2015, Tables 1-2 (digital.csic.es, blocked here) |
 | white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | PASS | 36/36 links equal Table S4 Sphagnum fen control (dl_misc.py) |
@@ -395,7 +395,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PASS | Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web |
 | magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | PASS | DOI matches; the GitHub deposit was opened |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
-| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | PASS | Both works found in Crossref with the same title, year and pages |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | PASS | Source document opened; title, authors, year and pages match |
 | serengeti | data/webs/grassland/serengeti.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
@@ -417,18 +417,18 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | chatham-rise | data/webs/marine/chatham-rise.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | danajon-reef | data/webs/marine/danajon-reef.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
-| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PASS | Mangal entry opened; GlobalWeb list gives the same reference and pages |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PASS | Source document opened; title, authors, year and pages match |
 | east-bass-strait | data/webs/marine/east-bass-strait.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PASS | Source document opened; title, authors, year and pages match |
 | eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | 0 DOI citation(s) match the record; source without DOI opened |
 | eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | PASS | 1 DOI citation(s) match the record; source without DOI opened |
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PARTIAL | DOI matches; the USGS report chapter (pubs.usgs.gov) not opened |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | PASS | Source document opened; title, authors, year and pages match |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PASS | Source document opened; title, authors, year and pages match |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
@@ -496,7 +496,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PASS | DOI citation matches Crossref; the Mangal entry was opened and names the same paper |
 | western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | PASS | EcoBase metadata opened: model number, name, year, groups, author and the cited report agree |
-| western-bering-sea | data/webs/marine/western-bering-sea.json | PARTIAL | 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | PASS | Source document opened; title, authors, year and pages match |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | PARTIAL | CEFAS report 125 confirmed by EcoBase 403; the 2006 thesis not opened |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | zenodo.8277940 does not exist |
@@ -523,14 +523,14 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | PARTIAL | 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | PASS | Source document opened; title, authors, year and pages match |
 | cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | Both given in the igraphdata manual that was opened |
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | PASS | 2 DOI citation(s) match the record; source without DOI opened |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | PASS | 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | PASS | 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
-| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
-| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PASS | Source document opened; title, authors, year and pages match |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PASS | Source document opened; title, authors, year and pages match |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | PASS | 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page) |
 | white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | PASS | 2 DOI citation(s) match the record; source without DOI opened |
 
@@ -541,7 +541,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | australian-brown-web | data/webs/desert/australian-brown-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | freeling-springs | data/webs/desert/freeling-springs.json | NEEDS FIXES | See F125 |
-| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | NEEDS FIXES | See F091 |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | NEEDS FIXES | See F091, F143 |
 | namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | PASS | All text read and recomputed from the web; source table opened. |
 | aiguillon-cove | data/webs/estuary/aiguillon-cove.json | NEEDS FIXES | See F064, F076 |
 | apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
@@ -650,7 +650,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | NEEDS FIXES | See F096, F105 |
 | schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | PASS | All text read and recomputed from the web; source table opened. |
-| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | NEEDS FIXES | See F078, F096 |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | NEEDS FIXES | See F078, F096, F139 |
 | serengeti | data/webs/grassland/serengeti.json | NEEDS FIXES | See F115 |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | NEEDS FIXES | See F064, F079, F090 |
 | aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | NEEDS FIXES | See F098 |
@@ -672,18 +672,18 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | chatham-rise | data/webs/marine/chatham-rise.json | NEEDS FIXES | See F064, F079, F085, F090, F100 |
 | chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | PASS | All text read and recomputed from the web; source table opened. |
 | danajon-reef | data/webs/marine/danajon-reef.json | NEEDS FIXES | See F079, F088 |
-| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | NEEDS FIXES | See F141 |
 | east-bass-strait | data/webs/marine/east-bass-strait.json | NEEDS FIXES | See F079, F085, F100 |
 | east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | NEEDS FIXES | See F021, F085 |
-| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | NEEDS FIXES | See F138 |
 | eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | PASS | All text read and recomputed from the web; source table opened. |
 | eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | NEEDS FIXES | See F023 |
 | faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
-| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | NEEDS FIXES | See F046, F064, F095 |
-| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | NEEDS FIXES | See F046, F064, F095, F137 |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | NEEDS FIXES | See F143 |
 | guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | NEEDS FIXES | See F020 |
 | gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
@@ -751,7 +751,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | NEEDS FIXES | See F098 |
 | western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | NEEDS FIXES | See F098, F102 |
-| western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101 |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | NEEDS FIXES | See F045, F101, F138 |
 | western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | NEEDS FIXES | See F108 |
 | bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | NEEDS FIXES | See F085 |
 | chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | NEEDS FIXES | See F097, F127 |
@@ -770,7 +770,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | NEEDS FIXES | See F098 |
 | herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | NEEDS FIXES | See F093 |
-| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | NEEDS FIXES | See F090, F096 |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | NEEDS FIXES | See F090, F096, F143 |
 | midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | NEEDS FIXES | See F090, F129 |
 | nenets-tundra | data/webs/tundra/nenets-tundra.json | NEEDS FIXES | See F093, F103 |
 | qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | NEEDS FIXES | See F046, F096, F123, F124 |
@@ -778,14 +778,14 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | NEEDS FIXES | See F093 |
 | zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | PASS | All text read and recomputed from the web; source table opened. |
 | baia-da-onca | data/webs/wetland/baia-da-onca.json | PASS | All text read and recomputed from the web; source table opened. |
-| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | NEEDS FIXES | See F056, F064 |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | NEEDS FIXES | See F056, F064, F140 |
 | cypress-wetland | data/webs/wetland/cypress-wetland.json | PASS | All text read and recomputed from the web; source table opened. |
 | florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | PASS | All text read and recomputed from the web; source table opened. |
 | grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | NEEDS FIXES | See F035 |
 | hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | NEEDS FIXES | See F133, F134 |
 | laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | NEEDS FIXES | See F104 |
-| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | NEEDS FIXES | See F142 |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | NEEDS FIXES | See F135, F136 |
 | veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | NEEDS FIXES | See F055 |
 | white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | NEEDS FIXES | See F064, F075, F090 |
 

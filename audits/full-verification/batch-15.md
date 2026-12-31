@@ -8,8 +8,8 @@ Webs 141-150 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `eritrea-reef-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `falkland-shelf-squid-ewe` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `faroe-shelf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `french-frigate-shoals` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
-| `gom-seep-macrobenthos` | **UNVERIFIED** | UNVERIFIED | PARTIAL | PARTIAL | PASS |
+| `french-frigate-shoals` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
+| `gom-seep-macrobenthos` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `guaymas-seep-clam-bed` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `gulf-of-corinth-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `gulf-of-gabes-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
@@ -56,22 +56,24 @@ Webs 141-150 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/french-frigate-shoals.json`: 15 nodes, 42 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Model_of_a_coral_reef_ecosystem.pdf, Table 1 p. 6 (georgehbalazs.com, blocked here)
-- Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F046, F064, F095
+- Source and links: PASS. Paper opened: every drawn link and weight equals Table 1 p. 6; five self shares and all biomasses match Tables 3-4 (bottom fishes 377 confirmed from Fig. 1)
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F046, F064, F095, F137
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F046 (Medium): Descriptions make false claims about who eats whom
 - F064 (High): Biomass is shown in the wrong unit for 16 webs (285 nodes)
 - F095 (Medium): Reef fishes text describes a different fish group
+- F137 (Low): Text claims the paper does not make
 
 ## gom-seep-macrobenthos
 
 `data/webs/marine/gom-seep-macrobenthos.json`: 16 nodes, 28 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. USGS Open-File Report 2012-1032, chapters 3-4 (pubs.usgs.gov, blocked here)
-- Citations: PARTIAL. DOI matches; the USGS report chapter (pubs.usgs.gov) not opened
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. USGS report opened (ch. 3-4): every feeding link follows the isotope text in sections 3.3.3 and 3.4; site depths, positions, core counts and abundance shares match Tables 3.1-3.2 and section 4.3
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F143
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F143 (Low): Small slips against the papers
 
 ## guaymas-seep-clam-bed
 

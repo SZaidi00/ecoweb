@@ -39,12 +39,13 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/high-himalaya-aeolian.json`: 25 nodes, 30 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
+- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy, and Swan's Himalayan Journal article opened: it supports the aeolian half (debris, fungi, springtails, flies, spider, glacier flea). The 1961 Scientific American article itself not opened
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F090, F096
+- Text: NEEDS FIXES. See F090, F096, F143
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F090 (Low): Decomposers placed at level 1 here but at level 2 elsewhere
 - F096 (Medium): Descriptions that give an animal the wrong name or group
+- F143 (Low): Small slips against the papers
 
 ## midtdalsbreen-pioneer
 

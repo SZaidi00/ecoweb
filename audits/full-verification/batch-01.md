@@ -7,7 +7,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 | `australian-brown-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
 | `chihuahuan-rabbit-carrion` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `freeling-springs` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `gulf-of-california-islands` | **NEEDS FIXES** | DEFERRED | PASS | NEEDS FIXES | PASS |
+| `gulf-of-california-islands` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `namib-fog-oasis` | **PASS** | PASS | PASS | PASS | PASS |
 | `aiguillon-cove` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `apalachicola-bay-ewe` | **PASS** | PASS | PASS | PASS | PASS |
@@ -48,11 +48,12 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 
 `data/webs/desert/gulf-of-california-islands.json`: 17 nodes, 27 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: DEFERRED. The 1995 article is only a page scan on PMC and the 1996 article's open copy is at ib.berkeley.edu, which this session cannot reach
+- Source and links: PARTIAL. 1996 paper opened (scan, all 28 pages): Table 1, Table 2, Appendix lists, p. 405-414 observations all match. The link diagram, Figure 2 of the 1995 paper, is only a page scan on PMC behind a bot check, not opened
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F091
+- Text: NEEDS FIXES. See F091, F143
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F091 (Low): Trophic levels that do not fit the web's own links, not mentioned
+- F143 (Low): Small slips against the papers
 
 ## namib-fog-oasis
 

@@ -4,14 +4,14 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `culbin-sands-lagoon` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
+| `culbin-sands-lagoon` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `cypress-wetland` | **PASS** | PASS | PASS | PASS | PASS |
 | `florida-keys-mangrove-island-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `grand-caricaie-cladietum-control` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `hwange-plankton-metaweb` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `laramie-basin-saline-wetlands` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
-| `los-monegros-salt-lakes` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `middle-parana-floodplain` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
+| `los-monegros-salt-lakes` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
+| `middle-parana-floodplain` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `veta-la-palma-wetland` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
 | `white-river-peatland-soils` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
@@ -19,12 +19,13 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/culbin-sands-lagoon.json`: 24 nodes, 63 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Mendonca et al. 2009, Zool Stud 48:196 (zoolstud.sinica.edu.tw, blocked here)
-- Citations: PARTIAL. 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F056, F064
+- Source and links: PASS. Paper opened: every weighted and qualitative diet link equals Table 2 (p. 207) and Table 3; the bird links and biomasses come from Mendonca 2007b, Scientia Marina, still to be opened
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F056, F064, F140
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F056 (Low): Misspelt Latin and common names shown without a note
 - F064 (High): Biomass is shown in the wrong unit for 16 webs (285 nodes)
+- F140 (Low): Small slips against the paper's tables
 
 ## cypress-wetland
 
@@ -80,19 +81,22 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/los-monegros-salt-lakes.json`: 15 nodes, 37 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: NEEDS FIXES. 2004 paper opened: 36 of 37 links match Figure 4B; one link in the figure is missing and one link in the web is not in it. The 2001 paper itself not opened
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F142
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F142 (Medium): One link differs from the figure the note says was checked link by link
 
 ## middle-parana-floodplain
 
 `data/webs/wetland/middle-parana-floodplain.json`: 24 nodes, 67 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Paper PDF on ri.conicet.gov.ar needed (Table 1)
-- Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. Paper opened: all 67 links follow Table 1 (or Fig. 2 for pirapita, as the note says); the macrophyte removal is the paper's own
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F135, F136
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F135 (Medium): Six descriptions and the note misread the paper's Fig. 2 diet shares
+- F136 (Medium): Three fishes carry another fish's local name
 
 ## veta-la-palma-wetland
 

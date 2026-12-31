@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (22)
+## High (23)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -150,7 +150,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Cornaby 1974, Fig. 1 lower panel, p. 54 (paper opened on Zenodo 10740541): a solid arrow runs from Scarabaeids to Formicids, i.e. ants eating scarab beetles, and the caption says a solid line is one feeding observation. The web has no scarab-to-ant link and does not say so. The web draws toad-carrion -> dipteran-eggs; the figure has no arrow from the toad to 'eggs' (eggs do not feed), only eggs -> Staphylinids. The other 15 links match.
 - **Proposed fix:** Add scarab -> ant links (Deltochilum and other scarabs to the ant nodes, stating the source gives groups only) and remove toad-carrion -> dipteran-eggs, or show eggs as a stage without a feeding link and say so.
 
-## Medium (39)
+### F141. Thirteen links and three groups are not in the figure the note cites
+
+- **Where:** del-mar-kelp-bed-web
+- **Evidence:** The note says the food web 'is Figure 9 on page 683', keeps 'the 21 source nodes' and says plankton and detritus are pooled 'as the source does'. Figure 9 (read at 600 dpi) has 18 boxes: no phytoplankton, no zooplankton, no detritus. Its arrows give 28 links, all in the web. The other 13 are only in the database copy: phytoplankton and detritus -> zooplankton; detritus -> both urchins; phytoplankton and detritus -> puffball sponge; detritus and zooplankton -> piddock; phytoplankton and zooplankton -> sea squirt; detritus -> hermit crab; zooplankton and purple urchin -> Tealia anemone. The last one looks like a misreading: the two lines that leave the bottom of the Tealia box line up with the arrows from Astrometis and Dermasterias to the purple urchin, passing behind it (slopes 0.88/0.84 and 0.65/0.66). The paper's text on Tealia (p. 681) says nothing about it eating urchins. The web's text says the anemone 'catches ... also purple urchins' and that the urchin is 'eaten by 5 hunters'.
+- **Proposed fix:** Remove purple-sea-urchin -> tealia-anemone unless another source supports it, and fix both descriptions and the levels above it. For the other 12 links and 3 nodes, say plainly that they come from the database, not the figure, and set the badge to composite if they cannot be found in the paper.
+
+## Medium (40)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -386,7 +392,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** iNaturalist names (checked 2026-12-31): Megaleporinus (Leporinus) obtusidens = Boga; Schizodon borellii = Boga lisa; Cyphocharax platanus = Manyayerba; Curimbata is a name of Prochilodus lineatus. The web shows 'Boga de la laguna (Leporinus obtusidens)', 'Boga (Schizodon borellii)' and 'Curimbata (Cyphocharax platanus)'. It also says L. obtusidens is 'now often placed in Arhinolemur'; current records use Megaleporinus obtusidens. The Latin names and links are right.
 - **Proposed fix:** Rename to Boga (Megaleporinus obtusidens), Boga lisa (Schizodon borellii) and Manyayerba or 'Cyphocharax platanus'; fix the genus sentence.
 
-## Low (77)
+### F142. One link differs from the figure the note says was checked link by link
+
+- **Where:** los-monegros-salt-lakes
+- **Evidence:** Figure 4B, 1994/95 (Alcorlo 2004, p. 46): clay with bacteria -> Fabrea salina is drawn and is missing from the web. Detritus -> Hexarthra fennica is in the web and is not drawn; Hexarthra receives only clay with bacteria, algae and Fabrea there, and only clay and algae in the 1995/96 panel. Counting the figure's arrows gives 38, the number in Table 4. The web follows the database copy of the 2001 paper, but the note says the links were 'cross-checked link-by-link against Figure 4B'. The note and agabus-nebulosus also report an Agabus cannibalism arrow; that curve is the Nematoda -> Agabus arrow, cut in two by the '1994/95' label (Table 4 counts one cannibal, Hexarthra).
+- **Proposed fix:** Check the 2001 paper's matrix. If it agrees with Figure 4B, swap the link and recompute the levels of Hexarthra, Branchinectella and Agabus. Delete the two sentences about Agabus cannibalism.
+
+## Low (78)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -849,3 +861,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** culbin-sands-lagoon
 - **Evidence:** harpacticoids: 'most important prey by volume for five of the lagoon's fish'; Table 2 has them first for four (90, 85, 80 and 40%), and they are 10-15% elsewhere. eurydice-pulchra: '5% of brown shrimp stomach volume'; Table 2 prints 5% for all 'others' together. Table 3 lists unidentified nemerteans as 12.13% of brown shrimp prey by number (43.33% of stomachs); the web leaves them out without saying so.
 - **Proposed fix:** Fix the two sentences and add the nemertean omission to the note.
+
+### F143. Small slips against the papers
+
+- **Where:** high-himalaya-aeolian,gom-seep-macrobenthos,gulf-of-california-islands
+- **Evidence:** high-himalaya: two passages in quotation marks are reworded ('living on the bare rubble ... surviving'; the article prints 'could live on the bare rubble ... surviving'; 'is supplied by air-borne nutrients' starts the quote before the article's 'life is supplied'). gom-seep note: AC601 depth '~2,384-2,391 m'; Table 3.1 has one core, 2,391 m. gulf-of-california nesting-seabirds: western grebe is listed in the 1996 paper (p. 403) only among beached carcasses, not among the colony birds on p. 405.
+- **Proposed fix:** Quote exactly; use 2,391 m; move western grebe out of the nesting list.

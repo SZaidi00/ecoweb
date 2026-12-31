@@ -8,10 +8,10 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `chatham-rise` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
 | `chengjiang-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `danajon-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `del-mar-kelp-bed-web` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `east-bass-strait` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `east-scotia-ridge-vents` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `eastern-bering-sea` | **UNVERIFIED** | UNVERIFIED | PARTIAL | PARTIAL | PASS |
+| `eastern-bering-sea` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `eastern-chukchi-sea` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `eastern-scotian-shelf-1980` | **PASS** | PASS | PASS | PASS | PASS |
 
@@ -65,10 +65,11 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/del-mar-kelp-bed-web.json`: 21 nodes, 41 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PASS. Mangal entry opened; GlobalWeb list gives the same reference and pages
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: NEEDS FIXES. Paper opened: 28 of 41 links match Figure 9 (p. 683). 13 links and 3 nodes are not in that figure; they come from the database copy, and one of them looks like a misread line
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F141
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F141 (High): Thirteen links and three groups are not in the figure the note cites
 
 ## east-bass-strait
 
@@ -97,10 +98,11 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/eastern-bering-sea.json`: 25 nodes, 179 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. EcoBase 183 is a coarser 25-group version, so no cell check. NOAA TM NMFS-AFSC-130 Table B4 needed
-- Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. NOAA report opened: 179 of 179 links rebuilt from Table B4, one weight off by 0.003; self shares and Table 4 trophic levels match
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F138
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F138 (Low): Wrong 'largest' claims and one weight
 
 ## eastern-chukchi-sea
 

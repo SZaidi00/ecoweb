@@ -6,7 +6,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 |---|---|---|---|---|---|
 | `magellanic-rabbit-steppe` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `schiermonnikoog-soil-succession` | **PASS** | PASS | PASS | PASS | PASS |
-| `scotch-broom-silwood` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
+| `scotch-broom-silwood` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `serengeti` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `shortgrass-prairie` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `aleutian-islands-1963` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -39,12 +39,13 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/grassland/scotch-broom-silwood.json`: 20 nodes, 49 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Memmott et al. 2000, Appendix I pp. 13-15 (paywalled at the publisher)
-- Citations: PASS. Both works found in Crossref with the same title, year and pages
-- Text: NEEDS FIXES. See F078, F096
+- Source and links: PASS. Paper opened: Appendix 1 rebuilt as 154 taxa and 370 links; 16 within pools, 354 across, 49 of 49 pooled links
+- Citations: PASS. Source document opened; title, authors, year and pages match
+- Text: NEEDS FIXES. See F078, F096, F139
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F078 (Medium): More webs marked empirical although their diets come from several studies
 - F096 (Medium): Descriptions that give an animal the wrong name or group
+- F139 (Low): Two descriptions contradict the appendix
 
 ## serengeti
 
