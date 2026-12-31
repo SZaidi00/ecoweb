@@ -21,10 +21,11 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 - Source and links: PASS. All 1,098 nodes and 21,956 links parsed; 194 of 194 pooled links, all pool counts, levels and the 1,585 local rows reproduce
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F084, F085
+- Text: NEEDS FIXES. See F084, F085, F146
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F084 (Low): Node-kind count in the source note is wrong
 - F085 (Low): Empty, garbled or out-of-date passages in source notes
+- F146 (Low): More small name and wording slips
 
 ## sao-paulo-tide-pool-cgp3
 

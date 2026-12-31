@@ -50,7 +50,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/beaufort-sea.json`: 25 nodes, 162 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Suprenand et al. 2018 report (digitalcommons.usf.edu, blocked here)
+- Source and links: UNVERIFIED. Suprenand et al. 2018 report, PDF at digitalcommons.usf.edu/msc_facpub/261 (the site refuses downloads, 403)
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F045
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

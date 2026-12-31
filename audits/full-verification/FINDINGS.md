@@ -404,7 +404,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** small-pelagics: 'The pelagic fish consumed annually by the top predators amount to about 1.13 t for the whole 750 km2 gulf'. The abstract (p. 215) and p. 224 give about 1133 t; the paper's own rates agree: carangids 0.65 + birds 0.64 + dolphins 0.22 = 1.51 g/m2 x 750 km2 = 1,133 t.
 - **Proposed fix:** Write 'about 1,133 t'.
 
-## Low (79)
+## Low (81)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -879,3 +879,15 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** jiron-dog-carrion
 - **Evidence:** ants: 'draws at two levels with dashed lines'; only the arrow to the carcass is dashed, the one to the fly larvae is solid. The paper's text (p. 163) also lists chilopods (centipedes) among the predators; they are not in the figure and the note does not say they were left out.
 - **Proposed fix:** Correct the ants text and add a sentence on chilopods.
+
+### F146. More small name and wording slips
+
+- **Where:** santa-barbara-kelp-forest,bandon-bay,mont-saint-michel-bay,rio-de-la-plata,tapong-bay-lagoon-ecopath
+- **Evidence:** santa-barbara sea-stars: 'pink sea star (P. giganteus), purple sea star (P. brevispinus)'; iNaturalist gives Giant Sea Star and Giant Pink Sea Star (the atlas's own Del Mar web also calls brevispinus the pink one). bandon-bay ponyfish: 'six ... leiognathid fishes' includes Pentaprion longimanus, the longfin silverbiddy, a mojarra (Gerreidae). mont-saint-michel carnivorous-macrobenthos: 'largest wild consumer biomass in the bay (13.6 t/km2)'; slipper limpets are 91.1 in the same web and are not farmed. rio-de-la-plata: 'Narrowmose smoothhound', twice, should be 'narrownose'. tapong detritus: '15 of the 15 animal groups eat it'.
+- **Proposed fix:** Correct the names; say 'after the invasive slipper limpet'; write 'all 15'.
+
+### F147. Dead matter is described as 'released from predation' and likely to 'increase'
+
+- **Where:** packages/cascade/src/cascade.ts:154
+- **Evidence:** Removing each node of every web in turn gives this sentence for detritus, carrion or leaf litter in 2,342 cases. A dead pool is not preyed on.
+- **Proposed fix:** Use a separate sentence for non-living nodes, for example 'less of it would be eaten'.

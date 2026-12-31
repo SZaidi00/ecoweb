@@ -12,7 +12,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `seine-southern-channel` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sirinhaem-estuary` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `st-marks-seagrass-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `tapong-bay-lagoon-ecopath` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `tapong-bay-lagoon-ecopath` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `terminos-seagrass-mangrove` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
 ## pearl-river-estuary
@@ -46,7 +46,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 - Source and links: FAIL. Table 2A read from the page picture: shrimps->adult weakfish 0.171 drawn as zooplankton; 3 links not in source, 2 missing, 2 more wrong weights (rio_plata.py)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F042, F056, F078, F085, F096
+- Text: NEEDS FIXES. See F042, F056, F078, F085, F096, F146
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F041 (High): Adult striped weakfish is drawn eating plankton; the source says shrimps (17%)
 - F042 (Medium): Several diet percentages in the descriptions are wrong
@@ -54,6 +54,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 - F078 (Medium): More webs marked empirical although their diets come from several studies
 - F085 (Low): Empty, garbled or out-of-date passages in source notes
 - F096 (Medium): Descriptions that give an animal the wrong name or group
+- F146 (Low): More small name and wording slips
 
 ## san-simon-bay
 
@@ -108,8 +109,9 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
 - Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F146
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F146 (Low): More small name and wording slips
 
 ## terminos-seagrass-mangrove
 

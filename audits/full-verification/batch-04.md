@@ -69,9 +69,10 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 - Source and links: PASS. 59/59 links equal Table 3 (humboldt_msm.py)
 - Citations: PASS. 1 DOI citation(s) match the record; source without DOI opened
-- Text: NEEDS FIXES. See F091
+- Text: NEEDS FIXES. See F091, F146
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F091 (Low): Trophic levels that do not fit the web's own links, not mentioned
+- F146 (Low): More small name and wording slips
 
 ## narragansett-bay
 

@@ -11,7 +11,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 |---|---|---|---|---|---|---|---|---|
 | A. Web: source links and weights rebuilt | 250 | 146 | 16 | 10 | 13 | 65 | 0 | 0 |
 | A. Web: citations and DOIs | 250 | 230 | 7 | 1 | 0 | 12 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 74 | 133 | 0 | 0 | 43 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 74 | 134 | 0 | 0 | 42 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 215 | 16 | 1 | 0 | 18 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -19,8 +19,8 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B3, B7, B9. Commands and rules | 11 | 9 | 2 | 0 | 0 | 0 | 0 | 0 |
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
-| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
-| **Total** | 6428 | 4886 | 443 | 14 | 13 | 1072 | 0 | 0 |
+| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 255 | 30 | 0 | 0 | 656 | 0 | 0 |
+| **Total** | 6428 | 4889 | 444 | 14 | 13 | 1068 | 0 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -39,7 +39,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | Web diets return all 17 trophic levels printed in the journal supplement; main-text Table 3 itself (link.springer.com/article/10.1007/s10750-017-3300-6/tables/3) needs idp.springer.com |
 | bamboung | data/webs/estuary/bamboung.json | PASS | 205 links rebuilt from Annexe 5; only the 2 disclosed trace links undrawn |
 | bandon-bay | data/webs/estuary/bandon-bay.json | PASS | All 137 links rebuilt from Table 5 (2016) of the open paper: 0 different; all 26 trophic levels reproduced |
-| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | PARTIAL | 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) still to be opened |
+| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | PARTIAL | 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) refuses downloads, 403 |
 | brouage-mudflat | data/webs/estuary/brouage-mudflat.json | PASS | all shares recomputed from Table 6 flows; 0 differences |
 | caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | PASS | 71 of 71 links, biomasses and levels equal EcoBase model 189 |
 | cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -144,14 +144,14 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | serengeti | data/webs/grassland/serengeti.json | PASS | Transcription has 86 nodes and 547 links as published; 65 of 65 drawn links match, 0 missing or extra |
 | shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | PARTIAL | 38 links match Olff 2009 Fig 5a; Hunt 1987 and van Altena Table A1 (biomass) not opened |
 | aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | PASS | 179 of 179 links rebuilt from EcoBase model 252 with 0 differences; biomasses and official levels match |
-| angola-shelf | data/webs/marine/angola-shelf.json | PARTIAL | 116/116 links equal the open Web of Life copy FW_003 (127 cells); the paper itself (scientiamarina.revistas.csic.es) still to be opened |
+| angola-shelf | data/webs/marine/angola-shelf.json | PARTIAL | 116/116 links equal the open Web of Life copy FW_003 (127 cells); the paper itself (doi 10.3989/scimar.2011.75n2309) could not be opened: the journal site's certificate fails |
 | azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | NEEDS FIXES | Draft diets in Data Sheet 1 are transcribed correctly, but the finished table (Supp. Table 1) is open and differs: 12 links missing, 5 extra, 25 weights off (azores.py) |
 | baffin-bay | data/webs/marine/baffin-bay.json | PASS | 127 of 127 links agree with the authors' model (EcoBase 763) within printed rounding; 4 shares of 0.005 or less print as 0 in the report |
 | baltic-sea | data/webs/marine/baltic-sea.json | NEEDS FIXES | 48 links rebuilt from Table S2: weights match; 2 undisclosed tiny omissions. |
 | banc-darguin | data/webs/marine/banc-darguin.json | NEEDS FIXES | 188 links rebuilt from Table S2: weights match within 0.0026; 10 undisclosed tiny omissions. |
 | barents-sea | data/webs/marine/barents-sea.json | NEEDS FIXES | 146 of 147 links agree with the authors' 1995 model (EcoBase 64); cod is probably missing saithe. Table 4 of CEFAS report 117 still to be opened |
 | barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | PASS | 59/59 links equal Table S4, balanced model (dl_misc.py) |
-| beaufort-sea | data/webs/marine/beaufort-sea.json | UNVERIFIED | Suprenand et al. 2018 report (digitalcommons.usf.edu, blocked here) |
+| beaufort-sea | data/webs/marine/beaufort-sea.json | UNVERIFIED | Suprenand et al. 2018 report, PDF at digitalcommons.usf.edu/msc_facpub/261 (the site refuses downloads, 403) |
 | bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | PASS | 98/98 links equal my own tracing of Fig. 2; inflows add to the printed totals (detritus line moved to moray eels is disclosed) |
 | burgess-shale-web | data/webs/marine/burgess-shale-web.json | PASS | 72 links rebuilt from Table S7 (771 links); self 5, within 12; TLs match |
 | cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -276,7 +276,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | FAIL | Appendix Table A1: all other diet shares match; caddisfly 0.17 should be 0.07, mayfly 0.60 should be bacteria |
 | los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | NEEDS FIXES | 2004 paper opened: 36 of 37 links match Figure 4B; one link in the figure is missing and one link in the web is not in it. The 2001 paper itself not opened |
 | middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | PASS | Paper opened: all 67 links follow Table 1 (or Fig. 2 for pirapita, as the note says); the macrophyte removal is the paper's own |
-| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | UNVERIFIED | Walton et al. 2015, Tables 1-2 (digital.csic.es, blocked here) |
+| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | UNVERIFIED | Walton et al. 2015, Tables 1-2 (digital.csic.es handle 10261/122436 shows a bot check) |
 | white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | PASS | 36/36 links equal Table S4 Sphagnum fen control (dl_misc.py) |
 
 ## A. Web: citations and DOIs (250)
@@ -548,7 +548,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | NEEDS FIXES | See F047 |
 | bahia-malaga | data/webs/estuary/bahia-malaga.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | bamboung | data/webs/estuary/bamboung.json | PASS | All text read and recomputed from the web; source table opened. |
-| bandon-bay | data/webs/estuary/bandon-bay.json | NEEDS FIXES | See F056, F098, F121 |
+| bandon-bay | data/webs/estuary/bandon-bay.json | NEEDS FIXES | See F056, F098, F121, F146 |
 | barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | NEEDS FIXES | See F112 |
 | brouage-mudflat | data/webs/estuary/brouage-mudflat.json | NEEDS FIXES | See F064 |
 | caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | NEEDS FIXES | See F039, F040, F076, F078, F088 |
@@ -573,20 +573,20 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | NEEDS FIXES | See F079 |
 | mondego-benthic | data/webs/estuary/mondego-benthic.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | NEEDS FIXES | See F091 |
+| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | NEEDS FIXES | See F091, F146 |
 | narragansett-bay | data/webs/estuary/narragansett-bay.json | PASS | All text read and recomputed from the web; source table opened. |
 | nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | PASS | All text read and recomputed from the web; source table opened. |
 | pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | NEEDS FIXES | See F088 |
 | pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | NEEDS FIXES | See F048, F077, F098, F132 |
 | port-phillip-bay | data/webs/estuary/port-phillip-bay.json | NEEDS FIXES | See F076, F078, F088 |
-| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | NEEDS FIXES | See F042, F056, F078, F085, F096 |
+| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | NEEDS FIXES | See F042, F056, F078, F085, F096, F146 |
 | san-simon-bay | data/webs/estuary/san-simon-bay.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | seine-southern-channel | data/webs/estuary/seine-southern-channel.json | NEEDS FIXES | See F064 |
 | sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | NEEDS FIXES | See F098 |
 | st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
+| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | NEEDS FIXES | See F146 |
 | terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | NEEDS FIXES | See F019 |
 | xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | NEEDS FIXES | See F064 |
@@ -728,7 +728,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | NEEDS FIXES | See F109 |
 | san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | NEEDS FIXES | See F048, F101 |
 | sanak-intertidal | data/webs/marine/sanak-intertidal.json | PASS | All text read and recomputed from the web; source table opened. |
-| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | NEEDS FIXES | See F084, F085 |
+| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | NEEDS FIXES | See F084, F085, F146 |
 | sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | NEEDS FIXES | See F047, F089 |
 | sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | NEEDS FIXES | See F011, F083, F089 |
 | sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |

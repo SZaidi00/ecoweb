@@ -102,7 +102,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/veta-la-palma-wetland.json`: 25 nodes, 84 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Walton et al. 2015, Tables 1-2 (digital.csic.es, blocked here)
+- Source and links: UNVERIFIED. Walton et al. 2015, Tables 1-2 (digital.csic.es handle 10261/122436 shows a bot check)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F055
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

@@ -86,7 +86,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/angola-shelf.json`: 25 nodes, 116 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. 116/116 links equal the open Web of Life copy FW_003 (127 cells); the paper itself (scientiamarina.revistas.csic.es) still to be opened
+- Source and links: PARTIAL. 116/116 links equal the open Web of Life copy FW_003 (127 cells); the paper itself (doi 10.3989/scimar.2011.75n2309) could not be opened: the journal site's certificate fails
 - Citations: PASS. 1 DOI citation(s) match the record; source without DOI opened
 - Text: NEEDS FIXES. See F101
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

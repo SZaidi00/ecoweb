@@ -21,17 +21,18 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 - Source and links: PASS. All 137 links rebuilt from Table 5 (2016) of the open paper: 0 different; all 26 trophic levels reproduced
 - Citations: PASS. 1 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: NEEDS FIXES. See F056, F098, F121
+- Text: NEEDS FIXES. See F056, F098, F121, F146
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F056 (Low): Misspelt Latin and common names shown without a note
 - F098 (Low): 198 descriptions open by only repeating the node's name
 - F121 (Low): The note says croakers eat 5% crabs; the paper and the web both say 10%
+- F146 (Low): More small name and wording slips
 
 ## barnegat-bay-ewe
 
 `data/webs/estuary/barnegat-bay-ewe.json`: 25 nodes, 102 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: PARTIAL. 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) still to be opened
+- Source and links: PARTIAL. 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) refuses downloads, 403
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F112
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

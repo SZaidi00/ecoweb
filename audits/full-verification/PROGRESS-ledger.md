@@ -24,7 +24,7 @@
 | L226 opitz-caribbean-reef |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L227 opitz-caribbean-reef (blocked) |  | PASS | Web of Life FW_008 opened: 3,313 links, 249 groups, shares per eater add to 0.05-1.83, all as stated |
 | L228 moorea-metabarcoding |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
-| L229 moorea-metabarcoding (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L229 moorea-metabarcoding (blocked) |  | PASS | Re-tested 2026-12-31: datadryad.org refuses the data set (403). Reason still true |
 | L230 roopnarine-greater-antilles |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L231 roopnarine-greater-antilles (blocked) |  | NEEDS FIXES | Reason partly wrong: the Mangal copy has 3,766/3,874/4,105 rows and all are unique; the ledger says duplicates leave 3,057/3,353/3,610. Four sharks do lack links, as stated |
 | L232 moorea-tiahura |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
@@ -166,7 +166,7 @@
 | L368 greenland-deglaciation-ponds |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L369 young-sound-pelagic |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L370 northeast-greenland-epibenthic |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
-| L371 northeast-greenland-epibenthic (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L371 northeast-greenland-epibenthic (blocked) |  | PASS | Re-tested 2026-12-31: Zenodo 21511350 still holds only the isotope CSV (plus a new copy of the paper, 22251731). Reason still true |
 | L372 vatnajokull-nunataks |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L373 icelandic-waters-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L374 hengill-stream-webs |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -908,7 +908,7 @@
 | L1110 eastern-tropical-pacific-tuna-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1111 central-north-pacific-pelagic-ecopath |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L1112 western-pacific-warm-pool-ewe |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
-| L1113 western-pacific-warm-pool-ewe (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1113 western-pacific-warm-pool-ewe (blocked) |  | PASS | Re-tested 2026-12-31: meetings.wcpfc.int answers 511 with a browser challenge for both files. Reason still true |
 | L1114 tropical-indian-ocean-pelagic-ecopath |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L1115 clarion-clipperton-nodule-web |  | PARTIAL | Paths, DOIs and every number agree with the linked note file. The judgement behind the decision not re-made |
 | L1116 ardovska-cave-predator-web |  | PASS | Paper opened (PMC7925651): gut contents of five predators only. Reason holds |
