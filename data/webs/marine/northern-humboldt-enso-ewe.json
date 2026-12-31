@@ -1,0 +1,970 @@
+{
+  "meta": {
+    "id": "northern-humboldt-enso-ewe",
+    "name": "Northern Humboldt Current",
+    "location": "Coast of Peru, south-east Pacific",
+    "biome": "marine",
+    "lat": -10.0,
+    "lng": -78.6,
+    "provenance": "composite",
+    "tagline": "Cold, rich water off Peru grows the anchoveta that feeds seabirds, sea lions, hake and people",
+    "citations": [
+      "Tam, J., Taylor, M.H., Blaskovic, V., Espinoza, P., Ballón, R.M., Díaz, E., Wosnitza-Mendo, C., Argüelles, J., Purca, S., Ayón, P., Quipuzcoa, L., Gutiérrez, D., Goya, E., Ochoa, N. & Wolff, M. (2008). Trophic modeling of the Northern Humboldt Current Ecosystem, Part I: Comparing trophic linkages under La Niña and El Niño conditions. Progress in Oceanography 79(2–4): 352–365. https://doi.org/10.1016/j.pocean.2008.10.007"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.pocean.2008.10.007",
+    "licenseNote": "Source & rights: Tam et al. (2008). The diets are its Table 3, and trophic levels, biomass and eating rates are its Table 5, read from the free copy at https://epic.awi.de/id/eprint/22464/1/Tam2008a.pdf.\nWhich model: the paper has two. This page uses the cold La Niña year, June 1995 to May 1996. The El Niño year 1997–98 is not mixed in.\nNodes: the 33 source groups are pooled into 25 nodes. The pools are hake (three sizes), sharks and rays (two groups) and other bottom fishes (six groups). Each source group is in exactly one node. Prey shares are added, and predator diets are averaged by how much each group eats.\nLinks: 110 weighted edges, none qualitative. Food eaten within a node is left out: Tiny zooplankton 20%, Other bottom fishes 8.209%, Jellyfish & other soft plankton 4%, Jumbo squid 12%, Peruvian hake 0.6711%, Seabed animals 7%. Four cells printed as 0.000 are also left out: anchoveta eating tiny zooplankton; chub mackerel eating tiny zooplankton; chub mackerel eating small bottom fishes; sharks and rays of the seabed eating congers.\nFood from outside: 13% of the diet of seabed animals, 10% of the diet of other squid & octopus, 5% of the diet of other small open-water fishes comes from outside the area (import). It is not drawn.\nWeights are not rescaled, so drawn diets add up to 0.80–1.00.\nTrophic levels: taken from the source. A pooled node has the average of its members, weighted by how much they eat.\nBiomass: tonnes per square kilometre.\nArea: the sea from 4 to 16 degrees south, out to 60 nautical miles, about 165,000 square kilometres. The pin is a point near its middle.\nBadge: composite. Most diets come from unpublished records of the Peruvian marine institute, but those of birds, sea lions, whales and others come from earlier studies, and some were adjusted to balance the model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "cetaceans",
+      "displayName": "Whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.25,
+      "functionalRole": "top-consumer",
+      "description": "Large and small whales and dolphins. Functional group pooling all of them, as the source does. Biomass metric: 0.062 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 30%, Jumbo squid 20%, Chub mackerel 20%, Jurel (Pacific horse mackerel) 20%, Anchoveta 10%. Trophic level 4.25 comes from the source.",
+      "metrics": {
+        "biomass": 0.062
+      },
+      "layout": {
+        "x": 67,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "jumbo-squid",
+      "displayName": "Jumbo squid",
+      "kind": "species",
+      "trophicLevel": 4.18,
+      "functionalRole": "top-consumer",
+      "description": "A large, fast hunter (Dosidicus gigas) that also eats its own kind. It became abundant here after the El Niño of 1997–98. Biomass metric: 0.524 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Lightfishes & lanternfishes 38.7%, Large zooplankton 22.2%, Other squid & octopus 7.7%, Medium zooplankton 7.5%, Other small open-water fishes 4.4%, Anchoveta 4.3%, Peruvian hake 3.2%. The table also gives 12% of feeding within the group itself, which is not drawn. Trophic level 4.18 comes from the source.",
+      "alsoKnownAs": [
+        "Humboldt squid",
+        "Dosidicus gigas"
+      ],
+      "metrics": {
+        "biomass": 0.524
+      },
+      "layout": {
+        "x": 41,
+        "y": 92.1
+      }
+    },
+    {
+      "id": "hake",
+      "displayName": "Peruvian hake",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.76,
+      "functionalRole": "top-consumer",
+      "description": "A hunting fish of the deeper shelf (Merluccius gayi peruanus). Anchoveta is 41.04% of its food. Life-stage group of three pooled source groups: small, medium and large hake. Biomass metric: 3.24 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Anchoveta 41.04%, Small bottom fishes 13.99%, Sea robin 10.83%, Jumbo squid 8.721%, Seabed animals 7.03%, Large zooplankton 5.741%, Other squid & octopus 5.454%, Pacific sardine 4.672%, Other small open-water fishes 1.511%, Other bottom fishes 0.3286%, Lightfishes & lanternfishes 0.01912%. The table also gives 0.6711% of feeding within the group itself, which is not drawn. Trophic level 3.76 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Merluccius gayi peruanus"
+      ],
+      "metrics": {
+        "biomass": 3.24
+      },
+      "layout": {
+        "x": 60,
+        "y": 81.0
+      }
+    },
+    {
+      "id": "sharks-rays",
+      "displayName": "Sharks & rays",
+      "kind": "functional-group",
+      "trophicLevel": 3.66,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups: sharks and rays of the seabed, and other cartilaginous fishes. Biomass metric: 0.105 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Seabed animals 48.36%, Jumbo squid 11.49%, Other squid & octopus 9.888%, Anchoveta 9.744%, Small bottom fishes 8.474%, Peruvian hake 5.793%, Pacific sardine 2.654%, Other bottom fishes 1.712%, Large zooplankton 1.626%, Other small open-water fishes 0.1712%, Jurel (Pacific horse mackerel) 0.0856%. Trophic level 3.66 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.105
+      },
+      "layout": {
+        "x": 35,
+        "y": 78.4
+      }
+    },
+    {
+      "id": "large-pelagics",
+      "displayName": "Other large open-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.6,
+      "functionalRole": "top-consumer",
+      "description": "Hunters of anchoveta, which is 69.9% of their food. Functional group pooling all of them, called other large pelagics in the source. Biomass metric: 0.589 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Anchoveta 69.9%, Small bottom fishes 14.1%, Other squid & octopus 8.8%, Jumbo squid 7.1%, Other small open-water fishes 0.1%. Trophic level 3.60 comes from the source.",
+      "metrics": {
+        "biomass": 0.589
+      },
+      "layout": {
+        "x": 19,
+        "y": 81.8
+      }
+    },
+    {
+      "id": "chub-mackerel",
+      "displayName": "Chub mackerel",
+      "kind": "species",
+      "trophicLevel": 3.59,
+      "functionalRole": "top-consumer",
+      "description": "An open-water fish (Scomber japonicus) that feeds mostly on large zooplankton. Biomass metric: 8.488 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 86.2%, Other squid & octopus 10.2%, Medium zooplankton 2.9%, Lightfishes & lanternfishes 0.5%, Diatoms 0.2%. Trophic level 3.59 comes from the source.",
+      "alsoKnownAs": [
+        "Scomber japonicus"
+      ],
+      "metrics": {
+        "biomass": 8.488
+      },
+      "layout": {
+        "x": 81,
+        "y": 71.5
+      }
+    },
+    {
+      "id": "horse-mackerel",
+      "displayName": "Jurel (Pacific horse mackerel)",
+      "kind": "species",
+      "trophicLevel": 3.57,
+      "functionalRole": "top-consumer",
+      "description": "A schooling fish (Trachurus murphyi), called horse mackerel in the source, that eats large zooplankton and anchoveta. Biomass metric: 11.568 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 56%, Anchoveta 20%, Other squid & octopus 12%, Other small open-water fishes 4%, Small bottom fishes 4%, Seabed animals 3%, Detritus 1%. Trophic level 3.57 comes from the source.",
+      "alsoKnownAs": [
+        "Trachurus murphyi",
+        "Jurel",
+        "Chilean jack mackerel"
+      ],
+      "metrics": {
+        "biomass": 11.568
+      },
+      "layout": {
+        "x": 54,
+        "y": 71.0
+      }
+    },
+    {
+      "id": "sea-lions",
+      "displayName": "Sea lions & fur seals",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "top-consumer",
+      "description": "South American sea lions and fur seals. Anchoveta is 53.9% of their food. Functional group pooling both, called pinnipeds in the source. Biomass metric: 0.072 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Anchoveta 53.9%, Small bottom fishes 41%, Jurel (Pacific horse mackerel) 1.5%, Peruvian hake 1.3%, Other bottom fishes 1%, Other small open-water fishes 0.9%, Lightfishes & lanternfishes 0.4%. Trophic level 3.45 comes from the source.",
+      "metrics": {
+        "biomass": 0.072
+      },
+      "layout": {
+        "x": 46,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Guano seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 3.39,
+      "functionalRole": "top-consumer",
+      "description": "Guanay cormorants, Peruvian boobies and Peruvian pelicans, whose droppings were once mined as fertiliser. Anchoveta is 87.7% of their food. Functional group pooling all three, called seabirds in the source. Biomass metric: 0.067 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Anchoveta 87.7%, Small bottom fishes 7.2%, Other small open-water fishes 3.6%, Jurel (Pacific horse mackerel) 1.5%. Trophic level 3.39 comes from the source.",
+      "metrics": {
+        "biomass": 0.067
+      },
+      "layout": {
+        "x": 6,
+        "y": 66.2
+      }
+    },
+    {
+      "id": "other-cephalopods",
+      "displayName": "Other squid & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling all cephalopods except the jumbo squid, as the source does. Biomass metric: 6.584 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 85%, Small bottom fishes 5%. Another 10% comes from outside the area (import), which is not drawn. Trophic level 3.50 comes from the source.",
+      "metrics": {
+        "biomass": 6.584
+      },
+      "layout": {
+        "x": 28,
+        "y": 69.2
+      }
+    },
+    {
+      "id": "mesopelagic",
+      "displayName": "Lightfishes & lanternfishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small deep-water fishes that rise toward the surface at night. Functional group pooling all of them, called mesopelagics in the source. Biomass metric: 6.882 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 97.9%, Medium zooplankton 2.1%. Trophic level 3.49 comes from the source.",
+      "metrics": {
+        "biomass": 6.882
+      },
+      "layout": {
+        "x": 72,
+        "y": 78.9
+      }
+    },
+    {
+      "id": "sea-robin",
+      "displayName": "Sea robin",
+      "kind": "species",
+      "trophicLevel": 3.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom fish with wing-like fins (Prionotus stephanophrys) that eats large zooplankton. Biomass metric: 0.789 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Large zooplankton 97.5%, Seabed animals 2.5%. Trophic level 3.49 comes from the source.",
+      "alsoKnownAs": [
+        "Prionotus stephanophrys"
+      ],
+      "metrics": {
+        "biomass": 0.789
+      },
+      "layout": {
+        "x": 94,
+        "y": 78.9
+      }
+    },
+    {
+      "id": "other-bottom-fishes",
+      "displayName": "Other bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.31,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling six source groups: flatfishes, butterfishes, congers, medium-sized bottom fishes, medium-sized croakers and catfishes. Biomass metric: 1.237 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Seabed animals 52.72%, Anchoveta 16.84%, Large zooplankton 11.27%, Small bottom fishes 5.26%, Other squid & octopus 1.275%, Detritus 1.028%, Other small open-water fishes 0.9933%, Diatoms 0.7355%, Medium zooplankton 0.5116%, Pacific sardine 0.3241%, Sea robin 0.3007%, Peruvian hake 0.2813%, Jumbo squid 0.1246%, Jellyfish & other soft plankton 0.09972%, Other large open-water fishes 0.02493%, Lightfishes & lanternfishes 0.02493%. The table also gives 8.209% of feeding within the group itself, which is not drawn. Trophic level 3.31 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1.237
+      },
+      "layout": {
+        "x": 65,
+        "y": 69.1
+      }
+    },
+    {
+      "id": "sardine",
+      "displayName": "Pacific sardine",
+      "kind": "species",
+      "trophicLevel": 3.16,
+      "functionalRole": "intermediate-consumer",
+      "description": "A silver plankton eater (Sardinops sagax) that takes over from the anchoveta in warmer periods. Biomass metric: 7.567 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Medium zooplankton 70.4%, Large zooplankton 21.4%, Diatoms 4.2%, Tiny zooplankton 3.7%, Dinoflagellates & silicoflagellates 0.3%. Trophic level 3.16 comes from the source.",
+      "alsoKnownAs": [
+        "Sardinops sagax"
+      ],
+      "metrics": {
+        "biomass": 7.567
+      },
+      "layout": {
+        "x": 40,
+        "y": 65.2
+      }
+    },
+    {
+      "id": "other-small-pelagics",
+      "displayName": "Other small open-water fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.77,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling all small open-water fishes without a group of their own, called other small pelagics in the source. Biomass metric: 7.804 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Medium zooplankton 65%, Diatoms 30%. Another 5% comes from outside the area (import), which is not drawn. Trophic level 2.77 comes from the source.",
+      "metrics": {
+        "biomass": 7.804
+      },
+      "layout": {
+        "x": 41,
+        "y": 54.8
+      }
+    },
+    {
+      "id": "anchoveta",
+      "displayName": "Anchoveta",
+      "kind": "species",
+      "trophicLevel": 2.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "The small fish that feeds this whole coast (Engraulis ringens). In the cold year shown here 69.2% of its food is diatoms. In the El Niño year that followed, the source gives it far more zooplankton. Biomass metric: 83.293 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Diatoms 69.2%, Medium zooplankton 28.1%, Large zooplankton 2.3%, Dinoflagellates & silicoflagellates 0.4%. Trophic level 2.35 comes from the source.",
+      "alsoKnownAs": [
+        "Peruvian anchovy",
+        "Engraulis ringens"
+      ],
+      "metrics": {
+        "biomass": 83.293
+      },
+      "layout": {
+        "x": 50,
+        "y": 43.7
+      }
+    },
+    {
+      "id": "small-demersals",
+      "displayName": "Small bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Silversides and other small fishes of the bottom and shore. Functional group pooling all of them, called small demersals in the source. Biomass metric: 7.089 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Diatoms 60%, Medium zooplankton 40%. Trophic level 2.45 comes from the source.",
+      "metrics": {
+        "biomass": 7.089
+      },
+      "layout": {
+        "x": 21,
+        "y": 46.4
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish & other soft plankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.98,
+      "functionalRole": "intermediate-consumer",
+      "description": "See-through drifting animals. Functional group pooling all of them, called gelatinous zooplankton in the source. Biomass metric: 0.017 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Medium zooplankton 64%, Detritus 20%, Large zooplankton 12%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 2.98 comes from the source.",
+      "metrics": {
+        "biomass": 0.017
+      },
+      "layout": {
+        "x": 67,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "macrobenthos",
+      "displayName": "Seabed animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.06,
+      "functionalRole": "primary-consumer",
+      "description": "Worms, shellfish, crabs and other animals of the bottom. Functional group pooling all of them, called macrobenthos in the source. Biomass metric: 20.729 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Detritus 80%. The table also gives 7% of feeding within the group itself, which is not drawn. Another 13% comes from outside the area (import), which is not drawn. Trophic level 2.06 comes from the source.",
+      "metrics": {
+        "biomass": 20.729
+      },
+      "layout": {
+        "x": 80,
+        "y": 36.0
+      }
+    },
+    {
+      "id": "macrozooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Krill and other drifting animals from 2 to 20 millimetres long. Functional group pooling all of them, called macrozooplankton in the source. Biomass metric: 21.096 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Diatoms 50%, Tiny zooplankton 40%, Dinoflagellates & silicoflagellates 10%. Trophic level 2.50 comes from the source.",
+      "metrics": {
+        "biomass": 21.096
+      },
+      "layout": {
+        "x": 76,
+        "y": 47.7
+      }
+    },
+    {
+      "id": "mesozooplankton",
+      "displayName": "Medium zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.13,
+      "functionalRole": "primary-consumer",
+      "description": "Copepods and other drifting animals from 0.2 to 2 millimetres long. Functional group pooling all of them, called mesozooplankton in the source. Biomass metric: 31.164 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Diatoms 85%, Tiny zooplankton 10%, Dinoflagellates & silicoflagellates 5%. Trophic level 2.13 comes from the source.",
+      "metrics": {
+        "biomass": 31.164
+      },
+      "layout": {
+        "x": 54,
+        "y": 37.9
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Tiny zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.25,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting life smaller than 0.2 millimetres. Functional group pooling all of it, called microzooplankton in the source. Biomass metric: 20.484 t/km² (Table 5 of the source). Diet by weight, from Table 3 of the source: Detritus 40%, Diatoms 30%, Dinoflagellates & silicoflagellates 10%. The table also gives 20% of feeding within the group itself, which is not drawn. Trophic level 2.25 comes from the source.",
+      "metrics": {
+        "biomass": 20.484
+      },
+      "layout": {
+        "x": 31,
+        "y": 41.1
+      }
+    },
+    {
+      "id": "dinoflagellates",
+      "displayName": "Dinoflagellates & silicoflagellates",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Small swimming algae. Functional group pooling all of them, as the source does. Biomass metric: 9.426 t/km² (Table 5 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 9.426
+      },
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Glass-shelled algae that bloom where cold, rich water wells up. Functional group pooling all of them, as the source does. Biomass metric: 53.416 t/km² (Table 5 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 53.416
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter that sinks to the bottom. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "diatoms",
+      "predator": "microzooplankton",
+      "weight": 0.3
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "microzooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "microzooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "diatoms",
+      "predator": "mesozooplankton",
+      "weight": 0.85
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "mesozooplankton",
+      "weight": 0.05
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "mesozooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "diatoms",
+      "predator": "macrozooplankton",
+      "weight": 0.5
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "macrozooplankton",
+      "weight": 0.1
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "macrozooplankton",
+      "weight": 0.4
+    },
+    {
+      "prey": "diatoms",
+      "predator": "sardine",
+      "weight": 0.042
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "sardine",
+      "weight": 0.003
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "sardine",
+      "weight": 0.037
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "sardine",
+      "weight": 0.704
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "sardine",
+      "weight": 0.214
+    },
+    {
+      "prey": "diatoms",
+      "predator": "anchoveta",
+      "weight": 0.692
+    },
+    {
+      "prey": "dinoflagellates",
+      "predator": "anchoveta",
+      "weight": 0.004
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "anchoveta",
+      "weight": 0.281
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "anchoveta",
+      "weight": 0.023
+    },
+    {
+      "prey": "diatoms",
+      "predator": "other-small-pelagics",
+      "weight": 0.3
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-small-pelagics",
+      "weight": 0.65
+    },
+    {
+      "prey": "diatoms",
+      "predator": "chub-mackerel",
+      "weight": 0.002
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "chub-mackerel",
+      "weight": 0.029
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "chub-mackerel",
+      "weight": 0.862
+    },
+    {
+      "prey": "mesopelagic",
+      "predator": "chub-mackerel",
+      "weight": 0.005
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "chub-mackerel",
+      "weight": 0.102
+    },
+    {
+      "prey": "diatoms",
+      "predator": "small-demersals",
+      "weight": 0.6
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "small-demersals",
+      "weight": 0.4
+    },
+    {
+      "prey": "diatoms",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0074
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0051
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "other-bottom-fishes",
+      "weight": 0.1127
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "other-bottom-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "other-bottom-fishes",
+      "weight": 0.5272
+    },
+    {
+      "prey": "sardine",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0032
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "other-bottom-fishes",
+      "weight": 0.1684
+    },
+    {
+      "prey": "mesopelagic",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0002
+    },
+    {
+      "prey": "jumbo-squid",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0012
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0128
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0099
+    },
+    {
+      "prey": "large-pelagics",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0002
+    },
+    {
+      "prey": "hake",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0028
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0526
+    },
+    {
+      "prey": "sea-robin",
+      "predator": "other-bottom-fishes",
+      "weight": 0.003
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0103
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "jellyfish",
+      "weight": 0.64
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "jellyfish",
+      "weight": 0.12
+    },
+    {
+      "prey": "detritus",
+      "predator": "jellyfish",
+      "weight": 0.2
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "mesopelagic",
+      "weight": 0.021
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "mesopelagic",
+      "weight": 0.979
+    },
+    {
+      "prey": "mesozooplankton",
+      "predator": "jumbo-squid",
+      "weight": 0.075
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "jumbo-squid",
+      "weight": 0.222
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "jumbo-squid",
+      "weight": 0.043
+    },
+    {
+      "prey": "mesopelagic",
+      "predator": "jumbo-squid",
+      "weight": 0.387
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "jumbo-squid",
+      "weight": 0.077
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "jumbo-squid",
+      "weight": 0.044
+    },
+    {
+      "prey": "hake",
+      "predator": "jumbo-squid",
+      "weight": 0.032
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "other-cephalopods",
+      "weight": 0.85
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "other-cephalopods",
+      "weight": 0.05
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "horse-mackerel",
+      "weight": 0.56
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "horse-mackerel",
+      "weight": 0.03
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "horse-mackerel",
+      "weight": 0.2
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "horse-mackerel",
+      "weight": 0.12
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "horse-mackerel",
+      "weight": 0.04
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "horse-mackerel",
+      "weight": 0.04
+    },
+    {
+      "prey": "detritus",
+      "predator": "horse-mackerel",
+      "weight": 0.01
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "hake",
+      "weight": 0.0574
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "hake",
+      "weight": 0.0703
+    },
+    {
+      "prey": "sardine",
+      "predator": "hake",
+      "weight": 0.0467
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "hake",
+      "weight": 0.4104
+    },
+    {
+      "prey": "mesopelagic",
+      "predator": "hake",
+      "weight": 0.0002
+    },
+    {
+      "prey": "jumbo-squid",
+      "predator": "hake",
+      "weight": 0.0872
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "hake",
+      "weight": 0.0545
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "hake",
+      "weight": 0.0151
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "hake",
+      "weight": 0.1399
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "hake",
+      "weight": 0.0033
+    },
+    {
+      "prey": "sea-robin",
+      "predator": "hake",
+      "weight": 0.1083
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "sharks-rays",
+      "weight": 0.0163
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sharks-rays",
+      "weight": 0.4836
+    },
+    {
+      "prey": "sardine",
+      "predator": "sharks-rays",
+      "weight": 0.0265
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "sharks-rays",
+      "weight": 0.0974
+    },
+    {
+      "prey": "jumbo-squid",
+      "predator": "sharks-rays",
+      "weight": 0.1149
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "sharks-rays",
+      "weight": 0.0989
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "sharks-rays",
+      "weight": 0.0017
+    },
+    {
+      "prey": "horse-mackerel",
+      "predator": "sharks-rays",
+      "weight": 0.0009
+    },
+    {
+      "prey": "hake",
+      "predator": "sharks-rays",
+      "weight": 0.0579
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "sharks-rays",
+      "weight": 0.0171
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "sharks-rays",
+      "weight": 0.0847
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "sea-robin",
+      "weight": 0.975
+    },
+    {
+      "prey": "macrobenthos",
+      "predator": "sea-robin",
+      "weight": 0.025
+    },
+    {
+      "prey": "macrozooplankton",
+      "predator": "cetaceans",
+      "weight": 0.3
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "cetaceans",
+      "weight": 0.1
+    },
+    {
+      "prey": "jumbo-squid",
+      "predator": "cetaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "horse-mackerel",
+      "predator": "cetaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "chub-mackerel",
+      "predator": "cetaceans",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrobenthos",
+      "weight": 0.8
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "large-pelagics",
+      "weight": 0.699
+    },
+    {
+      "prey": "jumbo-squid",
+      "predator": "large-pelagics",
+      "weight": 0.071
+    },
+    {
+      "prey": "other-cephalopods",
+      "predator": "large-pelagics",
+      "weight": 0.088
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "large-pelagics",
+      "weight": 0.001
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "large-pelagics",
+      "weight": 0.141
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "seabirds",
+      "weight": 0.877
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "seabirds",
+      "weight": 0.036
+    },
+    {
+      "prey": "horse-mackerel",
+      "predator": "seabirds",
+      "weight": 0.015
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "seabirds",
+      "weight": 0.072
+    },
+    {
+      "prey": "anchoveta",
+      "predator": "sea-lions",
+      "weight": 0.539
+    },
+    {
+      "prey": "mesopelagic",
+      "predator": "sea-lions",
+      "weight": 0.004
+    },
+    {
+      "prey": "other-small-pelagics",
+      "predator": "sea-lions",
+      "weight": 0.009
+    },
+    {
+      "prey": "horse-mackerel",
+      "predator": "sea-lions",
+      "weight": 0.015
+    },
+    {
+      "prey": "hake",
+      "predator": "sea-lions",
+      "weight": 0.013
+    },
+    {
+      "prey": "small-demersals",
+      "predator": "sea-lions",
+      "weight": 0.41
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "sea-lions",
+      "weight": 0.01
+    }
+  ]
+}

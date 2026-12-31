@@ -696,6 +696,21 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Northern Humboldt Current',
+    href: 'https://doi.org/10.1016/j.pocean.2008.10.007',
+    note: 'Tam et al. 2008, Progress in Oceanography 79(2–4):352–365 (open copy at AWI). Diets from Table 3, cold year 1995–96 only. 33 model groups are shown as 25 nodes with 110 weighted links. Composite badge, because some diets come from earlier studies.',
+  },
+  {
+    name: 'Independencia Bay',
+    href: 'https://doi.org/10.1016/j.pocean.2008.10.006',
+    note: 'Taylor et al. 2008, Progress in Oceanography 79(2–4):336–351. The 1996 diet table of the paper was used, the year before a strong El Niño. 20 nodes and 73 weighted links. Composite badge, because the model’s diets come partly from literature and were adjusted by a computer.',
+  },
+  {
+    name: 'Sechura Bay',
+    href: 'https://doi.org/10.1007/s10152-007-0093-4',
+    note: 'Taylor et al. 2008, Helgoland Marine Research 62(Suppl 1):S15–S32. The 1996 diet table of the paper was used. 21 nodes and 75 weighted links. Composite badge, because the model’s diets come partly from literature and were adjusted by a computer.',
+  },
+  {
     name: 'Faroe Islands Shelf',
     href: 'https://doi.org/10.1016/j.ecolmodel.2003.09.020',
     note: 'Zeller & Reinert 2004, Ecological Modelling 172(2–4):403–420 (open copy at VLIZ). Diets from Table 2. All 20 model groups are kept with 119 weighted links. Composite badge, because the diets were gathered from other models, FishBase and published studies.',
