@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 92 | 9 | 8 | 0 | 66 | 1 | 74 |
+| A. Web: source links and weights rebuilt | 250 | 92 | 9 | 8 | 0 | 67 | 1 | 73 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 100 | 10 | 8 | 0 | 66 | 1 | 6243 |
+| **Total** | 6428 | 100 | 10 | 8 | 0 | 67 | 1 | 6242 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -203,7 +203,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | PARTIAL | Report tables opened: the drawn diets are close to but not equal to the report's estimates (e.g. large cod: capelin+sand lance 60.8% vs 56.5%). The web uses EcoBase #116; needs that file |
 | northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | PASS | 110/110 links equal pooled La Nina rows of Table 3 (humboldt_msm.py) |
-| northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
+| northern-oman-sea | data/webs/marine/northern-oman-sea.json | PARTIAL | internal contradiction found (finding logged); Table 3 at jifro.ir/article-1-4312-en.pdf still needed |
 | northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
 | oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | PASS | 88 links and weights compared with Table 5 on the page image (p. 111): 0 differences. |
 | pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | PARTIAL | 44/44 links equal Mangal network 1284; the paper itself is behind a paywall |

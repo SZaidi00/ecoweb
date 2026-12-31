@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (10)
+## High (11)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -78,7 +78,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Damiano & Lercari 2022 Table 2A (page pictures, journal pp. 415-416; values typed by hand and checked against the printed sums and trophic levels). Cynoscion guatucupa adult column: 0.17133 is on the Shrimps row and 0.00902 on the Pelagic fishes and Other benthic invertebrates rows; the zooplankton and phytoplankton rows are blank. Web: zooplankton 0.171, phytoplankton 0.009, no shrimps. With shrimps the diet returns the printed trophic level (2.8). The note presents the web's own slip as a 'SOURCE CAVEAT' about an odd diet for a predator. Other slips in the same table: flatfishes->Brazilian codling 0.005 does not exist (0.00500 is on the Heleobia row and is also counted there); coastal sharks & rays->hake group 0.022, source 0.00999; mussels->demersal bottom fishes 0.0046 missing (Mytilidae 0.05716 of the hard-bottom fish diet; note says 0.00014); zooplankton->juvenile weakfish 0.090, source 0.100.
 - **Proposed fix:** Correct the six cells, the weakfish description and the note.
 
-## Medium (12)
+### F044. Links do not match the web's own text; some diet shares are missing or on the wrong fish
+
+- **Where:** northern-oman-sea
+- **Evidence:** Data: small-demersals' drawn diet adds to 0.820, mesopelagics' to 0.825, cephalopods' to 0.945, although the licenseNote says every column of Table 3 sums to 1.00 and lists only five groups below 1 (none of these three). Text of small-pelagics: 'Eaten by bentho-pelagics (23%), sharks (10%), cephalopods (21%) and mesopelagics (11%)'; in the data those four shares (0.23, 0.10, 0.213, 0.11) are on medium-pelagics, and small-pelagics feeds only bentho-pelagics 0.04 and medium-demersals 0.003. Text of mesopelagics: 'medium and small pelagics (17.5% and 11%)'; the 0.175 link is absent. So either two prey rows are mixed up or the text is wrong, and 0.18 + 0.175 + 0.055 of diet has vanished without a word. Source Table 3 (jifro.ir/article-1-4312-en.pdf) is blocked here, so which side is right is not yet confirmed. Printed trophic levels (rays 4.10, small demersals 2.90, medium demersals 2.86) are replaced by recalculated ones far above them (5.41, 4.50, 5.59).
+- **Proposed fix:** Re-read Table 3 of Tajzadeh-Namin et al. 2020, rebuild all 13 columns, then recalculate trophic levels.
+
+## Medium (13)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -152,7 +158,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Source group 25 'Medium benthopelagic fish' in Table S1 is only seabreams: Dentex dentex, D. gibbosus, Pagellus acarne, P. bogaraveo, P. erythrinus, Pagrus pagrus, Spondyliosoma cantharus. The web pools it into 'Rays, groupers, congers & scorpionfish' (bottom-fish), whose name and description never mention seabreams, while another node is called 'Seabreams, parrotfish & damselfish'. A reader looking for e.g. what eats red porgy is sent to the wrong node. The arithmetic of the pool is correct (136/136 links).
 - **Proposed fix:** Add seabreams to the name/description of bottom-fish, or rename the reef node (its breams are Diplodus and Oblada).
 
-## Low (19)
+### F046. Descriptions make false claims about who eats whom
+
+- **Where:** golfo-dulce,rasca-forest-soil,french-frigate-shoals,banc-darguin,qassinnguit-glacier-foreland,gazi-bay
+- **Evidence:** golfo-dulce morays-eels: 'Nothing preys on them in this model', but the web draws rays-sharks 0.03 and dolphins 0.01 eating them. rasca-forest-soil carnivores: 'Nothing eats them', but 5 groups do (omnivores 0.074, microbidetritivores 0.009, detritivores 0.004, humidetritivores 0.004, fungivores 0.003). french-frigate-shoals zooplankton: 'eaten by eleven of the thirteen consumer groups', drawn eaters: 7. banc-darguin shelf-zooplankton: 'most-eaten prey of the whole web' with 13 eaters, but shelf-benthos has 17 and banc-benthos 15. qassinnguit nebria-rufescens: 'single most-eaten prey of the web' with 1 drawn eater, chironomid-midges have 3. gazi-bay benthic-invertebrates: 'the web's most-eaten prey, taken by twelve predators', but siganus-sutor has 13.
+- **Proposed fix:** Correct each sentence to the drawn links.
+
+## Low (22)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -267,3 +279,21 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** caete-mangrove-estuary
 - **Evidence:** licenseNote: 'Table 2 EE=0 print is an anomaly inconsistent with birds' predation mortality'. In Wolff (2006) Table 2 no animal eats birds (row 18 is empty), so an ecotrophic efficiency of 0 is exactly right. Birds are eaten only in the EcoBase version, through the birds->mammals link that the balancing routine added and the web keeps.
 - **Proposed fix:** Correct the sentence; consider dropping the machine-added link birds->mammals (0.0063).
+
+### F045. Percentages in descriptions refer to one member of a pool, not the node shown
+
+- **Where:** beaufort-sea,western-bering-sea,gulf-of-thailand,carretas-pereyra,chantuto-panzacola,huizache-caimanero
+- **Evidence:** Examples: beaufort-sea arctic-polar-cod 'spotted seal (30%)' while the drawn link to Bearded & spotted seals is 0.18; western-bering-sea cephalopods 'toothed whales (26%)' vs drawn 0.395; chantuto piscivorous-fishes 'mullets (34%)' vs drawn 0.172. True for the source group, but the app shows the other number beside it. Script pairs.py: 2,080 of 2,139 name+percent pairs match their link.
+- **Proposed fix:** Say 'in the source' or give the pooled share.
+
+### F047. Eaten-by counts and lists that do not match the drawn links
+
+- **Where:** bahia-falsa-san-quintin-parasite-web,carpinteria-salt-marsh-parasite-web,gulf-of-nicoya,sao-paulo-tide-pool-cgp3
+- **Evidence:** bahia-falsa small-crustaceans 'eaten by 9 groups' = 11 drawn; carpinteria small-crustaceans-insects-spider '9 groups' = 11, clams-and-mussel '10 other groups' = 12; gulf-of-nicoya small-demersals text lists 'sea & shore birds (10%)' as an eater, the table and the links have predatory crabs 0.10 instead (and sea catfish 0.20 is not mentioned); cgp3 polychaetes 'six consumer taxa' and '4 consumer node(s)' in the same text.
+- **Proposed fix:** Regenerate the counts from the links.
+
+### F048. Notes say diets were rescaled when they were not; 'single most-eaten prey' claim tied
+
+- **Where:** pearl-river-estuary,san-jorge-gulf,northern-benguela
+- **Evidence:** pearl-river-estuary note: 'each node's listed diet fractions are the source's values rescaled without the diagonal', but six consumers' drawn shares add to 0.92-0.967, i.e. exactly 1 minus the omitted diagonal: not rescaled. san-jorge-gulf note: 'diets renormalized after within-pool drops', yet two consumers add to 0.936 and 0.957. northern-benguela mesozooplankton is 'the single most-eaten prey of the whole ecosystem' with 13 eaters, macrozooplankton also has 13.
+- **Proposed fix:** Correct the wording or the weights.
