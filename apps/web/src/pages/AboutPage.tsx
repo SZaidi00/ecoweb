@@ -696,6 +696,16 @@ const webSources = [
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
   {
+    name: 'Sumatra Lowland Rainforest',
+    href: 'https://doi.org/10.1038/s41586-024-07083-y',
+    note: 'Potapov et al. 2024, Nature 627(8002):116–122 (CC BY 4.0; data and program on figshare). The program was run for the 8 rainforest sites. 62 source groups are pooled into 25 nodes with 230 weighted links. Composite badge, because the links come from a model fed with field measurements and published food preferences.',
+  },
+  {
+    name: 'Volcán Barva Forest Mammals',
+    href: 'https://doi.org/10.1038/s41598-024-57500-5',
+    note: 'Beaudrot et al. 2024, Scientific Reports 14:6965 (CC BY 4.0). One of the 15 forests in the paper, Volcán Barva in Costa Rica. 19 mammal species and 42 links without weights. Composite badge, because the links come from published diet studies.',
+  },
+  {
     name: 'Lake Malawi',
     href: 'https://doi.org/10.14288/1.0074834',
     note: 'Nsiku 1999, M.Sc. thesis, University of British Columbia (could not be opened here; links from the CC BY 4.0 GATEWAy v1.0 database, food web Lake Malawi). 27 source entries are grouped into 25 nodes with 128 qualitative links. Composite badge, because the origin of each diet could not be checked.',

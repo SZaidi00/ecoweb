@@ -1,15 +1,15 @@
-**Revisit of:** verified/tropical-terrestrial-research.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** implemented/researched/tropical-terrestrial-research.md (Part B, saturation gate lapsed 2026-12-20)
 
 # Atlantic Forest stream food webs, Cananéia, São Paulo, Brazil — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`atlantic-rainforest-streams`), REGION-CANDIDATES.md Part B1.
 
 **Previous record:**
-- **Stage 1:** Tier `appendix` in `verified/tropical-terrestrial-research.md`. Source: Saito et al. 2024 *J. Anim. Ecol.*,
+- **Stage 1:** Tier `appendix` in `implemented/researched/tropical-terrestrial-research.md`. Source: Saito et al. 2024 *J. Anim. Ecol.*,
   "Stable meta-web of 61 components / 307 links with energy-proportional link weights; 5 local webs".
   - Scores: data 3 · story 2 · geography 3 · cost 2 · recognition 1 = **11**, "but fails the biome-saturation hard
     gate … Genuinely good weighted tropical data, blocked only by bookkeeping."
-- **Stage 2** (`verified/tropical-terrestrial.md`) confirmed it record-only: Saito, Kratina, Barbosa, Ferreira, Leal,
+- **Stage 2** (`implemented/verified/tropical-terrestrial.md`) confirmed it record-only: Saito, Kratina, Barbosa, Ferreira, Leal,
   Zemelka, Sarmento & Perkins 2024, *J. Anim. Ecol.* 93(8):1022–1035, doi:10.1111/1365-2656.14121, PMID 38847240;
   61 components / 307 links / 5 webs verbatim.
 
