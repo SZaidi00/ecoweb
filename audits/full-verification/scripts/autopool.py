@@ -8,11 +8,12 @@ def val(s):
     s=re.sub(r'[<()%]','',s).replace(',','.')
     try: return float(s)
     except ValueError: return None
-def tables(pdf,pages,nmax,rot=False,tol=4,maxd=14,align='c',ymin=0,ymax=1e9,xname=None,hdrmin=5,numre=NUM,start_zero=False):
+def tables(pdf,pages,nmax,rot=False,tol=4,maxd=14,align='c',ymin=0,ymax=1e9,xname=None,hdrmin=5,numre=NUM,start_zero=False,carry=False):
     """header row = a row of >=hdrmin increasing integers; data rows start with their number 1..nmax"""
     D={};N={};clash=[]
+    cols=None
     for pg in pages:
-        cols=None;last=None
+        if not carry: cols=None
         for y,r in rows([q for q in words(pdf,pg,rot)],tol):
             if y<ymin or y>ymax: continue
             t=[q[4] for q in r];ints=[(q,int(q[4])) for q in r if re.match(r'^\d+$',q[4]) and int(q[4])<=nmax]
