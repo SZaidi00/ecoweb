@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (11)
+## High (12)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -84,7 +84,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Data: small-demersals' drawn diet adds to 0.820, mesopelagics' to 0.825, cephalopods' to 0.945, although the licenseNote says every column of Table 3 sums to 1.00 and lists only five groups below 1 (none of these three). Text of small-pelagics: 'Eaten by bentho-pelagics (23%), sharks (10%), cephalopods (21%) and mesopelagics (11%)'; in the data those four shares (0.23, 0.10, 0.213, 0.11) are on medium-pelagics, and small-pelagics feeds only bentho-pelagics 0.04 and medium-demersals 0.003. Text of mesopelagics: 'medium and small pelagics (17.5% and 11%)'; the 0.175 link is absent. So either two prey rows are mixed up or the text is wrong, and 0.18 + 0.175 + 0.055 of diet has vanished without a word. Source Table 3 (jifro.ir/article-1-4312-en.pdf) is blocked here, so which side is right is not yet confirmed. Printed trophic levels (rays 4.10, small demersals 2.90, medium demersals 2.86) are replaced by recalculated ones far above them (5.41, 4.50, 5.59).
 - **Proposed fix:** Re-read Table 3 of Tajzadeh-Namin et al. 2020, rebuild all 13 columns, then recalculate trophic levels.
 
-## Medium (13)
+### F052. One species page joins two different fish
+
+- **Where:** species page: pinfish
+- **Evidence:** data/species/entries/pinfish.json joins st-marks and chassahowitzka 'Pinfish' (Lagodon rhomboides) with terminos-seagrass-mangrove 'sparidae', which its own text names as Archosargus rhomboidalis (the western Atlantic seabream). Different genus and species; the page shows them as one animal in 3 webs. Cause: the Terminos node's display name is 'Pinfish'.
+- **Proposed fix:** Rename the Terminos node (e.g. 'Sea bream (Archosargus rhomboidalis)') and rebuild the index.
+
+## Medium (17)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -164,7 +170,31 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** golfo-dulce morays-eels: 'Nothing preys on them in this model', but the web draws rays-sharks 0.03 and dolphins 0.01 eating them. rasca-forest-soil carnivores: 'Nothing eats them', but 5 groups do (omnivores 0.074, microbidetritivores 0.009, detritivores 0.004, humidetritivores 0.004, fungivores 0.003). french-frigate-shoals zooplankton: 'eaten by eleven of the thirteen consumer groups', drawn eaters: 7. banc-darguin shelf-zooplankton: 'most-eaten prey of the whole web' with 13 eaters, but shelf-benthos has 17 and banc-benthos 15. qassinnguit nebria-rufescens: 'single most-eaten prey of the web' with 1 drawn eater, chironomid-midges have 3. gazi-bay benthic-invertebrates: 'the web's most-eaten prey, taken by twelve predators', but siganus-sutor has 13.
 - **Proposed fix:** Correct each sentence to the drawn links.
 
-## Low (22)
+### F049. The cited paper's title is not its real title
+
+- **Where:** chantuto-panzacola
+- **Evidence:** meta.citations[0] and the About page: 'Trophic model of the coastal lagoon system Chantuto-Panzacola, Southern Mexican Pacific'. Crossref record of the same DOI 10.1007/s10750-018-3770-1: 'Young does not mean unstable: a trophic model for an estuarine lagoon system in the Southern Mexican Pacific'.
+- **Proposed fix:** Use the real title in the web and on the About page.
+
+### F053. Shared pages mix animals that are not equivalent
+
+- **Where:** species pages: shrimps, amoebae, krill, large pelagics, central mudminnow, plant roots, plant & root beetles
+- **Evidence:** synonyms.json links are chained, so one overlap drags in whole pages. Shrimps (24 webs): brown shrimp Crangon crangon (culbin, mondego) on a page with tropical penaeids (golfo-dulce, gulf-of-nicoya) because Gironde's 'Shrimps' contains Crangon. Amoebae (x3): includes shortgrass-prairie Flagellates, a different group in the same web, via Hainich 'Soil protists'. Krill (x10): Antarctic krill Euphausia superba (potter-cove, south-georgia, weddell-sea, 'species') with Thysanoessa (hudson-bay) and Euphausia pacifica (northern-california-current). Large pelagics (x3): Gironde's node is bottom-feeding seabreams (Diplodus, Spondyliosoma) beside tunas. Central mudminnow: Little Rock's shiner-and-mudminnow pool. Plant roots: Rasca root exudates (sugars). Plant & root beetles: Rasca pool with nematodes and moth larvae.
+- **Proposed fix:** Show overlaps as 'related pages' instead of merging; keep single species apart from group pages.
+
+### F054. The same species or group is split over several pages because names differ by a plural, '&', or a Latin name in brackets
+
+- **Where:** species pages: missed joins
+- **Evidence:** Same species on two pages (missed_joins.py): European rabbit / European rabbits; Common carp / Common carp (Cyprinus carpio); Grey wolf / Wolf (Canis lupus); Knotted wrack / Knotted wrack (Ascophyllum nodosum); Bladder wrack / Bladderwrack (Fucus vesiculosus); Peppery furrow shell (2); Mediterranean mussel (2); Flat periwinkle / Littorina obtusata; Hoplias malabaricus / Tararira; Prochilodus lineatus / Sabalo; Schizodon borellii / Boga; Pterodoras granulosus / Armado chancho; Pseudoplatystoma reticulatum / Surubi; Arapaima (2); Starry ray / Thorny ray (Raja radiata); African threadfin / Giant African threadfin; Lesser sandeel / Sandeels (Western Channel); European sardine, anchovy, hake (each + a bracket version); Greenland halibut / Greenland halibut (>40 & <=40 cm); Grey seal / Grey seals; Harp seal / Harp seals. Same group: Flatfish x9 / Flatfishes x10; Shrimp x7 / Shrimps x24; Squid x14 / Squids x5; Mullet x4 / Mullets x12; Crabs and lobsters x2 / Crabs & lobsters x3; Sea catfish x3 / Sea catfishes x5; Copepods / Copepods (Copepoda); Micro-zooplankton / Microzooplankton; Jellyfish / Jellyfishes; 199 such name families in all (some, like the three killer whale types, are rightly apart).
+- **Proposed fix:** Normalise plurals, '&'/'and', hyphens and bracketed Latin names when building the index, then review the 199 families.
+
+### F057. The databases most webs come from are not credited on the About page
+
+- **Where:** apps/web/src/pages/AboutPage.tsx (Datasets & references)
+- **Evidence:** The 'datasets we draw from' list has 5 entries: Web of Life, GloBI, foodwebviz, iNaturalist, Wikipedia. The webs' own citations name the Mangal database (used by about 55 webs), GATEWAy, EcoBase, GlobalWeb and Netzschleuder; none is on the page. Count per database by script about.py/this audit's status notes.
+- **Proposed fix:** Add Mangal, GATEWAy, EcoBase, GlobalWeb and Netzschleuder with links.
+
+## Low (27)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -297,3 +327,33 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** pearl-river-estuary,san-jorge-gulf,northern-benguela
 - **Evidence:** pearl-river-estuary note: 'each node's listed diet fractions are the source's values rescaled without the diagonal', but six consumers' drawn shares add to 0.92-0.967, i.e. exactly 1 minus the omitted diagonal: not rescaled. san-jorge-gulf note: 'diets renormalized after within-pool drops', yet two consumers add to 0.936 and 0.957. northern-benguela mesozooplankton is 'the single most-eaten prey of the whole ecosystem' with 13 eaters, macrozooplankton also has 13.
 - **Proposed fix:** Correct the wording or the weights.
+
+### F050. Wrong volume, year or page numbers in citations
+
+- **Where:** chesapeake-bay,prince-william-sound,rasca-forest-soil
+- **Evidence:** foodwebviz paper cited as 2022, 'Methods in Ecology and Evolution 13: 1295-1302'; Crossref 10.1111/2041-210x.13839: volume 14, pages 57-64. rasca citation 3 (Potapov et al.) pages '1051-1077'; Crossref 10.1111/brv.12832: 1057-1117. 192 journal citations were compared (refetch_vol.py); these are the only real mismatches.
+- **Proposed fix:** Correct the numbers.
+
+### F051. Title of a cited paper is altered
+
+- **Where:** caete-mangrove-estuary
+- **Evidence:** citations[2]: 'Biomass flow structure and resource potential of two mangrove-fringed estuaries in Costa Rica and Brazil'. Title page of the PDF: 'Biomass flow structure and resource potential of two mangrove estuaries: insights from comparative modelling in Costa Rica and Brazil' (gulf-of-nicoya cites it correctly).
+- **Proposed fix:** Use the printed title.
+
+### F055. Wikipedia links to the wrong taxon
+
+- **Where:** rheidol-stream-web, veta-la-palma-wetland
+- **Evidence:** rheidol-stream-web 'Perlodes' links to wikipedia.org/wiki/Perlidae; the stonefly genus Perlodes belongs to the family Perlodidae, a different family. veta-la-palma 'Mosquitofish (Gambusia affinis)' links to Eastern_mosquitofish, which is Gambusia holbrooki.
+- **Proposed fix:** Link Perlodidae; decide which Gambusia the source studied and use one name.
+
+### F056. Misspelt Latin and common names shown without a note
+
+- **Where:** java-sea, north-west-shelf, lough-hyne, culbin-sands-lagoon, gironde-estuary, bandon-bay, azerbaijan-tetrapod-mosaic, rio-de-la-plata
+- **Evidence:** Balaenoptera edenii (edeni), Galeocerdo cuvieri (cuvier), Merlangius merlangius (merlangus), Tubificoides benedini (benedeni), Platichtys flesus (Platichthys), Macoma baltica (balthica), Alepes djeddaba (djedaba), Himautura (Himantura, marked 'as printed'), Chtoicocephalus (Chroicocephalus), 'Narrowmose smoothhound' (Narrownose). Other webs show the right spelling of the same names. 4,836 two-word names compared across all webs.
+- **Proposed fix:** Correct the spelling.
+
+### F058. 10 of 250 source rows use a different name from the web itself
+
+- **Where:** apps/web/src/pages/AboutPage.tsx (webSources)
+- **Evidence:** Examples: About 'Ross Sea Continental Shelf' / web 'Ross Sea continental shelf'; 'Sitios Novos Reservoir (EcoBase #744 static model)' / 'Sitios Novos Reservoir'; 'East Bass Strait (1994)' / 'East Bass Strait (1994 model)'; also Moreton Bay, Mulgrave River, Rocas Atoll, Sirinhaem, Upper Peirce, Eastern Scotian Shelf, Northern Gulf of St. Lawrence. All 250 webs are listed once, no duplicates; every link is either the web's source link or the same source's page.
+- **Proposed fix:** Generate the list from the web files.
