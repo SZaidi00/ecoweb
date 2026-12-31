@@ -89,12 +89,13 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 - Source and links: PARTIAL. 431 species confirmed; 147 of 150 guild links are in TETRA-EU 1.0. The matrix actually used (Zenodo 5759911, data-empirical-nar.zip) still has to be opened; Zenodo is refusing this server
 - Citations: FAIL. 2 dataset DOIs, incl. the source link, do not exist
-- Text: NEEDS FIXES. See F056, F085, F116
+- Text: NEEDS FIXES. See F056, F085, F116, F118
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F002 (High): Both dataset DOIs, including the source link, do not exist
 - F056 (Low): Misspelt Latin and common names shown without a note
 - F085 (Low): Empty, garbled or out-of-date passages in source notes
 - F116 (Medium): The web's links do not match the TETRA-EU 1.0 table it cites
+- F118 (Medium): Lithuania and Anatolia are blocked because a range layer was 'never deposited', but the ledger's own Azerbaijan web was built from it
 
 ## ex-arable-heathland-succession
 

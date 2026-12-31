@@ -22,11 +22,11 @@
 | L224 west-hawaii-reefs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L225 danajon-reef |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L226 opitz-caribbean-reef |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L227 opitz-caribbean-reef (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L227 opitz-caribbean-reef (blocked) |  | PASS | Web of Life FW_008 opened: 3,313 links, 249 groups, shares per eater add to 0.05-1.83, all as stated |
 | L228 moorea-metabarcoding |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L229 moorea-metabarcoding (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L230 roopnarine-greater-antilles |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L231 roopnarine-greater-antilles (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L231 roopnarine-greater-antilles (blocked) |  | NEEDS FIXES | Reason partly wrong: the Mangal copy has 3,766/3,874/4,105 rows and all are unique; the ledger says duplicates leave 3,057/3,353/3,610. Four sharks do lack links, as stated |
 | L232 moorea-tiahura |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L233 gbr-gribble-models |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L234 st-martin-island |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -52,7 +52,7 @@
 | L254 el-verde-rainforest (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L255 sumatra-rainforest-energy-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L256 bci-seed-predators |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L257 bci-seed-predators (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L257 bci-seed-predators (blocked) |  | NEEDS FIXES | Reason no longer true: FW.csv opens in the authors' GitHub repository jcdterry/BCI_Seed_Predator (322 insect-seed records) |
 | L258 team-tropical-mammal-webs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L259 el-yunque-understory-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L260 el-yunque-understory-web (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
@@ -90,7 +90,7 @@
 | L292 north-west-shelf |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L293 chatham-rise |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L294 southern-plateau-nz |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L295 southern-plateau-nz (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L295 southern-plateau-nz (blocked) |  | PASS | EcoBase registry copy says model 151 may not be shared, and no diet is in the copy, as stated |
 | L296 nz-stream-webs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L297 burdekin-dry-tropics-rivers |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L298 magela-creek |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -108,7 +108,7 @@
 | L310 gulf-of-guinea-shelf |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L311 okavango-delta (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L312 karnataka-arabian-sea |  | PASS | Paths exist; web, node and link counts, badge match the file |
-| L313 karnataka-arabian-sea (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L313 karnataka-arabian-sea (blocked) |  | NEEDS FIXES | The row still says blocked although the web was built on 2026-12-28 (row L312). EcoBase 574 is not shared, as stated |
 | L314 pearl-river-estuary |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L315 east-china-sea |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L316 east-china-sea (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
@@ -288,7 +288,7 @@
 | L490 ria-de-aveiro |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L491 ria-de-aveiro (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
 | L492 tagus-estuary |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L493 tagus-estuary (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L493 tagus-estuary (blocked) |  | PARTIAL | An older Tagus web (29 groups, 136 links) is open in davtorre/aquanet, but it is not the 2000s matrix this row wants |
 | L494 ria-formosa-lagoon |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L495 portuguese-intermittent-estuaries |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L496 portuguese-continental-shelf |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -317,12 +317,12 @@
 | L519 takvatn-parasite-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L520 celestun-lagoon |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L521 terminos-lagoon |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L522 terminos-lagoon (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L522 terminos-lagoon (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 243: 20 groups, 145 links (289 also there, but its diets do not add to 1)) |
 | L523 terminos-seagrass-mangrove |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L524 chantuto-panzacola |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L525 huizache-caimanero |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L526 tampamachoco-lagoon |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L527 tampamachoco-lagoon (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L527 tampamachoco-lagoon (blocked) |  | PASS | EcoBase registry copy says model 154 may not be shared, and no diet is in the copy, as stated |
 | L528 carretas-pereyra |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L529 mandinga-lagoon |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L530 laguna-alvarado |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -428,7 +428,7 @@
 | L630 bheri-babai-macroinvertebrates |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L631 nepal-carnivore-diet-subwebs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L632 anatolian-tetrapod-metaweb |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L633 anatolian-tetrapod-metaweb (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L633 anatolian-tetrapod-metaweb (blocked) |  | NEEDS FIXES | Same as Lithuania: a deposited range layer from the same source was used for azerbaijan (row L683). The reason needs re-testing |
 | L634 black-sea-inner-basin |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L635 sea-of-marmara |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L636 lamas-region |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -495,7 +495,7 @@
 | L697 kuwait-desert-terrestrial |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L698 kuwait-freshwater-wetland |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L699 lithuanian-tetrapod-metaweb |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L700 lithuanian-tetrapod-metaweb (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L700 lithuanian-tetrapod-metaweb (blocked) |  | NEEDS FIXES | The species-range layer is said never to have been deposited, yet row L683 (azerbaijan) was built from a deposited range layer by the same group (Galiana archive, all-habitat version). The reason needs re-testing |
 | L701 curonian-lagoon-linked-npzd-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L702 lithuanian-sandy-coast-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L703 curonian-lagoon-comparative-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -560,7 +560,7 @@
 | L762 drc-coast-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L763 cameroon-mangrove-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L764 sao-tome-shelf-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L765 sao-tome-shelf-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L765 sao-tome-shelf-ecopath (blocked) |  | PASS | EcoBase registry copy says model 510 may not be shared, and no diet is in the copy, as stated |
 | L766 bagre-reservoir-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L767 sudd-fish-diets |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L768 lake-nasser-ecopath-template |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -592,7 +592,7 @@
 | L794 qinghai-lake-isotope-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L795 khovsgol-fish-isotopes |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L796 sw-vietnam-shelf-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L797 sw-vietnam-shelf-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L797 sw-vietnam-shelf-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 415: 15 groups, 71 links) |
 | L798 mekong-delta-coastal-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L799 tonle-sap-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L800 nam-ngum-reservoir-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -643,7 +643,7 @@
 | L845 tanghe-reservoir-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L846 xinhuwei-estuary-dolphin-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L847 kuosheng-bay-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L848 kuosheng-bay-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L848 kuosheng-bay-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 266: 17 groups, 50 links) |
 | L849 tapong-bay-lagoon-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L850 nanwan-bay-reef-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L851 east-taiwan-ewe-thesis |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -653,14 +653,14 @@
 | L855 ternate-reef-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L856 bali-strait-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L857 raja-ampat-reef-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L858 raja-ampat-reef-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L858 raja-ampat-reef-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 400/401: 98 groups, 2,444 links each) |
 | L859 laguna-de-bay-fishpen-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L860 bolinao-reef-flat-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L861 leyte-gulf-reef-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L862 visayan-sea-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L863 maqueda-seagrass-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L864 lingayen-gulf-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L865 lingayen-gulf-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L865 lingayen-gulf-ecopath (blocked) |  | PASS | EcoBase registry copy says model 437 may not be shared, and no diet is in the copy, as stated |
 | L866 san-miguel-bay-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L867 nenets-tundra-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L868 yamal-tundra-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -683,9 +683,9 @@
 | L885 kattegat-ewe-pilot |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L886 swedish-coast-benthic-trophic-networks |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L887 portofino-mpa-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L888 portofino-mpa-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L888 portofino-mpa-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 731: 33 groups, 208 links) |
 | L889 miramare-mpa-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L890 miramare-mpa-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L890 miramare-mpa-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 452: 19 groups, 37 links (one diet sums to 0.01, check first)) |
 | L891 strait-of-sicily-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L892 nw-ionian-ecopaths |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L893 venice-lagoon-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -694,7 +694,7 @@
 | L896 orbetello-lagoon-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L897 lake-trichonis-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L898 cyprus-shelf-alien-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L899 cyprus-shelf-alien-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L899 cyprus-shelf-alien-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 746: 40 groups, 437 links) |
 | L900 gulf-of-corinth-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L901 pagasitikos-gulf-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L902 thermaikos-gulf-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -737,7 +737,7 @@
 | L939 cape-flattery-intertidal-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L940 strait-of-georgia-orca-salmon-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L941 burrard-inlet-ecohistory-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L942 burrard-inlet-ecohistory-ewe (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L942 burrard-inlet-ecohistory-ewe (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 777: 52 groups, 213 links) |
 | L943 northern-california-current-webs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L944 oregon-washington-upwelling-pelagic-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L945 strait-of-georgia-preikshot-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -781,7 +781,7 @@
 | L983 caete-mangrove-estuary-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L984 madeira-river-dam-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L985 peru-upwelling-guano-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L986 peru-upwelling-guano-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L986 peru-upwelling-guano-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 311/312/658: 20 groups, 89/90/94 links) |
 | L987 northern-humboldt-enso-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L988 independencia-bay-enso-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L989 sechura-bay-enso-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -826,11 +826,11 @@
 | L1028 algoa-bay-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1029 sierra-leone-shelf-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1030 guinea-shelf-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1031 guinea-shelf-ewe (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1031 guinea-shelf-ewe (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 725/726: 35 groups, 399/400 links) |
 | L1032 guinea-coast-44-group-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1033 guinea-bissau-shelf-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1034 kargbo-sierra-leone-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1035 sierra-leone-shelf-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1035 sierra-leone-shelf-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 135/136/137: 44 groups, 406/415/416 links) |
 | L1036 zuari-estuary-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1037 ulhas-estuary-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1038 goa-cage-culture-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -851,7 +851,7 @@
 | L1053 cape-ann-tidal-inlet-webs |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1054 pamlico-oligohaline-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1055 chesapeake-eelgrass-bed-webs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1056 chesapeake-eelgrass-bed-webs (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1056 chesapeake-eelgrass-bed-webs (blocked) |  | PASS | Mangal 1112-1114 opened: the named amphipods, shrimps and crabs are never eaten, as stated. Paper itself closed |
 | L1057 barnegat-piling-epifauna-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1058 gulf-of-maine-emax-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1059 narragansett-bay-2020-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -862,7 +862,7 @@
 | L1064 florida-bay-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1065 st-marks-seagrass-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1066 looe-key-reef-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1067 looe-key-reef-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1067 looe-key-reef-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 269: 20 groups, 125 links) |
 | L1068 crystal-river-power-plant-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1069 apalachicola-bay-ewe |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1070 tampa-bay-ewe |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -891,7 +891,7 @@
 | L1093 rapa-nui-isotope-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1094 kapingamarangi-atoll-terrestrial-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1095 marshall-islands-reef-fish-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1096 micronesia-primary-fulltext |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
+| L1096 micronesia-primary-fulltext |  | PASS | GlobalWeb WEB18 opened: 40 links and one uncertain; Mangal 1484 opened: 29 nodes, 49 links, all as stated. Papers closed |
 | L1097 ross-sea-shelf-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1098 western-antarctic-peninsula-ecopath |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1099 potter-cove-benthic-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
@@ -901,7 +901,7 @@
 | L1103 ameriez-winter-ice-edge-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1104 antarctic-marine-knox-1970-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1105 central-atlantic-oceanic-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1106 central-atlantic-oceanic-ecopath (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1106 central-atlantic-oceanic-ecopath (blocked) |  | NEEDS FIXES | Reason no longer true: the diet table is in the public GitHub copy of EcoBase that other webs already use (model 28/29: 38 groups, 233 links each) |
 | L1107 tropical-epipelagic-parin-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1108 pacific-upwelling-plankton-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1109 north-atlantic-oceanic-ecopath |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
@@ -919,7 +919,7 @@
 | L1121 chengjiang-shale-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1122 polish-basin-triassic-jurassic-webs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
 | L1123 everglades-mangrove-detritus-web |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |
-| L1124 everglades-mangrove-detritus-web (blocked) |  | PARTIAL | Paths exist; the blocked source still has to be re-tested |
+| L1124 everglades-mangrove-detritus-web (blocked) |  | PASS | GlobalWeb WEB130 opened: 17 links, as stated. Chapter itself closed |
 | L1125 atlantic-canada-zostera-webs |  | NEEDS FIXES | A stray / gives the row 7 columns |
 | L1126 peri-lake-coastal-web |  | PASS | Paths exist; web, node and link counts, badge match the file |
 | L1127 dorset-drought-stream-webs |  | PARTIAL | Paths and DOIs checked by script; the reason for the decision not re-checked |

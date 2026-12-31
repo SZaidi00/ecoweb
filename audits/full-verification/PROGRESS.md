@@ -9,9 +9,9 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 120 | 11 | 10 | 2 | 72 | 1 | 34 |
+| A. Web: source links and weights rebuilt | 250 | 121 | 11 | 10 | 2 | 71 | 1 | 34 |
 | A. Web: citations and DOIs | 250 | 188 | 6 | 1 | 0 | 55 | 0 | 0 |
-| A. Web: nodes, text, place and badge | 250 | 69 | 121 | 0 | 0 | 60 | 0 | 0 |
+| A. Web: nodes, text, place and badge | 250 | 68 | 122 | 0 | 0 | 60 | 0 | 0 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
 | B2. About page sources | 250 | 149 | 16 | 1 | 0 | 84 | 0 | 0 |
 | B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
@@ -19,8 +19,8 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B3, B7, B9. Commands and rules | 11 | 9 | 2 | 0 | 0 | 0 | 0 | 0 |
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
-| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 4730 | 404 | 14 | 2 | 1243 | 1 | 34 |
+| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 243 | 27 | 0 | 0 | 671 | 0 | 0 |
+| **Total** | 6428 | 4738 | 423 | 14 | 2 | 1216 | 1 | 34 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -84,7 +84,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | PASS | 148/148 weights and all trophic levels equal Tables 2 and 4 (zuari.py) |
 | atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
 | bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| broadstone-stream | data/webs/freshwater/broadstone-stream.json | PARTIAL | GATEWAy holds a different version (107 links); the web uses cheddar pHWebs, still to open |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | PASS | 86 of 86 links rebuilt from cheddar pHWebs Broadstone (178 rows, 6 self-links); file SHA-256 equals the one in the note; both poolings are lossless |
 | chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | PASS | 132 links and weights rebuilt from Table 4: 0 differences. |
 | danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
 | deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -645,7 +645,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | NEEDS FIXES | See F109 |
 | yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
-| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | NEEDS FIXES | See F056, F085, F116 |
+| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | NEEDS FIXES | See F056, F085, F116, F118 |
 | ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | NEEDS FIXES | See F064 |
 | ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | PARTIAL | All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full. |
 | magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | NEEDS FIXES | See F096, F105 |
@@ -694,7 +694,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | NEEDS FIXES | See F064 |
 | independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | PASS | All text read and recomputed from the web; source table opened. |
 | java-sea | data/webs/marine/java-sea.json | NEEDS FIXES | See F056 |
-| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | PASS | All text read and recomputed from the web; source table opened. |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | NEEDS FIXES | See F120 |
 | kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | NEEDS FIXES | See F085, F103 |
 | kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | PASS | All text read and recomputed from the web; source table opened. |
 | lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | NEEDS FIXES | See F018 |

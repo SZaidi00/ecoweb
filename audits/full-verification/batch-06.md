@@ -10,7 +10,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `zuari-estuary-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `atlantic-rainforest-streams` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `bridge-brook-lake` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `broadstone-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `broadstone-stream` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `chassahowitzka-spring-river-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `danjiangkou-reservoir` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `deep-creek-desert-stream` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -79,7 +79,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/broadstone-stream.json`: 18 nodes, 86 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. GATEWAy holds a different version (107 links); the web uses cheddar pHWebs, still to open
+- Source and links: PASS. 86 of 86 links rebuilt from cheddar pHWebs Broadstone (178 rows, 6 self-links); file SHA-256 equals the one in the note; both poolings are lossless
 - Citations: PASS. 6 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F064
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

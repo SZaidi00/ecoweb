@@ -138,7 +138,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Blanchard et al. 2002 Table 4, checked against the authors' 1995 model in EcoBase (model 64): 140 of the web's 147 links agree to 0.001 and 6 more within rounding of the printed table. The exception is cod. EcoBase: juvenile cod eats juvenile saithe 0.048, so pooled cod eats saithe 0.024 and benthic piscivores 0.013. Web: saithe-to-cod link missing, benthic piscivores 0.037 = 0.013 + 0.024. The authors' 1990 model (EcoBase 63) has the same saithe share in juvenile cod. Repeat: eco.py barents-sea 64 with the mapping in batch file.
 - **Proposed fix:** Re-read the juvenile cod column of Table 4 (pp. 23-25, CEFAS report 117). If it agrees with EcoBase, add saithe-to-cod 0.024 and lower benthic-piscivores-to-cod to 0.013.
 
-## Medium (33)
+## Medium (35)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -338,7 +338,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Note: a drawn link exists 'iff at least one member species pair has a documented TETRA-EU link'. Checked against TetraEU_pairwise_interactions.csv (145,677 rows, GloBI copy of the Dryad file) with the 431 species listed in the node texts. 147 of the 150 guild links are in it. Three are not: wild ungulates, canids and mustelids, and gamebirds eaten by vultures (the table's only prey for the four vultures are marmots, reptiles and eggs). Leaving egg links out, 26 guild links that the table does have are missing, some large: warblers and tits eaten by rodents (102 species pairs), by lizards (76), finches by rodents (60). The web really uses a different matrix, BARMdiet_binFUNDLINKS_50.RData of Galiana et al. 2022, and the note never says that the two differ. Repeat: scripts/azerbaijan.py.
 - **Proposed fix:** Say plainly that links come from Galiana's 50 percent matrix, not from TETRA-EU 1.0, and that vulture links stand for carcass feeding found only in that matrix. Check the 26 against the .RData file.
 
-## Low (61)
+### F117. 14 blocked rows can be opened today: their stated reason is no longer true
+
+- **Where:** ECOSYSTEMS.md blocked rows
+- **Evidence:** Rows L522, L797, L848, L858, L888, L890, L899, L942, L986, L1031, L1035, L1067, L1106 say EcoBase was down and that its GitHub copy was not open. The copy (IdoCarmel1/GlobalPPrestimation, model_diet_datas.json, the one other webs were built from) opens and holds diets for models 243, 415, 266, 400/401, 731, 452, 746, 777, 311/312/658, 725/726, 135-137, 269 and 28/29 (for example 731 Portofino: 33 groups, 208 links). Row L257 says the authors' GitHub repository was not open; jcdterry/BCI_Seed_Predator opens and Data/FW.csv has 322 insect-seed records.
+- **Proposed fix:** Move these rows back to the build queue with the new source location, or say why each is still not wanted. Models 452 and 289 have diet columns that do not add to 1, so check those first.
+
+### F118. Lithuania and Anatolia are blocked because a range layer was 'never deposited', but the ledger's own Azerbaijan web was built from it
+
+- **Where:** ECOSYSTEMS.md L700, L633
+- **Evidence:** L700 and blocked/lithuania.md:52 say the Maiorano range layer (MASTER.bin10000_opthab_tresh0) is in no public archive; L633 says the same. Five days later implemented/verified/azerbaijan.md:51 records that the same layer was deposited in Galiana et al. 2022 (Zenodo 5759911) under the name _allhab_, and azerbaijan-tetrapod-mosaic was built from it. The two older rows were never updated. (Zenodo refused downloads during this audit, so the layer itself was not re-opened.)
+- **Proposed fix:** Re-test both rows against the Galiana archive, or say why the all-habitat version is not acceptable there when it was for Azerbaijan.
+
+## Low (63)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -705,3 +717,15 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** serengeti
 - **Evidence:** (1) Frogs text includes bullfrogs, but the source puts bullfrogs (Hoplobatrachus, Pyxicephalus) in another group (32, not 20). (2) The python is named Python sebae; the source lists Python natalensis. (3) Trophic levels were computed on the 25 drawn nodes only, which the note does not say; on the full 86-node web they are lion 3.45 (web 3.0), jackals 4.05 (3.1), small carnivores 3.88 (3.1).
 - **Proposed fix:** Correct the two names and say how the levels were computed.
+
+### F119. The claim that Mangal's Caribbean reef webs are full of duplicates is wrong
+
+- **Where:** ECOSYSTEMS.md L231
+- **Evidence:** The row and implemented/verified/coral-reefs.md:146 say 3,766/3,874/4,105 rows shrink to 3,057/3,353/3,610 unique links and that guild 100 has 6 of 11 prey. Downloading complete pages by id gives 3,766/3,874/4,105 rows, all with different ids and all different pairs, and guild 100 has all 11 prey. The faulty count fits a download whose pages overlapped. Against the authors' own prey lists (GloBI copy) Mangal agrees on 3,478 of 3,646 (Cayman), 3,338 of 3,477 (Cuba) and 3,845 of 3,876 (Jamaica) comparable links. The other objection stands: guilds 262, 264 and 265 have no links in any of the three (256 none in Cayman and Jamaica). Script: scripts/roopnarine.py.
+- **Proposed fix:** Correct the numbers and re-judge the row on the real gap (the missing shark links).
+
+### F120. Karnataka still has a (blocked) row although the web is built
+
+- **Where:** ECOSYSTEMS.md L313
+- **Evidence:** Row L313 karnataka-arabian-sea (blocked) keeps the old refusal; row L312 and data/webs/marine/karnataka-arabian-sea.json show it was built on 2026-12-28.
+- **Proposed fix:** Delete the old row or mark it as history.

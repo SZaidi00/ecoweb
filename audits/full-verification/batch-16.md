@@ -10,7 +10,7 @@ Webs 151-160 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `icelandic-waters-ecopath` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `independencia-bay-enso-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `java-sea` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `karnataka-arabian-sea` | **PASS** | PASS | PASS | PASS | PASS |
+| `karnataka-arabian-sea` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `kerguelen-plateau` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `kzn-bight-thukela-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `lesser-antilles-pelagic-ecopath` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
@@ -85,9 +85,10 @@ Webs 151-160 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 - Source and links: PASS. Typed from the scanned Table 3; the disclosed column repair makes every column sum to 1 and returns every printed trophic level (karnataka.py)
 - Citations: PASS. 0 DOI citation(s) match the record; source without DOI opened
-- Text: PASS. All text read and recomputed from the web; source table opened.
+- Text: NEEDS FIXES. See F120
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F062 (Medium): The backlog list no longer matches what is built
+- F120 (Low): Karnataka still has a (blocked) row although the web is built
 
 ## kerguelen-plateau
 
