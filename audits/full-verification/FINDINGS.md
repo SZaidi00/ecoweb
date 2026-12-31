@@ -2,9 +2,21 @@
 
 Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 
-## Critical (0)
+## Critical (2)
 
-## High (6)
+### F032. The web was not built from the source: links are missing or absent from it, a whole fish community is left out, and the text misdescribes the source
+
+- **Where:** weddell-sea
+- **Evidence:** Compared with the full Jacob et al. (2011) web in GATEWAy (490 taxa, 16,041 links; weddell_check.py). (1) 4 of 45 links do not exist in the source: Adelie penguin, emperor penguin and crabeater seal -> leopard seal, and emperor penguin -> killer whale (the source's leopard seal eats fish, squid, krill and fur seal). (2) At least 27 links between the drawn groups are missing, e.g. squid -> crabeater seal, leopard seal, killer whale, Adelie penguin and seabirds; lanternfish -> 8 predators; copepods -> minke whale, squid and seabirds. (3) 40 bottom and shelf fish species (toothfish, icefish, Trematomus...), eaten in full by emperor penguins, Weddell and leopard seals, are missing and the note does not say so. (4) Descriptions say the source 'does not resolve primary producers', resolves copepods 'only as part of the mesozooplankton', 'does not separate' squid diets and lumps seabirds. It lists 64 producers, 5 copepods, 8 squids and 13 flying seabirds, each with its own links.
+- **Proposed fix:** Rebuild from the open GATEWAy copy with a stated pooling, or withdraw the page until then.
+
+### F033. The species names in the source file do not belong to its links, so almost every link in this web is attached to the wrong animal
+
+- **Where:** little-rock-lake
+- **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by about 90 taxa, as detritus should be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
+- **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
+
+## High (7)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -41,6 +53,12 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** lough-hyne
 - **Evidence:** Source (GATEWAy 'Lough Hyne'): Turbularia indivisa has the common label 'Oaten pipes hydroid', sessile, eats copepods. The web puts it in 'Polychaete worms' and calls it 'the source's only benthic flatworm'. Colomastix pusilla has the label 'Amphipoda'; the web's 23-member Zooplankton node only reproduces if it is in there (17 copepods exist, the text says 18). It is the only member that eats sponges, so the link sessile-filter-feeders->zooplankton exists only because of the mistake. With it in Amphipods the web has 182 links, not 183.
 - **Proposed fix:** Move Turbularia to Anemones, corals & hydroids and Colomastix to Amphipods; remove the false link; recompute trophic levels and counts.
+
+### F030. Lake placed in the wrong US state, overruling a correct source
+
+- **Where:** tuesday-lake
+- **Evidence:** Web location 'Tuesday Lake, Wisconsin, USA'; the note says cheddar's 'Tuesday Lake, Michigan' is wrong and that the literature places it in Vilas County, Wisconsin. The web's own cited paper, Cohen, Jonsson & Carpenter (2003), abstract: 'a small lake: Tuesday Lake, Michigan, United States' (PMC149910).
+- **Proposed fix:** Set the location to Michigan, USA and delete the sentence that calls the source wrong. Recheck the pin (46.23, -89.53; the dataset gives 46.2167, -89.5333).
 
 ## Medium (8)
 
@@ -92,7 +110,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Otter 'takes crabs, bottom fish': in the source it eats sea trout, 15-spined stickleback, salmon, Nephrops, lobster, purple urchin and eel. Gobies: 'eleven gobies' but 9 are listed and pooled (9+3 blennies=12). 'bass' and 'oystercatchers' are named as predators but are not in the source web. 'Occasional mass strandings of squid-hunting whales', 'invasive wireweed Sargassum-mimic' and 'Falkenstein's Lesueurigobius' have no source given.
 - **Proposed fix:** Rewrite these descriptions from the source list only.
 
-## Low (15)
+## Low (16)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -183,3 +201,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** southern-benguela
 - **Evidence:** Web 3.83. The two pooled source groups print 3.771 and 4.535 (mean 4.15; Table 2). The web's value comes from counting the 25% imported food as trophic level 0; scaling the diet to 1 gives 4.23.
 - **Proposed fix:** Use 4.15 (mean of printed values) or 4.23.
+
+### F031. Two sentences are not true of the source
+
+- **Where:** ythan-estuary
+- **Evidence:** 'every consumer of wrack and diatoms also grazes Enteromorpha': Crangon crangon eats diatoms but not Enteromorpha. Shrimp 'eaten by 32 source taxa': 17 eat Crangon and 15 eat Neomysis, but the union is 22 taxa (10 eat both); 32 double-counts.
+- **Proposed fix:** Say 22 source taxa; drop 'every'.

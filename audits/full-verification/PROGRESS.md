@@ -9,7 +9,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 
 | Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
 |---|---|---|---|---|---|---|---|---|
-| A. Web: source links and weights rebuilt | 250 | 55 | 6 | 4 | 0 | 55 | 0 | 130 |
+| A. Web: source links and weights rebuilt | 250 | 56 | 8 | 6 | 0 | 56 | 0 | 124 |
 | A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
@@ -20,7 +20,7 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
-| **Total** | 6428 | 63 | 7 | 4 | 0 | 55 | 0 | 6299 |
+| **Total** | 6428 | 64 | 9 | 6 | 0 | 56 | 0 | 6293 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -80,11 +80,11 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | PASS | 70 links rebuilt from Table 2 p.249; 0 differences; TLs match Table 1 |
 | xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | PASS | 78 links and weights rebuilt from Table S4: 0 differences. |
 | yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | PASS | 90 links rebuilt from Table 2 p.151; 0 differences |
-| ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
+| ythan-estuary | data/webs/estuary/ythan-estuary.json | NEEDS FIXES | 127/127 links and trophic levels match GATEWAy's copy; the web read cheddar. Low text findings |
 | zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
 | atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
 | bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| broadstone-stream | data/webs/freshwater/broadstone-stream.json | not started |  |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | PARTIAL | GATEWAy holds a different version (107 links); the web uses cheddar pHWebs, still to open |
 | chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | PASS | 132 links and weights rebuilt from Table 4: 0 differences. |
 | danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
 | deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -100,7 +100,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | PASS | 52 links checked against Table 3 p.79 and Fig. 4 p.82; column-shift correction confirmed from flows |
 | lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
-| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | not started |  |
+| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | PASS | 107/107 links equal the FRED 1135 table (constance.py) |
 | lake-hayq | data/webs/freshwater/lake-hayq.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | not started |  |
 | lake-malawi | data/webs/freshwater/lake-malawi.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
@@ -112,7 +112,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
 | lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | not started |  |
 | linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
-| little-rock-lake | data/webs/freshwater/little-rock-lake.json | not started |  |
+| little-rock-lake | data/webs/freshwater/little-rock-lake.json | FAIL | Names and links in the source file are misaligned; see the Critical finding |
 | llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | not started |  |
 | maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | not started |  |
 | mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | PASS | All pooled links and trophic levels reproduced from the open GATEWAy copy (gateway_pooled.py, gateway_tl_merged.py); 0 missing, 0 extra |
@@ -128,7 +128,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
 | skipwith-pond | data/webs/freshwater/skipwith-pond.json | PARTIAL | 145 of 158 links match GATEWAy; the other 13 (11 moss-mite links + 2) are disclosed and need the GlobalWeb web 351 copy |
 | tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
-| tuesday-lake | data/webs/freshwater/tuesday-lake.json | not started |  |
+| tuesday-lake | data/webs/freshwater/tuesday-lake.json | NEEDS FIXES | 50/50 links match GATEWAy Tuesday Lake 1984; location wrong; trophic levels follow no stated method |
 | upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
 | vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
@@ -236,7 +236,7 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |
 | uvea-atoll | data/webs/marine/uvea-atoll.json | PASS | 93 links rebuilt from Appendix B p.162; 0 differences |
 | visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | PASS | 190 links/weights rebuilt exactly from Table S2 + Table 3 |
-| weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
+| weddell-sea | data/webs/marine/weddell-sea.json | FAIL | Compared with the full source web in GATEWAy; see the Critical finding |
 | west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | FAIL | 1 printed link missing (Table 2 p.117) |
 | west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
 | western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | PARTIAL | Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened. |

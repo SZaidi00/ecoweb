@@ -204,3 +204,65 @@ cnidarians <- Metrid|Anemonia|Anthopl|Corynac|Caryoph|Obelia|Plumul|Bougain|Caly
 polychaetes <- Hediste|Nereis|Spirob|Circeis|Janua|Lumbrin|Polyno|Sabell|Lanice|Eumida|Eulalia|Cirratul|Lepidon|Aphrod|Turbul
 sessile-filter-feeders <- Plakort|Haliclona|Halichondria|Leucosol|Phorbas|Hymedes|Mycale|Dercit|Dysidea|Prosub|Cliona|Myxilla|Pachym|Antho |Terpios|Bugula|Callop|Cellep|Choriz|Cribril|Electra|Eschar|Menmb|Schizop|Scrupoc|Smitt|Umbon|Crisia|Dispor|Filicr|Botryl|Lissoc|Morch|Semibal|Chthamal|Elminius|Verruca
 amphipods <- .''')
+M('tuesday-lake','Tuesday Lake 1984','''
+cyanobacteria <- Nostoc|Chrooco|Dactyl|Microcys
+diatoms <- Asterion|Rhizosol|Synedra
+chrysophytes <- Chromul|Diceras|Chrysosph|Dinobr|Mallom
+cryptophytes <- Cryptom
+dinoflagellates <- Glenod|Peridin
+green-algae-desmids <- Arthrod|Closteriop|Dictyosp|Selenas|Spinoc|Staura
+small-flagellates <- Trachel|Unclassified
+herbivorous-cladocerans <- Bosmina|Diaphan|Holoped
+leptodiaptomus-siciloides <- Leptodia
+daphnia-pulex <- Daphnia
+cyclopoid-copepods <- Cyclops var|Orthocyc|Tropocyc
+chaoborus-punctipennis <- Chaob
+phoxinus-eos <- Phoxinus eos
+phoxinus-neogaeus <- Phoxin[uy]s neo
+umbra-limi <- Umbra
+rotifers <- .''')
+M('broadstone-stream','Broadstone Stream','''
+benthic-diatoms <- Diatom|Eunotia|Tabell
+cpom <- CPOM
+fpom <- FPOM
+blackflies <- Simul
+chironomidae <- Chiron
+tipulidae <- Tipul
+leuctra-nigra <- Leuctra
+limnius-volckmari-larvae <- Limnius
+nemurella-pictetii <- Nemur
+pisidium <- Pisid
+halesus-radiatus <- Halesus
+ceratopogonidae <- Ceratop
+tanypodinae <- Tanyp
+siphonoperla-torrentium <- Siphon
+sialis-fuliginosa <- Sialis
+plectrocnemia-conspersa <- Plectr
+salmo-trutta <- Salmo
+cordulegaster-boltonii <- Cordul''')
+M('ythan-estuary','Ythan Estuary','''
+pom-detritus <- POM
+producers <- Enterom|Fucus|Diatoms
+corophium-volutator <- Corophium
+hydrobia-ulvae <- Hydrobia
+nereis-diversicolor <- Nereis div
+small-crustaceans <- Gammarus|Hyale|Talitr|Bathyp|Nototrop|Parathem|Jaera|Idotea|Eurydice|Semibal
+calanoid-copepods <- Calanoid
+meiofauna <- Harpact|Ostrac|Nematod|Foramin|Acarin|Chironom|Diptera
+molluscs <- Mytilus|Macoma|Cerasto|Mya |Littorina|Alderia|Retusa
+benthic-worms <- Nereis virens|Pygosp|Capitell|Manayun|Arenicola|Tubif|Hesion|Phyllod|Eteone|Aricia
+estuarine-shrimp <- Crangon|Neomysis
+carcinus-maenas <- Carcinus
+sprat-herring <- Sprattus|Clupea
+ammodytes-tobianus <- Ammod
+shore-fish <- Pholis|Zoarces|Ciliata
+bottom-fish <- Pomatosch|Pleuron|Platichthys flesus .juv|Salmo|Pollach|Myoxoc|Agonus|Gasterost|Syngn
+platichthys-flesus <- Platichthys
+anguilla-anguilla <- Anguilla
+lutra-lutra <- Lutra
+terns <- Sterna
+piscivorous-birds <- Phalacro|Ardea
+gulls-crows <- Larus|Corvus
+common-eider <- Somateria
+shorebirds <- Haematop|Tadorna|Charadr|Pluvial|Vanellus|Calidris|Limosa|Numenius|Tringa|Arenaria
+grazing-wildfowl <- Cygnus|Anas''')
