@@ -1,0 +1,2428 @@
+# Full verification: progress
+
+Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audit/full-verification`. Regenerate with `python3 audits/full-verification/scripts/progress.py`.
+
+- **PASS / NEEDS FIXES / FAIL**: fully checked.
+- **UNVERIFIED**: the source could not be opened; the note names the file needed.
+- **PARTIAL**: some checks done, not all. Not finished.
+- **DEFERRED**: waiting for the owner to approve site access. Still to be done, not skipped.
+
+| Section | Items | PASS | NEEDS FIXES | FAIL | UNVERIFIED | PARTIAL | DEFERRED | not started |
+|---|---|---|---|---|---|---|---|---|
+| A. Web: source links and weights rebuilt | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
+| A. Web: citations and DOIs | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
+| A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
+| B1. Species pages joining more than one web | 605 | 0 | 0 | 0 | 0 | 0 | 0 | 605 |
+| B2. About page sources | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
+| B4-B6. Documents | 388 | 0 | 0 | 0 | 0 | 0 | 0 | 388 |
+| B8. Code and config files | 96 | 0 | 0 | 0 | 0 | 0 | 0 | 96 |
+| B3, B7, B9. Commands and rules | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 11 |
+| B10. App views | 257 | 0 | 0 | 0 | 0 | 0 | 0 | 257 |
+| [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
+| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 0 | 0 | 0 | 0 | 0 | 0 | 941 |
+| **Total** | 6428 | 0 | 0 | 0 | 0 | 0 | 0 | 6428 |
+
+See [FINDINGS.md](FINDINGS.md) for every finding.
+
+## A. Web: source links and weights rebuilt (250)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| australian-brown-web | data/webs/desert/australian-brown-web.json | not started |  |
+| chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | not started |  |
+| freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | not started |  |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
+| aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
+| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | not started |  |
+| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
+| bahia-malaga | data/webs/estuary/bahia-malaga.json | not started |  |
+| bamboung | data/webs/estuary/bamboung.json | not started |  |
+| bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
+| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | not started |  |
+| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | not started |  |
+| caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | not started |  |
+| cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | not started |  |
+| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
+| carretas-pereyra | data/webs/estuary/carretas-pereyra.json | not started |  |
+| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | not started |  |
+| chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | not started |  |
+| chesapeake-bay | data/webs/estuary/chesapeake-bay.json | not started |  |
+| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | not started |  |
+| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | not started |  |
+| ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | not started |  |
+| elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | not started |  |
+| florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | not started |  |
+| gazi-bay | data/webs/estuary/gazi-bay.json | not started |  |
+| gironde-estuary | data/webs/estuary/gironde-estuary.json | not started |  |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | not started |  |
+| gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | not started |  |
+| huizache-caimanero | data/webs/estuary/huizache-caimanero.json | not started |  |
+| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | not started |  |
+| long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | not started |  |
+| mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | not started |  |
+| mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | not started |  |
+| mondego-benthic | data/webs/estuary/mondego-benthic.json | not started |  |
+| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | not started |  |
+| narragansett-bay | data/webs/estuary/narragansett-bay.json | not started |  |
+| nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | not started |  |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
+| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | not started |  |
+| pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
+| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | not started |  |
+| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | not started |  |
+| san-simon-bay | data/webs/estuary/san-simon-bay.json | not started |  |
+| sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | not started |  |
+| seine-southern-channel | data/webs/estuary/seine-southern-channel.json | not started |  |
+| sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | not started |  |
+| st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | not started |  |
+| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | not started |  |
+| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | not started |  |
+| xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | not started |  |
+| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | not started |  |
+| ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
+| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
+| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
+| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | not started |  |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | not started |  |
+| chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | not started |  |
+| danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
+| deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | not started |  |
+| duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | not started |  |
+| es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | not started |  |
+| gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | not started |  |
+| great-slave-lake | data/webs/freshwater/great-slave-lake.json | not started |  |
+| gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | not started |  |
+| hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | not started |  |
+| hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | not started |  |
+| itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | not started |  |
+| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | not started |  |
+| kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | not started |  |
+| laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | not started |  |
+| lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
+| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | not started |  |
+| lake-hayq | data/webs/freshwater/lake-hayq.json | not started |  |
+| lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | not started |  |
+| lake-malawi | data/webs/freshwater/lake-malawi.json | not started |  |
+| lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | not started |  |
+| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | not started |  |
+| lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | not started |  |
+| lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | not started |  |
+| lake-victoria | data/webs/freshwater/lake-victoria.json | not started |  |
+| lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
+| lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | not started |  |
+| linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | not started |  |
+| little-rock-lake | data/webs/freshwater/little-rock-lake.json | not started |  |
+| llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | not started |  |
+| maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | not started |  |
+| mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | not started |  |
+| minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | not started |  |
+| mulgrave-river | data/webs/freshwater/mulgrave-river.json | not started |  |
+| nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | not started |  |
+| nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | not started |  |
+| ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | not started |  |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | not started |  |
+| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | not started |  |
+| rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | not started |  |
+| river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | not started |  |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
+| skipwith-pond | data/webs/freshwater/skipwith-pond.json | not started |  |
+| tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
+| tuesday-lake | data/webs/freshwater/tuesday-lake.json | not started |  |
+| upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | not started |  |
+| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
+| vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | not started |  |
+| welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | not started |  |
+| yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | not started |  |
+| yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | not started |  |
+| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | not started |  |
+| ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | not started |  |
+| ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | not started |  |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
+| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | not started |  |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
+| serengeti | data/webs/grassland/serengeti.json | not started |  |
+| shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | not started |  |
+| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | not started |  |
+| angola-shelf | data/webs/marine/angola-shelf.json | not started |  |
+| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | not started |  |
+| baffin-bay | data/webs/marine/baffin-bay.json | not started |  |
+| baltic-sea | data/webs/marine/baltic-sea.json | not started |  |
+| banc-darguin | data/webs/marine/banc-darguin.json | not started |  |
+| barents-sea | data/webs/marine/barents-sea.json | not started |  |
+| barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | not started |  |
+| beaufort-sea | data/webs/marine/beaufort-sea.json | not started |  |
+| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | not started |  |
+| burgess-shale-web | data/webs/marine/burgess-shale-web.json | not started |  |
+| cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | not started |  |
+| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | not started |  |
+| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | not started |  |
+| ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | not started |  |
+| celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | not started |  |
+| chatham-rise | data/webs/marine/chatham-rise.json | not started |  |
+| chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | not started |  |
+| danajon-reef | data/webs/marine/danajon-reef.json | not started |  |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | not started |  |
+| east-bass-strait | data/webs/marine/east-bass-strait.json | not started |  |
+| east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | not started |  |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
+| eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
+| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
+| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | not started |  |
+| eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
+| falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | not started |  |
+| faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | not started |  |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | not started |  |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | not started |  |
+| guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | not started |  |
+| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | not started |  |
+| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
+| gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | not started |  |
+| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
+| hauraki-gulf | data/webs/marine/hauraki-gulf.json | not started |  |
+| hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
+| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | not started |  |
+| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
+| java-sea | data/webs/marine/java-sea.json | not started |  |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
+| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | not started |  |
+| kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | not started |  |
+| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | not started |  |
+| leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | not started |  |
+| lough-hyne | data/webs/marine/lough-hyne.json | not started |  |
+| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
+| madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | not started |  |
+| maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | not started |  |
+| monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | not started |  |
+| moreton-bay | data/webs/marine/moreton-bay.json | not started |  |
+| ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | not started |  |
+| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | not started |  |
+| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | not started |  |
+| north-west-shelf | data/webs/marine/north-west-shelf.json | not started |  |
+| northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
+| northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | not started |  |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
+| northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | not started |  |
+| northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
+| oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | not started |  |
+| pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | not started |  |
+| pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | not started |  |
+| plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | not started |  |
+| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | not started |  |
+| portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | not started |  |
+| potter-cove | data/webs/marine/potter-cove.json | not started |  |
+| prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | not started |  |
+| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | not started |  |
+| san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | not started |  |
+| san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
+| sanak-intertidal | data/webs/marine/sanak-intertidal.json | not started |  |
+| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
+| sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | not started |  |
+| sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | not started |  |
+| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | not started |  |
+| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | not started |  |
+| south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | not started |  |
+| southern-benguela | data/webs/marine/southern-benguela.json | not started |  |
+| southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | not started |  |
+| st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | not started |  |
+| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | not started |  |
+| taputeranga-reef | data/webs/marine/taputeranga-reef.json | not started |  |
+| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
+| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
+| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | not started |  |
+| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | not started |  |
+| uvea-atoll | data/webs/marine/uvea-atoll.json | not started |  |
+| visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | not started |  |
+| weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
+| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | not started |  |
+| west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
+| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | not started |  |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | not started |  |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | not started |  |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | not started |  |
+| bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | not started |  |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | not started |  |
+| duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | not started |  |
+| gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | not started |  |
+| hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | not started |  |
+| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | not started |  |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | not started |  |
+| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | not started |  |
+| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | not started |  |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
+| oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | not started |  |
+| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | not started |  |
+| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | not started |  |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | not started |  |
+| trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | not started |  |
+| bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | not started |  |
+| herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | not started |  |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | not started |  |
+| midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | not started |  |
+| nenets-tundra | data/webs/tundra/nenets-tundra.json | not started |  |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | not started |  |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | not started |  |
+| yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | not started |  |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | not started |  |
+| baia-da-onca | data/webs/wetland/baia-da-onca.json | not started |  |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | not started |  |
+| cypress-wetland | data/webs/wetland/cypress-wetland.json | not started |  |
+| florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | not started |  |
+| grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | not started |  |
+| hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | not started |  |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | not started |  |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | not started |  |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | not started |  |
+| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | not started |  |
+| white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | not started |  |
+
+## A. Web: citations and DOIs (250)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| australian-brown-web | data/webs/desert/australian-brown-web.json | not started |  |
+| chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | not started |  |
+| freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | not started |  |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
+| aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
+| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | not started |  |
+| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
+| bahia-malaga | data/webs/estuary/bahia-malaga.json | not started |  |
+| bamboung | data/webs/estuary/bamboung.json | not started |  |
+| bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
+| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | not started |  |
+| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | not started |  |
+| caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | not started |  |
+| cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | not started |  |
+| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
+| carretas-pereyra | data/webs/estuary/carretas-pereyra.json | not started |  |
+| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | not started |  |
+| chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | not started |  |
+| chesapeake-bay | data/webs/estuary/chesapeake-bay.json | not started |  |
+| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | not started |  |
+| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | not started |  |
+| ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | not started |  |
+| elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | not started |  |
+| florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | not started |  |
+| gazi-bay | data/webs/estuary/gazi-bay.json | not started |  |
+| gironde-estuary | data/webs/estuary/gironde-estuary.json | not started |  |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | not started |  |
+| gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | not started |  |
+| huizache-caimanero | data/webs/estuary/huizache-caimanero.json | not started |  |
+| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | not started |  |
+| long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | not started |  |
+| mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | not started |  |
+| mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | not started |  |
+| mondego-benthic | data/webs/estuary/mondego-benthic.json | not started |  |
+| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | not started |  |
+| narragansett-bay | data/webs/estuary/narragansett-bay.json | not started |  |
+| nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | not started |  |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
+| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | not started |  |
+| pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
+| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | not started |  |
+| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | not started |  |
+| san-simon-bay | data/webs/estuary/san-simon-bay.json | not started |  |
+| sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | not started |  |
+| seine-southern-channel | data/webs/estuary/seine-southern-channel.json | not started |  |
+| sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | not started |  |
+| st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | not started |  |
+| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | not started |  |
+| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | not started |  |
+| xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | not started |  |
+| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | not started |  |
+| ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
+| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
+| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
+| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | not started |  |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | not started |  |
+| chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | not started |  |
+| danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
+| deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | not started |  |
+| duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | not started |  |
+| es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | not started |  |
+| gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | not started |  |
+| great-slave-lake | data/webs/freshwater/great-slave-lake.json | not started |  |
+| gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | not started |  |
+| hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | not started |  |
+| hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | not started |  |
+| itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | not started |  |
+| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | not started |  |
+| kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | not started |  |
+| laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | not started |  |
+| lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
+| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | not started |  |
+| lake-hayq | data/webs/freshwater/lake-hayq.json | not started |  |
+| lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | not started |  |
+| lake-malawi | data/webs/freshwater/lake-malawi.json | not started |  |
+| lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | not started |  |
+| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | not started |  |
+| lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | not started |  |
+| lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | not started |  |
+| lake-victoria | data/webs/freshwater/lake-victoria.json | not started |  |
+| lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
+| lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | not started |  |
+| linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | not started |  |
+| little-rock-lake | data/webs/freshwater/little-rock-lake.json | not started |  |
+| llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | not started |  |
+| maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | not started |  |
+| mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | not started |  |
+| minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | not started |  |
+| mulgrave-river | data/webs/freshwater/mulgrave-river.json | not started |  |
+| nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | not started |  |
+| nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | not started |  |
+| ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | not started |  |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | not started |  |
+| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | not started |  |
+| rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | not started |  |
+| river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | not started |  |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
+| skipwith-pond | data/webs/freshwater/skipwith-pond.json | not started |  |
+| tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
+| tuesday-lake | data/webs/freshwater/tuesday-lake.json | not started |  |
+| upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | not started |  |
+| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
+| vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | not started |  |
+| welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | not started |  |
+| yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | not started |  |
+| yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | not started |  |
+| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | not started |  |
+| ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | not started |  |
+| ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | not started |  |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
+| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | not started |  |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
+| serengeti | data/webs/grassland/serengeti.json | not started |  |
+| shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | not started |  |
+| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | not started |  |
+| angola-shelf | data/webs/marine/angola-shelf.json | not started |  |
+| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | not started |  |
+| baffin-bay | data/webs/marine/baffin-bay.json | not started |  |
+| baltic-sea | data/webs/marine/baltic-sea.json | not started |  |
+| banc-darguin | data/webs/marine/banc-darguin.json | not started |  |
+| barents-sea | data/webs/marine/barents-sea.json | not started |  |
+| barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | not started |  |
+| beaufort-sea | data/webs/marine/beaufort-sea.json | not started |  |
+| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | not started |  |
+| burgess-shale-web | data/webs/marine/burgess-shale-web.json | not started |  |
+| cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | not started |  |
+| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | not started |  |
+| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | not started |  |
+| ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | not started |  |
+| celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | not started |  |
+| chatham-rise | data/webs/marine/chatham-rise.json | not started |  |
+| chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | not started |  |
+| danajon-reef | data/webs/marine/danajon-reef.json | not started |  |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | not started |  |
+| east-bass-strait | data/webs/marine/east-bass-strait.json | not started |  |
+| east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | not started |  |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
+| eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
+| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
+| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | not started |  |
+| eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
+| falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | not started |  |
+| faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | not started |  |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | not started |  |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | not started |  |
+| guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | not started |  |
+| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | not started |  |
+| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
+| gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | not started |  |
+| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
+| hauraki-gulf | data/webs/marine/hauraki-gulf.json | not started |  |
+| hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
+| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | not started |  |
+| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
+| java-sea | data/webs/marine/java-sea.json | not started |  |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
+| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | not started |  |
+| kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | not started |  |
+| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | not started |  |
+| leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | not started |  |
+| lough-hyne | data/webs/marine/lough-hyne.json | not started |  |
+| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
+| madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | not started |  |
+| maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | not started |  |
+| monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | not started |  |
+| moreton-bay | data/webs/marine/moreton-bay.json | not started |  |
+| ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | not started |  |
+| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | not started |  |
+| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | not started |  |
+| north-west-shelf | data/webs/marine/north-west-shelf.json | not started |  |
+| northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
+| northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | not started |  |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
+| northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | not started |  |
+| northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
+| oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | not started |  |
+| pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | not started |  |
+| pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | not started |  |
+| plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | not started |  |
+| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | not started |  |
+| portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | not started |  |
+| potter-cove | data/webs/marine/potter-cove.json | not started |  |
+| prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | not started |  |
+| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | not started |  |
+| san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | not started |  |
+| san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
+| sanak-intertidal | data/webs/marine/sanak-intertidal.json | not started |  |
+| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
+| sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | not started |  |
+| sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | not started |  |
+| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | not started |  |
+| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | not started |  |
+| south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | not started |  |
+| southern-benguela | data/webs/marine/southern-benguela.json | not started |  |
+| southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | not started |  |
+| st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | not started |  |
+| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | not started |  |
+| taputeranga-reef | data/webs/marine/taputeranga-reef.json | not started |  |
+| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
+| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
+| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | not started |  |
+| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | not started |  |
+| uvea-atoll | data/webs/marine/uvea-atoll.json | not started |  |
+| visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | not started |  |
+| weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
+| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | not started |  |
+| west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
+| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | not started |  |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | not started |  |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | not started |  |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | not started |  |
+| bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | not started |  |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | not started |  |
+| duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | not started |  |
+| gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | not started |  |
+| hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | not started |  |
+| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | not started |  |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | not started |  |
+| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | not started |  |
+| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | not started |  |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
+| oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | not started |  |
+| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | not started |  |
+| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | not started |  |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | not started |  |
+| trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | not started |  |
+| bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | not started |  |
+| herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | not started |  |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | not started |  |
+| midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | not started |  |
+| nenets-tundra | data/webs/tundra/nenets-tundra.json | not started |  |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | not started |  |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | not started |  |
+| yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | not started |  |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | not started |  |
+| baia-da-onca | data/webs/wetland/baia-da-onca.json | not started |  |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | not started |  |
+| cypress-wetland | data/webs/wetland/cypress-wetland.json | not started |  |
+| florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | not started |  |
+| grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | not started |  |
+| hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | not started |  |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | not started |  |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | not started |  |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | not started |  |
+| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | not started |  |
+| white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | not started |  |
+
+## A. Web: nodes, text, place and badge (250)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| australian-brown-web | data/webs/desert/australian-brown-web.json | not started |  |
+| chihuahuan-rabbit-carrion | data/webs/desert/chihuahuan-rabbit-carrion.json | not started |  |
+| freeling-springs | data/webs/desert/freeling-springs.json | not started |  |
+| gulf-of-california-islands | data/webs/desert/gulf-of-california-islands.json | not started |  |
+| namib-fog-oasis | data/webs/desert/namib-fog-oasis.json | not started |  |
+| aiguillon-cove | data/webs/estuary/aiguillon-cove.json | not started |  |
+| apalachicola-bay-ewe | data/webs/estuary/apalachicola-bay-ewe.json | not started |  |
+| bahia-falsa-san-quintin-parasite-web | data/webs/estuary/bahia-falsa-san-quintin-parasite-web.json | not started |  |
+| bahia-malaga | data/webs/estuary/bahia-malaga.json | not started |  |
+| bamboung | data/webs/estuary/bamboung.json | not started |  |
+| bandon-bay | data/webs/estuary/bandon-bay.json | not started |  |
+| barnegat-bay-ewe | data/webs/estuary/barnegat-bay-ewe.json | not started |  |
+| brouage-mudflat | data/webs/estuary/brouage-mudflat.json | not started |  |
+| caete-mangrove-estuary | data/webs/estuary/caete-mangrove-estuary.json | not started |  |
+| cape-ann-tidal-inlet-webs | data/webs/estuary/cape-ann-tidal-inlet-webs.json | not started |  |
+| carpinteria-salt-marsh-parasite-web | data/webs/estuary/carpinteria-salt-marsh-parasite-web.json | not started |  |
+| carretas-pereyra | data/webs/estuary/carretas-pereyra.json | not started |  |
+| celestun-lagoon | data/webs/estuary/celestun-lagoon.json | not started |  |
+| chantuto-panzacola | data/webs/estuary/chantuto-panzacola.json | not started |  |
+| chesapeake-bay | data/webs/estuary/chesapeake-bay.json | not started |  |
+| coorong-south-lagoon | data/webs/estuary/coorong-south-lagoon.json | not started |  |
+| crystal-river-power-plant-web | data/webs/estuary/crystal-river-power-plant-web.json | not started |  |
+| ebrie-lagoon-ecopath | data/webs/estuary/ebrie-lagoon-ecopath.json | not started |  |
+| elkhorn-slough-macginitie-web | data/webs/estuary/elkhorn-slough-macginitie-web.json | not started |  |
+| florida-bay-ewe | data/webs/estuary/florida-bay-ewe.json | not started |  |
+| gazi-bay | data/webs/estuary/gazi-bay.json | not started |  |
+| gironde-estuary | data/webs/estuary/gironde-estuary.json | not started |  |
+| golfo-dulce | data/webs/estuary/golfo-dulce.json | not started |  |
+| gulf-of-nicoya | data/webs/estuary/gulf-of-nicoya.json | not started |  |
+| huizache-caimanero | data/webs/estuary/huizache-caimanero.json | not started |  |
+| knysna-estuary-web | data/webs/estuary/knysna-estuary-web.json | not started |  |
+| long-island-ddt-estuary-web | data/webs/estuary/long-island-ddt-estuary-web.json | not started |  |
+| mae-klong-estuary | data/webs/estuary/mae-klong-estuary.json | not started |  |
+| mandinga-lagoon | data/webs/estuary/mandinga-lagoon.json | not started |  |
+| mondego-benthic | data/webs/estuary/mondego-benthic.json | not started |  |
+| mont-saint-michel-bay | data/webs/estuary/mont-saint-michel-bay.json | not started |  |
+| narragansett-bay | data/webs/estuary/narragansett-bay.json | not started |  |
+| nokoue-lagoon-ecopath | data/webs/estuary/nokoue-lagoon-ecopath.json | not started |  |
+| otago-harbour-intertidal | data/webs/estuary/otago-harbour-intertidal.json | not started |  |
+| pamlico-oligohaline-web | data/webs/estuary/pamlico-oligohaline-web.json | not started |  |
+| pearl-river-estuary | data/webs/estuary/pearl-river-estuary.json | not started |  |
+| port-phillip-bay | data/webs/estuary/port-phillip-bay.json | not started |  |
+| rio-de-la-plata | data/webs/estuary/rio-de-la-plata.json | not started |  |
+| san-simon-bay | data/webs/estuary/san-simon-bay.json | not started |  |
+| sapelo-salt-marsh-web | data/webs/estuary/sapelo-salt-marsh-web.json | not started |  |
+| seine-southern-channel | data/webs/estuary/seine-southern-channel.json | not started |  |
+| sirinhaem-estuary | data/webs/estuary/sirinhaem-estuary.json | not started |  |
+| st-marks-seagrass-web | data/webs/estuary/st-marks-seagrass-web.json | not started |  |
+| tapong-bay-lagoon-ecopath | data/webs/estuary/tapong-bay-lagoon-ecopath.json | not started |  |
+| terminos-seagrass-mangrove | data/webs/estuary/terminos-seagrass-mangrove.json | not started |  |
+| xinhuwei-estuary-dolphin-ecopath | data/webs/estuary/xinhuwei-estuary-dolphin-ecopath.json | not started |  |
+| yellow-river-estuary | data/webs/estuary/yellow-river-estuary.json | not started |  |
+| ythan-estuary | data/webs/estuary/ythan-estuary.json | not started |  |
+| zuari-estuary-ecopath | data/webs/estuary/zuari-estuary-ecopath.json | not started |  |
+| atlantic-rainforest-streams | data/webs/freshwater/atlantic-rainforest-streams.json | not started |  |
+| bridge-brook-lake | data/webs/freshwater/bridge-brook-lake.json | not started |  |
+| broadstone-stream | data/webs/freshwater/broadstone-stream.json | not started |  |
+| chassahowitzka-spring-river-ecopath | data/webs/freshwater/chassahowitzka-spring-river-ecopath.json | not started |  |
+| danjiangkou-reservoir | data/webs/freshwater/danjiangkou-reservoir.json | not started |  |
+| deep-creek-desert-stream | data/webs/freshwater/deep-creek-desert-stream.json | not started |  |
+| duffin-creek-seasonal-webs | data/webs/freshwater/duffin-creek-seasonal-webs.json | not started |  |
+| es-george-amphibian-pond-web | data/webs/freshwater/es-george-amphibian-pond-web.json | not started |  |
+| gatun-lake-pre-invasion | data/webs/freshwater/gatun-lake-pre-invasion.json | not started |  |
+| great-slave-lake | data/webs/freshwater/great-slave-lake.json | not started |  |
+| gredos-alpine-lakes | data/webs/freshwater/gredos-alpine-lakes.json | not started |  |
+| hardknott-gill-acid-stream-web | data/webs/freshwater/hardknott-gill-acid-stream-web.json | not started |  |
+| hengill-stream-webs | data/webs/freshwater/hengill-stream-webs.json | not started |  |
+| itaipu-reservoir | data/webs/freshwater/itaipu-reservoir.json | not started |  |
+| ivishak-spring-stream | data/webs/freshwater/ivishak-spring-stream.json | not started |  |
+| kentucky-springbrook-web | data/webs/freshwater/kentucky-springbrook-web.json | not started |  |
+| laguna-de-bay-fishpen-ecopath | data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json | not started |  |
+| lake-chad | data/webs/freshwater/lake-chad.json | not started |  |
+| lake-constance-pelagic | data/webs/freshwater/lake-constance-pelagic.json | not started |  |
+| lake-hayq | data/webs/freshwater/lake-hayq.json | not started |  |
+| lake-malawi-rocky-shore | data/webs/freshwater/lake-malawi-rocky-shore.json | not started |  |
+| lake-malawi | data/webs/freshwater/lake-malawi.json | not started |  |
+| lake-ontario-offshore-web | data/webs/freshwater/lake-ontario-offshore-web.json | not started |  |
+| lake-qiandaohu | data/webs/freshwater/lake-qiandaohu.json | not started |  |
+| lake-texoma-cove-web | data/webs/freshwater/lake-texoma-cove-web.json | not started |  |
+| lake-trichonis-ecopath | data/webs/freshwater/lake-trichonis-ecopath.json | not started |  |
+| lake-victoria | data/webs/freshwater/lake-victoria.json | not started |  |
+| lake-vortsjarv | data/webs/freshwater/lake-vortsjarv.json | not started |  |
+| lerderderg-intermittent-stream | data/webs/freshwater/lerderderg-intermittent-stream.json | not started |  |
+| linesville-creek-web | data/webs/freshwater/linesville-creek-web.json | not started |  |
+| little-rock-lake | data/webs/freshwater/little-rock-lake.json | not started |  |
+| llanos-stream-fish-webs | data/webs/freshwater/llanos-stream-fish-webs.json | not started |  |
+| maine-forest-stream-web | data/webs/freshwater/maine-forest-stream-web.json | not started |  |
+| mill-stream-chalk-web | data/webs/freshwater/mill-stream-chalk-web.json | not started |  |
+| minneriya-reservoir-fish-web | data/webs/freshwater/minneriya-reservoir-fish-web.json | not started |  |
+| mulgrave-river | data/webs/freshwater/mulgrave-river.json | not started |  |
+| nz-pine-harvest-stream-webs | data/webs/freshwater/nz-pine-harvest-stream-webs.json | not started |  |
+| nz-stream-webs | data/webs/freshwater/nz-stream-webs.json | not started |  |
+| ovre-heimdalsvatn | data/webs/freshwater/ovre-heimdalsvatn.json | not started |  |
+| peri-lake-coastal-web | data/webs/freshwater/peri-lake-coastal-web.json | not started |  |
+| potreirinho-creek | data/webs/freshwater/potreirinho-creek.json | not started |  |
+| rheidol-stream-web | data/webs/freshwater/rheidol-stream-web.json | not started |  |
+| river-cam-fish-web | data/webs/freshwater/river-cam-fish-web.json | not started |  |
+| sitios-novos-reservoir | data/webs/freshwater/sitios-novos-reservoir.json | not started |  |
+| skipwith-pond | data/webs/freshwater/skipwith-pond.json | not started |  |
+| tapajos-river | data/webs/freshwater/tapajos-river.json | not started |  |
+| tuesday-lake | data/webs/freshwater/tuesday-lake.json | not started |  |
+| upper-mississippi-dam19-web | data/webs/freshwater/upper-mississippi-dam19-web.json | not started |  |
+| upper-peirce-reservoir | data/webs/freshwater/upper-peirce-reservoir.json | not started |  |
+| vilas-temporary-pond-webs | data/webs/freshwater/vilas-temporary-pond-webs.json | not started |  |
+| welsh-dee-tributaries-web | data/webs/freshwater/welsh-dee-tributaries-web.json | not started |  |
+| yellowstone-thermal-spring | data/webs/freshwater/yellowstone-thermal-spring.json | not started |  |
+| yorkshire-streams-percival-web | data/webs/freshwater/yorkshire-streams-percival-web.json | not started |  |
+| azerbaijan-tetrapod-mosaic | data/webs/grassland/azerbaijan-tetrapod-mosaic.json | not started |  |
+| ex-arable-heathland-succession | data/webs/grassland/ex-arable-heathland-succession.json | not started |  |
+| ithaca-dung-insect-web | data/webs/grassland/ithaca-dung-insect-web.json | not started |  |
+| magellanic-rabbit-steppe | data/webs/grassland/magellanic-rabbit-steppe.json | not started |  |
+| schiermonnikoog-soil-succession | data/webs/grassland/schiermonnikoog-soil-succession.json | not started |  |
+| scotch-broom-silwood | data/webs/grassland/scotch-broom-silwood.json | not started |  |
+| serengeti | data/webs/grassland/serengeti.json | not started |  |
+| shortgrass-prairie | data/webs/grassland/shortgrass-prairie.json | not started |  |
+| aleutian-islands-1963 | data/webs/marine/aleutian-islands-1963.json | not started |  |
+| angola-shelf | data/webs/marine/angola-shelf.json | not started |  |
+| azores-open-ocean-ewe | data/webs/marine/azores-open-ocean-ewe.json | not started |  |
+| baffin-bay | data/webs/marine/baffin-bay.json | not started |  |
+| baltic-sea | data/webs/marine/baltic-sea.json | not started |  |
+| banc-darguin | data/webs/marine/banc-darguin.json | not started |  |
+| barents-sea | data/webs/marine/barents-sea.json | not started |  |
+| barra-del-chuy-sandy-beach-ecopath | data/webs/marine/barra-del-chuy-sandy-beach-ecopath.json | not started |  |
+| beaufort-sea | data/webs/marine/beaufort-sea.json | not started |  |
+| bolinao-reef-flat-ecopath | data/webs/marine/bolinao-reef-flat-ecopath.json | not started |  |
+| burgess-shale-web | data/webs/marine/burgess-shale-web.json | not started |  |
+| cape-flattery-intertidal-web | data/webs/marine/cape-flattery-intertidal-web.json | not started |  |
+| cape-sandy-beach-web | data/webs/marine/cape-sandy-beach-web.json | not started |  |
+| cape-verde-shelf-ecopath | data/webs/marine/cape-verde-shelf-ecopath.json | not started |  |
+| ceara-tide-pool-gjbp1 | data/webs/marine/ceara-tide-pool-gjbp1.json | not started |  |
+| celtic-sea-shelf | data/webs/marine/celtic-sea-shelf.json | not started |  |
+| chatham-rise | data/webs/marine/chatham-rise.json | not started |  |
+| chengjiang-shale-web | data/webs/marine/chengjiang-shale-web.json | not started |  |
+| danajon-reef | data/webs/marine/danajon-reef.json | not started |  |
+| del-mar-kelp-bed-web | data/webs/marine/del-mar-kelp-bed-web.json | not started |  |
+| east-bass-strait | data/webs/marine/east-bass-strait.json | not started |  |
+| east-scotia-ridge-vents | data/webs/marine/east-scotia-ridge-vents.json | not started |  |
+| eastern-bering-sea | data/webs/marine/eastern-bering-sea.json | not started |  |
+| eastern-chukchi-sea | data/webs/marine/eastern-chukchi-sea.json | not started |  |
+| eastern-scotian-shelf-1980 | data/webs/marine/eastern-scotian-shelf-1980.json | not started |  |
+| eastern-tropical-pacific-tuna-ecopath | data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json | not started |  |
+| eritrea-reef-ecopath | data/webs/marine/eritrea-reef-ecopath.json | not started |  |
+| falkland-shelf-squid-ewe | data/webs/marine/falkland-shelf-squid-ewe.json | not started |  |
+| faroe-shelf-ecopath | data/webs/marine/faroe-shelf-ecopath.json | not started |  |
+| french-frigate-shoals | data/webs/marine/french-frigate-shoals.json | not started |  |
+| gom-seep-macrobenthos | data/webs/marine/gom-seep-macrobenthos.json | not started |  |
+| guaymas-seep-clam-bed | data/webs/marine/guaymas-seep-clam-bed.json | not started |  |
+| gulf-of-corinth-ecopath | data/webs/marine/gulf-of-corinth-ecopath.json | not started |  |
+| gulf-of-gabes-ecopath | data/webs/marine/gulf-of-gabes-ecopath.json | not started |  |
+| gulf-of-maine-1977-ecopath | data/webs/marine/gulf-of-maine-1977-ecopath.json | not started |  |
+| gulf-of-thailand | data/webs/marine/gulf-of-thailand.json | not started |  |
+| hauraki-gulf | data/webs/marine/hauraki-gulf.json | not started |  |
+| hudson-bay | data/webs/marine/hudson-bay.json | not started |  |
+| icelandic-waters-ecopath | data/webs/marine/icelandic-waters-ecopath.json | not started |  |
+| independencia-bay-enso-ewe | data/webs/marine/independencia-bay-enso-ewe.json | not started |  |
+| java-sea | data/webs/marine/java-sea.json | not started |  |
+| karnataka-arabian-sea | data/webs/marine/karnataka-arabian-sea.json | not started |  |
+| kerguelen-plateau | data/webs/marine/kerguelen-plateau.json | not started |  |
+| kzn-bight-thukela-ecopath | data/webs/marine/kzn-bight-thukela-ecopath.json | not started |  |
+| lesser-antilles-pelagic-ecopath | data/webs/marine/lesser-antilles-pelagic-ecopath.json | not started |  |
+| leyte-gulf-reef-ecopath | data/webs/marine/leyte-gulf-reef-ecopath.json | not started |  |
+| lough-hyne | data/webs/marine/lough-hyne.json | not started |  |
+| madeira-oceanic-ewe | data/webs/marine/madeira-oceanic-ewe.json | not started |  |
+| madeira-tidepool-webs | data/webs/marine/madeira-tidepool-webs.json | not started |  |
+| maputo-tide-pool-webs | data/webs/marine/maputo-tide-pool-webs.json | not started |  |
+| monterey-rocky-intertidal-webs | data/webs/marine/monterey-rocky-intertidal-webs.json | not started |  |
+| moreton-bay | data/webs/marine/moreton-bay.json | not started |  |
+| ne-venezuela-shelf-ecopath | data/webs/marine/ne-venezuela-shelf-ecopath.json | not started |  |
+| newfoundland-labrador-shelf-1985 | data/webs/marine/newfoundland-labrador-shelf-1985.json | not started |  |
+| north-sea-1981-ecopath | data/webs/marine/north-sea-1981-ecopath.json | not started |  |
+| north-west-shelf | data/webs/marine/north-west-shelf.json | not started |  |
+| northern-benguela | data/webs/marine/northern-benguela.json | not started |  |
+| northern-california-current-webs | data/webs/marine/northern-california-current-webs.json | not started |  |
+| northern-gulf-st-lawrence-1985 | data/webs/marine/northern-gulf-st-lawrence-1985.json | not started |  |
+| northern-humboldt-enso-ewe | data/webs/marine/northern-humboldt-enso-ewe.json | not started |  |
+| northern-oman-sea | data/webs/marine/northern-oman-sea.json | not started |  |
+| northern-south-china-sea-1970 | data/webs/marine/northern-south-china-sea-1970.json | not started |  |
+| oregon-washington-upwelling-pelagic-web | data/webs/marine/oregon-washington-upwelling-pelagic-web.json | not started |  |
+| pacific-upwelling-plankton-web | data/webs/marine/pacific-upwelling-plankton-web.json | not started |  |
+| pagasitikos-gulf-ecopath | data/webs/marine/pagasitikos-gulf-ecopath.json | not started |  |
+| plymouth-rockpool-webs | data/webs/marine/plymouth-rockpool-webs.json | not started |  |
+| portuguese-continental-shelf | data/webs/marine/portuguese-continental-shelf.json | not started |  |
+| portuguese-tide-pools | data/webs/marine/portuguese-tide-pools.json | not started |  |
+| potter-cove | data/webs/marine/potter-cove.json | not started |  |
+| prince-william-sound | data/webs/marine/prince-william-sound.json | not started |  |
+| rocas-atoll-reef | data/webs/marine/rocas-atoll-reef.json | not started |  |
+| ross-sea-shelf-web | data/webs/marine/ross-sea-shelf-web.json | not started |  |
+| san-diego-sand-bottom-web | data/webs/marine/san-diego-sand-bottom-web.json | not started |  |
+| san-jorge-gulf | data/webs/marine/san-jorge-gulf.json | not started |  |
+| sanak-intertidal | data/webs/marine/sanak-intertidal.json | not started |  |
+| santa-barbara-kelp-forest | data/webs/marine/santa-barbara-kelp-forest.json | not started |  |
+| sao-paulo-tide-pool-cgp3 | data/webs/marine/sao-paulo-tide-pool-cgp3.json | not started |  |
+| sao-paulo-tide-pool-pgubp3 | data/webs/marine/sao-paulo-tide-pool-pgubp3.json | not started |  |
+| sechura-bay-enso-ewe | data/webs/marine/sechura-bay-enso-ewe.json | not started |  |
+| sene-gambian-shelf | data/webs/marine/sene-gambian-shelf.json | not started |  |
+| south-georgia-krill-foodweb | data/webs/marine/south-georgia-krill-foodweb.json | not started |  |
+| southern-benguela | data/webs/marine/southern-benguela.json | not started |  |
+| southern-scotia-sea-web | data/webs/marine/southern-scotia-sea-web.json | not started |  |
+| st-lawrence-tide-pool-pp2i3 | data/webs/marine/st-lawrence-tide-pool-pp2i3.json | not started |  |
+| strait-of-georgia-orca-salmon-ecopath | data/webs/marine/strait-of-georgia-orca-salmon-ecopath.json | not started |  |
+| taputeranga-reef | data/webs/marine/taputeranga-reef.json | not started |  |
+| tasmanian-seamounts | data/webs/marine/tasmanian-seamounts.json | not started |  |
+| tasmanian-waters | data/webs/marine/tasmanian-waters.json | not started |  |
+| thermaikos-gulf-ecopath | data/webs/marine/thermaikos-gulf-ecopath.json | not started |  |
+| torch-bay-intertidal-web | data/webs/marine/torch-bay-intertidal-web.json | not started |  |
+| tropical-epipelagic-parin-web | data/webs/marine/tropical-epipelagic-parin-web.json | not started |  |
+| uvea-atoll | data/webs/marine/uvea-atoll.json | not started |  |
+| visayan-sea-ewe | data/webs/marine/visayan-sea-ewe.json | not started |  |
+| weddell-sea | data/webs/marine/weddell-sea.json | not started |  |
+| west-greenland-shelf | data/webs/marine/west-greenland-shelf.json | not started |  |
+| west-hawaii-reefs | data/webs/marine/west-hawaii-reefs.json | not started |  |
+| western-aleutians-otter-web | data/webs/marine/western-aleutians-otter-web.json | not started |  |
+| western-antarctic-peninsula | data/webs/marine/western-antarctic-peninsula.json | not started |  |
+| western-bering-sea | data/webs/marine/western-bering-sea.json | not started |  |
+| western-channel-ecopath | data/webs/marine/western-channel-ecopath.json | not started |  |
+| bialowieza-seasonal-vertebrate-web | data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json | not started |  |
+| chaco-serrano-fragmentation | data/webs/terrestrial-forest/chaco-serrano-fragmentation.json | not started |  |
+| duke-forest-rotting-log-webs | data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json | not started |  |
+| gearagh-forest-floor | data/webs/terrestrial-forest/gearagh-forest-floor.json | not started |  |
+| hainich-beech-soil | data/webs/terrestrial-forest/hainich-beech-soil.json | not started |  |
+| hulshorsterzand-soil-succession | data/webs/terrestrial-forest/hulshorsterzand-soil-succession.json | not started |  |
+| jiron-dog-carrion | data/webs/terrestrial-forest/jiron-dog-carrion.json | not started |  |
+| nepenthes-albomarginata-web | data/webs/terrestrial-forest/nepenthes-albomarginata-web.json | not started |  |
+| nepenthes-ampullaria-web | data/webs/terrestrial-forest/nepenthes-ampullaria-web.json | not started |  |
+| osa-wet-toad-carrion | data/webs/terrestrial-forest/osa-wet-toad-carrion.json | not started |  |
+| oxshott-pine-insect-web | data/webs/terrestrial-forest/oxshott-pine-insect-web.json | not started |  |
+| rasca-forest-soil | data/webs/terrestrial-forest/rasca-forest-soil.json | not started |  |
+| sumatra-rainforest-energy-web | data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json | not started |  |
+| team-tropical-mammal-webs | data/webs/terrestrial-forest/team-tropical-mammal-webs.json | not started |  |
+| trelease-woods-bird-web | data/webs/terrestrial-forest/trelease-woods-bird-web.json | not started |  |
+| bylot-island-tundra | data/webs/tundra/bylot-island-tundra.json | not started |  |
+| herschel-island-tundra | data/webs/tundra/herschel-island-tundra.json | not started |  |
+| high-himalaya-aeolian | data/webs/tundra/high-himalaya-aeolian.json | not started |  |
+| midtdalsbreen-pioneer | data/webs/tundra/midtdalsbreen-pioneer.json | not started |  |
+| nenets-tundra | data/webs/tundra/nenets-tundra.json | not started |  |
+| qassinnguit-glacier-foreland | data/webs/tundra/qassinnguit-glacier-foreland.json | not started |  |
+| svalbard-metaweb | data/webs/tundra/svalbard-metaweb.json | not started |  |
+| yamal-tundra-web | data/webs/tundra/yamal-tundra-web.json | not started |  |
+| zackenberg-arctic-web | data/webs/tundra/zackenberg-arctic-web.json | not started |  |
+| baia-da-onca | data/webs/wetland/baia-da-onca.json | not started |  |
+| culbin-sands-lagoon | data/webs/wetland/culbin-sands-lagoon.json | not started |  |
+| cypress-wetland | data/webs/wetland/cypress-wetland.json | not started |  |
+| florida-keys-mangrove-island-webs | data/webs/wetland/florida-keys-mangrove-island-webs.json | not started |  |
+| grand-caricaie-cladietum-control | data/webs/wetland/grand-caricaie-cladietum-control.json | not started |  |
+| hwange-plankton-metaweb | data/webs/wetland/hwange-plankton-metaweb.json | not started |  |
+| laramie-basin-saline-wetlands | data/webs/wetland/laramie-basin-saline-wetlands.json | not started |  |
+| los-monegros-salt-lakes | data/webs/wetland/los-monegros-salt-lakes.json | not started |  |
+| middle-parana-floodplain | data/webs/wetland/middle-parana-floodplain.json | not started |  |
+| veta-la-palma-wetland | data/webs/wetland/veta-la-palma-wetland.json | not started |  |
+| white-river-peatland-soils | data/webs/wetland/white-river-peatland-soils.json | not started |  |
+
+## B1. Species pages joining more than one web (605)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| 3-spined-stickleback | 2 webs | not started |  |
+| acmaea-mitra | 2 webs | not started |  |
+| adelie-penguin | 3 webs | not started |  |
+| adult-chinook-salmon | 2 webs | not started |  |
+| adult-coho-salmon | 2 webs | not started |  |
+| adult-pollock | 2 webs | not started |  |
+| alderfly-larva | 2 webs | not started |  |
+| algae | 2 webs | not started |  |
+| american-plaice-flounders | 2 webs | not started |  |
+| amoebae | 2 webs | not started |  |
+| amorphous-detritus | 2 webs | not started |  |
+| amphibians | 2 webs | not started |  |
+| amphipods | 10 webs | not started |  |
+| amphipods-isopods | 3 webs | not started |  |
+| anchovies | 4 webs | not started |  |
+| anchovies-planktivores | 2 webs | not started |  |
+| anemones | 2 webs | not started |  |
+| anglerfish | 4 webs | not started |  |
+| anoetidae-sp-1 | 2 webs | not started |  |
+| anoetidae-sp-2 | 2 webs | not started |  |
+| antarctic-fur-seal | 3 webs | not started |  |
+| antarctic-minke-whale | 2 webs | not started |  |
+| ants | 4 webs | not started |  |
+| aquatic-fungi | 2 webs | not started |  |
+| aquatic-invertebrates | 2 webs | not started |  |
+| aquatic-macrophytes | 5 webs | not started |  |
+| arctic-char | 2 webs | not started |  |
+| arctic-cod | 7 webs | not started |  |
+| arctic-fox | 5 webs | not started |  |
+| argentine-hake | 2 webs | not started |  |
+| ariid-catfishes | 2 webs | not started |  |
+| armoured-oribatid-mites | 2 webs | not started |  |
+| arrow-worms | 2 webs | not started |  |
+| arthropods | 4 webs | not started |  |
+| atlantic-cod | 7 webs | not started |  |
+| atlantic-menhaden | 2 webs | not started |  |
+| attached-algae | 2 webs | not started |  |
+| bacteria | 28 webs | not started |  |
+| bacteria-eating-nematodes | 6 webs | not started |  |
+| baetis | 2 webs | not started |  |
+| baetis-mayflies | 4 webs | not started |  |
+| baetis-tricaudatus | 2 webs | not started |  |
+| baleen-whales | 13 webs | not started |  |
+| barnacles | 3 webs | not started |  |
+| basking-shark | 2 webs | not started |  |
+| bathygobius-soporator | 2 webs | not started |  |
+| bay-mussel | 4 webs | not started |  |
+| bearded-seal | 2 webs | not started |  |
+| beluga | 3 webs | not started |  |
+| benthic-algae | 4 webs | not started |  |
+| benthic-amphipods | 3 webs | not started |  |
+| benthic-arthropods | 2 webs | not started |  |
+| benthic-crustaceans | 2 webs | not started |  |
+| benthic-deposit-feeders | 2 webs | not started |  |
+| benthic-detritus | 2 webs | not started |  |
+| benthic-diatoms | 5 webs | not started |  |
+| benthic-filter-feeders | 2 webs | not started |  |
+| benthic-invertebrate-predators | 2 webs | not started |  |
+| benthic-invertebrates | 12 webs | not started |  |
+| benthic-predators | 2 webs | not started |  |
+| benthic-producers | 6 webs | not started |  |
+| benthic-worms-infauna | 2 webs | not started |  |
+| benthopelagic-fishes | 2 webs | not started |  |
+| benthos | 6 webs | not started |  |
+| bighead-carp | 2 webs | not started |  |
+| birds | 10 webs | not started |  |
+| biting-midges-ceratopogonidae | 2 webs | not started |  |
+| bivalves | 13 webs | not started |  |
+| blackfly-larvae | 3 webs | not started |  |
+| blue-crab | 4 webs | not started |  |
+| blue-crabs | 3 webs | not started |  |
+| blue-whiting | 3 webs | not started |  |
+| blue-whiting-poor-cod | 2 webs | not started |  |
+| bluefish | 2 webs | not started |  |
+| bonga-shad | 3 webs | not started |  |
+| bottlenose-dolphin | 3 webs | not started |  |
+| bottom-estuarine-fish | 2 webs | not started |  |
+| bottom-fishes | 2 webs | not started |  |
+| bottom-invertebrates | 3 webs | not started |  |
+| bottom-feeding-fish | 4 webs | not started |  |
+| bottom-living-algae | 3 webs | not started |  |
+| bottom-living-algae-plants | 2 webs | not started |  |
+| bowhead-whale | 4 webs | not started |  |
+| braconid-wasps | 2 webs | not started |  |
+| breams-gurnards-other-bottom-fish | 3 webs | not started |  |
+| bristle-worms | 12 webs | not started |  |
+| bristle-worms-polychaetes | 2 webs | not started |  |
+| brittle-stars | 4 webs | not started |  |
+| brook-trout | 2 webs | not started |  |
+| brown-bear | 2 webs | not started |  |
+| brown-trout | 9 webs | not started |  |
+| bryozoans | 2 webs | not started |  |
+| bullseye-puffer | 2 webs | not started |  |
+| cabezon | 2 webs | not started |  |
+| caddisfly-larvae | 4 webs | not started |  |
+| calanoid-copepods | 3 webs | not started |  |
+| california-killifish | 2 webs | not started |  |
+| capelin | 3 webs | not started |  |
+| capelin-sand-lance | 2 webs | not started |  |
+| carangids | 3 webs | not started |  |
+| carcasses | 2 webs | not started |  |
+| carnivorous-polychaetes | 2 webs | not started |  |
+| carnivorous-zooplankton | 3 webs | not started |  |
+| case-building-caddisflies | 2 webs | not started |  |
+| catfish | 2 webs | not started |  |
+| catfishes | 2 webs | not started |  |
+| centipedes | 3 webs | not started |  |
+| central-mudminnow | 2 webs | not started |  |
+| cephalopods | 29 webs | not started |  |
+| cerebratulus-ribbon-worm | 2 webs | not started |  |
+| cetaceans | 3 webs | not started |  |
+| chironomid-larvae | 16 webs | not started |  |
+| chironomid-midges | 7 webs | not started |  |
+| chironomid-midges-unresolved | 2 webs | not started |  |
+| chitons | 2 webs | not started |  |
+| chub-mackerel | 3 webs | not started |  |
+| ciliates | 3 webs | not started |  |
+| cladocera | 2 webs | not started |  |
+| clams | 2 webs | not started |  |
+| clams-other-bivalves | 2 webs | not started |  |
+| collembola | 2 webs | not started |  |
+| comb-jellies | 5 webs | not started |  |
+| common-carp | 5 webs | not started |  |
+| common-periwinkle | 2 webs | not started |  |
+| common-snook | 2 webs | not started |  |
+| copepod-nauplii | 3 webs | not started |  |
+| copepoda | 2 webs | not started |  |
+| copepods | 18 webs | not started |  |
+| copepods-copepoda | 3 webs | not started |  |
+| corals | 4 webs | not started |  |
+| crabeater-seal | 3 webs | not started |  |
+| crabs | 13 webs | not started |  |
+| crabs-lobsters | 3 webs | not started |  |
+| crabs-shrimps | 2 webs | not started |  |
+| crabs-and-lobsters | 2 webs | not started |  |
+| crabs-shrimps-lobsters | 3 webs | not started |  |
+| crabs-shrimps-norway-lobster | 2 webs | not started |  |
+| crane-flies | 2 webs | not started |  |
+| crayfish | 2 webs | not started |  |
+| creek-chub | 2 webs | not started |  |
+| croakers | 5 webs | not started |  |
+| crustaceans | 3 webs | not started |  |
+| cryptophytes | 2 webs | not started |  |
+| cyanobacteria-blue-green-algae | 7 webs | not started |  |
+| cyclopoid-copepods | 5 webs | not started |  |
+| dasyhelea-nepenthicola | 2 webs | not started |  |
+| dead-organic-matter | 2 webs | not started |  |
+| dead-plants-animals | 2 webs | not started |  |
+| decomposer-saprotrophic-fungi | 3 webs | not started |  |
+| deepwater-fishes | 2 webs | not started |  |
+| deleatidium-mayflies | 2 webs | not started |  |
+| demersal-fish | 6 webs | not started |  |
+| deposit-feeders | 2 webs | not started |  |
+| dermasterias-leather-star | 2 webs | not started |  |
+| detritus | 134 webs | not started |  |
+| detritus-fishing-discards | 3 webs | not started |  |
+| detritus-eating-arthropods | 2 webs | not started |  |
+| diatoms | 16 webs | not started |  |
+| dinoflagellates | 4 webs | not started |  |
+| dinoflagellates-silicoflagellates | 2 webs | not started |  |
+| dissolved-organic-matter | 4 webs | not started |  |
+| diving-beetles | 2 webs | not started |  |
+| dog-snapper | 2 webs | not started |  |
+| dolphinfish | 2 webs | not started |  |
+| dolphins | 10 webs | not started |  |
+| dragonflies-damselflies | 2 webs | not started |  |
+| dragonfly-damselfly-larvae | 2 webs | not started |  |
+| dragonfly-damselfly-nymphs | 2 webs | not started |  |
+| drifting-algae-bacteria | 2 webs | not started |  |
+| drums-croakers | 3 webs | not started |  |
+| earthworms | 5 webs | not started |  |
+| echinoderms | 6 webs | not started |  |
+| echinoderms-molluscs | 2 webs | not started |  |
+| eleotrid-sleepers | 2 webs | not started |  |
+| eleotris-sleepers | 2 webs | not started |  |
+| emperor-penguin | 3 webs | not started |  |
+| epibenthos | 3 webs | not started |  |
+| epiphyton | 3 webs | not started |  |
+| eriphia-gonagra | 2 webs | not started |  |
+| eurasian-otter | 3 webs | not started |  |
+| european-anchovy | 2 webs | not started |  |
+| european-eel | 6 webs | not started |  |
+| european-hake | 4 webs | not started |  |
+| european-sardine | 2 webs | not started |  |
+| european-sprat | 2 webs | not started |  |
+| falcons | 3 webs | not started |  |
+| fiddler-crabs | 4 webs | not started |  |
+| filamentous-algae | 6 webs | not started |  |
+| filamentous-green-algae | 2 webs | not started |  |
+| fine-detritus | 3 webs | not started |  |
+| fish-larvae | 3 webs | not started |  |
+| fish-eating-fish | 3 webs | not started |  |
+| fish-eating-waterbirds | 2 webs | not started |  |
+| fishery-discards | 3 webs | not started |  |
+| fishing-discards | 2 webs | not started |  |
+| flatfish | 9 webs | not started |  |
+| flatfishes | 10 webs | not started |  |
+| flatworms-turbellaria | 2 webs | not started |  |
+| flies | 2 webs | not started |  |
+| flounder | 3 webs | not started |  |
+| flukes-parasites | 2 webs | not started |  |
+| fly-larvae | 2 webs | not started |  |
+| flyingfishes | 2 webs | not started |  |
+| forage-fish | 2 webs | not started |  |
+| forbs | 4 webs | not started |  |
+| freshwater-shrimps | 2 webs | not started |  |
+| freshwater-worms | 6 webs | not started |  |
+| fungal-feeding-nematodes | 2 webs | not started |  |
+| fungi | 7 webs | not started |  |
+| fungus-eating-nematodes | 3 webs | not started |  |
+| gammarid-amphipods | 2 webs | not started |  |
+| gammarus-pulex | 3 webs | not started |  |
+| garfish-grey-mullets-round-sardinella | 2 webs | not started |  |
+| gastropods | 7 webs | not started |  |
+| gelatinous-zooplankton | 3 webs | not started |  |
+| geophagus-brasiliensis | 2 webs | not started |  |
+| giant-kelp | 2 webs | not started |  |
+| glaucous-gull | 2 webs | not started |  |
+| gobies | 7 webs | not started |  |
+| gobies-mojarras | 2 webs | not started |  |
+| grasshoppers-crickets | 2 webs | not started |  |
+| gray-snapper | 2 webs | not started |  |
+| gray-whale | 2 webs | not started |  |
+| grazing-caddisflies | 2 webs | not started |  |
+| grazing-zooplankton | 2 webs | not started |  |
+| green-red-algae | 2 webs | not started |  |
+| green-algae | 2 webs | not started |  |
+| green-heron | 2 webs | not started |  |
+| green-sea-turtle | 2 webs | not started |  |
+| greenland-halibut | 3 webs | not started |  |
+| greenland-halibut-40-40-cm | 2 webs | not started |  |
+| greenland-shark | 2 webs | not started |  |
+| grey-seal | 2 webs | not started |  |
+| grey-seals | 2 webs | not started |  |
+| ground-beetles | 3 webs | not started |  |
+| groupers | 3 webs | not started |  |
+| grunts | 3 webs | not started |  |
+| guanay-cormorants-boobies-pelicans | 2 webs | not started |  |
+| haddock | 5 webs | not started |  |
+| harbor-seal | 2 webs | not started |  |
+| harp-seals | 2 webs | not started |  |
+| harpacticoid-copepods | 3 webs | not started |  |
+| harvestmen | 2 webs | not started |  |
+| hermit-crabs | 2 webs | not started |  |
+| herring | 7 webs | not started |  |
+| heterotrophic-benthos | 2 webs | not started |  |
+| hister-beetles | 2 webs | not started |  |
+| hooded-seals | 2 webs | not started |  |
+| hoplias-malabaricus | 4 webs | not started |  |
+| horse-mackerel | 2 webs | not started |  |
+| horse-mackerels | 2 webs | not started |  |
+| hunting-caddisflies | 3 webs | not started |  |
+| hunting-midge-larvae | 4 webs | not started |  |
+| hunting-stoneflies | 2 webs | not started |  |
+| hunting-zooplankton | 3 webs | not started |  |
+| hydra | 2 webs | not started |  |
+| hydropsyche-caddisflies | 3 webs | not started |  |
+| hyperiid-amphipods | 3 webs | not started |  |
+| hypophthalmus-edentatus | 2 webs | not started |  |
+| ice-algae | 5 webs | not started |  |
+| indian-mackerels | 2 webs | not started |  |
+| insects | 9 webs | not started |  |
+| jacks | 6 webs | not started |  |
+| jellyfish | 13 webs | not started |  |
+| jellyfishes | 2 webs | not started |  |
+| juvenile-pollock | 2 webs | not started |  |
+| killer-whale | 6 webs | not started |  |
+| krill | 10 webs | not started |  |
+| lamp-shells | 2 webs | not started |  |
+| land-invertebrates | 3 webs | not started |  |
+| large-crustacea | 2 webs | not started |  |
+| large-crustaceans | 2 webs | not started |  |
+| large-hunting-snails | 2 webs | not started |  |
+| large-open-water-fishes | 2 webs | not started |  |
+| large-pelagic-fish | 3 webs | not started |  |
+| large-pelagics | 3 webs | not started |  |
+| large-phytoplankton | 5 webs | not started |  |
+| large-sharks | 2 webs | not started |  |
+| large-zooplankton | 16 webs | not started |  |
+| laver-spire-shell | 2 webs | not started |  |
+| leaf-litter | 2 webs | not started |  |
+| leaf-litter-detritus | 2 webs | not started |  |
+| leeches | 5 webs | not started |  |
+| lemmings | 3 webs | not started |  |
+| leopard-seal | 4 webs | not started |  |
+| lesser-sandeel | 2 webs | not started |  |
+| lichens | 3 webs | not started |  |
+| limpets | 3 webs | not started |  |
+| lizardfish | 2 webs | not started |  |
+| lizardfishes | 2 webs | not started |  |
+| loggerhead-turtle | 4 webs | not started |  |
+| loricariid-catfishes | 2 webs | not started |  |
+| mackerel | 5 webs | not started |  |
+| mackerel-icefish | 2 webs | not started |  |
+| mackerels-horse-mackerels | 3 webs | not started |  |
+| macroalgae | 8 webs | not started |  |
+| macroalgae-seagrass | 2 webs | not started |  |
+| macrobenthos | 10 webs | not started |  |
+| macrophytes | 2 webs | not started |  |
+| mangroves | 3 webs | not started |  |
+| mantis-shrimps | 2 webs | not started |  |
+| marine-mammals | 9 webs | not started |  |
+| marine-silverside | 2 webs | not started |  |
+| mayflies | 2 webs | not started |  |
+| mayfly-nymphs | 2 webs | not started |  |
+| mediterranean-monk-seal | 2 webs | not started |  |
+| medium-zooplankton | 2 webs | not started |  |
+| meiofauna | 15 webs | not started |  |
+| menhaden | 2 webs | not started |  |
+| mesopelagic-fishes | 2 webs | not started |  |
+| mesopelagics | 2 webs | not started |  |
+| micro-mesozooplankton | 2 webs | not started |  |
+| micro-zooplankton | 2 webs | not started |  |
+| microcrustaceans | 2 webs | not started |  |
+| microphytobenthos | 10 webs | not started |  |
+| micropogonias-furnieri | 2 webs | not started |  |
+| microzooplankton | 10 webs | not started |  |
+| midge-larvae | 2 webs | not started |  |
+| milkfish | 2 webs | not started |  |
+| millipedes | 3 webs | not started |  |
+| millipedes-woodlice | 2 webs | not started |  |
+| minnow | 2 webs | not started |  |
+| mites | 2 webs | not started |  |
+| mitopus-morio | 2 webs | not started |  |
+| mojarras | 3 webs | not started |  |
+| molluscs | 6 webs | not started |  |
+| montagu-s-blenny | 2 webs | not started |  |
+| morays-eels | 2 webs | not started |  |
+| mosquitoes | 3 webs | not started |  |
+| moss-mites | 5 webs | not started |  |
+| mosses | 5 webs | not started |  |
+| mountain-hare | 2 webs | not started |  |
+| mud-algae | 2 webs | not started |  |
+| mud-eating-worms | 2 webs | not started |  |
+| mullet | 4 webs | not started |  |
+| mullets | 12 webs | not started |  |
+| mycorrhizal-fungi | 3 webs | not started |  |
+| myctophids | 2 webs | not started |  |
+| mysids | 4 webs | not started |  |
+| narwhal | 2 webs | not started |  |
+| needlefishes | 2 webs | not started |  |
+| nematode-eating-mites | 3 webs | not started |  |
+| nematode-feeding-mites | 2 webs | not started |  |
+| nematodes | 5 webs | not started |  |
+| nematodes-nematoda | 2 webs | not started |  |
+| net-spinning-caddisflies | 4 webs | not started |  |
+| new-zealand-mud-snail | 2 webs | not started |  |
+| nile-crocodile | 2 webs | not started |  |
+| nile-perch | 2 webs | not started |  |
+| nile-tilapia | 3 webs | not started |  |
+| octopus-squid | 2 webs | not started |  |
+| octopus-octopus-mimus | 2 webs | not started |  |
+| octopus-cuttlefish-squid | 4 webs | not started |  |
+| older-organic-debris | 2 webs | not started |  |
+| oligochaete-worms | 6 webs | not started |  |
+| omalogyra-atomus | 2 webs | not started |  |
+| omnivore-fishes | 2 webs | not started |  |
+| omnivorous-fishes | 2 webs | not started |  |
+| omnivorous-nematodes | 3 webs | not started |  |
+| orange-roughy | 2 webs | not started |  |
+| ostracods | 5 webs | not started |  |
+| other-birds | 2 webs | not started |  |
+| other-bottom-animals | 2 webs | not started |  |
+| other-bottom-fishes | 4 webs | not started |  |
+| other-bottom-invertebrates | 3 webs | not started |  |
+| other-demersal-fishes | 4 webs | not started |  |
+| other-filter-feeders | 2 webs | not started |  |
+| other-fish | 2 webs | not started |  |
+| other-fishes | 4 webs | not started |  |
+| other-fungus-eating-mites | 3 webs | not started |  |
+| other-mayflies | 2 webs | not started |  |
+| other-omnivores | 2 webs | not started |  |
+| other-parasites | 2 webs | not started |  |
+| other-pelagic-fish | 2 webs | not started |  |
+| other-pelagic-fishes | 3 webs | not started |  |
+| other-seabirds | 2 webs | not started |  |
+| other-segmented-worms | 3 webs | not started |  |
+| other-shrimps | 2 webs | not started |  |
+| owls | 2 webs | not started |  |
+| pacific-cod | 3 webs | not started |  |
+| pacific-hake | 2 webs | not started |  |
+| pacific-herring | 4 webs | not started |  |
+| pacific-jack-mackerel | 2 webs | not started |  |
+| pacific-salmon | 2 webs | not started |  |
+| pacific-sardine | 2 webs | not started |  |
+| pacific-walrus | 2 webs | not started |  |
+| pagurus-sp | 2 webs | not started |  |
+| parrotfish | 2 webs | not started |  |
+| passerines | 5 webs | not started |  |
+| pelagic-fish | 2 webs | not started |  |
+| pelagic-planktivorous-fish | 2 webs | not started |  |
+| pelagic-sharks | 2 webs | not started |  |
+| penaeid-shrimps | 2 webs | not started |  |
+| people | 3 webs | not started |  |
+| periphyton | 6 webs | not started |  |
+| perla-stonefly | 2 webs | not started |  |
+| peruvian-scallop-argopecten-purpuratus | 2 webs | not started |  |
+| phantom-midge-larvae | 2 webs | not started |  |
+| phytoplankton | 131 webs | not started |  |
+| picarels-bogue | 4 webs | not started |  |
+| pike | 3 webs | not started |  |
+| pinfish | 3 webs | not started |  |
+| piscivorous-fish | 5 webs | not started |  |
+| piscivorous-fishes | 3 webs | not started |  |
+| piscivorous-small-pelagics | 2 webs | not started |  |
+| planktivorous-fish | 2 webs | not started |  |
+| planktivorous-small-pelagics | 2 webs | not started |  |
+| plankton | 5 webs | not started |  |
+| plankton-eating-fish | 2 webs | not started |  |
+| plankton-eating-fishes | 2 webs | not started |  |
+| plant-root-beetles | 2 webs | not started |  |
+| plant-fragments | 3 webs | not started |  |
+| plant-roots | 6 webs | not started |  |
+| plant-eating-zooplankton | 2 webs | not started |  |
+| polar-bear | 5 webs | not started |  |
+| polychaetes | 8 webs | not started |  |
+| polychaetes-other-benthic-invertebrates | 2 webs | not started |  |
+| polychaetes-polychaeta | 2 webs | not started |  |
+| pond-detritus | 2 webs | not started |  |
+| ponyfishes | 3 webs | not started |  |
+| prawns-shrimps | 3 webs | not started |  |
+| predatory-crabs | 2 webs | not started |  |
+| predatory-mites | 7 webs | not started |  |
+| predatory-nematodes | 5 webs | not started |  |
+| predatory-springtails | 3 webs | not started |  |
+| priapulid-worms | 3 webs | not started |  |
+| primary-producers | 3 webs | not started |  |
+| protists | 2 webs | not started |  |
+| protozoa | 5 webs | not started |  |
+| ptarmigans | 3 webs | not started |  |
+| pufferfish | 2 webs | not started |  |
+| puma | 2 webs | not started |  |
+| purple-top-shell | 2 webs | not started |  |
+| raccoon | 3 webs | not started |  |
+| ragworm | 3 webs | not started |  |
+| rays | 10 webs | not started |  |
+| rays-sharks | 2 webs | not started |  |
+| rays-skates | 2 webs | not started |  |
+| recently-drowned-insects | 2 webs | not started |  |
+| red-drum | 4 webs | not started |  |
+| red-fox | 5 webs | not started |  |
+| red-mullets | 3 webs | not started |  |
+| redfish | 6 webs | not started |  |
+| reef-sharks | 2 webs | not started |  |
+| reindeer | 3 webs | not started |  |
+| rhamdia-quelen | 2 webs | not started |  |
+| ribbon-worms | 2 webs | not started |  |
+| ribbon-worms-nemertea | 2 webs | not started |  |
+| riffle-beetles | 2 webs | not started |  |
+| ringed-seal | 3 webs | not started |  |
+| river-limpet | 2 webs | not started |  |
+| river-prawns | 2 webs | not started |  |
+| roach | 2 webs | not started |  |
+| rock-crabs-swimming-crabs | 2 webs | not started |  |
+| root-vole | 3 webs | not started |  |
+| root-eating-nematodes | 3 webs | not started |  |
+| root-feeding-nematodes | 2 webs | not started |  |
+| rotifers | 3 webs | not started |  |
+| rough-legged-hawk | 4 webs | not started |  |
+| rove-beetles | 2 webs | not started |  |
+| sablefish | 2 webs | not started |  |
+| saithe | 4 webs | not started |  |
+| salps | 5 webs | not started |  |
+| sanderling | 2 webs | not started |  |
+| sardine | 2 webs | not started |  |
+| sardinellas | 2 webs | not started |  |
+| sardines | 2 webs | not started |  |
+| scads | 2 webs | not started |  |
+| scartella-cristata | 2 webs | not started |  |
+| scavengers | 2 webs | not started |  |
+| schizodon-borellii | 2 webs | not started |  |
+| sea-catfish | 3 webs | not started |  |
+| sea-catfishes | 5 webs | not started |  |
+| sea-cucumbers | 3 webs | not started |  |
+| sea-lettuce | 2 webs | not started |  |
+| sea-lions-fur-seals | 3 webs | not started |  |
+| sea-lions-seals | 2 webs | not started |  |
+| sea-otter | 5 webs | not started |  |
+| sea-stars | 3 webs | not started |  |
+| sea-turtles | 6 webs | not started |  |
+| sea-urchins | 10 webs | not started |  |
+| sea-urchins-clams-other-bottom-animals | 2 webs | not started |  |
+| sea-urchins-sea-stars-relatives | 2 webs | not started |  |
+| seabed-animals | 3 webs | not started |  |
+| seabirds | 37 webs | not started |  |
+| seabirds-penguins | 2 webs | not started |  |
+| seabreams | 2 webs | not started |  |
+| seagrass | 6 webs | not started |  |
+| seals | 3 webs | not started |  |
+| seals-sea-lions | 2 webs | not started |  |
+| seaweeds | 7 webs | not started |  |
+| sedges-and-grasses | 4 webs | not started |  |
+| sediment-detritus | 2 webs | not started |  |
+| shanny | 2 webs | not started |  |
+| sharks | 13 webs | not started |  |
+| sharks-rays | 12 webs | not started |  |
+| sharks-skates-rays | 4 webs | not started |  |
+| sheepshead | 2 webs | not started |  |
+| shell-less-molluscs | 2 webs | not started |  |
+| shore-crab | 5 webs | not started |  |
+| shorebirds | 8 webs | not started |  |
+| shrimp | 7 webs | not started |  |
+| shrimps | 24 webs | not started |  |
+| shrimps-crabs-other-crustaceans | 2 webs | not started |  |
+| silver-carp | 2 webs | not started |  |
+| simulium-vittatum | 2 webs | not started |  |
+| siphonoperla-stonefly | 2 webs | not started |  |
+| skates | 3 webs | not started |  |
+| skates-sculpins | 2 webs | not started |  |
+| skuas | 3 webs | not started |  |
+| slugs-snails | 2 webs | not started |  |
+| small-benthos | 2 webs | not started |  |
+| small-bottom-crustaceans | 2 webs | not started |  |
+| small-bottom-fish | 2 webs | not started |  |
+| small-bottom-invertebrates | 3 webs | not started |  |
+| small-cladocerans | 2 webs | not started |  |
+| small-crustaceans | 4 webs | not started |  |
+| small-demersal-fish | 5 webs | not started |  |
+| small-fish | 2 webs | not started |  |
+| small-hunting-snails | 2 webs | not started |  |
+| small-mammals | 2 webs | not started |  |
+| small-omnivorous-fishes | 2 webs | not started |  |
+| small-pelagic-fish | 7 webs | not started |  |
+| small-pelagic-fishes | 2 webs | not started |  |
+| small-pelagics | 3 webs | not started |  |
+| small-phytoplankton | 4 webs | not started |  |
+| small-rotifers | 2 webs | not started |  |
+| small-zooplankton | 18 webs | not started |  |
+| snails | 5 webs | not started |  |
+| snails-bivalves | 2 webs | not started |  |
+| snapper | 2 webs | not started |  |
+| snappers | 5 webs | not started |  |
+| snappers-groupers | 3 webs | not started |  |
+| snappers-grunts | 2 webs | not started |  |
+| snoek | 2 webs | not started |  |
+| snooks | 4 webs | not started |  |
+| snow-bunting | 2 webs | not started |  |
+| snowy-owl | 3 webs | not started |  |
+| soil-amoebae | 3 webs | not started |  |
+| soil-flagellates | 3 webs | not started |  |
+| soil-organic-matter | 2 webs | not started |  |
+| sole-plaice | 2 webs | not started |  |
+| southern-elephant-seal | 2 webs | not started |  |
+| southern-k-ura | 2 webs | not started |  |
+| spanish-mackerels | 3 webs | not started |  |
+| sperm-whale | 3 webs | not started |  |
+| sphaeromatid-isopods | 2 webs | not started |  |
+| spiders | 5 webs | not started |  |
+| spiny-dogfish | 2 webs | not started |  |
+| sponges | 5 webs | not started |  |
+| spot-atlantic-croaker | 2 webs | not started |  |
+| springtails | 4 webs | not started |  |
+| springtails-symphylans | 3 webs | not started |  |
+| squid | 14 webs | not started |  |
+| squid-cuttlefish-octopus | 2 webs | not started |  |
+| squids | 5 webs | not started |  |
+| steller-sea-lion | 2 webs | not started |  |
+| stingrays | 2 webs | not started |  |
+| stoat | 4 webs | not started |  |
+| stream-detritus | 3 webs | not started |  |
+| striped-bass | 3 webs | not started |  |
+| striped-shore-crab | 2 webs | not started |  |
+| striped-snakehead | 3 webs | not started |  |
+| suprabenthos | 2 webs | not started |  |
+| tank-goby | 2 webs | not started |  |
+| tanypodinae-midges | 3 webs | not started |  |
+| terns | 3 webs | not started |  |
+| terrestrial-insects | 5 webs | not started |  |
+| terrestrial-invertebrates | 3 webs | not started |  |
+| threadfins | 2 webs | not started |  |
+| tilapias | 5 webs | not started |  |
+| toothed-whales | 4 webs | not started |  |
+| toothed-whales-dolphins | 5 webs | not started |  |
+| tripteroides-bambusa | 2 webs | not started |  |
+| tripteroides-tenax | 2 webs | not started |  |
+| tunas | 2 webs | not started |  |
+| tunas-swordfish-bonito-amberjack | 2 webs | not started |  |
+| tundra-gulls | 2 webs | not started |  |
+| tundra-shrubs | 4 webs | not started |  |
+| turtles | 2 webs | not started |  |
+| wading-birds | 2 webs | not started |  |
+| walrus | 2 webs | not started |  |
+| walrus-bearded-seals | 2 webs | not started |  |
+| water-birds | 2 webs | not started |  |
+| water-boatmen | 5 webs | not started |  |
+| water-fleas | 3 webs | not started |  |
+| water-mites | 2 webs | not started |  |
+| water-plants | 6 webs | not started |  |
+| water-column-detritus | 2 webs | not started |  |
+| waterbirds | 2 webs | not started |  |
+| waterfowl | 3 webs | not started |  |
+| web-building-spiders | 2 webs | not started |  |
+| weddell-seal | 2 webs | not started |  |
+| west-african-ladyfish | 2 webs | not started |  |
+| whales-dolphins | 3 webs | not started |  |
+| whirligig-beetles | 2 webs | not started |  |
+| white-blue-shrimp | 3 webs | not started |  |
+| wild-bivalves | 2 webs | not started |  |
+| winter-flounder | 2 webs | not started |  |
+| wolverine | 3 webs | not started |  |
+| young-chinook-salmon | 2 webs | not started |  |
+| young-coho-salmon | 2 webs | not started |  |
+| zoobenthos | 3 webs | not started |  |
+| zooplankton | 84 webs | not started |  |
+| zooplankton-large-small | 4 webs | not started |  |
+
+## B2. About page sources (250)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| Prince William Sound |  | not started |  |
+| Chesapeake Bay |  | not started |  |
+| Tuesday Lake |  | not started |  |
+| Little Rock Lake |  | not started |  |
+| Shortgrass Prairie |  | not started |  |
+| Serengeti |  | not started |  |
+| Cypress Wetland |  | not started |  |
+| Weddell Sea |  | not started |  |
+| Tapajós River |  | not started |  |
+| Southern Benguela |  | not started |  |
+| Northern Benguela |  | not started |  |
+| Banc d'Arguin & Mauritanian Shelf |  | not started |  |
+| Sene-Gambian Shelf |  | not started |  |
+| Magellanic/Fuegian Steppe |  | not started |  |
+| Bamboung Bolong |  | not started |  |
+| Namib Fog-Plant Oases |  | not started |  |
+| Gazi Bay |  | not started |  |
+| San José Dog Carrion |  | not started |  |
+| Celestún Lagoon |  | not started |  |
+| Términos Lagoon Seagrass & Mangrove |  | not started |  |
+| Chantuto-Panzacola Lagoons |  | not started |  |
+| Carretas-Pereyra Lagoons |  | not started |  |
+| Huizache-Caimanero Lagoons |  | not started |  |
+| Mandinga Lagoon |  | not started |  |
+| Osa Toad Carrion |  | not started |  |
+| Barents Sea |  | not started |  |
+| Uvea Atoll |  | not started |  |
+| French Frigate Shoals |  | not started |  |
+| Mont Saint Michel Bay |  | not started |  |
+| West Greenland Shelf |  | not started |  |
+| Hudson Bay |  | not started |  |
+| Baffin Bay |  | not started |  |
+| Eastern Chukchi Sea |  | not started |  |
+| Eastern Bering Sea |  | not started |  |
+| Western Bering Sea |  | not started |  |
+| Beaufort Sea |  | not started |  |
+| Midtdalsbreen Glacier Foreland |  | not started |  |
+| Freeling Springs |  | not started |  |
+| Gulf of California Desert Islands |  | not started |  |
+| Boolcoomatta Brown Web |  | not started |  |
+| Gironde Estuary |  | not started |  |
+| Veta la Palma Wetland |  | not started |  |
+| Bahía Málaga |  | not started |  |
+| High Himalaya (Everest–Makalu) |  | not started |  |
+| Brouage Mudflat |  | not started |  |
+| Qassinnguit Glacier Foreland |  | not started |  |
+| Râşca Beech Forest Soil |  | not started |  |
+| Hwange Savanna Waterholes |  | not started |  |
+| Seine Estuary (Southern Channel) |  | not started |  |
+| Gulf of Nicoya |  | not started |  |
+| Golfo Dulce |  | not started |  |
+| Aiguillon Cove |  | not started |  |
+| Pearl River Estuary |  | not started |  |
+| Culbin Sands Lagoon |  | not started |  |
+| Ythan Estuary |  | not started |  |
+| Lough Hyne |  | not started |  |
+| Java Sea (North Coast of Central Java) |  | not started |  |
+| Celtic Sea Shelf |  | not started |  |
+| Northern Oman Sea |  | not started |  |
+| Gulf of Thailand (1980) |  | not started |  |
+| East Scotia Ridge Vents |  | not started |  |
+| Guaymas Basin Seep Clam Bed |  | not started |  |
+| Baltic Sea (Baltic Proper) |  | not started |  |
+| Gulf of Mexico Cold-Seep Macrobenthos |  | not started |  |
+| Scotch Broom Scrub (Silwood Park) |  | not started |  |
+| San Jorge Gulf |  | not started |  |
+| Hainich Beech Forest Soil |  | not started |  |
+| Río de la Plata |  | not started |  |
+| San Simón Bay |  | not started |  |
+| La Muerte Salt Lake |  | not started |  |
+| Chaco Serrano Forest Interior |  | not started |  |
+| Middle Paraná Floodplain |  | not started |  |
+| Bylot Island Tundra |  | not started |  |
+| Azerbaijan Forest–Steppe Mosaic |  | not started |  |
+| Nepenthes albomarginata Pitcher Web |  | not started |  |
+| Laramie Basin Saline Wetlands |  | not started |  |
+| Bandon Bay (2016) |  | not started |  |
+| Hauraki Gulf (baseline model) |  | not started |  |
+| Otago Harbour Intertidal Mudflats |  | not started |  |
+| Kerguelen Plateau |  | not started |  |
+| Taputeranga Marine Reserve (pre-reserve 2008) |  | not started |  |
+| East Bass Strait (1994) |  | not started |  |
+| North West Shelf (late 1980s) |  | not started |  |
+| Chatham Rise |  | not started |  |
+| Mae Klong Estuary (2005–2006) |  | not started |  |
+| Puakō Reef (West Hawaiʻi) |  | not started |  |
+| Danajon Bank Reef |  | not started |  |
+| Białowieża Summer Vertebrate Predator–Prey Web |  | not started |  |
+| Santa Barbara Channel Kelp Forest |  | not started |  |
+| Baía da Onça Oxbow Lake |  | not started |  |
+| Itaipu Reservoir |  | not started |  |
+| Ivishak Spring Stream |  | not started |  |
+| Western Aleutians Sea Otter–Urchin Web |  | not started |  |
+| Aleutian Islands (1963) |  | not started |  |
+| Torch Bay Rocky Intertidal |  | not started |  |
+| Grande Cariçaie Marsh (Unmown Cladietum) |  | not started |  |
+| Angolan Shelf (1986) |  | not started |  |
+| Ross Sea Continental Shelf |  | not started |  |
+| Western Antarctic Peninsula (late 1990s baseline) |  | not started |  |
+| Potter Cove |  | not started |  |
+| Cananéia Atlantic Forest Streams |  | not started |  |
+| Coorong South Lagoon |  | not started |  |
+| Port Phillip Bay |  | not started |  |
+| Lerderderg River (Site A, May 1985) |  | not started |  |
+| Moreton Bay (1990 baseline) |  | not started |  |
+| Mulgrave River (Wet Tropics) |  | not started |  |
+| Tasmanian Seamounts Marine Reserve |  | not started |  |
+| Tasmanian Waters |  | not started |  |
+| Caeté Mangrove Estuary |  | not started |  |
+| Potreirinho Creek |  | not started |  |
+| São Paulo Tide Pool CGP3 |  | not started |  |
+| Ubatuba Tide Pool PGUBP3 |  | not started |  |
+| Rocas Atoll Reef (2012 baseline) |  | not started |  |
+| Sirinhaém River Estuary (2013) |  | not started |  |
+| Sítios Novos Reservoir (EcoBase #744 static model) |  | not started |  |
+| Ceará Tide Pool GJBP1 (Guajirú) |  | not started |  |
+| Bridge Brook Lake |  | not started |  |
+| Broadstone Stream |  | not started |  |
+| Upper Peirce Reservoir (Singapore) |  | not started |  |
+| Herschel Island Tundra |  | not started |  |
+| Eastern Scotian Shelf 1980–1985 |  | not started |  |
+| Newfoundland–Labrador Shelf 2J3KL (1985–1987) |  | not started |  |
+| Northern Gulf of St. Lawrence 1985–1987 |  | not started |  |
+| St. Lawrence Tide Pool PP2I3 (Pointe-au-Père) |  | not started |  |
+| White River Sphagnum Fen Soil |  | not started |  |
+| Northern South China Sea Continental Shelf (1970s) |  | not started |  |
+| Danjiangkou Reservoir |  | not started |  |
+| Lake Qiandaohu |  | not started |  |
+| River Cam Fish Community |  | not started |  |
+| Yellow River Estuary |  | not started |  |
+| Great Slave Lake |  | not started |  |
+| River Rheidol Main Stream |  | not started |  |
+| Barra del Chuy Sandy Beach |  | not started |  |
+| Gulf of Gabès |  | not started |  |
+| Sumatra Lowland Rainforest |  | not started |  |
+| Volcán Barva Forest Mammals |  | not started |  |
+| Lake Malawi |  | not started |  |
+| Icelandic Waters |  | not started |  |
+| Northern Humboldt Current |  | not started |  |
+| Independencia Bay |  | not started |  |
+| Sechura Bay |  | not started |  |
+| Faroe Islands Shelf |  | not started |  |
+| Zackenberg Valley |  | not started |  |
+| Svalbard Tundra & Sea |  | not started |  |
+| Lake Trichonis |  | not started |  |
+| Pagasitikos Gulf |  | not started |  |
+| Thermaikos Gulf |  | not started |  |
+| Gulf of Corinth |  | not started |  |
+| Gearagh Forest Floor |  | not started |  |
+| South Georgia Shelf |  | not started |  |
+| Southern Scotia Sea |  | not started |  |
+| Falkland Shelf |  | not started |  |
+| Sanak Island Shore |  | not started |  |
+| Narragansett Bay |  | not started |  |
+| Northeastern Venezuela Shelf |  | not started |  |
+| Llanos Streams |  | not started |  |
+| Leyte Gulf Reefs |  | not started |  |
+| Laguna de Bay in the Fish Pen Years, 1980 |  | not started |  |
+| Visayan Sea |  | not started |  |
+| Bolinao Reef Flat |  | not started |  |
+| Porto da Cruz Tide Pool |  | not started |  |
+| Cape Verde Shelf |  | not started |  |
+| Madeira Open Ocean |  | not started |  |
+| Azores Open Ocean (1997) |  | not started |  |
+| Mondego Eelgrass Meadow |  | not started |  |
+| Lourinhã Coast Tide Pool |  | not started |  |
+| Portuguese Continental Shelf |  | not started |  |
+| Xin-Huwei River Estuary |  | not started |  |
+| Tapong Bay Lagoon |  | not started |  |
+| Lake Malawi Rocky Shore |  | not started |  |
+| Oxshott Heath Pines |  | not started |  |
+| Welsh Dee Tributaries |  | not started |  |
+| Yorkshire River Beds, 1929 |  | not started |  |
+| Hardknott Gill |  | not started |  |
+| Mill Stream |  | not started |  |
+| Mount Batten Rock Pool |  | not started |  |
+| North Sea in 1981 |  | not started |  |
+| Western English Channel (1994) |  | not started |  |
+| Tropical Open Ocean |  | not started |  |
+| Eastern Tropical Pacific Tuna Grounds |  | not started |  |
+| Pacific Upwelling Plankton |  | not started |  |
+| Skipwith Pond |  | not started |  |
+| Crystal River Bay |  | not started |  |
+| St. Marks Seagrass Meadow, Winter |  | not started |  |
+| Florida Keys Mangrove Island E2 |  | not started |  |
+| Apalachicola Bay |  | not started |  |
+| Florida Bay |  | not started |  |
+| Sapelo Island Salt Marsh |  | not started |  |
+| Long Island Estuary, 1967 |  | not started |  |
+| Cape Ann Mudflat |  | not started |  |
+| Pamlico River Estuary |  | not started |  |
+| Barnegat Bay (1981) |  | not started |  |
+| Gulf of Maine (1977–1986) |  | not started |  |
+| Cape Flattery Rocky Shore |  | not started |  |
+| Northern California Current, 2003 |  | not started |  |
+| Oregon & Washington Coast in the 1983 El Niño |  | not started |  |
+| Strait of Georgia (1950) |  | not started |  |
+| Upper Mississippi, Dam 19 |  | not started |  |
+| Kentucky Spring Brook |  | not started |  |
+| Michigan Salamander Ponds |  | not started |  |
+| Lake Texoma Cove |  | not started |  |
+| Linesville Creek |  | not started |  |
+| Vilas County Temporary Ponds |  | not started |  |
+| Peri Lake in January |  | not started |  |
+| Minneriya Reservoir |  | not started |  |
+| Thukela Mouth, KwaZulu-Natal Bight |  | not started |  |
+| Knysna Estuary |  | not started |  |
+| Lake Ontario Offshore (2001–2005) |  | not started |  |
+| Duffin Creek Riffle |  | not started |  |
+| Chassahowitzka Spring River |  | not started |  |
+| Duke Forest Rotting Pine Log |  | not started |  |
+| Martins Stream, Maine |  | not started |  |
+| Ithaca Cow Pat, Day One |  | not started |  |
+| Laguna Grande de Gredos |  | not started |  |
+| Eritrean Red Sea Reefs |  | not started |  |
+| Lesser Antilles Open Ocean |  | not started |  |
+| Zuari Estuary |  | not started |  |
+| Arabian Sea off Karnataka |  | not started |  |
+| Ébrié Lagoon |  | not started |  |
+| Lake Nokoué |  | not started |  |
+| Venlaw Stream After Logging |  | not started |  |
+| Inhaca Island Tide Pool |  | not started |  |
+| Trelease Woods Summer Birds |  | not started |  |
+| Cape Peninsula Sandy Beaches |  | not started |  |
+| Del Mar Kelp Bed |  | not started |  |
+| Elkhorn Slough |  | not started |  |
+| Sealab II Sand Bottom |  | not started |  |
+| Monterey Bay Barnacle & Seaweed Belt |  | not started |  |
+| Carpinteria Salt Marsh |  | not started |  |
+| Burgess Shale |  | not started |  |
+| Chengjiang Fossil Seabed |  | not started |  |
+| Schiermonnikoog Dune Soil |  | not started |  |
+| Dutch Heathland Soil |  | not started |  |
+| Hulshorsterzand Pine Forest Soil |  | not started |  |
+| Nepenthes ampullaria Pitcher Web |  | not started |  |
+| Bahía Falsa, San Quintín |  | not started |  |
+| Dempsters Stream |  | not started |  |
+| Yamal Tundra |  | not started |  |
+| Hengill Warm Stream |  | not started |  |
+| Chihuahuan Rabbit Carrion |  | not started |  |
+| Lake Constance (open water) |  | not started |  |
+| Øvre Heimdalsvatn |  | not started |  |
+| Yellowstone Thermal Spring |  | not started |  |
+| Deep Creek (Curlew Valley) |  | not started |  |
+| Nenets Tundra |  | not started |  |
+| Gatun Lake (before peacock bass) |  | not started |  |
+| Lake Võrtsjärv |  | not started |  |
+| Lake Hayq |  | not started |  |
+| Lake Chad (1970–1972) |  | not started |  |
+| Lake Victoria (Kenyan waters) |  | not started |  |
+
+## B4-B6. Documents (388)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| .github/PULL_REQUEST_TEMPLATE.md |  | not started |  |
+| CITATION.cff |  | not started |  |
+| CONTRIBUTING.md |  | not started |  |
+| ECOSYSTEMS.md |  | not started |  |
+| LICENSE |  | not started |  |
+| README.md |  | not started |  |
+| REGION-CANDIDATES.md |  | not started |  |
+| audits/2026-12-20-santa-barbara-kelp-forest.md |  | not started |  |
+| audits/AUDIT-REGISTER.md |  | not started |  |
+| blocked/central-africa-forest-research.md |  | not started |  |
+| blocked/central-africa-forest.md |  | not started |  |
+| blocked/indonesia-papua-research.md |  | not started |  |
+| blocked/indonesia-papua.md |  | not started |  |
+| blocked/italy-research.md |  | not started |  |
+| blocked/italy.md |  | not started |  |
+| blocked/lithuania-research.md |  | not started |  |
+| blocked/lithuania.md |  | not started |  |
+| blocked/micronesia-research.md |  | not started |  |
+| blocked/micronesia.md |  | not started |  |
+| blocked/nile-lower-egypt-research.md |  | not started |  |
+| blocked/nile-lower-egypt.md |  | not started |  |
+| blocked/soest-pasture-microfauna-research.md |  | not started |  |
+| blocked/soest-pasture-microfauna.md |  | not started |  |
+| blocked/theme-mangroves-seagrass-research.md |  | not started |  |
+| blocked/theme-mangroves-seagrass.md |  | not started |  |
+| blocked/theme-streams-rivers-research.md |  | not started |  |
+| blocked/theme-streams-rivers.md |  | not started |  |
+| blocked/upper-guinea-coast-research.md |  | not started |  |
+| blocked/upper-guinea-coast.md |  | not started |  |
+| blocked/vietnam-research.md |  | not started |  |
+| blocked/vietnam.md |  | not started |  |
+| docs/data-format.md |  | not started |  |
+| docs/region-checklist.md |  | not started |  |
+| docs/research.md |  | not started |  |
+| implemented/researched/africa-research.md |  | not started |  |
+| implemented/researched/alaska-interior-research.md |  | not started |  |
+| implemented/researched/alpine-europe-research.md |  | not started |  |
+| implemented/researched/angola-research.md |  | not started |  |
+| implemented/researched/antarctic-ross-peninsula-research.md |  | not started |  |
+| implemented/researched/arctic-marine-research.md |  | not started |  |
+| implemented/researched/argentina-research.md |  | not started |  |
+| implemented/researched/asia-research.md |  | not started |  |
+| implemented/researched/atlantic-rainforest-streams-research.md |  | not started |  |
+| implemented/researched/aus-murray-darling-research.md |  | not started |  |
+| implemented/researched/aus-queensland-research.md |  | not started |  |
+| implemented/researched/aus-tasmania-alps-research.md |  | not started |  |
+| implemented/researched/australia-oceania-research.md |  | not started |  |
+| implemented/researched/azerbaijan-research.md |  | not started |  |
+| implemented/researched/brazil-amazon-aquatic-research.md |  | not started |  |
+| implemented/researched/brazil-atlantic-coast-research.md |  | not started |  |
+| implemented/researched/brazil-northeast-coast-research.md |  | not started |  |
+| implemented/researched/bridge-brook-lake-research.md |  | not started |  |
+| implemented/researched/broadstone-stream-research.md |  | not started |  |
+| implemented/researched/brunei-singapore-research.md |  | not started |  |
+| implemented/researched/canada-arctic-archipelago-research.md |  | not started |  |
+| implemented/researched/canada-atlantic-research.md |  | not started |  |
+| implemented/researched/canada-boreal-shield-research.md |  | not started |  |
+| implemented/researched/china-south-china-sea-research.md |  | not started |  |
+| implemented/researched/china-yangtze-research.md |  | not started |  |
+| implemented/researched/china-yellow-sea-bohai-research.md |  | not started |  |
+| implemented/researched/colombia-research.md |  | not started |  |
+| implemented/researched/coral-reefs-research.md |  | not started |  |
+| implemented/researched/costa-rica-research.md |  | not started |  |
+| implemented/researched/deep-sea-research.md |  | not started |  |
+| implemented/researched/desert-research.md |  | not started |  |
+| implemented/researched/england-wales-research.md |  | not started |  |
+| implemented/researched/europe-research.md |  | not started |  |
+| implemented/researched/falklands-south-georgia-research.md |  | not started |  |
+| implemented/researched/faroe-jan-mayen-research.md |  | not started |  |
+| implemented/researched/france-research.md |  | not started |  |
+| implemented/researched/gatun-lake-pre-invasion-research.md |  | not started |  |
+| implemented/researched/germany-research.md |  | not started |  |
+| implemented/researched/great-slave-lake-research.md |  | not started |  |
+| implemented/researched/gredos-alpine-lakes-research.md |  | not started |  |
+| implemented/researched/greece-cyprus-malta-research.md |  | not started |  |
+| implemented/researched/greenland.md |  | not started |  |
+| implemented/researched/gulf-of-guinea-west-research.md |  | not started |  |
+| implemented/researched/hengill-stream-webs-research.md |  | not started |  |
+| implemented/researched/high-seas-pelagic-research.md |  | not started |  |
+| implemented/researched/horn-of-africa-research.md |  | not started |  |
+| implemented/researched/india-west-coast-shelf-research.md |  | not started |  |
+| implemented/researched/ireland-research.md |  | not started |  |
+| implemented/researched/kenya-research.md |  | not started |  |
+| implemented/researched/lake-chad-ecopath-research.md |  | not started |  |
+| implemented/researched/lake-constance-pelagic-research.md |  | not started |  |
+| implemented/researched/lake-hayq-ecopath-research.md |  | not started |  |
+| implemented/researched/lake-malawi-research.md |  | not started |  |
+| implemented/researched/lake-victoria-research.md |  | not started |  |
+| implemented/researched/lake-vortsjarv-research.md |  | not started |  |
+| implemented/researched/lesser-antilles-research.md |  | not started |  |
+| implemented/researched/macaronesia-research.md |  | not started |  |
+| implemented/researched/maghreb-research.md |  | not started |  |
+| implemented/researched/malawi-mozambique-interior-research.md |  | not started |  |
+| implemented/researched/malaysia-research.md |  | not started |  |
+| implemented/researched/mexico-research.md |  | not started |  |
+| implemented/researched/mozambique-coast-research.md |  | not started |  |
+| implemented/researched/na-great-lakes-research.md |  | not started |  |
+| implemented/researched/nepal-research.md |  | not started |  |
+| implemented/researched/netherlands-research.md |  | not started |  |
+| implemented/researched/nigeria-benin-research.md |  | not started |  |
+| implemented/researched/north-america-great-plains-research.md |  | not started |  |
+| implemented/researched/north-america-research.md |  | not started |  |
+| implemented/researched/norway.md |  | not started |  |
+| implemented/researched/nz-inland-terrestrial-research.md |  | not started |  |
+| implemented/researched/nz-stream-webs-research.md |  | not started |  |
+| implemented/researched/ovre-heimdalsvatn-research.md |  | not started |  |
+| implemented/researched/patagonia.md |  | not started |  |
+| implemented/researched/peru-research.md |  | not started |  |
+| implemented/researched/philippines-beyond-danajon-research.md |  | not started |  |
+| implemented/researched/poland.md |  | not started |  |
+| implemented/researched/portugal-research.md |  | not started |  |
+| implemented/researched/romania-research.md |  | not started |  |
+| implemented/researched/russia-european-north-research.md |  | not started |  |
+| implemented/researched/russia-siberian-arctic-research.md |  | not started |  |
+| implemented/researched/scotland-research.md |  | not started |  |
+| implemented/researched/skipwith-pond-research.md |  | not started |  |
+| implemented/researched/south-africa-estuaries-research.md |  | not started |  |
+| implemented/researched/south-africa-fynbos-karoo-research.md |  | not started |  |
+| implemented/researched/south-america-research.md |  | not started |  |
+| implemented/researched/spain-research.md |  | not started |  |
+| implemented/researched/sri-lanka-research.md |  | not started |  |
+| implemented/researched/taiwan-research.md |  | not started |  |
+| implemented/researched/thailand-research.md |  | not started |  |
+| implemented/researched/theme-lakes-research.md |  | not started |  |
+| implemented/researched/theme-paleo-research.md |  | not started |  |
+| implemented/researched/theme-parasite-inclusive-research.md |  | not started |  |
+| implemented/researched/tropical-terrestrial-research.md |  | not started |  |
+| implemented/researched/tundra-boreal-research.md |  | not started |  |
+| implemented/researched/turkey-research.md |  | not started |  |
+| implemented/researched/uruguay-research.md |  | not started |  |
+| implemented/researched/us-appalachia-midwest-forest-research.md |  | not started |  |
+| implemented/researched/us-atlantic-estuaries-research.md |  | not started |  |
+| implemented/researched/us-california-inland-research.md |  | not started |  |
+| implemented/researched/us-gulf-florida-research.md |  | not started |  |
+| implemented/researched/us-mississippi-basin-research.md |  | not started |  |
+| implemented/researched/us-northeast-inland-research.md |  | not started |  |
+| implemented/researched/us-pacific-northwest-research.md |  | not started |  |
+| implemented/researched/us-rockies-research.md |  | not started |  |
+| implemented/researched/us-southeast-inland-research.md |  | not started |  |
+| implemented/researched/us-southwest-deserts-research.md |  | not started |  |
+| implemented/researched/venezuela-orinoco-research.md |  | not started |  |
+| implemented/researched/zimbabwe-research.md |  | not started |  |
+| implemented/verified/africa.md |  | not started |  |
+| implemented/verified/alaska-interior.md |  | not started |  |
+| implemented/verified/alpine-europe.md |  | not started |  |
+| implemented/verified/angola.md |  | not started |  |
+| implemented/verified/antarctic-ross-peninsula.md |  | not started |  |
+| implemented/verified/arctic-marine.md |  | not started |  |
+| implemented/verified/argentina.md |  | not started |  |
+| implemented/verified/asia.md |  | not started |  |
+| implemented/verified/atlantic-rainforest-streams.md |  | not started |  |
+| implemented/verified/aus-murray-darling.md |  | not started |  |
+| implemented/verified/aus-queensland.md |  | not started |  |
+| implemented/verified/aus-tasmania-alps.md |  | not started |  |
+| implemented/verified/australia-oceania.md |  | not started |  |
+| implemented/verified/azerbaijan.md |  | not started |  |
+| implemented/verified/brazil-amazon-aquatic.md |  | not started |  |
+| implemented/verified/brazil-atlantic-coast.md |  | not started |  |
+| implemented/verified/brazil-northeast-coast.md |  | not started |  |
+| implemented/verified/bridge-brook-lake.md |  | not started |  |
+| implemented/verified/broadstone-stream.md |  | not started |  |
+| implemented/verified/brunei-singapore.md |  | not started |  |
+| implemented/verified/canada-arctic-archipelago.md |  | not started |  |
+| implemented/verified/canada-atlantic.md |  | not started |  |
+| implemented/verified/canada-boreal-shield.md |  | not started |  |
+| implemented/verified/china-south-china-sea.md |  | not started |  |
+| implemented/verified/china-yangtze.md |  | not started |  |
+| implemented/verified/china-yellow-sea-bohai.md |  | not started |  |
+| implemented/verified/colombia.md |  | not started |  |
+| implemented/verified/coral-reefs.md |  | not started |  |
+| implemented/verified/costa-rica.md |  | not started |  |
+| implemented/verified/deep-sea.md |  | not started |  |
+| implemented/verified/desert.md |  | not started |  |
+| implemented/verified/england-wales.md |  | not started |  |
+| implemented/verified/europe.md |  | not started |  |
+| implemented/verified/falklands-south-georgia.md |  | not started |  |
+| implemented/verified/faroe-jan-mayen.md |  | not started |  |
+| implemented/verified/france.md |  | not started |  |
+| implemented/verified/gatun-lake-pre-invasion.md |  | not started |  |
+| implemented/verified/germany.md |  | not started |  |
+| implemented/verified/great-slave-lake.md |  | not started |  |
+| implemented/verified/gredos-alpine-lakes.md |  | not started |  |
+| implemented/verified/greece-cyprus-malta.md |  | not started |  |
+| implemented/verified/greenland.md |  | not started |  |
+| implemented/verified/gulf-of-guinea-west.md |  | not started |  |
+| implemented/verified/hengill-stream-webs.md |  | not started |  |
+| implemented/verified/high-seas-pelagic.md |  | not started |  |
+| implemented/verified/horn-of-africa.md |  | not started |  |
+| implemented/verified/india-west-coast-shelf.md |  | not started |  |
+| implemented/verified/ireland.md |  | not started |  |
+| implemented/verified/kenya.md |  | not started |  |
+| implemented/verified/lake-chad-ecopath.md |  | not started |  |
+| implemented/verified/lake-constance-pelagic.md |  | not started |  |
+| implemented/verified/lake-hayq-ecopath.md |  | not started |  |
+| implemented/verified/lake-malawi.md |  | not started |  |
+| implemented/verified/lake-victoria.md |  | not started |  |
+| implemented/verified/lake-vortsjarv.md |  | not started |  |
+| implemented/verified/lesser-antilles.md |  | not started |  |
+| implemented/verified/macaronesia.md |  | not started |  |
+| implemented/verified/maghreb.md |  | not started |  |
+| implemented/verified/malawi-mozambique-interior.md |  | not started |  |
+| implemented/verified/malaysia.md |  | not started |  |
+| implemented/verified/mexico.md |  | not started |  |
+| implemented/verified/mozambique-coast.md |  | not started |  |
+| implemented/verified/na-great-lakes.md |  | not started |  |
+| implemented/verified/nepal.md |  | not started |  |
+| implemented/verified/netherlands.md |  | not started |  |
+| implemented/verified/nigeria-benin.md |  | not started |  |
+| implemented/verified/north-america-great-plains.md |  | not started |  |
+| implemented/verified/north-america.md |  | not started |  |
+| implemented/verified/norway.md |  | not started |  |
+| implemented/verified/nz-inland-terrestrial.md |  | not started |  |
+| implemented/verified/nz-stream-webs.md |  | not started |  |
+| implemented/verified/ovre-heimdalsvatn.md |  | not started |  |
+| implemented/verified/patagonia.md |  | not started |  |
+| implemented/verified/peru.md |  | not started |  |
+| implemented/verified/philippines-beyond-danajon.md |  | not started |  |
+| implemented/verified/poland.md |  | not started |  |
+| implemented/verified/portugal.md |  | not started |  |
+| implemented/verified/romania.md |  | not started |  |
+| implemented/verified/russia-european-north.md |  | not started |  |
+| implemented/verified/russia-siberian-arctic.md |  | not started |  |
+| implemented/verified/scotland.md |  | not started |  |
+| implemented/verified/skipwith-pond.md |  | not started |  |
+| implemented/verified/south-africa-estuaries.md |  | not started |  |
+| implemented/verified/south-africa-fynbos-karoo.md |  | not started |  |
+| implemented/verified/south-america.md |  | not started |  |
+| implemented/verified/spain.md |  | not started |  |
+| implemented/verified/sri-lanka.md |  | not started |  |
+| implemented/verified/taiwan.md |  | not started |  |
+| implemented/verified/thailand.md |  | not started |  |
+| implemented/verified/theme-lakes.md |  | not started |  |
+| implemented/verified/theme-paleo.md |  | not started |  |
+| implemented/verified/theme-parasite-inclusive.md |  | not started |  |
+| implemented/verified/tropical-terrestrial.md |  | not started |  |
+| implemented/verified/tundra-boreal.md |  | not started |  |
+| implemented/verified/turkey.md |  | not started |  |
+| implemented/verified/uruguay.md |  | not started |  |
+| implemented/verified/us-appalachia-midwest-forest.md |  | not started |  |
+| implemented/verified/us-atlantic-estuaries.md |  | not started |  |
+| implemented/verified/us-california-inland.md |  | not started |  |
+| implemented/verified/us-gulf-florida.md |  | not started |  |
+| implemented/verified/us-mississippi-basin.md |  | not started |  |
+| implemented/verified/us-northeast-inland.md |  | not started |  |
+| implemented/verified/us-pacific-northwest.md |  | not started |  |
+| implemented/verified/us-rockies.md |  | not started |  |
+| implemented/verified/us-southeast-inland.md |  | not started |  |
+| implemented/verified/us-southwest-deserts.md |  | not started |  |
+| implemented/verified/venezuela-orinoco.md |  | not started |  |
+| implemented/verified/zimbabwe.md |  | not started |  |
+| researched/notbuildable/afghanistan.md |  | not started |  |
+| researched/notbuildable/antarctic-land-lakes.md |  | not started |  |
+| researched/notbuildable/aus-arid-interior.md |  | not started |  |
+| researched/notbuildable/aus-southwest.md |  | not started |  |
+| researched/notbuildable/aus-top-end-kimberley.md |  | not started |  |
+| researched/notbuildable/bahamas-turks-caicos.md |  | not started |  |
+| researched/notbuildable/bahrain.md |  | not started |  |
+| researched/notbuildable/balkans-west.md |  | not started |  |
+| researched/notbuildable/bangladesh-inland.md |  | not started |  |
+| researched/notbuildable/belarus.md |  | not started |  |
+| researched/notbuildable/belgium-luxembourg.md |  | not started |  |
+| researched/notbuildable/bermuda.md |  | not started |  |
+| researched/notbuildable/bhutan.md |  | not started |  |
+| researched/notbuildable/bolivia-lowlands.md |  | not started |  |
+| researched/notbuildable/brazil-amazon-rainforest.md |  | not started |  |
+| researched/notbuildable/brazil-cerrado-caatinga.md |  | not started |  |
+| researched/notbuildable/bulgaria-serbia.md |  | not started |  |
+| researched/notbuildable/burdekin-dry-tropics-rivers.md |  | not started |  |
+| researched/notbuildable/cambodia.md |  | not started |  |
+| researched/notbuildable/canada-manitoba-lakes.md |  | not started |  |
+| researched/notbuildable/caspian-north-east.md |  | not started |  |
+| researched/notbuildable/chad.md |  | not started |  |
+| researched/notbuildable/chile-central.md |  | not started |  |
+| researched/notbuildable/chile-north.md |  | not started |  |
+| researched/notbuildable/china-north-steppe-desert.md |  | not started |  |
+| researched/notbuildable/china-northeast.md |  | not started |  |
+| researched/notbuildable/china-southwest.md |  | not started |  |
+| researched/notbuildable/china-tibetan-plateau.md |  | not started |  |
+| researched/notbuildable/czechia-slovakia.md |  | not started |  |
+| researched/notbuildable/denmark.md |  | not started |  |
+| researched/notbuildable/drc-congo-basin.md |  | not started |  |
+| researched/notbuildable/easter-island-desventuradas.md |  | not started |  |
+| researched/notbuildable/ecuador.md |  | not started |  |
+| researched/notbuildable/egypt-mediterranean.md |  | not started |  |
+| researched/notbuildable/egypt-red-sea.md |  | not started |  |
+| researched/notbuildable/estonia.md |  | not started |  |
+| researched/notbuildable/ethiopia.md |  | not started |  |
+| researched/notbuildable/finland.md |  | not started |  |
+| researched/notbuildable/ganges-brahmaputra-delta.md |  | not started |  |
+| researched/notbuildable/greater-antilles-land.md |  | not started |  |
+| researched/notbuildable/greenland-deglaciation-ponds.md |  | not started |  |
+| researched/notbuildable/guianas.md |  | not started |  |
+| researched/notbuildable/hawaii-terrestrial-freshwater.md |  | not started |  |
+| researched/notbuildable/hungary.md |  | not started |  |
+| researched/notbuildable/india-central-forests.md |  | not started |  |
+| researched/notbuildable/india-east-coast-lagoons.md |  | not started |  |
+| researched/notbuildable/india-himalaya-northeast.md |  | not started |  |
+| researched/notbuildable/india-thar-gujarat.md |  | not started |  |
+| researched/notbuildable/india-western-ghats.md |  | not started |  |
+| researched/notbuildable/indonesia-borneo-sumatra.md |  | not started |  |
+| researched/notbuildable/indonesia-wallacea.md |  | not started |  |
+| researched/notbuildable/iran-inland.md |  | not started |  |
+| researched/notbuildable/iraq-mesopotamia.md |  | not started |  |
+| researched/notbuildable/japan.md |  | not started |  |
+| researched/notbuildable/kalahari-basin.md |  | not started |  |
+| researched/notbuildable/kazakhstan.md |  | not started |  |
+| researched/notbuildable/korean-peninsula-north.md |  | not started |  |
+| researched/notbuildable/kuwait.md |  | not started |  |
+| researched/notbuildable/kyrgyzstan-tajikistan.md |  | not started |  |
+| researched/notbuildable/lake-baiyangdian.md |  | not started |  |
+| researched/notbuildable/lake-tanganyika.md |  | not started |  |
+| researched/notbuildable/lake-turkana.md |  | not started |  |
+| researched/notbuildable/laos.md |  | not started |  |
+| researched/notbuildable/latvia.md |  | not started |  |
+| researched/notbuildable/levant.md |  | not started |  |
+| researched/notbuildable/loch-leven.md |  | not started |  |
+| researched/notbuildable/lovinkhoeve-farming-soil.md |  | not started |  |
+| researched/notbuildable/madagascar.md |  | not started |  |
+| researched/notbuildable/magela-creek.md |  | not started |  |
+| researched/notbuildable/maldives-lakshadweep.md |  | not started |  |
+| researched/notbuildable/melanesia-west-polynesia.md |  | not started |  |
+| researched/notbuildable/mesoamerica-north.md |  | not started |  |
+| researched/notbuildable/mongolia.md |  | not started |  |
+| researched/notbuildable/murray-billabongs.md |  | not started |  |
+| researched/notbuildable/myanmar.md |  | not started |  |
+| researched/notbuildable/nicaragua.md |  | not started |  |
+| researched/notbuildable/oman.md |  | not started |  |
+| researched/notbuildable/pakistan.md |  | not started |  |
+| researched/notbuildable/panama.md |  | not started |  |
+| researched/notbuildable/pantanal-chaco-paraguay-bolivia.md |  | not started |  |
+| researched/notbuildable/png-solomons.md |  | not started |  |
+| researched/notbuildable/polynesia-east.md |  | not started |  |
+| researched/notbuildable/pyrenees-andorra.md |  | not started |  |
+| researched/notbuildable/qatar.md |  | not started |  |
+| researched/notbuildable/rio-guabal-energy-web.md |  | not started |  |
+| researched/notbuildable/russia-baikal-southern-siberia.md |  | not started |  |
+| researched/notbuildable/russia-far-east.md |  | not started |  |
+| researched/notbuildable/russia-volga-steppe.md |  | not started |  |
+| researched/notbuildable/rwanda-burundi-kivu.md |  | not started |  |
+| researched/notbuildable/sahara-central.md |  | not started |  |
+| researched/notbuildable/sahel-west.md |  | not started |  |
+| researched/notbuildable/saudi-arabia.md |  | not started |  |
+| researched/notbuildable/seamounts-trenches.md |  | not started |  |
+| researched/notbuildable/second-pass-chinese.md |  | not started |  |
+| researched/notbuildable/second-pass-french.md |  | not started |  |
+| researched/notbuildable/second-pass-japanese.md |  | not started |  |
+| researched/notbuildable/second-pass-other-languages.md |  | not started |  |
+| researched/notbuildable/second-pass-portuguese.md |  | not started |  |
+| researched/notbuildable/south-africa-savanna-lowveld.md |  | not started |  |
+| researched/notbuildable/south-atlantic-islands.md |  | not started |  |
+| researched/notbuildable/south-caucasus-west.md |  | not started |  |
+| researched/notbuildable/south-korea.md |  | not started |  |
+| researched/notbuildable/southern-africa-highlands.md |  | not started |  |
+| researched/notbuildable/sub-antarctic-islands.md |  | not started |  |
+| researched/notbuildable/sudan-south-sudan.md |  | not started |  |
+| researched/notbuildable/sweden.md |  | not started |  |
+| researched/notbuildable/tanzania.md |  | not started |  |
+| researched/notbuildable/theme-alpine.md |  | not started |  |
+| researched/notbuildable/theme-caves-groundwater.md |  | not started |  |
+| researched/notbuildable/theme-islands-invasives.md |  | not started |  |
+| researched/notbuildable/theme-kelp-forests.md |  | not started |  |
+| researched/notbuildable/theme-mediterranean-shrubland.md |  | not started |  |
+| researched/notbuildable/theme-phytotelmata.md |  | not started |  |
+| researched/notbuildable/theme-saline-soda-lakes.md |  | not started |  |
+| researched/notbuildable/theme-salt-marsh-peatland.md |  | not started |  |
+| researched/notbuildable/theme-savanna-megafauna.md |  | not started |  |
+| researched/notbuildable/theme-sea-ice.md |  | not started |  |
+| researched/notbuildable/theme-temporary-waters.md |  | not started |  |
+| researched/notbuildable/theme-urban-agricultural.md |  | not started |  |
+| researched/notbuildable/timor-leste.md |  | not started |  |
+| researched/notbuildable/titicaca-altiplano.md |  | not started |  |
+| researched/notbuildable/trinidad-tobago.md |  | not started |  |
+| researched/notbuildable/turkmenistan.md |  | not started |  |
+| researched/notbuildable/uae.md |  | not started |  |
+| researched/notbuildable/uganda-lakes.md |  | not started |  |
+| researched/notbuildable/ukraine-moldova.md |  | not started |  |
+| researched/notbuildable/uzbekistan.md |  | not started |  |
+| researched/notbuildable/venezuela-coast-abc.md |  | not started |  |
+| researched/notbuildable/wio-islands.md |  | not started |  |
+| researched/notbuildable/yahuarcaca-lake.md |  | not started |  |
+| researched/notbuildable/yemen-socotra.md |  | not started |  |
+| researched/notbuildable/zambia.md |  | not started |  |
+| researched/second-pass-dutch.md |  | not started |  |
+| researched/second-pass-italian.md |  | not started |  |
+| researched/second-pass-spanish.md |  | not started |  |
+| scripts/pipeline/README.md |  | not started |  |
+| verified/iceland-research.md |  | not started |  |
+| verified/iceland.md |  | not started |  |
+
+## B8. Code and config files (96)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| .github/ISSUE_TEMPLATE/bug_report.yml |  | not started |  |
+| .github/ISSUE_TEMPLATE/ecosystem_submission.yml |  | not started |  |
+| .github/workflows/ci.yml |  | not started |  |
+| .github/workflows/deploy.yml |  | not started |  |
+| apps/web/index.html |  | not started |  |
+| apps/web/mockup/index.html |  | not started |  |
+| apps/web/package.json |  | not started |  |
+| apps/web/postcss.config.js |  | not started |  |
+| apps/web/public/favicon.svg |  | not started |  |
+| apps/web/public/robots.txt |  | not started |  |
+| apps/web/src/App.tsx |  | not started |  |
+| apps/web/src/assets/land-110m.json |  | not started |  |
+| apps/web/src/components/AppHeader.tsx |  | not started |  |
+| apps/web/src/components/BiomeGrid.tsx |  | not started |  |
+| apps/web/src/components/Breadcrumbs.tsx |  | not started |  |
+| apps/web/src/components/CascadePanel.tsx |  | not started |  |
+| apps/web/src/components/CascadeStateIcon.tsx |  | not started |  |
+| apps/web/src/components/ChainOverlay.tsx |  | not started |  |
+| apps/web/src/components/GraphCanvas.tsx |  | not started |  |
+| apps/web/src/components/LegendBar.tsx |  | not started |  |
+| apps/web/src/components/MapLanding.tsx |  | not started |  |
+| apps/web/src/components/PixiCanvas.tsx |  | not started |  |
+| apps/web/src/components/ProvenanceBadge.tsx |  | not started |  |
+| apps/web/src/components/SimilarWebsTag.tsx |  | not started |  |
+| apps/web/src/components/SpeciesPanel.tsx |  | not started |  |
+| apps/web/src/components/WebPanel.tsx |  | not started |  |
+| apps/web/src/graph/GraphView.ts |  | not started |  |
+| apps/web/src/graph/geometry.ts |  | not started |  |
+| apps/web/src/index.css |  | not started |  |
+| apps/web/src/lib/biomes.ts |  | not started |  |
+| apps/web/src/lib/speciesData.ts |  | not started |  |
+| apps/web/src/lib/synthWeb.ts |  | not started |  |
+| apps/web/src/lib/webData.ts |  | not started |  |
+| apps/web/src/lib/webIndex.ts |  | not started |  |
+| apps/web/src/main.tsx |  | not started |  |
+| apps/web/src/pages/AboutPage.tsx |  | not started |  |
+| apps/web/src/pages/BiomePage.tsx |  | not started |  |
+| apps/web/src/pages/DebugPerfPage.tsx |  | not started |  |
+| apps/web/src/pages/DebugWebsPage.tsx |  | not started |  |
+| apps/web/src/pages/ExplorePage.tsx |  | not started |  |
+| apps/web/src/pages/SpeciesEntryPage.tsx |  | not started |  |
+| apps/web/src/pages/SpeciesIndexPage.tsx |  | not started |  |
+| apps/web/src/pages/WebPage.tsx |  | not started |  |
+| apps/web/src/theme/tokens.ts |  | not started |  |
+| apps/web/src/vite-env.d.ts |  | not started |  |
+| apps/web/tailwind.config.js |  | not started |  |
+| apps/web/tsconfig.json |  | not started |  |
+| apps/web/vite.config.ts |  | not started |  |
+| data/species/index.json |  | not started |  |
+| data/species/synonyms.json |  | not started |  |
+| data/webs/index.json |  | not started |  |
+| eslint.config.js |  | not started |  |
+| package.json |  | not started |  |
+| packages/cascade/package.json |  | not started |  |
+| packages/cascade/src/cascade.test.ts |  | not started |  |
+| packages/cascade/src/cascade.ts |  | not started |  |
+| packages/cascade/src/focus.test.ts |  | not started |  |
+| packages/cascade/src/focus.ts |  | not started |  |
+| packages/cascade/src/graph-model.test.ts |  | not started |  |
+| packages/cascade/src/graph-model.ts |  | not started |  |
+| packages/cascade/src/index.test.ts |  | not started |  |
+| packages/cascade/src/index.ts |  | not started |  |
+| packages/cascade/src/layout.test.ts |  | not started |  |
+| packages/cascade/src/layout.ts |  | not started |  |
+| packages/cascade/tsconfig.json |  | not started |  |
+| packages/schema/package.json |  | not started |  |
+| packages/schema/schema/ecosystem-web.schema.json |  | not started |  |
+| packages/schema/src/index.ts |  | not started |  |
+| packages/schema/src/species-index.ts |  | not started |  |
+| packages/schema/src/types.ts |  | not started |  |
+| packages/schema/src/validator.ts |  | not started |  |
+| packages/schema/test/fixtures/invalid-edge-both.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-edge-neither.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-extra-property.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-no-citation.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-node-count-26.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-similar-to-bad-id.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-similar-to-empty.web.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-weight-too-large.web.json |  | not started |  |
+| packages/schema/test/fixtures/valid-minimal.web.json |  | not started |  |
+| packages/schema/test/fixtures/valid-similar-to.web.json |  | not started |  |
+| packages/schema/test/roundtrip.test.ts |  | not started |  |
+| packages/schema/tsconfig.json |  | not started |  |
+| scripts/pipeline/build_index.py |  | not started |  |
+| scripts/pipeline/build_species_index.py |  | not started |  |
+| scripts/pipeline/convert_template.py |  | not started |  |
+| scripts/pipeline/requirements.txt |  | not started |  |
+| scripts/pipeline/tests/fixtures/invalid-26-nodes.web.json |  | not started |  |
+| scripts/pipeline/tests/fixtures/invalid-dangling-edge.web.json |  | not started |  |
+| scripts/pipeline/tests/fixtures/invalid-missing-aggregation.web.json |  | not started |  |
+| scripts/pipeline/tests/fixtures/invalid-missing-citation.web.json |  | not started |  |
+| scripts/pipeline/tests/fixtures/valid.web.json |  | not started |  |
+| scripts/pipeline/tests/fixtures/warnings-only.web.json |  | not started |  |
+| scripts/pipeline/tests/test_build_species_index.py |  | not started |  |
+| scripts/pipeline/tests/test_validate.py |  | not started |  |
+| scripts/pipeline/validate.py |  | not started |  |
+
+## B3, B7, B9. Commands and rules (11)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| npm ci |  | not started |  |
+| npm run build |  | not started |  |
+| npm test |  | not started |  |
+| npm run lint |  | not started |  |
+| npm run validate:data |  | not started |  |
+| npm run test:pipeline |  | not started |  |
+| build:index regeneration |  | not started |  |
+| build:species-index regeneration |  | not started |  |
+| every KNOWN_EXCEPTIONS entry |  | not started |  |
+| every validator warning (2037) |  | not started |  |
+| cascade engine vs independent implementation |  | not started |  |
+
+## B10. App views (257)
+
+| Item | File or detail | Status | Note |
+|---|---|---|---|
+| web page: australian-brown-web |  | not started |  |
+| web page: chihuahuan-rabbit-carrion |  | not started |  |
+| web page: freeling-springs |  | not started |  |
+| web page: gulf-of-california-islands |  | not started |  |
+| web page: namib-fog-oasis |  | not started |  |
+| web page: aiguillon-cove |  | not started |  |
+| web page: apalachicola-bay-ewe |  | not started |  |
+| web page: bahia-falsa-san-quintin-parasite-web |  | not started |  |
+| web page: bahia-malaga |  | not started |  |
+| web page: bamboung |  | not started |  |
+| web page: bandon-bay |  | not started |  |
+| web page: barnegat-bay-ewe |  | not started |  |
+| web page: brouage-mudflat |  | not started |  |
+| web page: caete-mangrove-estuary |  | not started |  |
+| web page: cape-ann-tidal-inlet-webs |  | not started |  |
+| web page: carpinteria-salt-marsh-parasite-web |  | not started |  |
+| web page: carretas-pereyra |  | not started |  |
+| web page: celestun-lagoon |  | not started |  |
+| web page: chantuto-panzacola |  | not started |  |
+| web page: chesapeake-bay |  | not started |  |
+| web page: coorong-south-lagoon |  | not started |  |
+| web page: crystal-river-power-plant-web |  | not started |  |
+| web page: ebrie-lagoon-ecopath |  | not started |  |
+| web page: elkhorn-slough-macginitie-web |  | not started |  |
+| web page: florida-bay-ewe |  | not started |  |
+| web page: gazi-bay |  | not started |  |
+| web page: gironde-estuary |  | not started |  |
+| web page: golfo-dulce |  | not started |  |
+| web page: gulf-of-nicoya |  | not started |  |
+| web page: huizache-caimanero |  | not started |  |
+| web page: knysna-estuary-web |  | not started |  |
+| web page: long-island-ddt-estuary-web |  | not started |  |
+| web page: mae-klong-estuary |  | not started |  |
+| web page: mandinga-lagoon |  | not started |  |
+| web page: mondego-benthic |  | not started |  |
+| web page: mont-saint-michel-bay |  | not started |  |
+| web page: narragansett-bay |  | not started |  |
+| web page: nokoue-lagoon-ecopath |  | not started |  |
+| web page: otago-harbour-intertidal |  | not started |  |
+| web page: pamlico-oligohaline-web |  | not started |  |
+| web page: pearl-river-estuary |  | not started |  |
+| web page: port-phillip-bay |  | not started |  |
+| web page: rio-de-la-plata |  | not started |  |
+| web page: san-simon-bay |  | not started |  |
+| web page: sapelo-salt-marsh-web |  | not started |  |
+| web page: seine-southern-channel |  | not started |  |
+| web page: sirinhaem-estuary |  | not started |  |
+| web page: st-marks-seagrass-web |  | not started |  |
+| web page: tapong-bay-lagoon-ecopath |  | not started |  |
+| web page: terminos-seagrass-mangrove |  | not started |  |
+| web page: xinhuwei-estuary-dolphin-ecopath |  | not started |  |
+| web page: yellow-river-estuary |  | not started |  |
+| web page: ythan-estuary |  | not started |  |
+| web page: zuari-estuary-ecopath |  | not started |  |
+| web page: atlantic-rainforest-streams |  | not started |  |
+| web page: bridge-brook-lake |  | not started |  |
+| web page: broadstone-stream |  | not started |  |
+| web page: chassahowitzka-spring-river-ecopath |  | not started |  |
+| web page: danjiangkou-reservoir |  | not started |  |
+| web page: deep-creek-desert-stream |  | not started |  |
+| web page: duffin-creek-seasonal-webs |  | not started |  |
+| web page: es-george-amphibian-pond-web |  | not started |  |
+| web page: gatun-lake-pre-invasion |  | not started |  |
+| web page: great-slave-lake |  | not started |  |
+| web page: gredos-alpine-lakes |  | not started |  |
+| web page: hardknott-gill-acid-stream-web |  | not started |  |
+| web page: hengill-stream-webs |  | not started |  |
+| web page: itaipu-reservoir |  | not started |  |
+| web page: ivishak-spring-stream |  | not started |  |
+| web page: kentucky-springbrook-web |  | not started |  |
+| web page: laguna-de-bay-fishpen-ecopath |  | not started |  |
+| web page: lake-chad |  | not started |  |
+| web page: lake-constance-pelagic |  | not started |  |
+| web page: lake-hayq |  | not started |  |
+| web page: lake-malawi-rocky-shore |  | not started |  |
+| web page: lake-malawi |  | not started |  |
+| web page: lake-ontario-offshore-web |  | not started |  |
+| web page: lake-qiandaohu |  | not started |  |
+| web page: lake-texoma-cove-web |  | not started |  |
+| web page: lake-trichonis-ecopath |  | not started |  |
+| web page: lake-victoria |  | not started |  |
+| web page: lake-vortsjarv |  | not started |  |
+| web page: lerderderg-intermittent-stream |  | not started |  |
+| web page: linesville-creek-web |  | not started |  |
+| web page: little-rock-lake |  | not started |  |
+| web page: llanos-stream-fish-webs |  | not started |  |
+| web page: maine-forest-stream-web |  | not started |  |
+| web page: mill-stream-chalk-web |  | not started |  |
+| web page: minneriya-reservoir-fish-web |  | not started |  |
+| web page: mulgrave-river |  | not started |  |
+| web page: nz-pine-harvest-stream-webs |  | not started |  |
+| web page: nz-stream-webs |  | not started |  |
+| web page: ovre-heimdalsvatn |  | not started |  |
+| web page: peri-lake-coastal-web |  | not started |  |
+| web page: potreirinho-creek |  | not started |  |
+| web page: rheidol-stream-web |  | not started |  |
+| web page: river-cam-fish-web |  | not started |  |
+| web page: sitios-novos-reservoir |  | not started |  |
+| web page: skipwith-pond |  | not started |  |
+| web page: tapajos-river |  | not started |  |
+| web page: tuesday-lake |  | not started |  |
+| web page: upper-mississippi-dam19-web |  | not started |  |
+| web page: upper-peirce-reservoir |  | not started |  |
+| web page: vilas-temporary-pond-webs |  | not started |  |
+| web page: welsh-dee-tributaries-web |  | not started |  |
+| web page: yellowstone-thermal-spring |  | not started |  |
+| web page: yorkshire-streams-percival-web |  | not started |  |
+| web page: azerbaijan-tetrapod-mosaic |  | not started |  |
+| web page: ex-arable-heathland-succession |  | not started |  |
+| web page: ithaca-dung-insect-web |  | not started |  |
+| web page: magellanic-rabbit-steppe |  | not started |  |
+| web page: schiermonnikoog-soil-succession |  | not started |  |
+| web page: scotch-broom-silwood |  | not started |  |
+| web page: serengeti |  | not started |  |
+| web page: shortgrass-prairie |  | not started |  |
+| web page: aleutian-islands-1963 |  | not started |  |
+| web page: angola-shelf |  | not started |  |
+| web page: azores-open-ocean-ewe |  | not started |  |
+| web page: baffin-bay |  | not started |  |
+| web page: baltic-sea |  | not started |  |
+| web page: banc-darguin |  | not started |  |
+| web page: barents-sea |  | not started |  |
+| web page: barra-del-chuy-sandy-beach-ecopath |  | not started |  |
+| web page: beaufort-sea |  | not started |  |
+| web page: bolinao-reef-flat-ecopath |  | not started |  |
+| web page: burgess-shale-web |  | not started |  |
+| web page: cape-flattery-intertidal-web |  | not started |  |
+| web page: cape-sandy-beach-web |  | not started |  |
+| web page: cape-verde-shelf-ecopath |  | not started |  |
+| web page: ceara-tide-pool-gjbp1 |  | not started |  |
+| web page: celtic-sea-shelf |  | not started |  |
+| web page: chatham-rise |  | not started |  |
+| web page: chengjiang-shale-web |  | not started |  |
+| web page: danajon-reef |  | not started |  |
+| web page: del-mar-kelp-bed-web |  | not started |  |
+| web page: east-bass-strait |  | not started |  |
+| web page: east-scotia-ridge-vents |  | not started |  |
+| web page: eastern-bering-sea |  | not started |  |
+| web page: eastern-chukchi-sea |  | not started |  |
+| web page: eastern-scotian-shelf-1980 |  | not started |  |
+| web page: eastern-tropical-pacific-tuna-ecopath |  | not started |  |
+| web page: eritrea-reef-ecopath |  | not started |  |
+| web page: falkland-shelf-squid-ewe |  | not started |  |
+| web page: faroe-shelf-ecopath |  | not started |  |
+| web page: french-frigate-shoals |  | not started |  |
+| web page: gom-seep-macrobenthos |  | not started |  |
+| web page: guaymas-seep-clam-bed |  | not started |  |
+| web page: gulf-of-corinth-ecopath |  | not started |  |
+| web page: gulf-of-gabes-ecopath |  | not started |  |
+| web page: gulf-of-maine-1977-ecopath |  | not started |  |
+| web page: gulf-of-thailand |  | not started |  |
+| web page: hauraki-gulf |  | not started |  |
+| web page: hudson-bay |  | not started |  |
+| web page: icelandic-waters-ecopath |  | not started |  |
+| web page: independencia-bay-enso-ewe |  | not started |  |
+| web page: java-sea |  | not started |  |
+| web page: karnataka-arabian-sea |  | not started |  |
+| web page: kerguelen-plateau |  | not started |  |
+| web page: kzn-bight-thukela-ecopath |  | not started |  |
+| web page: lesser-antilles-pelagic-ecopath |  | not started |  |
+| web page: leyte-gulf-reef-ecopath |  | not started |  |
+| web page: lough-hyne |  | not started |  |
+| web page: madeira-oceanic-ewe |  | not started |  |
+| web page: madeira-tidepool-webs |  | not started |  |
+| web page: maputo-tide-pool-webs |  | not started |  |
+| web page: monterey-rocky-intertidal-webs |  | not started |  |
+| web page: moreton-bay |  | not started |  |
+| web page: ne-venezuela-shelf-ecopath |  | not started |  |
+| web page: newfoundland-labrador-shelf-1985 |  | not started |  |
+| web page: north-sea-1981-ecopath |  | not started |  |
+| web page: north-west-shelf |  | not started |  |
+| web page: northern-benguela |  | not started |  |
+| web page: northern-california-current-webs |  | not started |  |
+| web page: northern-gulf-st-lawrence-1985 |  | not started |  |
+| web page: northern-humboldt-enso-ewe |  | not started |  |
+| web page: northern-oman-sea |  | not started |  |
+| web page: northern-south-china-sea-1970 |  | not started |  |
+| web page: oregon-washington-upwelling-pelagic-web |  | not started |  |
+| web page: pacific-upwelling-plankton-web |  | not started |  |
+| web page: pagasitikos-gulf-ecopath |  | not started |  |
+| web page: plymouth-rockpool-webs |  | not started |  |
+| web page: portuguese-continental-shelf |  | not started |  |
+| web page: portuguese-tide-pools |  | not started |  |
+| web page: potter-cove |  | not started |  |
+| web page: prince-william-sound |  | not started |  |
+| web page: rocas-atoll-reef |  | not started |  |
+| web page: ross-sea-shelf-web |  | not started |  |
+| web page: san-diego-sand-bottom-web |  | not started |  |
+| web page: san-jorge-gulf |  | not started |  |
+| web page: sanak-intertidal |  | not started |  |
+| web page: santa-barbara-kelp-forest |  | not started |  |
+| web page: sao-paulo-tide-pool-cgp3 |  | not started |  |
+| web page: sao-paulo-tide-pool-pgubp3 |  | not started |  |
+| web page: sechura-bay-enso-ewe |  | not started |  |
+| web page: sene-gambian-shelf |  | not started |  |
+| web page: south-georgia-krill-foodweb |  | not started |  |
+| web page: southern-benguela |  | not started |  |
+| web page: southern-scotia-sea-web |  | not started |  |
+| web page: st-lawrence-tide-pool-pp2i3 |  | not started |  |
+| web page: strait-of-georgia-orca-salmon-ecopath |  | not started |  |
+| web page: taputeranga-reef |  | not started |  |
+| web page: tasmanian-seamounts |  | not started |  |
+| web page: tasmanian-waters |  | not started |  |
+| web page: thermaikos-gulf-ecopath |  | not started |  |
+| web page: torch-bay-intertidal-web |  | not started |  |
+| web page: tropical-epipelagic-parin-web |  | not started |  |
+| web page: uvea-atoll |  | not started |  |
+| web page: visayan-sea-ewe |  | not started |  |
+| web page: weddell-sea |  | not started |  |
+| web page: west-greenland-shelf |  | not started |  |
+| web page: west-hawaii-reefs |  | not started |  |
+| web page: western-aleutians-otter-web |  | not started |  |
+| web page: western-antarctic-peninsula |  | not started |  |
+| web page: western-bering-sea |  | not started |  |
+| web page: western-channel-ecopath |  | not started |  |
+| web page: bialowieza-seasonal-vertebrate-web |  | not started |  |
+| web page: chaco-serrano-fragmentation |  | not started |  |
+| web page: duke-forest-rotting-log-webs |  | not started |  |
+| web page: gearagh-forest-floor |  | not started |  |
+| web page: hainich-beech-soil |  | not started |  |
+| web page: hulshorsterzand-soil-succession |  | not started |  |
+| web page: jiron-dog-carrion |  | not started |  |
+| web page: nepenthes-albomarginata-web |  | not started |  |
+| web page: nepenthes-ampullaria-web |  | not started |  |
+| web page: osa-wet-toad-carrion |  | not started |  |
+| web page: oxshott-pine-insect-web |  | not started |  |
+| web page: rasca-forest-soil |  | not started |  |
+| web page: sumatra-rainforest-energy-web |  | not started |  |
+| web page: team-tropical-mammal-webs |  | not started |  |
+| web page: trelease-woods-bird-web |  | not started |  |
+| web page: bylot-island-tundra |  | not started |  |
+| web page: herschel-island-tundra |  | not started |  |
+| web page: high-himalaya-aeolian |  | not started |  |
+| web page: midtdalsbreen-pioneer |  | not started |  |
+| web page: nenets-tundra |  | not started |  |
+| web page: qassinnguit-glacier-foreland |  | not started |  |
+| web page: svalbard-metaweb |  | not started |  |
+| web page: yamal-tundra-web |  | not started |  |
+| web page: zackenberg-arctic-web |  | not started |  |
+| web page: baia-da-onca |  | not started |  |
+| web page: culbin-sands-lagoon |  | not started |  |
+| web page: cypress-wetland |  | not started |  |
+| web page: florida-keys-mangrove-island-webs |  | not started |  |
+| web page: grand-caricaie-cladietum-control |  | not started |  |
+| web page: hwange-plankton-metaweb |  | not started |  |
+| web page: laramie-basin-saline-wetlands |  | not started |  |
+| web page: los-monegros-salt-lakes |  | not started |  |
+| web page: middle-parana-floodplain |  | not started |  |
+| web page: veta-la-palma-wetland |  | not started |  |
+| web page: white-river-peatland-soils |  | not started |  |
+| landing map |  | not started |  |
+| biome cards and grid |  | not started |  |
+| phone-sized screen |  | not started |  |
+| keyboard use |  | not started |  |
+| species index page |  | not started |  |
+| species entry pages (all) |  | not started |  |
+| About page |  | not started |  |
+
