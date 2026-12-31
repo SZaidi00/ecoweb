@@ -1,0 +1,917 @@
+{
+  "meta": {
+    "id": "lake-trichonis-ecopath",
+    "name": "Lake Trichonis",
+    "location": "Aetolia-Acarnania, western Greece",
+    "biome": "freshwater",
+    "lat": 38.55,
+    "lng": 21.55,
+    "provenance": "composite",
+    "tagline": "Greece’s largest natural lake, where a catfish named for Aristotle hunts fish found almost nowhere else",
+    "citations": [
+      "Petriki, O., Moutopoulos, D.K., Tsagarakis, K., Tsionki, I., Papantoniou, G., Mantzouni, I., Barbieri, R. & Stoumboudi, M.T. (2021). Assessing the fisheries and ecosystem structure of the largest Greek lake (Lake Trichonis). Water 13(23): 3329. https://doi.org/10.3390/w13233329"
+    ],
+    "sourceUrl": "https://doi.org/10.3390/w13233329",
+    "licenseNote": "Source & rights: Petriki et al. (2021), open access (CC BY 4.0). The diets are its Table A4. Trophic levels and biomass are its Table 1. Both were read from the web page of the paper.\nNodes: the 22 source groups are kept one to one. None was merged or split.\nLinks: 109 weighted edges, none qualitative. 4 shares eaten within a group are left out: Aristotle’s & Wels catfish 5%, Tench, chub & other omnivorous fishes 0.5%, Bottom invertebrates 0.5%, Zooplankton 1%.\nFood from outside: the source counts part of some diets as coming from elsewhere. No node is drawn for that food. It is 85% for Other water birds, 80% for Pelicans, 75% for Great cormorants, 15% for European eel, 5% for Trichonis blenny & spined loach.\nWeights are not rescaled, so drawn diets add up to 0.15–1.00. In the simulation the birds depend only on their share of local fish, which overstates how much they need this lake.\nTrophic levels: taken from the source.\nBiomass: tonnes per square kilometre.\nPin: approximate centre of the lake.\nBadge: composite. The authors say the diets were put together from past diet studies in the lake, published and unpublished, and from earlier models where local data were missing.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "great-cormorant",
+      "displayName": "Great cormorants",
+      "kind": "species",
+      "trophicLevel": 3.66,
+      "functionalRole": "top-consumer",
+      "description": "Diving birds (Phalacrocorax carbo) that eat only fish. Biomass metric: 0.0674 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Acheloos roach 10%, Mullets 4.9%, Trichonis blenny & spined loach 3%, Prussian carp 2.5%, Trichonis rudd 2.5%, Albanian barbel 1%, Topmouth gudgeon & mosquitofish 1%, Gobies 0.1%. Another 75% comes from outside the area (import), which is not drawn. Trophic level 3.66 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0674
+      },
+      "layout": {
+        "x": 76,
+        "y": 93.4
+      }
+    },
+    {
+      "id": "pelicans",
+      "displayName": "Pelicans",
+      "kind": "functional-group",
+      "trophicLevel": 3.53,
+      "functionalRole": "top-consumer",
+      "description": "Large fish-eating visitors. They are the only animals here recorded eating fish thrown away by fishers. Functional group pooling all of them, as the source does. Biomass metric: 0.0058 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Acheloos roach 6%, Mullets 5%, Albanian barbel 2.5%, Trichonis rudd 2%, Hellenic minnow roach 1.5%, Big-scale sand smelt 1%, Trichonis blenny & spined loach 1%, Discarded fish 1%. Another 80% comes from outside the area (import), which is not drawn. Trophic level 3.53 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.0058
+      },
+      "layout": {
+        "x": 24,
+        "y": 89.2
+      }
+    },
+    {
+      "id": "catfishes",
+      "displayName": "Aristotle’s & Wels catfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.68,
+      "functionalRole": "top-consumer",
+      "description": "The top hunters under water. Functional group pooling two species: Silurus aristotelis, a Greek catfish named after the philosopher who described its habits, and the larger Silurus glanis. Called piscivorous fish in the source. Biomass metric: 0.109 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Tench, chub & other omnivorous fishes 15%, Gobies 10%, Acheloos roach 10%, Big-scale sand smelt 10%, Topmouth gudgeon & mosquitofish 10%, Hellenic minnow roach 10%, Prussian carp 7.5%, Albanian barbel 7.5%, Trichonis rudd 7.5%, Trichonis blenny & spined loach 5%, Bottom invertebrates 1.5%, Common carp 1%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 3.68 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.109
+      },
+      "layout": {
+        "x": 50,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "other-water-birds",
+      "displayName": "Other water birds",
+      "kind": "functional-group",
+      "trophicLevel": 3.35,
+      "functionalRole": "top-consumer",
+      "description": "Birds that take fish only now and then. Functional group pooling all of them, as the source does. Biomass metric: 0.1777 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 7.5%, Acheloos roach 2.9%, Topmouth gudgeon & mosquitofish 2.5%, Albanian barbel 1%, Trichonis rudd 1%, Aristotle’s & Wels catfish 0.1%. Another 85% comes from outside the area (import), which is not drawn. Trophic level 3.35 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1777
+      },
+      "layout": {
+        "x": 67,
+        "y": 83.4
+      }
+    },
+    {
+      "id": "european-eel",
+      "displayName": "European eel",
+      "kind": "species",
+      "trophicLevel": 3.17,
+      "functionalRole": "top-consumer",
+      "description": "A long-distance traveller (Anguilla anguilla) that hatches in the Atlantic. Nothing here is recorded eating it. Biomass metric: 0.0109 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 25%, Detritus 20%, Common carp 10%, Prussian carp 10%, Aristotle’s & Wels catfish 5%, Acheloos roach 5%, Albanian barbel 5%, Trichonis rudd 5%. Another 15% comes from outside the area (import), which is not drawn. Trophic level 3.17 is the value given in the source.",
+      "alsoKnownAs": [
+        "Anguilla anguilla"
+      ],
+      "metrics": {
+        "biomass": 0.0109
+      },
+      "layout": {
+        "x": 41,
+        "y": 77.6
+      }
+    },
+    {
+      "id": "gobies",
+      "displayName": "Gobies",
+      "kind": "functional-group",
+      "trophicLevel": 3.02,
+      "functionalRole": "intermediate-consumer",
+      "description": "Tiny bottom fishes. Functional group pooling three species, one of them the Trichonis dwarf goby (Economidichthys trichonis), named after this lake. Biomass metric: 0.1867 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 52%, Zooplankton 47%, Detritus 0.8%, Phytoplankton 0.2%. Trophic level 3.02 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1867
+      },
+      "layout": {
+        "x": 60,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "common-carp",
+      "displayName": "Common carp",
+      "kind": "species",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "A large bottom feeder (Cyprinus carpio). Bottom invertebrates make up 90% of its diet. Biomass metric: 0.3269 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 90%, Phytoplankton 5%, Detritus 5%. Trophic level 2.95 is the value given in the source.",
+      "alsoKnownAs": [
+        "Cyprinus carpio",
+        "European carp"
+      ],
+      "metrics": {
+        "biomass": 0.3269
+      },
+      "layout": {
+        "x": 37,
+        "y": 70.6
+      }
+    },
+    {
+      "id": "acheloos-roach",
+      "displayName": "Acheloos roach",
+      "kind": "species",
+      "trophicLevel": 2.85,
+      "functionalRole": "intermediate-consumer",
+      "description": "A silvery fish of western Greek rivers and lakes (Leucos panosi), eaten by all three groups of birds and by the larger fishes here. Biomass metric: 2.9417 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 50%, Zooplankton 17.5%, Phytoplankton 10.9%, Detritus 10.2%, Hellenic minnow roach 6.5%, Big-scale sand smelt 5%. Trophic level 2.85 is the value given in the source.",
+      "alsoKnownAs": [
+        "Leucos panosi"
+      ],
+      "metrics": {
+        "biomass": 2.9417
+      },
+      "layout": {
+        "x": 70,
+        "y": 67.4
+      }
+    },
+    {
+      "id": "omnivorous-fishes",
+      "displayName": "Tench, chub & other omnivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 2.76,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fish that eat both plants and animals. Functional group pooling four species: Vardar bitterling, Peloponnese chub, tench and Stymphalia minnow. Biomass metric: 0.1563 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 40%, Phytoplankton 25%, Zooplankton 10%, Detritus 10%, Acheloos roach 5%, Trichonis blenny & spined loach 5%, Trichonis rudd 2.5%, Gobies 1%, Big-scale sand smelt 0.5%, Hellenic minnow roach 0.5%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 2.76 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.1563
+      },
+      "layout": {
+        "x": 44,
+        "y": 64.5
+      }
+    },
+    {
+      "id": "big-scale-sand-smelt",
+      "displayName": "Big-scale sand smelt",
+      "kind": "species",
+      "trophicLevel": 2.62,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small schooling fish (Atherina boyeri) and the main catch of the lake’s fishers. Biomass metric: 5.5527 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Bottom invertebrates 40%, Phytoplankton 35.7%, Zooplankton 14.3%, Detritus 10%. Trophic level 2.62 is the value given in the source.",
+      "alsoKnownAs": [
+        "Atherina boyeri"
+      ],
+      "metrics": {
+        "biomass": 5.5527
+      },
+      "layout": {
+        "x": 21,
+        "y": 60.0
+      }
+    },
+    {
+      "id": "prussian-carp",
+      "displayName": "Prussian carp",
+      "kind": "species",
+      "trophicLevel": 2.62,
+      "functionalRole": "intermediate-consumer",
+      "description": "A hardy carp (Carassius gibelio). Biomass metric: 0.5883 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Detritus 30%, Bottom invertebrates 22.5%, Zooplankton 20%, Phytoplankton 15%, Big-scale sand smelt 7.5%, Hellenic minnow roach 5%. Trophic level 2.62 is the value given in the source.",
+      "alsoKnownAs": [
+        "Carassius gibelio"
+      ],
+      "metrics": {
+        "biomass": 0.5883
+      },
+      "layout": {
+        "x": 32,
+        "y": 60.0
+      }
+    },
+    {
+      "id": "albanian-barbel",
+      "displayName": "Albanian barbel",
+      "kind": "species",
+      "trophicLevel": 2.62,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom fish (Luciobarbus albanicus) with whisker-like feelers round its mouth. Biomass metric: 1.9611 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Zooplankton 33.2%, Detritus 26.7%, Bottom invertebrates 17.2%, Phytoplankton 15.5%, Hellenic minnow roach 5%, Big-scale sand smelt 2.5%. Trophic level 2.62 is the value given in the source.",
+      "alsoKnownAs": [
+        "Luciobarbus albanicus"
+      ],
+      "metrics": {
+        "biomass": 1.9611
+      },
+      "layout": {
+        "x": 65,
+        "y": 60.0
+      }
+    },
+    {
+      "id": "mullets",
+      "displayName": "Mullets",
+      "kind": "functional-group",
+      "trophicLevel": 2.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "Sea fish that also live in fresh water. Functional group pooling two species, the striped mullet and the thinlip mullet. Biomass metric: 0.3269 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Phytoplankton 40%, Zooplankton 26%, Bottom invertebrates 25%, Detritus 9%. Trophic level 2.52 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.3269
+      },
+      "layout": {
+        "x": 79,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "introduced-small-fishes",
+      "displayName": "Topmouth gudgeon & mosquitofish",
+      "kind": "functional-group",
+      "trophicLevel": 2.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small fishes brought in from other parts of the world. Functional group pooling two species, Pseudorasbora parva and Gambusia holbrooki, called introduced fish species in the source. Biomass metric: 1.2092 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Detritus 50%, Bottom invertebrates 30%, Zooplankton 10%, Phytoplankton 10%. Trophic level 2.52 is the value given in the source.",
+      "metrics": {
+        "biomass": 1.2092
+      },
+      "layout": {
+        "x": 94,
+        "y": 56.8
+      }
+    },
+    {
+      "id": "blenny-and-loach",
+      "displayName": "Trichonis blenny & spined loach",
+      "kind": "functional-group",
+      "trophicLevel": 2.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "Small bottom fishes named after this lake. Functional group pooling two species, Salaria economidisi and Cobitis trichonica. Biomass metric: 0.4 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Phytoplankton 52%, Bottom invertebrates 37.5%, Big-scale sand smelt 2.5%, Hellenic minnow roach 2.5%, Prussian carp 0.5%. Another 5% comes from outside the area (import), which is not drawn. Trophic level 2.49 is the value given in the source.",
+      "metrics": {
+        "biomass": 0.4
+      },
+      "layout": {
+        "x": 6,
+        "y": 55.8
+      }
+    },
+    {
+      "id": "trichonis-rudd",
+      "displayName": "Trichonis rudd",
+      "kind": "species",
+      "trophicLevel": 2.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "A fish of this lake and its neighbourhood (Scardinius acarnanicus). Phytoplankton makes up 55% of its diet in this model. Biomass metric: 1.5253 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Phytoplankton 55%, Bottom invertebrates 14.2%, Hellenic minnow roach 12.5%, Big-scale sand smelt 10%, Detritus 7.2%, Zooplankton 1.2%. Trophic level 2.47 is the value given in the source.",
+      "alsoKnownAs": [
+        "Scardinius acarnanicus"
+      ],
+      "metrics": {
+        "biomass": 1.5253
+      },
+      "layout": {
+        "x": 50,
+        "y": 55.2
+      }
+    },
+    {
+      "id": "hellenic-minnow-roach",
+      "displayName": "Hellenic minnow roach",
+      "kind": "species",
+      "trophicLevel": 2.19,
+      "functionalRole": "primary-consumer",
+      "description": "The fish with the largest mass in the lake (Tropidophoxinellus hellenicus), though it is not caught for sale. Biomass metric: 6.0286 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Phytoplankton 50%, Detritus 30%, Zooplankton 12%, Bottom invertebrates 8%. Trophic level 2.19 is the value given in the source.",
+      "alsoKnownAs": [
+        "Tropidophoxinellus hellenicus"
+      ],
+      "metrics": {
+        "biomass": 6.0286
+      },
+      "layout": {
+        "x": 28,
+        "y": 46.2
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Bottom invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Small animals of the lake bed, eaten by 15 other nodes here. Functional group pooling all of them, as the source does. Biomass metric: 4.2372 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Detritus 68.5%, Phytoplankton 30%, Zooplankton 1%. The table also gives 0.5% of feeding within the group itself, which is not drawn. Trophic level 2.03 is the value given in the source.",
+      "metrics": {
+        "biomass": 4.2372
+      },
+      "layout": {
+        "x": 54,
+        "y": 41.1
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.03,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Biomass metric: 1.7751 t/km² (Table 1 of the source). Diet by weight, from Table A4 of the source: Phytoplankton 85%, Detritus 14%. The table also gives 1% of feeding within the group itself, which is not drawn. Trophic level 2.03 is the value given in the source.",
+      "metrics": {
+        "biomass": 1.7751
+      },
+      "layout": {
+        "x": 80,
+        "y": 41.1
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae, the base of the open-water food chain. Functional group pooling all of it, as the source does. Biomass metric: 13.5044 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 13.5044
+      },
+      "layout": {
+        "x": 50,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead organic matter on the lake bed and in the water. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 76,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "discards",
+      "displayName": "Discarded fish",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Unwanted fish thrown back by fishers. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 24,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "blenny-and-loach",
+      "predator": "great-cormorant",
+      "weight": 0.03
+    },
+    {
+      "prey": "prussian-carp",
+      "predator": "great-cormorant",
+      "weight": 0.025
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "great-cormorant",
+      "weight": 0.1
+    },
+    {
+      "prey": "albanian-barbel",
+      "predator": "great-cormorant",
+      "weight": 0.01
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "great-cormorant",
+      "weight": 0.025
+    },
+    {
+      "prey": "gobies",
+      "predator": "great-cormorant",
+      "weight": 0.001
+    },
+    {
+      "prey": "mullets",
+      "predator": "great-cormorant",
+      "weight": 0.049
+    },
+    {
+      "prey": "introduced-small-fishes",
+      "predator": "great-cormorant",
+      "weight": 0.01
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "pelicans",
+      "weight": 0.01
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "pelicans",
+      "weight": 0.015
+    },
+    {
+      "prey": "blenny-and-loach",
+      "predator": "pelicans",
+      "weight": 0.01
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "pelicans",
+      "weight": 0.06
+    },
+    {
+      "prey": "albanian-barbel",
+      "predator": "pelicans",
+      "weight": 0.025
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "pelicans",
+      "weight": 0.02
+    },
+    {
+      "prey": "mullets",
+      "predator": "pelicans",
+      "weight": 0.05
+    },
+    {
+      "prey": "discards",
+      "predator": "pelicans",
+      "weight": 0.01
+    },
+    {
+      "prey": "catfishes",
+      "predator": "other-water-birds",
+      "weight": 0.001
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "other-water-birds",
+      "weight": 0.029
+    },
+    {
+      "prey": "albanian-barbel",
+      "predator": "other-water-birds",
+      "weight": 0.01
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "other-water-birds",
+      "weight": 0.01
+    },
+    {
+      "prey": "introduced-small-fishes",
+      "predator": "other-water-birds",
+      "weight": 0.025
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "other-water-birds",
+      "weight": 0.075
+    },
+    {
+      "prey": "omnivorous-fishes",
+      "predator": "catfishes",
+      "weight": 0.15
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "blenny-and-loach",
+      "predator": "catfishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "prussian-carp",
+      "predator": "catfishes",
+      "weight": 0.075
+    },
+    {
+      "prey": "common-carp",
+      "predator": "catfishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "albanian-barbel",
+      "predator": "catfishes",
+      "weight": 0.075
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "catfishes",
+      "weight": 0.075
+    },
+    {
+      "prey": "gobies",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "introduced-small-fishes",
+      "predator": "catfishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "catfishes",
+      "weight": 0.015
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "omnivorous-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "omnivorous-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "blenny-and-loach",
+      "predator": "omnivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "omnivorous-fishes",
+      "weight": 0.05
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "omnivorous-fishes",
+      "weight": 0.025
+    },
+    {
+      "prey": "gobies",
+      "predator": "omnivorous-fishes",
+      "weight": 0.01
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "omnivorous-fishes",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "omnivorous-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "omnivorous-fishes",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "omnivorous-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "catfishes",
+      "predator": "european-eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "prussian-carp",
+      "predator": "european-eel",
+      "weight": 0.1
+    },
+    {
+      "prey": "common-carp",
+      "predator": "european-eel",
+      "weight": 0.1
+    },
+    {
+      "prey": "acheloos-roach",
+      "predator": "european-eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "albanian-barbel",
+      "predator": "european-eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "trichonis-rudd",
+      "predator": "european-eel",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "european-eel",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "european-eel",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "big-scale-sand-smelt",
+      "weight": 0.4
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "big-scale-sand-smelt",
+      "weight": 0.143
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "big-scale-sand-smelt",
+      "weight": 0.357
+    },
+    {
+      "prey": "detritus",
+      "predator": "big-scale-sand-smelt",
+      "weight": 0.1
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "hellenic-minnow-roach",
+      "weight": 0.08
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hellenic-minnow-roach",
+      "weight": 0.12
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "hellenic-minnow-roach",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "hellenic-minnow-roach",
+      "weight": 0.3
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "blenny-and-loach",
+      "weight": 0.025
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "blenny-and-loach",
+      "weight": 0.025
+    },
+    {
+      "prey": "prussian-carp",
+      "predator": "blenny-and-loach",
+      "weight": 0.005
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "blenny-and-loach",
+      "weight": 0.375
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "blenny-and-loach",
+      "weight": 0.52
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "prussian-carp",
+      "weight": 0.075
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "prussian-carp",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "prussian-carp",
+      "weight": 0.225
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "prussian-carp",
+      "weight": 0.2
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "prussian-carp",
+      "weight": 0.15
+    },
+    {
+      "prey": "detritus",
+      "predator": "prussian-carp",
+      "weight": 0.3
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "common-carp",
+      "weight": 0.9
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "common-carp",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "common-carp",
+      "weight": 0.05
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "acheloos-roach",
+      "weight": 0.05
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "acheloos-roach",
+      "weight": 0.065
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "acheloos-roach",
+      "weight": 0.5
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "acheloos-roach",
+      "weight": 0.175
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "acheloos-roach",
+      "weight": 0.109
+    },
+    {
+      "prey": "detritus",
+      "predator": "acheloos-roach",
+      "weight": 0.102
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "albanian-barbel",
+      "weight": 0.025
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "albanian-barbel",
+      "weight": 0.05
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "albanian-barbel",
+      "weight": 0.172
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "albanian-barbel",
+      "weight": 0.332
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "albanian-barbel",
+      "weight": 0.155
+    },
+    {
+      "prey": "detritus",
+      "predator": "albanian-barbel",
+      "weight": 0.267
+    },
+    {
+      "prey": "big-scale-sand-smelt",
+      "predator": "trichonis-rudd",
+      "weight": 0.1
+    },
+    {
+      "prey": "hellenic-minnow-roach",
+      "predator": "trichonis-rudd",
+      "weight": 0.125
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "trichonis-rudd",
+      "weight": 0.142
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "trichonis-rudd",
+      "weight": 0.012
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "trichonis-rudd",
+      "weight": 0.55
+    },
+    {
+      "prey": "detritus",
+      "predator": "trichonis-rudd",
+      "weight": 0.072
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "gobies",
+      "weight": 0.52
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "gobies",
+      "weight": 0.47
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "gobies",
+      "weight": 0.002
+    },
+    {
+      "prey": "detritus",
+      "predator": "gobies",
+      "weight": 0.008
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "mullets",
+      "weight": 0.25
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mullets",
+      "weight": 0.26
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mullets",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "mullets",
+      "weight": 0.09
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "introduced-small-fishes",
+      "weight": 0.3
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "introduced-small-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "introduced-small-fishes",
+      "weight": 0.1
+    },
+    {
+      "prey": "detritus",
+      "predator": "introduced-small-fishes",
+      "weight": 0.5
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.01
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.3
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "weight": 0.685
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.85
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.14
+    }
+  ]
+}

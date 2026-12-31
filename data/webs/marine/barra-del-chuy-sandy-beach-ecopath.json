@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "id": "barra-del-chuy-sandy-beach-ecopath",
+    "name": "Barra del Chuy Sandy Beach",
+    "location": "Barra del Chuy, Rocha, Uruguay",
+    "biome": "marine",
+    "lat": -33.77,
+    "lng": -53.39,
+    "provenance": "composite",
+    "tagline": "Clams and mole crabs filter algae from the surf and feed the birds, fishes and snails of a wide beach",
+    "citations": [
+      "Lercari, D., Bergamino, L. & Defeo, O. (2010). Trophic models in sandy beaches with contrasting morphodynamics: Comparing ecosystem structure and biomass flow. Ecological Modelling 221(23): 2751–2759. https://doi.org/10.1016/j.ecolmodel.2010.08.027"
+    ],
+    "sourceUrl": "https://doi.org/10.1016/j.ecolmodel.2010.08.027",
+    "licenseNote": "Source & rights: Lercari, Bergamino & Defeo (2010), Ecological Modelling, © Elsevier. The article is behind a paywall and only its abstract was read. The diets come from its free supplement, https://ars.els-cdn.com/content/image/1-s2.0-S0304380010004229-mmc1.doc.\nDiets: Table S4 of the supplement, the balanced model. Table S2 holds the starting diets and is not mixed in.\nNodes: all 20 source groups, one node each. The column numbers of the diet table follow the order of its own rows, not the order of Table S1. This was checked with the EcoBase copy of the model (number 568).\nLinks: 59 weighted edges, none qualitative.\nLeft out: feeding within one node, zooplankton (0.1%); food from outside the area (import), for 4 nodes (up to 97%, for beach ground beetles). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.20–1.00; the gaps are the parts left out.\nCheck: the supplement prints no trophic levels, so they are calculated here from the diet table. Food from outside is left out of that calculation.\nOdd totals in the source: with outside food included, the diet of the ground beetles adds up to 1.17 and that of Olivella to 1.11. The numbers are kept as printed.\nWhich model: the paper compares two beaches. This is the wide, flat one. The other, Arachania, is not mixed in.\nYear: not certain. EcoBase says 1992, while a later thesis calls this model “Barra 1996”. The supplement gives no year.\nMethod: Ecopath with Ecosim, a computer model that balances what is eaten against what grows.\nPin: the beach, in the middle of the model area given by EcoBase.\nBadge: composite, because the source is a model and its free part does not say where the diets come from.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "shore-birds",
+      "displayName": "Birds of the beach",
+      "kind": "functional-group",
+      "trophicLevel": 3.14,
+      "functionalRole": "top-consumer",
+      "description": "Birds that feed at the water’s edge. Yellow clams, mole crabs and wedge clams each make up 22.8% of their food.  Functional group pooling all of them, as the source does. Biomass metric: 0.04 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Yellow clam 22.8%, Brazilian mole crab 22.8%, Wedge clam 22.8%, Fishes of the surf zone 10%, Excirolana armata (isopod) 1.1%, Olivancillaria auricularia (olive snail) 0.5%, Olivella formicacorsii (dwarf olive snail) 0.5%, Buccinanops duartei (whelk) 0.5%, Excirolana braziliensis (isopod) 0.1%, Beach ground beetles 0.01%. Another 18% comes from outside the area (import), which is not drawn. Trophic level 3.14 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.04
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "surf-fishes",
+      "displayName": "Fishes of the surf zone",
+      "kind": "functional-group",
+      "trophicLevel": 3.03,
+      "functionalRole": "top-consumer",
+      "description": "Fishes that feed in the breaking waves. Zooplankton is 27.2% of their food, the largest share.  Functional group pooling all of them, as the source does. Biomass metric: 1.22 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Zooplankton 27.2%, Yellow clam 12.2%, Wedge clam 12.2%, Excirolana armata (isopod) 6.1%, Brazilian mole crab 6.1%, Euzonus furciferus (bloodworm) 2.4%, Hemipodus olivieri (hunting worm) 2.4%, Brazilian sandhopper 1.2%, Macrochiridothea giambiagiae (isopod) 0.5%, Scolelepis gaucha (palp worm) 0.1%, Phoxocephalopsis (amphipod) 0.03%. Another 31% comes from outside the area (import), which is not drawn. Trophic level 3.03 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 1.22
+      },
+      "layout": {
+        "x": 93,
+        "y": 89.6
+      }
+    },
+    {
+      "id": "olivancillaria-snail",
+      "displayName": "Olivancillaria auricularia (olive snail)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A smooth-shelled hunting snail that ploughs through the sand. 68.4% of its food is yellow clam. The source calls it Olivancillaria vesica auricularia. Biomass metric: 5.1544 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Yellow clam 68.4%, Wedge clam 28%, Brazilian mole crab 2.7%, Excirolana armata (isopod) 0.9%. Trophic level 3.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 5.1544
+      },
+      "layout": {
+        "x": 15,
+        "y": 88.4
+      }
+    },
+    {
+      "id": "olivella-snail",
+      "displayName": "Olivella formicacorsii (dwarf olive snail)",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A small hunting snail. Mole crabs are 40.4% of its food. Biomass metric: 0.1921 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Brazilian mole crab 40.4%, Wedge clam 26.8%, Yellow clam 13.4%, Excirolana armata (isopod) 2.7%, Euzonus furciferus (bloodworm) 0.3%, Scolelepis gaucha (palp worm) 0.02%. Another 27% comes from outside the area (import), which is not drawn. Trophic level 3.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.1921
+      },
+      "layout": {
+        "x": 41,
+        "y": 88.4
+      }
+    },
+    {
+      "id": "buccinanops-snail",
+      "displayName": "Buccinanops duartei (whelk)",
+      "kind": "species",
+      "trophicLevel": 2.35,
+      "functionalRole": "intermediate-consumer",
+      "description": "A whelk that lives mostly on dead matter (65.5% of its food) and also eats clams and mole crabs. Biomass metric: 0.8415 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 65.5%, Yellow clam 11.5%, Brazilian mole crab 11.5%, Wedge clam 11.5%. Trophic level 2.35 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.8415
+      },
+      "layout": {
+        "x": 32,
+        "y": 62.3
+      }
+    },
+    {
+      "id": "beach-ground-beetles",
+      "displayName": "Beach ground beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Beetles of the family Carabidae. In the source, nearly all their food comes from outside the modelled beach, and only 20% is dead matter from it. Functional group pooling all of them, as the source does. Biomass metric: 0.00696 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 20%. Another 97% comes from outside the area (import), which is not drawn. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.00696
+      },
+      "layout": {
+        "x": 38,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "phoxocephalopsis-amphipod",
+      "displayName": "Phoxocephalopsis (amphipod)",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small crustacean that burrows in the sand. Functional group for the genus Phoxocephalopsis, because the source gives no species name. Biomass metric: 0.00348 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.00348
+      },
+      "layout": {
+        "x": 78,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "brazilian-sandhopper",
+      "displayName": "Brazilian sandhopper",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A jumping crustacean of the upper beach (Atlantorchestoidea brasiliensis). Biomass metric: 0.24 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.24
+      },
+      "layout": {
+        "x": 86,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "macrochiridothea-isopod",
+      "displayName": "Macrochiridothea giambiagiae (isopod)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A flat crustacean of the wet sand. The source spells the genus Macrochiridiotea. Biomass metric: 0.005 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.005
+      },
+      "layout": {
+        "x": 94,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "euzonus-bloodworm",
+      "displayName": "Euzonus furciferus (bloodworm)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A red burrowing worm that swallows sand for the dead matter in it. Biomass metric: 0.1462 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.1462
+      },
+      "layout": {
+        "x": 62,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "hemipodus-worm",
+      "displayName": "Hemipodus olivieri (hunting worm)",
+      "kind": "species",
+      "trophicLevel": 2.95,
+      "functionalRole": "intermediate-consumer",
+      "description": "A worm that hunts under the sand. Mole crabs are 86.1% of its food. Biomass metric: 0.1955 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Brazilian mole crab 86.1%, Detritus 5.2%, Excirolana armata (isopod) 4.2%, Wedge clam 2.6%, Yellow clam 1.9%. Trophic level 2.95 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.1955
+      },
+      "layout": {
+        "x": 67,
+        "y": 86.4
+      }
+    },
+    {
+      "id": "scolelepis-worm",
+      "displayName": "Scolelepis gaucha (palp worm)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A slender worm with two long feelers that gather food. Biomass metric: 0.0051 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.0051
+      },
+      "layout": {
+        "x": 70,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "excirolana-braziliensis",
+      "displayName": "Excirolana braziliensis (isopod)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small crustacean of the upper beach. The source gives it only detritus as food. Biomass metric: 0.0306 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.0306
+      },
+      "layout": {
+        "x": 46,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "excirolana-armata",
+      "displayName": "Excirolana armata (isopod)",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small crustacean of the wet sand, eaten by 5 other groups. The source gives it only detritus as food. Biomass metric: 0.5185 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Detritus 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.5185
+      },
+      "layout": {
+        "x": 54,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "yellow-clam",
+      "displayName": "Yellow clam",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The best-known clam of this coast (Mesodesma mactroides), long dug by local people. 6 groups eat it, and tiny algae are 74% of its food. Biomass metric: 3.4289 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Surf phytoplankton 74%, Detritus 26%, Zooplankton 0.1%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 3.4289
+      },
+      "layout": {
+        "x": 14,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "mole-crab",
+      "displayName": "Brazilian mole crab",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A crab the size of a thumb (Emerita brasiliensis) that filters the backwash of the waves. It has the largest mass of any animal here. Biomass metric: 16.8776 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Surf phytoplankton 74%, Detritus 26%, Zooplankton 0.1%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 16.8776
+      },
+      "layout": {
+        "x": 22,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "wedge-clam",
+      "displayName": "Wedge clam",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small clam (Donax hanleyanus) that rides the waves up and down the beach. It has the second largest mass of any animal here. Biomass metric: 14.0947 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Surf phytoplankton 74%, Detritus 26%, Zooplankton 0.1%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 14.0947
+      },
+      "layout": {
+        "x": 30,
+        "y": 53.2
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals of the surf.  Functional group pooling all of them, as the source does. Biomass metric: 2.7 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Diet by weight, from Table S4 of the source: Surf phytoplankton 80%, Detritus 19.9%. The table also gives 0.1% of feeding within the group itself, which is not drawn. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 2.7
+      },
+      "layout": {
+        "x": 6,
+        "y": 43.2
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Surf phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae. They are the main food of the clams, the mole crabs and the zooplankton.  Functional group pooling all of them, as the source does. Biomass metric: 43.665 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 43.665
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter in the sand and water. 14 groups eat it.  Functional group pooling all of it, as the source does. Biomass metric: 597 t/km² (Table S1 of the source, starting value times the part of the beach where it lives). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 597.0
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "surf-fishes",
+      "predator": "shore-birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "olivancillaria-snail",
+      "predator": "shore-birds",
+      "weight": 0.005
+    },
+    {
+      "prey": "olivella-snail",
+      "predator": "shore-birds",
+      "weight": 0.005
+    },
+    {
+      "prey": "buccinanops-snail",
+      "predator": "shore-birds",
+      "weight": 0.005
+    },
+    {
+      "prey": "beach-ground-beetles",
+      "predator": "shore-birds",
+      "weight": 0.0001
+    },
+    {
+      "prey": "excirolana-braziliensis",
+      "predator": "shore-birds",
+      "weight": 0.001
+    },
+    {
+      "prey": "excirolana-armata",
+      "predator": "shore-birds",
+      "weight": 0.011
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "shore-birds",
+      "weight": 0.228
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "shore-birds",
+      "weight": 0.228
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "shore-birds",
+      "weight": 0.228
+    },
+    {
+      "prey": "phoxocephalopsis-amphipod",
+      "predator": "surf-fishes",
+      "weight": 0.0003
+    },
+    {
+      "prey": "brazilian-sandhopper",
+      "predator": "surf-fishes",
+      "weight": 0.012
+    },
+    {
+      "prey": "macrochiridothea-isopod",
+      "predator": "surf-fishes",
+      "weight": 0.005
+    },
+    {
+      "prey": "euzonus-bloodworm",
+      "predator": "surf-fishes",
+      "weight": 0.024
+    },
+    {
+      "prey": "hemipodus-worm",
+      "predator": "surf-fishes",
+      "weight": 0.024
+    },
+    {
+      "prey": "scolelepis-worm",
+      "predator": "surf-fishes",
+      "weight": 0.001
+    },
+    {
+      "prey": "excirolana-armata",
+      "predator": "surf-fishes",
+      "weight": 0.061
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "surf-fishes",
+      "weight": 0.122
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "surf-fishes",
+      "weight": 0.061
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "surf-fishes",
+      "weight": 0.122
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "surf-fishes",
+      "weight": 0.272
+    },
+    {
+      "prey": "euzonus-bloodworm",
+      "predator": "olivella-snail",
+      "weight": 0.003
+    },
+    {
+      "prey": "scolelepis-worm",
+      "predator": "olivella-snail",
+      "weight": 0.0002
+    },
+    {
+      "prey": "excirolana-armata",
+      "predator": "olivella-snail",
+      "weight": 0.027
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "olivella-snail",
+      "weight": 0.134
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "olivella-snail",
+      "weight": 0.404
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "olivella-snail",
+      "weight": 0.268
+    },
+    {
+      "prey": "excirolana-armata",
+      "predator": "olivancillaria-snail",
+      "weight": 0.009
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "olivancillaria-snail",
+      "weight": 0.684
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "olivancillaria-snail",
+      "weight": 0.027
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "olivancillaria-snail",
+      "weight": 0.28
+    },
+    {
+      "prey": "excirolana-armata",
+      "predator": "hemipodus-worm",
+      "weight": 0.042
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "hemipodus-worm",
+      "weight": 0.019
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "hemipodus-worm",
+      "weight": 0.861
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "hemipodus-worm",
+      "weight": 0.026
+    },
+    {
+      "prey": "detritus",
+      "predator": "hemipodus-worm",
+      "weight": 0.052
+    },
+    {
+      "prey": "yellow-clam",
+      "predator": "buccinanops-snail",
+      "weight": 0.115
+    },
+    {
+      "prey": "mole-crab",
+      "predator": "buccinanops-snail",
+      "weight": 0.115
+    },
+    {
+      "prey": "wedge-clam",
+      "predator": "buccinanops-snail",
+      "weight": 0.115
+    },
+    {
+      "prey": "detritus",
+      "predator": "buccinanops-snail",
+      "weight": 0.655
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "yellow-clam",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "yellow-clam",
+      "weight": 0.74
+    },
+    {
+      "prey": "detritus",
+      "predator": "yellow-clam",
+      "weight": 0.26
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "mole-crab",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "mole-crab",
+      "weight": 0.74
+    },
+    {
+      "prey": "detritus",
+      "predator": "mole-crab",
+      "weight": 0.26
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "wedge-clam",
+      "weight": 0.001
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "wedge-clam",
+      "weight": 0.74
+    },
+    {
+      "prey": "detritus",
+      "predator": "wedge-clam",
+      "weight": 0.26
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "zooplankton",
+      "weight": 0.8
+    },
+    {
+      "prey": "detritus",
+      "predator": "zooplankton",
+      "weight": 0.199
+    },
+    {
+      "prey": "detritus",
+      "predator": "beach-ground-beetles",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "phoxocephalopsis-amphipod",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "brazilian-sandhopper",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "macrochiridothea-isopod",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "euzonus-bloodworm",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "scolelepis-worm",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "excirolana-braziliensis",
+      "weight": 1.0
+    },
+    {
+      "prey": "detritus",
+      "predator": "excirolana-armata",
+      "weight": 1.0
+    }
+  ]
+}

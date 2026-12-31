@@ -1,0 +1,906 @@
+{
+  "meta": {
+    "id": "barnegat-bay-ewe",
+    "name": "Barnegat Bay (1981)",
+    "location": "Barnegat Bay, New Jersey, USA",
+    "biome": "estuary",
+    "lat": 39.78,
+    "lng": -74.215,
+    "provenance": "composite",
+    "tagline": "Blue crabs, clams and bluefish in a shallow New Jersey bay behind the barrier islands",
+    "citations": [
+      "Vasslides, J., McCann, M. & Jensen, O. (2016). Ecosystem Modeling of Barnegat Bay. Year 3: Final Report. Barnegat Bay Partnership and Rutgers University, for the New Jersey Department of Environmental Protection. https://hdl.handle.net/10929/106907",
+      "Vasslides, J.M., Townsend, H., Belton, T. & Jensen, O.P. (2017). Modeling the Effects of a Power Plant Decommissioning on an Estuarine Food Web. Estuaries and Coasts 40(2): 604–616. https://doi.org/10.1007/s12237-016-0151-8"
+    ],
+    "sourceUrl": "https://hdl.handle.net/10929/106907",
+    "licenseNote": "Source & rights: Vasslides, McCann & Jensen (2016), a public report held by the New Jersey State Library, which lists no known copyright limits. The journal paper of 2017 describes the same model; it was not opened.\nDiets: Appendix 2 of the report, titled initial diet composition.\nNodes: 27 source groups become 25. Joined: hard clams with oysters, and spot with Atlantic croaker.\nLinks: 102 weighted edges, none qualitative.\nHow diets were joined: members of a node are averaged by the food they eat (biomass times food eaten per tonne).\nLeft out: feeding within a node, in 2 nodes (up to 12.5%, for blue crab); food from outside the area (import), for 2 nodes (up to 69.2%, for fish-eating seabirds). No share was too small to draw. Weights are not rescaled.\nDiet totals: drawn diets add up to 0.31–1.00; the gaps are the parts left out.\nCheck: the report shows trophic levels only in a figure, so they are calculated here from the diet table.\nInitial diets: the report prints the starting diet table, not the final one. A check with the report’s own biomass table shows that the finished model differs a little: its small bottom animals take less bottom algae and more underwater plants. The rest fits.\nAdded by the source: croaker was rare here when the diets were studied, so the source put it into three fish diets using models of nearby bays.\nMethod: Ecopath with Ecosim, a computer model that balances what is eaten against what grows.\nPin: the middle of the bay, taken from the model area in the EcoBase database.\nBadge: composite. Most fish diets come from a study in this bay (Festa 1978), but the diets of croakers, birds, crabs, clams, plankton and bottom animals come from models of other bays.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting algae. 7 groups eat them. The source calls them one of its two keystone groups: a change in them would reach far through the web. Functional group pooling all of them, as the source does. Biomass metric: 21.2725 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 21.27254
+      },
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "benthic-algae",
+      "displayName": "Bottom algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Algae on the bay floor, called benthic algae in the source. 5 groups graze them. Functional group pooling all of them, as the source does. Biomass metric: 3.53262 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 3.53262
+      },
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "seagrass",
+      "displayName": "Eelgrass & other underwater plants",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Rooted plants of the shallow bay, called SAV (submerged plants) in the source. Little of them is eaten alive. Functional group pooling all of them, as the source does. Biomass metric: 5.82 t/km² (Table 1 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 5.82
+      },
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter. 14 groups feed on it, but for most it is a small part of the diet. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "microzooplankton",
+      "displayName": "Microzooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The smallest drifting animals. They live on phytoplankton and are 72% of the food of copepods. Functional group pooling all of them, as the source does. Biomass metric: 6.69411 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Phytoplankton 100%. Trophic level 2.00 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 6.69411
+      },
+      "layout": {
+        "x": 93,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods (Barnegat Bay)",
+      "kind": "functional-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "primary-consumer",
+      "description": "Small drifting crustaceans, also called mesozooplankton in the source. 8 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 12.4849 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Microzooplankton 72%, Phytoplankton 28%. Trophic level 2.72 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 12.4849
+      },
+      "layout": {
+        "x": 89,
+        "y": 53.9
+      }
+    },
+    {
+      "id": "bottom-invertebrates",
+      "displayName": "Worms, shrimps & other small bottom animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimps, worms and small crabs, called benthic infauna and epifauna in the source. 13 other groups eat them, more than any other animal here. Functional group pooling all of them, as the source does. Biomass metric: 77.4255 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Phytoplankton 40%, Bottom algae 30%, Detritus 20%, Microzooplankton 8%. The table also gives 2% of feeding within the group itself, which is not drawn. Trophic level 2.10 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 77.42549
+      },
+      "layout": {
+        "x": 41,
+        "y": 37.4
+      }
+    },
+    {
+      "id": "amphipods",
+      "displayName": "Amphipods (Ampelisca, Elasmopus)",
+      "kind": "functional-group",
+      "trophicLevel": 2.1,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny shrimp-like animals of the bay floor. 7 groups eat them. Functional group pooling all of them, as the source does. Biomass metric: 3.323 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Phytoplankton 40%, Bottom algae 30%, Detritus 20%, Microzooplankton 8%, Worms, shrimps & other small bottom animals 2%. Trophic level 2.10 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 3.323
+      },
+      "layout": {
+        "x": 67,
+        "y": 37.4
+      }
+    },
+    {
+      "id": "clams-oysters",
+      "displayName": "Hard clams & eastern oysters",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Shellfish that filter food from the water. There are almost no wild oysters left here, so this group is nearly all clams. Functional group pooling 2 source groups: hard clams and oysters. Diets and trophic levels are averaged by how much each eats. Biomass metric: 26.181 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Bottom algae 50%, Phytoplankton 25%, Detritus 25%. Trophic level 2.00 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 26.181
+      },
+      "layout": {
+        "x": 15,
+        "y": 34.7
+      }
+    },
+    {
+      "id": "blue-crab",
+      "displayName": "Blue crab",
+      "kind": "species",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "The best-known catch of the bay. It hunts small bottom animals, clams and other blue crabs. In the source’s model it fell to about a tenth of its 1981 weight by 2013. Biomass metric: 6.25697 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Worms, shrimps & other small bottom animals 50%, Hard clams & eastern oysters 17.5%, Detritus 10%, Bottom algae 5%, Eelgrass & other underwater plants 5%. The table also gives 12.5% of feeding within the group itself, which is not drawn. Trophic level 2.97 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 6.25697
+      },
+      "layout": {
+        "x": 27,
+        "y": 60.6
+      }
+    },
+    {
+      "id": "sea-nettles",
+      "displayName": "Sea nettles",
+      "kind": "functional-group",
+      "trophicLevel": 4.16,
+      "functionalRole": "top-consumer",
+      "description": "Stinging jellyfish. Comb jellies are 52.5% of their food. They were rare in 1981 and are far more common now. Functional group pooling all of them, as the source does. Biomass metric: 0.345 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Comb jellies 52.5%, Copepods (Barnegat Bay) 42.1%, Bay anchovy 5.4%. Trophic level 4.16 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.345
+      },
+      "layout": {
+        "x": 83,
+        "y": 92.4
+      }
+    },
+    {
+      "id": "comb-jellies",
+      "displayName": "Comb jellies",
+      "kind": "functional-group",
+      "trophicLevel": 3.48,
+      "functionalRole": "intermediate-consumer",
+      "description": "Clear drifting animals, called ctenophores in the source. They eat only plankton. Functional group pooling all of them, as the source does. Biomass metric: 5.29 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Copepods (Barnegat Bay) 66.6%, Microzooplankton 33.4%. Trophic level 3.48 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 5.29
+      },
+      "layout": {
+        "x": 67,
+        "y": 74.2
+      }
+    },
+    {
+      "id": "atlantic-menhaden",
+      "displayName": "Atlantic menhaden",
+      "kind": "species",
+      "trophicLevel": 2.78,
+      "functionalRole": "primary-consumer",
+      "description": "A schooling fish that filters plankton from the water. It is 25.5% of the food of bluefish. Biomass metric: 12.4274 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Phytoplankton 42.1%, Copepods (Barnegat Bay) 33.8%, Worms, shrimps & other small bottom animals 18%, Detritus 6.1%. Trophic level 2.78 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 12.42741
+      },
+      "layout": {
+        "x": 63,
+        "y": 55.5
+      }
+    },
+    {
+      "id": "river-herring",
+      "displayName": "River herring",
+      "kind": "functional-group",
+      "trophicLevel": 3.4,
+      "functionalRole": "intermediate-consumer",
+      "description": "Herring that swim up rivers to spawn. Only piscivorous seabirds eat them in this table. Functional group pooling all of them, as the source does. Biomass metric: 1.18049 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Copepods (Barnegat Bay) 50%, Worms, shrimps & other small bottom animals 43.5%, Amphipods (Ampelisca, Elasmopus) 5.5%, Phytoplankton 0.5%, Detritus 0.5%. Trophic level 3.40 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 1.18049
+      },
+      "layout": {
+        "x": 77,
+        "y": 72.1
+      }
+    },
+    {
+      "id": "bay-anchovy",
+      "displayName": "Bay anchovy",
+      "kind": "species",
+      "trophicLevel": 3.42,
+      "functionalRole": "intermediate-consumer",
+      "description": "A tiny schooling fish that lives on plankton. 7 other groups eat it, and it is 53.5% of the food of weakfish. Biomass metric: 4.86 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Copepods (Barnegat Bay) 58.2%, Microzooplankton 37%, Amphipods (Ampelisca, Elasmopus) 4.4%, Detritus 0.4%. Trophic level 3.42 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 4.86
+      },
+      "layout": {
+        "x": 50,
+        "y": 72.6
+      }
+    },
+    {
+      "id": "atlantic-silverside",
+      "displayName": "Atlantic silverside",
+      "kind": "species",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silvery fish of the shore. 5 groups eat it. Biomass metric: 4.46126 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Worms, shrimps & other small bottom animals 59%, Amphipods (Ampelisca, Elasmopus) 24.4%, Copepods (Barnegat Bay) 15.4%, Detritus 1.2%. Trophic level 3.18 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 4.46126
+      },
+      "layout": {
+        "x": 80,
+        "y": 66.2
+      }
+    },
+    {
+      "id": "mummichog",
+      "displayName": "Mummichog",
+      "kind": "species",
+      "trophicLevel": 2.8,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small, tough fish of the salt marsh creeks. It is 36% of the food of bluefish. Biomass metric: 3.46492 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Detritus 26%, Worms, shrimps & other small bottom animals 26%, Copepods (Barnegat Bay) 19%, Amphipods (Ampelisca, Elasmopus) 17%, Bottom algae 12%. Trophic level 2.80 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 3.46492
+      },
+      "layout": {
+        "x": 38,
+        "y": 56.1
+      }
+    },
+    {
+      "id": "spot-croaker",
+      "displayName": "Spot & Atlantic croaker",
+      "kind": "functional-group",
+      "trophicLevel": 3.21,
+      "functionalRole": "intermediate-consumer",
+      "description": "Drum fish that dig in the bottom for worms and amphipods. Croakers were rare here in 1981. Functional group pooling 2 source groups: spot and Atlantic croaker. Diets and trophic levels are averaged by how much each eats. Biomass metric: 0.74079 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Worms, shrimps & other small bottom animals 56.09%, Amphipods (Ampelisca, Elasmopus) 20.54%, Copepods (Barnegat Bay) 18.36%, Hard clams & eastern oysters 4.683%, Detritus 0.3287%. Trophic level 3.21 is calculated from the source’s diet table, as the average of its members weighted by how much they eat.",
+      "metrics": {
+        "biomass": 0.74079
+      },
+      "layout": {
+        "x": 24,
+        "y": 67.0
+      }
+    },
+    {
+      "id": "winter-flounder",
+      "displayName": "Winter flounder",
+      "kind": "species",
+      "trophicLevel": 3.1,
+      "functionalRole": "intermediate-consumer",
+      "description": "A flatfish with a small mouth. Small bottom animals are 74.2% of its food. Biomass metric: 4.66109 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Worms, shrimps & other small bottom animals 74.2%, Hard clams & eastern oysters 15.7%, Amphipods (Ampelisca, Elasmopus) 7%, Bay anchovy 1.8%, Detritus 1.1%, Blue crab 0.2%. Trophic level 3.10 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 4.66109
+      },
+      "layout": {
+        "x": 54,
+        "y": 64.1
+      }
+    },
+    {
+      "id": "summer-flounder",
+      "displayName": "Summer flounder",
+      "kind": "species",
+      "trophicLevel": 3.97,
+      "functionalRole": "top-consumer",
+      "description": "A flatfish that lies in wait for anchovies, crabs and winter flounder. Biomass metric: 2.30044 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Bay anchovy 27.3%, Blue crab 20%, Winter flounder 20%, Worms, shrimps & other small bottom animals 18.6%, Atlantic silverside 13.2%, Detritus 0.9%. Trophic level 3.97 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 2.30044
+      },
+      "layout": {
+        "x": 73,
+        "y": 87.3
+      }
+    },
+    {
+      "id": "weakfish",
+      "displayName": "Weakfish",
+      "kind": "species",
+      "trophicLevel": 3.9,
+      "functionalRole": "top-consumer",
+      "description": "A slim drum fish that lives mostly on bay anchovies. Biomass metric: 3.96929 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Bay anchovy 53.5%, Worms, shrimps & other small bottom animals 35.2%, Atlantic silverside 5%, Spot & Atlantic croaker 3.5%, Amphipods (Ampelisca, Elasmopus) 2.2%, Blue crab 0.6%. Trophic level 3.90 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 3.96929
+      },
+      "layout": {
+        "x": 50,
+        "y": 85.5
+      }
+    },
+    {
+      "id": "bluefish",
+      "displayName": "Bluefish",
+      "kind": "species",
+      "trophicLevel": 3.87,
+      "functionalRole": "top-consumer",
+      "description": "A fast hunter that eats 9 other groups. Mummichogs and menhaden are most of its food. Biomass metric: 2.73298 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Mummichog 36%, Atlantic menhaden 25.5%, Blue crab 10.3%, Bay anchovy 9.4%, Atlantic silverside 8.7%, Worms, shrimps & other small bottom animals 6.6%, Spot & Atlantic croaker 1.6%, Weakfish 1.3%, Detritus 0.6%. Trophic level 3.87 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 2.73298
+      },
+      "layout": {
+        "x": 24,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "striped-bass",
+      "displayName": "Striped bass",
+      "kind": "species",
+      "trophicLevel": 4.2,
+      "functionalRole": "top-consumer",
+      "description": "A big hunter that eats 8 other groups, among them weakfish and bay anchovies. Biomass metric: 1.38336 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Atlantic silverside 22.1%, Atlantic menhaden 20.6%, Bay anchovy 20%, Weakfish 20%, Blue crab 10%, Worms, shrimps & other small bottom animals 6%, Spot & Atlantic croaker 1%, Hard clams & eastern oysters 0.3%. Trophic level 4.20 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 1.38336
+      },
+      "layout": {
+        "x": 28,
+        "y": 93.5
+      }
+    },
+    {
+      "id": "fish-eating-birds",
+      "displayName": "Fish-eating seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "top-consumer",
+      "description": "Called piscivorous seabirds in the source. Most of them pass through, so the model takes 69% of their food from outside the bay. The source calls them a keystone group. Functional group pooling all of them, as the source does. Biomass metric: 0.25 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Atlantic menhaden 10%, Bay anchovy 7%, Mummichog 3%, River herring 2.8%, Bluefish 2%, Atlantic silverside 1.7%, Striped bass 1.66%, Summer flounder 1.1%, Winter flounder 0.58%, Weakfish 0.56%, Blue crab 0.4%. Another 69.2% comes from outside the area (import), which is not drawn. Trophic level 4.22 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.25
+      },
+      "layout": {
+        "x": 54,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "other-birds",
+      "displayName": "Seabirds that eat no fish",
+      "kind": "functional-group",
+      "trophicLevel": 2.74,
+      "functionalRole": "intermediate-consumer",
+      "description": "Birds that eat small bottom animals, underwater plants and clams, called non-piscivorous seabirds in the source. The model takes more than half of their food from outside the bay. Functional group pooling all of them, as the source does. Biomass metric: 0.121 t/km² (Table 1 of the source). Diet by weight, from Appendix 2 of the source: Worms, shrimps & other small bottom animals 27.6%, Eelgrass & other underwater plants 12.8%, Detritus 1.1%, Hard clams & eastern oysters 1%. Another 57.5% comes from outside the area (import), which is not drawn. Trophic level 2.74 is calculated from the source’s diet table.",
+      "metrics": {
+        "biomass": 0.121
+      },
+      "layout": {
+        "x": 11,
+        "y": 54.5
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "weakfish",
+      "predator": "fish-eating-birds",
+      "weight": 0.0056
+    },
+    {
+      "prey": "striped-bass",
+      "predator": "fish-eating-birds",
+      "weight": 0.0166
+    },
+    {
+      "prey": "summer-flounder",
+      "predator": "fish-eating-birds",
+      "weight": 0.011
+    },
+    {
+      "prey": "bluefish",
+      "predator": "fish-eating-birds",
+      "weight": 0.02
+    },
+    {
+      "prey": "winter-flounder",
+      "predator": "fish-eating-birds",
+      "weight": 0.0058
+    },
+    {
+      "prey": "atlantic-silverside",
+      "predator": "fish-eating-birds",
+      "weight": 0.017
+    },
+    {
+      "prey": "atlantic-menhaden",
+      "predator": "fish-eating-birds",
+      "weight": 0.1
+    },
+    {
+      "prey": "river-herring",
+      "predator": "fish-eating-birds",
+      "weight": 0.028
+    },
+    {
+      "prey": "mummichog",
+      "predator": "fish-eating-birds",
+      "weight": 0.03
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "fish-eating-birds",
+      "weight": 0.07
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "fish-eating-birds",
+      "weight": 0.004
+    },
+    {
+      "prey": "weakfish",
+      "predator": "striped-bass",
+      "weight": 0.2
+    },
+    {
+      "prey": "atlantic-silverside",
+      "predator": "striped-bass",
+      "weight": 0.221
+    },
+    {
+      "prey": "spot-croaker",
+      "predator": "striped-bass",
+      "weight": 0.01
+    },
+    {
+      "prey": "atlantic-menhaden",
+      "predator": "striped-bass",
+      "weight": 0.206
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "striped-bass",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "striped-bass",
+      "weight": 0.06
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "striped-bass",
+      "weight": 0.1
+    },
+    {
+      "prey": "clams-oysters",
+      "predator": "striped-bass",
+      "weight": 0.003
+    },
+    {
+      "prey": "weakfish",
+      "predator": "bluefish",
+      "weight": 0.013
+    },
+    {
+      "prey": "atlantic-silverside",
+      "predator": "bluefish",
+      "weight": 0.087
+    },
+    {
+      "prey": "spot-croaker",
+      "predator": "bluefish",
+      "weight": 0.016
+    },
+    {
+      "prey": "atlantic-menhaden",
+      "predator": "bluefish",
+      "weight": 0.255
+    },
+    {
+      "prey": "mummichog",
+      "predator": "bluefish",
+      "weight": 0.36
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "bluefish",
+      "weight": 0.094
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "bluefish",
+      "weight": 0.066
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "bluefish",
+      "weight": 0.103
+    },
+    {
+      "prey": "detritus",
+      "predator": "bluefish",
+      "weight": 0.006
+    },
+    {
+      "prey": "winter-flounder",
+      "predator": "summer-flounder",
+      "weight": 0.2
+    },
+    {
+      "prey": "atlantic-silverside",
+      "predator": "summer-flounder",
+      "weight": 0.132
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "summer-flounder",
+      "weight": 0.273
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "summer-flounder",
+      "weight": 0.186
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "summer-flounder",
+      "weight": 0.2
+    },
+    {
+      "prey": "detritus",
+      "predator": "summer-flounder",
+      "weight": 0.009
+    },
+    {
+      "prey": "atlantic-silverside",
+      "predator": "weakfish",
+      "weight": 0.05
+    },
+    {
+      "prey": "spot-croaker",
+      "predator": "weakfish",
+      "weight": 0.035
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "weakfish",
+      "weight": 0.535
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "weakfish",
+      "weight": 0.352
+    },
+    {
+      "prey": "amphipods",
+      "predator": "weakfish",
+      "weight": 0.022
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "weakfish",
+      "weight": 0.006
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "winter-flounder",
+      "weight": 0.018
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "winter-flounder",
+      "weight": 0.742
+    },
+    {
+      "prey": "amphipods",
+      "predator": "winter-flounder",
+      "weight": 0.07
+    },
+    {
+      "prey": "blue-crab",
+      "predator": "winter-flounder",
+      "weight": 0.002
+    },
+    {
+      "prey": "clams-oysters",
+      "predator": "winter-flounder",
+      "weight": 0.157
+    },
+    {
+      "prey": "detritus",
+      "predator": "winter-flounder",
+      "weight": 0.011
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "other-birds",
+      "weight": 0.276
+    },
+    {
+      "prey": "clams-oysters",
+      "predator": "other-birds",
+      "weight": 0.01
+    },
+    {
+      "prey": "seagrass",
+      "predator": "other-birds",
+      "weight": 0.128
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-birds",
+      "weight": 0.011
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "atlantic-silverside",
+      "weight": 0.59
+    },
+    {
+      "prey": "amphipods",
+      "predator": "atlantic-silverside",
+      "weight": 0.244
+    },
+    {
+      "prey": "copepods",
+      "predator": "atlantic-silverside",
+      "weight": 0.154
+    },
+    {
+      "prey": "detritus",
+      "predator": "atlantic-silverside",
+      "weight": 0.012
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "spot-croaker",
+      "weight": 0.5609
+    },
+    {
+      "prey": "amphipods",
+      "predator": "spot-croaker",
+      "weight": 0.2054
+    },
+    {
+      "prey": "clams-oysters",
+      "predator": "spot-croaker",
+      "weight": 0.0468
+    },
+    {
+      "prey": "copepods",
+      "predator": "spot-croaker",
+      "weight": 0.1836
+    },
+    {
+      "prey": "detritus",
+      "predator": "spot-croaker",
+      "weight": 0.0033
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "atlantic-menhaden",
+      "weight": 0.18
+    },
+    {
+      "prey": "copepods",
+      "predator": "atlantic-menhaden",
+      "weight": 0.338
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "atlantic-menhaden",
+      "weight": 0.421
+    },
+    {
+      "prey": "detritus",
+      "predator": "atlantic-menhaden",
+      "weight": 0.061
+    },
+    {
+      "prey": "bay-anchovy",
+      "predator": "sea-nettles",
+      "weight": 0.054
+    },
+    {
+      "prey": "copepods",
+      "predator": "sea-nettles",
+      "weight": 0.421
+    },
+    {
+      "prey": "comb-jellies",
+      "predator": "sea-nettles",
+      "weight": 0.525
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "river-herring",
+      "weight": 0.435
+    },
+    {
+      "prey": "amphipods",
+      "predator": "river-herring",
+      "weight": 0.055
+    },
+    {
+      "prey": "copepods",
+      "predator": "river-herring",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "river-herring",
+      "weight": 0.005
+    },
+    {
+      "prey": "detritus",
+      "predator": "river-herring",
+      "weight": 0.005
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "mummichog",
+      "weight": 0.26
+    },
+    {
+      "prey": "amphipods",
+      "predator": "mummichog",
+      "weight": 0.17
+    },
+    {
+      "prey": "copepods",
+      "predator": "mummichog",
+      "weight": 0.19
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "mummichog",
+      "weight": 0.12
+    },
+    {
+      "prey": "detritus",
+      "predator": "mummichog",
+      "weight": 0.26
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.08
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "bottom-invertebrates",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "bottom-invertebrates",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "bottom-invertebrates",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "amphipods",
+      "weight": 0.02
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "amphipods",
+      "weight": 0.08
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "amphipods",
+      "weight": 0.3
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "amphipods",
+      "weight": 0.4
+    },
+    {
+      "prey": "detritus",
+      "predator": "amphipods",
+      "weight": 0.2
+    },
+    {
+      "prey": "bottom-invertebrates",
+      "predator": "blue-crab",
+      "weight": 0.5
+    },
+    {
+      "prey": "clams-oysters",
+      "predator": "blue-crab",
+      "weight": 0.175
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "blue-crab",
+      "weight": 0.05
+    },
+    {
+      "prey": "seagrass",
+      "predator": "blue-crab",
+      "weight": 0.05
+    },
+    {
+      "prey": "detritus",
+      "predator": "blue-crab",
+      "weight": 0.1
+    },
+    {
+      "prey": "amphipods",
+      "predator": "bay-anchovy",
+      "weight": 0.044
+    },
+    {
+      "prey": "copepods",
+      "predator": "bay-anchovy",
+      "weight": 0.582
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "bay-anchovy",
+      "weight": 0.37
+    },
+    {
+      "prey": "detritus",
+      "predator": "bay-anchovy",
+      "weight": 0.004
+    },
+    {
+      "prey": "copepods",
+      "predator": "comb-jellies",
+      "weight": 0.666
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "comb-jellies",
+      "weight": 0.334
+    },
+    {
+      "prey": "microzooplankton",
+      "predator": "copepods",
+      "weight": 0.72
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "copepods",
+      "weight": 0.28
+    },
+    {
+      "prey": "benthic-algae",
+      "predator": "clams-oysters",
+      "weight": 0.5
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "clams-oysters",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "clams-oysters",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "microzooplankton",
+      "weight": 1.0
+    }
+  ]
+}
