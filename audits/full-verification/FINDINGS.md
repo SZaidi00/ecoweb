@@ -4,7 +4,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 
 ## Critical (0)
 
-## High (5)
+## High (6)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -36,7 +36,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Hernvann et al. 2020 Data Sheet 1, Table B2 (1985 diet matrix) and Table B4: rebuilt with the web's own node grouping, 73 of 230 weights differ by more than 0.004 and 12 links in the paper are not drawn, 3 drawn links are not in it. Single-group examples (no pooling involved): toothed whales & seals <- cephalopods 0.285 in the web, 0.563 in Table B2 (0.124+0.439); <- pouts & sandeels 0.222 vs 0.080; baleen whales <- benthivorous demersal fish 0.108 vs 0.169, <- pouts & sandeels 0.031 vs none; mackerel <- cephalopods 0.001 vs 0.006; blue whiting <- cephalopods 0.004 vs 0.015. Pooled: cephalopods <- benthic filter/deposit feeders 0.025 vs 0.159. Biomass differs too: cephalopods 0.175 in the web, 0.32 in Table B4. The web was filled from EcoBase model 754, an evidently different version, but the note says it corresponds to the paper's Supplementary Appendix SB.
 - **Proposed fix:** Rebuild the web from Table B2/B4 of the paper (or state plainly that EcoBase holds a different version, and why it is preferred).
 
-## Medium (7)
+### F028. Wrong animal: a hydroid is described as a flatworm, and an amphipod is counted as zooplankton
+
+- **Where:** lough-hyne
+- **Evidence:** Source (GATEWAy 'Lough Hyne'): Turbularia indivisa has the common label 'Oaten pipes hydroid', sessile, eats copepods. The web puts it in 'Polychaete worms' and calls it 'the source's only benthic flatworm'. Colomastix pusilla has the label 'Amphipoda'; the web's 23-member Zooplankton node only reproduces if it is in there (17 copepods exist, the text says 18). It is the only member that eats sponges, so the link sessile-filter-feeders->zooplankton exists only because of the mistake. With it in Amphipods the web has 182 links, not 183.
+- **Proposed fix:** Move Turbularia to Anemones, corals & hydroids and Colomastix to Amphipods; remove the false link; recompute trophic levels and counts.
+
+## Medium (8)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -79,6 +85,12 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** falkland-shelf-squid-ewe
 - **Evidence:** 22 descriptions say 'Diet by weight, from Table S2'. Buring et al. 2024, Methods: 'The diet of each functional group was taken from the literature: Frequency of occurrence values were averaged from different studies'.
 - **Proposed fix:** Replace 'Diet by weight' with 'Diet shares (from how often each food was found)', and say so in the note.
+
+### F029. Descriptions contain claims the source does not support
+
+- **Where:** lough-hyne
+- **Evidence:** Otter 'takes crabs, bottom fish': in the source it eats sea trout, 15-spined stickleback, salmon, Nephrops, lobster, purple urchin and eel. Gobies: 'eleven gobies' but 9 are listed and pooled (9+3 blennies=12). 'bass' and 'oystercatchers' are named as predators but are not in the source web. 'Occasional mass strandings of squid-hunting whales', 'invasive wireweed Sargassum-mimic' and 'Falkenstein's Lesueurigobius' have no source given.
+- **Proposed fix:** Rewrite these descriptions from the source list only.
 
 ## Low (15)
 
