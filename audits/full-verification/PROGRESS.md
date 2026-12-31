@@ -19,8 +19,8 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | B3, B7, B9. Commands and rules | 11 | 9 | 2 | 0 | 0 | 0 | 0 | 0 |
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
 | [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
-| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 245 | 27 | 0 | 0 | 669 | 0 | 0 |
-| **Total** | 6428 | 4855 | 429 | 14 | 24 | 1105 | 1 | 0 |
+| [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 252 | 30 | 0 | 0 | 659 | 0 | 0 |
+| **Total** | 6428 | 4862 | 432 | 14 | 24 | 1095 | 1 | 0 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 

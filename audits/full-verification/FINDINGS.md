@@ -368,7 +368,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Hagvar & Ohlson 2013, Sci Rep 3:2820, Fig. 2 caption (opened, PMC3788365): 'The possible use of ancient carbon by terrestrial microbial communities is from the literature'. The web draws ancient-carbon -> fungal-hyphae and says the microflora 'receives' ancient carbon 'in the source's whole-web synthesis'. docs/data-format.md:23,54: any link from literature makes the web composite.
 - **Proposed fix:** Mark the web composite and call this link possible, from literature (or remove it).
 
-## Low (69)
+## Low (70)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -783,3 +783,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** golfo-dulce
 - **Evidence:** Citation says 'A trophic model for Golfo Dulce, a fjord-like tropical embayment, Costa Rica'. EcoBase model 53 and the project's own implemented/researched/costa-rica-research.md:45 give 'A pilot trophic model for Golfo Dulce...'.
 - **Proposed fix:** Add 'pilot'.
+
+### F130. Three ledger rows give wrong link counts
+
+- **Where:** ledger L998,L1066,L1072
+- **Evidence:** Recounted from the EcoBase files. L998 falkland (model 772): row says 296 diet cells; only 262 belong to eaters, the other 34 are where detritus comes from. L1072 mississippi-delta (779): row says 714; 645 belong to eaters, 69 are detritus rows. L1066 looe-key (269): row says '124 positive cells, not 125' and 16 consumers; the file has 125 cells and 17 consumers. For L900, L941 and L1069 the ledger itself warns against counting detritus rows.
+- **Proposed fix:** Correct the counts so nobody later draws detritus as an animal that eats.
