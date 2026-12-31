@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Barra del Chuy Sandy Beach',
+    href: 'https://doi.org/10.1016/j.ecolmodel.2010.08.027',
+    note: 'Lercari, Bergamino & Defeo 2010, Ecological Modelling 221(23):2751–2759. The paper is behind a paywall, so the balanced diet table of its free supplement was used. 20 nodes and 59 weighted links. Composite badge, because the source is a model and its free part does not say where the diets come from.',
+  },
 ]
 
 function ArrowUpRightIcon() {
