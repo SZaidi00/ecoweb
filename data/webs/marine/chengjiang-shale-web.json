@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "id": "chengjiang-shale-web",
+    "name": "Chengjiang Fossil Seabed",
+    "location": "Chengjiang, Yunnan, China",
+    "biome": "marine",
+    "lat": 24.669,
+    "lng": 102.977,
+    "provenance": "composite",
+    "tagline": "About 520 million years ago, armoured hunters shared a muddy Chinese seabed with sponges, worms and jellies",
+    "citations": [
+      "Dunne, J.A., Williams, R.J., Martinez, N.D., Wood, R.A. & Erwin, D.H. (2008). Compilation and network analyses of Cambrian food webs. PLoS Biology 6(4): e102. https://doi.org/10.1371/journal.pbio.0060102"
+    ],
+    "sourceUrl": "https://doi.org/10.1371/journal.pbio.0060102",
+    "similarTo": [
+      "burgess-shale-web"
+    ],
+    "licenseNote": "Source & rights: Dunne et al. (2008), open access (CC BY). The links are its Table S6, \"Chengjiang Shale Food-Web Data\" (pbio.0060102.st006.doc, 824,320 bytes). Groups follow its Table S1.\nThese links are inferred, not observed. All these animals died about 520 million years ago. The authors worked out who ate whom from gut contents, body shape, where each animal lived and what its relatives eat. They rated 26 links as certain, 158 as probable and 375 as only possible. All are drawn here, and the ratings are not shown as weights.\nClose match: the Burgess Shale web comes from the same paper. The project owner approved keeping both, because they stand for different places and times: this one is in China and about 15 million years older.\nTime: the fossils built up over a long period, so not every animal here must have lived side by side.\nReading direction: the consumer (\"Con.\") eats the resource (\"Res.\").\nNodes: 85 source taxa are pooled into 25. Each source taxon is in exactly one node. The source’s own pooling into 33 \"trophic species\" was too large for this page, so taxa were grouped by kind of animal and by similar food.\nNames: as printed in the source. Many have been changed or moved since 2008.\nLinks: the source has 559 links. 20 are a taxon eating its own kind, and 60 fall between taxa in the same node. Both are left out. The rest merge into 65 qualitative edges, none weighted. A link is drawn if any member of one node eats any member of another.\nTrophic levels: worked out on the source’s own 33 groups (Table S8) as 1 plus the mean level of the recorded foods, counting each food equally, then averaged over each node. Table S8 puts Yunnanozoon with the hunting arthropods, although its only food is detritus. That looks like a misprint, so it was moved to the other detritus eaters here. Levels are high because the hunting arthropods are listed as eating each other in circles.\nBiome: listed as marine, because the site was a seabed then. Today it is on land.\nPin: the centre of the Chengjiang Fossil Site World Heritage area, near Maotianshan hill.\nBadge: composite. The food links were put together from many fossil studies and from comparison with living relatives. The Burgess Shale web has the same badge.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "drifting-microbes",
+      "displayName": "Drifting algae & bacteria",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The smallest floating life of the Cambrian sea. Functional group pooling the source’s phytoplankton and bacterioplankton. In the source, only zooplankton eats the algae, while the bacteria also feed sponges and lamp shells. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Dead organic matter",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Remains of living things, floating or settled on the mud. Functional group pooling the source’s suspended organic matter and seabed detritus. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "zooplankton",
+      "displayName": "Zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Tiny drifting animals, food for 6 other nodes here. Functional group pooling all of them, as the source does. Eats: Drifting algae & bacteria. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 6,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "sponges",
+      "displayName": "Sponges",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The largest group of species in this web. Functional group pooling 12 fossil species, all recorded as filtering bacteria, among them Choia and Leptomitus. Eats: Drifting algae & bacteria. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 59,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "anemone-like-animals",
+      "displayName": "Anemone-like animals",
+      "kind": "functional-group",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "Fixed animals that caught plankton. Only comb jellies are recorded eating them. Functional group pooling two fossil species that the source lists among the relatives of corals and jellyfish: Priscapennamaria angusta and Xianguangia sinica. Eats: Zooplankton. Trophic level 3.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 28,
+        "y": 46.7
+      }
+    },
+    {
+      "id": "comb-jellies",
+      "displayName": "Comb jellies",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "top-consumer",
+      "description": "Soft swimmers that ate plankton, anemone-like animals and each other. Functional group pooling Maotianoascus octonarius and Sinoascus papillatus. Eats: Zooplankton, Anemone-like animals. Trophic level 3.50 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 37,
+        "y": 56.4
+      }
+    },
+    {
+      "id": "hyoliths",
+      "displayName": "Hyoliths",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Animals in cone-shaped shells. Only Sidneyia and the worm Paraselkirkia are recorded eating them. Functional group pooling four fossil species: Ambrolinevitus maximus, Ambrolinevitus ventricosus, Burithes yunanensis and Linevitus optimus. Eats: Dead organic matter, Zooplankton. Trophic level 2.50 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 76,
+        "y": 37.1
+      }
+    },
+    {
+      "id": "lamp-shells",
+      "displayName": "Lamp shells",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Two-shelled animals that filtered the water. The source records nothing eating them. Functional group pooling five fossil brachiopods and their relative Lotuba chengjiangensis, which have the same foods. Eats: Drifting algae & bacteria, Dead organic matter. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 24,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "hallucigenia-and-other-lobopods",
+      "displayName": "Hallucigenia & other lobopods",
+      "kind": "functional-group",
+      "trophicLevel": 3.12,
+      "functionalRole": "top-consumer",
+      "description": "Soft animals walking on stubby legs, recorded here as living on sponges. Functional group pooling four fossil species: Hallucigenia fortis, Luolishania longicruris, Microdictyon sinicum and Onychodictyon ferox. Only Microdictyon also eats Eldonia. Eats: Sponges, Eldonia. Trophic level 3.12 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 80,
+        "y": 49.1
+      }
+    },
+    {
+      "id": "paucipodia",
+      "displayName": "Paucipodia",
+      "kind": "species",
+      "trophicLevel": 4.0,
+      "functionalRole": "top-consumer",
+      "description": "A soft walker with few legs (Paucipodia inermis). Its only recorded food is Eldonia. Eats: Eldonia. Trophic level 4.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "alsoKnownAs": [
+        "Paucipodia inermis"
+      ],
+      "layout": {
+        "x": 68,
+        "y": 66.1
+      }
+    },
+    {
+      "id": "eldonia",
+      "displayName": "Eldonia",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "intermediate-consumer",
+      "description": "A flat, disc-shaped drifter that fed on zooplankton. The source lists it as Eldonia eumorpha, with a question about its name. Eats: Zooplankton. Trophic level 3.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 54,
+        "y": 46.7
+      }
+    },
+    {
+      "id": "canadaspis-and-waptia",
+      "displayName": "Canadaspis, Waptia & Brachiocaris",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Shrimp-like animals and the main prey of the hunters. 8 other nodes eat them. Functional group pooling three fossil species. Canadaspis laevigata and Waptia ovata pick food from mud, and Brachiocaris yunnanensis eats zooplankton. Eats: Dead organic matter, Zooplankton. Trophic level 2.33 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 50,
+        "y": 33.8
+      }
+    },
+    {
+      "id": "detritus-eating-arthropods",
+      "displayName": "Detritus-eating arthropods",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small relatives of trilobites and shrimps that fed in the mud. Functional group pooling four fossil species: Clypecaris pteroidea, Sinoburius lunaris, Squamacula clypeata and Xandrella speculum. Only Sinoburius and Squamacula are recorded as eaten. Eats: Dead organic matter. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 41,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "vetulicola-and-yunnanozoon",
+      "displayName": "Vetulicola, Banffia & Yunnanozoon",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Puzzling swimmers without legs, whose place in the tree of life is debated. Functional group pooling three fossil species that the source feeds on seabed detritus. Nothing is recorded eating them. Eats: Dead organic matter. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 76,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "slow-hunting-arthropods",
+      "displayName": "Fuxianhuia, Leanchoilia & other hunters",
+      "kind": "functional-group",
+      "trophicLevel": 5.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters and scavengers of the seabed. Functional group pooling six fossil species with nearly the same foods: Chengjiangocaris longiformis, Fuxianhuia protensa, Kuamaia lata, Leanchoilia illecebrosa, Retifacis abnormalis and Saperion glumaceum. Eats: Canadaspis, Waptia & Brachiocaris, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Sidneyia sinica, Eoredlichia & other trilobites. Trophic level 5.18 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 44,
+        "y": 89.0
+      }
+    },
+    {
+      "id": "naraoia-and-other-hunters",
+      "displayName": "Naraoia & other hunters",
+      "kind": "functional-group",
+      "trophicLevel": 5.24,
+      "functionalRole": "intermediate-consumer",
+      "description": "Hunters that also ate trilobites. Functional group pooling five fossil species with the same foods: Jinagfengia multisegmentalis, Naraoia longicaudata, Naraoia sponosa, Odaraia eurypetala and Pisinnocaris subconigera. Eats: Canadaspis, Waptia & Brachiocaris, Fuxianhuia, Leanchoilia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Sidneyia sinica, Eoredlichia & other trilobites. Trophic level 5.24 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 93,
+        "y": 90.1
+      }
+    },
+    {
+      "id": "fortiforceps-and-haikoucaris",
+      "displayName": "Fortiforceps, Haikoucaris & Yunnanocaris",
+      "kind": "functional-group",
+      "trophicLevel": 4.52,
+      "functionalRole": "intermediate-consumer",
+      "description": "Swimming hunters. Functional group pooling three fossil species with the same foods. The source spells the last one Yunaannocaris megista. Eats: Canadaspis, Waptia & Brachiocaris, Detritus-eating arthropods, Naraoia & other hunters, Kunmingella. Trophic level 4.52 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 63,
+        "y": 76.2
+      }
+    },
+    {
+      "id": "kunmingella",
+      "displayName": "Kunmingella",
+      "kind": "species",
+      "trophicLevel": 5.36,
+      "functionalRole": "intermediate-consumer",
+      "description": "A very small animal with a two-part shield (Kunmingella douvillei). The source calls its way of life uncertain, but lists 21 fossil species as possible food. Eats: Canadaspis, Waptia & Brachiocaris, Fuxianhuia, Leanchoilia & other hunters, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Sidneyia sinica, Eoredlichia & other trilobites. Trophic level 5.36 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "alsoKnownAs": [
+        "Kunmingella douvillei"
+      ],
+      "layout": {
+        "x": 34,
+        "y": 92.5
+      }
+    },
+    {
+      "id": "sidneyia-sinica",
+      "displayName": "Sidneyia sinica",
+      "kind": "species",
+      "trophicLevel": 5.04,
+      "functionalRole": "top-consumer",
+      "description": "A large seabed hunter with the widest diet here, 24 of the 85 source taxa. Its relative Sidneyia inexpectans is in the Burgess Shale web. Eats: Hyoliths, Canadaspis, Waptia & Brachiocaris, Fuxianhuia, Leanchoilia & other hunters, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Eoredlichia & other trilobites. Trophic level 5.04 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 15,
+        "y": 86.3
+      }
+    },
+    {
+      "id": "hunting-trilobites",
+      "displayName": "Eoredlichia & other trilobites",
+      "kind": "functional-group",
+      "trophicLevel": 4.69,
+      "functionalRole": "intermediate-consumer",
+      "description": "Armoured seabed hunters. Functional group pooling three trilobite species with the same foods: Eoredlichia intermedia, Kuanyangia pusulosa and Yunnanocephalus yunnanensis. Eats: Canadaspis, Waptia & Brachiocaris, Detritus-eating arthropods, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Kunmingella. Trophic level 4.69 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 37,
+        "y": 79.5
+      }
+    },
+    {
+      "id": "amplectobelua-and-anomalocaris",
+      "displayName": "Amplectobelua & Anomalocaris",
+      "kind": "functional-group",
+      "trophicLevel": 5.44,
+      "functionalRole": "top-consumer",
+      "description": "The giants of this sea, with grasping arms at the front of the head. Functional group pooling Amplectobelua symbrachiata and Anomalocaris saron, which have the same foods in the source. Nothing is recorded eating them. Eats: Canadaspis, Waptia & Brachiocaris, Fuxianhuia, Leanchoilia & other hunters, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Sidneyia sinica, Cucumericrus & Parapeytoia. Trophic level 5.44 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 60,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "cucumericrus-and-parapeytoia",
+      "displayName": "Cucumericrus & Parapeytoia",
+      "kind": "functional-group",
+      "trophicLevel": 5.32,
+      "functionalRole": "top-consumer",
+      "description": "Large swimming hunters that the source places with Anomalocaris. Functional group pooling Cucumericrus decoratus and Parapeytoia yunnanensis, which have the same foods and also eat each other. Eats: Canadaspis, Waptia & Brachiocaris, Fuxianhuia, Leanchoilia & other hunters, Naraoia & other hunters, Fortiforceps, Haikoucaris & Yunnanocaris, Sidneyia sinica. Trophic level 5.32 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 70,
+        "y": 91.7
+      }
+    },
+    {
+      "id": "mud-eating-worms",
+      "displayName": "Mud-eating worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Burrowing worms. The filled gut of one of them, Cricocosmia, points to mud as food. Functional group pooling five fossil species: Acosmia maotiania, Palaeopriapulites parvus, Protopriapulites haikouensis, Cricocosmia jinningensis and Maotianshania cylindrica. Eats: Dead organic matter. Trophic level 2.00 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 94,
+        "y": 27.4
+      }
+    },
+    {
+      "id": "paraselkirkia",
+      "displayName": "Paraselkirkia",
+      "kind": "species",
+      "trophicLevel": 3.33,
+      "functionalRole": "top-consumer",
+      "description": "A burrowing worm that lived in a tube (Paraselkirkia jinningensis). It ate hyoliths and other worms. Eats: Hyoliths, Mud-eating worms. Trophic level 3.33 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "alsoKnownAs": [
+        "Paraselkirkia jinningensis"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 53.1
+      }
+    },
+    {
+      "id": "other-filter-feeders",
+      "displayName": "Other filter feeders",
+      "kind": "functional-group",
+      "trophicLevel": 2.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "Odd animals that strained the water. Functional group pooling 9 fossil species, among them Rotadiscus, Dinomischus and Facivermis. Nothing is recorded eating them. Eats: Drifting algae & bacteria, Dead organic matter, Zooplankton. Trophic level 2.61 is worked out on the source’s own 33 groups, counting each food equally, and averaged over the members.",
+      "layout": {
+        "x": 24,
+        "y": 39.2
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "drifting-microbes",
+      "predator": "zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-microbes",
+      "predator": "sponges",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "anemone-like-animals",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "comb-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "anemone-like-animals",
+      "predator": "comb-jellies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "hyoliths",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "hyoliths",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-microbes",
+      "predator": "lamp-shells",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "lamp-shells",
+      "qualitative": true
+    },
+    {
+      "prey": "sponges",
+      "predator": "hallucigenia-and-other-lobopods",
+      "qualitative": true
+    },
+    {
+      "prey": "eldonia",
+      "predator": "hallucigenia-and-other-lobopods",
+      "qualitative": true
+    },
+    {
+      "prey": "eldonia",
+      "predator": "paucipodia",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "eldonia",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "canadaspis-and-waptia",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "canadaspis-and-waptia",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "detritus-eating-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "vetulicola-and-yunnanozoon",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "slow-hunting-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "slow-hunting-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "slow-hunting-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "sidneyia-sinica",
+      "predator": "slow-hunting-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-trilobites",
+      "predator": "slow-hunting-arthropods",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "naraoia-and-other-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "slow-hunting-arthropods",
+      "predator": "naraoia-and-other-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "naraoia-and-other-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "sidneyia-sinica",
+      "predator": "naraoia-and-other-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-trilobites",
+      "predator": "naraoia-and-other-hunters",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "fortiforceps-and-haikoucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-eating-arthropods",
+      "predator": "fortiforceps-and-haikoucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "fortiforceps-and-haikoucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "kunmingella",
+      "predator": "fortiforceps-and-haikoucaris",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "slow-hunting-arthropods",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "sidneyia-sinica",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-trilobites",
+      "predator": "kunmingella",
+      "qualitative": true
+    },
+    {
+      "prey": "hyoliths",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "slow-hunting-arthropods",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-trilobites",
+      "predator": "sidneyia-sinica",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "hunting-trilobites",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus-eating-arthropods",
+      "predator": "hunting-trilobites",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "hunting-trilobites",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "hunting-trilobites",
+      "qualitative": true
+    },
+    {
+      "prey": "kunmingella",
+      "predator": "hunting-trilobites",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "slow-hunting-arthropods",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "sidneyia-sinica",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "cucumericrus-and-parapeytoia",
+      "predator": "amplectobelua-and-anomalocaris",
+      "qualitative": true
+    },
+    {
+      "prey": "canadaspis-and-waptia",
+      "predator": "cucumericrus-and-parapeytoia",
+      "qualitative": true
+    },
+    {
+      "prey": "slow-hunting-arthropods",
+      "predator": "cucumericrus-and-parapeytoia",
+      "qualitative": true
+    },
+    {
+      "prey": "naraoia-and-other-hunters",
+      "predator": "cucumericrus-and-parapeytoia",
+      "qualitative": true
+    },
+    {
+      "prey": "fortiforceps-and-haikoucaris",
+      "predator": "cucumericrus-and-parapeytoia",
+      "qualitative": true
+    },
+    {
+      "prey": "sidneyia-sinica",
+      "predator": "cucumericrus-and-parapeytoia",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mud-eating-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "hyoliths",
+      "predator": "paraselkirkia",
+      "qualitative": true
+    },
+    {
+      "prey": "mud-eating-worms",
+      "predator": "paraselkirkia",
+      "qualitative": true
+    },
+    {
+      "prey": "drifting-microbes",
+      "predator": "other-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-filter-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "zooplankton",
+      "predator": "other-filter-feeders",
+      "qualitative": true
+    }
+  ]
+}

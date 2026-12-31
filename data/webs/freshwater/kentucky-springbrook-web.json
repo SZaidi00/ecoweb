@@ -1,0 +1,835 @@
+{
+  "meta": {
+    "id": "kentucky-springbrook-web",
+    "name": "Kentucky Spring Brook",
+    "location": "Morgan’s Creek, Meade County, Kentucky, USA",
+    "biome": "freshwater",
+    "lat": 37.93,
+    "lng": -86.19,
+    "provenance": "empirical",
+    "tagline": "In this shaded spring brook, 14 of the 21 kinds of animal live partly on dead leaves from the forest",
+    "citations": [
+      "Minshall, G.W. (1967). Role of allochthonous detritus in the trophic structure of a woodland springbrook community. Ecology 48(1): 139–149. https://doi.org/10.2307/1933425",
+      "Mangal ecological interactions database, network 1481 (mninshall_1967_19630401_1481). https://mangal.io/api/v2/network/1481 (digital copy of the food web)",
+      "GlobalWeb food web database, web 209 (woodland springbrook, Morgan’s Creek, Kentucky). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
+    ],
+    "sourceUrl": "https://doi.org/10.2307/1933425",
+    "licenseNote": "Source & rights: Minshall (1967) is behind a paywall and was not read beyond its summary. The links come from the open Mangal database (dataset 106, network 1481, https://mangal.io/api/v2/network/1481).\nHow far it was checked: a second open copy, web 209 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 24 source nodes are kept one to one. None was merged or split.\nLinks: 94 qualitative edges, none weighted.\nMethod: Mangal gives gut contents for 79 links, field observation with gut contents for 13 and field observation for 2.\nCompleteness: the paper’s summary counts 37 kinds of animal, and this digital copy holds 21, so the web is a part of what was studied.\nLevels set by the curator: fallen land insects are set at 2, because the source records no food for them and they eat on land.\nAuthor name: Crossref and Mangal spell the author Mninshall. The correct name is G. Wayne Minshall.\nPin: a point for Meade County, Kentucky, which the paper names. The point in Mangal falls in another county about 300 km to the east and was not used.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the database credits every link to gut contents or field observation in one study of this brook.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-28"
+  },
+  "nodes": [
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Tiny algae that coat the stones, the only living plants in this web. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Leaf litter & detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Mostly tree leaves that drop into the brook and break down. 14 of the 21 kinds of animal here eat it. The paper’s summary calls leaf material the main energy source for the whole bottom community. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "fallen-insects",
+      "displayName": "Fallen land insects",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects that live on land and drop into the water, where the two fish eat them. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 94,
+        "y": 47.3
+      }
+    },
+    {
+      "id": "gammarus",
+      "displayName": "Gammarus minus amphipod",
+      "kind": "species",
+      "trophicLevel": 2.97,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small crustacean of cold springs. It eats dead leaves and also small animals, 9 foods in all, and 6 other animals eat it. Eats: Leaf litter & detritus, Asellus water slater, Glossosoma caddisfly, Baetis phoebus mayfly, B. herodes mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae, Diplectrona caddisfly. Trophic level 2.97 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gammarus minus"
+      ],
+      "layout": {
+        "x": 54,
+        "y": 75.5
+      }
+    },
+    {
+      "id": "asellus",
+      "displayName": "Asellus water slater",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A freshwater relative of woodlice (Asellus brevicaudus in the source) that feeds on leaf litter and diatoms. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Asellus brevicaudus"
+      ],
+      "layout": {
+        "x": 84,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "glossosoma",
+      "displayName": "Glossosoma caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A caddisfly (Glossosoma intermedium) whose larva carries a small domed case of stones. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Glossosoma intermedium"
+      ],
+      "layout": {
+        "x": 6,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "neophylax",
+      "displayName": "Neophylax caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A case-building caddisfly (Neophylax autumnus) that feeds on diatoms and detritus. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Neophylax autumnus"
+      ],
+      "layout": {
+        "x": 16,
+        "y": 47.3
+      }
+    },
+    {
+      "id": "baetis-phoebus",
+      "displayName": "Baetis phoebus mayfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small swimming mayfly larva that feeds on diatoms and detritus. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 35,
+        "y": 47.3
+      }
+    },
+    {
+      "id": "b-herodes",
+      "displayName": "B. herodes mayfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The source gives only the short name B. herodes. It is most likely a second Baetis mayfly, but the full name was not checked in the paper. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 45,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "epeorus",
+      "displayName": "Epeorus mayfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A flat mayfly larva (Epeorus pleuralis) that clings to stones in fast water. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Epeorus pleuralis"
+      ],
+      "layout": {
+        "x": 26,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "centroptilum",
+      "displayName": "Centroptilum mayfly",
+      "kind": "species",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "A small mayfly larva, Centroptilum rufostrigatum (spelt Centroptilium in the database). Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Centroptilum rufostrigatum"
+      ],
+      "layout": {
+        "x": 55,
+        "y": 47.3
+      }
+    },
+    {
+      "id": "blackfly-larvae",
+      "displayName": "Blackfly larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae that hang on to stones and strain food from the current, eaten by 8 animals here. Functional group for the genus Simulium, because the source gives no species name. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 65,
+        "y": 37.3
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges, eaten by 8 animals here. Functional group pooling the whole family, as the source does under its old name Tendipedidae. Eats: Diatoms, Leaf litter & detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 74,
+        "y": 47.3
+      }
+    },
+    {
+      "id": "diplectrona",
+      "displayName": "Diplectrona caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly (Diplectrona modesta) whose larva spins a net to catch drifting food, small insects included. Eats: Diatoms, Leaf litter & detritus, Baetis phoebus mayfly, B. herodes mayfly, Epeorus mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae. Trophic level 2.75 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Diplectrona modesta"
+      ],
+      "layout": {
+        "x": 50,
+        "y": 68.0
+      }
+    },
+    {
+      "id": "rhyacophila",
+      "displayName": "Rhyacophila caddisfly",
+      "kind": "species",
+      "trophicLevel": 2.83,
+      "functionalRole": "intermediate-consumer",
+      "description": "A caddisfly larva that roams without a case, Rhyacophila parantra (spelt Phyacophila in the database). It eats detritus, diatoms and the flatworm here. Eats: Diatoms, Leaf litter & detritus, Phagocata flatworm. Trophic level 2.83 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhyacophila parantra"
+      ],
+      "layout": {
+        "x": 76,
+        "y": 70.7
+      }
+    },
+    {
+      "id": "phagocata-flatworm",
+      "displayName": "Phagocata flatworm",
+      "kind": "species",
+      "trophicLevel": 3.49,
+      "functionalRole": "intermediate-consumer",
+      "description": "A flatworm of cold springs (Phagocata gracilis) that feeds on amphipods and water slaters here. Eats: Gammarus minus amphipod, Asellus water slater. Trophic level 3.49 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Phagocata gracilis"
+      ],
+      "layout": {
+        "x": 93,
+        "y": 93.3
+      }
+    },
+    {
+      "id": "rusty-crayfish",
+      "displayName": "Rusty crayfish",
+      "kind": "species",
+      "trophicLevel": 2.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "A crayfish (Orconectes rusticus in the source, now often placed in Faxonius) that eats detritus and many insect larvae. Eats: Leaf litter & detritus, Glossosoma caddisfly, Neophylax caddisfly, Baetis phoebus mayfly, B. herodes mayfly, Epeorus mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae. Trophic level 2.89 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Orconectes rusticus",
+        "Faxonius rusticus"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "cave-spring-crayfish",
+      "displayName": "Cavespring crayfish",
+      "kind": "species",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "A crayfish of springs and caves (Cambarus tenebrosus) that eats detritus, insect larvae, amphipods and flatworms here. Eats: Leaf litter & detritus, Gammarus minus amphipod, Neophylax caddisfly, Epeorus mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae, Phagocata flatworm. Trophic level 3.18 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Cambarus tenebrosus"
+      ],
+      "layout": {
+        "x": 63,
+        "y": 82.7
+      }
+    },
+    {
+      "id": "isoperla",
+      "displayName": "Isoperla stonefly",
+      "kind": "species",
+      "trophicLevel": 3.14,
+      "functionalRole": "top-consumer",
+      "description": "A hunting stonefly larva (Isoperla clio) with 11 kinds of prey, the widest diet in this web. Eats: Asellus water slater, Glossosoma caddisfly, Neophylax caddisfly, Baetis phoebus mayfly, B. herodes mayfly, Epeorus mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae, Diplectrona caddisfly, Rhyacophila caddisfly. Trophic level 3.14 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Isoperla clio"
+      ],
+      "layout": {
+        "x": 27,
+        "y": 81.3
+      }
+    },
+    {
+      "id": "isogenus",
+      "displayName": "Isogenus stonefly",
+      "kind": "species",
+      "trophicLevel": 3.0,
+      "functionalRole": "top-consumer",
+      "description": "A hunting stonefly larva (Isogenus decisus) that takes mayfly, midge and blackfly larvae. Eats: Baetis phoebus mayfly, B. herodes mayfly, Centroptilum mayfly, Blackfly larvae, Chironomid larvae. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Isogenus decisus"
+      ],
+      "layout": {
+        "x": 80,
+        "y": 76.5
+      }
+    },
+    {
+      "id": "nigronia",
+      "displayName": "Nigronia fishfly",
+      "kind": "species",
+      "trophicLevel": 3.24,
+      "functionalRole": "top-consumer",
+      "description": "The large hunting larva of a fishfly (Nigronia fasciata). It eats amphipods, water slaters and caddisflies here. Eats: Gammarus minus amphipod, Asellus water slater, Glossosoma caddisfly, Neophylax caddisfly. Trophic level 3.24 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Nigronia fasciata"
+      ],
+      "layout": {
+        "x": 38,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "sialis",
+      "displayName": "Sialis joppa alderfly",
+      "kind": "species",
+      "trophicLevel": 3.43,
+      "functionalRole": "top-consumer",
+      "description": "The hunting larva of an alderfly. It eats amphipods and three kinds of caddisfly here. Eats: Gammarus minus amphipod, Glossosoma caddisfly, Neophylax caddisfly, Diplectrona caddisfly. Trophic level 3.43 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Sialis joppa"
+      ],
+      "layout": {
+        "x": 15,
+        "y": 91.3
+      }
+    },
+    {
+      "id": "blacknose-dace",
+      "displayName": "Blacknose dace",
+      "kind": "species",
+      "trophicLevel": 3.51,
+      "functionalRole": "top-consumer",
+      "description": "A small stream fish (Rhinichthys atratulus). It eats both crayfish, amphipods, fly larvae and fallen insects here. Eats: Fallen land insects, Gammarus minus amphipod, Blackfly larvae, Chironomid larvae, Rusty crayfish, Cavespring crayfish. Trophic level 3.51 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Rhinichthys atratulus"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "creek-chub",
+      "displayName": "Creek chub",
+      "kind": "species",
+      "trophicLevel": 3.47,
+      "functionalRole": "top-consumer",
+      "description": "A minnow of small streams (Semotilus atromaculatus) that eats stream animals and fallen insects. Eats: Fallen land insects, Gammarus minus amphipod, Asellus water slater, Blackfly larvae, Chironomid larvae, Rhyacophila caddisfly, Phagocata flatworm. Trophic level 3.47 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Semotilus atromaculatus"
+      ],
+      "layout": {
+        "x": 67,
+        "y": 92.6
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "detritus",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "asellus",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "glossosoma",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-phoebus",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "b-herodes",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "diplectrona",
+      "predator": "gammarus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "asellus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "asellus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "glossosoma",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "neophylax",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "neophylax",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "baetis-phoebus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "baetis-phoebus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "b-herodes",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "b-herodes",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "epeorus",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "epeorus",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "centroptilum",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "centroptilum",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "blackfly-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-phoebus",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "b-herodes",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "epeorus",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "diplectrona",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "rhyacophila",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "rhyacophila",
+      "qualitative": true
+    },
+    {
+      "prey": "phagocata-flatworm",
+      "predator": "rhyacophila",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "phagocata-flatworm",
+      "qualitative": true
+    },
+    {
+      "prey": "asellus",
+      "predator": "phagocata-flatworm",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "glossosoma",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "neophylax",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-phoebus",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "b-herodes",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "epeorus",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "rusty-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "neophylax",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "epeorus",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "phagocata-flatworm",
+      "predator": "cave-spring-crayfish",
+      "qualitative": true
+    },
+    {
+      "prey": "asellus",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "glossosoma",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "neophylax",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-phoebus",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "b-herodes",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "epeorus",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "diplectrona",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "rhyacophila",
+      "predator": "isoperla",
+      "qualitative": true
+    },
+    {
+      "prey": "baetis-phoebus",
+      "predator": "isogenus",
+      "qualitative": true
+    },
+    {
+      "prey": "b-herodes",
+      "predator": "isogenus",
+      "qualitative": true
+    },
+    {
+      "prey": "centroptilum",
+      "predator": "isogenus",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "isogenus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "isogenus",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "nigronia",
+      "qualitative": true
+    },
+    {
+      "prey": "asellus",
+      "predator": "nigronia",
+      "qualitative": true
+    },
+    {
+      "prey": "glossosoma",
+      "predator": "nigronia",
+      "qualitative": true
+    },
+    {
+      "prey": "neophylax",
+      "predator": "nigronia",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "sialis",
+      "qualitative": true
+    },
+    {
+      "prey": "glossosoma",
+      "predator": "sialis",
+      "qualitative": true
+    },
+    {
+      "prey": "neophylax",
+      "predator": "sialis",
+      "qualitative": true
+    },
+    {
+      "prey": "diplectrona",
+      "predator": "sialis",
+      "qualitative": true
+    },
+    {
+      "prey": "fallen-insects",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "rusty-crayfish",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "cave-spring-crayfish",
+      "predator": "blacknose-dace",
+      "qualitative": true
+    },
+    {
+      "prey": "fallen-insects",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "gammarus",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "asellus",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "blackfly-larvae",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "rhyacophila",
+      "predator": "creek-chub",
+      "qualitative": true
+    },
+    {
+      "prey": "phagocata-flatworm",
+      "predator": "creek-chub",
+      "qualitative": true
+    }
+  ]
+}

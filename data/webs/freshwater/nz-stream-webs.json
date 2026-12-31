@@ -1,0 +1,1001 @@
+{
+  "meta": {
+    "id": "nz-stream-webs",
+    "name": "Dempsters Stream",
+    "location": "Taieri catchment, Otago, New Zealand",
+    "biome": "freshwater",
+    "lat": -45.1876,
+    "lng": 170.6224,
+    "provenance": "empirical",
+    "tagline": "A New Zealand hill stream where native galaxias, bullies and eels share the same insects as brown trout",
+    "citations": [
+      "Townsend, C.R., Thompson, R.M., McIntosh, A.R., Kilroy, C., Edwards, E. & Scarsbrook, M.R. (1998). Disturbance, resource supply, and food-web architecture in streams. Ecology Letters 1(3): 200–209. https://doi.org/10.1046/j.1461-0248.1998.00039.x",
+      "Brose, U. (2018). GlobAL daTabasE of traits and food Web Architecture (GATEWAy) version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756 (CC BY 4.0; from the Netzschleuder copy https://networks.skewed.de/net/gateway_foodwebs)",
+      "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (describes the GATEWAy database)"
+    ],
+    "sourceUrl": "https://doi.org/10.1046/j.1461-0248.1998.00039.x",
+    "licenseNote": "Source & rights: the paper is behind a paywall and was not read beyond its abstract. The links come from the open GATEWAy v1.0 food web database (https://doi.org/10.25829/idiv.283-3-756, CC BY 4.0), food web \"Dempsters Stream\", taken from the Netzschleuder copy (gateway_foodwebs.csv.zip, 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba). It credits all 966 links to Townsend et al. (1998).\nHow far it was checked: a second open copy, web 226 in the GlobalWeb database, was compared and gives the same links between the groups shown here.\nWhich web: one of ten streams in the study. The others were not mixed in.\nReading direction: \"source\" is the consumer and \"target\" is the food.\nNodes: 111 source nodes become 25, to fit the page limit. Fishes, crayfish, Deleatidium and a few other single kinds are kept apart; the rest are grouped by order and by whether they hunt. The merges also bring together four animals that the database lists twice (Eukiefferiella, Aoteapsyche, Orychmontia and Psilochorema).\nLinks: 131 qualitative edges. 1 self-feeding link and 3 links between members of one group are left out; the rest of the difference is repeats created by the merges. None is weighted.\nMethod: the database does not say how the diets were found.\nLand invertebrates: the source records no food for them, so they are placed at trophic level 2, because they are animals.\nTrout and native fish: the source records no fish eating another fish, so the harm trout do to galaxias does not appear here.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nProvenance: empirical, because the links are credited to one field study of this stream.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "detritus",
+      "displayName": "Stream detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Fine dead organic matter on the stream bed. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 11,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "plant-fragments",
+      "displayName": "Plant fragments",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Pieces of larger plants found with the food of grazing insects. Functional group pooling all plant (macrophyte) cells, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "diatoms",
+      "displayName": "Diatoms",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The brown film of algae on the stones, the richest group in the source. Functional group pooling 40 source nodes, to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "other-algae",
+      "displayName": "Green, red & blue-green algae",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "The algae of the stream that are not diatoms. Functional group pooling 6 source nodes, to fit the page limit. Trophic level 1 by definition.",
+      "layout": {
+        "x": 89,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "land-invertebrates",
+      "displayName": "Land invertebrates",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Insects and other small animals that fall into the stream. Functional group pooling all of them, as the source does. Trophic level 2 is set by the curator, because the source records no food for it.",
+      "layout": {
+        "x": 15,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "brown-trout",
+      "displayName": "Brown trout",
+      "kind": "species",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Brought from Europe for fishing in the 1800s. It has the widest diet of the fishes here, with 26 kinds of food in the source. Eats: Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Ameletopsis perscitus, Aoteapsyche caddisflies, Hunting caddisflies, Grazing caddisflies, Zelandoperla stoneflies, Hunting stoneflies, New Zealand dobsonfly, Chironomid larvae, Crane flies & sandflies, Water beetles, New Zealand mud snail. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Salmo trutta"
+      ],
+      "layout": {
+        "x": 59,
+        "y": 92.8
+      }
+    },
+    {
+      "id": "taieri-galaxias",
+      "displayName": "Taieri flathead galaxias",
+      "kind": "species",
+      "trophicLevel": 3.64,
+      "functionalRole": "top-consumer",
+      "description": "A small native fish (Galaxias depressiceps) found only in this part of New Zealand. Trout are blamed for driving such galaxias out of many streams, but this web shows no trout eating them. Eats: Deleatidium mayflies, Other grazing mayflies, Aoteapsyche caddisflies, Hunting caddisflies, Grazing caddisflies, Chironomid larvae, Crane flies & sandflies, Water beetles. Trophic level 3.64 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Galaxias depressiceps"
+      ],
+      "layout": {
+        "x": 84,
+        "y": 89.4
+      }
+    },
+    {
+      "id": "longfin-eel",
+      "displayName": "New Zealand longfin eel",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "A large, slow-growing native eel found only in New Zealand (Anguilla dieffenbachii). Eats: Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Ameletopsis perscitus, Aoteapsyche caddisflies, Hunting caddisflies, Grazing caddisflies, Hunting midge larvae, New Zealand mud snail. Trophic level 3.79 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Anguilla dieffenbachii"
+      ],
+      "layout": {
+        "x": 72,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "upland-bully",
+      "displayName": "Upland bully",
+      "kind": "species",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "A small native bottom fish (Gobiomorphus breviceps) that picks insect larvae off the stones. Eats: Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Ameletopsis perscitus, Aoteapsyche caddisflies, Hunting caddisflies, Grazing caddisflies, Hunting stoneflies, Chironomid larvae, Hunting midge larvae, Crane flies & sandflies, Water beetles, New Zealand mud snail. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Gobiomorphus breviceps"
+      ],
+      "layout": {
+        "x": 41,
+        "y": 92.8
+      }
+    },
+    {
+      "id": "koura",
+      "displayName": "Southern kōura",
+      "kind": "species",
+      "trophicLevel": 3.79,
+      "functionalRole": "top-consumer",
+      "description": "A native freshwater crayfish (Paranephrops zealandicus). In this record it eats only insect larvae, and nothing eats it. Eats: Other grazing mayflies, Hunting caddisflies, Grazing caddisflies, Water beetles. Trophic level 3.79 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Paranephrops zealandicus"
+      ],
+      "layout": {
+        "x": 94,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "deleatidium-mayflies",
+      "displayName": "Deleatidium mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "The commonest grazing mayflies of New Zealand streams, eaten here by all four fishes. Functional group for the genus Deleatidium, as the source does. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "other-grazing-mayflies",
+      "displayName": "Other grazing mayflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.81,
+      "functionalRole": "primary-consumer",
+      "description": "Mayfly larvae that live mostly on algae and dead matter; the source also records insects in the food of some. Functional group pooling 6 source nodes (Austroclima, Atalophlebioides, Zephlebia, Nesameletus, Oniscigaster and Coloburiscus), to fit the page limit. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae, Deleatidium mayflies, Hunting caddisflies, Grazing caddisflies, Crane flies & sandflies. Trophic level 2.81 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 60,
+        "y": 63.8
+      }
+    },
+    {
+      "id": "amelotopsis-perscitus",
+      "displayName": "Ameletopsis perscitus",
+      "kind": "species",
+      "trophicLevel": 2.96,
+      "functionalRole": "top-consumer",
+      "description": "New Zealand’s hunting mayfly, whose larvae eat other insects. The database prints the name as Amelotopsis. Eats: Green, red & blue-green algae, Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Chironomid larvae. Trophic level 2.96 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 71,
+        "y": 68.4
+      }
+    },
+    {
+      "id": "aoteapsyche-caddisflies",
+      "displayName": "Aoteapsyche caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caddisfly larvae that spin nets between stones. Functional group pooling two source nodes of one genus, named Aoteapsyche sp. and Aoteapsyche spp. in the database. Eats: Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Hunting caddisflies, Grazing caddisflies, Chironomid larvae. Trophic level 3.47 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 54,
+        "y": 84.1
+      }
+    },
+    {
+      "id": "hunting-caddisflies",
+      "displayName": "Hunting caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.47,
+      "functionalRole": "intermediate-consumer",
+      "description": "Caddisfly larvae that hunt other insects. Functional group pooling 9 source nodes (three kinds of Hydrobiosis, Costachorema, Tiphobiosis, Philorheithrus, Polyplectropus and Psilochorema, which the database lists under two spellings), to fit the page limit. Eats: Land invertebrates, Deleatidium mayflies, Other grazing mayflies, Aoteapsyche caddisflies, Grazing caddisflies, Chironomid larvae. Trophic level 3.47 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 28,
+        "y": 84.1
+      }
+    },
+    {
+      "id": "grazing-caddisflies",
+      "displayName": "Grazing caddisflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.54,
+      "functionalRole": "primary-consumer",
+      "description": "Caddisfly larvae that live mostly on algae and dead matter, most of them in cases. Functional group pooling 7 source nodes, to fit the page limit. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae, Other grazing mayflies, Chironomid larvae, Freshwater worms. Trophic level 2.54 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 67,
+        "y": 55.5
+      }
+    },
+    {
+      "id": "plant-feeding-stoneflies",
+      "displayName": "Zelandoperla stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.2,
+      "functionalRole": "primary-consumer",
+      "description": "Stonefly larvae that graze films of algae. Functional group for the genus Zelandoperla, because the source gives no species name. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae, Deleatidium mayflies. Trophic level 2.20 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 37,
+        "y": 45.0
+      }
+    },
+    {
+      "id": "hunting-stoneflies",
+      "displayName": "Hunting stoneflies",
+      "kind": "functional-group",
+      "trophicLevel": 3.75,
+      "functionalRole": "top-consumer",
+      "description": "Stonefly larvae recorded as hunters. Functional group pooling two source nodes (Stenoperla prasinia and Megaleptoperla), to fit the page limit; the source gives both the same diet. Eats: Land invertebrates, Other grazing mayflies, Aoteapsyche caddisflies, Hunting caddisflies, Chironomid larvae. Trophic level 3.75 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 6,
+        "y": 92.8
+      }
+    },
+    {
+      "id": "dobsonfly",
+      "displayName": "New Zealand dobsonfly",
+      "kind": "species",
+      "trophicLevel": 3.68,
+      "functionalRole": "top-consumer",
+      "description": "A large hunting insect larva with strong jaws (Archichauliodes diversus), known locally as the toe-biter. Eats: Deleatidium mayflies, Other grazing mayflies, Hunting caddisflies, Grazing caddisflies, Zelandoperla stoneflies, Hunting stoneflies, Chironomid larvae, Hunting midge larvae, Crane flies & sandflies, Water beetles. Trophic level 3.68 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Archichauliodes diversus"
+      ],
+      "layout": {
+        "x": 24,
+        "y": 90.6
+      }
+    },
+    {
+      "id": "midge-larvae",
+      "displayName": "Chironomid larvae",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Larvae of non-biting midges that graze algae and dead matter. Functional group pooling 11 source nodes, to fit the page limit. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 38.8
+      }
+    },
+    {
+      "id": "hunting-midge-larvae",
+      "displayName": "Hunting midge larvae",
+      "kind": "functional-group",
+      "trophicLevel": 3.18,
+      "functionalRole": "intermediate-consumer",
+      "description": "Midge larvae that hunt other small larvae. Functional group pooling two source nodes (Tanypodini and Larsia), to fit the page limit. The source records no food for Larsia. Eats: Land invertebrates, Grazing caddisflies, Chironomid larvae. Trophic level 3.18 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 32,
+        "y": 75.2
+      }
+    },
+    {
+      "id": "crane-flies-and-sandflies",
+      "displayName": "Crane flies & sandflies",
+      "kind": "functional-group",
+      "trophicLevel": 2.5,
+      "functionalRole": "primary-consumer",
+      "description": "Fly larvae other than midges, grazing or straining their food. Functional group pooling 4 source nodes (Aphrophila, Eriopterini, Tanyderidae and the sandfly Austrosimulium), to fit the page limit. Eats: Stream detritus, Plant fragments, Diatoms, Land invertebrates, Deleatidium mayflies, Chironomid larvae. Trophic level 2.50 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 41,
+        "y": 54.2
+      }
+    },
+    {
+      "id": "water-beetles",
+      "displayName": "Water beetles",
+      "kind": "functional-group",
+      "trophicLevel": 2.33,
+      "functionalRole": "primary-consumer",
+      "description": "Small beetles and their larvae on the stones, feeding mostly on algae and dead matter. Functional group pooling 6 source nodes, to fit the page limit. One genus appears under two spellings, Orychmontia and Orchymontia. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae, Deleatidium mayflies, Chironomid larvae. Trophic level 2.33 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 63,
+        "y": 49.0
+      }
+    },
+    {
+      "id": "mudsnail",
+      "displayName": "New Zealand mud snail",
+      "kind": "species",
+      "trophicLevel": 2.7,
+      "functionalRole": "primary-consumer",
+      "description": "A tiny native snail (Potamopyrgus antipodarum) that has become an invader on other continents. The source also records a mayfly in its food. Eats: Stream detritus, Diatoms, Deleatidium mayflies, Other grazing mayflies. Trophic level 2.70 is calculated from the links, counting each food equally.",
+      "alsoKnownAs": [
+        "Potamopyrgus antipodarum"
+      ],
+      "layout": {
+        "x": 37,
+        "y": 60.4
+      }
+    },
+    {
+      "id": "freshwater-worms",
+      "displayName": "Freshwater worms",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Small worms of the stream bed. Functional group pooling two unnamed kinds of Oligochaeta, to fit the page limit. Eats: Stream detritus, Plant fragments, Diatoms, Green, red & blue-green algae. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "layout": {
+        "x": 93,
+        "y": 38.8
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "land-invertebrates",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "amelotopsis-perscitus",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-feeding-stoneflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-stoneflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "dobsonfly",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies-and-sandflies",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "water-beetles",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "brown-trout",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies-and-sandflies",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "water-beetles",
+      "predator": "taieri-galaxias",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "amelotopsis-perscitus",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "longfin-eel",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "amelotopsis-perscitus",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-stoneflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies-and-sandflies",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "water-beetles",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "mudsnail",
+      "predator": "upland-bully",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "water-beetles",
+      "predator": "koura",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "deleatidium-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies-and-sandflies",
+      "predator": "other-grazing-mayflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "amelotopsis-perscitus",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "amelotopsis-perscitus",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "amelotopsis-perscitus",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "amelotopsis-perscitus",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "amelotopsis-perscitus",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "aoteapsyche-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "freshwater-worms",
+      "predator": "grazing-caddisflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "plant-feeding-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "aoteapsyche-caddisflies",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-stoneflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-caddisflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-feeding-stoneflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-stoneflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "hunting-midge-larvae",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "crane-flies-and-sandflies",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "water-beetles",
+      "predator": "dobsonfly",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "grazing-caddisflies",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "hunting-midge-larvae",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "land-invertebrates",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "crane-flies-and-sandflies",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "midge-larvae",
+      "predator": "water-beetles",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "deleatidium-mayflies",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "other-grazing-mayflies",
+      "predator": "mudsnail",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "plant-fragments",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "diatoms",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    },
+    {
+      "prey": "other-algae",
+      "predator": "freshwater-worms",
+      "qualitative": true
+    }
+  ]
+}
