@@ -108,10 +108,6 @@ KNOWN_EXCEPTIONS: dict[tuple[str, str, str], str] = {
         "UNRESOLVED: 1.032 as recorded from the source's Table 4, but EcoBase "
         "model 745 has no Macrobrachium in this diet; re-check the printed table"
     ),
-    ("diet-sum", "laramie-basin-saline-wetlands", "caddisfly-larvae"): (
-        "UNRESOLVED: described shares add up to 110%; re-check Lovvorn 2023, "
-        "Appendix Table A1"
-    ),
     ("basal-role", "bridge-brook-lake", "fish-eggs"): (
         "animal eggs that do not feed; the source records no prey"
     ),

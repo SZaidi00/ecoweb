@@ -275,7 +275,7 @@
       "kind": "life-stage-group",
       "trophicLevel": 4.1,
       "functionalRole": "top-consumer",
-      "description": "Adult Greenland halibut (Reinhardtius hippoglossoides), 5 years and older - the deep-water flatfish that became the shelf's signature fishery after cod (about 20,000 tonnes taken inshore in 1997). Life-stage group of the source's adult-halibut compartment; eats other bottom fish, small pelagic fish, polar cod, shrimp and squid.",
+      "description": "Adult Greenland halibut (Reinhardtius hippoglossoides), 5 years and older - the deep-water flatfish that became the shelf's signature fishery after cod (about 20,000 tonnes taken inshore in 1997). Life-stage group of the source's adult-halibut compartment; eats other bottom fish, small pelagic fish, polar cod, shrimp and squid, and is recorded as food for toothed whales.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Greenland_halibut"
       },
@@ -305,7 +305,7 @@
       "kind": "functional-group",
       "trophicLevel": 4.4,
       "functionalRole": "top-consumer",
-      "description": "The odontocetes: white-beaked and white-sided dolphins, harbour porpoise, killer whale, narwhal, beluga, pilot whale, sperm and bottlenose whales. Functional group aggregating the source's single toothed-mammal compartment (species list in its Table 4); the top predator of the shelf, eating small pelagic fish (30%), squid, polar cod and even seals. About 23% of the diet is food imported from outside the model area by winter migrants (the source's Import row), not drawn as an edge.",
+      "description": "The odontocetes: white-beaked and white-sided dolphins, harbour porpoise, killer whale, narwhal, beluga, pilot whale, sperm and bottlenose whales. Functional group aggregating the source's single toothed-mammal compartment (species list in its Table 4); the top predator of the shelf, eating small pelagic fish (30%), squid, polar cod, adult Greenland halibut (4%) and even seals. About 23% of the diet is food imported from outside the model area by winter migrants (the source's Import row), not drawn as an edge.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Narwhal"
       },
@@ -318,6 +318,7 @@
   "edges": [
     { "prey": "seals", "predator": "toothed-whales", "weight": 0.01 },
     { "prey": "cod-juvenile", "predator": "cod-adult", "weight": 0.01 },
+    { "prey": "greenland-halibut-adult", "predator": "toothed-whales", "weight": 0.04 },
     { "prey": "greenland-halibut-juvenile", "predator": "toothed-whales", "weight": 0.05 },
     { "prey": "greenland-halibut-juvenile", "predator": "seals", "weight": 0.05 },
     { "prey": "greenland-halibut-juvenile", "predator": "greenland-halibut-adult", "weight": 0.005 },

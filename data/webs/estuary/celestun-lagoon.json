@@ -13,7 +13,7 @@
       "Vega-Cendejas, M.E. & Arreguín-Sánchez, F. (2001). Energy fluxes in a mangrove ecosystem from a coastal lagoon in Yucatan Peninsula, Mexico. Ecological Modelling 137(2-3):119-133. https://doi.org/10.1016/S0304-3800(00)00421-X (peer-reviewed companion of the same 1992-94 model)."
     ],
     "sourceUrl": "https://www.seaaroundus.org/doc/publications/books-and-reports/2003/Zeller-et-al-Mexico-Brazil.pdf",
-    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Celestún Lagoon mangrove ecosystem (Vega-Cendejas 2003, Tables 1-2), built from bimonthly 1992-94 sampling and stomach-content analysis of 32 fish species. All 19 published functional groups are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names; the source's ten fish guilds (its Table 1 groups 1-8, 10 and 11, including the residual 'Other fish') keep their published diet-descriptive names. Edge weights are the diet fractions printed in Table 2; every predator column sums to 1 as printed except phytoplankton-feeding fishes (0.98), zooplankton (0.99), insects (0.99) and microcrustaceans (0.96) from the source's own rounding, and other fishes (1.015, which includes a 0.005 fraction on microcrustacean-zooplankton fishes). Within-guild cannibalism printed in the source matrix (piscivorous fishes 0.07, other fishes 0.17) is omitted as self-loops. Fisheries catches were not included in the source model (a fish biomass export of 0.26 t/km2/yr was assigned instead). Trophic levels and node biomass metrics are the balanced-model values of Table 1 (values in parentheses there were estimated by Ecopath); biomass is in t/km2. This 19-group 1992-94 model is kept distinct from the older 16-group Celestún model (Chávez et al. 1993, ICLARM Conf. Proc. 26:186-192); the two are never blended. Reuse requires citing Vega-Cendejas (2003).",
+    "licenseNote": "Structure, trophic levels, biomasses and diet composition are from the Ecopath model of the Celestún Lagoon mangrove ecosystem (Vega-Cendejas 2003, Tables 1-2), built from bimonthly 1992-94 sampling and stomach-content analysis of 32 fish species. All 19 published functional groups are used raw, within this atlas's 25-node ceiling - nothing pooled, split or renamed beyond display names; the source's ten fish guilds (its Table 1 groups 1-8, 10 and 11, including the residual 'Other fish') keep their published diet-descriptive names. Edge weights are the diet fractions printed in Table 2; every predator column sums to 1.00 within printed rounding (other fishes total 0.995). Four diagonal cells are omitted as self-loops: piscivorous fishes 0.07, other fishes 0.17, zooplankton 0.01 and insects 0.01, leaving those consumers' drawn totals at 0.93, 0.825, 0.99 and 0.99 respectively. Fisheries catches were not included in the source model (a fish biomass export of 0.26 t/km2/yr was assigned instead). Trophic levels and node biomass metrics are the balanced-model values of Table 1 (values in parentheses there were estimated by Ecopath); biomass is in t/km2. This 19-group 1992-94 model is kept distinct from the older 16-group Celestún model (Chávez et al. 1993, ICLARM Conf. Proc. 26:186-192); the two are never blended. Reuse requires citing Vega-Cendejas (2003).",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-03"
   },
@@ -344,6 +344,11 @@
       "prey": "benthic-producers",
       "predator": "micro-zoo-phyto-fishes",
       "weight": 0.01
+    },
+    {
+      "prey": "macrocrustaceans",
+      "predator": "phytoplankton-feeding-fishes",
+      "weight": 0.02
     },
     {
       "prey": "zooplankton",
@@ -684,6 +689,11 @@
       "prey": "detritus",
       "predator": "insects",
       "weight": 0.5
+    },
+    {
+      "prey": "polychaetes",
+      "predator": "microcrustaceans",
+      "weight": 0.04
     },
     {
       "prey": "phytoplankton",

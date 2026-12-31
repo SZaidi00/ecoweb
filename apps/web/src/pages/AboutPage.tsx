@@ -258,7 +258,7 @@ const webSources = [
   {
     name: 'Qassinnguit Glacier Foreland',
     href: 'https://doi.org/10.1002/ece3.70687',
-    note: 'Gravesen et al. 2024, Ecology and Evolution 14(12):e70687 (CC BY); DNA gut-content food web Figure 6 from three focal predators, 44 prey taxa pooled to 16 nodes along the source\'s own ring taxonomy, all edges qualitative.',
+    note: 'Gravesen et al. 2024, Ecology and Evolution 14(12):e70687 (CC BY); DNA gut-content food web Figure 6 from three focal predators, 44 prey taxa pooled to 16 nodes along the source\'s own ring taxonomy, 35 qualitative links.',
   },
   {
     name: 'Râşca Beech Forest Soil',
@@ -318,12 +318,12 @@ const webSources = [
   {
     name: 'Celtic Sea Shelf',
     href: 'https://doi.org/10.3389/fmars.2020.578717',
-    note: 'Hernvann et al. 2020, Frontiers in Marine Science 7:578717 (open access, CC BY 4.0); balanced 1985 Ecopath model (EcoBase #754; species list and parameters in Appendix 4.A of Hernvann 2021, HAL tel-05144643, corresponding to Suppl. App. SB), 54 compartments pooled to 25 nodes with consumption-weighted diet shares (EcoDiet estimates from EATME stomach contents, stable isotopes and literature); cod, hake and anglerfish stanzas merged, within-pool self-loops and external diet imports omitted.',
+    note: 'Hernvann et al. 2020, Frontiers in Marine Science 7:578717 (open access, CC BY 4.0); balanced 1985 Ecopath model rebuilt from Tables 4.A2 and 4.A4 of Hernvann 2021, HAL tel-05144643 (corresponding to Suppl. App. SB), 54 compartments pooled to 25 nodes and 240 links with consumption-weighted diet shares (EcoDiet estimates from EATME stomach contents, stable isotopes and literature); cod, hake and anglerfish stanzas merged, within-pool self-loops omitted; no external imports were inferred.',
   },
   {
     name: 'Northern Oman Sea',
     href: 'https://jifro.ir/article-1-4312-en.pdf',
-    note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); five cannibalism self-loops and the Import row omitted.',
+    note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); eight diagonal self-loops and the all-zero Import row omitted; corrected consumer-column placement and recomputed trophic levels after F044.',
   },
   {
     name: 'Gulf of Thailand (1980)',
@@ -398,7 +398,7 @@ const webSources = [
   {
     name: 'Azerbaijan Forest–Steppe Mosaic',
     href: 'https://doi.org/10.1111/ddi.70133',
-    note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 potential links (Maiorano et al. 2020, doi:10.1111/geb.13138) and the CC0 species-presence and metaweb archive of Galiana et al. 2022 (doi:10.5281/zenodo.5759911). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
+    note: 'Mestre et al. 2026, Diversity and Distributions 32(2):e70133 (spatial extent including Azerbaijan and local-web method), with TETRA-EU 1.0 potential links (Maiorano et al. 2020, doi:10.1111/geb.13138) and the CC0 species-presence and metaweb archive of Galiana et al. 2022 (doi:10.5061/dryad.zcrjdfndg). Potential-interaction composite filtered to 868 Azerbaijani 10 x 10 km grid cells: 431 tetrapods pooled into 20 diet/taxon guilds plus 5 TETRA-EU basal food items, 219 qualitative edges; range-filtered potential interactions, not field-observed local feeding.',
   },
   {
     name: 'Nepenthes albomarginata Pitcher Web',
@@ -1153,7 +1153,7 @@ const webSources = [
   {
     name: 'Del Mar Kelp Bed',
     href: 'https://spo.nmfs.noaa.gov/content/ecology-and-natural-history-stand-giant-kelp-macrocystis-pyrifera-del-mar-california',
-    note: 'Rosenthal, Clarke & Dayton 1974, Fishery Bulletin 72(3):670–684 (open at NOAA; food web of Figure 9 from the open Mangal network 94, checked against web 43 of the open GlobalWeb database). All 21 source nodes are kept with 41 qualitative links.',
+    note: 'Rosenthal, Clarke & Dayton 1974, Fishery Bulletin 72(3):670–684 (open at NOAA; food web of Figure 9 from the open Mangal network 94, checked against web 43 of the open GlobalWeb database). All 21 nodes are kept with 40 qualitative links: 28 from Figure 9 plus 12 database-only links. Phytoplankton, zooplankton and detritus occur only in the database copies; the unsupported urchin→anemone link was removed. Composite badge.',
   },
   {
     name: 'Elkhorn Slough',
