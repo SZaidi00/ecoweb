@@ -90,7 +90,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** data/species/entries/pinfish.json joins st-marks and chassahowitzka 'Pinfish' (Lagodon rhomboides) with terminos-seagrass-mangrove 'sparidae', which its own text names as Archosargus rhomboidalis (the western Atlantic seabream). Different genus and species; the page shows them as one animal in 3 webs. Cause: the Terminos node's display name is 'Pinfish'.
 - **Proposed fix:** Rename the Terminos node (e.g. 'Sea bream (Archosargus rhomboidalis)') and rebuild the index.
 
-## Medium (17)
+## Medium (19)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -194,7 +194,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** The 'datasets we draw from' list has 5 entries: Web of Life, GloBI, foodwebviz, iNaturalist, Wikipedia. The webs' own citations name the Mangal database (used by about 55 webs), GATEWAy, EcoBase, GlobalWeb and Netzschleuder; none is on the page. Count per database by script about.py/this audit's status notes.
 - **Proposed fix:** Add Mangal, GATEWAy, EcoBase, GlobalWeb and Netzschleuder with links.
 
-## Low (27)
+### F059. The table of current webs is out of date and wrong
+
+- **Where:** ECOSYSTEMS.md section 1 'Current content'
+- **Evidence:** It lists 6 webs; the repository has 250. Serengeti and Tapajos River are shown as 'Empirical', their files say composite. Chesapeake Bay is credited to a 'NOAA CBFEM Ecopath model'; the web's source is Baird & Ulanowicz 1989.
+- **Proposed fix:** Remove the table or generate it from data/webs.
+
+### F062. The backlog list no longer matches what is built
+
+- **Where:** REGION-CANDIDATES.md
+- **Evidence:** 'Biome balance (current web counts)' adds to 90 webs (marine 34, estuary 24, wetland 8, forest 7, grassland 5, desert 4, tundra 4, freshwater 4); real counts are 250 (marine 100, freshwater 53, estuary 49, forest 15, wetland 11, tundra 9, grassland 8, desert 5), so its 'freshwater: highest priority' advice is wrong. A1 shows yellow-river-estuary, nepenthes-ampullaria, white-river, schiermonnikoog, hulshorsterzand and mondego-benthic as not built; all six are built. Part B still lists 16 built webs as waiting (e.g. bridge-brook-lake, skipwith-pond, lake-victoria, gredos-alpine-lakes). A2 lists karnataka-arabian-sea and beaufort-sea as blocked; both are built. The introduction says 'Part C: sweep new sub-regions' and 'every row in Part C: UNRESEARCHED', but Part C is now the already-swept list and new regions are Part D. 19 links to researched/<name>.md point to files that were moved (e.g. researched/italy.md, researched/angola.md).
+- **Proposed fix:** Regenerate counts and statuses from the ledger; fix the part letters and paths.
+
+## Low (30)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -357,3 +369,21 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** apps/web/src/pages/AboutPage.tsx (webSources)
 - **Evidence:** Examples: About 'Ross Sea Continental Shelf' / web 'Ross Sea continental shelf'; 'Sitios Novos Reservoir (EcoBase #744 static model)' / 'Sitios Novos Reservoir'; 'East Bass Strait (1994)' / 'East Bass Strait (1994 model)'; also Moreton Bay, Mulgrave River, Rocas Atoll, Sirinhaem, Upper Peirce, Eastern Scotian Shelf, Northern Gulf of St. Lawrence. All 250 webs are listed once, no duplicates; every link is either the web's source link or the same source's page.
 - **Proposed fix:** Generate the list from the web files.
+
+### F060. 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns
+
+- **Where:** ECOSYSTEMS.md ledger
+- **Evidence:** No row: tuesday-lake, little-rock-lake, chesapeake-bay, serengeti, shortgrass-prairie, prince-william-sound, weddell-sea, cypress-wetland (the founding webs). Lines 241, 263, 339, 501, 504, 834 still say 'empirical badge' for lake-eyre/freeling-springs, bylot-island, bridge-brook-lake, white-river, great-slave-lake, angola-shelf; the files say composite. Lines 457 and 1125 have 7 columns, so the status shows under the wrong heading. All other 941 rows: every path exists and every implemented row's web, node and edge counts match (ledger.py).
+- **Proposed fix:** Add the 8 rows, update the 6 badges, fix the two rows.
+
+### F061. The reason for 'blocked' no longer holds
+
+- **Where:** ECOSYSTEMS.md line 252 east-pacific-rise-vent (blocked)
+- **Evidence:** The row waits for Bergquist et al. 2007 'full text via ResearchGate'. The paper (MEPS 330:49-65) opens freely at https://www.int-res.com/articles/meps2007/330/m330p049.pdf (847 KB, with the 'Local food web' Fig. 5 on p. 58).
+- **Proposed fix:** Move the row back to the research queue.
+
+### F063. Research files in the wrong folder
+
+- **Where:** verified/iceland.md, verified/iceland-research.md, implemented/verified/turkey.md
+- **Evidence:** Iceland: both buildable candidates (icelandic-waters-ecopath, hengill-stream-webs) are implemented, the other 4 rows are rejected or record-only, so by the ledger's own rule both files belong in implemented/. Turkey: no web was built and the only open candidate (anatolian-tetrapod-metaweb) is blocked, so its files belong in blocked/, not implemented/. The other 372 research files are in the right folder; 42 'nothing found' sweeps have no ledger row, 38 of them are in REGION-CANDIDATES only.
+- **Proposed fix:** Move the files and update the paths.
