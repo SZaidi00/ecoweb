@@ -8,11 +8,11 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `lake-chad` | **PASS** | PASS | PASS | PASS | PASS |
 | `lake-constance-pelagic` | **PASS** | PASS | PASS | PASS | PASS |
 | `lake-hayq` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `lake-malawi-rocky-shore` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `lake-malawi-rocky-shore` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `lake-malawi` | **PASS** | PASS | PASS | PASS | PASS |
-| `lake-ontario-offshore-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `lake-ontario-offshore-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `lake-qiandaohu` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `lake-texoma-cove-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `lake-texoma-cove-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `lake-trichonis-ecopath` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 
 ## laguna-de-bay-fishpen-ecopath
@@ -56,7 +56,7 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/lake-malawi-rocky-shore.json`: 25 nodes, 68 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. 68/68 links equal Mangal network 1466; the one left out is disclosed; the paper itself is behind a paywall
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -74,7 +74,7 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/lake-ontario-offshore-web.json`: 22 nodes, 74 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -98,7 +98,7 @@ Webs 71-80 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/lake-texoma-cove-web.json`: 20 nodes, 80 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

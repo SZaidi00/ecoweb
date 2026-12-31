@@ -4,15 +4,15 @@ Webs 91-100 of 250, at commit `2affd569`. Built from `status.json` and `findings
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `nz-pine-harvest-stream-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `nz-pine-harvest-stream-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `nz-stream-webs` | **PASS** | PASS | PASS | PASS | PASS |
-| `ovre-heimdalsvatn` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `ovre-heimdalsvatn` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `peri-lake-coastal-web` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `potreirinho-creek` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `rheidol-stream-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `river-cam-fish-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `sitios-novos-reservoir` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `skipwith-pond` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `sitios-novos-reservoir` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `skipwith-pond` | **PASS** | PASS | PASS | PASS | PASS |
 | `tapajos-river` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## nz-pine-harvest-stream-webs
@@ -20,7 +20,7 @@ Webs 91-100 of 250, at commit `2affd569`. Built from `status.json` and `findings
 `data/webs/freshwater/nz-pine-harvest-stream-webs.json`: 23 nodes, 64 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -38,7 +38,7 @@ Webs 91-100 of 250, at commit `2affd569`. Built from `status.json` and `findings
 `data/webs/freshwater/ovre-heimdalsvatn.json`: 22 nodes, 39 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -87,7 +87,7 @@ Webs 91-100 of 250, at commit `2affd569`. Built from `status.json` and `findings
 
 `data/webs/freshwater/sitios-novos-reservoir.json`: 25 nodes, 122 links, badge empirical, label "Agent C (foodweb-implement)"
 
-- Source and links: PARTIAL. Paper Table ESM3 compared: all 104 printed links present and equal except Arapaima (4 stages in EcoBase 744) and the detritus row, which the paper prints rounded to whole numbers; EcoBase version not yet opened
+- Source and links: PASS. 122 of 122 links rebuilt from EcoBase model 744 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F079, F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -98,9 +98,9 @@ Webs 91-100 of 250, at commit `2affd569`. Built from `status.json` and `findings
 
 `data/webs/freshwater/skipwith-pond.json`: 22 nodes, 158 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: PARTIAL. 145 of 158 links match GATEWAy; the other 13 (11 moss-mite links + 2) are disclosed and need the GlobalWeb web 351 copy
-- Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Source and links: PASS. 158 of 158 pooled links and the 195/185 evidence split rebuilt from GlobalWeb web 351
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F062 (Medium): The backlog list no longer matches what is built
 

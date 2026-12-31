@@ -5,7 +5,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `australian-brown-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `chihuahuan-rabbit-carrion` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `chihuahuan-rabbit-carrion` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `freeling-springs` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
 | `gulf-of-california-islands` | **NEEDS FIXES** | DEFERRED | PASS | NEEDS FIXES | PASS |
 | `namib-fog-oasis` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
@@ -29,7 +29,7 @@ Webs 1-10 of 250, at commit `2affd569`. Built from `status.json` and `findings.j
 `data/webs/desert/chihuahuan-rabbit-carrion.json`: 21 nodes, 40 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

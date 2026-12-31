@@ -4,23 +4,23 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `duffin-creek-seasonal-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `es-george-amphibian-pond-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `gatun-lake-pre-invasion` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `duffin-creek-seasonal-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `es-george-amphibian-pond-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `gatun-lake-pre-invasion` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `great-slave-lake` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `gredos-alpine-lakes` | **PASS** | PASS | PASS | PASS | PASS |
 | `hardknott-gill-acid-stream-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `hengill-stream-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `itaipu-reservoir` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `ivishak-spring-stream` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `kentucky-springbrook-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `kentucky-springbrook-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
 ## duffin-creek-seasonal-webs
 
 `data/webs/freshwater/duffin-creek-seasonal-webs.json`: 25 nodes, 100 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -29,7 +29,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/es-george-amphibian-pond-web.json`: 24 nodes, 107 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -38,7 +38,7 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/gatun-lake-pre-invasion.json`: 17 nodes, 32 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -108,6 +108,6 @@ Webs 61-70 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/kentucky-springbrook-web.json`: 24 nodes, 94 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

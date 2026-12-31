@@ -5,12 +5,12 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `banc-darguin` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `barents-sea` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `barents-sea` | **FAIL** | NEEDS FIXES | PARTIAL | NEEDS FIXES | PASS |
 | `barra-del-chuy-sandy-beach-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `beaufort-sea` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
 | `bolinao-reef-flat-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `burgess-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
-| `cape-flattery-intertidal-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `cape-flattery-intertidal-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `cape-sandy-beach-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
 | `cape-verde-shelf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `ceara-tide-pool-gjbp1` | **PASS** | PASS | PASS | PASS | PASS |
@@ -31,10 +31,11 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/barents-sea.json`: 25 nodes, 147 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: NEEDS FIXES. 146 of 147 links agree with the authors' 1995 model (EcoBase 64); cod is probably missing saithe. Table 4 of CEFAS report 117 still to be opened
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F111
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F111 (High): Cod: saithe share looks filed under benthic piscivores
 
 ## barra-del-chuy-sandy-beach-ecopath
 
@@ -79,7 +80,7 @@ Webs 121-130 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/cape-flattery-intertidal-web.json`: 25 nodes, 39 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

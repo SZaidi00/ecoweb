@@ -5,14 +5,14 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `pearl-river-estuary` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `port-phillip-bay` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `port-phillip-bay` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `rio-de-la-plata` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `san-simon-bay` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `sapelo-salt-marsh-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `sapelo-salt-marsh-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `seine-southern-channel` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sirinhaem-estuary` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `st-marks-seagrass-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `tapong-bay-lagoon-ecopath` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `st-marks-seagrass-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `tapong-bay-lagoon-ecopath` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `terminos-seagrass-mangrove` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
 ## pearl-river-estuary
@@ -31,7 +31,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/port-phillip-bay.json`: 25 nodes, 164 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 164 of 164 links rebuilt from EcoBase model 431 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F076, F078, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -68,7 +68,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/sapelo-salt-marsh-web.json`: 20 nodes, 60 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -97,7 +97,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/st-marks-seagrass-web.json`: 25 nodes, 121 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -106,7 +106,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/tapong-bay-lagoon-ecopath.json`: 18 nodes, 84 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

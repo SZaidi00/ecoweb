@@ -5,15 +5,15 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `bandon-bay` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `barnegat-bay-ewe` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `barnegat-bay-ewe` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `brouage-mudflat` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `caete-mangrove-estuary` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
-| `cape-ann-tidal-inlet-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `caete-mangrove-estuary` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
+| `cape-ann-tidal-inlet-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `carpinteria-salt-marsh-parasite-web` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `carretas-pereyra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `celestun-lagoon` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `chantuto-panzacola` | **FAIL** | FAIL | NEEDS FIXES | NEEDS FIXES | PASS |
-| `chesapeake-bay` | **NEEDS FIXES** | not started | NEEDS FIXES | NEEDS FIXES | PASS |
+| `chesapeake-bay` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
 
 ## bandon-bay
 
@@ -30,10 +30,11 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/barnegat-bay-ewe.json`: 25 nodes, 102 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. 92 of 102 links equal the finished model (EcoBase 728); amphipods, blue crab and clams use the report's starting diets. The report (hdl.handle.net/10929/106907) still to be opened
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F112
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F112 (Medium): The web uses the report's starting diets, and the note is wrong that only one group changed in the finished model
 
 ## brouage-mudflat
 
@@ -49,7 +50,7 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/caete-mangrove-estuary.json`: 19 nodes, 71 links, badge empirical, label "Agent C (foodweb-implement)"
 
-- Source and links: PARTIAL. 70 of 71 links equal Wolff 2006 Table 2; the 71st (birds->mammals 0.0063) comes only from EcoBase #189 (disclosed), still to open
+- Source and links: PASS. 71 of 71 links, biomasses and levels equal EcoBase model 189
 - Citations: NEEDS FIXES. one cited title altered
 - Text: NEEDS FIXES. See F039, F040, F076, F078, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -65,7 +66,7 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/cape-ann-tidal-inlet-webs.json`: 25 nodes, 88 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -120,7 +121,7 @@ Webs 11-20 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/chesapeake-bay.json`: 19 nodes, 47 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 47 of 47 links rebuilt from the SCOR flow file, 0 differences; levels and biomass match
 - Citations: NEEDS FIXES. foodwebviz year/volume/pages wrong
 - Text: NEEDS FIXES. See F064
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

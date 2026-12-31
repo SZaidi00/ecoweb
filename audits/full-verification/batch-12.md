@@ -7,12 +7,12 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `magellanic-rabbit-steppe` | **FAIL** | FAIL | PARTIAL | NEEDS FIXES | PASS |
 | `schiermonnikoog-soil-succession` | **PASS** | PASS | PASS | PASS | PASS |
 | `scotch-broom-silwood` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `serengeti` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `serengeti` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `shortgrass-prairie` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `aleutian-islands-1963` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `aleutian-islands-1963` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `angola-shelf` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `azores-open-ocean-ewe` | **FAIL** | NEEDS FIXES | PASS | PARTIAL | PASS |
-| `baffin-bay` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `baffin-bay` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
 | `baltic-sea` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 
 ## magellanic-rabbit-steppe
@@ -50,11 +50,12 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/grassland/serengeti.json`: 25 nodes, 65 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. Transcription has 86 nodes and 547 links as published; 65 of 65 drawn links match, 0 missing or extra
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F115
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F060 (Low): 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns
+- F115 (Low): Three small text faults
 
 ## shortgrass-prairie
 
@@ -74,7 +75,7 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/aleutian-islands-1963.json`: 25 nodes, 179 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 179 of 179 links rebuilt from EcoBase model 252 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -105,9 +106,9 @@ Webs 111-120 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/baffin-bay.json`: 25 nodes, 127 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 127 of 127 links agree with the authors' model (EcoBase 763) within printed rounding; 4 shares of 0.005 or less print as 0 in the report
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## baltic-sea

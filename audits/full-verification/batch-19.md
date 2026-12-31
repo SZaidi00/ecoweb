@@ -7,12 +7,12 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `plymouth-rockpool-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `portuguese-continental-shelf` | **PASS** | PASS | PASS | PASS | PASS |
 | `portuguese-tide-pools` | **PASS** | PASS | PASS | PASS | PASS |
-| `potter-cove` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `prince-william-sound` | **NEEDS FIXES** | not started | NEEDS FIXES | NEEDS FIXES | PASS |
-| `rocas-atoll-reef` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `potter-cove` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `prince-william-sound` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
+| `rocas-atoll-reef` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `ross-sea-shelf-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `san-diego-sand-bottom-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `san-jorge-gulf` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `san-diego-sand-bottom-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `san-jorge-gulf` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sanak-intertidal` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## plymouth-rockpool-webs
@@ -46,7 +46,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/potter-cove.json`: 23 nodes, 64 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. All 64 links are in the authors' later 648-link list (GitHub lsaravia/multiweb), so none is invented. Whether any link of the 2018 file is missing needs Appendix_A.xlsx (figshare 4498715)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -57,7 +57,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/prince-william-sound.json`: 19 nodes, 58 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 58 of 58 links rebuilt from the SCOR file, 0 differences; levels are the report's own (not recomputed exactly because self-feeding is left out)
 - Citations: NEEDS FIXES. foodwebviz year/volume/pages wrong
 - Text: NEEDS FIXES. See F079
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -69,7 +69,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/rocas-atoll-reef.json`: 25 nodes, 111 links, badge empirical, label "Agent C (foodweb-implement)"
 
-- Source and links: PARTIAL. Paper Tables S1-S3 compared: 107 of 108 printed links present, 103 equal; web uses the EcoBase 758 version (not yet opened)
+- Source and links: PASS. 111 of 111 links rebuilt from EcoBase model 758 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F079, F085, F098, F106
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -93,15 +93,16 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/san-diego-sand-bottom-web.json`: 24 nodes, 42 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
+- Text: NEEDS FIXES. See F109
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F109 (Medium): Notes say the second copy 'gives the same links', but it has more
 
 ## san-jorge-gulf
 
 `data/webs/marine/san-jorge-gulf.json`: 22 nodes, 139 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 165 taxa to 22 groups: 139 of 139 pooled links and shares match; the 3 omitted ones are below 0.0005 as stated
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F048, F101
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

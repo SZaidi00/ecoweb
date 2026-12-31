@@ -12,7 +12,7 @@ Webs 161-170 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `monterey-rocky-intertidal-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `moreton-bay` | **PASS** | PASS | PASS | PASS | PASS |
 | `ne-venezuela-shelf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `newfoundland-labrador-shelf-1985` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `newfoundland-labrador-shelf-1985` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
 | `north-sea-1981-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## leyte-gulf-reef-ecopath
@@ -78,7 +78,7 @@ Webs 161-170 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/moreton-bay.json`: 18 nodes, 51 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PASS. 51 links rebuilt from S2 Table E; 0 differences
+- Source and links: PASS. 51 of 51 links rebuilt from EcoBase model 730 with 0 differences; biomasses and official levels match
 - Citations: PASS. 1 DOI citation(s) match the record; source without DOI opened
 - Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -96,9 +96,9 @@ Webs 161-170 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/newfoundland-labrador-shelf-1985.json`: 25 nodes, 189 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 189 of 189 links rebuilt from EcoBase model 655 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## north-sea-1981-ecopath

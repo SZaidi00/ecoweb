@@ -13,7 +13,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `broadstone-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `chassahowitzka-spring-river-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `danjiangkou-reservoir` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `deep-creek-desert-stream` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `deep-creek-desert-stream` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
 ## xinhuwei-estuary-dolphin-ecopath
 
@@ -110,6 +110,6 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/deep-creek-desert-stream.json`: 18 nodes, 53 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

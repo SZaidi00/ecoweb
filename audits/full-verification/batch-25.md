@@ -5,13 +5,13 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `culbin-sands-lagoon` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `cypress-wetland` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `cypress-wetland` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
 | `florida-keys-mangrove-island-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `grand-caricaie-cladietum-control` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `hwange-plankton-metaweb` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `laramie-basin-saline-wetlands` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `los-monegros-salt-lakes` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `middle-parana-floodplain` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
+| `middle-parana-floodplain` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
 | `veta-la-palma-wetland` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
 | `white-river-peatland-soils` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
@@ -30,9 +30,9 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/cypress-wetland.json`: 22 nodes, 94 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 94 of 94 links rebuilt from the wet-season flow file; the 38 others fall under the stated 0.005 cut-off
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F060 (Low): 8 webs have no ledger row; 6 rows show the old badge; 2 rows have broken columns
 
@@ -87,7 +87,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/middle-parana-floodplain.json`: 24 nodes, 67 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. Paper PDF on ri.conicet.gov.ar needed (Table 1)
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

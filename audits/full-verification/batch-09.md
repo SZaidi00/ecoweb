@@ -7,10 +7,10 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `lake-victoria` | **PASS** | PASS | PASS | PASS | PASS |
 | `lake-vortsjarv` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `lerderderg-intermittent-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `linesville-creek-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `linesville-creek-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `little-rock-lake` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `llanos-stream-fish-webs` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `maine-forest-stream-web` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `maine-forest-stream-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `mill-stream-chalk-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `minneriya-reservoir-fish-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `mulgrave-river` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
@@ -49,7 +49,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/freshwater/linesville-creek-web.json`: 19 nodes, 28 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -78,8 +78,8 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/maine-forest-stream-web.json`: 25 nodes, 100 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Source and links: PASS. 100 of 100 pooled links, all pool counts and levels rebuilt from GlobalWeb web 215; Web of Life copy has the same 343 links
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: NEEDS FIXES. See F100
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F100 (Low): Build notes and unfinished template text in public descriptions

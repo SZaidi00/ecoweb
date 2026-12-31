@@ -5,15 +5,15 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `tuesday-lake` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `upper-mississippi-dam19-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `upper-mississippi-dam19-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `upper-peirce-reservoir` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
-| `vilas-temporary-pond-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `welsh-dee-tributaries-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `yellowstone-thermal-spring` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `yorkshire-streams-percival-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `azerbaijan-tetrapod-mosaic` | **FAIL** | not started | FAIL | NEEDS FIXES | PASS |
+| `vilas-temporary-pond-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `welsh-dee-tributaries-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `yellowstone-thermal-spring` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `yorkshire-streams-percival-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `azerbaijan-tetrapod-mosaic` | **FAIL** | PARTIAL | FAIL | NEEDS FIXES | PASS |
 | `ex-arable-heathland-succession` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `ithaca-dung-insect-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `ithaca-dung-insect-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
 ## tuesday-lake
 
@@ -31,7 +31,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/freshwater/upper-mississippi-dam19-web.json`: 21 nodes, 62 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -51,7 +51,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/freshwater/vilas-temporary-pond-webs.json`: 25 nodes, 145 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -60,16 +60,17 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/freshwater/welsh-dee-tributaries-web.json`: 25 nodes, 93 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
+- Text: NEEDS FIXES. See F109
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F109 (Medium): Notes say the second copy 'gives the same links', but it has more
 
 ## yellowstone-thermal-spring
 
 `data/webs/freshwater/yellowstone-thermal-spring.json`: 15 nodes, 43 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -78,7 +79,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/freshwater/yorkshire-streams-percival-web.json`: 25 nodes, 71 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -86,13 +87,14 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/grassland/azerbaijan-tetrapod-mosaic.json`: 25 nodes, 219 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. 431 species confirmed; 147 of 150 guild links are in TETRA-EU 1.0. The matrix actually used (Zenodo 5759911, data-empirical-nar.zip) still has to be opened; Zenodo is refusing this server
 - Citations: FAIL. 2 dataset DOIs, incl. the source link, do not exist
-- Text: NEEDS FIXES. See F056, F085
+- Text: NEEDS FIXES. See F056, F085, F116
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F002 (High): Both dataset DOIs, including the source link, do not exist
 - F056 (Low): Misspelt Latin and common names shown without a note
 - F085 (Low): Empty, garbled or out-of-date passages in source notes
+- F116 (Medium): The web's links do not match the TETRA-EU 1.0 table it cites
 
 ## ex-arable-heathland-succession
 
@@ -109,6 +111,6 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/grassland/ithaca-dung-insect-web.json`: 23 nodes, 49 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

@@ -9,11 +9,11 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `nepenthes-albomarginata-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `nepenthes-ampullaria-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `osa-wet-toad-carrion` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
-| `oxshott-pine-insect-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `oxshott-pine-insect-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `rasca-forest-soil` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
 | `sumatra-rainforest-energy-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `team-tropical-mammal-webs` | **PASS** | PASS | PASS | PASS | PASS |
-| `trelease-woods-bird-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `trelease-woods-bird-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
 ## hulshorsterzand-soil-succession
 
@@ -67,7 +67,7 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/terrestrial-forest/oxshott-pine-insect-web.json`: 23 nodes, 48 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -106,6 +106,6 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/terrestrial-forest/trelease-woods-bird-web.json`: 25 nodes, 54 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

@@ -6,12 +6,12 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 |---|---|---|---|---|---|
 | `west-hawaii-reefs` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `western-aleutians-otter-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `western-antarctic-peninsula` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `western-bering-sea` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `western-channel-ecopath` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `bialowieza-seasonal-vertebrate-web` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `western-antarctic-peninsula` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `western-bering-sea` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
+| `western-channel-ecopath` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `bialowieza-seasonal-vertebrate-web` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `chaco-serrano-fragmentation` | **NEEDS FIXES** | not started | NEEDS FIXES | NEEDS FIXES | PASS |
-| `duke-forest-rotting-log-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `duke-forest-rotting-log-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `gearagh-forest-floor` | **PASS** | PASS | PASS | PASS | PASS |
 | `hainich-beech-soil` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 
@@ -38,7 +38,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/western-antarctic-peninsula.json`: 25 nodes, 114 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 114 of 114 links rebuilt from EcoBase model 756 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F098, F102
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -49,7 +49,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/western-bering-sea.json`: 25 nodes, 156 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. All 156 links are in the authors' model (EcoBase 175), most weights equal; forage fish and squid diets differ from EcoBase but the printed level (3.4) fits the web. NOAA report table B5 still to be opened
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F045, F101
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -60,7 +60,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/western-channel-ecopath.json`: 25 nodes, 168 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: not started. 
+- Source and links: PASS. 168 of 168 links agree with the author's model (EcoBase 403) within 0.003; the 5 tiny omitted links are listed in the note; levels match. Thesis scan not needed for the numbers
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F108
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -70,7 +70,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/bialowieza-seasonal-vertebrate-web.json`: 25 nodes, 69 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 69 of 69 links and weights rebuilt from the authors' archive on GitHub (tag v1.1; same archive as Zenodo 3720260): 441 summer links, 21 predators, 115 prey. Levels are curator baselines, as the note says
 - Citations: PASS. 4 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F085
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -92,7 +92,7 @@ Webs 211-220 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/terrestrial-forest/duke-forest-rotting-log-webs.json`: 24 nodes, 27 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

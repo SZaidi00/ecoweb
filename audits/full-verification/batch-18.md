@@ -5,14 +5,14 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `north-west-shelf` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `northern-benguela` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `northern-california-current-webs` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `northern-gulf-st-lawrence-1985` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `northern-benguela` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `northern-california-current-webs` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `northern-gulf-st-lawrence-1985` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
 | `northern-humboldt-enso-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `northern-oman-sea` | **FAIL** | PARTIAL | PASS | NEEDS FIXES | PASS |
-| `northern-south-china-sea-1970` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `northern-south-china-sea-1970` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `oregon-washington-upwelling-pelagic-web` | **PASS** | PASS | PASS | PASS | PASS |
-| `pacific-upwelling-plankton-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `pacific-upwelling-plankton-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `pagasitikos-gulf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## north-west-shelf
@@ -30,19 +30,20 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/northern-benguela.json`: 24 nodes, 148 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 148 of 148 links equal EcoBase model 115; 13 shares of 0.00025 or less not drawn
 - Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F048, F103
+- Text: NEEDS FIXES. See F048, F103, F113
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F048 (Low): Notes say diets were rescaled when they were not; 'single most-eaten prey' claim tied
 - F103 (Low): Pins that fall outside the habitat they stand for
+- F113 (Low): 13 very small diet shares are left out without saying so
 
 ## northern-california-current-webs
 
 `data/webs/marine/northern-california-current-webs.json`: 25 nodes, 228 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -50,9 +51,9 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/northern-gulf-st-lawrence-1985.json`: 25 nodes, 177 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Report tables opened: the drawn diets are close to but not equal to the report's estimates (e.g. large cod: capelin+sand lance 60.8% vs 56.5%). The web uses EcoBase #116; needs that file
+- Source and links: PASS. 177 of 177 links rebuilt from EcoBase model 116 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## northern-humboldt-enso-ewe
@@ -81,7 +82,7 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/northern-south-china-sea-1970.json`: 25 nodes, 225 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 225 of 225 links rebuilt from EcoBase model 410 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F098, F103
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -102,7 +103,7 @@ Webs 171-180 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/pacific-upwelling-plankton-web.json`: 16 nodes, 44 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. 44/44 links equal Mangal network 1284; the paper itself is behind a paywall
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

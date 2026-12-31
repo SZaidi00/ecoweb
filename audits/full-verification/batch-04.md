@@ -5,10 +5,10 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `knysna-estuary-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
-| `long-island-ddt-estuary-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `long-island-ddt-estuary-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `mae-klong-estuary` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
 | `mandinga-lagoon` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `mondego-benthic` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `mondego-benthic` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `mont-saint-michel-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `narragansett-bay` | **PASS** | PASS | PASS | PASS | PASS |
 | `nokoue-lagoon-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
@@ -30,7 +30,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/long-island-ddt-estuary-web.json`: 24 nodes, 34 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -58,7 +58,7 @@ Webs 31-40 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/mondego-benthic.json`: 24 nodes, 98 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F062 (Medium): The backlog list no longer matches what is built

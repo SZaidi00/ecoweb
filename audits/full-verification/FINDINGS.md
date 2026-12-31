@@ -16,7 +16,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Netzschleuder foodweb_little_rock, nodes.csv and edges.csv (183 nodes, 2,494 links; little_rock.py). The names are listed in a different order from the link table: (a) node 0 'Fine organic matter' is 'eaten' only by nodes 1-63, i.e. by the algae; (b) the node named Spongilla lacustris (63) is eaten by 44 taxa and eats only node 0, as detritus would be; (c) nodes named young largemouth bass, adult and young yellow perch (179-181) eat only node 63 and are eaten by exactly two taxa, one of which (154, named as a rotifer) eats nothing else: that is the pattern of the three sponges and the sponge-eating spongillafly; (d) minnows and fish eggs have the same eaters as pelagic copepods. The web's own note reports the symptoms (fish 'entered transposed', algae eating detritus) and 'fixed' them by reversing 114 records and dropping others. Result: links such as rotifers eating midges, mayflies and caddisflies, and adult bass eating freshwater sponges, green algae and cyanobacteria.
 - **Proposed fix:** Withdraw the page or rebuild it from a copy where names and links agree (the original table of Martinez 1991, Ecological Monographs 61). Do not reuse the Netzschleuder/KONECT names with these links.
 
-## High (18)
+## High (20)
 
 ### F001. The app shows "lost X% of its food" figures that are too low
 
@@ -126,7 +126,19 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** data/webs/grassland/magellanic-rabbit-steppe.json has shrubs -> foxes and small-native-carnivores -> foxes. Source: Mann-Vollrath et al. (2024) Supplementary Table 1S. Lycalopex culpaeus (20) prey: 1,10,18,28,30,31,46,47,165-169,262. Lycalopex griseus (22) prey: 1,5,10,14,18,28,30,31,38,46,47,165-169,173,179,181. No plant id and none of the small-carnivore ids (16 Geoffroy's cat, 17 pampas cat, 23 Patagonian weasel, 381 river otter) is in either list; 262 is the skunk Conepatus chinga, already drawn as armadillos-skunks -> foxes. Rebuild of the whole table: 70 other non-plant links all match, none missing. The foxes description also says they take 'even fruit', which the table does not record. licenseNote says every link is kept 'exactly as documented' (99 links; 97 are supported).
 - **Proposed fix:** Remove the two links, change 99 to 97, and drop 'even fruit' (or cite a source for it).
 
-## Medium (30)
+### F110. Small demersal fish are probably drawn eating the wrong animal, and one carangid link is missing
+
+- **Where:** golfo-dulce
+- **Evidence:** Wolff et al. 1996 Table 3, checked against the authors' model in EcoBase (model 53). Small demersals: web has serranids-scorpaenids 0.10 and no crabs; EcoBase has no serranids and portunid crabs 0.04. Carangids: EcoBase has benthos <1 cm 0.02, which the web lacks. These are exactly the two columns that the note says do not add up as read from the page scan (1.06 and 0.98); with the EcoBase cells both add to 1.00. Trophic levels move with it: small demersals 4.30 in the web, 3.95 in EcoBase; serranids 4.78 against 4.66; nine other levels differ by 0.04 to 0.14. All other cells match, except snappers-grunts eating small demersals (web 0.10, EcoBase 0.011), where the web's column adds to 1.00 and EcoBase looks like the slip. Repeat: eco.py golfo-dulce 53 12=small-demersals 16=epibenthos -b -q.
+- **Proposed fix:** Re-read the two columns of Table 3 (p. 224) on the open PDF. If they agree with EcoBase, change serranids 0.10 to portunid crabs 0.04, add benthos-small to carangids 0.02, and recompute the levels.
+
+### F111. Cod: saithe share looks filed under benthic piscivores
+
+- **Where:** barents-sea
+- **Evidence:** Blanchard et al. 2002 Table 4, checked against the authors' 1995 model in EcoBase (model 64): 140 of the web's 147 links agree to 0.001 and 6 more within rounding of the printed table. The exception is cod. EcoBase: juvenile cod eats juvenile saithe 0.048, so pooled cod eats saithe 0.024 and benthic piscivores 0.013. Web: saithe-to-cod link missing, benthic piscivores 0.037 = 0.013 + 0.024. The authors' 1990 model (EcoBase 63) has the same saithe share in juvenile cod. Repeat: eco.py barents-sea 64 with the mapping in batch file.
+- **Proposed fix:** Re-read the juvenile cod column of Table 4 (pp. 23-25, CEFAS report 117). If it agrees with EcoBase, add saithe-to-cod 0.024 and lower benthic-piscivores-to-cod to 0.013.
+
+## Medium (33)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -308,7 +320,25 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** MapPin sets opacity 0.15, tabIndex -1 and aria-hidden when dimmed, but keeps onClick and pointer events. At 1440 px, 81 shown pins are covered at their centre by a faded pin of another biome: marine 16 of 100, estuary 17 of 49, freshwater 24 of 53, forest 11 of 15, grassland 4 of 8, tundra 2 of 9, desert 2 of 5, wetland 5 of 11. Real click with only Estuary on: clicking the Aiguillon Cove pin opened western-channel-ecopath, a marine web. Repeat: e2e_filter_click.cjs. The filter counts, card text on all 8 biome pages and the grid (250 cards) match the web files with no fault (e2e_biomes.cjs).
 - **Proposed fix:** Give faded pins pointer-events: none (or do not draw them), and draw the shown pins last.
 
-## Low (58)
+### F109. Notes say the second copy 'gives the same links', but it has more
+
+- **Where:** san-diego-sand-bottom-web, welsh-dee-tributaries-web
+- **Evidence:** GlobalWeb WEB37.csv has 9 links marked -1 (probably uncertain) that Mangal 83 and the page lack: octopus and squid to sand bass, jack mackerel and northern anchovy to Pacific bonito, benthic crustacea to pink sea perch, small fishes and invertebrates to California halibut and Pacific angel shark, zooplankton to octopus and to northern anchovy. Five animals (Pacific bonito, sand bass, pink sea perch, California halibut, Pacific angel shark) are therefore missing without a word, and the octopus text 'the source draws no food for them' is not true of this copy. WEB213.csv (Welsh Dee) has 6 such links, all to small crustaceans (Entomostraca). The ithaca-dung and duke-forest pages do disclose the same kind of -1 links. Repeat: gw_vs_mangal.py.
+- **Proposed fix:** State the -1 links in both notes, as the ithaca and duke pages do, and correct the octopus sentence.
+
+### F112. The web uses the report's starting diets, and the note is wrong that only one group changed in the finished model
+
+- **Where:** barnegat-bay-ewe
+- **Evidence:** Note: 'A check with the report's own biomass table shows that the finished model differs a little: its small bottom animals take less bottom algae and more underwater plants. The rest fits.' The finished model in EcoBase (728) differs in three nodes. Clams and oysters: benthic algae 0.05 and phytoplankton 0.70, web 0.50 and 0.25. Amphipods: benthic algae 0.2, phytoplankton 0.5, seagrass 0.1, with no bottom invertebrates or microzooplankton; web 0.3, 0.4, none, plus two extra links. Blue crab: bottom invertebrates 0.45, clams 0.20, detritus 0.125; web 0.50, 0.175, 0.10. The other 92 links are identical.
+- **Proposed fix:** Use the finished (balanced) diets from EcoBase 728, or correct the note to name all three nodes and give the values.
+
+### F116. The web's links do not match the TETRA-EU 1.0 table it cites
+
+- **Where:** azerbaijan-tetrapod-mosaic
+- **Evidence:** Note: a drawn link exists 'iff at least one member species pair has a documented TETRA-EU link'. Checked against TetraEU_pairwise_interactions.csv (145,677 rows, GloBI copy of the Dryad file) with the 431 species listed in the node texts. 147 of the 150 guild links are in it. Three are not: wild ungulates, canids and mustelids, and gamebirds eaten by vultures (the table's only prey for the four vultures are marmots, reptiles and eggs). Leaving egg links out, 26 guild links that the table does have are missing, some large: warblers and tits eaten by rodents (102 species pairs), by lizards (76), finches by rodents (60). The web really uses a different matrix, BARMdiet_binFUNDLINKS_50.RData of Galiana et al. 2022, and the note never says that the two differ. Repeat: scripts/azerbaijan.py.
+- **Proposed fix:** Say plainly that links come from Galiana's 50 percent matrix, not from TETRA-EU 1.0, and that vulture links stand for carcass feeding found only in that matrix. Check the 26 against the .RData file.
+
+## Low (61)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -657,3 +687,21 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** webs: sumatra-rainforest-energy-web
 - **Evidence:** Tagline: soil animals take in 'about 13 times' as much energy. That is the re-run's 292.3/22.0 = 13.3. The paper prints 295.8 and 21.6 (13.7) and calls it 'ca. 14-fold' (Peer Review File, supplement 3). licenseNote gives both pairs but the tagline does not say the figure is the re-run's.
 - **Proposed fix:** Say 'about 14 times', the published figure.
+
+### F113. 13 very small diet shares are left out without saying so
+
+- **Where:** northern-benguela
+- **Evidence:** EcoBase model 115 pooled the web's way gives 161 links; the web draws 148, all identical. The 13 missing are each 0.00025 or less (largest: monkfish to hake 0.00025, other linefish to seals 0.0001) and vanish on rounding to 3 decimals. The note says only 'rounded to 3 decimals'.
+- **Proposed fix:** Say that 13 shares under 0.0005 were too small to draw.
+
+### F114. Note is wrong that every consumer group has an Import share
+
+- **Where:** tasmanian-waters
+- **Evidence:** Note: Import is 'present in every consumer group'. In EcoBase model 703, groups 11 urchins, 12 mesograzers, 13 abalone, 14 macrozoobenthos herbivores and 34 small pelagic planktivores have Import 0.
+- **Proposed fix:** Say which groups have imports.
+
+### F115. Three small text faults
+
+- **Where:** serengeti
+- **Evidence:** (1) Frogs text includes bullfrogs, but the source puts bullfrogs (Hoplobatrachus, Pyxicephalus) in another group (32, not 20). (2) The python is named Python sebae; the source lists Python natalensis. (3) Trophic levels were computed on the 25 drawn nodes only, which the note does not say; on the full 86-node web they are lion 3.45 (web 3.0), jackals 4.05 (3.1), small carnivores 3.88 (3.1).
+- **Proposed fix:** Correct the two names and say how the levels were computed.

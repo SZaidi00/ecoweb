@@ -7,11 +7,11 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `coorong-south-lagoon` | **PASS** | PASS | PASS | PASS | PASS |
 | `crystal-river-power-plant-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `ebrie-lagoon-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `elkhorn-slough-macginitie-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `elkhorn-slough-macginitie-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `florida-bay-ewe` | **PASS** | PASS | PASS | PASS | PASS |
 | `gazi-bay` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
 | `gironde-estuary` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `golfo-dulce` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `golfo-dulce` | **FAIL** | NEEDS FIXES | PARTIAL | NEEDS FIXES | PASS |
 | `gulf-of-nicoya` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `huizache-caimanero` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 
@@ -48,7 +48,7 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 `data/webs/estuary/elkhorn-slough-macginitie-web.json`: 25 nodes, 46 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
@@ -90,12 +90,13 @@ Webs 21-30 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/golfo-dulce.json`: 21 nodes, 110 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: NEEDS FIXES. 107 of 110 links agree with EcoBase model 53; 1 link probably wrong and 2 missing. The paper's Table 3 page (revistas.ucr.ac.cr) still has to be opened
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F046
+- Text: NEEDS FIXES. See F046, F110
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F046 (Medium): Descriptions make false claims about who eats whom
 - F053 (Medium): Shared pages mix animals that are not equivalent
+- F110 (High): Small demersal fish are probably drawn eating the wrong animal, and one carangid link is missing
 
 ## gulf-of-nicoya
 

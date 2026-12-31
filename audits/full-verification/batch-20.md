@@ -4,14 +4,14 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `santa-barbara-kelp-forest` | **NEEDS FIXES** | not started | PASS | NEEDS FIXES | PASS |
+| `santa-barbara-kelp-forest` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sao-paulo-tide-pool-cgp3` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `sao-paulo-tide-pool-pgubp3` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `sechura-bay-enso-ewe` | **PASS** | PASS | PASS | PASS | PASS |
-| `sene-gambian-shelf` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `sene-gambian-shelf` | **UNVERIFIED** | PASS | PARTIAL | PASS | PASS |
 | `south-georgia-krill-foodweb` | **PASS** | PASS | PASS | PASS | PASS |
 | `southern-benguela` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `southern-scotia-sea-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
+| `southern-scotia-sea-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `st-lawrence-tide-pool-pp2i3` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `strait-of-georgia-orca-salmon-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 
@@ -19,7 +19,7 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/santa-barbara-kelp-forest.json`: 25 nodes, 194 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation; independent AI audit 2026-12-20; approved by the repository owner)"
 
-- Source and links: not started. 
+- Source and links: PASS. All 1,098 nodes and 21,956 links parsed; 194 of 194 pooled links, all pool counts, levels and the 1,585 local rows reproduce
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F084, F085
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -62,9 +62,9 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/sene-gambian-shelf.json`: 17 nodes, 58 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. All 58 links are in the authors' model (EcoBase 133); 54 weights equal. In the other 4, EcoBase moves 0.025 to 0.10 to discards; the paper's printed levels (3.8, 3.4, 3.3, 3.3) fit the web's values
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## south-georgia-krill-foodweb
@@ -93,7 +93,7 @@ Webs 191-200 of 250, at commit `2affd569`. Built from `status.json` and `finding
 `data/webs/marine/southern-scotia-sea-web.json`: 24 nodes, 109 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation)"
 
 - Source and links: PARTIAL. Every link rebuilt from the open Mangal copy: 0 unexplained differences. The paper itself not opened.
-- Citations: PARTIAL. 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet
+- Citations: PASS. Paper details, place and period match; the data copies it cites (Mangal, GlobalWeb or Web of Life) open and hold this web
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 

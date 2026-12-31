@@ -5,8 +5,8 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `taputeranga-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `tasmanian-seamounts` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
-| `tasmanian-waters` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `tasmanian-seamounts` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
+| `tasmanian-waters` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `thermaikos-gulf-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
 | `torch-bay-intertidal-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `tropical-epipelagic-parin-web` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
@@ -31,7 +31,7 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/tasmanian-seamounts.json`: 25 nodes, 110 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 110 of 110 links rebuilt from EcoBase model 407 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F079, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -42,15 +42,16 @@ Webs 201-210 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/tasmanian-waters.json`: 25 nodes, 144 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 144 of 144 links rebuilt from EcoBase model 703 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F079, F088, F098, F099, F103
+- Text: NEEDS FIXES. See F079, F088, F098, F099, F103, F114
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F079 (Medium): Empirical badge justified by a rule that contradicts the docs
 - F088 (Low): Source button opens raw data, not something a visitor can read
 - F098 (Low): 198 descriptions open by only repeating the node's name
 - F099 (Low): Raw HTML code shown to readers
 - F103 (Low): Pins that fall outside the habitat they stand for
+- F114 (Low): Note is wrong that every consumer group has an Import share
 
 ## thermaikos-gulf-ecopath
 

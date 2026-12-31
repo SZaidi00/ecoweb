@@ -7,13 +7,13 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `celtic-sea-shelf` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `chatham-rise` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
 | `chengjiang-shale-web` | **PASS** | PASS | PASS | PASS | PASS |
-| `danajon-reef` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `danajon-reef` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `del-mar-kelp-bed-web` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
-| `east-bass-strait` | **NEEDS FIXES** | not started | PARTIAL | NEEDS FIXES | PASS |
+| `east-bass-strait` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `east-scotia-ridge-vents` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
-| `eastern-bering-sea` | **UNVERIFIED** | not started | PARTIAL | PARTIAL | PASS |
+| `eastern-bering-sea` | **UNVERIFIED** | UNVERIFIED | PARTIAL | PARTIAL | PASS |
 | `eastern-chukchi-sea` | **UNVERIFIED** | not started | PASS | PARTIAL | PASS |
-| `eastern-scotian-shelf-1980` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `eastern-scotian-shelf-1980` | **PASS** | PASS | PASS | PASS | PASS |
 
 ## celtic-sea-shelf
 
@@ -54,7 +54,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/danajon-reef.json`: 25 nodes, 208 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PASS. 208 of 208 links rebuilt from EcoBase model 711 with 0 differences; biomasses and official levels match
 - Citations: PARTIAL. 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F079, F088
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -74,7 +74,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/east-bass-strait.json`: 25 nodes, 170 links, badge empirical, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: PARTIAL. Same groups as EcoBase 406, but that is the 2009 re-balanced version (squid, zooplankton and others changed), as the note says. FRDC report 2002-028 needed
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: NEEDS FIXES. See F079, F085, F100
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -97,7 +97,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/eastern-bering-sea.json`: 25 nodes, 179 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: not started. 
+- Source and links: UNVERIFIED. EcoBase 183 is a coarser 25-group version, so no cell check. NOAA TM NMFS-AFSC-130 Table B4 needed
 - Citations: PARTIAL. 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet
 - Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -115,7 +115,7 @@ Webs 131-140 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/eastern-scotian-shelf-1980.json`: 25 nodes, 245 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Report opened (Table 59 is an image); the web uses EcoBase #40; needs that file for a full comparison
+- Source and links: PASS. 245 of 245 links rebuilt from EcoBase model 40 with 0 differences; biomasses and official levels match
 - Citations: PASS. 0 DOI citation(s) match the record; source without DOI opened
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
