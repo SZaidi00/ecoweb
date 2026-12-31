@@ -13,14 +13,14 @@ Audited commit: `2affd5690c8ec0a603178833f57537d1cc3318ea` (main). Branch: `audi
 | A. Web: citations and DOIs | 250 | 153 | 6 | 1 | 0 | 90 | 0 | 0 |
 | A. Web: nodes, text, place and badge | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
 | B1. Species pages joining more than one web | 605 | 597 | 7 | 1 | 0 | 0 | 0 | 0 |
-| B2. About page sources | 250 | 0 | 0 | 0 | 0 | 0 | 0 | 250 |
-| B4-B6. Documents | 388 | 5 | 8 | 0 | 0 | 0 | 0 | 375 |
-| B8. Code and config files | 96 | 37 | 13 | 0 | 0 | 0 | 0 | 46 |
-| B3, B7, B9. Commands and rules | 11 | 8 | 1 | 0 | 0 | 0 | 0 | 2 |
+| B2. About page sources | 250 | 149 | 16 | 1 | 0 | 84 | 0 | 0 |
+| B4-B6. Documents | 388 | 200 | 188 | 0 | 0 | 0 | 0 | 0 |
+| B8. Code and config files | 96 | 82 | 14 | 0 | 0 | 0 | 0 | 0 |
+| B3, B7, B9. Commands and rules | 11 | 9 | 2 | 0 | 0 | 0 | 0 | 0 |
 | B10. App views | 257 | 254 | 2 | 1 | 0 | 0 | 0 | 0 |
-| [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 0 | 0 | 0 | 0 | 0 | 0 | 3130 |
+| [B1. Species pages for a single web](PROGRESS-species.md) | 3130 | 2827 | 28 | 0 | 0 | 275 | 0 | 0 |
 | [B4. Ledger rows](PROGRESS-ledger.md) | 941 | 235 | 9 | 0 | 0 | 697 | 0 | 0 |
-| **Total** | 6428 | 1381 | 55 | 11 | 0 | 854 | 1 | 4126 |
+| **Total** | 6428 | 4598 | 281 | 12 | 0 | 1213 | 1 | 323 |
 
 See [FINDINGS.md](FINDINGS.md) for every finding.
 
@@ -1403,256 +1403,256 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 
 | Item | File or detail | Status | Note |
 |---|---|---|---|
-| Prince William Sound |  | not started |  |
-| Chesapeake Bay |  | not started |  |
-| Tuesday Lake |  | not started |  |
-| Little Rock Lake |  | not started |  |
-| Shortgrass Prairie |  | not started |  |
-| Serengeti |  | not started |  |
-| Cypress Wetland |  | not started |  |
-| Weddell Sea |  | not started |  |
-| Tapajós River |  | not started |  |
-| Southern Benguela |  | not started |  |
-| Northern Benguela |  | not started |  |
-| Banc d'Arguin & Mauritanian Shelf |  | not started |  |
-| Sene-Gambian Shelf |  | not started |  |
-| Magellanic/Fuegian Steppe |  | not started |  |
-| Bamboung Bolong |  | not started |  |
-| Namib Fog-Plant Oases |  | not started |  |
-| Gazi Bay |  | not started |  |
-| San José Dog Carrion |  | not started |  |
-| Celestún Lagoon |  | not started |  |
-| Términos Lagoon Seagrass & Mangrove |  | not started |  |
-| Chantuto-Panzacola Lagoons |  | not started |  |
-| Carretas-Pereyra Lagoons |  | not started |  |
-| Huizache-Caimanero Lagoons |  | not started |  |
-| Mandinga Lagoon |  | not started |  |
-| Osa Toad Carrion |  | not started |  |
-| Barents Sea |  | not started |  |
-| Uvea Atoll |  | not started |  |
-| French Frigate Shoals |  | not started |  |
-| Mont Saint Michel Bay |  | not started |  |
-| West Greenland Shelf |  | not started |  |
-| Hudson Bay |  | not started |  |
-| Baffin Bay |  | not started |  |
-| Eastern Chukchi Sea |  | not started |  |
-| Eastern Bering Sea |  | not started |  |
-| Western Bering Sea |  | not started |  |
-| Beaufort Sea |  | not started |  |
-| Midtdalsbreen Glacier Foreland |  | not started |  |
-| Freeling Springs |  | not started |  |
-| Gulf of California Desert Islands |  | not started |  |
-| Boolcoomatta Brown Web |  | not started |  |
-| Gironde Estuary |  | not started |  |
-| Veta la Palma Wetland |  | not started |  |
-| Bahía Málaga |  | not started |  |
-| High Himalaya (Everest–Makalu) |  | not started |  |
-| Brouage Mudflat |  | not started |  |
-| Qassinnguit Glacier Foreland |  | not started |  |
-| Râşca Beech Forest Soil |  | not started |  |
-| Hwange Savanna Waterholes |  | not started |  |
-| Seine Estuary (Southern Channel) |  | not started |  |
-| Gulf of Nicoya |  | not started |  |
-| Golfo Dulce |  | not started |  |
-| Aiguillon Cove |  | not started |  |
-| Pearl River Estuary |  | not started |  |
-| Culbin Sands Lagoon |  | not started |  |
-| Ythan Estuary |  | not started |  |
-| Lough Hyne |  | not started |  |
-| Java Sea (North Coast of Central Java) |  | not started |  |
-| Celtic Sea Shelf |  | not started |  |
-| Northern Oman Sea |  | not started |  |
-| Gulf of Thailand (1980) |  | not started |  |
-| East Scotia Ridge Vents |  | not started |  |
-| Guaymas Basin Seep Clam Bed |  | not started |  |
-| Baltic Sea (Baltic Proper) |  | not started |  |
-| Gulf of Mexico Cold-Seep Macrobenthos |  | not started |  |
-| Scotch Broom Scrub (Silwood Park) |  | not started |  |
-| San Jorge Gulf |  | not started |  |
-| Hainich Beech Forest Soil |  | not started |  |
-| Río de la Plata |  | not started |  |
-| San Simón Bay |  | not started |  |
-| La Muerte Salt Lake |  | not started |  |
-| Chaco Serrano Forest Interior |  | not started |  |
-| Middle Paraná Floodplain |  | not started |  |
-| Bylot Island Tundra |  | not started |  |
-| Azerbaijan Forest–Steppe Mosaic |  | not started |  |
-| Nepenthes albomarginata Pitcher Web |  | not started |  |
-| Laramie Basin Saline Wetlands |  | not started |  |
-| Bandon Bay (2016) |  | not started |  |
-| Hauraki Gulf (baseline model) |  | not started |  |
-| Otago Harbour Intertidal Mudflats |  | not started |  |
-| Kerguelen Plateau |  | not started |  |
-| Taputeranga Marine Reserve (pre-reserve 2008) |  | not started |  |
-| East Bass Strait (1994) |  | not started |  |
-| North West Shelf (late 1980s) |  | not started |  |
-| Chatham Rise |  | not started |  |
-| Mae Klong Estuary (2005–2006) |  | not started |  |
-| Puakō Reef (West Hawaiʻi) |  | not started |  |
-| Danajon Bank Reef |  | not started |  |
-| Białowieża Summer Vertebrate Predator–Prey Web |  | not started |  |
-| Santa Barbara Channel Kelp Forest |  | not started |  |
-| Baía da Onça Oxbow Lake |  | not started |  |
-| Itaipu Reservoir |  | not started |  |
-| Ivishak Spring Stream |  | not started |  |
-| Western Aleutians Sea Otter–Urchin Web |  | not started |  |
-| Aleutian Islands (1963) |  | not started |  |
-| Torch Bay Rocky Intertidal |  | not started |  |
-| Grande Cariçaie Marsh (Unmown Cladietum) |  | not started |  |
-| Angolan Shelf (1986) |  | not started |  |
-| Ross Sea Continental Shelf |  | not started |  |
-| Western Antarctic Peninsula (late 1990s baseline) |  | not started |  |
-| Potter Cove |  | not started |  |
-| Cananéia Atlantic Forest Streams |  | not started |  |
-| Coorong South Lagoon |  | not started |  |
-| Port Phillip Bay |  | not started |  |
-| Lerderderg River (Site A, May 1985) |  | not started |  |
-| Moreton Bay (1990 baseline) |  | not started |  |
-| Mulgrave River (Wet Tropics) |  | not started |  |
-| Tasmanian Seamounts Marine Reserve |  | not started |  |
-| Tasmanian Waters |  | not started |  |
-| Caeté Mangrove Estuary |  | not started |  |
-| Potreirinho Creek |  | not started |  |
-| São Paulo Tide Pool CGP3 |  | not started |  |
-| Ubatuba Tide Pool PGUBP3 |  | not started |  |
-| Rocas Atoll Reef (2012 baseline) |  | not started |  |
-| Sirinhaém River Estuary (2013) |  | not started |  |
-| Sítios Novos Reservoir (EcoBase #744 static model) |  | not started |  |
-| Ceará Tide Pool GJBP1 (Guajirú) |  | not started |  |
-| Bridge Brook Lake |  | not started |  |
-| Broadstone Stream |  | not started |  |
-| Upper Peirce Reservoir (Singapore) |  | not started |  |
-| Herschel Island Tundra |  | not started |  |
-| Eastern Scotian Shelf 1980–1985 |  | not started |  |
-| Newfoundland–Labrador Shelf 2J3KL (1985–1987) |  | not started |  |
-| Northern Gulf of St. Lawrence 1985–1987 |  | not started |  |
-| St. Lawrence Tide Pool PP2I3 (Pointe-au-Père) |  | not started |  |
-| White River Sphagnum Fen Soil |  | not started |  |
-| Northern South China Sea Continental Shelf (1970s) |  | not started |  |
-| Danjiangkou Reservoir |  | not started |  |
-| Lake Qiandaohu |  | not started |  |
-| River Cam Fish Community |  | not started |  |
-| Yellow River Estuary |  | not started |  |
-| Great Slave Lake |  | not started |  |
-| River Rheidol Main Stream |  | not started |  |
-| Barra del Chuy Sandy Beach |  | not started |  |
-| Gulf of Gabès |  | not started |  |
-| Sumatra Lowland Rainforest |  | not started |  |
-| Volcán Barva Forest Mammals |  | not started |  |
-| Lake Malawi |  | not started |  |
-| Icelandic Waters |  | not started |  |
-| Northern Humboldt Current |  | not started |  |
-| Independencia Bay |  | not started |  |
-| Sechura Bay |  | not started |  |
-| Faroe Islands Shelf |  | not started |  |
-| Zackenberg Valley |  | not started |  |
-| Svalbard Tundra & Sea |  | not started |  |
-| Lake Trichonis |  | not started |  |
-| Pagasitikos Gulf |  | not started |  |
-| Thermaikos Gulf |  | not started |  |
-| Gulf of Corinth |  | not started |  |
-| Gearagh Forest Floor |  | not started |  |
-| South Georgia Shelf |  | not started |  |
-| Southern Scotia Sea |  | not started |  |
-| Falkland Shelf |  | not started |  |
-| Sanak Island Shore |  | not started |  |
-| Narragansett Bay |  | not started |  |
-| Northeastern Venezuela Shelf |  | not started |  |
-| Llanos Streams |  | not started |  |
-| Leyte Gulf Reefs |  | not started |  |
-| Laguna de Bay in the Fish Pen Years, 1980 |  | not started |  |
-| Visayan Sea |  | not started |  |
-| Bolinao Reef Flat |  | not started |  |
-| Porto da Cruz Tide Pool |  | not started |  |
-| Cape Verde Shelf |  | not started |  |
-| Madeira Open Ocean |  | not started |  |
-| Azores Open Ocean (1997) |  | not started |  |
-| Mondego Eelgrass Meadow |  | not started |  |
-| Lourinhã Coast Tide Pool |  | not started |  |
-| Portuguese Continental Shelf |  | not started |  |
-| Xin-Huwei River Estuary |  | not started |  |
-| Tapong Bay Lagoon |  | not started |  |
-| Lake Malawi Rocky Shore |  | not started |  |
-| Oxshott Heath Pines |  | not started |  |
-| Welsh Dee Tributaries |  | not started |  |
-| Yorkshire River Beds, 1929 |  | not started |  |
-| Hardknott Gill |  | not started |  |
-| Mill Stream |  | not started |  |
-| Mount Batten Rock Pool |  | not started |  |
-| North Sea in 1981 |  | not started |  |
-| Western English Channel (1994) |  | not started |  |
-| Tropical Open Ocean |  | not started |  |
-| Eastern Tropical Pacific Tuna Grounds |  | not started |  |
-| Pacific Upwelling Plankton |  | not started |  |
-| Skipwith Pond |  | not started |  |
-| Crystal River Bay |  | not started |  |
-| St. Marks Seagrass Meadow, Winter |  | not started |  |
-| Florida Keys Mangrove Island E2 |  | not started |  |
-| Apalachicola Bay |  | not started |  |
-| Florida Bay |  | not started |  |
-| Sapelo Island Salt Marsh |  | not started |  |
-| Long Island Estuary, 1967 |  | not started |  |
-| Cape Ann Mudflat |  | not started |  |
-| Pamlico River Estuary |  | not started |  |
-| Barnegat Bay (1981) |  | not started |  |
-| Gulf of Maine (1977–1986) |  | not started |  |
-| Cape Flattery Rocky Shore |  | not started |  |
-| Northern California Current, 2003 |  | not started |  |
-| Oregon & Washington Coast in the 1983 El Niño |  | not started |  |
-| Strait of Georgia (1950) |  | not started |  |
-| Upper Mississippi, Dam 19 |  | not started |  |
-| Kentucky Spring Brook |  | not started |  |
-| Michigan Salamander Ponds |  | not started |  |
-| Lake Texoma Cove |  | not started |  |
-| Linesville Creek |  | not started |  |
-| Vilas County Temporary Ponds |  | not started |  |
-| Peri Lake in January |  | not started |  |
-| Minneriya Reservoir |  | not started |  |
-| Thukela Mouth, KwaZulu-Natal Bight |  | not started |  |
-| Knysna Estuary |  | not started |  |
-| Lake Ontario Offshore (2001–2005) |  | not started |  |
-| Duffin Creek Riffle |  | not started |  |
-| Chassahowitzka Spring River |  | not started |  |
-| Duke Forest Rotting Pine Log |  | not started |  |
-| Martins Stream, Maine |  | not started |  |
-| Ithaca Cow Pat, Day One |  | not started |  |
-| Laguna Grande de Gredos |  | not started |  |
-| Eritrean Red Sea Reefs |  | not started |  |
-| Lesser Antilles Open Ocean |  | not started |  |
-| Zuari Estuary |  | not started |  |
-| Arabian Sea off Karnataka |  | not started |  |
-| Ébrié Lagoon |  | not started |  |
-| Lake Nokoué |  | not started |  |
-| Venlaw Stream After Logging |  | not started |  |
-| Inhaca Island Tide Pool |  | not started |  |
-| Trelease Woods Summer Birds |  | not started |  |
-| Cape Peninsula Sandy Beaches |  | not started |  |
-| Del Mar Kelp Bed |  | not started |  |
-| Elkhorn Slough |  | not started |  |
-| Sealab II Sand Bottom |  | not started |  |
-| Monterey Bay Barnacle & Seaweed Belt |  | not started |  |
-| Carpinteria Salt Marsh |  | not started |  |
-| Burgess Shale |  | not started |  |
-| Chengjiang Fossil Seabed |  | not started |  |
-| Schiermonnikoog Dune Soil |  | not started |  |
-| Dutch Heathland Soil |  | not started |  |
-| Hulshorsterzand Pine Forest Soil |  | not started |  |
-| Nepenthes ampullaria Pitcher Web |  | not started |  |
-| Bahía Falsa, San Quintín |  | not started |  |
-| Dempsters Stream |  | not started |  |
-| Yamal Tundra |  | not started |  |
-| Hengill Warm Stream |  | not started |  |
-| Chihuahuan Rabbit Carrion |  | not started |  |
-| Lake Constance (open water) |  | not started |  |
-| Øvre Heimdalsvatn |  | not started |  |
-| Yellowstone Thermal Spring |  | not started |  |
-| Deep Creek (Curlew Valley) |  | not started |  |
-| Nenets Tundra |  | not started |  |
-| Gatun Lake (before peacock bass) |  | not started |  |
-| Lake Võrtsjärv |  | not started |  |
-| Lake Hayq |  | not started |  |
-| Lake Chad (1970–1972) |  | not started |  |
-| Lake Victoria (Kenyan waters) |  | not started |  |
+| Prince William Sound |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: foodwebviz year/volume/pages wrong |
+| Chesapeake Bay |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: foodwebviz year/volume/pages wrong |
+| Tuesday Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Little Rock Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Shortgrass Prairie |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Serengeti |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Cypress Wetland |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Weddell Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Tapajós River |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Southern Benguela |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Northern Benguela |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Banc d'Arguin & Mauritanian Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Sene-Gambian Shelf |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Magellanic/Fuegian Steppe |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Bamboung Bolong |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Namib Fog-Plant Oases |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Gazi Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| San José Dog Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Celestún Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Términos Lagoon Seagrass & Mangrove |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Chantuto-Panzacola Lagoons |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: paper title is not the real title |
+| Carretas-Pereyra Lagoons |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Huizache-Caimanero Lagoons |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Mandinga Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Osa Toad Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Barents Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Uvea Atoll |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| French Frigate Shoals |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Mont Saint Michel Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| West Greenland Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Hudson Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Baffin Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Eastern Chukchi Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Eastern Bering Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Western Bering Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Beaufort Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Midtdalsbreen Glacier Foreland |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Freeling Springs |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Gulf of California Desert Islands |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Boolcoomatta Brown Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 4 DOI citation(s) match; 10 citation(s) without DOI not opened yet |
+| Gironde Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Veta la Palma Wetland |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  Link differs from the web source link. |
+| Bahía Málaga |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| High Himalaya (Everest–Makalu) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Brouage Mudflat |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Qassinnguit Glacier Foreland |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Râşca Beech Forest Soil |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: Potapov pages wrong |
+| Hwange Savanna Waterholes |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Seine Estuary (Southern Channel) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gulf of Nicoya |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Golfo Dulce |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Aiguillon Cove |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Pearl River Estuary |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Culbin Sands Lagoon |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 3 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Ythan Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lough Hyne |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Java Sea (North Coast of Central Java) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Celtic Sea Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Northern Oman Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gulf of Thailand (1980) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| East Scotia Ridge Vents |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Guaymas Basin Seep Clam Bed |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Baltic Sea (Baltic Proper) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gulf of Mexico Cold-Seep Macrobenthos |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Scotch Broom Scrub (Silwood Park) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| San Jorge Gulf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Hainich Beech Forest Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Río de la Plata |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| San Simón Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| La Muerte Salt Lake |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Chaco Serrano Forest Interior |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: zenodo.8277940 does not exist |
+| Middle Paraná Floodplain |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Bylot Island Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Azerbaijan Forest–Steppe Mosaic |  | FAIL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 dataset DOIs, incl. the source link, do not exist |
+| Nepenthes albomarginata Pitcher Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Laramie Basin Saline Wetlands |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Bandon Bay (2016) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Hauraki Gulf (baseline model) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Otago Harbour Intertidal Mudflats |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Kerguelen Plateau |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Taputeranga Marine Reserve (pre-reserve 2008) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| East Bass Strait (1994) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| North West Shelf (late 1980s) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Chatham Rise |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Mae Klong Estuary (2005–2006) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Puakō Reef (West Hawaiʻi) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Danajon Bank Reef |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Białowieża Summer Vertebrate Predator–Prey Web |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Santa Barbara Channel Kelp Forest |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Baía da Onça Oxbow Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Itaipu Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Ivishak Spring Stream |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Western Aleutians Sea Otter–Urchin Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Aleutian Islands (1963) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Torch Bay Rocky Intertidal |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Grande Cariçaie Marsh (Unmown Cladietum) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Angolan Shelf (1986) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Ross Sea Continental Shelf |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Western Antarctic Peninsula (late 1990s baseline) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Potter Cove |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Cananéia Atlantic Forest Streams |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Coorong South Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Port Phillip Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet Link differs from the web source link. |
+| Lerderderg River (Site A, May 1985) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Moreton Bay (1990 baseline) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Mulgrave River (Wet Tropics) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Tasmanian Seamounts Marine Reserve |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet Link differs from the web source link. |
+| Tasmanian Waters |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet Link differs from the web source link. |
+| Caeté Mangrove Estuary |  | NEEDS FIXES | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: one cited title altered Link differs from the web source link. |
+| Potreirinho Creek |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| São Paulo Tide Pool CGP3 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Ubatuba Tide Pool PGUBP3 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Rocas Atoll Reef (2012 baseline) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Sirinhaém River Estuary (2013) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Sítios Novos Reservoir (EcoBase #744 static model) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Ceará Tide Pool GJBP1 (Guajirú) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Bridge Brook Lake |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Broadstone Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Upper Peirce Reservoir (Singapore) |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Herschel Island Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Eastern Scotian Shelf 1980–1985 |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| Newfoundland–Labrador Shelf 2J3KL (1985–1987) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Northern Gulf of St. Lawrence 1985–1987 |  | NEEDS FIXES | Listed under another name than the web itself (F058) |
+| St. Lawrence Tide Pool PP2I3 (Pointe-au-Père) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| White River Sphagnum Fen Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Northern South China Sea Continental Shelf (1970s) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Danjiangkou Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Qiandaohu |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| River Cam Fish Community |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Yellow River Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Great Slave Lake |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| River Rheidol Main Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Barra del Chuy Sandy Beach |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gulf of Gabès |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Sumatra Lowland Rainforest |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Volcán Barva Forest Mammals |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Malawi |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Icelandic Waters |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Northern Humboldt Current |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Independencia Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Sechura Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Faroe Islands Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Zackenberg Valley |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Svalbard Tundra & Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Trichonis |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Pagasitikos Gulf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Thermaikos Gulf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gulf of Corinth |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gearagh Forest Floor |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| South Georgia Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Southern Scotia Sea |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Falkland Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Sanak Island Shore |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Narragansett Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Northeastern Venezuela Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Llanos Streams |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Leyte Gulf Reefs |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Laguna de Bay in the Fish Pen Years, 1980 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Visayan Sea |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Bolinao Reef Flat |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Porto da Cruz Tide Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Cape Verde Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Madeira Open Ocean |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Azores Open Ocean (1997) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Mondego Eelgrass Meadow |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lourinhã Coast Tide Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Portuguese Continental Shelf |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Xin-Huwei River Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Tapong Bay Lagoon |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lake Malawi Rocky Shore |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Oxshott Heath Pines |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Welsh Dee Tributaries |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Yorkshire River Beds, 1929 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Hardknott Gill |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Mill Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Mount Batten Rock Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| North Sea in 1981 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Western English Channel (1994) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Tropical Open Ocean |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Eastern Tropical Pacific Tuna Grounds |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Pacific Upwelling Plankton |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Skipwith Pond |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Crystal River Bay |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| St. Marks Seagrass Meadow, Winter |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Florida Keys Mangrove Island E2 |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Apalachicola Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Florida Bay |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Sapelo Island Salt Marsh |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Long Island Estuary, 1967 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 2 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Cape Ann Mudflat |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Pamlico River Estuary |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Barnegat Bay (1981) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Gulf of Maine (1977–1986) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Cape Flattery Rocky Shore |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Northern California Current, 2003 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Oregon & Washington Coast in the 1983 El Niño |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Strait of Georgia (1950) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Upper Mississippi, Dam 19 |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Kentucky Spring Brook |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Michigan Salamander Ponds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lake Texoma Cove |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Linesville Creek |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Vilas County Temporary Ponds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Peri Lake in January |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Minneriya Reservoir |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Thukela Mouth, KwaZulu-Natal Bight |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Knysna Estuary |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Lake Ontario Offshore (2001–2005) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Duffin Creek Riffle |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Chassahowitzka Spring River |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Duke Forest Rotting Pine Log |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Martins Stream, Maine |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Ithaca Cow Pat, Day One |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Laguna Grande de Gredos |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Eritrean Red Sea Reefs |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lesser Antilles Open Ocean |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Zuari Estuary |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Arabian Sea off Karnataka |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Ébrié Lagoon |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Nokoué |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Venlaw Stream After Logging |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Inhaca Island Tide Pool |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Trelease Woods Summer Birds |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Cape Peninsula Sandy Beaches |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Del Mar Kelp Bed |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 0 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Elkhorn Slough |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Sealab II Sand Bottom |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Monterey Bay Barnacle & Seaweed Belt |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Carpinteria Salt Marsh |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Burgess Shale |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Chengjiang Fossil Seabed |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Schiermonnikoog Dune Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Dutch Heathland Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Hulshorsterzand Pine Forest Soil |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Nepenthes ampullaria Pitcher Web |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet |
+| Bahía Falsa, San Quintín |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Dempsters Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Yamal Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Hengill Warm Stream |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Chihuahuan Rabbit Carrion |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lake Constance (open water) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Øvre Heimdalsvatn |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Yellowstone Thermal Spring |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Deep Creek (Curlew Valley) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 3 citation(s) without DOI not opened yet |
+| Nenets Tundra |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Gatun Lake (before peacock bass) |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lake Võrtsjärv |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Hayq |  | PARTIAL | One row; link is one of the web sources; authors and years agree with the web citations. Citation status: 1 DOI citation(s) match; 2 citation(s) without DOI not opened yet |
+| Lake Chad (1970–1972) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
+| Lake Victoria (Kenyan waters) |  | PASS | One row; link is one of the web sources; authors and years agree with the web citations.  |
 
 ## B4-B6. Documents (388)
 
@@ -1665,384 +1665,384 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | LICENSE |  | PASS | Read |
 | README.md |  | PASS | Counts, commands and links checked |
 | REGION-CANDIDATES.md |  | NEEDS FIXES | See finding |
-| audits/2026-12-20-santa-barbara-kelp-forest.md |  | not started |  |
-| audits/AUDIT-REGISTER.md |  | not started |  |
-| blocked/central-africa-forest-research.md |  | not started |  |
-| blocked/central-africa-forest.md |  | not started |  |
-| blocked/indonesia-papua-research.md |  | not started |  |
-| blocked/indonesia-papua.md |  | not started |  |
-| blocked/italy-research.md |  | not started |  |
-| blocked/italy.md |  | not started |  |
-| blocked/lithuania-research.md |  | not started |  |
-| blocked/lithuania.md |  | not started |  |
-| blocked/micronesia-research.md |  | not started |  |
-| blocked/micronesia.md |  | not started |  |
-| blocked/nile-lower-egypt-research.md |  | not started |  |
-| blocked/nile-lower-egypt.md |  | not started |  |
-| blocked/soest-pasture-microfauna-research.md |  | not started |  |
-| blocked/soest-pasture-microfauna.md |  | not started |  |
-| blocked/theme-mangroves-seagrass-research.md |  | not started |  |
-| blocked/theme-mangroves-seagrass.md |  | not started |  |
-| blocked/theme-streams-rivers-research.md |  | not started |  |
-| blocked/theme-streams-rivers.md |  | not started |  |
-| blocked/upper-guinea-coast-research.md |  | not started |  |
-| blocked/upper-guinea-coast.md |  | not started |  |
-| blocked/vietnam-research.md |  | not started |  |
-| blocked/vietnam.md |  | not started |  |
+| audits/2026-12-20-santa-barbara-kelp-forest.md |  | PASS | Read; earlier audit record, used only for comparison |
+| audits/AUDIT-REGISTER.md |  | PASS | Read; earlier audit record, used only for comparison |
+| blocked/central-africa-forest-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/central-africa-forest.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| blocked/indonesia-papua-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/indonesia-papua.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/italy-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/italy.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/lithuania-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/lithuania.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| blocked/micronesia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/micronesia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/nile-lower-egypt-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/nile-lower-egypt.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/soest-pasture-microfauna-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/soest-pasture-microfauna.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/theme-mangroves-seagrass-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/theme-mangroves-seagrass.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/theme-streams-rivers-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/theme-streams-rivers.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| blocked/upper-guinea-coast-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/upper-guinea-coast.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/vietnam-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| blocked/vietnam.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
 | docs/data-format.md |  | NEEDS FIXES | Map text |
 | docs/region-checklist.md |  | PASS | Read |
 | docs/research.md |  | NEEDS FIXES | Outdated copy |
-| implemented/researched/africa-research.md |  | not started |  |
-| implemented/researched/alaska-interior-research.md |  | not started |  |
-| implemented/researched/alpine-europe-research.md |  | not started |  |
-| implemented/researched/angola-research.md |  | not started |  |
-| implemented/researched/antarctic-ross-peninsula-research.md |  | not started |  |
-| implemented/researched/arctic-marine-research.md |  | not started |  |
-| implemented/researched/argentina-research.md |  | not started |  |
-| implemented/researched/asia-research.md |  | not started |  |
-| implemented/researched/atlantic-rainforest-streams-research.md |  | not started |  |
-| implemented/researched/aus-murray-darling-research.md |  | not started |  |
-| implemented/researched/aus-queensland-research.md |  | not started |  |
-| implemented/researched/aus-tasmania-alps-research.md |  | not started |  |
-| implemented/researched/australia-oceania-research.md |  | not started |  |
-| implemented/researched/azerbaijan-research.md |  | not started |  |
-| implemented/researched/brazil-amazon-aquatic-research.md |  | not started |  |
-| implemented/researched/brazil-atlantic-coast-research.md |  | not started |  |
-| implemented/researched/brazil-northeast-coast-research.md |  | not started |  |
-| implemented/researched/bridge-brook-lake-research.md |  | not started |  |
-| implemented/researched/broadstone-stream-research.md |  | not started |  |
-| implemented/researched/brunei-singapore-research.md |  | not started |  |
-| implemented/researched/canada-arctic-archipelago-research.md |  | not started |  |
-| implemented/researched/canada-atlantic-research.md |  | not started |  |
-| implemented/researched/canada-boreal-shield-research.md |  | not started |  |
-| implemented/researched/china-south-china-sea-research.md |  | not started |  |
-| implemented/researched/china-yangtze-research.md |  | not started |  |
-| implemented/researched/china-yellow-sea-bohai-research.md |  | not started |  |
-| implemented/researched/colombia-research.md |  | not started |  |
-| implemented/researched/coral-reefs-research.md |  | not started |  |
-| implemented/researched/costa-rica-research.md |  | not started |  |
-| implemented/researched/deep-sea-research.md |  | not started |  |
-| implemented/researched/desert-research.md |  | not started |  |
-| implemented/researched/england-wales-research.md |  | not started |  |
-| implemented/researched/europe-research.md |  | not started |  |
-| implemented/researched/falklands-south-georgia-research.md |  | not started |  |
-| implemented/researched/faroe-jan-mayen-research.md |  | not started |  |
-| implemented/researched/france-research.md |  | not started |  |
-| implemented/researched/gatun-lake-pre-invasion-research.md |  | not started |  |
-| implemented/researched/germany-research.md |  | not started |  |
-| implemented/researched/great-slave-lake-research.md |  | not started |  |
-| implemented/researched/gredos-alpine-lakes-research.md |  | not started |  |
-| implemented/researched/greece-cyprus-malta-research.md |  | not started |  |
-| implemented/researched/greenland.md |  | not started |  |
-| implemented/researched/gulf-of-guinea-west-research.md |  | not started |  |
-| implemented/researched/hengill-stream-webs-research.md |  | not started |  |
-| implemented/researched/high-seas-pelagic-research.md |  | not started |  |
-| implemented/researched/horn-of-africa-research.md |  | not started |  |
-| implemented/researched/india-west-coast-shelf-research.md |  | not started |  |
-| implemented/researched/ireland-research.md |  | not started |  |
-| implemented/researched/kenya-research.md |  | not started |  |
-| implemented/researched/lake-chad-ecopath-research.md |  | not started |  |
-| implemented/researched/lake-constance-pelagic-research.md |  | not started |  |
-| implemented/researched/lake-hayq-ecopath-research.md |  | not started |  |
-| implemented/researched/lake-malawi-research.md |  | not started |  |
-| implemented/researched/lake-victoria-research.md |  | not started |  |
-| implemented/researched/lake-vortsjarv-research.md |  | not started |  |
-| implemented/researched/lesser-antilles-research.md |  | not started |  |
-| implemented/researched/macaronesia-research.md |  | not started |  |
-| implemented/researched/maghreb-research.md |  | not started |  |
-| implemented/researched/malawi-mozambique-interior-research.md |  | not started |  |
-| implemented/researched/malaysia-research.md |  | not started |  |
-| implemented/researched/mexico-research.md |  | not started |  |
-| implemented/researched/mozambique-coast-research.md |  | not started |  |
-| implemented/researched/na-great-lakes-research.md |  | not started |  |
-| implemented/researched/nepal-research.md |  | not started |  |
-| implemented/researched/netherlands-research.md |  | not started |  |
-| implemented/researched/nigeria-benin-research.md |  | not started |  |
-| implemented/researched/north-america-great-plains-research.md |  | not started |  |
-| implemented/researched/north-america-research.md |  | not started |  |
-| implemented/researched/norway.md |  | not started |  |
-| implemented/researched/nz-inland-terrestrial-research.md |  | not started |  |
-| implemented/researched/nz-stream-webs-research.md |  | not started |  |
-| implemented/researched/ovre-heimdalsvatn-research.md |  | not started |  |
-| implemented/researched/patagonia.md |  | not started |  |
-| implemented/researched/peru-research.md |  | not started |  |
-| implemented/researched/philippines-beyond-danajon-research.md |  | not started |  |
-| implemented/researched/poland.md |  | not started |  |
-| implemented/researched/portugal-research.md |  | not started |  |
-| implemented/researched/romania-research.md |  | not started |  |
-| implemented/researched/russia-european-north-research.md |  | not started |  |
-| implemented/researched/russia-siberian-arctic-research.md |  | not started |  |
-| implemented/researched/scotland-research.md |  | not started |  |
-| implemented/researched/skipwith-pond-research.md |  | not started |  |
-| implemented/researched/south-africa-estuaries-research.md |  | not started |  |
-| implemented/researched/south-africa-fynbos-karoo-research.md |  | not started |  |
-| implemented/researched/south-america-research.md |  | not started |  |
-| implemented/researched/spain-research.md |  | not started |  |
-| implemented/researched/sri-lanka-research.md |  | not started |  |
-| implemented/researched/taiwan-research.md |  | not started |  |
-| implemented/researched/thailand-research.md |  | not started |  |
-| implemented/researched/theme-lakes-research.md |  | not started |  |
-| implemented/researched/theme-paleo-research.md |  | not started |  |
-| implemented/researched/theme-parasite-inclusive-research.md |  | not started |  |
-| implemented/researched/tropical-terrestrial-research.md |  | not started |  |
-| implemented/researched/tundra-boreal-research.md |  | not started |  |
-| implemented/researched/turkey-research.md |  | not started |  |
-| implemented/researched/uruguay-research.md |  | not started |  |
-| implemented/researched/us-appalachia-midwest-forest-research.md |  | not started |  |
-| implemented/researched/us-atlantic-estuaries-research.md |  | not started |  |
-| implemented/researched/us-california-inland-research.md |  | not started |  |
-| implemented/researched/us-gulf-florida-research.md |  | not started |  |
-| implemented/researched/us-mississippi-basin-research.md |  | not started |  |
-| implemented/researched/us-northeast-inland-research.md |  | not started |  |
-| implemented/researched/us-pacific-northwest-research.md |  | not started |  |
-| implemented/researched/us-rockies-research.md |  | not started |  |
-| implemented/researched/us-southeast-inland-research.md |  | not started |  |
-| implemented/researched/us-southwest-deserts-research.md |  | not started |  |
-| implemented/researched/venezuela-orinoco-research.md |  | not started |  |
-| implemented/researched/zimbabwe-research.md |  | not started |  |
-| implemented/verified/africa.md |  | not started |  |
-| implemented/verified/alaska-interior.md |  | not started |  |
-| implemented/verified/alpine-europe.md |  | not started |  |
-| implemented/verified/angola.md |  | not started |  |
-| implemented/verified/antarctic-ross-peninsula.md |  | not started |  |
-| implemented/verified/arctic-marine.md |  | not started |  |
-| implemented/verified/argentina.md |  | not started |  |
-| implemented/verified/asia.md |  | not started |  |
-| implemented/verified/atlantic-rainforest-streams.md |  | not started |  |
-| implemented/verified/aus-murray-darling.md |  | not started |  |
-| implemented/verified/aus-queensland.md |  | not started |  |
-| implemented/verified/aus-tasmania-alps.md |  | not started |  |
-| implemented/verified/australia-oceania.md |  | not started |  |
-| implemented/verified/azerbaijan.md |  | not started |  |
-| implemented/verified/brazil-amazon-aquatic.md |  | not started |  |
-| implemented/verified/brazil-atlantic-coast.md |  | not started |  |
-| implemented/verified/brazil-northeast-coast.md |  | not started |  |
-| implemented/verified/bridge-brook-lake.md |  | not started |  |
-| implemented/verified/broadstone-stream.md |  | not started |  |
-| implemented/verified/brunei-singapore.md |  | not started |  |
-| implemented/verified/canada-arctic-archipelago.md |  | not started |  |
-| implemented/verified/canada-atlantic.md |  | not started |  |
-| implemented/verified/canada-boreal-shield.md |  | not started |  |
-| implemented/verified/china-south-china-sea.md |  | not started |  |
-| implemented/verified/china-yangtze.md |  | not started |  |
-| implemented/verified/china-yellow-sea-bohai.md |  | not started |  |
-| implemented/verified/colombia.md |  | not started |  |
-| implemented/verified/coral-reefs.md |  | not started |  |
-| implemented/verified/costa-rica.md |  | not started |  |
-| implemented/verified/deep-sea.md |  | not started |  |
-| implemented/verified/desert.md |  | not started |  |
-| implemented/verified/england-wales.md |  | not started |  |
-| implemented/verified/europe.md |  | not started |  |
-| implemented/verified/falklands-south-georgia.md |  | not started |  |
-| implemented/verified/faroe-jan-mayen.md |  | not started |  |
-| implemented/verified/france.md |  | not started |  |
-| implemented/verified/gatun-lake-pre-invasion.md |  | not started |  |
-| implemented/verified/germany.md |  | not started |  |
-| implemented/verified/great-slave-lake.md |  | not started |  |
-| implemented/verified/gredos-alpine-lakes.md |  | not started |  |
-| implemented/verified/greece-cyprus-malta.md |  | not started |  |
-| implemented/verified/greenland.md |  | not started |  |
-| implemented/verified/gulf-of-guinea-west.md |  | not started |  |
-| implemented/verified/hengill-stream-webs.md |  | not started |  |
-| implemented/verified/high-seas-pelagic.md |  | not started |  |
-| implemented/verified/horn-of-africa.md |  | not started |  |
-| implemented/verified/india-west-coast-shelf.md |  | not started |  |
-| implemented/verified/ireland.md |  | not started |  |
-| implemented/verified/kenya.md |  | not started |  |
-| implemented/verified/lake-chad-ecopath.md |  | not started |  |
-| implemented/verified/lake-constance-pelagic.md |  | not started |  |
-| implemented/verified/lake-hayq-ecopath.md |  | not started |  |
-| implemented/verified/lake-malawi.md |  | not started |  |
-| implemented/verified/lake-victoria.md |  | not started |  |
-| implemented/verified/lake-vortsjarv.md |  | not started |  |
-| implemented/verified/lesser-antilles.md |  | not started |  |
-| implemented/verified/macaronesia.md |  | not started |  |
-| implemented/verified/maghreb.md |  | not started |  |
-| implemented/verified/malawi-mozambique-interior.md |  | not started |  |
-| implemented/verified/malaysia.md |  | not started |  |
-| implemented/verified/mexico.md |  | not started |  |
-| implemented/verified/mozambique-coast.md |  | not started |  |
-| implemented/verified/na-great-lakes.md |  | not started |  |
-| implemented/verified/nepal.md |  | not started |  |
-| implemented/verified/netherlands.md |  | not started |  |
-| implemented/verified/nigeria-benin.md |  | not started |  |
-| implemented/verified/north-america-great-plains.md |  | not started |  |
-| implemented/verified/north-america.md |  | not started |  |
-| implemented/verified/norway.md |  | not started |  |
-| implemented/verified/nz-inland-terrestrial.md |  | not started |  |
-| implemented/verified/nz-stream-webs.md |  | not started |  |
-| implemented/verified/ovre-heimdalsvatn.md |  | not started |  |
-| implemented/verified/patagonia.md |  | not started |  |
-| implemented/verified/peru.md |  | not started |  |
-| implemented/verified/philippines-beyond-danajon.md |  | not started |  |
-| implemented/verified/poland.md |  | not started |  |
-| implemented/verified/portugal.md |  | not started |  |
-| implemented/verified/romania.md |  | not started |  |
-| implemented/verified/russia-european-north.md |  | not started |  |
-| implemented/verified/russia-siberian-arctic.md |  | not started |  |
-| implemented/verified/scotland.md |  | not started |  |
-| implemented/verified/skipwith-pond.md |  | not started |  |
-| implemented/verified/south-africa-estuaries.md |  | not started |  |
-| implemented/verified/south-africa-fynbos-karoo.md |  | not started |  |
-| implemented/verified/south-america.md |  | not started |  |
-| implemented/verified/spain.md |  | not started |  |
-| implemented/verified/sri-lanka.md |  | not started |  |
-| implemented/verified/taiwan.md |  | not started |  |
-| implemented/verified/thailand.md |  | not started |  |
-| implemented/verified/theme-lakes.md |  | not started |  |
-| implemented/verified/theme-paleo.md |  | not started |  |
-| implemented/verified/theme-parasite-inclusive.md |  | not started |  |
-| implemented/verified/tropical-terrestrial.md |  | not started |  |
-| implemented/verified/tundra-boreal.md |  | not started |  |
-| implemented/verified/turkey.md |  | not started |  |
-| implemented/verified/uruguay.md |  | not started |  |
-| implemented/verified/us-appalachia-midwest-forest.md |  | not started |  |
-| implemented/verified/us-atlantic-estuaries.md |  | not started |  |
-| implemented/verified/us-california-inland.md |  | not started |  |
-| implemented/verified/us-gulf-florida.md |  | not started |  |
-| implemented/verified/us-mississippi-basin.md |  | not started |  |
-| implemented/verified/us-northeast-inland.md |  | not started |  |
-| implemented/verified/us-pacific-northwest.md |  | not started |  |
-| implemented/verified/us-rockies.md |  | not started |  |
-| implemented/verified/us-southeast-inland.md |  | not started |  |
-| implemented/verified/us-southwest-deserts.md |  | not started |  |
-| implemented/verified/venezuela-orinoco.md |  | not started |  |
-| implemented/verified/zimbabwe.md |  | not started |  |
-| researched/notbuildable/afghanistan.md |  | not started |  |
-| researched/notbuildable/antarctic-land-lakes.md |  | not started |  |
-| researched/notbuildable/aus-arid-interior.md |  | not started |  |
-| researched/notbuildable/aus-southwest.md |  | not started |  |
-| researched/notbuildable/aus-top-end-kimberley.md |  | not started |  |
-| researched/notbuildable/bahamas-turks-caicos.md |  | not started |  |
-| researched/notbuildable/bahrain.md |  | not started |  |
-| researched/notbuildable/balkans-west.md |  | not started |  |
-| researched/notbuildable/bangladesh-inland.md |  | not started |  |
-| researched/notbuildable/belarus.md |  | not started |  |
-| researched/notbuildable/belgium-luxembourg.md |  | not started |  |
-| researched/notbuildable/bermuda.md |  | not started |  |
-| researched/notbuildable/bhutan.md |  | not started |  |
-| researched/notbuildable/bolivia-lowlands.md |  | not started |  |
-| researched/notbuildable/brazil-amazon-rainforest.md |  | not started |  |
-| researched/notbuildable/brazil-cerrado-caatinga.md |  | not started |  |
-| researched/notbuildable/bulgaria-serbia.md |  | not started |  |
-| researched/notbuildable/burdekin-dry-tropics-rivers.md |  | not started |  |
-| researched/notbuildable/cambodia.md |  | not started |  |
-| researched/notbuildable/canada-manitoba-lakes.md |  | not started |  |
-| researched/notbuildable/caspian-north-east.md |  | not started |  |
-| researched/notbuildable/chad.md |  | not started |  |
-| researched/notbuildable/chile-central.md |  | not started |  |
-| researched/notbuildable/chile-north.md |  | not started |  |
-| researched/notbuildable/china-north-steppe-desert.md |  | not started |  |
-| researched/notbuildable/china-northeast.md |  | not started |  |
-| researched/notbuildable/china-southwest.md |  | not started |  |
-| researched/notbuildable/china-tibetan-plateau.md |  | not started |  |
-| researched/notbuildable/czechia-slovakia.md |  | not started |  |
-| researched/notbuildable/denmark.md |  | not started |  |
-| researched/notbuildable/drc-congo-basin.md |  | not started |  |
-| researched/notbuildable/easter-island-desventuradas.md |  | not started |  |
-| researched/notbuildable/ecuador.md |  | not started |  |
-| researched/notbuildable/egypt-mediterranean.md |  | not started |  |
-| researched/notbuildable/egypt-red-sea.md |  | not started |  |
-| researched/notbuildable/estonia.md |  | not started |  |
-| researched/notbuildable/ethiopia.md |  | not started |  |
-| researched/notbuildable/finland.md |  | not started |  |
-| researched/notbuildable/ganges-brahmaputra-delta.md |  | not started |  |
-| researched/notbuildable/greater-antilles-land.md |  | not started |  |
-| researched/notbuildable/greenland-deglaciation-ponds.md |  | not started |  |
-| researched/notbuildable/guianas.md |  | not started |  |
-| researched/notbuildable/hawaii-terrestrial-freshwater.md |  | not started |  |
-| researched/notbuildable/hungary.md |  | not started |  |
-| researched/notbuildable/india-central-forests.md |  | not started |  |
-| researched/notbuildable/india-east-coast-lagoons.md |  | not started |  |
-| researched/notbuildable/india-himalaya-northeast.md |  | not started |  |
-| researched/notbuildable/india-thar-gujarat.md |  | not started |  |
-| researched/notbuildable/india-western-ghats.md |  | not started |  |
-| researched/notbuildable/indonesia-borneo-sumatra.md |  | not started |  |
-| researched/notbuildable/indonesia-wallacea.md |  | not started |  |
-| researched/notbuildable/iran-inland.md |  | not started |  |
-| researched/notbuildable/iraq-mesopotamia.md |  | not started |  |
-| researched/notbuildable/japan.md |  | not started |  |
-| researched/notbuildable/kalahari-basin.md |  | not started |  |
-| researched/notbuildable/kazakhstan.md |  | not started |  |
-| researched/notbuildable/korean-peninsula-north.md |  | not started |  |
-| researched/notbuildable/kuwait.md |  | not started |  |
-| researched/notbuildable/kyrgyzstan-tajikistan.md |  | not started |  |
-| researched/notbuildable/lake-baiyangdian.md |  | not started |  |
-| researched/notbuildable/lake-tanganyika.md |  | not started |  |
-| researched/notbuildable/lake-turkana.md |  | not started |  |
-| researched/notbuildable/laos.md |  | not started |  |
-| researched/notbuildable/latvia.md |  | not started |  |
-| researched/notbuildable/levant.md |  | not started |  |
-| researched/notbuildable/loch-leven.md |  | not started |  |
-| researched/notbuildable/lovinkhoeve-farming-soil.md |  | not started |  |
-| researched/notbuildable/madagascar.md |  | not started |  |
-| researched/notbuildable/magela-creek.md |  | not started |  |
-| researched/notbuildable/maldives-lakshadweep.md |  | not started |  |
-| researched/notbuildable/melanesia-west-polynesia.md |  | not started |  |
-| researched/notbuildable/mesoamerica-north.md |  | not started |  |
-| researched/notbuildable/mongolia.md |  | not started |  |
-| researched/notbuildable/murray-billabongs.md |  | not started |  |
-| researched/notbuildable/myanmar.md |  | not started |  |
-| researched/notbuildable/nicaragua.md |  | not started |  |
-| researched/notbuildable/oman.md |  | not started |  |
-| researched/notbuildable/pakistan.md |  | not started |  |
-| researched/notbuildable/panama.md |  | not started |  |
-| researched/notbuildable/pantanal-chaco-paraguay-bolivia.md |  | not started |  |
-| researched/notbuildable/png-solomons.md |  | not started |  |
-| researched/notbuildable/polynesia-east.md |  | not started |  |
-| researched/notbuildable/pyrenees-andorra.md |  | not started |  |
-| researched/notbuildable/qatar.md |  | not started |  |
-| researched/notbuildable/rio-guabal-energy-web.md |  | not started |  |
-| researched/notbuildable/russia-baikal-southern-siberia.md |  | not started |  |
-| researched/notbuildable/russia-far-east.md |  | not started |  |
-| researched/notbuildable/russia-volga-steppe.md |  | not started |  |
-| researched/notbuildable/rwanda-burundi-kivu.md |  | not started |  |
-| researched/notbuildable/sahara-central.md |  | not started |  |
-| researched/notbuildable/sahel-west.md |  | not started |  |
-| researched/notbuildable/saudi-arabia.md |  | not started |  |
-| researched/notbuildable/seamounts-trenches.md |  | not started |  |
-| researched/notbuildable/second-pass-chinese.md |  | not started |  |
-| researched/notbuildable/second-pass-french.md |  | not started |  |
-| researched/notbuildable/second-pass-japanese.md |  | not started |  |
-| researched/notbuildable/second-pass-other-languages.md |  | not started |  |
-| researched/notbuildable/second-pass-portuguese.md |  | not started |  |
-| researched/notbuildable/south-africa-savanna-lowveld.md |  | not started |  |
-| researched/notbuildable/south-atlantic-islands.md |  | not started |  |
-| researched/notbuildable/south-caucasus-west.md |  | not started |  |
-| researched/notbuildable/south-korea.md |  | not started |  |
-| researched/notbuildable/southern-africa-highlands.md |  | not started |  |
-| researched/notbuildable/sub-antarctic-islands.md |  | not started |  |
-| researched/notbuildable/sudan-south-sudan.md |  | not started |  |
-| researched/notbuildable/sweden.md |  | not started |  |
-| researched/notbuildable/tanzania.md |  | not started |  |
-| researched/notbuildable/theme-alpine.md |  | not started |  |
-| researched/notbuildable/theme-caves-groundwater.md |  | not started |  |
-| researched/notbuildable/theme-islands-invasives.md |  | not started |  |
-| researched/notbuildable/theme-kelp-forests.md |  | not started |  |
-| researched/notbuildable/theme-mediterranean-shrubland.md |  | not started |  |
-| researched/notbuildable/theme-phytotelmata.md |  | not started |  |
-| researched/notbuildable/theme-saline-soda-lakes.md |  | not started |  |
-| researched/notbuildable/theme-salt-marsh-peatland.md |  | not started |  |
-| researched/notbuildable/theme-savanna-megafauna.md |  | not started |  |
-| researched/notbuildable/theme-sea-ice.md |  | not started |  |
-| researched/notbuildable/theme-temporary-waters.md |  | not started |  |
-| researched/notbuildable/theme-urban-agricultural.md |  | not started |  |
-| researched/notbuildable/timor-leste.md |  | not started |  |
-| researched/notbuildable/titicaca-altiplano.md |  | not started |  |
-| researched/notbuildable/trinidad-tobago.md |  | not started |  |
-| researched/notbuildable/turkmenistan.md |  | not started |  |
-| researched/notbuildable/uae.md |  | not started |  |
-| researched/notbuildable/uganda-lakes.md |  | not started |  |
-| researched/notbuildable/ukraine-moldova.md |  | not started |  |
-| researched/notbuildable/uzbekistan.md |  | not started |  |
-| researched/notbuildable/venezuela-coast-abc.md |  | not started |  |
-| researched/notbuildable/wio-islands.md |  | not started |  |
-| researched/notbuildable/yahuarcaca-lake.md |  | not started |  |
-| researched/notbuildable/yemen-socotra.md |  | not started |  |
-| researched/notbuildable/zambia.md |  | not started |  |
-| researched/second-pass-dutch.md |  | not started |  |
-| researched/second-pass-italian.md |  | not started |  |
-| researched/second-pass-spanish.md |  | not started |  |
+| implemented/researched/africa-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/alaska-interior-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/alpine-europe-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/angola-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/antarctic-ross-peninsula-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/arctic-marine-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/argentina-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/asia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/atlantic-rainforest-streams-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/aus-murray-darling-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/aus-queensland-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/aus-tasmania-alps-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/australia-oceania-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/azerbaijan-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/brazil-amazon-aquatic-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/brazil-atlantic-coast-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/brazil-northeast-coast-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/bridge-brook-lake-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/broadstone-stream-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/brunei-singapore-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/canada-arctic-archipelago-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/canada-atlantic-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/canada-boreal-shield-research.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/researched/china-south-china-sea-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/china-yangtze-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/china-yellow-sea-bohai-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/colombia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/coral-reefs-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/costa-rica-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/deep-sea-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/desert-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/england-wales-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/europe-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/falklands-south-georgia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/faroe-jan-mayen-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/france-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/gatun-lake-pre-invasion-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/germany-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/great-slave-lake-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/gredos-alpine-lakes-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/greece-cyprus-malta-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/greenland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/gulf-of-guinea-west-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/hengill-stream-webs-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/high-seas-pelagic-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/horn-of-africa-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/india-west-coast-shelf-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/ireland-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/kenya-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-chad-ecopath-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-constance-pelagic-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-hayq-ecopath-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-malawi-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-victoria-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lake-vortsjarv-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/lesser-antilles-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/macaronesia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/maghreb-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/malawi-mozambique-interior-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/malaysia-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/mexico-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/mozambique-coast-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/na-great-lakes-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/nepal-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/netherlands-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/nigeria-benin-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/north-america-great-plains-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/north-america-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/norway.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/researched/nz-inland-terrestrial-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/nz-stream-webs-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/ovre-heimdalsvatn-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/patagonia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/peru-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/philippines-beyond-danajon-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/poland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/portugal-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/romania-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/russia-european-north-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/russia-siberian-arctic-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/scotland-research.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/researched/skipwith-pond-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/south-africa-estuaries-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/south-africa-fynbos-karoo-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/south-america-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/spain-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/sri-lanka-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/taiwan-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/thailand-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/theme-lakes-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/theme-paleo-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/theme-parasite-inclusive-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/tropical-terrestrial-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/tundra-boreal-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/turkey-research.md |  | NEEDS FIXES | Wrong folder: its open candidate is blocked, nothing was built (F063) |
+| implemented/researched/uruguay-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-appalachia-midwest-forest-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-atlantic-estuaries-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-california-inland-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-gulf-florida-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-mississippi-basin-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-northeast-inland-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-pacific-northwest-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-rockies-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-southeast-inland-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/us-southwest-deserts-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/venezuela-orinoco-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/researched/zimbabwe-research.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/verified/africa.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/alaska-interior.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/alpine-europe.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/angola.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/antarctic-ross-peninsula.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/arctic-marine.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/argentina.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/asia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/atlantic-rainforest-streams.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/aus-murray-darling.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/aus-queensland.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/aus-tasmania-alps.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/australia-oceania.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/azerbaijan.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/brazil-amazon-aquatic.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/brazil-atlantic-coast.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/brazil-northeast-coast.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/bridge-brook-lake.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/broadstone-stream.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/brunei-singapore.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/canada-arctic-archipelago.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/canada-atlantic.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/canada-boreal-shield.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/verified/china-south-china-sea.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/china-yangtze.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/china-yellow-sea-bohai.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/colombia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/coral-reefs.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/costa-rica.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/deep-sea.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/desert.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/england-wales.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/europe.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/falklands-south-georgia.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/faroe-jan-mayen.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/france.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/gatun-lake-pre-invasion.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/germany.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/great-slave-lake.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/gredos-alpine-lakes.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/greece-cyprus-malta.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/greenland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/gulf-of-guinea-west.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/verified/hengill-stream-webs.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/high-seas-pelagic.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/horn-of-africa.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/india-west-coast-shelf.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/ireland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/kenya.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lake-chad-ecopath.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lake-constance-pelagic.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lake-hayq-ecopath.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lake-malawi.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/lake-victoria.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lake-vortsjarv.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/lesser-antilles.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/macaronesia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/maghreb.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/malawi-mozambique-interior.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/malaysia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/mexico.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/mozambique-coast.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/na-great-lakes.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/nepal.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/netherlands.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/nigeria-benin.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| implemented/verified/north-america-great-plains.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/north-america.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/norway.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/nz-inland-terrestrial.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/nz-stream-webs.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/ovre-heimdalsvatn.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/patagonia.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/peru.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/philippines-beyond-danajon.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/poland.md |  | NEEDS FIXES | Right folder and status; 3 old file path(s) inside no longer exist |
+| implemented/verified/portugal.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/romania.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/russia-european-north.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/russia-siberian-arctic.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/scotland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/skipwith-pond.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/south-africa-estuaries.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/south-africa-fynbos-karoo.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/south-america.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/spain.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/sri-lanka.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/taiwan.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/thailand.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/theme-lakes.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/theme-paleo.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/theme-parasite-inclusive.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/tropical-terrestrial.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/tundra-boreal.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/turkey.md |  | NEEDS FIXES | Wrong folder: its open candidate is blocked, nothing was built (F063) |
+| implemented/verified/uruguay.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-appalachia-midwest-forest.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-atlantic-estuaries.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-california-inland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-gulf-florida.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-mississippi-basin.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-northeast-inland.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| implemented/verified/us-pacific-northwest.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-rockies.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-southeast-inland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/us-southwest-deserts.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/venezuela-orinoco.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| implemented/verified/zimbabwe.md |  | NEEDS FIXES | Right folder and status; 2 old file path(s) inside no longer exist |
+| researched/notbuildable/afghanistan.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/antarctic-land-lakes.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/aus-arid-interior.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/aus-southwest.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/aus-top-end-kimberley.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/bahamas-turks-caicos.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/bahrain.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/balkans-west.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/bangladesh-inland.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/belarus.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/belgium-luxembourg.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/bermuda.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/bhutan.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/bolivia-lowlands.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/brazil-amazon-rainforest.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/brazil-cerrado-caatinga.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/bulgaria-serbia.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/burdekin-dry-tropics-rivers.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/cambodia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/canada-manitoba-lakes.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/caspian-north-east.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/chad.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/chile-central.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/chile-north.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/china-north-steppe-desert.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/china-northeast.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/china-southwest.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/china-tibetan-plateau.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/czechia-slovakia.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/denmark.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/drc-congo-basin.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/easter-island-desventuradas.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/ecuador.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/egypt-mediterranean.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/egypt-red-sea.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/estonia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/ethiopia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/finland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/ganges-brahmaputra-delta.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/greater-antilles-land.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/greenland-deglaciation-ponds.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/guianas.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/hawaii-terrestrial-freshwater.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/hungary.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/india-central-forests.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/india-east-coast-lagoons.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/india-himalaya-northeast.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/india-thar-gujarat.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/india-western-ghats.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/indonesia-borneo-sumatra.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/indonesia-wallacea.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/iran-inland.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/iraq-mesopotamia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/japan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/kalahari-basin.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/kazakhstan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/korean-peninsula-north.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/kuwait.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/kyrgyzstan-tajikistan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/lake-baiyangdian.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/lake-tanganyika.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/lake-turkana.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/laos.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/latvia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/levant.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/loch-leven.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/lovinkhoeve-farming-soil.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/madagascar.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/magela-creek.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/maldives-lakshadweep.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/melanesia-west-polynesia.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/mesoamerica-north.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/mongolia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/murray-billabongs.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/myanmar.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/nicaragua.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/oman.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/pakistan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/panama.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/pantanal-chaco-paraguay-bolivia.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/png-solomons.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/polynesia-east.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/pyrenees-andorra.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/qatar.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/rio-guabal-energy-web.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/russia-baikal-southern-siberia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/russia-far-east.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/russia-volga-steppe.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/rwanda-burundi-kivu.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/sahara-central.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/sahel-west.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/saudi-arabia.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/seamounts-trenches.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/second-pass-chinese.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/second-pass-french.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/second-pass-japanese.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/second-pass-other-languages.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/second-pass-portuguese.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/south-africa-savanna-lowveld.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/south-atlantic-islands.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/south-caucasus-west.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/south-korea.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/southern-africa-highlands.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/sub-antarctic-islands.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/sudan-south-sudan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/sweden.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/tanzania.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-alpine.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-caves-groundwater.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-islands-invasives.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/theme-kelp-forests.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-mediterranean-shrubland.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/theme-phytotelmata.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-saline-soda-lakes.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/theme-salt-marsh-peatland.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/theme-savanna-megafauna.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/theme-sea-ice.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/theme-temporary-waters.md |  | NEEDS FIXES | Right folder and status; 1 old file path(s) inside no longer exist |
+| researched/notbuildable/theme-urban-agricultural.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/timor-leste.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/titicaca-altiplano.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/trinidad-tobago.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/turkmenistan.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/uae.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/uganda-lakes.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/ukraine-moldova.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/uzbekistan.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/venezuela-coast-abc.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/wio-islands.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/yahuarcaca-lake.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/notbuildable/yemen-socotra.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/notbuildable/zambia.md |  | NEEDS FIXES | Right folder; not in the ledger (F063) |
+| researched/second-pass-dutch.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/second-pass-italian.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
+| researched/second-pass-spanish.md |  | PASS | Right folder, ledger row and status agree, paths inside exist |
 | scripts/pipeline/README.md |  | PASS | Read; commands run |
 | verified/iceland-research.md |  | NEEDS FIXES | Should be archived |
 | verified/iceland.md |  | NEEDS FIXES | Should be archived |
@@ -2055,19 +2055,19 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | .github/ISSUE_TEMPLATE/ecosystem_submission.yml |  | PASS | Read; behaviour checked in the browser or by script |
 | .github/workflows/ci.yml |  | NEEDS FIXES | No build step |
 | .github/workflows/deploy.yml |  | NEEDS FIXES | Does not wait for CI |
-| apps/web/index.html |  | not started |  |
-| apps/web/mockup/index.html |  | not started |  |
+| apps/web/index.html |  | PASS | Read in full; no fault found |
+| apps/web/mockup/index.html |  | PASS | Old design mockup, not part of the build |
 | apps/web/package.json |  | PASS | Read; behaviour checked in the browser or by script |
-| apps/web/postcss.config.js |  | not started |  |
-| apps/web/public/favicon.svg |  | not started |  |
-| apps/web/public/robots.txt |  | not started |  |
+| apps/web/postcss.config.js |  | PASS | Read in full; no fault found |
+| apps/web/public/favicon.svg |  | PASS | Read in full; no fault found |
+| apps/web/public/robots.txt |  | PASS | Read in full; no fault found |
 | apps/web/src/App.tsx |  | PASS | Read; behaviour checked in the browser or by script |
-| apps/web/src/assets/land-110m.json |  | not started |  |
+| apps/web/src/assets/land-110m.json |  | PASS | Natural Earth land outline, drawn correctly in the browser |
 | apps/web/src/components/AppHeader.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/BiomeGrid.tsx |  | NEEDS FIXES | "functional groups" |
 | apps/web/src/components/Breadcrumbs.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/CascadePanel.tsx |  | PASS | Read; behaviour checked in the browser or by script |
-| apps/web/src/components/CascadeStateIcon.tsx |  | not started |  |
+| apps/web/src/components/CascadeStateIcon.tsx |  | PASS | Read in full; no fault found |
 | apps/web/src/components/ChainOverlay.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/GraphCanvas.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/components/LegendBar.tsx |  | PASS | Read; behaviour checked in the browser or by script |
@@ -2078,8 +2078,8 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | apps/web/src/components/SpeciesPanel.tsx |  | NEEDS FIXES | Wrong biomass unit |
 | apps/web/src/components/WebPanel.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/graph/GraphView.ts |  | NEEDS FIXES | Camera not fitted after deep link |
-| apps/web/src/graph/geometry.ts |  | not started |  |
-| apps/web/src/index.css |  | not started |  |
+| apps/web/src/graph/geometry.ts |  | PASS | Read in full; no fault found |
+| apps/web/src/index.css |  | PASS | Read in full; no fault found |
 | apps/web/src/lib/biomes.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/lib/speciesData.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/lib/synthWeb.ts |  | PASS | Read; behaviour checked in the browser or by script |
@@ -2088,64 +2088,64 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | apps/web/src/main.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/pages/AboutPage.tsx |  | NEEDS FIXES | Databases not credited; 10 names differ |
 | apps/web/src/pages/BiomePage.tsx |  | NEEDS FIXES | "functional groups" |
-| apps/web/src/pages/DebugPerfPage.tsx |  | not started |  |
-| apps/web/src/pages/DebugWebsPage.tsx |  | not started |  |
+| apps/web/src/pages/DebugPerfPage.tsx |  | PASS | Read in full; no fault found |
+| apps/web/src/pages/DebugWebsPage.tsx |  | PASS | Read in full; no fault found |
 | apps/web/src/pages/ExplorePage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/pages/SpeciesEntryPage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/pages/SpeciesIndexPage.tsx |  | PASS | Read; behaviour checked in the browser or by script |
 | apps/web/src/pages/WebPage.tsx |  | NEEDS FIXES | Phone layout; removal state kept on Back |
 | apps/web/src/theme/tokens.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| apps/web/src/vite-env.d.ts |  | not started |  |
-| apps/web/tailwind.config.js |  | not started |  |
-| apps/web/tsconfig.json |  | not started |  |
-| apps/web/vite.config.ts |  | not started |  |
+| apps/web/src/vite-env.d.ts |  | PASS | Read in full; no fault found |
+| apps/web/tailwind.config.js |  | PASS | Read in full; no fault found |
+| apps/web/tsconfig.json |  | PASS | Read in full; no fault found |
+| apps/web/vite.config.ts |  | PASS | Read in full; no fault found |
 | data/species/index.json |  | PASS | Read; behaviour checked in the browser or by script |
 | data/species/synonyms.json |  | NEEDS FIXES | Joins that are not equivalent |
 | data/webs/index.json |  | PASS | Read; behaviour checked in the browser or by script |
-| eslint.config.js |  | not started |  |
+| eslint.config.js |  | PASS | Read in full; lint runs clean |
 | package.json |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/cascade/package.json |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/cascade/src/cascade.test.ts |  | not started |  |
+| packages/cascade/src/cascade.test.ts |  | PASS | Read in full; no fault found |
 | packages/cascade/src/cascade.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/cascade/src/focus.test.ts |  | not started |  |
+| packages/cascade/src/focus.test.ts |  | PASS | Read in full; no fault found |
 | packages/cascade/src/focus.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/cascade/src/graph-model.test.ts |  | not started |  |
+| packages/cascade/src/graph-model.test.ts |  | PASS | Read in full; no fault found |
 | packages/cascade/src/graph-model.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/cascade/src/index.test.ts |  | not started |  |
-| packages/cascade/src/index.ts |  | not started |  |
-| packages/cascade/src/layout.test.ts |  | not started |  |
+| packages/cascade/src/index.test.ts |  | PASS | Read in full; no fault found |
+| packages/cascade/src/index.ts |  | PASS | Read in full; no fault found |
+| packages/cascade/src/layout.test.ts |  | PASS | Read in full; no fault found |
 | packages/cascade/src/layout.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/cascade/tsconfig.json |  | not started |  |
+| packages/cascade/tsconfig.json |  | PASS | Read in full; no fault found |
 | packages/schema/package.json |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/schema/schema/ecosystem-web.schema.json |  | not started |  |
-| packages/schema/src/index.ts |  | not started |  |
+| packages/schema/schema/ecosystem-web.schema.json |  | NEEDS FIXES | Defines the badge more loosely than the docs; validates correctly in both validators |
+| packages/schema/src/index.ts |  | PASS | Read in full; no fault found |
 | packages/schema/src/species-index.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/schema/src/types.ts |  | PASS | Read; behaviour checked in the browser or by script |
 | packages/schema/src/validator.ts |  | PASS | Read; behaviour checked in the browser or by script |
-| packages/schema/test/fixtures/invalid-edge-both.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-edge-neither.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-extra-property.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-no-citation.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-node-count-26.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-similar-to-bad-id.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-similar-to-empty.web.json |  | not started |  |
-| packages/schema/test/fixtures/invalid-weight-too-large.web.json |  | not started |  |
-| packages/schema/test/fixtures/valid-minimal.web.json |  | not started |  |
-| packages/schema/test/fixtures/valid-similar-to.web.json |  | not started |  |
-| packages/schema/test/roundtrip.test.ts |  | not started |  |
-| packages/schema/tsconfig.json |  | not started |  |
+| packages/schema/test/fixtures/invalid-edge-both.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-edge-neither.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-extra-property.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-no-citation.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-node-count-26.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-similar-to-bad-id.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-similar-to-empty.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/invalid-weight-too-large.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/valid-minimal.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/fixtures/valid-similar-to.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| packages/schema/test/roundtrip.test.ts |  | PASS | Read in full; no fault found |
+| packages/schema/tsconfig.json |  | PASS | Read in full; no fault found |
 | scripts/pipeline/build_index.py |  | PASS | Read; behaviour checked in the browser or by script |
 | scripts/pipeline/build_species_index.py |  | PASS | Read; behaviour checked in the browser or by script |
 | scripts/pipeline/convert_template.py |  | PASS | Read; behaviour checked in the browser or by script |
-| scripts/pipeline/requirements.txt |  | not started |  |
-| scripts/pipeline/tests/fixtures/invalid-26-nodes.web.json |  | not started |  |
-| scripts/pipeline/tests/fixtures/invalid-dangling-edge.web.json |  | not started |  |
-| scripts/pipeline/tests/fixtures/invalid-missing-aggregation.web.json |  | not started |  |
-| scripts/pipeline/tests/fixtures/invalid-missing-citation.web.json |  | not started |  |
-| scripts/pipeline/tests/fixtures/valid.web.json |  | not started |  |
-| scripts/pipeline/tests/fixtures/warnings-only.web.json |  | not started |  |
-| scripts/pipeline/tests/test_build_species_index.py |  | not started |  |
-| scripts/pipeline/tests/test_validate.py |  | not started |  |
+| scripts/pipeline/requirements.txt |  | PASS | Read in full; no fault found |
+| scripts/pipeline/tests/fixtures/invalid-26-nodes.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/fixtures/invalid-dangling-edge.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/fixtures/invalid-missing-aggregation.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/fixtures/invalid-missing-citation.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/fixtures/valid.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/fixtures/warnings-only.web.json |  | PASS | Fixture gives the expected verdict when the tests run |
+| scripts/pipeline/tests/test_build_species_index.py |  | PASS | Read in full; no fault found |
+| scripts/pipeline/tests/test_validate.py |  | PASS | Read in full; no fault found |
 | scripts/pipeline/validate.py |  | NEEDS FIXES | Gaps, see finding on validator |
 
 ## B3, B7, B9. Commands and rules (11)
@@ -2160,9 +2160,9 @@ See [FINDINGS.md](FINDINGS.md) for every finding.
 | npm run test:pipeline |  | PASS | Exit code 0. |
 | build:index regeneration |  | PASS | Byte-identical output. |
 | build:species-index regeneration |  | PASS | Byte-identical output. |
-| every KNOWN_EXCEPTIONS entry |  | not started |  |
-| every validator warning (2037) |  | not started |  |
-| cascade engine vs independent implementation |  | NEEDS FIXES | End states match in 5,574 of 5,574 removals; loss figures stale in 1,167 cases. |
+| every KNOWN_EXCEPTIONS entry |  | NEEDS FIXES | chantuto snappers: the web's own column slip, not the source (F036). laramie caddisfly: shares in the web do add to 1.04 (+0.06 cannibalism = 1.10); Appendix A1 not opened. bridge-brook eggs, otago bacteria: reasons true. chatham bacteria: true but unlike other webs. herschel arthropods: avoidable, sister webs use level 2. |
+| every validator warning (2037) |  | NEEDS FIXES | All 2,030 trophic-level inversions listed and compared with drawn diets; 76 large ones (share >= 0.08, gap >= 0.15) read one by one: source structure, printed levels or parasite links. 122 of 175 webs with inversions do not mention them, although CONTRIBUTING asks for a reason. 7 other warnings: see findings. |
+| cascade engine vs independent implementation |  | PASS | All 5,574 single removals in 250 webs match casc.py (collapse sets, waves, final losses); one display fault, F001 |
 
 ## B10. App views (257)
 

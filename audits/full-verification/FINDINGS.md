@@ -114,7 +114,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** At 1440 px wide, clicking the centre of 131 of 250 pins hits a different pin on top (e.g. clicking 'North Sea in 1981' opens ythan-estuary; 'Gironde Estuary' opens western-channel-ecopath; both clicked in a real browser). For 25 pins no clickable spot was found on a 25x25 grid, including Celtic Sea Shelf, Broadstone Stream, Mill Stream and Apalachicola Bay. At phone width it is 154 and 58. Each pin has an invisible 15-unit click circle twice as wide as the pin, the spreading of close pins only works for webs in the same 0.1 degree cell and moves them about 5 units, and pins grow with the zoom (13.9 px at zoom 1, 69.6 px at maximum), so zooming in never separates them. Grid view and keyboard still reach every web. Repeat: e2e_pages.cjs, case pins; e2e_pinclick.cjs.
 - **Proposed fix:** Keep pins the same screen size when zooming, shrink the click circle, and spread or group close pins.
 
-## Medium (20)
+## Medium (26)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -236,7 +236,43 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Every link on a species page opens a web with ?focus=. The view saves its camera before the first fit (scale 1, position 0,0) and returns to that when the species is cleared. At 1100x700 the fit scale is 0.647 but the view returns to scale 1 at 0,0, so the lower lanes and the right side are off screen. Also seen at 1440x900 (fit 0.949); not at 1920x1080 in one run. Repeat: e2e_cases.cjs, case deep.
 - **Proposed fix:** Fit the view before the first applyState call.
 
-## Low (36)
+### F078. More webs marked empirical although their diets come from several studies
+
+- **Where:** scotch-broom-silwood,rio-de-la-plata,port-phillip-bay,upper-peirce-reservoir
+- **Evidence:** docs/data-format.md: 'If any link or diet came from other studies or from literature, as in most Ecopath models, the web is composite, even when one paper published it.' scotch-broom-silwood: its own licenseNote says the data were 'collated by Waloff (1968) from 31 published papers and six unpublished theses'. rio-de-la-plata: the paper (Latin American Journal of Aquatic Research 50(3), Methods, Mass-balance model) says 'Detailed information on the input data sources of the mass balanced model can be found in (Lercari et al. 2014, Vogler et al. 2015)', so the diets come from earlier work. port-phillip-bay: the source (Fisheries Centre workshop report, pp. 84-86, Table 1) lists a different set of published reports for nearly every group (Beattie 1996, Poore 1992, Wilson 1993, Parry 1995, Officer & Parry 1996, Briggs 1987 ...). upper-peirce-reservoir: its own licenseNote says invertebrate prey pools were chosen 'by literature'. The older findings on lake-qiandaohu, baltic-sea, carretas-pereyra and caete-mangrove-estuary are the same problem.
+- **Proposed fix:** Change the four badges to composite and adjust the badge sentence in each licenseNote.
+
+### F079. Empirical badge justified by a rule that contradicts the docs
+
+- **Where:** danjiangkou-reservoir,rocas-atoll-reef,tasmanian-seamounts,tasmanian-waters,chatham-rise,east-bass-strait,danajon-reef,ythan-estuary
+- **Evidence:** licenseNotes give 'single published Ecopath model' as the reason for the empirical badge: danjiangkou-reservoir ("'empirical' = single published Ecopath model of one reservoir (repo convention)"), rocas-atoll-reef ('single-study Ecopath model house convention'), tasmanian-seamounts ('comes from this single published model'), tasmanian-waters ('single study/model'), chatham-rise ('one balanced model study'), east-bass-strait ('single published Ecopath model from one FRDC report'), danajon-reef ('single published Ecopath model of one place'). docs/data-format.md says the opposite: one paper is not enough, the diets must come from that study's own fieldwork. The papers' diet-source tables could not be opened, so whether each badge is wrong is not settled; sitios-novos-reservoir, northern-oman-sea, prince-william-sound, gazi-bay, celestun-lagoon, mandinga-lagoon and shortgrass-prairie are Ecopath or compiled models with the empirical badge and no reason given.
+- **Proposed fix:** Check where the diets came from in each paper. Unless all came from that study's own fieldwork, change to composite.
+
+### F080. Zooplankton description claims a collapse that does not happen
+
+- **Where:** lough-hyne
+- **Evidence:** Node zooplankton: 'Removing it collapses most of the fish web.' Removing zooplankton in the drawn web (casc.py, same rule as the app) collapses 0 nodes; one node is severely stressed (basking-shark 50%); fish nodes lose 6-12% (forage-pelagic-fish 8.3%, gadoids 6.7%, demersal-fish 5.6%, gobies-blennies 12.5%).
+- **Proposed fix:** Remove the sentence or state the real result.
+
+### F081. A limpet is described as a periwinkle-type snail
+
+- **Where:** st-lawrence-tide-pool-pp2i3
+- **Evidence:** Node testudinalia-testudinalis: 'is a small marine snail (lacunid/littorinid gastropod), not a turtle'; the licenseNote repeats it. Testudinalia testudinalis is the tortoiseshell limpet, a true limpet (Patellogastropoda), as the titles of doi:10.1016/j.jembe.2011.06.037 ('tortoiseshell limpet Testudinalia testudinalis') and doi:10.1002/jmor.21063 ('Patellogastropoda, Gastropoda') show.
+- **Proposed fix:** Say 'tortoiseshell limpet, a true limpet'.
+
+### F087. Node names on the web drawing are hard to read on laptop screens
+
+- **Where:** all 250 web pages
+- **Evidence:** Measured in the browser with the whole web in view: node labels are about 8.5 px high at 1366x768 and about 7.6 px at 1280x720 (screenshots taken for each web by scripts/e2e_*.cjs). Labels become readable only after zooming in.
+- **Proposed fix:** Set a minimum label size (about 11 px) and hide or shorten labels that would overlap.
+
+### F092. The project's own files give conflicting rules for the empirical badge
+
+- **Where:** ECOSYSTEMS.md, docs/research.md, packages/schema
+- **Evidence:** docs/data-format.md:23,54, README.md:10 and the About page: empirical only if the study's own fieldwork supplied every link. ECOSYSTEMS.md:30 and docs/research.md:29: 'empirical (single published dataset)'. packages/schema/schema/ecosystem-web.schema.json: 'one published study measured this web; composite = curated from multiple sources'. packages/schema/src/types.ts:44: 'one published study'. The looser rule is what the wrong badges in F078 and F079 follow.
+- **Proposed fix:** Use the data-format.md wording in all four places.
+
+## Low (50)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -453,3 +489,87 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** apps/web/src/components/PixiCanvas.tsx
 - **Evidence:** No file imports PixiCanvas; its own comment says it is a placeholder for Phase 2.
 - **Proposed fix:** Delete it.
+
+### F075. Tagline says three waves; the collapses happen in two
+
+- **Where:** data/webs/wetland/white-river-peatland-soils.json
+- **Evidence:** Tagline: 'Losing fungi collapses 11 soil groups in three waves'. scripts/casc.py: removing fungi collapses 7 groups in wave 1 (three mite groups, springtails, fungus-feeding and omnivorous nematodes, prostigmatid mites) and 4 in wave 2 (spiders, pseudoscorpions, two predatory mite groups). No group collapses in wave 3.
+- **Proposed fix:** Say 'in two waves'.
+
+### F076. Source notes shown to visitors contain build notes meant for developers
+
+- **Where:** about 95 webs, meta.licenseNote
+- **Evidence:** scripts/notes.py plus a word search: 95 of 250 notes contain build language such as 'Stage-3', file hashes, 'HTTP 000', 'curl', commit ids, 'house convention' or 'simulateRemoval'. Examples: aiguillon-cove 'flag for human review whether both mudflats should remain in the atlas'; gulf-of-nicoya 'Biome-saturation note: estuary already exceeds the soft cap of 3 webs'; caete-mangrove-estuary 'timed out (curl HTTP 000)'; port-phillip-bay prints file hashes and byte counts. The app shows the whole note in the 'About this web' panel.
+- **Proposed fix:** Move build notes to audits/ or researched/, keep the note to source, method, omissions and badge.
+
+### F077. Note says the diets were rescaled, but they were not
+
+- **Where:** data/webs/estuary/pearl-river-estuary.json
+- **Evidence:** licenseNote: 'each node's listed diet fractions are the source's values rescaled without the diagonal'. The drawn diets of the ten groups that eat their own kind add up to 0.92-0.995 (for example microzoobenthos 0.920, shrimps 0.927, other demersal fishes 0.945), exactly 1 minus the omitted share, so nothing was rescaled. The same note also says the shares are 'taken verbatim'.
+- **Proposed fix:** Replace 'rescaled without the diagonal' by 'unchanged, so these diets add up to less than 1'.
+
+### F082. Removal percentages in source notes are first-step losses, not the final ones
+
+- **Where:** danjiangkou-reservoir,lake-qiandaohu
+- **Evidence:** danjiangkou phytoplankton removal: note says Copepoda 47.0%, Silver carp 61.0%; final losses are 52.0% and 70.0%. lake-qiandaohu: note says Erythroculter 31.8% (zooplankton removal) and Xenocypris 30% (detritus removal); final losses 35.1% and 32.0%. Collapsed sets and wave order are right. Same cause as F001.
+- **Proposed fix:** Recompute after F001 is fixed, or drop the numbers.
+
+### F083. Distance between two pins stated wrongly
+
+- **Where:** sao-paulo-tide-pool-pgubp3
+- **Evidence:** licenseNote says the GATEWAy pin matches the paper's site B 'within ~0.5 m'. The two coordinates, -23.466854,-45.060104 and -23.46694,-45.06000, are about 14 m apart.
+- **Proposed fix:** Say about 14 m.
+
+### F084. Node-kind count in the source note is wrong
+
+- **Where:** santa-barbara-kelp-forest
+- **Evidence:** Note: 'Node kinds: 19 functional-group pools; 2 life-stage ...; 2 species' = 23. The web has 21 functional-group, 2 life-stage and 2 species nodes = 25.
+- **Proposed fix:** Correct 19 to 21.
+
+### F085. Empty, garbled or out-of-date passages in source notes
+
+- **Where:** chatham-rise,east-bass-strait,hauraki-gulf,kerguelen-plateau,north-west-shelf,taputeranga-reef,celtic-sea-shelf,rocas-atoll-reef,east-scotia-ridge-vents,ivishak-spring-stream,rio-de-la-plata,azerbaijan-tetrapod-mosaic,santa-barbara-kelp-forest,bialowieza-seasonal-vertebrate-web
+- **Evidence:** Empty 'Trophic levels:' heading with no text: chatham-rise, east-bass-strait, hauraki-gulf, kerguelen-plateau, north-west-shelf, taputeranga-reef. Repeated paragraph: celtic-sea-shelf ('How diets were estimated'), rocas-atoll-reef (also 'rather than recomputedOfficial'). Broken sentences: east-scotia ('the of the three sampled sites'), ivishak-spring-stream (inversion sentence), rio-de-la-plata note 3 (five members given as '4 to 1'). Old counts: azerbaijan 'grassland rises from 4 to 5 live webs' (now 8), santa-barbara 'marine has 33 live webs' (now 100), bialowieza '5 live terrestrial-forest webs' (now 15).
+- **Proposed fix:** Fill or remove the headings, repair the sentences and drop site-wide counts from single-web notes.
+
+### F086. Species-page counts in source notes are out of date
+
+- **Where:** lake-qiandaohu,rheidol-stream-web,river-cam-fish-web
+- **Evidence:** lake-qiandaohu: Detritus page '73 webs', Phytoplankton '75 webs', Meiofauna '13 webs', Common carp '2 webs'; data/species/index.json now has 134, 131, 15 and 5. rheidol-stream-web: Detritus '76 webs total', Diatoms '5 webs total'; now 134 and 16. river-cam-fish-web: Brown trout '2 webs', European eel '3 webs'; now 9 and 6.
+- **Proposed fix:** Remove these counts from the notes; the species pages show them live.
+
+### F088. Source button opens raw data, not something a visitor can read
+
+- **Where:** lerderderg-intermittent-stream,potreirinho-creek,mulgrave-river,lake-qiandaohu,bridge-brook-lake,pamlico-oligohaline-web,knysna-estuary-web,crystal-river-power-plant-web,tropical-epipelagic-parin-web,port-phillip-bay,caete-mangrove-estuary,tasmanian-waters,tasmanian-seamounts,gulf-of-thailand,danajon-reef
+- **Evidence:** sourceUrl points to a raw JSON file or XML service: 9 webs to mangal.io/api/v2/network/..., 4 to raw.githubusercontent.com JSON files, 2 to an EcoBase soap-client.php service that did not answer. Conversely the button is labelled 'Machine-readable source' on webs whose link is an ordinary paper page.
+- **Proposed fix:** Link the paper as the source and offer the data file as a second link; label each for what it is.
+
+### F089. Prey and predator counts do not match the drawn links
+
+- **Where:** huizache-caimanero,sao-paulo-tide-pool-cgp3,sao-paulo-tide-pool-pgubp3
+- **Evidence:** huizache ariids: 'broadest diet in the web (19 prey groups)', drawn 17; centropomids: 'across 16 prey groups', drawn 15. cgp3 polychaetes: 'eaten by six consumer taxa', drawn 4 (the same text later says 4). pgubp3 zooplankton: 'eaten by eight consumers', drawn 7 (the same text later says 7).
+- **Proposed fix:** Use the drawn counts, or say that the first number counts source taxa.
+
+### F090. Decomposers placed at level 1 here but at level 2 elsewhere
+
+- **Where:** high-himalaya-aeolian,midtdalsbreen-pioneer,nepenthes-albomarginata-web,chatham-rise
+- **Evidence:** These four webs draw fungi or bacteria feeding on dead matter but place them at trophic level 1. high-himalaya fungi says this is the 'decomposer convention used throughout this atlas'. It is not: 41 fungi/bacteria nodes with recorded or implied food sit at 2.0, for example hainich-beech-soil, rasca-forest-soil, shortgrass-prairie, white-river-peatland-soils. The twin web nepenthes-ampullaria-web places the same bacteria and protozoa at 2.0.
+- **Proposed fix:** Use level 2 for decomposers with drawn food, or remove the 'throughout this atlas' claim.
+
+### F091. Trophic levels that do not fit the web's own links, not mentioned
+
+- **Where:** gulf-of-california-islands,gazi-bay,mont-saint-michel-bay
+- **Evidence:** Level computed as 1 + mean level of drawn foods versus level shown: gulf-of-california-islands coyote 2.7 vs 4.4 (its drawn foods are marine animals 2.4 and carrion 1.0), shore-birds 3.1 vs 4.0, beached-carrion shown at 1.0 although it is dead animals. gazi-bay cephalopods 3.28 vs 2.1 (40% benthic invertebrates, 22% fish and crabs). mont-saint-michel-bay carnivorous-macrobenthos 2.83 vs 2.08 (20% adult fish, 20% other animals). The last two are printed in the sources (the first of them could not be opened) and do not follow from the printed diets; northern-oman-sea flags the same kind of source problem, these do not.
+- **Proposed fix:** Add one sentence to each note, and recompute the coyote and land-bird levels.
+
+### F093. The same insects are placed at different levels in three webs from one paper
+
+- **Where:** herschel-island-tundra,yamal-tundra-web,nenets-tundra
+- **Evidence:** Arthropods have no recorded food in all three. herschel-island-tundra puts them at trophic level 1.0 beside the plants; yamal-tundra-web and nenets-tundra put them at 2 'because they are animals'. This also lowers shorebirds and passerines at Herschel to 2.0 and needs a KNOWN_EXCEPTIONS entry.
+- **Proposed fix:** Place Herschel arthropods at 2 and recompute, then drop the exception.
+
+### F094. Research files point to old file locations
+
+- **Where:** 142 research files in blocked/, implemented/, researched/
+- **Evidence:** 185 paths inside 142 research files do not exist any more, for example researched/tundra-boreal.md (6 files), researched/netherlands.md, researched/nile-lower-egypt.md. The files were moved to implemented/ or blocked/ and the cross-references inside them were not updated. ECOSYSTEMS.md:185 has the same fault (researched/north-america-great-plains.md).
+- **Proposed fix:** Update the paths with a script when files are archived.
