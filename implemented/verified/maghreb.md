@@ -1,6 +1,6 @@
 # Verification — Maghreb (Morocco, Western Sahara, Algeria, Tunisia) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/maghreb.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `verified/maghreb-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/maghreb.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `implemented/researched/maghreb-research.md`)
 **Ledger cross-check:** all **4** Maghreb rows in `ECOSYSTEMS.md` §11 (lines 817–820) exist and match `researched/maghreb.md`: `gulf-of-gabes-ecopath` (Tier 2, score 11) and 3 appendix rows (`morocco-atlantic-ecopath-1985`, `moroccan-mediterranean-ewe`, `nador-lagoon-ecopath`). No extra Maghreb rows exist in the ledger.
 **Stance:** research treated as wrong until proven right. The Tier 2 candidate received a **full matrix audit** (diet links, self-loops, `diet_imp` Import, `detritus_fate` flag, `group_seq` mapping, trophic-level cross-check against official balanced `tl`, isolation/topology, a concrete 41→25 whole-group merge and `simulateRemoval` cascade port). Appendix rows were checked at record-only depth, except `moroccan-mediterranean-ewe` where Stage 1's specific local-retry URL was fetched and the full PDF read to close the local-retry question definitively.
 
@@ -216,11 +216,11 @@
 ## Ledger & conveyor actions (this stage)
 
 - `ECOSYSTEMS.md` §11 lines 817–820 updated:
-  - `gulf-of-gabes-ecopath` (Tier column stays `2`): Verified column → `verified (full matrix audit) — verified/maghreb.md (...)` with exact mirror commit/sha256, self-loop and `diet_imp` caveats, story/pin corrections.
-  - 3 appendix rows (Tier columns left unchanged per house precedent): Verified column → `confirmed (record only...) — verified/maghreb.md (...)` with the verified corrections (self-loop counts for 654; OGS local-retry closed with no numeric diet matrix + proprietary license for Aboussalam; multi-habitat/period scope & closed access for Bocci).
-  - All **4** Researched-column paths updated from `researched — researched/maghreb.md` to `researched — verified/maghreb-research.md`. Implemented columns untouched (`—` for all 4). `implemented/` untouched.
+  - `gulf-of-gabes-ecopath` (Tier column stays `2`): Verified column → `verified (full matrix audit) — implemented/verified/maghreb.md (...)` with exact mirror commit/sha256, self-loop and `diet_imp` caveats, story/pin corrections.
+  - 3 appendix rows (Tier columns left unchanged per house precedent): Verified column → `confirmed (record only...) — implemented/verified/maghreb.md (...)` with the verified corrections (self-loop counts for 654; OGS local-retry closed with no numeric diet matrix + proprietary license for Aboussalam; multi-habitat/period scope & closed access for Bocci).
+  - All **4** Researched-column paths updated from `researched — researched/maghreb.md` to `researched — implemented/researched/maghreb-research.md`. Implemented columns untouched (`—` for all 4). `implemented/` untouched.
   - **No `blocked` rows added.**
-- `REGION-CANDIDATES.md` row 306 (`maghreb`) status path updated to point at `verified/maghreb-research.md` + `verified/maghreb.md` so no dangling `researched/maghreb.md` reference remains.
-- Conveyor move: `researched/maghreb.md` → `verified/maghreb-research.md` (normal `verified/` destination because 1 actionable verified Tier 2 candidate survives; `blocked/` conveyor exception does not apply).
+- `REGION-CANDIDATES.md` row 306 (`maghreb`) status path updated to point at `implemented/researched/maghreb-research.md` + `implemented/verified/maghreb.md` so no dangling `researched/maghreb.md` reference remains.
+- Conveyor move: `researched/maghreb.md` → `implemented/researched/maghreb-research.md` (normal `verified/` destination because 1 actionable verified Tier 2 candidate survives; `blocked/` conveyor exception does not apply).
 
 **Next:** run `/foodweb-implement` in a new chat for **`gulf-of-gabes-ecopath`** (EcoBase 739 from pinned GitHub mirror at commit `7b2989fa2afce05130a198f67901d94c48cf7eec` — do **not** try live `ecobase.org`; map by `group_seq`; omit 9 self-loops → 404 raw off-diag links; omit `diet_imp` Import without renormalization and record `metrics.import` for bluefin 0.42, small tuna 0.40, seabirds 0.143; aggregate 41 → 15–25 whole source groups only with Q = B×Q/B pooling weights, keeping Alien shrimps and Sharks distinct; feature zooplankton/low-TL keystone + bottom-trawl/detritus-coupling story with verified 6-collapse zooplankton-removal cascade, not a Posidonia-dominance story; disclose model box center pin 11.803°E, 34.318°N and 2000–2005 model period). The 3 appendix rows stay appendix; do not implement `moroccan-mediterranean-ewe` from heatmap Fig. 2.
