@@ -1,0 +1,1433 @@
+{
+  "meta": {
+    "id": "icelandic-waters-ecopath",
+    "name": "Icelandic Waters",
+    "location": "Seas around Iceland, North Atlantic",
+    "biome": "marine",
+    "lat": 65.0,
+    "lng": -25.0,
+    "provenance": "composite",
+    "tagline": "Capelin carries the wealth of the plankton to Iceland’s cod, while sand eels feed its seabirds",
+    "citations": [
+      "Sonjudóttir, A., Sturludóttir, E. & Elvarsson, B.Þ. (2024). Modelling the food web in Icelandic waters. Marine and Freshwater Research Institute, Hafnarfjörður, report HV 2024-08. https://www.hafogvatn.is/static/research/files/modelling-the-food-web-in-icelandic-waters.pdf"
+    ],
+    "sourceUrl": "https://www.hafogvatn.is/static/research/files/modelling-the-food-web-in-icelandic-waters.pdf",
+    "licenseNote": "Source & rights: Sonjudóttir, Sturludóttir & Elvarsson (2024), a free report of Iceland’s Marine and Freshwater Research Institute. The diets are its Tables 30, 31 and 32. Trophic levels, biomass and eating rates are its Table 29.\nWhich model: the balanced model, which stands for the year 1996. Its diets draw on stomachs collected from 1979 to 2022. Mackerel is not in it, because it arrived later.\nNodes: the 38 source groups are pooled into 25 nodes. Each source group is in exactly one node. Prey shares are added, and predator diets are averaged by how much each group eats.\nLinks: 204 weighted edges, none qualitative. Food eaten within a node is left out: Atlantic cod 2.579%, Haddock 0.2929%, Saithe 0.02494%, Greenland halibut & other flatfishes 0.5188%, Redfish 0.2524%, Blue whiting 0.4928%, Sharks, skates & rays 0.8412%, Other bottom fishes 14.34%, Shrimps, lobsters & crabs 1.035%, Seabed animals 18.48%, Large zooplankton 5%. 10 shares under 0.005% round to zero and are also left out: Atlantic cod eats Small zooplankton; Haddock eats Saithe; Haddock eats Sharks, skates & rays; Haddock eats Small zooplankton; Greenland halibut & other flatfishes eats Small zooplankton; Redfish eats Saithe; Redfish eats Small zooplankton; Blue whiting eats Jellyfish & arrow worms; Other bottom fishes eats Small zooplankton; Toothed whales & dolphins eats Redfish.\nWeights are not rescaled, so drawn diets add up to 0.82–1.00. The printed diet of Greenland halibut adds up to 0.99 in the report itself.\nTrophic levels: taken from the source. A pooled node has the average of its members, weighted by how much they eat. For seabirds the report prints 4.43, but its own diet table gives 4.59. The printed value is used.\nBiomass: thousand tonnes in the whole area, not per square kilometre.\nPin: a point on the shelf west of Iceland. The model covers the waters around the whole country.\nBadge: composite. Most fish diets come from the institute’s own stomach samples, but the report fills gaps from other studies, and the authors adjusted some diets to balance the model.",
+    "curator": "Food Web Explorer contributors (AI-assisted curation)",
+    "dateCurated": "2026-12-27"
+  },
+  "nodes": [
+    {
+      "id": "seals",
+      "displayName": "Harbour & grey seals",
+      "kind": "functional-group",
+      "trophicLevel": 5.09,
+      "functionalRole": "top-consumer",
+      "description": "Seals of the coast. They sit at the top of this web and take 36.14% of their food from cod. Functional group pooling both species, called pinnipeds in the source. Biomass metric: 2.093 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Atlantic cod 36.14%, Other bottom fishes 18.91%, Sand eels 16.27%, Saithe 9.8%, Greenland halibut & other flatfishes 7.916%, Redfish 4.028%, Herring 3.814%, Capelin 2.149%, Haddock 0.971%. Trophic level 5.09 comes from the source.",
+      "metrics": {
+        "biomass": 2.093
+      },
+      "layout": {
+        "x": 32,
+        "y": 94.0
+      }
+    },
+    {
+      "id": "toothed-whales",
+      "displayName": "Toothed whales & dolphins",
+      "kind": "functional-group",
+      "trophicLevel": 4.57,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups: harbour porpoise with northern bottlenose whale, and killer whale with pilot whale and two dolphins. Biomass metric: 119.843 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Squid 77.54%, Herring 15.45%, Blue whiting 1.865%, Atlantic cod 1.223%, Lanternfishes & other small fishes 0.9638%, Shrimps, lobsters & crabs 0.9624%, Capelin 0.8852%, Saithe 0.8218%, Haddock 0.2447%, Sand eels 0.0269%, Other bottom fishes 0.02%. Trophic level 4.57 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 119.843
+      },
+      "layout": {
+        "x": 28,
+        "y": 83.1
+      }
+    },
+    {
+      "id": "seabirds",
+      "displayName": "Seabirds",
+      "kind": "functional-group",
+      "trophicLevel": 4.43,
+      "functionalRole": "top-consumer",
+      "description": "Puffins, guillemots, fulmars, kittiwakes, razorbills and cormorants. Sand eels are 44% of their food. Functional group pooling all of them, as the source does. Biomass metric: 2.501 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Sand eels 44%, Capelin 23.34%, Other bottom fishes 11.77%, Saithe 5.026%, Krill & mysid shrimps 4.22%, Atlantic cod 2.873%, Greenland halibut & other flatfishes 2.633%, Lanternfishes & other small fishes 1.739%, Large zooplankton 1.363%, Squid 1.197%, Blue whiting 1.018%, Herring 0.3362%, Redfish 0.2236%, Seabed animals 0.1157%, Shrimps, lobsters & crabs 0.09435%, Haddock 0.0414%, Jellyfish & arrow worms 0.00763%. Trophic level 4.43 comes from the source.",
+      "metrics": {
+        "biomass": 2.501
+      },
+      "layout": {
+        "x": 53,
+        "y": 80.1
+      }
+    },
+    {
+      "id": "cod",
+      "displayName": "Atlantic cod",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.39,
+      "functionalRole": "top-consumer",
+      "description": "The fish that built modern Iceland (Gadus morhua). Capelin is 54.79% of its food. Life-stage group of two pooled source groups: young cod up to three years old, and older cod. Biomass metric: 683.146 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Capelin 54.79%, Shrimps, lobsters & crabs 13.2%, Krill & mysid shrimps 6.668%, Other bottom fishes 3.435%, Sand eels 2.948%, Herring 2.923%, Large zooplankton 2.601%, Blue whiting 2.099%, Seabed animals 1.972%, Greenland halibut & other flatfishes 1.862%, Haddock 1.581%, Jellyfish & arrow worms 1.337%, Redfish 1.067%, Lanternfishes & other small fishes 0.6429%, Squid 0.1645%, Saithe 0.1075%, Sharks, skates & rays 0.01823%. The table also gives 2.579% of feeding within the group itself, which is not drawn. Trophic level 4.39 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Gadus morhua"
+      ],
+      "metrics": {
+        "biomass": 683.146
+      },
+      "layout": {
+        "x": 79,
+        "y": 79.3
+      }
+    },
+    {
+      "id": "saithe",
+      "displayName": "Saithe",
+      "kind": "life-stage-group",
+      "trophicLevel": 4.32,
+      "functionalRole": "top-consumer",
+      "description": "A fast relative of the cod (Pollachius virens). Life-stage group of two pooled source groups: young and adult saithe. Biomass metric: 182.131 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Capelin 39.86%, Krill & mysid shrimps 20.59%, Sand eels 15.69%, Other bottom fishes 6.192%, Blue whiting 5.256%, Herring 4.695%, Lanternfishes & other small fishes 2.329%, Large zooplankton 1.945%, Haddock 1.131%, Shrimps, lobsters & crabs 0.9064%, Squid 0.3681%, Jellyfish & arrow worms 0.3108%, Atlantic cod 0.2838%, Seabed animals 0.2468%, Redfish 0.1333%, Greenland halibut & other flatfishes 0.04064%. The table also gives 0.02494% of feeding within the group itself, which is not drawn. Trophic level 4.32 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Pollachius virens"
+      ],
+      "metrics": {
+        "biomass": 182.131
+      },
+      "layout": {
+        "x": 64,
+        "y": 77.8
+      }
+    },
+    {
+      "id": "sharks-skates-rays",
+      "displayName": "Sharks, skates & rays",
+      "kind": "functional-group",
+      "trophicLevel": 4.24,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: large sharks such as the Greenland shark, small sharks, and skates with rays. Biomass metric: 56 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Shrimps, lobsters & crabs 14.54%, Other bottom fishes 14.42%, Capelin 11.44%, Seabed animals 9.688%, Krill & mysid shrimps 9.084%, Blue whiting 7.932%, Large zooplankton 7.23%, Redfish 6.385%, Herring 3.309%, Sand eels 3.097%, Atlantic cod 2.556%, Squid 2.43%, Lanternfishes & other small fishes 2.08%, Saithe 1.943%, Greenland halibut & other flatfishes 1.68%, Jellyfish & arrow worms 1.212%, Haddock 0.133%. The table also gives 0.8412% of feeding within the group itself, which is not drawn. Trophic level 4.24 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 56.0
+      },
+      "layout": {
+        "x": 90,
+        "y": 76.1
+      }
+    },
+    {
+      "id": "halibut-flatfishes",
+      "displayName": "Greenland halibut & other flatfishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.08,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling two source groups: Greenland halibut, a deep-water hunter, and flatfishes such as plaice, dab and Atlantic halibut. Biomass metric: 377.993 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Seabed animals 34.74%, Capelin 23.56%, Sand eels 8.632%, Other bottom fishes 6.421%, Blue whiting 6.042%, Shrimps, lobsters & crabs 5.526%, Krill & mysid shrimps 4.628%, Herring 4.509%, Squid 2.824%, Large zooplankton 0.9875%, Redfish 0.378%, Lanternfishes & other small fishes 0.3476%, Atlantic cod 0.1558%, Sharks, skates & rays 0.1528%, Saithe 0.1182%, Haddock 0.0729%, Jellyfish & arrow worms 0.03121%. The table also gives 0.5188% of feeding within the group itself, which is not drawn. Trophic level 4.08 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 377.993
+      },
+      "layout": {
+        "x": 11,
+        "y": 72.8
+      }
+    },
+    {
+      "id": "other-bottom-fishes",
+      "displayName": "Other bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 4.05,
+      "functionalRole": "top-consumer",
+      "description": "Functional group pooling three source groups: other fishes of the cod family (whiting, ling, blue ling and tusk), other bottom fishes sold at market (such as wolffish and monkfish), and small ones such as eelpouts and sculpins. Biomass metric: 972.175 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 21.37%, Shrimps, lobsters & crabs 21.04%, Jellyfish & arrow worms 9.225%, Capelin 8.079%, Seabed animals 7.42%, Large zooplankton 5.119%, Squid 3.272%, Herring 1.8%, Atlantic cod 1.587%, Blue whiting 1.51%, Redfish 1.485%, Greenland halibut & other flatfishes 1.06%, Lanternfishes & other small fishes 0.9406%, Sand eels 0.7228%, Haddock 0.5965%, Sharks, skates & rays 0.2423%, Saithe 0.1868%. The table also gives 14.34% of feeding within the group itself, which is not drawn. Trophic level 4.05 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 972.175
+      },
+      "layout": {
+        "x": 37,
+        "y": 72.1
+      }
+    },
+    {
+      "id": "haddock",
+      "displayName": "Haddock",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "A bottom feeder (Melanogrammus aeglefinus). Life-stage group of two pooled source groups: young and adult haddock. Biomass metric: 148.305 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Seabed animals 35.63%, Capelin 29.76%, Krill & mysid shrimps 9.418%, Shrimps, lobsters & crabs 8.286%, Sand eels 6.725%, Large zooplankton 3.034%, Squid 1.375%, Lanternfishes & other small fishes 1.221%, Other bottom fishes 1.006%, Jellyfish & arrow worms 0.9625%, Herring 0.6994%, Greenland halibut & other flatfishes 0.48%, Redfish 0.4706%, Atlantic cod 0.4472%, Blue whiting 0.1761%. The table also gives 0.2929% of feeding within the group itself, which is not drawn. Trophic level 3.89 is the average of its members in the source, weighted by how much they eat.",
+      "alsoKnownAs": [
+        "Melanogrammus aeglefinus"
+      ],
+      "metrics": {
+        "biomass": 148.305
+      },
+      "layout": {
+        "x": 67,
+        "y": 68.8
+      }
+    },
+    {
+      "id": "redfishes",
+      "displayName": "Redfish",
+      "kind": "functional-group",
+      "trophicLevel": 3.89,
+      "functionalRole": "intermediate-consumer",
+      "description": "Red, slow-growing fishes. Functional group pooling three species of the genus Sebastes, as the source does. Biomass metric: 496.681 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 39.77%, Capelin 13.44%, Shrimps, lobsters & crabs 12.56%, Large zooplankton 9.138%, Lanternfishes & other small fishes 5.812%, Other bottom fishes 4.356%, Sand eels 3.746%, Jellyfish & arrow worms 2.794%, Squid 2.679%, Blue whiting 2.33%, Seabed animals 1.085%, Haddock 0.9857%, Herring 0.8163%, Atlantic cod 0.1386%, Greenland halibut & other flatfishes 0.08819%. The table also gives 0.2524% of feeding within the group itself, which is not drawn. Trophic level 3.89 comes from the source.",
+      "metrics": {
+        "biomass": 496.681
+      },
+      "layout": {
+        "x": 93,
+        "y": 68.8
+      }
+    },
+    {
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
+      "kind": "functional-group",
+      "trophicLevel": 3.73,
+      "functionalRole": "top-consumer",
+      "description": "Giants that strain their food from the water. Functional group pooling two source groups: minke whale, and the larger blue, fin, sei and humpback whales. Biomass metric: 505.746 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 65.26%, Capelin 18.29%, Large zooplankton 9.027%, Sand eels 7.107%, Atlantic cod 0.1364%, Herring 0.1364%, Other bottom fishes 0.04585%. Trophic level 3.73 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 505.746
+      },
+      "layout": {
+        "x": 14,
+        "y": 65.4
+      }
+    },
+    {
+      "id": "capelin",
+      "displayName": "Capelin",
+      "kind": "species",
+      "trophicLevel": 3.61,
+      "functionalRole": "intermediate-consumer",
+      "description": "A small silver fish of cold water (Mallotus villosus). It turns plankton into food for cod, saithe, haddock and seabirds. Biomass metric: 1764.06 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Large zooplankton 92%, Krill & mysid shrimps 8%. Trophic level 3.61 comes from the source.",
+      "alsoKnownAs": [
+        "Mallotus villosus"
+      ],
+      "metrics": {
+        "biomass": 1764.055
+      },
+      "layout": {
+        "x": 36,
+        "y": 62.9
+      }
+    },
+    {
+      "id": "herring",
+      "displayName": "Herring",
+      "kind": "species",
+      "trophicLevel": 3.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "A plankton eater that swims in great schools (Clupea harengus). Biomass metric: 322.215 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Large zooplankton 54.53%, Krill & mysid shrimps 38.11%, Seabed animals 2.53%, Capelin 2.462%, Small zooplankton 0.9394%, Sand eels 0.8996%, Shrimps, lobsters & crabs 0.3703%, Jellyfish & arrow worms 0.1581%. Trophic level 3.56 comes from the source.",
+      "alsoKnownAs": [
+        "Clupea harengus"
+      ],
+      "metrics": {
+        "biomass": 322.215
+      },
+      "layout": {
+        "x": 25,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "blue-whiting",
+      "displayName": "Blue whiting",
+      "kind": "species",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "An open-water traveller (Micromesistius poutassou). 89.15% of its food is krill. The source calls this group migratory fish and lists this one species in it. Biomass metric: 600 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 89.15%, Large zooplankton 8.716%, Capelin 0.7855%, Lanternfishes & other small fishes 0.4713%, Seabed animals 0.2002%, Shrimps, lobsters & crabs 0.1787%. The table also gives 0.4928% of feeding within the group itself, which is not drawn. Trophic level 3.45 comes from the source.",
+      "alsoKnownAs": [
+        "Micromesistius poutassou"
+      ],
+      "metrics": {
+        "biomass": 600.0
+      },
+      "layout": {
+        "x": 76,
+        "y": 59.5
+      }
+    },
+    {
+      "id": "sand-eels",
+      "displayName": "Sand eels",
+      "kind": "functional-group",
+      "trophicLevel": 3.45,
+      "functionalRole": "intermediate-consumer",
+      "description": "Thin little fishes that hide in sand, the main food of the seabirds here. Functional group pooling three species, as the source does. Biomass metric: 1626.25 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 80.39%, Large zooplankton 19.61%. Trophic level 3.45 comes from the source.",
+      "metrics": {
+        "biomass": 1626.254
+      },
+      "layout": {
+        "x": 6,
+        "y": 59.5
+      }
+    },
+    {
+      "id": "small-fishes",
+      "displayName": "Lanternfishes & other small fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.5,
+      "functionalRole": "intermediate-consumer",
+      "description": "Pearlside, polar cod, lanternfishes and other small fishes of open water. Functional group pooling all of them, called small pelagic fish in the source. Biomass metric: 959.937 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Krill & mysid shrimps 52%, Large zooplankton 45%, Small zooplankton 3%. Trophic level 3.50 comes from the source.",
+      "metrics": {
+        "biomass": 959.937
+      },
+      "layout": {
+        "x": 46,
+        "y": 60.6
+      }
+    },
+    {
+      "id": "squid",
+      "displayName": "Squid",
+      "kind": "functional-group",
+      "trophicLevel": 3.56,
+      "functionalRole": "intermediate-consumer",
+      "description": "Food for the toothed whales, which take 77.54% of their diet from squid. Functional group pooling all cephalopods, as the source does. Biomass metric: 405.518 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Large zooplankton 62.1%, Krill & mysid shrimps 15.42%, Small zooplankton 15.42%, Lanternfishes & other small fishes 7.056%. Trophic level 3.56 comes from the source.",
+      "metrics": {
+        "biomass": 405.518
+      },
+      "layout": {
+        "x": 94,
+        "y": 61.8
+      }
+    },
+    {
+      "id": "jellyfish",
+      "displayName": "Jellyfish & arrow worms",
+      "kind": "functional-group",
+      "trophicLevel": 3.3,
+      "functionalRole": "intermediate-consumer",
+      "description": "Soft, drifting hunters. Functional group pooling all of them, called gelatinous zooplankton in the source. Biomass metric: 35.987 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Large zooplankton 32.66%, Small zooplankton 32.66%, Phytoplankton 16.33%, Shrimps, lobsters & crabs 8.182%, Squid 8.175%, Seabed animals 1.999%. Trophic level 3.30 comes from the source.",
+      "metrics": {
+        "biomass": 35.987
+      },
+      "layout": {
+        "x": 59,
+        "y": 56.4
+      }
+    },
+    {
+      "id": "shrimps-lobsters-crabs",
+      "displayName": "Shrimps, lobsters & crabs",
+      "kind": "functional-group",
+      "trophicLevel": 2.72,
+      "functionalRole": "intermediate-consumer",
+      "description": "Functional group pooling three source groups: shrimps, Norway lobster, and other lobsters and crabs. Shrimps make up nearly all of the mass. Biomass metric: 1135.17 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Detritus 28.64%, Seabed animals 28.62%, Phytoplankton 25.12%, Large zooplankton 13.38%, Other bottom fishes 3.218%. The table also gives 1.035% of feeding within the group itself, which is not drawn. Trophic level 2.72 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 1135.168
+      },
+      "layout": {
+        "x": 71,
+        "y": 44.2
+      }
+    },
+    {
+      "id": "large-zooplankton",
+      "displayName": "Large zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.63,
+      "functionalRole": "intermediate-consumer",
+      "description": "Copepods and other drifting animals over 2 millimetres long. Functional group pooling all of them, as the source does. Biomass metric: 8831.37 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Small zooplankton 55%, Phytoplankton 25%, Detritus 15%. The table also gives 5% of feeding within the group itself, which is not drawn. Trophic level 2.63 comes from the source.",
+      "metrics": {
+        "biomass": 8831.366
+      },
+      "layout": {
+        "x": 60,
+        "y": 42.3
+      }
+    },
+    {
+      "id": "krill",
+      "displayName": "Krill & mysid shrimps",
+      "kind": "functional-group",
+      "trophicLevel": 2.41,
+      "functionalRole": "intermediate-consumer",
+      "description": "Shrimp-like drifters eaten by most fishes and by the great whales. Functional group pooling krill and mysids, called krill in the source. Biomass metric: 7407.26 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Phytoplankton 50%, Large zooplankton 25%, Detritus 25%. Trophic level 2.41 comes from the source.",
+      "metrics": {
+        "biomass": 7407.259
+      },
+      "layout": {
+        "x": 37,
+        "y": 37.6
+      }
+    },
+    {
+      "id": "seabed-animals",
+      "displayName": "Seabed animals",
+      "kind": "functional-group",
+      "trophicLevel": 2.21,
+      "functionalRole": "primary-consumer",
+      "description": "Snails, clams, worms, starfish, sea urchins and others. Functional group pooling two source groups: animals living on the seabed, and animals living in it. Biomass metric: 16308.3 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Detritus 73.11%, Phytoplankton 8.402%. The table also gives 18.48% of feeding within the group itself, which is not drawn. Trophic level 2.21 is the average of its members in the source, weighted by how much they eat.",
+      "metrics": {
+        "biomass": 16308.338
+      },
+      "layout": {
+        "x": 67,
+        "y": 33.4
+      }
+    },
+    {
+      "id": "small-zooplankton",
+      "displayName": "Small zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
+      "description": "Drifting animals under 2 millimetres long, which live almost entirely on algae. Functional group pooling all of them, as the source does. Biomass metric: 6653.24 thousand tonnes (Table 29 of the source). Diet by weight, from Tables 30–32 of the source: Phytoplankton 95%, Detritus 5%. Trophic level 2.00 comes from the source.",
+      "metrics": {
+        "biomass": 6653.24
+      },
+      "layout": {
+        "x": 41,
+        "y": 29.0
+      }
+    },
+    {
+      "id": "phytoplankton",
+      "displayName": "Phytoplankton",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Drifting microscopic algae. Functional group pooling all of it, as the source does. Biomass metric: 12151 thousand tonnes (Table 29 of the source). Trophic level 1 by definition.",
+      "metrics": {
+        "biomass": 12151.0
+      },
+      "layout": {
+        "x": 63,
+        "y": 8.0
+      }
+    },
+    {
+      "id": "detritus",
+      "displayName": "Detritus",
+      "kind": "functional-group",
+      "trophicLevel": 1.0,
+      "functionalRole": "detritus",
+      "description": "Dead matter from all living things. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "layout": {
+        "x": 37,
+        "y": 8.0
+      }
+    }
+  ],
+  "edges": [
+    {
+      "prey": "haddock",
+      "predator": "cod",
+      "weight": 0.0158
+    },
+    {
+      "prey": "saithe",
+      "predator": "cod",
+      "weight": 0.0011
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "cod",
+      "weight": 0.0186
+    },
+    {
+      "prey": "redfishes",
+      "predator": "cod",
+      "weight": 0.0107
+    },
+    {
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.0292
+    },
+    {
+      "prey": "capelin",
+      "predator": "cod",
+      "weight": 0.5479
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "cod",
+      "weight": 0.021
+    },
+    {
+      "prey": "sharks-skates-rays",
+      "predator": "cod",
+      "weight": 0.0002
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "cod",
+      "weight": 0.132
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "cod",
+      "weight": 0.0295
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "cod",
+      "weight": 0.0344
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "cod",
+      "weight": 0.0064
+    },
+    {
+      "prey": "squid",
+      "predator": "cod",
+      "weight": 0.0016
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "cod",
+      "weight": 0.0197
+    },
+    {
+      "prey": "krill",
+      "predator": "cod",
+      "weight": 0.0667
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "cod",
+      "weight": 0.0134
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cod",
+      "weight": 0.026
+    },
+    {
+      "prey": "cod",
+      "predator": "haddock",
+      "weight": 0.0045
+    },
+    {
+      "prey": "redfishes",
+      "predator": "haddock",
+      "weight": 0.0047
+    },
+    {
+      "prey": "herring",
+      "predator": "haddock",
+      "weight": 0.007
+    },
+    {
+      "prey": "capelin",
+      "predator": "haddock",
+      "weight": 0.2976
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "haddock",
+      "weight": 0.0018
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "haddock",
+      "weight": 0.0048
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "haddock",
+      "weight": 0.0829
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "haddock",
+      "weight": 0.0673
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "haddock",
+      "weight": 0.0101
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "haddock",
+      "weight": 0.0122
+    },
+    {
+      "prey": "squid",
+      "predator": "haddock",
+      "weight": 0.0138
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "haddock",
+      "weight": 0.3563
+    },
+    {
+      "prey": "krill",
+      "predator": "haddock",
+      "weight": 0.0942
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "haddock",
+      "weight": 0.0096
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "haddock",
+      "weight": 0.0303
+    },
+    {
+      "prey": "cod",
+      "predator": "saithe",
+      "weight": 0.0028
+    },
+    {
+      "prey": "haddock",
+      "predator": "saithe",
+      "weight": 0.0113
+    },
+    {
+      "prey": "redfishes",
+      "predator": "saithe",
+      "weight": 0.0013
+    },
+    {
+      "prey": "herring",
+      "predator": "saithe",
+      "weight": 0.0469
+    },
+    {
+      "prey": "capelin",
+      "predator": "saithe",
+      "weight": 0.3986
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "saithe",
+      "weight": 0.0526
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "saithe",
+      "weight": 0.0004
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "saithe",
+      "weight": 0.1569
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "saithe",
+      "weight": 0.0619
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "saithe",
+      "weight": 0.0233
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "saithe",
+      "weight": 0.0091
+    },
+    {
+      "prey": "squid",
+      "predator": "saithe",
+      "weight": 0.0037
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "saithe",
+      "weight": 0.0025
+    },
+    {
+      "prey": "krill",
+      "predator": "saithe",
+      "weight": 0.2059
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "saithe",
+      "weight": 0.0031
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "saithe",
+      "weight": 0.0194
+    },
+    {
+      "prey": "cod",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0016
+    },
+    {
+      "prey": "haddock",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0007
+    },
+    {
+      "prey": "saithe",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0012
+    },
+    {
+      "prey": "redfishes",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0038
+    },
+    {
+      "prey": "herring",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0451
+    },
+    {
+      "prey": "capelin",
+      "predator": "halibut-flatfishes",
+      "weight": 0.2356
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0604
+    },
+    {
+      "prey": "sharks-skates-rays",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0015
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0553
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0863
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0642
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0035
+    },
+    {
+      "prey": "squid",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0282
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "halibut-flatfishes",
+      "weight": 0.3474
+    },
+    {
+      "prey": "krill",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0463
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0003
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "halibut-flatfishes",
+      "weight": 0.0099
+    },
+    {
+      "prey": "cod",
+      "predator": "redfishes",
+      "weight": 0.0014
+    },
+    {
+      "prey": "haddock",
+      "predator": "redfishes",
+      "weight": 0.0099
+    },
+    {
+      "prey": "herring",
+      "predator": "redfishes",
+      "weight": 0.0082
+    },
+    {
+      "prey": "capelin",
+      "predator": "redfishes",
+      "weight": 0.1344
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "redfishes",
+      "weight": 0.0233
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "redfishes",
+      "weight": 0.0009
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "redfishes",
+      "weight": 0.0375
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "redfishes",
+      "weight": 0.0436
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "redfishes",
+      "weight": 0.0581
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "redfishes",
+      "weight": 0.1256
+    },
+    {
+      "prey": "squid",
+      "predator": "redfishes",
+      "weight": 0.0268
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "redfishes",
+      "weight": 0.0108
+    },
+    {
+      "prey": "krill",
+      "predator": "redfishes",
+      "weight": 0.3977
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "redfishes",
+      "weight": 0.0279
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "redfishes",
+      "weight": 0.0914
+    },
+    {
+      "prey": "capelin",
+      "predator": "herring",
+      "weight": 0.0246
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "herring",
+      "weight": 0.009
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "herring",
+      "weight": 0.0253
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "herring",
+      "weight": 0.0037
+    },
+    {
+      "prey": "krill",
+      "predator": "herring",
+      "weight": 0.3811
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "herring",
+      "weight": 0.0016
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "herring",
+      "weight": 0.5453
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "herring",
+      "weight": 0.0094
+    },
+    {
+      "prey": "capelin",
+      "predator": "blue-whiting",
+      "weight": 0.0079
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "blue-whiting",
+      "weight": 0.0047
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "blue-whiting",
+      "weight": 0.0018
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "blue-whiting",
+      "weight": 0.002
+    },
+    {
+      "prey": "krill",
+      "predator": "blue-whiting",
+      "weight": 0.8915
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "blue-whiting",
+      "weight": 0.0872
+    },
+    {
+      "prey": "krill",
+      "predator": "capelin",
+      "weight": 0.08
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "capelin",
+      "weight": 0.92
+    },
+    {
+      "prey": "cod",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0256
+    },
+    {
+      "prey": "haddock",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0013
+    },
+    {
+      "prey": "saithe",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0194
+    },
+    {
+      "prey": "redfishes",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0638
+    },
+    {
+      "prey": "herring",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0331
+    },
+    {
+      "prey": "capelin",
+      "predator": "sharks-skates-rays",
+      "weight": 0.1144
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0793
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0168
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "sharks-skates-rays",
+      "weight": 0.1454
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "sharks-skates-rays",
+      "weight": 0.031
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "sharks-skates-rays",
+      "weight": 0.1442
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0208
+    },
+    {
+      "prey": "squid",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0243
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0969
+    },
+    {
+      "prey": "krill",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0908
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0121
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sharks-skates-rays",
+      "weight": 0.0723
+    },
+    {
+      "prey": "cod",
+      "predator": "seals",
+      "weight": 0.3614
+    },
+    {
+      "prey": "haddock",
+      "predator": "seals",
+      "weight": 0.0097
+    },
+    {
+      "prey": "saithe",
+      "predator": "seals",
+      "weight": 0.098
+    },
+    {
+      "prey": "redfishes",
+      "predator": "seals",
+      "weight": 0.0403
+    },
+    {
+      "prey": "herring",
+      "predator": "seals",
+      "weight": 0.0381
+    },
+    {
+      "prey": "capelin",
+      "predator": "seals",
+      "weight": 0.0215
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "seals",
+      "weight": 0.0792
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "seals",
+      "weight": 0.1627
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "seals",
+      "weight": 0.1891
+    },
+    {
+      "prey": "cod",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0159
+    },
+    {
+      "prey": "haddock",
+      "predator": "other-bottom-fishes",
+      "weight": 0.006
+    },
+    {
+      "prey": "saithe",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0019
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0106
+    },
+    {
+      "prey": "redfishes",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0149
+    },
+    {
+      "prey": "herring",
+      "predator": "other-bottom-fishes",
+      "weight": 0.018
+    },
+    {
+      "prey": "capelin",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0808
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0151
+    },
+    {
+      "prey": "sharks-skates-rays",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0024
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "other-bottom-fishes",
+      "weight": 0.2104
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0072
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0094
+    },
+    {
+      "prey": "squid",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0327
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0742
+    },
+    {
+      "prey": "krill",
+      "predator": "other-bottom-fishes",
+      "weight": 0.2137
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0922
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "other-bottom-fishes",
+      "weight": 0.0512
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "shrimps-lobsters-crabs",
+      "weight": 0.0322
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "shrimps-lobsters-crabs",
+      "weight": 0.2862
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "shrimps-lobsters-crabs",
+      "weight": 0.1338
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "shrimps-lobsters-crabs",
+      "weight": 0.2512
+    },
+    {
+      "prey": "detritus",
+      "predator": "shrimps-lobsters-crabs",
+      "weight": 0.2864
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "squid",
+      "weight": 0.0706
+    },
+    {
+      "prey": "krill",
+      "predator": "squid",
+      "weight": 0.1542
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "squid",
+      "weight": 0.621
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "squid",
+      "weight": 0.1542
+    },
+    {
+      "prey": "krill",
+      "predator": "sand-eels",
+      "weight": 0.8039
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sand-eels",
+      "weight": 0.1961
+    },
+    {
+      "prey": "krill",
+      "predator": "small-fishes",
+      "weight": 0.52
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "small-fishes",
+      "weight": 0.45
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "small-fishes",
+      "weight": 0.03
+    },
+    {
+      "prey": "cod",
+      "predator": "seabirds",
+      "weight": 0.0287
+    },
+    {
+      "prey": "haddock",
+      "predator": "seabirds",
+      "weight": 0.0004
+    },
+    {
+      "prey": "saithe",
+      "predator": "seabirds",
+      "weight": 0.0503
+    },
+    {
+      "prey": "redfishes",
+      "predator": "seabirds",
+      "weight": 0.0022
+    },
+    {
+      "prey": "herring",
+      "predator": "seabirds",
+      "weight": 0.0034
+    },
+    {
+      "prey": "capelin",
+      "predator": "seabirds",
+      "weight": 0.2334
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "seabirds",
+      "weight": 0.0102
+    },
+    {
+      "prey": "halibut-flatfishes",
+      "predator": "seabirds",
+      "weight": 0.0263
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "seabirds",
+      "weight": 0.0009
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "seabirds",
+      "weight": 0.44
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "seabirds",
+      "weight": 0.1177
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "seabirds",
+      "weight": 0.0174
+    },
+    {
+      "prey": "squid",
+      "predator": "seabirds",
+      "weight": 0.012
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "seabirds",
+      "weight": 0.0012
+    },
+    {
+      "prey": "krill",
+      "predator": "seabirds",
+      "weight": 0.0422
+    },
+    {
+      "prey": "jellyfish",
+      "predator": "seabirds",
+      "weight": 0.0001
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.0136
+    },
+    {
+      "prey": "cod",
+      "predator": "toothed-whales",
+      "weight": 0.0122
+    },
+    {
+      "prey": "haddock",
+      "predator": "toothed-whales",
+      "weight": 0.0024
+    },
+    {
+      "prey": "saithe",
+      "predator": "toothed-whales",
+      "weight": 0.0082
+    },
+    {
+      "prey": "herring",
+      "predator": "toothed-whales",
+      "weight": 0.1545
+    },
+    {
+      "prey": "capelin",
+      "predator": "toothed-whales",
+      "weight": 0.0089
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "toothed-whales",
+      "weight": 0.0187
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "toothed-whales",
+      "weight": 0.0003
+    },
+    {
+      "prey": "small-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.0096
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "toothed-whales",
+      "weight": 0.0096
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "toothed-whales",
+      "weight": 0.0002
+    },
+    {
+      "prey": "squid",
+      "predator": "toothed-whales",
+      "weight": 0.7754
+    },
+    {
+      "prey": "cod",
+      "predator": "baleen-whales",
+      "weight": 0.0014
+    },
+    {
+      "prey": "herring",
+      "predator": "baleen-whales",
+      "weight": 0.0014
+    },
+    {
+      "prey": "capelin",
+      "predator": "baleen-whales",
+      "weight": 0.1829
+    },
+    {
+      "prey": "sand-eels",
+      "predator": "baleen-whales",
+      "weight": 0.0711
+    },
+    {
+      "prey": "other-bottom-fishes",
+      "predator": "baleen-whales",
+      "weight": 0.0005
+    },
+    {
+      "prey": "krill",
+      "predator": "baleen-whales",
+      "weight": 0.6526
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.0903
+    },
+    {
+      "prey": "shrimps-lobsters-crabs",
+      "predator": "jellyfish",
+      "weight": 0.0818
+    },
+    {
+      "prey": "squid",
+      "predator": "jellyfish",
+      "weight": 0.0818
+    },
+    {
+      "prey": "seabed-animals",
+      "predator": "jellyfish",
+      "weight": 0.02
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.3266
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "jellyfish",
+      "weight": 0.3266
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "jellyfish",
+      "weight": 0.1633
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "seabed-animals",
+      "weight": 0.084
+    },
+    {
+      "prey": "detritus",
+      "predator": "seabed-animals",
+      "weight": 0.7311
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "krill",
+      "weight": 0.25
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "krill",
+      "weight": 0.5
+    },
+    {
+      "prey": "detritus",
+      "predator": "krill",
+      "weight": 0.25
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.55
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.25
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-zooplankton",
+      "weight": 0.15
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-zooplankton",
+      "weight": 0.95
+    },
+    {
+      "prey": "detritus",
+      "predator": "small-zooplankton",
+      "weight": 0.05
+    }
+  ]
+}

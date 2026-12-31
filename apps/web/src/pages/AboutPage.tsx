@@ -695,6 +695,11 @@ const webSources = [
     href: 'https://doi.org/10.2307/1525',
     note: 'Jones 1950, Journal of Animal Ecology 19(2):159–174 (closed print; matrix via Mangal network 1524, dataset 140, https://mangal.io/api/v2/network/1524). 25 source categories kept 1:1 (15 genus-level and 10 broader-taxon or non-living basal functional groups) with 131 qualitative gut-content links (100% qualitative); empirical badge; Mangal false taxonomy links (Green algae → moth Archanara algae, Cladocera → snakefly Dilar nevadensis) ignored and unresolved Oreonectes label disclosed unmerged; structural TLs computed (1 omnivory inversion, Isoperla 2.89 eating Polycentropus 3.26, explained).',
   },
+  {
+    name: 'Icelandic Waters',
+    href: 'https://www.hafogvatn.is/static/research/files/modelling-the-food-web-in-icelandic-waters.pdf',
+    note: 'Sonjudóttir, Sturludóttir & Elvarsson 2024, report HV 2024-08 of the Marine and Freshwater Research Institute (open). Diets from Tables 30–32. 38 model groups are shown as 25 nodes with 204 weighted links. Composite badge, because gaps in the institute’s own stomach data were filled from other studies.',
+  },
 ]
 
 function ArrowUpRightIcon() {
