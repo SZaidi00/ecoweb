@@ -11,7 +11,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `welsh-dee-tributaries-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `yellowstone-thermal-spring` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `yorkshire-streams-percival-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `azerbaijan-tetrapod-mosaic` | **FAIL** | PARTIAL | FAIL | NEEDS FIXES | PASS |
+| `azerbaijan-tetrapod-mosaic` | **FAIL** | PASS | FAIL | NEEDS FIXES | PASS |
 | `ex-arable-heathland-succession` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `ithaca-dung-insect-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
@@ -87,7 +87,7 @@ Webs 101-110 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/grassland/azerbaijan-tetrapod-mosaic.json`: 25 nodes, 219 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. 431 species confirmed; 147 of 150 guild links are in TETRA-EU 1.0. The matrix actually used (Zenodo 5759911, data-empirical-nar.zip) still has to be opened; Zenodo is refusing this server
+- Source and links: PASS. Rebuilt from the map and diet files (Zenodo 5759911): 868 cells, 431 species, 11,377 species links, 497 within groups, 219 of 219 drawn links; pin equals the mean of the cells
 - Citations: FAIL. 2 dataset DOIs, incl. the source link, do not exist
 - Text: NEEDS FIXES. See F056, F085, F116, F118
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

@@ -7,7 +7,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `plymouth-rockpool-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `portuguese-continental-shelf` | **PASS** | PASS | PASS | PASS | PASS |
 | `portuguese-tide-pools` | **PASS** | PASS | PASS | PASS | PASS |
-| `potter-cove` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
+| `potter-cove` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `prince-william-sound` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
 | `rocas-atoll-reef` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `ross-sea-shelf-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
@@ -46,7 +46,7 @@ Webs 181-190 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/marine/potter-cove.json`: 23 nodes, 64 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. All 64 links are in the authors' later 648-link list (GitHub lsaravia/multiweb), so none is invented. Whether any link of the 2018 file is missing needs Appendix_A.xlsx (figshare 4498715)
+- Source and links: PASS. Rebuilt from the 2018 supplement (figshare 4498715): 309 rows, 219 name pairs, 88 names; 64 of 64 links, none missing
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

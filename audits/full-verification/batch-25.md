@@ -8,7 +8,7 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `cypress-wetland` | **PASS** | PASS | PASS | PASS | PASS |
 | `florida-keys-mangrove-island-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `grand-caricaie-cladietum-control` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
-| `hwange-plankton-metaweb` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
+| `hwange-plankton-metaweb` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `laramie-basin-saline-wetlands` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `los-monegros-salt-lakes` | **UNVERIFIED** | PARTIAL | PARTIAL | PARTIAL | PASS |
 | `middle-parana-floodplain` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
@@ -59,10 +59,12 @@ Webs 241-250 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/wetland/hwange-plankton-metaweb.json`: 20 nodes, 147 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. tinw_a_1935612_sm3842.txt (figshare 16661213, blocked here)
+- Source and links: NEEDS FIXES. All 2,537 cells rebuilt: 147 of 147 links match, levels right. Two text problems in the findings
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F133, F134
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F133 (Low): Note undercounts the links dropped by grouping
+- F134 (Medium): A calanoid copepod is probably filed under 'large rapacious cyclopoids'
 
 ## laramie-basin-saline-wetlands
 

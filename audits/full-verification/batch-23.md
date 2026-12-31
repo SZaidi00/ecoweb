@@ -10,8 +10,8 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 | `nepenthes-ampullaria-web` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `osa-wet-toad-carrion` | **FAIL** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `oxshott-pine-insect-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
-| `rasca-forest-soil` | **NEEDS FIXES** | PARTIAL | NEEDS FIXES | NEEDS FIXES | PASS |
-| `sumatra-rainforest-energy-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
+| `rasca-forest-soil` | **NEEDS FIXES** | PASS | NEEDS FIXES | NEEDS FIXES | PASS |
+| `sumatra-rainforest-energy-web` | **PASS** | PASS | PASS | PASS | PASS |
 | `team-tropical-mammal-webs` | **PASS** | PASS | PASS | PASS | PASS |
 | `trelease-woods-bird-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 
@@ -76,7 +76,7 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/rasca-forest-soil.json`: 16 nodes, 76 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: PARTIAL. Guild-to-group pooling matches Supplementary Table 5 (3/3/2/6/11/7 guilds) and every food type drawn is allowed there; plot ROM13 weights need figshare 31700881
+- Source and links: PASS. Recomputed with my own code from the authors' workbook (figshare 31700881), plot ROM13: 76 of 76 weights, all biomasses, total flux 392.65 and the five self shares match
 - Citations: NEEDS FIXES. Potapov pages wrong
 - Text: NEEDS FIXES. See F046, F090
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
@@ -88,9 +88,9 @@ Webs 221-230 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/terrestrial-forest/sumatra-rainforest-energy-web.json`: 25 nodes, 230 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: PARTIAL. Compared at the paper's own block level (Source Data): standing weights of birds, canopy and soil arthropods equal; earthworm 4.491 = paper's 5.133 x 7/8 (one site without worms); soil diets agree within 0.03; earthworm diet equal. Per-node links need figshare 24648438
+- Source and links: PASS. Recomputed with my own code from the authors' figshare data (24648438), 8 rainforest sites: 230 of 230 links, all weights within 0.0003, biomasses, self shares, 25 listed omissions, energy totals 22.0 and 292.3 match; trophic levels within 0.04
 - Citations: PASS. 3 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## team-tropical-mammal-webs

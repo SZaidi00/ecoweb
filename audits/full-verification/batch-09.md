@@ -5,7 +5,7 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
 | `lake-victoria` | **PASS** | PASS | PASS | PASS | PASS |
-| `lake-vortsjarv` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
+| `lake-vortsjarv` | **PASS** | PASS | PASS | PASS | PASS |
 | `lerderderg-intermittent-stream` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `linesville-creek-web` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
 | `little-rock-lake` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
@@ -29,9 +29,9 @@ Webs 81-90 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/lake-vortsjarv.json`: 23 nodes, 106 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation)"
 
-- Source and links: UNVERIFIED. tinw_a_2031813_sm5047.docx, Table S1 (figshare 19089959, blocked here)
+- Source and links: PASS. 106 of 106 links equal Table S1 (figshare 19089959, checksum matches); 5 self shares and one 0.000 left out as stated
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: PASS. All text read and recomputed from the web; source table opened.
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 
 ## lerderderg-intermittent-stream

@@ -4,7 +4,7 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `bylot-island-tundra` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
+| `bylot-island-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `herschel-island-tundra` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `high-himalaya-aeolian` | **NEEDS FIXES** | PARTIAL | PARTIAL | NEEDS FIXES | PASS |
 | `midtdalsbreen-pioneer` | **NEEDS FIXES** | UNVERIFIED | PASS | NEEDS FIXES | PASS |
@@ -19,7 +19,7 @@ Webs 231-240 of 250, at commit `2affd569`. Built from `status.json` and `finding
 
 `data/webs/tundra/bylot-island-tundra.json`: 19 nodes, 61 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Ecological Archives E093-148-A1 appendix-A.htm, Table A2 panel A (figshare 3553761, blocked here)
+- Source and links: PASS. 61 of 61 links equal Table A2 panel A (figshare 3553761, checksum matches); the one self share 0.16 left out as stated
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
 - Text: NEEDS FIXES. See F098
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip

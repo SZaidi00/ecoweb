@@ -8,7 +8,7 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 | `yellow-river-estuary` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `ythan-estuary` | **NEEDS FIXES** | NEEDS FIXES | PASS | NEEDS FIXES | PASS |
 | `zuari-estuary-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
-| `atlantic-rainforest-streams` | **UNVERIFIED** | UNVERIFIED | PASS | PARTIAL | PASS |
+| `atlantic-rainforest-streams` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `bridge-brook-lake` | **NEEDS FIXES** | PARTIAL | PASS | NEEDS FIXES | PASS |
 | `broadstone-stream` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `chassahowitzka-spring-river-ecopath` | **PASS** | PASS | PASS | PASS | PASS |
@@ -58,10 +58,11 @@ Webs 51-60 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/freshwater/atlantic-rainforest-streams.json`: 25 nodes, 146 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Zenodo record 11242668 (rate-limited all session)
+- Source and links: PASS. 146 of 146 links rebuilt from the Zenodo spreadsheets: 47 gut, 121 literature, 22 in both; 145 fish, 115 and 273 pairs; levels right
 - Citations: PASS. 2 citation(s) match the Crossref/DOI record (title, author, year, volume, page)
-- Text: PARTIAL. All text read; numbers about this web recomputed. Claims quoted from the paper not proven, paper not opened in full.
+- Text: NEEDS FIXES. See F131
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
+- F131 (Low): Terrestrial invertebrates 'eat' river biofilm and moss because of cockroaches only
 
 ## bridge-brook-lake
 

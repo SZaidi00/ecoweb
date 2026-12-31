@@ -4,7 +4,7 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 | Web | Overall | Source and links | Citations | Text, place, badge | Removal and browser |
 |---|---|---|---|---|---|
-| `pearl-river-estuary` | **NEEDS FIXES** | UNVERIFIED | PARTIAL | NEEDS FIXES | PASS |
+| `pearl-river-estuary` | **NEEDS FIXES** | PASS | PARTIAL | NEEDS FIXES | PASS |
 | `port-phillip-bay` | **NEEDS FIXES** | PASS | PASS | NEEDS FIXES | PASS |
 | `rio-de-la-plata` | **FAIL** | FAIL | PASS | NEEDS FIXES | PASS |
 | `san-simon-bay` | **UNVERIFIED** | PARTIAL | PASS | PARTIAL | PASS |
@@ -19,13 +19,14 @@ Webs 41-50 of 250, at commit `2affd569`. Built from `status.json` and `findings.
 
 `data/webs/estuary/pearl-river-estuary.json`: 25 nodes, 136 links, badge composite, label "Food Web Explorer contributors (AI-assisted curation, human-reviewed)"
 
-- Source and links: UNVERIFIED. Duan et al. 2008 PDF, Tables 1-2 (researchportal.port.ac.uk, blocked here)
+- Source and links: PASS. 136 of 136 links equal Table 2 (pure.port.ac.uk PDF p. 17); every column sums to 1; levels and biomasses equal Table 1
 - Citations: PARTIAL. 1 DOI citation(s) match; 1 citation(s) without DOI not opened yet
-- Text: NEEDS FIXES. See F048, F077, F098
+- Text: NEEDS FIXES. See F048, F077, F098, F132
 - App: PASS. Panel text, badge, legend, labels, links, focus and chain on every node, removal of every node; no errors. Known general faults: phone size, tooltip
 - F048 (Low): Notes say diets were rescaled when they were not; 'single most-eaten prey' claim tied
 - F077 (Low): Note says the diets were rescaled, but they were not
 - F098 (Low): 198 descriptions open by only repeating the node's name
+- F132 (Low): Note says diets were rescaled, but they were not
 
 ## port-phillip-bay
 

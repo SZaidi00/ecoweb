@@ -150,7 +150,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Cornaby 1974, Fig. 1 lower panel, p. 54 (paper opened on Zenodo 10740541): a solid arrow runs from Scarabaeids to Formicids, i.e. ants eating scarab beetles, and the caption says a solid line is one feeding observation. The web has no scarab-to-ant link and does not say so. The web draws toad-carrion -> dipteran-eggs; the figure has no arrow from the toad to 'eggs' (eggs do not feed), only eggs -> Staphylinids. The other 15 links match.
 - **Proposed fix:** Add scarab -> ant links (Deltochilum and other scarabs to the ant nodes, stating the source gives groups only) and remove toad-carrion -> dipteran-eggs, or show eggs as a stage without a feeding link and say so.
 
-## Medium (36)
+## Medium (37)
 
 ### F003. A cited dataset DOI does not exist
 
@@ -368,7 +368,13 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Hagvar & Ohlson 2013, Sci Rep 3:2820, Fig. 2 caption (opened, PMC3788365): 'The possible use of ancient carbon by terrestrial microbial communities is from the literature'. The web draws ancient-carbon -> fungal-hyphae and says the microflora 'receives' ancient carbon 'in the source's whole-web synthesis'. docs/data-format.md:23,54: any link from literature makes the web composite.
 - **Proposed fix:** Mark the web composite and call this link possible, from literature (or remove it).
 
-## Low (71)
+### F134. A calanoid copepod is probably filed under 'large rapacious cyclopoids'
+
+- **Where:** hwange-plankton-metaweb
+- **Evidence:** Node predatory-copepods pools Metaboeckella dilatata and calls all six species 'large predatory cyclopoid copepods'; calanoid-copepods is called 'the web's only calanoid copepod'. The genus is not in the ENA/NCBI or iNaturalist lists, but Boeckella, which it is named after, is Calanoida: Centropagidae (www.ebi.ac.uk/ena taxonomy 324866). The deposit gives no group for it.
+- **Proposed fix:** Have the family checked (WoRMS or GBIF). If calanoid, move it to the calanoid node or reword both descriptions.
+
+## Low (73)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -795,3 +801,15 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** atlantic-rainforest-streams
 - **Evidence:** In 'Literature data from Cananeia.xlsx', For_Ecodiet, the three links into this 11-group node come only from Blattaria (leaf, moss, Biofilm). Ants, spiders, beetles, thrips and the rest have no food rows. The description says '3 literature-compiled links' without saying they are cockroach diets.
 - **Proposed fix:** Say in the description that the three food links are for cockroaches only.
+
+### F132. Note says diets were rescaled, but they were not
+
+- **Where:** pearl-river-estuary
+- **Evidence:** licenseNote: self-feeding shares left out 'so each node's listed diet fractions are the source's values rescaled without the diagonal'. All 136 weights are the printed Table 2 values, so diets sum below 1 (shrimps 0.927, microzoobenthos 0.920, other demersal fishes 0.945).
+- **Proposed fix:** Say the printed values were kept and the totals fall below 1.
+
+### F133. Note undercounts the links dropped by grouping
+
+- **Where:** hwange-plankton-metaweb
+- **Evidence:** licenseNote (3): 'five links that became within-pool after aggregation were dropped'. Rebuilt from tinw_a_1935612_sm3842.txt: 20 links between different species fall inside a group (for example Macrocyclops eaten by Cyclops, Trichotria eaten by Trichocerca), besides the 4 self-links.
+- **Proposed fix:** Change five to 20.
