@@ -116,7 +116,7 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Evidence:** Otter 'takes crabs, bottom fish': in the source it eats sea trout, 15-spined stickleback, salmon, Nephrops, lobster, purple urchin and eel. Gobies: 'eleven gobies' but 9 are listed and pooled (9+3 blennies=12). 'bass' and 'oystercatchers' are named as predators but are not in the source web. 'Occasional mass strandings of squid-hunting whales', 'invasive wireweed Sargassum-mimic' and 'Falkenstein's Lesueurigobius' have no source given.
 - **Proposed fix:** Rewrite these descriptions from the source list only.
 
-## Low (16)
+## Low (17)
 
 ### F007. Two tiny links are dropped without being mentioned
 
@@ -213,3 +213,9 @@ Nothing has been fixed. Ranked by severity. Generated from `findings.jsonl`.
 - **Where:** ythan-estuary
 - **Evidence:** 'every consumer of wrack and diatoms also grazes Enteromorpha': Crangon crangon eats diatoms but not Enteromorpha. Shrimp 'eaten by 32 source taxa': 17 eat Crangon and 15 eat Neomysis, but the union is 22 taxa (10 eat both); 32 double-counts.
 - **Proposed fix:** Say 22 source taxa; drop 'every'.
+
+### F035. Note's breakdown of left-out links does not add up
+
+- **Where:** grand-caricaie-cladietum-control
+- **Evidence:** licenseNote: '105 non-self intra-group links in hunting-spiders 60, rove-litter-beetles 21, dragonflies-caddisflies 19, micro-predators 6, predatory-biting-flies 6 and sap-sucking-insects 3' - these sum to 115, because they include the 10 cannibalism cells counted separately in the same sentence. Recount from the thesis matrix: 52, 20, 19, 5, 6, 3 = 105.
+- **Proposed fix:** Use the corrected counts.
