@@ -9,6 +9,7 @@ import type { Biome, WebIndex } from '@foodweb/schema'
 
 import landTopology from '@/assets/land-110m.json'
 import { BIOMES, BIOME_ORDER } from '@/lib/biomes'
+import { hoverCardLayout } from '@/lib/mapHover'
 import {
   declutterMapPins,
   MAP_HEIGHT,
@@ -84,61 +85,52 @@ function MapPin({
 }
 
 /**
- * Break a location string into card-width lines: at the first comma when
- * possible, so "Serengeti National Park, Tanzania" becomes two tidy lines.
- */
-function locationLines(location: string): string[] {
-  if (location.length <= 34) return [location]
-  const comma = location.indexOf(',')
-  if (comma > 0 && comma <= 36) {
-    const rest = location.slice(comma + 1).trim()
-    return rest ? [location.slice(0, comma + 1), rest] : [location]
-  }
-  return [location.slice(0, 36).trimEnd() + '…']
-}
-
-/**
  * Hover/focus card for a pin, drawn in pure SVG (foreignObject content is
  * unreliable inside transformed SVG in some engines). Counter-scaled with the pins.
  */
 function HoverCard({ pin, zoom }: { pin: DeclutteredPin; zoom: number }) {
-  const lines = locationLines(pin.location)
-  const note = pin.offset ? 11 : 0
-  const height = 74 + (lines.length - 1) * 11 + note
-  // Flip the card below the pin at high latitudes so it never clips off the map's top edge.
-  const top = pin.pin[1] > 35 ? 14 : -height - 14
+  const layout = hoverCardLayout(pin)
 
   return (
-    <g pointerEvents="none" transform={`scale(${pinScale(zoom)})`}>
+    <g className="map-hover-card" pointerEvents="none" transform={`scale(${pinScale(zoom)})`}>
       <rect
-        x={-100}
-        y={top}
+        x={layout.x}
+        y={layout.top}
         width={200}
-        height={height}
+        height={layout.height}
         rx={10}
         fill={colors.panel}
         stroke={colors.hairline}
         strokeWidth={1}
       />
-      <text
-        x={-86}
-        y={top + 19}
-        fontFamily={fonts.heading.join(', ')}
-        fontSize={13.5}
-        fontWeight={600}
-        fill={colors.ink}
-      >
-        {pin.name}
-      </text>
-      {lines.map((line, i) => (
-        <text key={i} x={-86} y={top + 35 + i * 11} fontSize={9.5} fill={colors.muted}>
+      {layout.nameLines.map((line, i) => (
+        <text
+          key={i}
+          x={layout.x + 14}
+          y={layout.top + 19 + i * 15}
+          fontFamily={fonts.heading.join(', ')}
+          fontSize={13.5}
+          fontWeight={600}
+          fill={colors.ink}
+        >
           {line}
         </text>
       ))}
-      <circle cx={-83} cy={top + height - 15} r={2.5} fill={colors.canopy} />
+      {layout.locationLines.map((line, i) => (
+        <text
+          key={i}
+          x={layout.x + 14}
+          y={layout.top + 35 + layout.nameHeight + i * 11}
+          fontSize={9.5}
+          fill={colors.muted}
+        >
+          {line}
+        </text>
+      ))}
+      <circle cx={layout.x + 17} cy={layout.top + layout.height - 15} r={2.5} fill={colors.canopy} />
       <text
-        x={-77}
-        y={top + height - 12}
+        x={layout.x + 23}
+        y={layout.top + layout.height - 12}
         fontSize={8}
         fontWeight={600}
         letterSpacing={0.8}
@@ -147,8 +139,8 @@ function HoverCard({ pin, zoom }: { pin: DeclutteredPin; zoom: number }) {
         {pin.provenance === 'empirical' ? 'EMPIRICAL STUDY' : 'CURATED COMPOSITE'}
       </text>
       <text
-        x={86}
-        y={top + height - 12}
+        x={layout.x + 186}
+        y={layout.top + layout.height - 12}
         fontSize={8.5}
         textAnchor="end"
         fill={colors.inkSoft}
@@ -156,7 +148,13 @@ function HoverCard({ pin, zoom }: { pin: DeclutteredPin; zoom: number }) {
         {pin.nodeCount} groups
       </text>
       {pin.offset && (
-        <text x={-86} y={top + height - 26} fontSize={8} fontStyle="italic" fill={colors.muted}>
+        <text
+          x={layout.x + 14}
+          y={layout.top + layout.height - 26}
+          fontSize={8}
+          fontStyle="italic"
+          fill={colors.muted}
+        >
           representative point
         </text>
       )}

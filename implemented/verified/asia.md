@@ -1,5 +1,5 @@
 # Verification: Asia (Stage 2)
-**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `researched/asia.md`
+**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `implemented/verified/asia.md`
 **Stance:** default-skeptical; Tier 1 candidates chased to the open PDF and read; Tier 2 spot-checked to citation + registry; appendix items citation-checked only.
 
 ## Verdict table

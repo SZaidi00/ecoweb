@@ -1,5 +1,5 @@
 # Verification: High seas pelagic (Stage 2 of 3)
-**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `researched/high-seas-pelagic.md` (moved to `implemented/researched/high-seas-pelagic-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `implemented/verified/high-seas-pelagic.md` (moved to `implemented/researched/high-seas-pelagic-research.md`)
 **Stance:** default-skeptical. Tier 1 matrix pulled from the open primary IATTC PDF and parsed by glyph geometry, cross-checked against rotated page-image renders with header guide lines and against the Spanish twin table. Tier 2 Mangal deposits pulled live via Mangal API and direction-tested; EcoBase XML host was down from two independent networks, corroborated via open chapter PDF and registry metadata snippets. Appendix items citation-checked (two had their unopened matrices downloaded and checked at record level).
 
 ## Verdict table

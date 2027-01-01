@@ -13,7 +13,7 @@
       "Mangal ecological networks database, network 930 (smith_2007_20070101_930, \"Food web of the Ross Sea continental shelf ecosystem\"), https://mangal.io/api/v2/network/930 (machine-readable 44-link digitisation used as scaffold, cross-checked against Smith et al. 2007 Fig. 5 and Table 2)."
     ],
     "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1764832/",
-    "licenseNote": "Composite literature-synthesis web: Smith et al. (2007) compiled their schematic Ross Sea shelf web (Fig. 5) from diet studies and field observations; no diet shares or flow weights are published, so every edge is qualitative and no weights were invented. Node labels and granularity were anchored to Fig. 5 (read from the open PMC article PDF p. 104) and Table 2, with Mangal network 930 as scaffold. Fixes to Mangal digitisation: (1) toothfish is Antarctic toothfish Dissostichus mawsoni (Mangal taxonomy tag said D. eleginoides); (2) DOM is dissolved organic matter per Fig. 5 caption (Mangal taxonomy tag mapped DOM to the NW Atlantic tilefish Caulolatilus cyanops, which created a spurious-looking bacteria-to-tilefish label); (3) Ice algae taxonomy tag Archanara (a moth genus) discarded; (4) four nodes with blank Mangal taxonomy labels use their exact Fig. 5 original labels; (5) Fig. 5 draws ONE box \"copepods, meroplankton\" which Mangal split into Copepods and Meroplankton with identical link sets \u2014 we reunite them into one functional-group node under the salmon rule, reducing 25 scaffold nodes to 24 and 44 links to 38 unique cross-pool links (6 duplicated links collapsed, 0 self-loops). Fig. 5 also draws vertical-flux and advective-flux export arrows, two benthic flux boxes (shallow benthos/macroalgae and deep benthos) and direct release arrows into the DOM pool; non-predation export/release flux arrows and the two benthos flux boxes are not modelled as predator-prey links (DOM is retained as the basal pool eaten by bacteria). As flagged by Stage 2, the source's schematic/Mangal scaffold includes some ecologically unusual lower-zooplankton links (e.g. copepods/meroplankton listed eating pteropods and gelatinous zooplankton, and microzooplankton listed eating the copepod/meroplankton pool); these are retained from the source synthesis rather than silently rewritten and create matrix-inherent trophic-level inversions (3 edges where predator TL < prey TL among the equal-share structural TLs; TLs computed by mean-prey recursion with producers and DOM fixed at 1). In removal simulations all links of a consumer carry equal share, matching the qualitative-edge policy. Pin (-76, -175) is Mangal network 930's Ross Sea point. Reuse requires citing Smith et al. (2007).",
+    "licenseNote": "Composite literature-synthesis web: Smith et al. (2007) compiled their schematic Ross Sea shelf web (Fig. 5) from diet studies and field observations; no diet shares or flow weights are published, so every edge is qualitative and no weights were invented. Node labels and granularity were anchored to Fig. 5 (read from the open PMC article PDF p. 104) and Table 2, with Mangal network 930 as scaffold. Fixes to Mangal digitisation: (1) toothfish is Antarctic toothfish Dissostichus mawsoni (Mangal taxonomy tag said D. eleginoides); (2) DOM is dissolved organic matter per Fig. 5 caption (Mangal taxonomy tag mapped DOM to the NW Atlantic tilefish Caulolatilus cyanops, which created a spurious-looking bacteria-to-tilefish label); (3) Ice algae taxonomy tag Archanara (a moth genus) discarded; (4) four nodes with blank Mangal taxonomy labels use their exact Fig. 5 original labels; (5) Fig. 5 draws ONE box \"copepods, meroplankton\" which Mangal split into Copepods and Meroplankton with identical link sets — we reunite them into one functional-group node under the salmon rule, reducing 25 scaffold nodes to 24 and 44 links to 38 unique cross-pool links (6 duplicated links collapsed, 0 self-loops). Fig. 5 also draws vertical-flux and advective-flux export arrows, two benthic flux boxes (shallow benthos/macroalgae and deep benthos) and direct release arrows into the DOM pool; non-predation export/release flux arrows and the two benthos flux boxes are not modelled as predator-prey links (DOM is retained as the basal pool eaten by bacteria). In removal simulations all links of a consumer carry equal share, matching the qualitative-edge policy. Pin (-76, -175) is Mangal network 930's Ross Sea point. Reuse requires citing Smith et al. (2007).",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-26"
   },
@@ -240,7 +240,7 @@
       "kind": "species",
       "trophicLevel": 4.8,
       "functionalRole": "top-consumer",
-      "description": "Weddell seal (Leptonychotes weddellii), a fast-ice seal that feeds on toothfish (paper emphasizes intensive predation on toothfish and carcass detritus input to benthos) and silverfish. Kept at species resolution per Table 2 and Fig. 5's \"Weddell seals\" box. Structural mean trophic level computed from the aggregated qualitative links is 4.80 (producers and DOM fixed at TL 1).",
+      "description": "Weddell seal (Leptonychotes weddellii), a fast-ice seal that feeds on Antarctic toothfish in the drawn web; silverfish is not linked to this consumer in the source copy, while the paper discusses toothfish predation and carcass input to benthos. Kept at species resolution per Table 2 and Fig. 5's \"Weddell seals\" box. Structural mean trophic level computed from the aggregated qualitative links is 4.80 (producers and DOM fixed at TL 1).",
       "layout": {
         "x": 50.0,
         "y": 96
@@ -255,14 +255,14 @@
       "kind": "species",
       "trophicLevel": 3.8,
       "functionalRole": "top-consumer",
-      "description": "Adelie penguin (Pygoscelis adeliae; Ad\u00e9lie penguin), an ice-associated penguin preying on crystal krill and small fish (Antarctic silverfish) as documented in text and Fig. 5. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
+      "description": "Adelie penguin (Pygoscelis adeliae; Adélie penguin), an ice-associated penguin preying on crystal krill and small fish (Antarctic silverfish) as documented in text and Fig. 5. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 3.80 (producers and DOM fixed at TL 1).",
       "layout": {
         "x": 64.0,
         "y": 77.8
       },
       "alsoKnownAs": [
         "Adelie penguins",
-        "Ad\u00e9lie penguin"
+        "Adélie penguin"
       ]
     },
     {
@@ -271,7 +271,7 @@
       "kind": "species",
       "trophicLevel": 4.6,
       "functionalRole": "top-consumer",
-      "description": "Emperor penguin (Aptenodytes forsteri), a top avian predator of the Ross Sea shelf feeding on small fish and crystal krill and preyed on by type B killer whales in the source web. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 4.60 (producers and DOM fixed at TL 1).",
+      "description": "Emperor penguin (Aptenodytes forsteri), a top avian predator of the Ross Sea shelf feeding on small fish in the drawn web; crystal krill is not linked to this consumer in the source copy and preyed on by type B killer whales in the source web. Kept at species resolution per Table 2. Structural mean trophic level computed from the aggregated qualitative links is 4.60 (producers and DOM fixed at TL 1).",
       "layout": {
         "x": 50.0,
         "y": 96

@@ -1,6 +1,6 @@
 # Verification: Micronesia — Stage 2 adversarial fact-check
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/micronesia.md` (moved to `blocked/micronesia-research.md`; Stage-1 sweep dated 2026-12-21)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `blocked/micronesia.md` (moved to `blocked/micronesia-research.md`; Stage-1 sweep dated 2026-12-21)
 **Stance:** research treated as wrong until proven right. Both citations were resolved via Crossref and DOI redirects; Mangal networks 1484 and 98 were pulled live and parsed; because Mangal's reference records point `data_url` to `globalwebdb.com`, the upstream GlobalWeb deposit was downloaded (`globalbioticinteractions/globalwebdb` GitHub mirror, `globalwebdb.zip` + `current_food_web_list.pdf` + `globalweb_info.pdf`) and both raw CSV matrices were reconciled cell-by-cell against Mangal. GlobalWeb's archived source PDFs and the paywalled publisher PDFs were also checked.
 
 ## Verdict table
@@ -33,6 +33,6 @@
 - `kapingamarangi-atoll-terrestrial-web`: Researched path → `blocked/micronesia-research.md`; Verified column → `rejected` pointing to `blocked/micronesia.md`. Tier `1` retained in Tier column (mirrors existing rejected-Tier-1 convention).
 - `marshall-islands-reef-fish-web`: Researched path → `blocked/micronesia-research.md`; Verified column → `rejected` pointing to `blocked/micronesia.md`.
 - Added 1 `blocked` row: `micronesia-primary-fulltext` (paths → `blocked/`).
-- Conveyor move: `researched/micronesia.md` → `blocked/micronesia-research.md` (research text unchanged); verdict file at `blocked/micronesia.md` rather than `verified/` because zero verified candidates survived and ≥1 `blocked` row exists. `verified/` gains no Micronesia files.
+- Conveyor move: `blocked/micronesia.md` → `blocked/micronesia-research.md` (research text unchanged); verdict file at `blocked/micronesia.md` rather than `verified/` because zero verified candidates survived and ≥1 `blocked` row exists. `verified/` gains no Micronesia files.
 
 **Next:** do **not** run `/foodweb-implement` for Micronesia. Revisit only when library full text for Niering 1963 pp. 132–160 and/or Hiatt & Strasburg 1960 p. 126 is in hand.

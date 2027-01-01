@@ -1,5 +1,5 @@
 # Verification: Europe (Stage 2)
-**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `researched/europe.md`
+**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `implemented/verified/europe.md`
 **Stance:** default-skeptical; Tier 1 candidates chased to the primary source or an open mirror; appendix items citation-checked only. Netzschleuder catalog probed directly (API listing + entry pages); CrossRef used for DOI resolution.
 
 ## Verdict table

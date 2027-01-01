@@ -1,6 +1,6 @@
 # Verification — Laurentian Great Lakes (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/na-great-lakes-research.md` (moved from `researched/na-great-lakes.md`) · **Ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 898–902 — all five existed as `researched — researched/na-great-lakes.md` and matched the research file's 1 Tier 1, 1 Tier 2, 2 appendix local-retry and 1 rejected candidate). **Already-built check:** 0 Great Lakes webs in `data/webs/`; `freshwater` currently has 4 webs (Little Rock Lake, Tuesday Lake, Itaipu Reservoir, Tapajós River).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/na-great-lakes-research.md` (moved from `implemented/verified/na-great-lakes.md`) · **Ledger rows checked:** 5 (`ECOSYSTEMS.md` lines 898–902 — all five existed as `researched — implemented/verified/na-great-lakes.md` and matched the research file's 1 Tier 1, 1 Tier 2, 2 appendix local-retry and 1 rejected candidate). **Already-built check:** 0 Great Lakes webs in `data/webs/`; `freshwater` currently has 4 webs (Little Rock Lake, Tuesday Lake, Itaipu Reservoir, Tapajós River).
 
 ## Verdict table
 

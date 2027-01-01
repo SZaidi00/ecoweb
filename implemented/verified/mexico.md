@@ -1,5 +1,5 @@
 # Verification: Mexico (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/mexico.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/mexico.md`
 **Stance:** default-skeptical. All eight Tier 1 candidates received full checks: primary PDFs downloaded and read (Sea Around Us *From Mexico to Brazil* FCRR 11(6); ICLARM Conf. Proc. 26; UNAM thesis 0796292), every DOI chased through Crossref, Mangal/Netzschleuder APIs re-queried live, EcoBase registry records re-opened, raw group counts re-counted from the printed tables. Appendix items were citation-existence checks plus whatever the already-open full texts showed.
 
 ## Verdict table

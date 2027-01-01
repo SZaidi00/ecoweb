@@ -1,5 +1,5 @@
 # Verification: Zimbabwe (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/zimbabwe.md` (consumed as `verified/zimbabwe-research.md`)
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `implemented/verified/zimbabwe.md` (consumed as `implemented/researched/zimbabwe-research.md`)
 **Stance:** default-skeptical; the Tier 1 candidate was chased to the primary source and its deposit, which was downloaded and parsed cell-by-cell; appendix candidates got record-only checks; Stage-1 rejections got citation-level spot checks.
 
 ## Verdict table

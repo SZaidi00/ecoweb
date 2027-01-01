@@ -1,6 +1,6 @@
 # Verification: Azerbaijan (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `verified/azerbaijan-research.md` (moved from `researched/azerbaijan.md`; Stage-1 sweep dated 2026-12-05)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `implemented/researched/azerbaijan-research.md` (moved from `implemented/verified/azerbaijan.md`; Stage-1 sweep dated 2026-12-05)
 **Stance:** default-skeptical — every claim treated as wrong until checked against the primary source. All 8 candidates received citation checks (Crossref / repository APIs / DOI resolution). The Tier 2 candidate received a spot check (citation existence + abstract/deposit-level sanity). The appendix candidate received a record-only citation check. The 6 Stage-1 rejections received citation-existence plus record-level sanity checks only. No full-text reading or matrix transcription was performed.
 
 ## Verdict table
@@ -30,11 +30,11 @@ None. Verification surfaced no Azerbaijani community matrix beyond what the swee
 
 ## Ledger actions & scope notes
 
-- **1 row → `verified (spot check)`:** `azerbaijan-tetrapod-metaweb` — verified file `verified/azerbaijan.md`; provenance-badge + basal-resource + biome-slot flags attached for the human checkpoint / Stage 3.
+- **1 row → `verified (spot check)`:** `azerbaijan-tetrapod-metaweb` — verified file `implemented/verified/azerbaijan.md`; provenance-badge + basal-resource + biome-slot flags attached for the human checkpoint / Stage 3.
 - **1 row → `confirmed (record only)`:** `caspian-loop-analysis` (appendix; richness + marine-saturation gates unchanged).
 - **6 rows → `rejected — confirmed`** in the Verified column: `iranian-caspian-ecopath`, `mingachevir-varvara-crayfish`, `kura-aras-aquatic-web`, `azerbaijan-wetland-webs`, `azerbaijan-terrestrial-field-web`, `azerbaijan-aphelinid-web`.
 - **No new `blocked` rows:** the surviving Tier 2 candidate is fully open-access; nothing paywalled that library access would obviously unlock.
-- **Conveyor move:** `researched/azerbaijan.md` → `verified/azerbaijan-research.md`; all 8 Azerbaijan rows' Researched paths updated in `ECOSYSTEMS.md`. All 8 ledger rows matched the research file's candidate table; only Stage-2 columns were edited.
+- **Conveyor move:** `implemented/verified/azerbaijan.md` → `implemented/researched/azerbaijan-research.md`; all 8 Azerbaijan rows' Researched paths updated in `ECOSYSTEMS.md`. All 8 ledger rows matched the research file's candidate table; only Stage-2 columns were edited.
 - **Sweep-log negative-search claims** (Web of Life / GloBI / Mangal / Netzschleuder / EcoBase catalogue absences) were not exhaustively re-run; none is load-bearing for the verified Tier 2 candidate, whose deposits were verified directly.
 - **Biome context at verification time (2026-12-15, 71 live webs):** marine 25, estuary 21, terrestrial-forest 5, wetland 6, grassland 4, desert 4, freshwater 3, tundra 3; Azerbaijan 0 live. (Stage 1 recorded 28 live webs at sweep time.)
 

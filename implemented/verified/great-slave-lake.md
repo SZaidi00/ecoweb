@@ -1,6 +1,6 @@
 # Verification — Great Slave Lake (`great-slave-lake`), Stage 2
 
-**Verified:** 2026-12-24 · **Research file:** `verified/great-slave-lake-research.md` (moved from `researched/great-slave-lake.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/great-slave-lake-research.md` (moved from `implemented/verified/great-slave-lake.md`)
 **Method:** independent download from publications.gc.ca (first request returned the "Information Archived on the Web" HTML interstitial; retry with session cookie + Referer returned the PDF), `pdftotext -layout` + `pdftotext -bbox` cell-coordinate cross-check of Table 3 on PDF p. 33 (printed p. 25), plus web check for a later peer-reviewed model version.
 
 ## Verdict table
@@ -15,5 +15,5 @@ None. Great Bear Lake Ecopath (CTRFAS 3137) surfaced in searches but is already 
 
 ## Ledger & conveyor
 
-- `ECOSYSTEMS.md` row `great-slave-lake`: Verified column → `verified (corrected) — verified/great-slave-lake.md (...)`; Researched path updated to `verified/great-slave-lake-research.md`. Tier remains `1`.
-- Moved `researched/great-slave-lake.md` → `verified/great-slave-lake-research.md` (one `verified` candidate survives, so normal `verified/` path, no `blocked/` parking).
+- `ECOSYSTEMS.md` row `great-slave-lake`: Verified column → `verified (corrected) — implemented/verified/great-slave-lake.md (...)`; Researched path updated to `implemented/researched/great-slave-lake-research.md`. Tier remains `1`.
+- Moved `implemented/verified/great-slave-lake.md` → `implemented/researched/great-slave-lake-research.md` (one `verified` candidate survives, so normal `verified/` path, no `blocked/` parking).

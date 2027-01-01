@@ -1,6 +1,6 @@
 # Alpine Europe (Switzerland, Austria & Liechtenstein) — Stage 2 verification
 
-**Verified:** 2026-12-21 · **Research file:** `verified/alpine-europe-research.md` (moved from `researched/alpine-europe.md`)
+**Verified:** 2026-12-21 · **Research file:** `implemented/researched/alpine-europe-research.md` (moved from `implemented/verified/alpine-europe.md`)
 **Stance:** research treated as wrong until proven right. All quantitative claims re-derived from a fresh download of the source data.
 
 ## Verdict table

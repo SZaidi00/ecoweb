@@ -137,6 +137,7 @@ function summaryText(
   name: string,
   state: CascadeNodeState,
   dietLostPct: number | null,
+  nonLiving: boolean,
 ): string {
   // Sub-1% losses are real but must not read as "lost 0%".
   const pct =
@@ -153,7 +154,9 @@ function summaryText(
     case 'collapsed':
       return `${name} collapsed: lost ${pct} of its food supply → secondary extinction.`
     case 'released':
-      return `${name}, released from predation, would likely increase.`
+      return nonLiving
+        ? `Less of the ${name.toLowerCase()} would be eaten.`
+        : `${name}, released from predation, would likely increase.`
   }
 }
 
@@ -254,7 +257,12 @@ export function simulateRemoval(
         wave: index,
         nodeId: effect.nodeId,
         state: effect.state,
-        text: summaryText(nameOf(effect.nodeId), effect.state, effect.dietLostPct),
+        text: summaryText(
+            nameOf(effect.nodeId),
+            effect.state,
+            effect.dietLostPct,
+            nodeById.get(effect.nodeId)?.functionalRole === 'detritus',
+          ),
       })
     }
 

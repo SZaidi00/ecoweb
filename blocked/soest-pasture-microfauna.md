@@ -1,6 +1,6 @@
 # Verification — Soest pasture microfauna (Stage 2)
 
-**Verified:** 2026-12-24 · **Input:** `researched/soest-pasture-microfauna.md` (now `blocked/soest-pasture-microfauna-research.md`) · **Ledger row:** `soest-pasture-microfauna` (ECOSYSTEMS.md §11)
+**Verified:** 2026-12-24 · **Input:** `blocked/soest-pasture-microfauna.md` (now `blocked/soest-pasture-microfauna-research.md`) · **Ledger row:** `soest-pasture-microfauna` (ECOSYSTEMS.md §11)
 
 ## Verdict table
 

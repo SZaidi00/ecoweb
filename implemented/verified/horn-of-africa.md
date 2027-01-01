@@ -1,5 +1,5 @@
 # Verification: Horn of Africa (Somalia, Djibouti, Eritrea) (Stage 2)
-**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `researched/horn-of-africa.md` (consumed file moved to `implemented/researched/horn-of-africa-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** adversarial pass over `implemented/verified/horn-of-africa.md` (consumed file moved to `implemented/researched/horn-of-africa-research.md`)
 **Stance:** default-skeptical. The single Tier 2 candidate (`eritrea-reef-ecopath`) received more than an abstract spot check because its matrix was open in machine-readable caches: Crossref + Elsevier API citation check, full audit of the EcoBase 496 diet matrix from the pinned mirror of the official EcoBase web services (live EcoBase hosts down), and a **cell-by-cell cross-check against the primary manuscript's Table 2** obtained from the author's open Wageningen PhD thesis (`edepot.wur.nl/121917`), plus a production `simulateRemoval` cascade test on the raw 19-node web.
 
 ## Verdict table

@@ -49,12 +49,13 @@ No additional top-level properties are allowed.
 | `name` | string | yes | Human-readable ecosystem name (e.g. "Prince William Sound"). |
 | `location` | string | yes | Human-readable location (e.g. "Prince William Sound, Alaska, USA"). |
 | `biome` | enum | yes | One of `marine`, `estuary`, `freshwater`, `terrestrial-forest`, `grassland`, `tundra`, `desert`, `wetland`. |
-| `lat` | number | yes | Latitude of a representative point, −90..90. For a future map view. |
-| `lng` | number | yes | Longitude of a representative point, −180..180. |
+| `lat` | number | yes | Latitude of the study site's representative point, −90..90; shown on the world map. |
+| `lng` | number | yes | Longitude of the study site's representative point, −180..180; shown on the world map. |
 | `provenance` | enum | yes | `empirical` (one published study measured every link here) or `composite` (links or diets from several studies or literature). |
 | `tagline` | string | yes | One-line hook shown on browse cards (1–120 characters), e.g. "Home to one of the best-studied keystone cascades". |
 | `citations` | string[] | yes | Full citations for every source used. At least one; every edge weight must be traceable to one. |
-| `sourceUrl` | string (URL) | yes | URL of the primary source (paper, dataset, or data portal). Must be an absolute URL. |
+| `sourceUrl` | string (URL) | yes | Readable URL of the primary source (paper, dataset, or data portal). Must be an absolute URL. |
+| `dataUrl` | string (URL) | no | Machine-readable data file behind the primary source; shown as a separate link when present. |
 | `similarTo` | string[] | no | Ids of webs that this one closely repeats, e.g. from the same paper with nearly the same links but another place. The web page shows a "Similar to" tag with the other web’s name and a link. The tag stays hidden while the other web does not exist. |
 | `licenseNote` | string | yes | License/attribution note for the underlying data. |
 | `curator` | string | yes | Name or handle of the person who curated the web. |
@@ -218,3 +219,4 @@ All three must pass before a web can be merged.
 ## Schema changelog
 
 - **Phase 9 (cross-ecosystem species index)** — added optional `alsoKnownAs` (array of alternate display names) to nodes; used by the species-index generator for exact-name grouping. Optional field, so existing webs remain valid unchanged.
+- **Audit cleanup** — added optional `meta.dataUrl` for a machine-readable download behind the readable `sourceUrl`; existing webs remain valid unchanged.

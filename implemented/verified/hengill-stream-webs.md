@@ -1,8 +1,8 @@
 # Verification — Hengill geothermal stream webs, SW Iceland (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/hengill-stream-webs-research.md` (moved from `researched/hengill-stream-webs.md`, Part B1 revisit 2026-12-21) · **Ledger row:** `hengill-stream-webs` (`ECOSYSTEMS.md:369`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/hengill-stream-webs-research.md` (moved from `implemented/verified/hengill-stream-webs.md`, Part B1 revisit 2026-12-21) · **Ledger row:** `hengill-stream-webs` (`ECOSYSTEMS.md:369`)
 
-**Outcome:** **1 Tier 2 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Matrix downloaded and parsed independently; all hard gates pass; access upgraded **ASSUMED → VERIFIED**. Verdict agrees with the earlier combined check in `verified/iceland.md` (which had left this revisit file in `researched/`). Score **11 → Tier 2** stands. **No `blocked` rows.**
+**Outcome:** **1 Tier 2 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Matrix downloaded and parsed independently; all hard gates pass; access upgraded **ASSUMED → VERIFIED**. Verdict agrees with the earlier combined check in `implemented/verified/iceland.md` (which had left this revisit file in `researched/`). Score **11 → Tier 2** stands. **No `blocked` rows.**
 
 ## Verdict table
 
@@ -34,6 +34,6 @@ Essex ERDR-00000186 (`https://researchdata.essex.ac.uk/186/`): `Data/Food web/co
 
 ## Missed-candidate pointers
 
-**None requiring a new research candidate.** Two same-lineage pointers already noted in `verified/iceland.md`:
+**None requiring a new research candidate.** Two same-lineage pointers already noted in `implemented/verified/iceland.md`:
 - Essex ERDR-00000186 (above) is already evaluated here as an alternative matrix for this same ecosystem, not a new candidate.
 - 2026 Hengill "Core reorganisation in food webs buffers ecosystems against warming" figshare deposit (`api.figshare.com/v2/articles/29656244`) analyses the same Hengill stream system — same ecosystem, not a separate web candidate.

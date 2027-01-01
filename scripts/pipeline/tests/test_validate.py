@@ -127,6 +127,7 @@ def test_consumer_at_trophic_level_one_is_rejected(tmp_path: Path) -> None:
     [
         (lambda web: web["meta"].update(dateCurated="2026-13-45"), "not a 'date'"),
         (lambda web: web["meta"].update(sourceUrl="not a URL"), "absolute HTTP(S) URL"),
+        (lambda web: web["meta"].update(dataUrl="not a URL"), "meta.dataUrl must be an absolute HTTP(S) URL"),
         (lambda web: web["nodes"][0].update(trophicLevel=3), "producer has trophic level 3"),
         (
             lambda web: web["edges"].append(

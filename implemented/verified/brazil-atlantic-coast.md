@@ -1,6 +1,6 @@
 # Verification — Mata Atlântica & southern Brazilian coast (Stage 2 of 3)
 
-**Verified:** 2026-12-23 · **Research file:** `verified/brazil-atlantic-coast-research.md` (moved from `researched/brazil-atlantic-coast.md`)
+**Verified:** 2026-12-23 · **Research file:** `implemented/researched/brazil-atlantic-coast-research.md` (moved from `implemented/verified/brazil-atlantic-coast.md`)
 
 ## Verdict table
 

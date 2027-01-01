@@ -1,11 +1,11 @@
-**Revisit of:** researched/netherlands.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** implemented/verified/netherlands.md (Part B, saturation gate lapsed 2026-12-20)
 
 # Lovinkhoeve integrated vs conventional farming soil webs, Marknesse — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`lovinkhoeve-farming-soil`), REGION-CANDIDATES.md Part B2.
 
 **Previous record:**
-- **Stage 1** (`researched/netherlands.md`): appendix (biome-saturation gate; grassland). Scores 3, 2, 2, 3, 1 = 11.
+- **Stage 1** (`implemented/verified/netherlands.md`): appendix (biome-saturation gate; grassland). Scores 3, 2, 2, 3, 1 = 11.
 - Access was "ASSUMED (strong) — original feeding preferences/parameters plus open 2016 Appendix Table 1 and flow
   methods; original matrix not independently transcribed."
 - Raw size: "two treatment webs; 12–19 groups across the 15-web comparison".

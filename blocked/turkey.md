@@ -1,5 +1,5 @@
 # Verification: Turkey (Stage 2)
-**Verified:** 2026-12-05 · **Verifier:** adversarial pass over `verified/turkey-research.md` (received as `researched/turkey.md`)
+**Verified:** 2026-12-05 · **Verifier:** adversarial pass over `blocked/turkey-research.md` (received as `blocked/turkey-research.md`)
 **Stance:** default-skeptical. The single Tier 2 candidate received a spot check scaled to its tier: every citation chased to Crossref/publisher metadata, both data deposits opened via API with file manifests read, and the load-bearing scope claim (Turkey inside TETRA-EU) verified verbatim in the source abstract. Appendix and rejected items were citation-existence checks only, plus live API re-counts where the file made exact numerical claims (Mangal).
 
 ## Verdict table

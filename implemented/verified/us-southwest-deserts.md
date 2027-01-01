@@ -1,6 +1,6 @@
 # Verification — US Southwest deserts (`us-southwest-deserts`) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-southwest-deserts-research.md` (moved from `researched/us-southwest-deserts.md`) · **Part D row:** `us-southwest-deserts` (P2)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-southwest-deserts-research.md` (moved from `implemented/verified/us-southwest-deserts.md`) · **Part D row:** `us-southwest-deserts` (P2)
 
 ## Verdict table
 

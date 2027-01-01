@@ -1,7 +1,7 @@
 # Region: Panama — terrestrial, freshwater, estuarine & surrounding marine waters
 **Researched:** 2026-11-23 · **Status:** complete (Stage 1 — NOT BUILDABLE under current gates; parked)
 
-**Scope:** Panama as one country-scale target: lowland and montane forests, arboreal microhabitats and soils; lakes, reservoirs and streams; mangroves, estuaries and wetlands; Pacific and Caribbean coastal waters including Taboguilla and Coiba. The country was treated as one target, consistent with earlier country sweeps, not as a continent-scale region. Out of scope: Colombia's Panama Bight, Costa Rica, non-trophic mutualistic networks, host–parasitoid-only networks, and classroom food-web exercises. The existing `bci-seed-predators` Tier 2 row in `researched/tropical-terrestrial.md` was not re-swept, moved, or duplicated. The pan-tropical `team-tropical-mammal-webs` candidate was likewise left in its original file.
+**Scope:** Panama as one country-scale target: lowland and montane forests, arboreal microhabitats and soils; lakes, reservoirs and streams; mangroves, estuaries and wetlands; Pacific and Caribbean coastal waters including Taboguilla and Coiba. The country was treated as one target, consistent with earlier country sweeps, not as a continent-scale region. Out of scope: Colombia's Panama Bight, Costa Rica, non-trophic mutualistic networks, host–parasitoid-only networks, and classroom food-web exercises. The existing `bci-seed-predators` Tier 2 row in `implemented/verified/tropical-terrestrial.md` was not re-swept, moved, or duplicated. The pan-tropical `team-tropical-mammal-webs` candidate was likewise left in its original file.
 
 **Repo context at sweep time:** 16 webs live; no implemented Panamanian pin. Biome saturation: marine 6 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, wetland 1, desert 1, tropical terrestrial 0. A resolved terrestrial web was therefore the only plausible unsaturated route in this sweep.
 
@@ -123,4 +123,4 @@ Scores use the five rubric criteria in order: data, story, geography, aggregatio
 
 Do not schedule a Panama build or Stage-2 verification from this parked file. Re-sweep only on an explicit request supported by new evidence. The most useful new evidence would be the original 49 palm-crown matrices, a bounded empirical Panamanian estuarine/wetland matrix, or a change in biome-saturation policy. Gatun, Río Guabal, Taboguilla and Coiba remain appendix records even where their numerical scores exceed the Tier-1 threshold.
 
-The pre-existing `bci-seed-predators` Tier 2 candidate remains at `researched/tropical-terrestrial.md`; this parked file neither verifies nor supersedes it.
+The pre-existing `bci-seed-predators` Tier 2 candidate remains at `implemented/verified/tropical-terrestrial.md`; this parked file neither verifies nor supersedes it.

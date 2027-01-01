@@ -1,6 +1,6 @@
 # Verification — US Rockies (`us-rockies`) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-rockies-research.md` (moved from `researched/us-rockies.md`) · **Part D row:** `us-rockies` (P2)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-rockies-research.md` (moved from `implemented/verified/us-rockies.md`) · **Part D row:** `us-rockies` (P2)
 
 ## Verdict table
 

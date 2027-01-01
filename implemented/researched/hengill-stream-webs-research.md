@@ -1,12 +1,12 @@
-**Revisit of:** researched/iceland.md (Part B, saturation gate lapsed 2026-12-20; original file now `verified/iceland-research.md`)
-**Stage 2 status:** verified (corrected) on 2026-12-24 in `verified/iceland.md` (GATEWAy IS8 April 2009 route recommended; Essex zip opened — no trout node in its webs). No need to re-run Stage 2 for this candidate.
+**Revisit of:** implemented/researched/iceland-research.md (Part B, saturation gate lapsed 2026-12-20; original file now `implemented/researched/iceland-research.md`)
+**Stage 2 status:** verified (corrected) on 2026-12-24 in `implemented/verified/iceland.md` (GATEWAy IS8 April 2009 route recommended; Essex zip opened — no trout node in its webs). No need to re-run Stage 2 for this candidate.
 
 # Hengill geothermal stream webs, SW Iceland — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`hengill-stream-webs`), REGION-CANDIDATES.md Part B1.
 
 **Previous record:**
-- **Stage 1:** Tier `appendix (biome-saturation gate)` in `researched/iceland.md`. Sources: O'Gorman et al. 2019 *Nat.
+- **Stage 1:** Tier `appendix (biome-saturation gate)` in `implemented/researched/iceland-research.md`. Sources: O'Gorman et al. 2019 *Nat.
   Clim. Change* 9:611–616 and O'Gorman et al. 2023 *Nat. Ecol. Evol.* 7:1983–1992, with data/code at Essex ERDR-00000186
   ("Hengill Fish Exclusion Experiment.zip"). Data access was "ASSUMED (strong)"; the zip was not extracted.
   - Raw size: "14 stream webs … per-web node/link counts not yet extracted".

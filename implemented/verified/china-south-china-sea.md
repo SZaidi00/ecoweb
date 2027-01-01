@@ -1,6 +1,6 @@
 # China — South China Sea shelf (Beibu Gulf, Hainan, Guangdong, Hong Kong) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/china-south-china-sea.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `verified/china-south-china-sea-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `implemented/verified/china-south-china-sea.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `implemented/researched/china-south-china-sea-research.md`)
 **Ledger cross-check:** all **4** claimed rows exist in `ECOSYSTEMS.md` §11 (lines 1017–1020) and match the research file (`northern-south-china-sea-ecopath` Tier 2 score 9; `dongzhaigang-mangrove-bay-ecopath` Tier 2 score 8 high-curation-risk; `beibu-gulf-ecopath-1997` and `beibu-gulf-marine-ranching-ecopath` appendix). Part D row `china-south-china-sea` confirmed in `REGION-CANDIDATES.md:353`. No duplicate northern-SCS shelf web exists in `data/webs/` (`pearl-river-estuary` is estuarine; `xisha-islands` rejected).
 **Stance:** research treated as wrong until proven right. Tier 2 model 410's full weighted diet matrix was parsed and reconciled against balanced outputs; Dongzhaigang's diet matrix was re-checked cell-by-cell against Table 1 trophic levels in **both** publisher PDF and HTML, not taken on Stage 1's word.
 

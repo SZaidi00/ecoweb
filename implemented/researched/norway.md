@@ -1,7 +1,7 @@
 # Region: Norway — mainland, fjords and fresh waters
 **Researched:** 2026-11 · **Status:** complete (Stage 1 — awaiting verification)
 
-**Repo context at sweep time:** 15 webs live. Biome saturation: marine 7 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, desert 1, wetland 1; zero alpine/tundra and zero boreal-forest webs. Scope: mainland Norway, its fjords and fresh waters. Excluded to avoid duplicating prior sweeps: Bjørnøya and the Svalbard archipelago (`researched/tundra-boreal.md`), Varanger Peninsula/COAT (`researched/tundra-boreal.md`), and the Barents Sea (`verified/arctic-marine-research.md`, independently verified). Norwegian portions of those larger systems are noted only as cross-references.
+**Repo context at sweep time:** 15 webs live. Biome saturation: marine 7 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, desert 1, wetland 1; zero alpine/tundra and zero boreal-forest webs. Scope: mainland Norway, its fjords and fresh waters. Excluded to avoid duplicating prior sweeps: Bjørnøya and the Svalbard archipelago (`implemented/verified/tundra-boreal.md`), Varanger Peninsula/COAT (`implemented/verified/tundra-boreal.md`), and the Barents Sea (`implemented/researched/arctic-marine-research.md`, independently verified). Norwegian portions of those larger systems are noted only as cross-references.
 
 **Verdict:** buildable — one Tier 1 terrestrial candidate (`midtdalsbreen-pioneer-web`). The strongest weighted models are marine and therefore appendix-only under the current saturation gate. The two resolved lake webs are likewise appendix-only because freshwater is saturated. No Tier 2 candidate was found.
 

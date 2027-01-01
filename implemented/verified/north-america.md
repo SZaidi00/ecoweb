@@ -1,6 +1,6 @@
 # VERIFICATION — North America (continental, estuarine & coastal sweep)
 
-**Verified:** 2026-12-16 (Stage 2, adversarial pass over `researched/north-america.md`)
+**Verified:** 2026-12-16 (Stage 2, adversarial pass over `implemented/verified/north-america.md`)
 **Candidates checked:** Tier 1: 1 (confirmed) · Tier 2: 3 (spot check — 1 confirmed, 2 corrected) · appendix: 4 (confirmed record only; 2 with corrections)
 **Rejections:** none · **Blocked rows added:** none
 

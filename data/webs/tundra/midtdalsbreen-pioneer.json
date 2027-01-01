@@ -15,7 +15,7 @@
       "Hågvar, S., Ohlson, M. & Flø, D. 2017. Animal successional pathways for about 200 years near a melting glacier. In: Glaciers - From Melting to Moving. IntechOpen. https://doi.org/10.5772/intechopen.68192 (whole-web synthesis Fig. 16, originally from the 2013 Scientific Reports paper)"
     ],
     "sourceUrl": "https://doi.org/10.1657/AAAR0014-046",
-    "licenseNote": "Badge: composite because the possible ancient-carbon to fungal-hyphae link comes from literature, as stated in the Figure 2 caption; it is not a field-measured link. Field-observed gut links transcribed from the open published tables of Hågvar & Pedersen (2015): Table 3 (11 consumers x 6 food-source categories, presence/absence gut-content links), Table 1 (bryophyte taxa in field and in 232 examined guts) and Table 2 (invertebrate fragments in predator guts). The aquatic ancient-carbon pathway is part of the 2015 paper's own Table 3; the possible terrestrial microbial use comes from literature in the 2013 Figure 2 caption; the 2013/2016 papers and the 2017 synthesis chapter (Fig. 16) are same-site supporting citations for the carbon-flow framing. Every edge is qualitative: the only quantitative diet estimate in the source (Bourletiella hortensis gut volumes: moss leaves 35%, fungal hyphae 25%, mineral particles 18%, unidentifiable 15%, pollen 5%, moss rhizoids 1%, fungal spores 1%, from 47 guts) is a single semi-quantitative assessment whose categories include non-food items that are not nodes here, so transcribing partial weights would misrepresent it; the full breakdown is kept on the B. hortensis node instead. Spider diets were not examined by the source (liquid, unidentifiable gut content) and spiders therefore appear only as recorded prey, never as consumers. Pond taxa beyond the core (diving beetles, crane-fly larvae) were deliberately not added, keeping those additional taxa out of the 2015 source web.",
+    "licenseNote": "Badge: composite because the possible ancient-carbon to fungal-hyphae link comes from literature, as stated in the Figure 2 caption; it is not a field-measured link. Field-observed gut links transcribed from the open published tables of Hågvar & Pedersen (2015): Table 3 (11 consumers x 6 food-source categories, presence/absence gut-content links), Table 1 (bryophyte taxa in field and in 232 examined guts) and Table 2 (invertebrate fragments in predator guts). The aquatic ancient-carbon pathway is part of the 2015 paper's own Table 3; the possible terrestrial microbial use comes from literature in the 2013 Figure 2 caption; the 2013/2016 papers and the 2017 synthesis chapter (Fig. 16) are same-site supporting citations for the carbon-flow framing. Every edge is qualitative: the only quantitative diet estimate in the source (Bourletiella hortensis gut volumes: moss leaves 35%, fungal hyphae 25%, mineral particles 18%, unidentifiable 15%, pollen 5%, moss rhizoids 1%, fungal spores 1%, from 47 guts) is a single semi-quantitative assessment whose categories include non-food items that are not nodes here, so transcribing partial weights would misrepresent it; the full breakdown is kept on the B. hortensis node instead. Spider diets were not examined by the source (liquid, unidentifiable gut content) and spiders therefore appear only as recorded prey, never as consumers. Pond taxa beyond the core (diving beetles, crane-fly larvae) were deliberately not added, keeping those additional taxa out of the 2015 source web. Living decomposers with drawn food are placed at trophic level 2; consumers retain their source or previously computed structural levels.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-05"
   },
@@ -129,12 +129,12 @@
       "id": "fungal-hyphae",
       "displayName": "Fungal hyphae & spores",
       "kind": "functional-group",
-      "trophicLevel": 1.0,
-      "functionalRole": "detritus",
+      "trophicLevel": 2.0,
+      "functionalRole": "primary-consumer",
       "description": "The early terrestrial decomposer compartment - fungal hyphae (mostly Ascomycota) and spores growing on the bare ground. Functional group pooling hyphae and spores as recorded in springtail guts. A literature-based whole-web synthesis marks possible use of glacier-released ancient carbon by this microflora, rather than a field-measured feeding link; it also receives wind-blown plant litter, and three springtail species graze it directly.",
       "layout": {
         "x": 78,
-        "y": 6
+        "y": 36
       }
     },
     {
@@ -337,42 +337,190 @@
     }
   ],
   "edges": [
-    { "prey": "terrestrial-diatom-biofilm", "predator": "agrenia-bidenticulata", "qualitative": true },
-    { "prey": "terrestrial-diatom-biofilm", "predator": "desoria-olivacea", "qualitative": true },
-    { "prey": "terrestrial-diatom-biofilm", "predator": "isotoma-viridis", "qualitative": true },
-    { "prey": "fungal-hyphae", "predator": "isotoma-viridis", "qualitative": true },
-    { "prey": "fungal-hyphae", "predator": "lepidocyrtus-lignorum", "qualitative": true },
-    { "prey": "fungal-hyphae", "predator": "bourletiella-hortensis", "qualitative": true },
-    { "prey": "ceratodon-purpureus", "predator": "bourletiella-hortensis", "qualitative": true },
-    { "prey": "ceratodon-purpureus", "predator": "simplocaria-metallica", "qualitative": true },
-    { "prey": "ceratodon-purpureus", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "pohlia-filum", "predator": "bourletiella-hortensis", "qualitative": true },
-    { "prey": "pohlia-filum", "predator": "simplocaria-metallica", "qualitative": true },
-    { "prey": "pohlia-filum", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "pohlia-filum", "predator": "amara-quenseli", "qualitative": true },
-    { "prey": "bryum-arcticum", "predator": "bourletiella-hortensis", "qualitative": true },
-    { "prey": "bryum-arcticum", "predator": "simplocaria-metallica", "qualitative": true },
-    { "prey": "bryum-arcticum", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "funaria-hygrometrica", "predator": "amara-quenseli", "qualitative": true },
-    { "prey": "jungermannia-liverworts", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "pioneer-vascular-plants", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "chironomid-midges", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "chironomid-midges", "predator": "amara-quenseli", "qualitative": true },
-    { "prey": "chironomid-midges", "predator": "nebria-nivalis", "qualitative": true },
-    { "prey": "chironomid-midges", "predator": "bembidion-hastii", "qualitative": true },
-    { "prey": "chironomid-midges", "predator": "mitopus-morio", "qualitative": true },
-    { "prey": "bourletiella-hortensis", "predator": "amara-alpina", "qualitative": true },
-    { "prey": "agrenia-bidenticulata", "predator": "nebria-nivalis", "qualitative": true },
-    { "prey": "agrenia-bidenticulata", "predator": "bembidion-hastii", "qualitative": true },
-    { "prey": "agrenia-bidenticulata", "predator": "mitopus-morio", "qualitative": true },
-    { "prey": "isotoma-viridis", "predator": "nebria-nivalis", "qualitative": true },
-    { "prey": "isotoma-viridis", "predator": "mitopus-morio", "qualitative": true },
-    { "prey": "bourletiella-hortensis", "predator": "nebria-nivalis", "qualitative": true },
-    { "prey": "bourletiella-hortensis", "predator": "bembidion-hastii", "qualitative": true },
-    { "prey": "bourletiella-hortensis", "predator": "mitopus-morio", "qualitative": true },
-    { "prey": "inblown-invertebrates", "predator": "mitopus-morio", "qualitative": true },
-    { "prey": "ancient-carbon", "predator": "chironomid-midges", "qualitative": true },
-    { "prey": "ancient-carbon", "predator": "fungal-hyphae", "qualitative": true },
-    { "prey": "inblown-plant-litter", "predator": "fungal-hyphae", "qualitative": true }
+    {
+      "prey": "terrestrial-diatom-biofilm",
+      "predator": "agrenia-bidenticulata",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-diatom-biofilm",
+      "predator": "desoria-olivacea",
+      "qualitative": true
+    },
+    {
+      "prey": "terrestrial-diatom-biofilm",
+      "predator": "isotoma-viridis",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-hyphae",
+      "predator": "isotoma-viridis",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-hyphae",
+      "predator": "lepidocyrtus-lignorum",
+      "qualitative": true
+    },
+    {
+      "prey": "fungal-hyphae",
+      "predator": "bourletiella-hortensis",
+      "qualitative": true
+    },
+    {
+      "prey": "ceratodon-purpureus",
+      "predator": "bourletiella-hortensis",
+      "qualitative": true
+    },
+    {
+      "prey": "ceratodon-purpureus",
+      "predator": "simplocaria-metallica",
+      "qualitative": true
+    },
+    {
+      "prey": "ceratodon-purpureus",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "pohlia-filum",
+      "predator": "bourletiella-hortensis",
+      "qualitative": true
+    },
+    {
+      "prey": "pohlia-filum",
+      "predator": "simplocaria-metallica",
+      "qualitative": true
+    },
+    {
+      "prey": "pohlia-filum",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "pohlia-filum",
+      "predator": "amara-quenseli",
+      "qualitative": true
+    },
+    {
+      "prey": "bryum-arcticum",
+      "predator": "bourletiella-hortensis",
+      "qualitative": true
+    },
+    {
+      "prey": "bryum-arcticum",
+      "predator": "simplocaria-metallica",
+      "qualitative": true
+    },
+    {
+      "prey": "bryum-arcticum",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "funaria-hygrometrica",
+      "predator": "amara-quenseli",
+      "qualitative": true
+    },
+    {
+      "prey": "jungermannia-liverworts",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "pioneer-vascular-plants",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "amara-quenseli",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "nebria-nivalis",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "bembidion-hastii",
+      "qualitative": true
+    },
+    {
+      "prey": "chironomid-midges",
+      "predator": "mitopus-morio",
+      "qualitative": true
+    },
+    {
+      "prey": "bourletiella-hortensis",
+      "predator": "amara-alpina",
+      "qualitative": true
+    },
+    {
+      "prey": "agrenia-bidenticulata",
+      "predator": "nebria-nivalis",
+      "qualitative": true
+    },
+    {
+      "prey": "agrenia-bidenticulata",
+      "predator": "bembidion-hastii",
+      "qualitative": true
+    },
+    {
+      "prey": "agrenia-bidenticulata",
+      "predator": "mitopus-morio",
+      "qualitative": true
+    },
+    {
+      "prey": "isotoma-viridis",
+      "predator": "nebria-nivalis",
+      "qualitative": true
+    },
+    {
+      "prey": "isotoma-viridis",
+      "predator": "mitopus-morio",
+      "qualitative": true
+    },
+    {
+      "prey": "bourletiella-hortensis",
+      "predator": "nebria-nivalis",
+      "qualitative": true
+    },
+    {
+      "prey": "bourletiella-hortensis",
+      "predator": "bembidion-hastii",
+      "qualitative": true
+    },
+    {
+      "prey": "bourletiella-hortensis",
+      "predator": "mitopus-morio",
+      "qualitative": true
+    },
+    {
+      "prey": "inblown-invertebrates",
+      "predator": "mitopus-morio",
+      "qualitative": true
+    },
+    {
+      "prey": "ancient-carbon",
+      "predator": "chironomid-midges",
+      "qualitative": true
+    },
+    {
+      "prey": "ancient-carbon",
+      "predator": "fungal-hyphae",
+      "qualitative": true
+    },
+    {
+      "prey": "inblown-plant-litter",
+      "predator": "fungal-hyphae",
+      "qualitative": true
+    }
   ]
 }
