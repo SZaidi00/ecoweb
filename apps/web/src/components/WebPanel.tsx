@@ -84,7 +84,7 @@ export function WebPanel({
         <h3 className={panelHeading}>Sources &amp; citation</h3>
         <ul className="space-y-1.5 text-xs text-inkSoft">
           {web.meta.citations.map((citation) => (
-            <li key={citation}>{citation}</li>
+            <li key={citation} className="[overflow-wrap:anywhere]">{citation}</li>
           ))}
         </ul>
         {web.meta.sourceUrl && (
@@ -94,7 +94,17 @@ export function WebPanel({
             rel="noopener noreferrer"
             className="mt-2 inline-block text-xs font-medium text-accent hover:underline"
           >
-            Machine-readable source →
+            Primary source →
+          </a>
+        )}
+        {web.meta.dataUrl && (
+          <a
+            href={web.meta.dataUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-3 mt-2 inline-block text-xs font-medium text-accent hover:underline"
+          >
+            Machine-readable data →
           </a>
         )}
         <details className="mt-2.5">

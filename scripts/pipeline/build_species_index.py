@@ -3,11 +3,12 @@
 
 Scans ``data/webs/**/*.json`` (webs live in per-biome subfolders,
 ``<biome>/<id>.json``; excludes ``index.json``) and groups nodes across
-webs into species entries by EXACT normalized display name — lowercased, every
-run of non-alphanumeric characters collapsed to a single space, stripped. No
-fuzzy or string-similarity matching. Optional per-node ``alsoKnownAs`` aliases
-(normalized the same way) and the curator assertions in
-``data/species/synonyms.json`` act as additional grouping keys. Writes
+webs by normalized names. Normalization lowercases, collapses punctuation,
+normalizes simple plurals and removes parenthetical Latin binomials; ecological
+parentheticals such as size classes stay intact. Optional per-node
+``alsoKnownAs`` aliases use the same keys. Assertions in ``synonyms.json``
+are related-page links by default; only ``relation: "same"`` merges entries.
+Writes
 ``index.json`` plus one ``entries/<slug>.json`` per entry, all deterministic.
 
 Usage:
@@ -33,11 +34,35 @@ DEFAULT_SYNONYMS = REPO_ROOT / "data" / "species" / "synonyms.json"
 DEFAULT_OUT_DIR = REPO_ROOT / "data" / "species"
 
 NON_ALNUM_RUN = re.compile(r"[^a-z0-9]+")
+LATIN_BINOMIAL = re.compile(r"\s*\([A-Z][a-z]+\s+[a-z][a-z-]+\)")
+
+
+def singularize_words(name: str) -> str:
+    """Conservative English plural normalization for each whitespace-delimited word."""
+    words = []
+    for word in name.split(" "):
+        if word.endswith("fishes"):
+            word = word[:-2]
+        elif word.endswith("fish"):
+            pass
+        elif word.endswith("sses"):
+            word = word[:-2]
+        elif word.endswith("ies") and len(word) > 3:
+            word = word[:-3] + "y"
+        elif word == "wolves":
+            word = "wolf"
+        elif word.endswith("s") and not word.endswith(("ss", "us", "is")) and word != "species":
+            word = word[:-1]
+        words.append(word)
+    return " ".join(words)
 
 
 def normalize(name: str) -> str:
-    """Grouping key: lowercase, non-alphanumeric runs → single space, strip."""
-    return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+    """Grouping key with conservative name-only normalization."""
+    without_binomial = LATIN_BINOMIAL.sub("", name)
+    with_qualifiers = without_binomial.replace(">", " over ").replace("<", " under ")
+    normalized = re.sub(r"[^a-z0-9]+", " ", with_qualifiers.lower()).strip()
+    return singularize_words(normalized)
 
 
 def slugify(name: str) -> str:
@@ -147,15 +172,19 @@ def load_synonyms(
         if note is not None and not isinstance(note, str):
             errors.append(f'{tag}: "note" must be a string')
             valid = False
+        relation = item.get("relation", "overlap")
+        if relation not in {"same", "overlap"}:
+            errors.append(f'{tag}: "relation" must be "same" or "overlap"')
+            valid = False
         if valid and members:
-            assertions.append({"members": members, "note": note})
+            assertions.append({"members": members, "note": note, "relation": relation})
     return assertions, errors
 
 
 def build_entries(
     webs: dict[str, dict], assertions: list[dict]
 ) -> list[dict]:
-    """Group all nodes across webs into entries via union-find."""
+    """Group matching names and explicit same-taxa assertions via union-find."""
     uf = UnionFind()
     key_members: dict[str, list[tuple[str, str]]] = {}
     for web_id in sorted(webs):
@@ -172,6 +201,8 @@ def build_entries(
         for other in members[1:]:
             uf.union(members[0], other)
     for assertion in assertions:
+        if assertion["relation"] != "same":
+            continue
         for other in assertion["members"][1:]:
             uf.union(assertion["members"][0], other)
 
@@ -223,6 +254,23 @@ def build_entries(
             suffix += 1
         used_slugs.add(slug)
         entry["slug"] = slug
+
+    by_occurrence = {
+        occurrence: entry for entry in entries for occurrence in entry["occurrences"]
+    }
+    by_slug = {entry["slug"]: entry for entry in entries}
+    for assertion in assertions:
+        if assertion["relation"] != "overlap":
+            continue
+        related = [by_occurrence[member] for member in assertion["members"]]
+        for entry in related:
+            links = {
+                other["slug"]: other["name"] for other in related if other is not entry
+            }
+            if links:
+                entry["relatedPages"] = [
+                    {"slug": slug, "name": by_slug[slug]["name"]} for slug in sorted(links)
+                ]
     return entries
 
 
@@ -320,6 +368,8 @@ def main() -> int:
             detail["externalLinks"] = richest_node["externalLinks"]
         if entry["notes"]:
             detail["notes"] = entry["notes"]
+        if "relatedPages" in entry:
+            detail["relatedPages"] = entry["relatedPages"]
         detail["occurrences"] = [
             occurrence_detail(webs, w, n) for w, n in entry["occurrences"]
         ]

@@ -8,11 +8,10 @@
  * with a synced plain-language summary, restore instantly to compare.
  */
 
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useReducer, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 
 import { CASCADE_DISCLAIMER, GraphModel, simulateRemoval } from '@foodweb/cascade'
-import type { CascadeResult } from '@foodweb/cascade'
 import { ecosystemWebSchema } from '@foodweb/schema'
 
 import { Breadcrumbs } from '@/components/Breadcrumbs'
@@ -23,18 +22,13 @@ import { LegendBar } from '@/components/LegendBar'
 import { SpeciesPanel } from '@/components/SpeciesPanel'
 import { WebPanel } from '@/components/WebPanel'
 import type { GraphView } from '@/graph/GraphView'
+import { cascadeReducer, INITIAL_CASCADE_STATE } from '@/lib/cascadeState'
 import { loadRawWeb } from '@/lib/webData'
 import { colors } from '@/theme/tokens'
 
 function prefersReducedMotion(): boolean {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
-
-/**
- * idle → arming (next click picks the removal target) → running (waves
- * animating) → done (settled, summary complete). Restore returns to idle.
- */
-type CascadePhase = 'idle' | 'arming' | 'running' | 'done'
 
 /** Webs load on demand (lazy chunk per web), so the model arrives async. */
 type LoadState = 'loading' | 'error' | { model: GraphModel }
@@ -82,10 +76,17 @@ export function WebPage() {
   const [motion, setMotion] = useState(() => !prefersReducedMotion())
   const [showAllLinks, setShowAllLinks] = useState(false)
 
-  const [cascadePhase, setCascadePhase] = useState<CascadePhase>('idle')
-  const [cascadeResult, setCascadeResult] = useState<CascadeResult | null>(null)
-  const [visibleWave, setVisibleWave] = useState(0)
+  const [{ phase: cascadePhase, result: cascadeResult, visibleWave }, dispatchCascade] = useReducer(
+    cascadeReducer,
+    INITIAL_CASCADE_STATE,
+  )
   const viewRef = useRef<GraphView | null>(null)
+
+  useEffect(() => {
+    viewRef.current?.clearCascade()
+    dispatchCascade({ type: 'reset' })
+    setChainOpen(false)
+  }, [webId])
 
   // Cascade visuals own the canvas; a stale ?focus= param (e.g. via browser
   // back mid-cascade) must not dim the cascade state.
@@ -130,7 +131,7 @@ export function WebPage() {
   const onFocusChange = useCallback(
     (id: string | null) => {
       // An empty-canvas tap while arming cancels cascade mode.
-      if (id === null && cascadePhase === 'arming') setCascadePhase('idle')
+      if (id === null && cascadePhase === 'arming') dispatchCascade({ type: 'reset' })
       if (id) pushFocus(id)
       else clearFocus()
     },
@@ -144,9 +145,7 @@ export function WebPage() {
   const armCascade = useCallback(() => {
     viewRef.current?.clearCascade()
     clearFocus()
-    setCascadeResult(null)
-    setVisibleWave(0)
-    setCascadePhase('arming')
+    dispatchCascade({ type: 'arm' })
   }, [clearFocus])
 
   /** Run the removal simulation for a picked target (click, chip, or Enter). */
@@ -156,12 +155,10 @@ export function WebPage() {
       const result = simulateRemoval(model.web, id)
       clearFocus()
       viewRef.current?.clearCascade()
-      setCascadeResult(result)
-      setVisibleWave(0)
-      setCascadePhase('running')
+      dispatchCascade({ type: 'start', result })
       viewRef.current?.playCascade(result, {
-        onWave: (waveIndex) => setVisibleWave(waveIndex),
-        onComplete: () => setCascadePhase('done'),
+        onWave: (index) => dispatchCascade({ type: 'wave', index }),
+        onComplete: () => dispatchCascade({ type: 'complete' }),
       })
     },
     [model, clearFocus],
@@ -170,9 +167,7 @@ export function WebPage() {
   /** Instant restore (<100ms repaint) — fast enough to compare removals. */
   const restoreEcosystem = useCallback(() => {
     viewRef.current?.clearCascade()
-    setCascadePhase('idle')
-    setCascadeResult(null)
-    setVisibleWave(0)
+    dispatchCascade({ type: 'reset' })
   }, [])
 
   // Escape cancels cascade arming without removing anything; otherwise it
@@ -180,7 +175,7 @@ export function WebPage() {
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return
-      if (cascadePhase === 'arming') setCascadePhase('idle')
+      if (cascadePhase === 'arming') dispatchCascade({ type: 'reset' })
       else if (cascadePhase === 'idle') clearFocus()
     }
     window.addEventListener('keydown', onKey)
@@ -229,7 +224,7 @@ export function WebPage() {
             : 'Hover a species to preview its links — click to see what it eats and what eats it.'
 
   return (
-    <section aria-label={model.web.meta.name} className="flex h-full flex-col">
+    <section aria-label={model.web.meta.name} className="flex min-h-full flex-col md:h-full">
       <Breadcrumbs
         biome={model.web.meta.biome}
         webName={model.web.meta.name}
@@ -237,8 +232,8 @@ export function WebPage() {
         onClearFocus={clearFocus}
       />
 
-      <div className="flex min-h-0 flex-1">
-        <div className="relative min-w-0 flex-1">
+      <div className="flex flex-col md:min-h-0 md:flex-1 md:flex-row">
+        <div className="relative h-[55vh] min-h-[320px] w-full min-w-0 flex-none md:h-auto md:min-h-0 md:flex-1">
           <GraphCanvas
             model={model}
             particlesEnabled={motion}
@@ -257,14 +252,14 @@ export function WebPage() {
             }}
           />
 
-          <p className="pointer-events-none absolute left-4 right-[260px] top-4 mx-auto w-fit rounded-2xl border border-hairline bg-panel/90 px-4 py-2 text-center text-xs text-inkSoft shadow-sm min-[1400px]:left-1/2 min-[1400px]:right-auto min-[1400px]:-translate-x-1/2 min-[1400px]:whitespace-nowrap">
+          <p className="pointer-events-none absolute left-3 right-3 top-14 mx-auto w-fit rounded-2xl border border-hairline bg-panel/90 px-4 py-2 text-center text-xs text-inkSoft shadow-sm md:left-4 md:right-[260px] md:top-4 min-[1400px]:left-1/2 min-[1400px]:right-auto min-[1400px]:-translate-x-1/2 min-[1400px]:whitespace-nowrap">
             {hint}
           </p>
 
           {cascadePhase === 'arming' && (
             <p
               role="status"
-              className="absolute right-4 top-[74px] whitespace-nowrap min-[1200px]:top-14 rounded-full px-3.5 py-[7px] text-[11px] font-semibold tracking-[0.5px] text-panel shadow-md"
+              className="absolute left-3 right-3 top-[112px] rounded-full px-3.5 py-[7px] text-[11px] font-semibold tracking-[0.5px] text-panel shadow-md md:left-auto md:right-4 md:top-[74px] md:whitespace-nowrap min-[1200px]:top-14"
               style={{ backgroundColor: colors.cascade.severe }}
             >
               CASCADE MODE — click a species to remove it · Esc to cancel
@@ -284,7 +279,7 @@ export function WebPage() {
             type="button"
             onClick={() => setShowAllLinks((on) => !on)}
             aria-pressed={showAllLinks}
-            className="absolute right-[130px] top-4 rounded-full border border-hairline bg-panel/90 px-3.5 py-1.5 text-xs font-medium text-inkSoft shadow-sm transition-colors hover:bg-panel"
+            className="absolute right-[124px] top-3 rounded-full border border-hairline bg-panel/90 px-3.5 py-1.5 text-xs font-medium text-inkSoft shadow-sm transition-colors hover:bg-panel md:right-[130px] md:top-4"
           >
             {showAllLinks ? 'Quiet links' : 'Show all links'}
           </button>
@@ -292,13 +287,13 @@ export function WebPage() {
             type="button"
             onClick={() => setMotion((on) => !on)}
             aria-pressed={motion}
-            className="absolute right-4 top-4 rounded-full border border-hairline bg-panel/90 px-3.5 py-1.5 text-xs font-medium text-inkSoft shadow-sm transition-colors hover:bg-panel"
+            className="absolute right-3 top-3 rounded-full border border-hairline bg-panel/90 px-3.5 py-1.5 text-xs font-medium text-inkSoft shadow-sm transition-colors hover:bg-panel md:right-4 md:top-4"
           >
             {motion ? 'Pause motion' : 'Resume motion'}
           </button>
         </div>
 
-        <aside className="w-[340px] flex-none overflow-y-auto border-l border-hairline bg-panel px-[22px] py-6">
+        <aside className="w-full flex-none border-t border-hairline bg-panel px-[22px] py-6 md:w-[340px] md:overflow-y-auto md:border-l md:border-t-0">
           {cascadeVisible && cascadeResult ? (
             <CascadePanel
               model={model}

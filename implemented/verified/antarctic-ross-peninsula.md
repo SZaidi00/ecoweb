@@ -1,5 +1,5 @@
 # Verification: Antarctic Ross / Peninsula (Stage 2)
-**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `researched/antarctic-ross-peninsula.md`
+**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `implemented/verified/antarctic-ross-peninsula.md`
 **Stance:** default-skeptical. Tier 1 matrices were pulled live (Mangal API, EcoBase XML) and parsed; Tier 2 deposit was downloaded and re-parsed; appendix items citation-checked only.
 
 ## Verdict table

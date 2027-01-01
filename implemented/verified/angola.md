@@ -1,5 +1,5 @@
 # Verification: Angola (Stage 2)
-**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `researched/angola.md`
+**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `implemented/verified/angola.md`
 **Stance:** default-skeptical; the single Tier 2 candidate received a citation check plus abstract/story and size-claim spot checks, and its matrix download was re-executed this session.
 
 ## Verdict table

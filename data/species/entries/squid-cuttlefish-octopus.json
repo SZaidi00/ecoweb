@@ -2,9 +2,24 @@
   "slug": "squid-cuttlefish-octopus",
   "name": "Squid, cuttlefish & octopus",
   "kind": "functional-group",
-  "description": "Soft-bodied hunters. Functional group pooling all cephalopods, as the source does. Biomass metric: 12.03 t/km\u00b2 (Appendix Table 1A of the source). Diet by weight, from Table 2 of the source: Snails & clams 21%, Crabs, shrimps & lobsters 15%, Zooplankton 15%, Phytoplankton 15%, Other bottom animals 12%, Seaweed-eating fishes 8%, Invertebrate-hunting reef fishes 5%, Plankton-eating fishes 2%, Detritus 2%, Coral-eating fishes 1%. The table also gives 4% of feeding within the group itself, which is not drawn. Trophic level 2.94 is the value given in the source.",
-  "sourceWeb": "leyte-gulf-reef-ecopath",
+  "description": "Functional group pooling source group 26 \"Inverts. Squids, cuttlefishes\"; source group 27 \"Inverts. Octopus\" \u2014 aggregated into one node to bring the model's 37 groups within the 25-node display ceiling. Why pooled: these are the model's two coleoid cephalopod compartments (squids/cuttlefishes and octopus), both predatory molluscs feeding on shrimps, crustaceans, molluscs/shells and small fish \u2014 pooled along cephalopod taxonomy. All feeding links and diet weights are computed from the source matrix (consumption-weighted by Q = B x Q/B); no links were added between unrelated groups. Top foods in the model: Shrimps, lobsters & other crustaceans 44.3%, Anchovies & sardines 22.2%, Zooplankton 19.3%, Crabs 5.5% (10 drawn food groups). A within-pool feeding share (including cannibalism inside merged groups) of 0.98% is omitted as a self-loop, leaving displayed diet shares summing to 0.990. Standing biomass is 0.93 t/km\u00b2 wet weight (source metric; EcoBase currency_units = WetWeight, summed across pooled groups). Component EE values span 0.65\u20130.70. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.416 t/km\u00b2/yr. Blast and compressor-spear fishing together take 0.029 t/km\u00b2/yr from this pool.",
+  "sourceWeb": "danajon-reef",
+  "externalLinks": {
+    "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+  },
   "occurrences": [
+    {
+      "web": "danajon-reef",
+      "webName": "Danajon Bank Reef",
+      "biome": "marine",
+      "node": "cephalopods",
+      "displayName": "Squids, cuttlefishes & octopus",
+      "kind": "functional-group",
+      "trophicLevel": 3.46,
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Cephalopod"
+      }
+    },
     {
       "web": "leyte-gulf-reef-ecopath",
       "webName": "Leyte Gulf Reefs",

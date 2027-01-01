@@ -1,10 +1,10 @@
 # Lake Malawi (whole-lake) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-malawi-research.md` (moved from `researched/lake-malawi.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-malawi-research.md` (moved from `implemented/verified/lake-malawi.md`)
 **Stance:** research treated as wrong until proven right. Both the GATEWAy bundle and the primary Nsiku (1999) thesis PDF
 were independently re-obtained in this session and cross-compared.
-**Scope:** the single candidate `lake-malawi` from `researched/lake-malawi.md` (ledger row `lake-malawi`, `ECOSYSTEMS.md` l.302).
-The littoral Fryer candidates (`lake-malawi-rocky-shore` etc.) belong to `researched/malawi-mozambique-interior.md` and are
+**Scope:** the single candidate `lake-malawi` from `implemented/verified/lake-malawi.md` (ledger row `lake-malawi`, `ECOSYSTEMS.md` l.302).
+The littoral Fryer candidates (`lake-malawi-rocky-shore` etc.) belong to `implemented/verified/malawi-mozambique-interior.md` and are
 outside this file's scope.
 
 ## Verdict table

@@ -1,6 +1,6 @@
 # Verification — Lake Constance pelagic (`lake-constance-pelagic`)
 
-**Stage:** 2 of 3 (adversarial fact-check of `researched/lake-constance-pelagic.md`, revisit dated 2026-12-21)
+**Stage:** 2 of 3 (adversarial fact-check of `implemented/verified/lake-constance-pelagic.md`, revisit dated 2026-12-21)
 **Verified:** 2026-12-24 · **Scope:** 1 candidate (Tier 2, score 11) · **Effort:** Tier 2 spot check expanded to full matrix/diet verification and open-label resolution
 
 ## Verdict table

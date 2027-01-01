@@ -1,5 +1,5 @@
 # Verification: Alaska — interior & North Slope (Stage 2)
-**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `verified/alaska-interior-research.md` (originally `researched/alaska-interior.md`)
+**Verified:** 2026-12-21 · **Verifier:** adversarial pass over `implemented/researched/alaska-interior-research.md` (originally `implemented/verified/alaska-interior.md`)
 **Stance:** default-skeptical; Tier 1 chased to the primary source with the deposit actually downloaded and parsed; Tier 2 citation + database-metadata spot checks with node/link counts re-pulled live; appendix record-only.
 
 ## Verdict table

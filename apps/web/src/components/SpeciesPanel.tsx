@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 
 import { sortedNeighbors, type GraphModel, type LayoutNode } from '@foodweb/cascade'
 
+import { biomassLabel } from '@/lib/metricLabels'
 import { findSpeciesRef } from '@/lib/speciesData'
 
 export const KIND_LABELS = {
@@ -177,7 +178,7 @@ export function SpeciesPanel({
             {metrics.map(([key, value]) => (
               <div key={key} className="flex justify-between gap-2.5 py-0.5 text-[12.5px]">
                 <dt className="text-muted">
-                  {key === 'biomass' ? 'Biomass (t/km² wet weight)' : key}
+                  {key === 'biomass' ? biomassLabel(model.web.meta.biomassUnit) : key}
                 </dt>
                 <dd className="text-right">{value}</dd>
               </div>

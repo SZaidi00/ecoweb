@@ -16,6 +16,11 @@ Hard-fail rules (exit 1):
       missing provenance, empty/missing citations, unknown properties, ...)
     * dangling edge references (prey/predator id not in the web's nodes)
     * duplicate node ids
+    * web filename different from meta.id; invalid curation date or source URL;
+      whitespace-only citations
+    * producers above trophic level 1 or with one-way consumer prey (reciprocal
+      producer/consumer cycles warn for pooling review)
+    * layout.y hints that order different trophic bands in opposite directions
     * non-species nodes whose description lacks an aggregation statement
       (see AGGREGATION_RE below; documented in docs/data-format.md)
     * a weight of exactly 0 (omit the edge instead)
@@ -44,6 +49,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import jsonschema
 
@@ -111,10 +117,6 @@ KNOWN_EXCEPTIONS: dict[tuple[str, str, str], str] = {
     ("basal-role", "bridge-brook-lake", "fish-eggs"): (
         "animal eggs that do not feed; the source records no prey"
     ),
-    ("basal-role", "chatham-rise", "bacteria"): "the source fixes bacteria at level 1",
-    ("basal-role", "herschel-island-tundra", "arthropods"): (
-        "consumers whose own diet the source does not record"
-    ),
     ("basal-role", "otago-harbour-intertidal", "bacteria"): (
         "heterotrophs whose own diet the source does not record"
     ),
@@ -131,7 +133,9 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
     warnings: list[str] = []
 
     # --- JSON Schema validation (covers structure, ranges, enums, edge XOR) ---
-    validator = jsonschema.Draft202012Validator(schema)
+    validator = jsonschema.Draft202012Validator(
+        schema, format_checker=jsonschema.Draft202012Validator.FORMAT_CHECKER
+    )
     for err in sorted(validator.iter_errors(data), key=lambda e: list(e.absolute_path)):
         location = "/".join(str(p) for p in err.absolute_path) or "(root)"
         message = err.message
@@ -156,6 +160,12 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
     meta = data.get("meta")
     meta = meta if isinstance(meta, dict) else {}
     web_id = meta.get("id")
+    for field in ("sourceUrl", "dataUrl"):
+        source_url = meta.get(field)
+        if isinstance(source_url, str):
+            parsed_url = urlsplit(source_url)
+            if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
+                errors.append(f"meta.{field} must be an absolute HTTP(S) URL")
 
     def fail_unless_excepted(rule: str, node_id: str, message: str) -> None:
         reason = KNOWN_EXCEPTIONS.get((rule, web_id, node_id))
@@ -166,6 +176,7 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
 
     node_ids: list[str] = []
     trophic_levels: dict[str, float] = {}
+    node_roles: dict[str, str] = {}
     for node in nodes:
         if not isinstance(node, dict):
             continue
@@ -186,6 +197,13 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                         f"node '{node_id}': trophic level 1 but functionalRole is "
                         f"'{role}' — expected producer or detritus",
                     )
+                if isinstance(role, str):
+                    node_roles[node_id] = role
+                if role == "producer" and level != 1:
+                    errors.append(
+                        f"node '{node_id}': producer has trophic level {level}; "
+                        "producers must sit at level 1"
+                    )
 
         # --- Hard fail: aggregation statement on non-species nodes ---
         if node.get("kind") in ("functional-group", "life-stage-group"):
@@ -194,6 +212,36 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                 errors.append(
                     f"node '{node_id}' (kind '{node.get('kind')}'): "
                     f"missing aggregation statement — {AGGREGATION_RULE}"
+                )
+
+    # Layout y grows upward in the 0–100 hint space. Different trophic bands
+    # must not be ordered in the opposite direction by their layout hints.
+    for lower in nodes:
+        for upper in nodes:
+            if not isinstance(lower, dict) or not isinstance(upper, dict):
+                continue
+            lower_level = lower.get("trophicLevel")
+            upper_level = upper.get("trophicLevel")
+            lower_layout = lower.get("layout")
+            upper_layout = upper.get("layout")
+            if (
+                not isinstance(lower_level, (int, float))
+                or not isinstance(upper_level, (int, float))
+                or not isinstance(lower_layout, dict)
+                or not isinstance(upper_layout, dict)
+            ):
+                continue
+            lower_y = lower_layout.get("y")
+            upper_y = upper_layout.get("y")
+            if not isinstance(lower_y, (int, float)) or not isinstance(upper_y, (int, float)):
+                continue
+            lower_band = min(5, max(1, 1 + int((lower_level - 1) // 0.8)))
+            upper_band = min(5, max(1, 1 + int((upper_level - 1) // 0.8)))
+            if lower_band < upper_band and lower_y > upper_y:
+                errors.append(
+                    f"layout.y contradicts trophic bands: '{lower.get('id')}' "
+                    f"(band {lower_band}, y {lower_y}) is above "
+                    f"'{upper.get('id')}' (band {upper_band}, y {upper_y})"
                 )
 
     known_ids = set(node_ids)
@@ -217,6 +265,18 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
                 )
                 continue
         connected_ids.update(id for id in (prey, predator) if id in known_ids)
+        if node_roles.get(predator) == "producer" and node_roles.get(prey) not in BASAL_ROLES:
+            reciprocal = any(
+                isinstance(other, dict)
+                and other.get("prey") == predator
+                and other.get("predator") == prey
+                for other in edges
+            )
+            message = f"edge {prey} -> {predator}: producer has recorded consumer prey"
+            if reciprocal:
+                warnings.append(message + " in a reciprocal producer/consumer cycle; review pooling")
+            else:
+                errors.append(message)
 
         # --- Hard fail: zero-weight edges ---
         weight = edge.get("weight")
@@ -417,6 +477,12 @@ def main() -> int:
                 all_errors.append(err)
                 continue
             errors, warnings = validate_web(data, schema, file_label)
+            if isinstance(data, dict) and isinstance(data.get("meta"), dict):
+                meta_id = data["meta"].get("id")
+                if isinstance(meta_id, str) and path.stem != meta_id:
+                    errors.append(
+                        f"file name '{path.name}' does not match meta.id '{meta_id}'"
+                    )
             # --- Hard fail: biome folder must match meta.biome ---
             # (webs live in <biome>/<id>.json; a flat layout simply skips this)
             if (

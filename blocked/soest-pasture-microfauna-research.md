@@ -1,11 +1,11 @@
-**Revisit of:** researched/netherlands.md (Part B, saturation gate lapsed 2026-12-20)
+**Revisit of:** implemented/verified/netherlands.md (Part B, saturation gate lapsed 2026-12-20)
 
 # Soest abandoned-pasture soil microfauna webs, Netherlands — Stage 1 revisit
 
 **Researched:** 2026-12-21 · **Scope:** single candidate (`soest-pasture-microfauna`), REGION-CANDIDATES.md Part B2.
 
 **Previous record:**
-- **Stage 1** (`researched/netherlands.md`): appendix (biome-saturation gate; grassland). Scores 2, 3, 2, 2, 1 = 10.
+- **Stage 1** (`implemented/verified/netherlands.md`): appendix (biome-saturation gate; grassland). Scores 2, 3, 2, 2, 1 = 10.
 - It flagged two problems to resolve:
   - "The mirror labels most links 'direct observation,' whereas the original article explicitly says links were
     inferred from literature".

@@ -1,5 +1,5 @@
 # Verification: Tropical terrestrial (Stage 2)
-**Verified:** 2026-12-18 · **Verifier:** adversarial pass over `implemented/researched/tropical-terrestrial-research.md` (originally `researched/tropical-terrestrial.md`)
+**Verified:** 2026-12-18 · **Verifier:** adversarial pass over `implemented/researched/tropical-terrestrial-research.md` (originally `implemented/verified/tropical-terrestrial.md`)
 **Stance:** default-skeptical; Tier 1 candidates chased to the primary source and their deposits actually downloaded/parsed; Tier 2 citation + abstract/metadata-level spot checks; appendix record-only. Stage-1 sweep gaps (Web of Life `www.` API, Netzschleuder full catalog, classic-web repositories) were closed where they affected verdicts.
 
 ## Verdict table

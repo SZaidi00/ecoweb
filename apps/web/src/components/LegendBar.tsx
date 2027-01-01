@@ -25,7 +25,7 @@ export function LegendBar({
 }: LegendBarProps) {
   return (
     <div
-      className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-hairline bg-panel px-8 py-2.5 text-[11.5px] text-inkSoft"
+      className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-hairline bg-panel px-4 py-2.5 text-[11.5px] text-inkSoft md:px-8"
       aria-label="Legend"
     >
       {ROLES.map((role) => (

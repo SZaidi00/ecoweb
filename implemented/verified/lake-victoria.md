@@ -1,10 +1,10 @@
 # Lake Victoria, Kenyan waters (Nyanza / Winam Gulf) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-victoria-research.md` (moved from `researched/lake-victoria.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-victoria-research.md` (moved from `implemented/verified/lake-victoria.md`)
 **Stance:** research treated as wrong until proven right. The primary WorldFish ICLARM CP 26 scan was independently
 re-downloaded, checksum-verified, and Table 2 was transcribed from 300- and 400-dpi renders with per-cell pixel-position
 and row-sum checks (PDF has no text layer).
-**Scope:** the single candidate `lake-victoria` from `researched/lake-victoria.md` (ledger row `lake-victoria`,
+**Scope:** the single candidate `lake-victoria` from `implemented/verified/lake-victoria.md` (ledger row `lake-victoria`,
 `ECOSYSTEMS.md` l.301). The separate appendix row `mwanza-gulf-lake-victoria` (l.737) belongs to
 `researched/notbuildable/tanzania.md` and is outside this file's scope.
 

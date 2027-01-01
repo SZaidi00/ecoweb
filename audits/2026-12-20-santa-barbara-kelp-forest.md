@@ -21,7 +21,7 @@
 ### F-01 · High · PROVEN DISCREPANCY · code regression / chain view
 - **Location:** `packages/cascade/src/focus.ts:108-153,190-225` (added in `2e5ad2b`); `apps/web/src/components/ChainOverlay.tsx:60-104`.
 - **Claim made:** `focus.ts` says "heaviest-first walk only needs enough to fill the node budget plus a representative remainder count". The overlay heading says "Every path from Sea otter down to the producers it depends on." The ledger says "rawPaths 2,000-path enumeration cap added … to unfreeze chain view; 43/43 headless-Chrome E2E checks pass".
-- **Evidence:** I ran `buildDependencyChains` on all 25 nodes (`scripts/cascade.ts`, `scripts/chain2.ts`).
+- **Evidence:** I ran `buildDependencyChains` on all 25 nodes (using temporary audit scripts `cascade.ts` and `chain2.ts`, not retained in the repository).
   - 21 of 25 nodes return `pathsCapped: true` with **2,000 rendered paths and `omittedPaths: 0`**.
   - The overlay only shows its "…and N+ more" notice when `omittedPaths > 0`, so the cap is never disclosed.
   - Sea otter: 2,000 rows, only **49 distinct**. 1,996 rows start with "Polychaetes, brittle stars & other benthos" and 4 with "Abalone". **Sea urchins never appear** (no row passes through urchins, crabs, sea stars, etc.).
@@ -167,7 +167,7 @@
 | zod over all webs | 88 files, 0 failures, index ok |
 | Validator/schema tampering | none in the diff (only `focus.ts` and its test changed in packages) |
 
-Browser run: `vite preview` at `http://127.0.0.1:5199/`, script `scripts/e2e.cjs`.
+Browser run: `vite preview` at `http://127.0.0.1:5199/`, a temporary `e2e.cjs` audit script, not retained in the repository.
 - Map pin found and clicked → `#/web/santa-barbara-kelp-forest`, canvas present.
 - Biome page lists the web.
 - 25 species-list buttons, equal to 25 nodes.

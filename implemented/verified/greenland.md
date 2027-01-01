@@ -1,5 +1,5 @@
 # Verification: Greenland (Stage 2)
-**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `researched/greenland.md`
+**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `implemented/researched/greenland.md`
 **Stance:** default-skeptical; the single Tier 2 candidate received a citation + in-article number spot check plus a deposit-manifest check; appendix items were citation-checked only (Crossref/publisher/open-PDF level); the pre-rejected candidate's rejection evidence was re-confirmed against the live deposit.
 
 ## Verdict table

@@ -10,6 +10,8 @@ Thanks for your interest in contributing! The highest-value contribution is a ne
 4. `npm run dev` to start the app locally.
 5. Before opening a PR, make sure `npm run build`, `npm test`, `npm run lint`, `npm run validate:data`, and `npm run test:pipeline` all pass from the repo root. CI runs exactly these.
 
+For app interaction changes, also run the browser regressions against the production build. Start `npm run preview --workspace @foodweb/web -- --host 127.0.0.1 --port 5199`, then run `npm run test:e2e --workspace @foodweb/web`. The script uses an installed Chrome; set `CHROME_PATH` if it is not in a standard location, or `APP_URL` for a different preview address.
+
 ## Code layout
 
 ```
@@ -51,12 +53,14 @@ The exact file format — every field, the salmon rule, the qualitative-edge pol
 1. Open an issue with the **`new-ecosystem`** label proposing the web: source study, biome, expected node count. Get a thumbs-up before investing in curation.
 2. Convert the published web into our format (start from `scripts/pipeline/convert_template.py`), filling in every node's aggregation statement and the full `meta` block (citations, `sourceUrl`, `licenseNote`, `curator`, `dateCurated`).
 3. Run `npm run validate:data` — fix every error; justify every warning in the PR description (e.g. trophic-level inversions from detritivory are fine, but say so).
-4. Run `npm run build:index` to regenerate `data/webs/index.json`.
-5. Hand-tune the per-node `layout` hints where crossings or labels suffer (this is expected content work — see the layout conventions in `docs/data-format.md`).
-6. Work through the [region checklist](docs/region-checklist.md). It covers mistakes the validator cannot catch.
-7. Open a PR. Checklist:
+4. Run `npm run build:index` to regenerate `data/webs/index.json` and `npm run build:species-index` to regenerate `data/species/`.
+5. Add the web's primary source and citation to `webSources` in `apps/web/src/pages/AboutPage.tsx`.
+6. Hand-tune the per-node `layout` hints where crossings or labels suffer (this is expected content work — see the layout conventions in `docs/data-format.md`).
+7. Work through the [region checklist](docs/region-checklist.md). It covers mistakes the validator cannot catch.
+8. Open a PR. Checklist:
    - [ ] `npm run validate:data` passes (warnings justified)
-   - [ ] `npm run build:index` committed
+   - [ ] `npm run build:index` and `npm run build:species-index` committed
+   - [ ] Source added to `webSources` on the About page
    - [ ] Node count ≤ 25; every non-species node states its aggregation
    - [ ] Every edge weight traceable to a citation; unverifiable edges are `qualitative`
    - [ ] Full citations, `sourceUrl`, and `licenseNote` present

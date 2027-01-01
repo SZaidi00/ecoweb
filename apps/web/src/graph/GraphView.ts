@@ -30,6 +30,7 @@ import {
   sampleCurve,
   type EdgeCurve,
 } from './geometry'
+import { labelsOverlap, labelScaleForViewport } from './labels'
 
 function hex(color: string): number {
   return Number.parseInt(color.slice(1), 16)
@@ -64,6 +65,7 @@ const MAIN_LINK_SHARE = 0.3
 const DIM_DESATURATION = 0.8
 /** Narrowest label wrap width; tighter bands stagger labels above/below. */
 const LABEL_MIN_WRAP = 90
+const LABEL_FONT_SIZE = 11
 const CHIP_RADIUS = 8.5
 const CHIP_OFFSET_X = 16
 const CHIP_OFFSET_Y = -13
@@ -252,6 +254,7 @@ export class GraphView {
     this.buildStaticScene()
     this.buildInput()
 
+    this.fitView()
     this.unsubscribeModel = this.model.subscribe(() => this.applyState())
     this.applyState()
 
@@ -259,7 +262,6 @@ export class GraphView {
       if (!this.userTransformed) this.fitView()
     })
     this.resizeObserver.observe(host)
-    this.fitView()
 
     app.ticker.add((ticker) => {
       this.tick(ticker.deltaMS)
@@ -515,7 +517,7 @@ export class GraphView {
       text: layout.node.displayName,
       style: new TextStyle({
         fontFamily: fonts.sans.join(', '),
-        fontSize: 11,
+        fontSize: LABEL_FONT_SIZE,
         fontWeight: '500',
         lineHeight: 13,
         align: 'center',
@@ -660,12 +662,29 @@ export class GraphView {
     // Fade labels out when zoomed far out; always legible near fit scale.
     const ratio = this.viewScale / this.fitScale
     this.labelZoomAlpha = Math.min(1, Math.max(0, (ratio - 0.55) / 0.35))
+    const labelScale = labelScaleForViewport(this.viewScale, LABEL_FONT_SIZE)
+    for (const view of this.nodeViews) view.label.scale.set(labelScale)
     this.updateLabelAlphas()
+    this.hideOverlappingLabels()
   }
 
   private updateLabelAlphas(): void {
     for (const view of this.nodeViews) {
       view.label.alpha = this.labelZoomAlpha * (view.dimmed ? DIM_ALPHA : 1)
+    }
+  }
+
+  private hideOverlappingLabels(): void {
+    const occupied: ReturnType<Text['getBounds']>[] = []
+    const ordered = [...this.nodeViews].sort((a, b) => Number(a.dimmed) - Number(b.dimmed))
+    for (const view of ordered) {
+      if (view.label.alpha <= 0.05) {
+        view.label.visible = false
+        continue
+      }
+      const bounds = view.label.getBounds()
+      view.label.visible = !occupied.some((other) => labelsOverlap(other, bounds))
+      if (view.label.visible) occupied.push(bounds)
     }
   }
 

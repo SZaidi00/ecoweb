@@ -1,12 +1,12 @@
 # Verification: Central Africa forest & coast (`central-africa-forest`) — Stage 2 adversarial fact-check
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/central-africa-forest.md` (Stage-1 sweep dated 2026-12-21, retry pass; moved on completion to `blocked/central-africa-forest-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `blocked/central-africa-forest.md` (Stage-1 sweep dated 2026-12-21, retry pass; moved on completion to `blocked/central-africa-forest-research.md`)
 **Stance:** research treated as wrong until proven right. Both ledger candidates were checked fresh against live Crossref, publisher landing/PDF, NASA ADS abstract record, open workshop-report reference lists and EcoBase indexed metadata. Simon & Findi (2016) Table 3 was independently re-read cell by cell from a 200 dpi page render and parsed by exact PDF column coordinates, then tested for Ecopath mass balance against Tables 2 and 4.
 
 ## Ledger & scope cross-check
 
 - `ECOSYSTEMS.md` ledger contains **exactly 2 candidate rows** for this research file: `cameroon-mangrove-ecopath` (Tier 2) and `sao-tome-shelf-ecopath` (appendix). Both match the two candidates in the research file.
-- Path defect before verification: `sao-tome-shelf-ecopath` Researched column still pointed to `researched/notbuildable/central-africa-forest.md`, which does not exist (the file was moved to `researched/central-africa-forest.md` in Stage 1's retry pass). Corrected via the conveyor paths below.
+- Path defect before verification: `sao-tome-shelf-ecopath` Researched column still pointed to `blocked/central-africa-forest.md`, which does not exist (the file was moved to `blocked/central-africa-forest.md` in Stage 1's retry pass). Corrected via the conveyor paths below.
 - Stage-1 "Leads screened and rejected" bullets (Lopé primate–fruit web, Gabon frugivory network, Dzanga-Sangha carnivore diets, Beaudrot 2024 TEAM mammal webs, Tossens et al. 2026 / great-ape diet overlap) had **no** `researched` ledger rows pointing at this file and are not promoted here. The separate pan-tropical ledger row `team-tropical-mammal-webs` (`ECOSYSTEMS.md:256`, already verified in Stage 2) was left untouched.
 - **Why parked in `blocked/`:** zero `verified` candidates survive (the sole Tier 2 candidate is rejected on model-integrity and provenance grounds; the appendix model is unobtainable), and **1 access-`blocked` ledger row** is added (`sao-tome-shelf-ecopath (blocked)`). `verified/` therefore gets no active implement queue for this region.
 

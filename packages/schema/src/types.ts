@@ -37,18 +37,22 @@ export interface WebMeta {
   /** Human-readable location. */
   location: string
   biome: Biome
-  /** Latitude of a representative point (-90..90), for a future map view. */
+  /** Latitude of the study site's representative point (-90..90), shown on the map. */
   lat: number
-  /** Longitude of a representative point (-180..180), for a future map view. */
+  /** Longitude of the study site's representative point (-180..180), shown on the map. */
   lng: number
-  /** 'empirical' = one published study; 'composite' = curated from several sources. */
+  /** Empirical requires the publishing study's own fieldwork for every link; any literature-derived link makes the web composite. */
   provenance: Provenance
+  /** Unit for nodes' biomass values; defaults to t/km² wet weight when omitted. */
+  biomassUnit?: string
   /** One-line hook shown on browse cards (max 120 chars). */
   tagline: string
   /** Full citations for every source used; at least one required. */
   citations: string[]
   /** URL of the primary source (paper, dataset, or data portal). */
   sourceUrl: string
+  /** Optional URL of the machine-readable data behind the primary source. */
+  dataUrl?: string
   /**
    * Ids of webs that this one closely repeats (e.g. same paper, nearly the same
    * links, other place). Shown as a "Similar to" tag with a link.
