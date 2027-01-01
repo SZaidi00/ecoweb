@@ -6,7 +6,7 @@ where I opened the source (or the finding needed none) and saw the fix in the fi
 means the file shows the change the audit asked for, but I could not reopen the source; the evidence
 names the file needed.
 
-Marked so far: 147 of 147. not fixed: 13, not fully checked: 18, verified fixed: 116
+Marked so far: 147 of 147. not fixed: 12, not fully checked: 18, verified fixed: 117
 
 ## Critical (2)
 
@@ -140,7 +140,7 @@ Marked so far: 147 of 147. not fixed: 13, not fully checked: 18, verified fixed:
 | F088 | lerderderg-intermittent-stream,potreirinho-creek,mulgrave-river,lake-qiandaohu,b | **verified fixed** | #82 | All 15 webs now link a readable source page (a DOI, report or publisher page) as sourceUrl and put the Mangal, GitHub or EcoBase file in the new dataUrl, which the panel shows as 'Machine-readable data'. One web the audit did not list still has a raw file as its source link: newfoundland-labrador-shelf-1985 points to a GitHub JSON file. |
 | F089 | huizache-caimanero,sao-paulo-tide-pool-cgp3,sao-paulo-tide-pool-pgubp3 | **verified fixed** | #81 | Huizache sea catfishes now say '17 drawn prey groups' and snooks '15 drawn prey groups'; the cgp3 and pgubp3 counts are covered by F047 and F011, and all now match the links. |
 | F090 | high-himalaya-aeolian,midtdalsbreen-pioneer,nepenthes-albomarginata-web,chatham- | **verified fixed** | #82 | All four webs now put their fungi, bacteria and protozoa at level 2.0 as primary consumers, and the 'throughout this atlas' claim is gone. |
-| F091 | gulf-of-california-islands,gazi-bay,mont-saint-michel-bay | **not fixed** | #82 | Partly done. Gulf of California coyote (now 2.7) and shore birds (now 3.1) were recomputed from their links. But Gazi Bay cephalopods (2.1, links give 3.28) and Mont Saint-Michel carnivorous macrobenthos (2.08, links give 2.83) are unchanged, and neither note got the sentence the audit asked for; both notes still say the levels are the balanced-model values. |
+| F091 | gulf-of-california-islands,gazi-bay,mont-saint-michel-bay | **verified fixed** | #82 | Fixed in #82. Gulf of California coyote (now 2.7) and shore birds (now 3.1) were recomputed from their links, and the Gazi Bay and Mont Saint-Michel notes now each say that the printed level (cephalopods 2.1; carnivorous macrobenthos 2.08) does not follow from the drawn diet (about 3.28 and 2.83). Corrected on 2027-01-01: the first version of this review missed those two sentences. |
 | F093 | herschel-island-tundra,yamal-tundra-web,nenets-tundra | **verified fixed** | #82 | Herschel Island arthropods are now at 2.0, like Yamal and Nenets, and there is no Herschel entry left in KNOWN_EXCEPTIONS. |
 | F094 | 142 research files in blocked/, implemented/, researched/ | **not fully checked** | #81 | The other agent reports repairing the moved paths, and the ledger (ECOSYSTEMS.md) and REGION-CANDIDATES.md paths I checked resolve. I did not recheck all 185 paths inside the 142 research files. |
 | F097 | chaco-serrano-fragmentation | **verified fixed** | #82 | The two texts now say 11 individuals (nepticulid moths) and 12 individuals (leaf-mining sawfly), matching the forest-climbers and forest-herbs nodes. raw_interaction_data.csv itself was not reopened (Dryad download). |

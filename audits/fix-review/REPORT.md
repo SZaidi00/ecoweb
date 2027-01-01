@@ -2,9 +2,11 @@
 
 Reviewed on 2027-01-01 against branch `fix/step-5-low` (commit `82569eb`), which contains all five steps. The audit is on branch `audit/full-verification` (#77). Nothing in the project, the pull requests or their branches was changed; this folder is the only addition.
 
+**Correction, 2027-01-01:** the first version counted F091 as not fixed. #82 did add the two missing sentences, so F091 is verified fixed and the counts below are updated.
+
 ## The short answer
 
-The fixes are mostly good: 116 of the 147 findings are verified fixed. But every pull request needs changes before merging, and one fix in #80 causes a new problem on the map.
+The fixes are mostly good: 117 of the 147 findings are verified fixed. But every pull request needs changes before merging, and one fix in #80 causes a new problem on the map.
 
 | Pull request | Recommendation | Main reasons |
 |---|---|---|
@@ -12,7 +14,7 @@ The fixes are mostly good: 116 of the 147 findings are verified fixed. But every
 | #79 High, food webs | **Request changes** | F034, F036 and F111 are not fixed, and the audit already holds the source values for all three. The Northern Oman Sea rebuild does not give back the paper's printed trophic levels, and its badge breaks the new rule. |
 | #80 High, app | **Request changes** | The new map declutter draws 191 of 249 pins away from their study sites, 109 of them more than 1,000 km away (Lough Hyne in the Arctic, Zackenberg in the Sahara). |
 | #81 Medium | **Request changes** | Five findings are only partly fixed (F006, F054, F079, F087, F142). The new label rules leave overlapping or missing labels, and 18 ledger candidates now appear twice. |
-| #82 Low | **Request changes** | None of the SHA-256 values in AUDIT-REGISTER.md matches its file (they were taken from a Windows CRLF checkout). The cleanup moved some real data caveats out of the visitor notes. F025, F091, F100 and F103 are not fully done (F103 because of N01). |
+| #82 Low | **Request changes** | None of the SHA-256 values in AUDIT-REGISTER.md matches its file (they were taken from a Windows CRLF checkout). The cleanup moved some real data caveats out of the visitor notes. F025, F100 and F103 are not fully done (F103 because of N01). |
 
 Because the branches are stacked, #79 to #82 also carry everything above them.
 
@@ -28,8 +30,8 @@ Because the branches are stacked, #79 to #82 also carry everything above them.
 
 | Status | Count |
 |---|---|
-| Verified fixed | 116 |
-| Not fixed (including partly fixed) | 13 |
+| Verified fixed | 117 |
+| Not fixed (including partly fixed) | 12 |
 | Disputed | 0 |
 | Not fully checked | 18 |
 
