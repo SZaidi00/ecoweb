@@ -14,7 +14,7 @@
       "Wetherbee, B.M., Gruber, S.H. & Rosa, R.S. (2007). Movement patterns of juvenile lemon sharks Negaprion brevirostris within Atol das Rocas, Brazil: a nursery characterized by tidal extremes. Marine Ecology Progress Series 343: 283–293. https://doi.org/10.3354/meps06920 (External corroboration of lemon-shark nursery only, verified via Crossref at Stage 3; Capitani et al. model shark group is adult phase.)"
     ],
     "sourceUrl": "https://doi.org/10.1007/s10021-021-00691-z",
-    "licenseNote": "Matrix & parameters: EcoBase #758 (dissemination_allow=true, redistribution with attribution permitted; official EcoBase XML via GlobalPPREstimation official-dump mirror at commit 7b2989fa2afce05130a198f67901d94c48cf7eec). Per-model file models/758_758_Rocas_Atoll_(2012).json sha256 84c9545b236e0afdea6beacdb61da3d8fa81f081911d774951dac6ebda875229 verified byte-identical to Stage-2 record; balanced outputs from model_datas.json sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d. Live EcoBase (sirs.agrocampus-ouest.fr) timed out at 15 s on 2026-12-27 (same outage recorded 2026-12-24 and 2026-12-26). CRITICAL VERSION SEPARATION: ESM Tables S2/S3 (a different, non-mass-balancing parameterization with coral column summing to 0.60 and P/B mismatches) were NOT used for any weight, biomass, EE or TL. Table S1 species-composition metadata quoted in node descriptions was taken from the Stage-2 verified record (which had downloaded and parsed the open ESM docx, sha256 422c8693…) because at Stage 3 (2026-12-27) Springer static-content and link.springer.com returned HTTP 503 Fastly \"Backend is unhealthy\" (8739-byte error page; retried in headed Chrome and via in-page fetch; Wayback CDX has no capture; Springer Nature figshare search returned 0 matches). No Table S2/S3 values were read or mixed in. Diet weights: exact EcoBase proportion floats for unmerged groups, pooled consumer weights = Q=B×Q/B-weighted average of member diet proportions rounded to 6 decimals for the 2 merged guild pools, and exact sums of prey proportions for predators of merged prey pools. All weights in (0,1]. Omissions (never renormalized): 4 cannibalism self-loops omitted (group 4 Lutjanus jocu 0.009999, group 21 Benthic macroinvertebrates 0.05, group 22 Benthic microinvertebrates 0.01, group 24 Zooplankton 0.15), and external Import diet_imp omitted on all 7 groups that carry it (seq 1 Sea birds 0.603015 [in-web emitted sum 0.397], seq 2 lemon shark 0.152, seq 3 nurse shark 0.078219, seq 4 dog snapper 0.099002, seq 5 coney 0.079342, seq 6 Carangidae 0.109973, seq 24 Zooplankton 0.35). Aggregation: 28 source groups pooled to 25 nodes via exactly two guild merges ({7 Acanthurus spp. + 11 Sparisoma spp.} and {14 Mulloidichthys martinicus + 15 Holocentrus adscensionis + 16 Haemulidae}); neither merged pool contains any internal cross-link between its members. Siderastrea stellata (group 23) is a heterotrophic coral consumer at TL 1.76 (eats zooplankton/phytoplankton/detritus), placed by its official trophic level, NOT with basal producers; coral EE = 0. Provenance composite because Table S1 assigns diets to earlier studies and other Ecopath models (one published model by Capitani et al. 2022; matrix from that model's EcoBase deposit). Story numbers (1%, 8% and 44% living standing biomass loss under RCP 2.6–RCP 8.5 by 2100; Siderastrea -61% under RCP 8.5; ~230 km offshore; reserve created 1978 and effectively protected since 1991 with no local fishing/tourism/pollution) are from Capitani et al. (2022) as recorded in verified Stage-2 spec. Model baseline year 2012. Pin (-3.8647, -33.8045) is the centre of EcoBase 758 geographic_extent BOX(-33.823 -3.87956, -33.78597 -3.8498), consistent with paper 03°50′S 33°49′W and ~7.5–7.85 km² atoll. Metrics biomass in t/km² wet weight (EcoBase domain biomass = biomass_habitat_area × habitat_area; summed over pooled groups; omitted on Detritus placeholder B=1). Layout: deterministic seeding y monotonic from trophicLevel and curated within-band x ordering recorded in node.layout (renderer applies its own band-barycenter refinement).Programmatic emission checksum: 130 positive source cells = 4 diagonal self-loop(s) omitted + 126 off-diagonal source cells; 0 off-diagonal source cells absorbed inside merged pools; 126 remaining cross-pool source cells map onto 111 unique (prey pool, predator pool) pairs = exactly 111 emitted weighted edges. Trophic levels use official balanced EcoBase tl from soap-client_output.php verbatim (2 d.p.) on unmerged groups per verified spec, which explicitly directed official tl over naive Import=TL1 recursion for this model; for transparency, an in-web renormalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p with self-loops included matches 13/28 official TLs within 1e-5 but diverges on 15 groups (max abs diff 0.6459 on coral group 23 and 0.2186 on zooplankton group 24, reflecting EwE internal Import/detritus routing vs exported proportion floats) — official balanced TLs kept verbatim rather than recomputedOfficial balanced trophic levels: EcoBase soap-client_output.php tl used verbatim (rounded 2 d.p.) on unmerged groups and Q-weighted official tl (2 d.p.) on merged pools per verified spec, which explicitly directed official tl over naive Import=TL1 recursion here. For transparency, an in-web renormalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p (self-loops included) matches 13/28 official TLs within 1e-5 and diverges on 15 groups (max abs diff 0.6459 on coral group 23, 0.2186 on zooplankton group 24) due to EwE internal Import/detritus routing not captured by naive recursion — official balanced TLs kept verbatim. Trophic-level inversions among emitted edges (predator TL < prey TL, all retained verbatim and reported by validator): 4 — Jacks (Carangidae) (3.04) eating Cephalopods (3.19); Jacks (Carangidae) (3.04) eating Goatfish, squirrelfish & grunts (3.14); Sea turtles (2.80) eating Cephalopods (3.19); Siderastrea stellata (1.76) eating Zooplankton (2.08). Production simulateRemoval cascade sanity (packages/cascade/src/cascade.ts run on this JSON): removing Detritus collapses 9 consumers across waves 1–4 (last collapse wave 4; 10 further severe stresses); removing Digenea simplex collapses Sea chubs (Kyphosus spp.) in wave 1 (loses ~88% of diet from in-web shares normalized over emitted intake); removing Lemon shark releases 12 prey nodes in wave 1 (top-down release, 0 secondary collapses).",
+    "licenseNote": "Live EcoBase (sirs.agrocampus-ouest.fr) timed out at 15 s on 2026-12-27 (same outage recorded 2026-12-24 and 2026-12-26). CRITICAL VERSION SEPARATION: ESM Tables S2/S3 (a different, non-mass-balancing parameterization with coral column summing to 0.60 and P/B mismatches) were NOT used for any weight, biomass, EE or TL. No Table S2/S3 values were read or mixed in. Diet weights: exact EcoBase proportion floats for unmerged groups, pooled consumer weights = Q=B×Q/B-weighted average of member diet proportions rounded to 6 decimals for the 2 merged guild pools, and exact sums of prey proportions for predators of merged prey pools. All weights in (0,1]. Omissions (never renormalized): 4 cannibalism self-loops omitted (group 4 Lutjanus jocu 0.009999, group 21 Benthic macroinvertebrates 0.05, group 22 Benthic microinvertebrates 0.01, group 24 Zooplankton 0.15), and external Import diet_imp omitted on all 7 groups that carry it (seq 1 Sea birds 0.603015 [in-web emitted sum 0.397], seq 2 lemon shark 0.152, seq 3 nurse shark 0.078219, seq 4 dog snapper 0.099002, seq 5 coney 0.079342, seq 6 Carangidae 0.109973, seq 24 Zooplankton 0.35). Aggregation: 28 source groups pooled to 25 nodes via exactly two guild merges ({7 Acanthurus spp. + 11 Sparisoma spp.} and {14 Mulloidichthys martinicus + 15 Holocentrus adscensionis + 16 Haemulidae}); neither merged pool contains any internal cross-link between its members. Siderastrea stellata (group 23) is a heterotrophic coral consumer at TL 1.76 (eats zooplankton/phytoplankton/detritus), placed by its official trophic level, NOT with basal producers; coral EE = 0. Provenance composite because Table S1 assigns diets to earlier studies and other Ecopath models (one published model by Capitani et al. 2022; matrix from that model's EcoBase deposit). Model baseline year 2012. Pin (-3.8647, -33.8045) is the centre of EcoBase 758 geographic_extent BOX(-33.823 -3.87956, -33.78597 -3.8498), consistent with paper 03°50′S 33°49′W and ~7.5–7.85 km² atoll. Metrics biomass in t/km² wet weight (EcoBase domain biomass = biomass_habitat_area × habitat_area; summed over pooled groups; omitted on Detritus placeholder B=1). Layout: deterministic seeding y monotonic from trophicLevel and curated within-band x ordering recorded in node.layout (renderer applies its own band-barycenter refinement).Programmatic emission checksum: 130 positive source cells = 4 diagonal self-loop(s) omitted + 126 off-diagonal source cells; 0 off-diagonal source cells absorbed inside merged pools; 126 remaining cross-pool source cells map onto 111 unique (prey pool, predator pool) pairs = exactly 111 emitted weighted edges. Trophic levels use official balanced EcoBase tl from soap-client_output.php verbatim (2 d.p.) on unmerged groups per verified spec, which explicitly directed official tl over naive Import=TL1 recursion for this model; for transparency, an in-web renormalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p with self-loops included matches 13/28 official TLs within 1e-5 but diverges on 15 groups (max abs diff 0.6459 on coral group 23 and 0.2186 on zooplankton group 24, reflecting EwE internal Import/detritus routing vs exported proportion floats) — official balanced TLs kept verbatim rather than recomputed. Official balanced trophic levels: EcoBase soap-client_output.php tl used verbatim (rounded 2 d.p.) on unmerged groups and Q-weighted official tl (2 d.p.) on merged pools per verified spec, which explicitly directed official tl over naive Import=TL1 recursion here. For transparency, an in-web renormalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p (self-loops included) matches 13/28 official TLs within 1e-5 and diverges on 15 groups (max abs diff 0.6459 on coral group 23, 0.2186 on zooplankton group 24) due to EwE internal Import/detritus routing not captured by naive recursion — official balanced TLs kept verbatim. Trophic-level inversions among emitted edges (predator TL < prey TL, all retained verbatim and reported by validator): 4 — Jacks (Carangidae) (3.04) eating Cephalopods (3.19); Jacks (Carangidae) (3.04) eating Goatfish, squirrelfish & grunts (3.14); Sea turtles (2.80) eating Cephalopods (3.19); Siderastrea stellata (1.76) eating Zooplankton (2.08). The paper's Table S2 includes lemon shark eating turtles at 0.01, a link absent from the EcoBase version used here. Table S3 also differs from EcoBase on five trophic levels, including Noronha wrasse 2.71 versus 2.39 and black triggerfish 2.67 versus 2.26; the web retains the EcoBase values.",
     "curator": "Agent C (foodweb-implement)",
     "dateCurated": "2026-12-27"
   },
@@ -25,7 +25,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.49,
       "functionalRole": "top-consumer",
-      "description": "Sea birds. Functional group pooling seven atoll seabird species measured together by the model: Sula dactylatra, Sula leucogaster, Sula sula, Onychoprion fuscatus, Anous stolidus, Anous minutus and Fregata magnificens (species list from ESM Table S1 as verified in Stage 2). The model treats adult-phase seabirds as one predator group; it relies heavily on external pelagic subsidy (Import 60.30% of diet). Trophic level 3.49 is the official balanced EcoBase tl (unrounded 3.4948). Biomass metric: 0.02 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic microinvertebrates 10.1%, Benthic macroinvertebrates 7.0%, Jacks (Carangidae) 7.0%, Surgeonfish & parrotfish 5.0%, Cephalopods 5.0%, Cryptobenthic omnivore fish 3.0%, Goatfish, squirrelfish & grunts 2.5% (sum 0.397). Omitted per house convention without renormalization: external diet Import 60.30%.",
+      "description": "Functional group pooling seven atoll seabird species measured together by the model: Sula dactylatra, Sula leucogaster, Sula sula, Onychoprion fuscatus, Anous stolidus, Anous minutus and Fregata magnificens (species list from ESM Table S1 as verified in Stage 2). The model treats adult-phase seabirds as one predator group; it relies heavily on external pelagic subsidy (Import 60.30% of diet). Trophic level 3.49 is the balanced source-model value (unrounded 3.4948). Biomass metric: 0.02 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 60.30%.",
       "layout": {
         "x": 6.0,
         "y": 89.65
@@ -40,7 +40,7 @@
       "kind": "species",
       "trophicLevel": 3.56,
       "functionalRole": "top-consumer",
-      "description": "Negaprion brevirostris (lemon shark), unmerged single-species model group at the adult ontogenetic phase. Rocas Atoll is independently documented as a lemon-shark nursery area (Wetherbee, Gruber & Rosa 2007, MEPS 343:283–293); this model group itself measures adult sharks, not nursery juveniles. Trophic level 3.56 is the official balanced EcoBase tl (unrounded 3.5600). Biomass metric: 0.17 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Surgeonfish & parrotfish 25.1%, Goatfish, squirrelfish & grunts 11.2%, Coney 10.0%, Cryptobenthic omnivore fish 8.0%, Jacks (Carangidae) 6.3%, Cephalopods 5.0%, Sea chubs (Kyphosus spp.) 5.0%, Rocas damselfish 5.0%, Black triggerfish 4.0%, Benthic macroinvertebrates 3.0%, Benthic microinvertebrates 1.0%, Dog snapper 1.0% (sum 0.848). Omitted per house convention without renormalization: external diet Import 15.20%.",
+      "description": "Negaprion brevirostris (lemon shark), unmerged single-species model group at the adult ontogenetic phase. Rocas Atoll is independently documented as a lemon-shark nursery area (Wetherbee, Gruber & Rosa 2007, MEPS 343:283–293); this model group itself measures adult sharks, not nursery juveniles. Trophic level 3.56 is the balanced source-model value (unrounded 3.5600). Biomass metric: 0.17 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 15.20%.",
       "layout": {
         "x": 50.0,
         "y": 92.0
@@ -58,7 +58,7 @@
       "kind": "species",
       "trophicLevel": 3.47,
       "functionalRole": "top-consumer",
-      "description": "Ginglymostoma cirratum (nurse shark), unmerged single-species model group at the adult ontogenetic phase. A dominant benthic predator of spiny lobsters and benthic invertebrates on the 2012 baseline reef. Trophic level 3.47 is the official balanced EcoBase tl (unrounded 3.4736). Biomass metric: 1.8 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Spiny lobsters (Panulirus spp.) 35.2%, Benthic macroinvertebrates 29.4%, Benthic microinvertebrates 14.7%, Cephalopods 9.8%, Goatfish, squirrelfish & grunts 1.1%, Surgeonfish & parrotfish 1.0%, Dog snapper 1.0% (sum 0.922). Omitted per house convention without renormalization: external diet Import 7.82%.",
+      "description": "Ginglymostoma cirratum (nurse shark), unmerged single-species model group at the adult ontogenetic phase. A dominant benthic predator of spiny lobsters and benthic invertebrates on the 2012 baseline reef. Trophic level 3.47 is the balanced source-model value (unrounded 3.4736). Biomass metric: 1.8 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 7.82%.",
       "layout": {
         "x": 94.0,
         "y": 88.98
@@ -76,7 +76,7 @@
       "kind": "species",
       "trophicLevel": 3.28,
       "functionalRole": "intermediate-consumer",
-      "description": "Lutjanus jocu (dog snapper), unmerged single-species model group at the adult ontogenetic phase. Piscivorous and benthivorous reef snapper. Trophic level 3.28 is the official balanced EcoBase tl (unrounded 3.2754). Biomass metric: 2.22 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic macroinvertebrates 39.3%, Benthic microinvertebrates 30.8%, Goatfish, squirrelfish & grunts 6.7%, Surgeonfish & parrotfish 4.9%, Cephalopods 3.5%, Rocas damselfish 2.0%, Cryptobenthic omnivore fish 1.0%, Sergeant major 1.0% (sum 0.891). Omitted per house convention without renormalization: external diet Import 9.90%, cannibalism self-loop share 1.000%.",
+      "description": "Lutjanus jocu (dog snapper), unmerged single-species model group at the adult ontogenetic phase. Piscivorous and benthivorous reef snapper. Trophic level 3.28 is the balanced source-model value (unrounded 3.2754). Biomass metric: 2.22 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 9.90%, cannibalism self-loop share 1.000%.",
       "layout": {
         "x": 6.0,
         "y": 82.59
@@ -94,7 +94,7 @@
       "kind": "species",
       "trophicLevel": 3.28,
       "functionalRole": "intermediate-consumer",
-      "description": "Cephalopholis fulva (coney), unmerged single-species model group at the adult ontogenetic phase. A small serranid predator of the near-pristine atoll reef. Trophic level 3.28 is the official balanced EcoBase tl (unrounded 3.2761). Biomass metric: 0.2 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic macroinvertebrates 35.1%, Benthic microinvertebrates 19.1%, Surgeonfish & parrotfish 11.0%, Cryptobenthic omnivore fish 9.9%, Goatfish, squirrelfish & grunts 5.5%, Rocas damselfish 4.4%, Noronha wrasse 4.0%, Cephalopods 1.1%, Sergeant major 1.0%, Dog snapper 1.0% (sum 0.921). Omitted per house convention without renormalization: external diet Import 7.93%.",
+      "description": "Cephalopholis fulva (coney), unmerged single-species model group at the adult ontogenetic phase. A small serranid predator of the near-pristine atoll reef. Trophic level 3.28 is the balanced source-model value (unrounded 3.2761). Biomass metric: 0.2 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 7.93%.",
       "layout": {
         "x": 20.67,
         "y": 82.59
@@ -112,7 +112,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.04,
       "functionalRole": "intermediate-consumer",
-      "description": "Carangidae (jacks and trevallies). Functional group representing the model Carangidae compartment, which pools five Caranx/Carangoides species (ESM Table S1 composition verified in Stage 2) because the study measured them as one carangid guild. Trophic level 3.04 is the official balanced EcoBase tl (unrounded 3.0359). Biomass metric: 2.12 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic microinvertebrates 39.8%, Benthic macroinvertebrates 18.9%, Detritus 10.6%, Zooplankton 6.4%, Surgeonfish & parrotfish 5.3%, Cephalopods 4.3%, Sergeant major 1.1%, Goatfish, squirrelfish & grunts 1.1%, Cryptobenthic omnivore fish 1.0%, Noronha wrasse 0.5% (sum 0.890). Omitted per house convention without renormalization: external diet Import 11.00%.",
+      "description": "Carangidae (jacks and trevallies). Functional group representing the model Carangidae compartment, which pools five Caranx/Carangoides species (ESM Table S1 composition verified in Stage 2) because the study measured them as one carangid guild. Trophic level 3.04 is the balanced source-model value (unrounded 3.0359). Biomass metric: 2.12 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 11.00%.",
       "layout": {
         "x": 35.33,
         "y": 74.53
@@ -127,7 +127,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.11,
       "functionalRole": "primary-consumer",
-      "description": "Surgeonfish and parrotfish. Functional group pooling two adjacent herbivore/detritivore model guilds — Acanthurus spp. (group 7) and Sparisoma spp. (group 11) — merged by the curator because their modeled diets are dominated by algal turf, benthic microinvertebrates, Digenea simplex and detritus in very similar proportions (diet cosine ~0.99). Neither group feeds on the other in the source matrix, so the merge creates no lost inter-group link and no new link; group 8 Stegastes rocasensis, group 12 Melichthys niger and group 13 Kyphosus spp. remain separate compartments. Also known as surgeonfishes and parrotfishes (source labels Acanthurus spp. and Sparisoma spp.). Trophic level 2.11 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 2.1072; source TLs 2.1, 2.2). Biomass metric: 10.99 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Algal turf 39.4%, Detritus 30.0%, Digenea simplex 20.0%, Benthic microinvertebrates 10.6% (sum 1.000).",
+      "description": "Surgeonfish and parrotfish. Functional group pooling two adjacent herbivore/detritivore model guilds — Acanthurus spp. (group 7) and Sparisoma spp. (group 11) — merged by the curator because their modeled diets are dominated by algal turf, benthic microinvertebrates, Digenea simplex and detritus in very similar proportions (diet cosine ~0.99). Neither group feeds on the other in the source matrix, so the merge creates no lost inter-group link and no new link; group 8 Stegastes rocasensis, group 12 Melichthys niger and group 13 Kyphosus spp. remain separate compartments. Also known as surgeonfishes and parrotfishes (source labels Acanthurus spp. and Sparisoma spp.). Trophic level 2.11 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 2.1072; source TLs 2.1, 2.2). Biomass metric: 10.99 t/km² wet weight (pooled domain biomass summed over source groups).",
       "layout": {
         "x": 6.0,
         "y": 43.29
@@ -142,7 +142,7 @@
       "kind": "species",
       "trophicLevel": 2.03,
       "functionalRole": "primary-consumer",
-      "description": "Stegastes rocasensis (Rocas damselfish, endemic to Rocas Atoll), unmerged single-species model group at the adult ontogenetic phase. Grazer on algal turf and macroalgae. Trophic level 2.03 is the official balanced EcoBase tl (unrounded 2.0303). Biomass metric: 0.46 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Algal turf 59.0%, Detritus 28.0%, Digenea simplex 10.0%, Benthic microinvertebrates 3.0% (sum 1.000).",
+      "description": "Stegastes rocasensis (Rocas damselfish, endemic to Rocas Atoll), unmerged single-species model group at the adult ontogenetic phase. Grazer on algal turf and macroalgae. Trophic level 2.03 is the balanced source-model value (unrounded 2.0303). Biomass metric: 0.46 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 15.78,
         "y": 40.6
@@ -160,7 +160,7 @@
       "kind": "species",
       "trophicLevel": 2.39,
       "functionalRole": "primary-consumer",
-      "description": "Thalassoma noronhanum (Noronha wrasse, a signature western-Atlantic island wrasse), unmerged single-species model group at the adult ontogenetic phase. Mixed diet of algal turf, detritus and small invertebrates. Trophic level 2.39 is the official balanced EcoBase tl (unrounded 2.3862). Biomass metric: 0.2 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Algal turf 40.0%, Detritus 20.0%, Benthic microinvertebrates 15.0%, Benthic macroinvertebrates 10.0%, Zooplankton 10.0%, Digenea simplex 5.0% (sum 1.000).",
+      "description": "Thalassoma noronhanum (Noronha wrasse, a signature western-Atlantic island wrasse), unmerged single-species model group at the adult ontogenetic phase. Mixed diet of algal turf, detritus and small invertebrates. Trophic level 2.39 is the balanced source-model value (unrounded 2.3862). Biomass metric: 0.2 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 25.56,
         "y": 52.7
@@ -178,7 +178,7 @@
       "kind": "species",
       "trophicLevel": 2.42,
       "functionalRole": "primary-consumer",
-      "description": "Abudefduf saxatilis (sergeant major), unmerged single-species model group at the adult ontogenetic phase. Omnivorous damselfish feeding on algal turf, zooplankton, microinvertebrates and detritus. Trophic level 2.42 is the official balanced EcoBase tl (unrounded 2.4183). Biomass metric: 0.99 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Algal turf 40.0%, Benthic microinvertebrates 20.0%, Zooplankton 20.0%, Detritus 10.0%, Phytoplankton 10.0% (sum 1.000).",
+      "description": "Abudefduf saxatilis (sergeant major), unmerged single-species model group at the adult ontogenetic phase. Omnivorous damselfish feeding on algal turf, zooplankton, microinvertebrates and detritus. Trophic level 2.42 is the balanced source-model value (unrounded 2.4183). Biomass metric: 0.99 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 35.33,
         "y": 53.7
@@ -196,7 +196,7 @@
       "kind": "species",
       "trophicLevel": 2.26,
       "functionalRole": "primary-consumer",
-      "description": "Melichthys niger (black triggerfish), unmerged single-species model group at the adult ontogenetic phase. Herbivore-omnivore feeding heavily on algal turf with zooplankton and macroalgae. Trophic level 2.26 is the official balanced EcoBase tl (unrounded 2.2632). Biomass metric: 0.27 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Algal turf 60.0%, Zooplankton 15.0%, Benthic microinvertebrates 10.0%, Digenea simplex 10.0%, Detritus 5.0% (sum 1.000).",
+      "description": "Melichthys niger (black triggerfish), unmerged single-species model group at the adult ontogenetic phase. Herbivore-omnivore feeding heavily on algal turf with zooplankton and macroalgae. Trophic level 2.26 is the balanced source-model value (unrounded 2.2632). Biomass metric: 0.27 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 45.11,
         "y": 48.33
@@ -214,7 +214,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.02,
       "functionalRole": "primary-consumer",
-      "description": "Sea chubs. Functional group representing the source model genus pool Kyphosus spp. (group 13), kept unmerged from the surgeonfish-parrotfish pool because its modeled diet specializes on the red macroalga Digenea simplex (88% of diet) rather than algal turf. Source did not split the genus into species. Trophic level 2.02 is the official balanced EcoBase tl (unrounded 2.0202). Biomass metric: 0.46 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Digenea simplex 88.0%, Algal turf 10.0%, Benthic microinvertebrates 2.0% (sum 1.000).",
+      "description": "Sea chubs. Functional group representing the source model genus pool Kyphosus spp. (group 13), kept unmerged from the surgeonfish-parrotfish pool because its modeled diet specializes on the red macroalga Digenea simplex (88% of diet) rather than algal turf. Source did not split the genus into species. Trophic level 2.02 is the balanced source-model value (unrounded 2.0202). Biomass metric: 0.46 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 54.89,
         "y": 40.27
@@ -229,7 +229,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.14,
       "functionalRole": "intermediate-consumer",
-      "description": "Benthic-invertivore reef fishes. Functional group pooling three adjacent invertivore model compartments — Mulloidichthys martinicus (group 14, yellow goatfish), Holocentrus adscensionis (group 15, squirrelfish) and Haemulidae (group 16, four grunt species per ESM Table S1 verified in Stage 2) — merged by the curator because all three eat the same benthic prey base (60–70% macroinvertebrates in two groups, 25–70% microinvertebrates, ~5–10% zooplankton) at nearly identical trophic levels (3.08, 3.19 and 3.09). None of the three feeds on another in the source matrix, so pooling creates zero novel links and loses zero inter-group links. Trophic level 3.14 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 3.1447; source TLs 3.08, 3.19, 3.09). Biomass metric: 3.496 t/km² wet weight (pooled domain biomass summed over source groups). Emitted in-web diet weights: Benthic macroinvertebrates 50.9%, Benthic microinvertebrates 42.4%, Zooplankton 6.7% (sum 1.000).",
+      "description": "Benthic-invertivore reef fishes. Functional group pooling three adjacent invertivore model compartments — Mulloidichthys martinicus (group 14, yellow goatfish), Holocentrus adscensionis (group 15, squirrelfish) and Haemulidae (group 16, four grunt species per ESM Table S1 verified in Stage 2) — merged by the curator because all three eat the same benthic prey base (60–70% macroinvertebrates in two groups, 25–70% microinvertebrates, ~5–10% zooplankton) at nearly identical trophic levels (3.08, 3.19 and 3.09). None of the three feeds on another in the source matrix, so pooling creates zero novel links and loses zero inter-group links. Trophic level 3.14 is the Q=B×Q/B-weighted mean of official balanced EcoBase trophic levels over the pooled source groups (unrounded 3.1447; source TLs 3.08, 3.19, 3.09). Biomass metric: 3.496 t/km² wet weight (pooled domain biomass summed over source groups).",
       "layout": {
         "x": 50.0,
         "y": 77.89
@@ -244,7 +244,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.38,
       "functionalRole": "primary-consumer",
-      "description": "Cryptobenthic reef fishes. Functional group representing EcoBase group 17 named \"Small omnivore fish\" in EcoBase and \"Cryptobenthic reef fishes\" in ESM S1/S3 (same group_seq 17). Pools the ESM Table S1 species list verified in Stage 2: Gnatholepis thompsoni, Coryphopterus glaucofraenum, Elacatinus phthirophagus, Labrisomus kalisherae, Malacoctenus spp., Ophioblennius atlanticus, O. trinitatis and Pempheris schomburgkii, measured together as one omnivore compartment. Feeds mainly on detritus (44%) and microinvertebrates (21%). Trophic level 2.38 is the official balanced EcoBase tl (unrounded 2.3835). Biomass metric: 0.79 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 44.0%, Benthic microinvertebrates 21.0%, Algal turf 15.0%, Zooplankton 10.0%, Benthic macroinvertebrates 5.0%, Phytoplankton 5.0% (sum 1.000).",
+      "description": "Cryptobenthic reef fishes. Functional group representing EcoBase group 17 named \"Small omnivore fish\" in EcoBase and \"Cryptobenthic reef fishes\" in ESM S1/S3 (same group_seq 17). Pools the ESM Table S1 species list verified in Stage 2: Gnatholepis thompsoni, Coryphopterus glaucofraenum, Elacatinus phthirophagus, Labrisomus kalisherae, Malacoctenus spp., Ophioblennius atlanticus, O. trinitatis and Pempheris schomburgkii, measured together as one omnivore compartment. Feeds mainly on detritus (44%) and microinvertebrates (21%). Trophic level 2.38 is the balanced source-model value (unrounded 2.3835). Biomass metric: 0.79 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 64.67,
         "y": 52.36
@@ -262,7 +262,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.8,
       "functionalRole": "intermediate-consumer",
-      "description": "Sea turtles. Functional group pooling the two sea turtle species in ESM Table S1 (Chelonia mydas and Eretmochelys imbricata, verified in Stage 2), measured as one model compartment. Their pooled omnivorous model diet (benthic macro- and microinvertebrates, macroalgae and algal turf) reflects the mix of green and hawksbill turtle feeding. Adult ontogenetic phase. Nothing in the model preys on turtles (EE = 0). Trophic level 2.80 is the official balanced EcoBase tl (unrounded 2.8048). Biomass metric: 0.022 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic macroinvertebrates 35.0%, Benthic microinvertebrates 25.0%, Digenea simplex 20.0%, Algal turf 10.0%, Cephalopods 5.0%, Detritus 5.0% (sum 1.000).",
+      "description": "Functional group pooling the two sea turtle species in ESM Table S1 (Chelonia mydas and Eretmochelys imbricata, verified in Stage 2), measured as one model compartment. Their pooled omnivorous model diet (benthic macro- and microinvertebrates, macroalgae and algal turf) reflects the mix of green and hawksbill turtle feeding. Adult ontogenetic phase. Nothing in the model preys on turtles (EE = 0). Trophic level 2.80 is the balanced source-model value (unrounded 2.8048). Biomass metric: 0.022 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 64.67,
         "y": 66.47
@@ -277,7 +277,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.19,
       "functionalRole": "intermediate-consumer",
-      "description": "Cephalopods. Functional group representing the model Cephalopoda pool (group 19, octopuses and squids pooled by the source because diets resolve them collectively), feeding on benthic macroinvertebrates (70%) and microinvertebrates (30%). Trophic level 3.19 is the official balanced EcoBase tl (unrounded 3.1887). Biomass metric: 0.405 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Benthic macroinvertebrates 70.0%, Benthic microinvertebrates 30.0% (sum 1.000).",
+      "description": "Functional group representing the model Cephalopoda pool (group 19, two octopus species, Octopus insularis and Octopus vulgaris, pooled because the model resolves their diets collectively), feeding on benthic macroinvertebrates (70%) and microinvertebrates (30%). Trophic level 3.19 is the balanced source-model value (unrounded 3.1887). Biomass metric: 0.405 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 79.33,
         "y": 79.57
@@ -292,7 +292,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.61,
       "functionalRole": "intermediate-consumer",
-      "description": "Spiny lobsters. Functional group representing the source model genus pool Panulirus spp. (group 20), pooled by the source because predator and diet data were measured for Panulirus collectively rather than by species. Important prey of nurse shark (35% of its in-web diet). Trophic level 2.61 is the official balanced EcoBase tl (unrounded 2.6066). Biomass metric: 5.1 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 45.0%, Benthic microinvertebrates 35.0%, Benthic macroinvertebrates 20.0% (sum 1.000).",
+      "description": "Spiny lobsters. Functional group representing the source model genus pool Panulirus spp. (group 20), pooled by the source because predator and diet data were measured for Panulirus collectively rather than by species. Important prey of nurse shark (35% of its drawn diet). Trophic level 2.61 is the balanced source-model value (unrounded 2.6066). Biomass metric: 5.1 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 94.0,
         "y": 60.09
@@ -307,7 +307,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.27,
       "functionalRole": "primary-consumer",
-      "description": "Benthic macroinvertebrates. Functional group representing the model macrobenthos compartment (group 21), pooling benthic invertebrate taxa larger than meiofauna because the study measured their diets and biomass collectively. Detritus-based diet (65% detritus, 20% benthic microinvertebrates, 10% Digenea simplex) plus a 5% cannibalism self-loop omitted on emission. Trophic level 2.27 is the official balanced EcoBase tl (unrounded 2.2653). Biomass metric: 16.233 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 65.0%, Benthic microinvertebrates 20.0%, Digenea simplex 10.0% (sum 0.950). Omitted per house convention without renormalization: cannibalism self-loop share 5.000%.",
+      "description": "Functional group representing the model macrobenthos compartment (group 21), pooling benthic invertebrate taxa larger than meiofauna because the study measured their diets and biomass collectively. Detritus-based diet (65% detritus, 20% benthic microinvertebrates, 10% Digenea simplex) plus a 5% cannibalism self-loop omitted on emission. Trophic level 2.27 is the balanced source-model value (unrounded 2.2653). Biomass metric: 16.233 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: cannibalism self-loop share 5.000%.",
       "layout": {
         "x": 74.44,
         "y": 48.66
@@ -322,7 +322,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.01,
       "functionalRole": "primary-consumer",
-      "description": "Benthic microinvertebrates. Functional group representing the model meiobenthos compartment (group 22), pooling small benthic invertebrates because the study measured them collectively. Feeds 89% on detritus and 10% on algal turf plus a 1% cannibalism self-loop omitted on emission. A foundational prey pool for many reef fishes. Trophic level 2.01 is the official balanced EcoBase tl (unrounded 2.0101). Biomass metric: 24.3595 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 89.0%, Algal turf 10.0% (sum 0.990). Omitted per house convention without renormalization: cannibalism self-loop share 1.000%.",
+      "description": "Functional group representing the model meiobenthos compartment (group 22), pooling small benthic invertebrates because the study measured them collectively. Feeds 89% on detritus and 10% on algal turf plus a 1% cannibalism self-loop omitted on emission. A foundational prey pool for many reef fishes. Trophic level 2.01 is the balanced source-model value (unrounded 2.0101). Biomass metric: 24.3595 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: cannibalism self-loop share 1.000%.",
       "layout": {
         "x": 84.22,
         "y": 39.93
@@ -337,7 +337,7 @@
       "kind": "species",
       "trophicLevel": 1.76,
       "functionalRole": "primary-consumer",
-      "description": "Siderastrea stellata (a reef-building stony coral; ESM Table S1 names the compartment \"Siderastrea stellata (coral)\"), unmerged single-species group. Crucially, this model treats the coral as a heterotrophic consumer (TL 1.76) feeding on zooplankton (30%), phytoplankton (10%) and detritus (55%) plus 5% external Import — not as a primary producer. Nothing in the model eats coral (EE = 0), so removing coral releases no predator directly but removes its grazing/filtering pressure. Paper body text reports Siderastrea stellata biomass falling ~61% under RCP 8.5 ocean-warming simulation. Trophic level 1.76 is the official balanced EcoBase tl (unrounded 1.7647). Biomass metric: 0.711 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 55.0%, Zooplankton 30.0%, Phytoplankton 10.0% (sum 0.950). Omitted per house convention without renormalization: external diet Import 5.00%.",
+      "description": "Siderastrea stellata (a reef-building stony coral; ESM Table S1 names the compartment \"Siderastrea stellata (coral)\"), unmerged single-species group. Crucially, this model treats the coral as a heterotrophic consumer (TL 1.76) feeding on zooplankton (30%), phytoplankton (10%) and detritus (55%) plus 5% external Import — not as a primary producer. Nothing in the model eats coral (EE = 0), so removing coral releases no predator directly but removes its grazing/filtering pressure. Paper body text reports Siderastrea stellata biomass falling ~61% under RCP 8.5 ocean-warming simulation. Trophic level 1.76 is the balanced source-model value (unrounded 1.7647). Biomass metric: 0.711 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 5.00%.",
       "layout": {
         "x": 6.0,
         "y": 31.53
@@ -355,7 +355,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.08,
       "functionalRole": "primary-consumer",
-      "description": "Zooplankton. Functional group representing the model zooplankton pool (group 24), pooling planktonic animals measured collectively. In-web diet is phytoplankton (20%) and detritus (30%) after omitting 15% cannibalism and 35% external Import without renormalization — emitted weights sum to 0.50 of total diet. Prey of zooplanktivores including surgeonfish, triggerfish and coral. Trophic level 2.08 is the official balanced EcoBase tl (unrounded 2.0814). Biomass metric: 0.2375 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 30.0%, Phytoplankton 20.0% (sum 0.500). Omitted per house convention without renormalization: external diet Import 35.00%, cannibalism self-loop share 15.000%.",
+      "description": "Functional group representing the model zooplankton pool (group 24), pooling planktonic animals measured collectively. Prey of zooplanktivores including surgeonfish, triggerfish and coral. Trophic level 2.08 is the balanced source-model value (unrounded 2.0814). Biomass metric: 0.2375 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 35.00%, cannibalism self-loop share 15.000%.",
       "layout": {
         "x": 94.0,
         "y": 42.28
@@ -370,7 +370,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Phytoplankton. Functional group representing the model phytoplankton producer pool (group 25), pooled collectively by the source. Fixed at trophic level 1.00; consumed by zooplankton (20%) and Siderastrea stellata coral (10%). Trophic level 1.00 is the official balanced EcoBase tl (unrounded 1.0000). Biomass metric: 0.13 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing the model phytoplankton producer pool (group 25), pooled collectively by the source. Fixed at trophic level 1.00; consumed by zooplankton (20%) and Siderastrea stellata coral (10%). Trophic level 1.00 is the balanced source-model value (unrounded 1.0000). Biomass metric: 0.13 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 28.0,
         "y": 6.0
@@ -385,7 +385,7 @@
       "kind": "species",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Digenea simplex, a red macroalga, unmerged single-species model group (group 26) and primary producer at TL 1.00. Dominant food of sea chubs Kyphosus spp. (88% of their diet) and an important macroalgal component for surgeonfish, parrotfish and triggerfish. Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 211.638 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Digenea simplex, a red macroalga, unmerged single-species model group (group 26) and primary producer at TL 1.00. Dominant food of sea chubs Kyphosus spp. (88% of their diet) and an important macroalgal component for surgeonfish, parrotfish and triggerfish. Trophic level 1.00 (primary producer, balanced source-model value). Biomass metric: 211.638 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 50.0,
         "y": 6.0
@@ -400,7 +400,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Algal turf. Functional group representing EcoBase group 27 \"Other algal turf\" (named \"Algal turf\" in ESM Table S1), a producer pool of mixed filamentous turf algae (TL 1.00) pooled by the study because herbivores graze turf as a mixed resource. Largest domain biomass pool on the reef (802.31 t/km² wet weight) and staple of surgeonfish/parrotfish, triggerfish, damselfish and sergeant major diets. Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 802.312 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing EcoBase group 27 \"Other algal turf\" (named \"Algal turf\" in ESM Table S1), a producer pool of mixed filamentous turf algae (TL 1.00) pooled by the study because herbivores graze turf as a mixed resource. Largest domain biomass pool on the reef (802.31 t/km² wet weight) and staple of surgeonfish/parrotfish, triggerfish, damselfish and sergeant major diets. Trophic level 1.00 (primary producer, balanced source-model value). Biomass metric: 802.312 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 72.0,
         "y": 6.0
@@ -418,7 +418,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Detritus. Functional group representing the non-living detritus pool (group 28, TL 1.00), pooling particulate organic matter across reef sources because the model tracks detrital recycling as one compartment. (EcoBase Detritus B = 1 is an EwE placeholder and is omitted from metrics.biomass.) Detrital food base for microinvertebrates (89%), macroinvertebrates (65%), coral (55%), lobsters (45%), cryptobenthic fish (44%) and herbivores. Trophic level 1.00 (detritus compartment, official balanced EcoBase tl). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing the non-living detritus pool (group 28, TL 1.00), pooling particulate organic matter across reef sources because the model tracks detrital recycling as one compartment. (EcoBase Detritus B = 1 is an EwE placeholder and is omitted from source metric.) Detrital food base for microinvertebrates (89%), macroinvertebrates (65%), coral (55%), lobsters (45%), cryptobenthic fish (44%) and herbivores. Trophic level 1.00 (detritus compartment, balanced source-model value).",
       "layout": {
         "x": 94.0,
         "y": 6.0

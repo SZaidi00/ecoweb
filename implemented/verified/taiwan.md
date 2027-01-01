@@ -1,6 +1,6 @@
 # Verification — Taiwan (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Research file:** `implemented/researched/taiwan-research.md` (moved from `researched/taiwan.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Research file:** `implemented/researched/taiwan-research.md` (moved from `implemented/verified/taiwan.md`)
 **Stance:** research treated as wrong until proven right; all matrices re-parsed fresh from primary files or official database records. Live `ecobase.ecopath.org` timed out (HTTP 000), so official EcoBase records were read from the pinned GitHub mirror `idocarmel1/GlobalPPREstimation` @ `7b2989fa2afce05130a198f67901d94c48cf7eec` (`common_reference_data/ecobase/models/`, `source_data/model_datas.json`, `source_data/model_metadatas.json`) — the same official SOAP/XML export cache used in other Stage-2 audits. Scratch copies of verified source files are kept in `.checkpoint-tools/verify-taiwan/` (gitignored).
 
 ## Verdict table
@@ -56,4 +56,4 @@ None investigated (Stage-2 scope). Stage 1's already-noted gap — a southern Ta
 - 2 appendix rows recorded in Verified column with tier kept as `appendix` (promotion left to Stage 1/human): `nanwan-bay-reef-ecopath` → `verified (record only; corrected)` (matrix now verified in open HAL PDF; citation venue corrected to *MER* 68:106–117); `east-taiwan-ewe-thesis` → `corrected (record only)` (host WAF-blocked here too; title/author missing so citation unconfirmed).
 - 1 row → `rejected — confirmed`: `chiku-lagoon-ecopath` (13 groups < 15 permanent richness fail).
 - No new `blocked` rows: nothing newly rejected for fixable access reasons (the only reject was a permanent 13-group floor fail; appendix local-retry items stay in Tier column as house convention).
-- Research file moved `researched/taiwan.md` → `implemented/researched/taiwan-research.md`; all 6 Researched-column paths updated to `researched — implemented/researched/taiwan-research.md` and Verified-column file links pointed at `implemented/verified/taiwan.md`.
+- Research file moved `implemented/verified/taiwan.md` → `implemented/researched/taiwan-research.md`; all 6 Researched-column paths updated to `researched — implemented/researched/taiwan-research.md` and Verified-column file links pointed at `implemented/verified/taiwan.md`.

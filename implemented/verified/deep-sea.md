@@ -1,5 +1,5 @@
 # Verification: Deep Sea (Stage 2)
-**Verified:** 2026-11-23 · **Verifier:** adversarial pass over `researched/deep-sea.md`
+**Verified:** 2026-11-23 · **Verifier:** adversarial pass over `implemented/verified/deep-sea.md`
 **Stance:** default-skeptical; Tier 1 candidates chased to the primary source or its deposit; Tier 2 citation + abstract-level; appendix record-only. No database re-sweep this pass — verification was candidate-focused.
 
 ## Verdict table

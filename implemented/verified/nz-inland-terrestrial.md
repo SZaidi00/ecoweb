@@ -1,6 +1,6 @@
 # Verification — New Zealand inland terrestrial (`nz-inland-terrestrial`) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/nz-inland-terrestrial-research.md` (moved from `researched/nz-inland-terrestrial.md`) · **Part D row:** `nz-inland-terrestrial` (P2)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/nz-inland-terrestrial-research.md` (moved from `implemented/verified/nz-inland-terrestrial.md`) · **Part D row:** `nz-inland-terrestrial` (P2)
 
 ## Verdict table
 

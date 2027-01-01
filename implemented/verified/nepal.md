@@ -1,5 +1,5 @@
 # Verification: Nepal (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/nepal.md` (consumed as `verified/nepal-research.md`)
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `implemented/verified/nepal.md` (consumed as `implemented/researched/nepal-research.md`)
 **Stance:** default-skeptical; the single Tier 1 candidate was chased to the primary citation and its database mirror, which was re-pulled live node-by-node and link-by-link; the aeolian subweb was then reconciled against Swan's own published prose account of the same system; appendix candidates got record-only checks; Stage-1 rejections got citation-level spot checks.
 
 ## Verdict table

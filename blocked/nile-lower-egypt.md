@@ -1,5 +1,5 @@
 # Verification: Nile River — Lower Nile & Nile Delta, Egypt (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/nile-lower-egypt.md`
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `blocked/nile-lower-egypt.md`
 **Stance:** default-skeptical. The single Tier 1 candidate received a full check: Crossref for the citation, the figshare supplement API + MD5-verified download, and a parse of the interaction matrix itself (every cell position read from the extracted table). Main-text access was re-attempted through four independent routes.
 
 ## Verdict table

@@ -1,6 +1,6 @@
 # Verification — Amazon aquatic, Brazil (Stage 2 of 3)
 
-**Verified:** 2026-12-23 · **Research file:** `verified/brazil-amazon-aquatic-research.md` (moved from `researched/brazil-amazon-aquatic.md`)
+**Verified:** 2026-12-23 · **Research file:** `implemented/researched/brazil-amazon-aquatic-research.md` (moved from `implemented/verified/brazil-amazon-aquatic.md`)
 
 ## Verdict table
 

@@ -197,6 +197,6 @@ None under the current gates.
 
 ## Recommendation
 
-Poland is **buildable but represented by one high-risk Tier 1 lead**. Retain `researched/poland.md` for independent verification of `bialowieza-seasonal-vertebrate-web`. Stage 2 should first decide whether an explicitly bounded vertebrate predator–prey module is acceptable, then test a source-honest ≤25-node aggregation and reconcile the archived 501/498-row difference against Saavedra et al. and the 1998 monograph. If either test fails, Poland should be parked rather than padded with invented producer links or selectively retained charismatic species.
+Poland is **buildable but represented by one high-risk Tier 1 lead**. Retain `implemented/researched/poland.md` for independent verification of `bialowieza-seasonal-vertebrate-web`. Stage 2 should first decide whether an explicitly bounded vertebrate predator–prey module is acceptable, then test a source-honest ≤25-node aggregation and reconcile the archived 501/498-row difference against Saavedra et al. and the 1998 monograph. If either test fails, Poland should be parked rather than padded with invented producer links or selectively retained charismatic species.
 
 Do not promote the higher-scoring Great Lagoon appendix candidate while estuaries remain saturated, and do not treat Puck Bay's 12 groups, isotope trends, conference abstracts or carrion-succession tables as resolved atlas webs.

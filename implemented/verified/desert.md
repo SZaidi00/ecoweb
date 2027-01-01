@@ -1,5 +1,5 @@
 # Verification: Desert (Stage 2)
-**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `researched/desert.md`
+**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `implemented/verified/desert.md`
 **Stance:** default-skeptical; Tier 1 candidates chased to the primary source or its deposit; Tier 2 citation + abstract-level; appendix record-only. The Stage-1 sweep limitations ("Web of Life JS/API not pulled"; GloBI unchecked) were closed where they mattered — see sweep-log spot-checks.
 
 ## Verdict table

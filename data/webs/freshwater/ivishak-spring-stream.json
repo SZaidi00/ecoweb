@@ -13,7 +13,7 @@
       "Mangal ecological network database (Poisot, T., Stouffer, D.B. & Gravel, D. 2015, Methods in Ecology and Evolution 6(5): 502–508), API v2 endpoints /network/1526, /node?network_id=1526&count=1000 and /interaction?network_id=1526&count=1000 (retrieved 2026-12-25)."
     ],
     "sourceUrl": "https://doi.org/10.1111/j.1365-2427.2006.01567.x",
-    "licenseNote": "Empirical web from Mangal network 1526 (name parker_huryn_2006_1, dataset 144, reference 141), machine-readable mirror of Parker & Huryn (2006), network date field 2002-07-25 (25 July 2002 sampling occasion), geom point [147.7159447 W, 69.0324505 N] -> representative pin lat 69.0325, lng -147.7159. Scope choice per verified spec: one stream-occasion selected from the four Mangal networks 1526/1527/1528/1529 (2 streams x 2 dates); Ivishak Spring Stream was chosen because it has the longest resolved top chain (Dolly Varden -> American dipper present in 1526 and 1528, absent from mountain streams 1527/1529). Note 'Spring' in Ivishak Spring Stream is the stream's name (a groundwater spring-fed stream with relatively stable discharge), not the season; network date is July 2002. Direction convention verified on known pairs (e.g. mussels->phytoplankton herbivory in dataset 51 and Isoperla->Orthocladiinae predation here): Mangal interaction node_from is the consumer and node_to is the resource/prey, so each edge maps prey = pool(node_to), predator = pool(node_from). Link checksum: 193 raw links, all value=1 with method 'gut content' (146 herbivory, 33 predation, 14 detritivore) = 1 cannibalism self-loop (Isoperla -> Isoperla, omitted per house self-loop convention) + 192 off-diagonal raw links = 0 off-diagonal within-pool raw links omitted after pooling + 192 cross-pool raw link instances collapsing to 48 unique (prey, predator) pairs drawn once. All 45 source nodes are accounted for once across the 18 pools (13 source nodes kept 1:1 and 5 multi-taxon pools; exact member lists in each node description). Every edge is qualitative: true (100%) because Mangal stores presence/absence value=1 with no diet percentages or flow weights; no weights are invented. Source coverage caveats (all_interactions: false in Mangal): the dataset records 16 consumers with outgoing diet links and 29 nodes with no outgoing diet links (producers, detritus, allochthonous/emergent inputs, plus prey taxa such as Tanytarsini, Diamesa, Dixa, Pericoma and Tipula whose own diets were not recorded in this network). Unrecorded feeding is absence of data, not proven absence of feeding. Non-lethal note: all 193 links are labelled predation/herbivory/detritivore (trophic feeding), no parasitism links. Trophic levels are curator-computed structural estimates on the aggregated web (not published by source matrix). 0 trophic-level inversions (predator TL < prey TL) exist, driven by omnivory (e.g. Isoperla eating both diatoms and other invertebrates) and detritivory: none. Paper is closed access (OpenAlex oa_status closed at curation); matrix and counts obtained live from Mangal v2 API and cross-checked for node/link totals (45 / 193) and taxon names.",
+    "licenseNote": "Empirical web from Mangal network 1526 (name parker_huryn_2006_1, dataset 144, reference 141), machine-readable mirror of Parker & Huryn (2006), network date field 2002-07-25 (25 July 2002 sampling occasion), geom point [147.7159447 W, 69.0324505 N] -> representative pin lat 69.0325, lng -147.7159. Scope choice per verified spec: one stream-occasion selected from the four Mangal networks 1526/1527/1528/1529 (2 streams x 2 dates); Ivishak Spring Stream was chosen because it has the longest resolved top chain (Dolly Varden -> American dipper present in 1526 and 1528, absent from mountain streams 1527/1529). Note 'Spring' in Ivishak Spring Stream is the stream's name (a groundwater spring-fed stream with relatively stable discharge), not the season; network date is July 2002. Direction convention verified on known pairs (e.g. mussels->phytoplankton herbivory in dataset 51 and Isoperla->Orthocladiinae predation here): Mangal interaction node_from is the consumer and node_to is the resource/prey, so each edge maps prey = pool(node_to), predator = pool(node_from). Link checksum: 193 raw links, all value=1 with method 'gut content' (146 herbivory, 33 predation, 14 detritivore) = 1 cannibalism self-loop (Isoperla -> Isoperla, omitted per house self-loop convention) + 192 off-diagonal raw links = 0 off-diagonal within-pool raw links omitted after pooling + 192 cross-pool raw link instances collapsing to 48 unique (prey, predator) pairs drawn once. All 45 source nodes are accounted for once across the 18 pools (13 source nodes kept 1:1 and 5 multi-taxon pools; exact member lists in each node description). Every edge is qualitative: true (100%) because Mangal stores presence/absence value=1 with no diet percentages or flow weights; no weights are invented. Source coverage caveats (all_interactions: false in Mangal): the dataset records 16 consumers with outgoing diet links and 29 nodes with no outgoing diet links (producers, detritus, allochthonous/emergent inputs, plus prey taxa such as Tanytarsini, Diamesa, Dixa, Pericoma and Tipula whose own diets were not recorded in this network). Unrecorded feeding is absence of data, not proven absence of feeding. Non-lethal note: all 193 links are labelled predation/herbivory/detritivore (trophic feeding), no parasitism links. Trophic levels are curator-computed structural estimates on the aggregated web (not published by source matrix). 0 trophic-level inversions (predator TL < prey TL) exist, driven by omnivory (e.g. Isoperla eating both diatoms and other invertebrates) and detritivory: none.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-25"
   },
@@ -24,7 +24,7 @@
       "kind": "species",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Didymosphenia geminata. Kept 1:1 from source node 'Didymosphenia geminata' (single species label measured directly by the study); no species split or pooling. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Kept 1:1 from source node 'Didymosphenia geminata' (single species label measured directly by the study); no species split or pooling. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Didymosphenia_geminata"
       },
@@ -39,7 +39,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Periphytic diatoms. Aggregation statement: pools 13 source taxa (Achnanthes spp., Amphora ovalis, Cocconeis sp., Cymbella spp., Diatoma spp., Eunotia sp., Fragilaria vaucheriae, Gomphonema angustatum, Hannaea arcus, Meridion circulare, Navicula radiosa v. tenella, Staurosirella leptostauron, Synedra ulna) measured separately by Parker & Huryn (2006) but merged here into one periphytic diatoms guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: pools 13 source taxa (Achnanthes spp., Amphora ovalis, Cocconeis sp., Cymbella spp., Diatoma spp., Eunotia sp., Fragilaria vaucheriae, Gomphonema angustatum, Hannaea arcus, Meridion circulare, Navicula radiosa v. tenella, Staurosirella leptostauron, Synedra ulna) measured separately by Parker & Huryn (2006) but merged here into one periphytic diatoms guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 92.0,
         "y": 8
@@ -51,7 +51,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Filamentous green algae. Aggregation statement: single source group 'Chlorophyta filament' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Chlorophyta filament' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 41.6,
         "y": 8
@@ -63,7 +63,7 @@
       "kind": "species",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Hydrurus foetidus. Kept 1:1 from source node 'Hydrurus foetidus' (single species label measured directly by the study); no species split or pooling. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Kept 1:1 from source node 'Hydrurus foetidus' (single species label measured directly by the study); no species split or pooling. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Hydrurus_foetidus"
       },
@@ -78,7 +78,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Aquatic mosses & vascular plants. Aggregation statement: pools 2 source taxa (bryophyte, vascular plant) measured separately by Parker & Huryn (2006) but merged here into one aquatic mosses & vascular plants guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: pools 2 source taxa (bryophyte, vascular plant) measured separately by Parker & Huryn (2006) but merged here into one aquatic mosses & vascular plants guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 1.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 75.2,
         "y": 8
@@ -90,7 +90,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Amorphous detritus. Aggregation statement: single source group 'amorphous detritus' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Non-living amorphous organic detritus pool; fixed at trophic level 1.0.",
+      "description": "Aggregation statement: single source group 'amorphous detritus' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Non-living amorphous organic detritus pool; fixed at trophic level 1.0.",
       "layout": {
         "x": 8.0,
         "y": 8
@@ -102,7 +102,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Terrestrial insects. Aggregation statement: single source group 'terrestrial insects' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Allochthonous/emergent insect food input with no recorded stream diet of its own in the dataset (it is a prey-only node in the source links). Trophic level set to 2.0 as a declared herbivore-level input assumption for layout so it is not placed in the producer band; not a measured diet value.",
+      "description": "Aggregation statement: single source group 'terrestrial insects' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Allochthonous/emergent insect food input with no recorded stream diet of its own in the dataset (it is a prey-only node in the source links). Trophic level set to 2.0 as a declared herbivore-level input assumption for layout so it is not placed in the producer band; not a measured diet value.",
       "layout": {
         "x": 82.7,
         "y": 28
@@ -114,7 +114,7 @@
       "kind": "life-stage-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Emergent adult aquatic insects. Aggregation statement: single source group 'winged aquatic adult' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Allochthonous/emergent insect food input with no recorded stream diet of its own in the dataset (it is a prey-only node in the source links). Trophic level set to 2.0 as a declared herbivore-level input assumption for layout so it is not placed in the producer band; not a measured diet value.",
+      "description": "Aggregation statement: single source group 'winged aquatic adult' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Allochthonous/emergent insect food input with no recorded stream diet of its own in the dataset (it is a prey-only node in the source links). Trophic level set to 2.0 as a declared herbivore-level input assumption for layout so it is not placed in the producer band; not a measured diet value.",
       "layout": {
         "x": 54.7,
         "y": 28
@@ -126,7 +126,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Chironomid midges. Aggregation statement: pools 9 source taxa (Orthocladiinae, Tanytarsini, Eukiefferiella, Micropsectra, Pagastia, Rheocricotopus, Diamesa, Corynoneura, Thienemanniella) measured separately by Parker & Huryn (2006) but merged here into one chironomid midges guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: pools 9 source taxa (Orthocladiinae, Tanytarsini, Eukiefferiella, Micropsectra, Pagastia, Rheocricotopus, Diamesa, Corynoneura, Thienemanniella) measured separately by Parker & Huryn (2006) but merged here into one chironomid midges guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 36.0,
         "y": 28
@@ -138,7 +138,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Baetis mayflies. Aggregation statement: single source group 'Baetis' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Baetis' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 26.7,
         "y": 28
@@ -150,7 +150,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Zapada stoneflies. Aggregation statement: single source group 'Zapada' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Zapada' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 92.0,
         "y": 28
@@ -162,7 +162,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Ecclisiomyia caddisflies. Aggregation statement: single source group 'Ecclisiomyia' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Ecclisiomyia' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 45.3,
         "y": 28
@@ -174,7 +174,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Prosimulium black flies. Aggregation statement: single source group 'Prosimulium' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Prosimulium' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 73.3,
         "y": 28
@@ -186,7 +186,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.44,
       "functionalRole": "intermediate-consumer",
-      "description": "Isoperla stoneflies. Aggregation statement: single source group 'Isoperla' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.44 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: single source group 'Isoperla' kept 1:1 as a functional group; the source pooled this taxon itself, and we do not split it. Structural trophic level 2.44 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 8.0,
         "y": 28
@@ -198,7 +198,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.2,
       "functionalRole": "intermediate-consumer",
-      "description": "Other aquatic flies. Aggregation statement: pools 6 source taxa (Ceratopogonidae, Chelifera, Dixa, Oreogeton, Pericoma, Tipula) measured separately by Parker & Huryn (2006) but merged here into one other aquatic flies guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.20 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: pools 6 source taxa (Ceratopogonidae, Chelifera, Dixa, Oreogeton, Pericoma, Tipula) measured separately by Parker & Huryn (2006) but merged here into one other aquatic flies guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.20 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 17.3,
         "y": 28
@@ -210,7 +210,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Water mites & aquatic worms. Aggregation statement: pools 2 source taxa (Acarina, Oligochaeta) measured separately by Parker & Huryn (2006) but merged here into one water mites & aquatic worms guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Aggregation statement: pools 2 source taxa (Acarina, Oligochaeta) measured separately by Parker & Huryn (2006) but merged here into one water mites & aquatic worms guild pool so the 45-node web fits the 25-node display ceiling along the source's own taxonomic feeding lines. Structural trophic level 2.00 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "layout": {
         "x": 64.0,
         "y": 28
@@ -222,7 +222,7 @@
       "kind": "species",
       "trophicLevel": 3.08,
       "functionalRole": "intermediate-consumer",
-      "description": "Dolly Varden. Kept 1:1 from source node 'Salvelinus malma' (single species label measured directly by the study); no species split or pooling. Structural trophic level 3.08 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Kept 1:1 from source node 'Salvelinus malma' (single species label measured directly by the study); no species split or pooling. Structural trophic level 3.08 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Dolly_Varden_trout"
       },
@@ -240,7 +240,7 @@
       "kind": "species",
       "trophicLevel": 3.31,
       "functionalRole": "top-consumer",
-      "description": "American dipper. Kept 1:1 from source node 'Cinclus mexicanus' (single species label measured directly by the study); no species split or pooling. Structural trophic level 3.31 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; curator estimate, not a measured diet fraction).",
+      "description": "Kept 1:1 from source node 'Cinclus mexicanus' (single species label measured directly by the study); no species split or pooling. Structural trophic level 3.31 computed by equal-weight prey averaging on the aggregated qualitative links (producers, detritus and declared 2.0 input pools fixed at their base levels; structural estimate, not a measured diet fraction).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/American_dipper"
       },

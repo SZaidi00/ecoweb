@@ -10,11 +10,11 @@
     "tagline": "Krill vs salps and three penguin groups in the climate-warming WAP shelf model",
     "citations": [
       "Dahood, A., de Mutsert, K. & Watters, G.M. (2020). Evaluating Antarctic marine protected area scenarios using a dynamic food web model. Biological Conservation 251: 108766. https://doi.org/10.1016/j.biocon.2020.108766.",
-      "EcoBase model 756 (\"Western Antarctic Peninsula\", model_year 1996, area 630,278 km\u00b2, dissemination_allow=true), official input diet XML endpoint https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=756 and balanced output https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client_output.php?no_model=756 (matrix and balanced TLs read from a byte-faithful xmltodict JSON cache of those endpoints at https://github.com/idocarmel1/GlobalPPREstimation/tree/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/source_data because sirs.agrocampus-ouest.fr timed out from the curation environment).",
+      "EcoBase model 756 (\"Western Antarctic Peninsula\", model_year 1996, area 630,278 km², dissemination_allow=true), official input diet XML endpoint https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client.php?no_model=756 and balanced output https://sirs.agrocampus-ouest.fr/EcoBase/php/webser/soap-client_output.php?no_model=756 (matrix and balanced TLs read from a byte-faithful xmltodict JSON cache of those endpoints at https://github.com/idocarmel1/GlobalPPREstimation/tree/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase/source_data because sirs.agrocampus-ouest.fr timed out from the curation environment).",
       "Model lineage cited by EcoBase 756 description: base model from Hoover et al. (2012) combined with Ballerini et al. (2014) and Cornejo-Donoso & Antezana (2008)."
     ],
     "sourceUrl": "https://doi.org/10.1016/j.biocon.2020.108766",
-    "licenseNote": "Composite-provenance Ecopath model (EcoBase 756) per its own model description: \"Base model from Hoover at al 2012 combined with Ballerini et al (2014) and Cornejo- Donoso and Antezana 2008... Biomasses updated to better reflect late 1990s... Diet matrices updated formt the literature and modified to make the model balance\" [spelling in source]. Deposit model_year is 1996 but description states biomass base is late 1990s; name and licence note reflect that rather than treating 1996 as a publication date. Matrix facts verified at build: 35 groups, 31 consumer compartments whose raw positive diet shares sum to 1.0000 (max deviation 1e-5), 164 positive diet-fraction cells (the deposit also holds 27 zero-proportion placeholder entries, 191 total <diet> entries \u2014 correcting Stage 2's \"191 non-zero\" count; Stage 1's 164 link count is exact), zero self-loops and zero external diet imports (diet_imp=0 everywhere). Recomputing Ecopath TL recursion (basal TL 1) on the 164 positive cells reproduces all 35 official balanced TLs in model_datas to within 5.94e-7. Curation 35 -> 25 via whole-group merges only (zero group splits): groups 8+9+11 large baleen whales (diet cosines 0.93-0.98), 13+14+16 chinstrap/gentoo/macaroni penguins, 21+22 N. rossii & C. gunnari (diet cosine 0.958), 3+6 Weddell & southern elephant seals, 26+27 Krill large & small stanzas, 29+30+31 micro/meso/macrozooplankton, and 32+33 phytoplankton. Merged consumer diet shares are weighted by consumption Q = B \u00d7 (Q/B) of constituent groups and merged prey shares summed, rounded to 6 decimal places and never renormalized after omitting within-pool links: within-pool links omitted per atlas convention (shares absorbed in pool, exact omitted share per consumer recorded below). Within-pool omitted diet-share totals by consumer pool: micro-meso-macrozooplankton=0.023904. Trophic levels are published balanced TLs from EcoBase output for unmerged groups and consumption-weighted means on merged groups (rounded 3 d.p.); 16 edge trophic-level inversions occur on the pooled web (antarctic-fur-seal\u2192leopard-seal, myctophids\u2192antarctic-minke-whale, on-shelf-fish\u2192antarctic-minke-whale, myctophids\u2192large-baleen-whales, on-shelf-fish\u2192large-baleen-whales, cephalopods\u2192chinstrap-gentoo-macaroni-penguins, myctophids\u2192chinstrap-gentoo-macaroni-penguins, on-shelf-fish\u2192chinstrap-gentoo-macaroni-penguins, myctophids\u2192adelie-penguin, myctophids\u2192cephalopods, on-shelf-fish\u2192cephalopods, myctophids\u2192n-rossii-c-gunnari; ...) and are intrinsic to diet pooling and source omnivory, not corrected. metrics.biomass values are wet-weight t/km\u00b2 from EcoBase inputs (sum for merged pools). Pin (-64.98, -64.00) is a representative point on the western shelf; the former bounding-box-centre pin at 60.01°W lay off the peninsula's eastern coast and was not representative of the western shelf. Reuse requires citing Dahood et al. (2020).",
+    "licenseNote": "Composite-provenance Ecopath model (EcoBase 756) per its own model description: \"Base model from Hoover at al 2012 combined with Ballerini et al (2014) and Cornejo- Donoso and Antezana 2008... Biomasses updated to better reflect late 1990s... Diet matrices updated formt the literature and modified to make the model balance\" [spelling in source]. Deposit model_year is 1996 but description states biomass base is late 1990s; name and licence note reflect that rather than treating 1996 as a publication date. Recomputing Ecopath TL recursion (basal TL 1) on the 164 positive cells reproduces all 35 official balanced TLs in model_datas to within 5.94e-7. Curation 35 -> 25 via whole-group merges only (zero group splits): groups 8+9+11 large baleen whales (diet cosines 0.93-0.98), 13+14+16 chinstrap/gentoo/macaroni penguins, 21+22 N. rossii & C. gunnari (diet cosine 0.958), 3+6 Weddell & southern elephant seals, 26+27 Krill large & small stanzas, 29+30+31 micro/meso/macrozooplankton, and 32+33 phytoplankton. Merged consumer diet shares are weighted by consumption Q = B × (Q/B) of constituent groups and merged prey shares summed, rounded to 6 decimal places and never renormalized after omitting within-pool links: within-pool links omitted per atlas convention (shares absorbed in pool, exact omitted share per consumer recorded below). Within-pool omitted diet-share totals by consumer pool: micro-meso-macrozooplankton=0.023904. Trophic levels are published balanced TLs from EcoBase output for unmerged groups and consumption-weighted means on merged groups (rounded 3 d.p.); 16 edge trophic-level inversions occur on the pooled web (antarctic-fur-seal→leopard-seal, myctophids→antarctic-minke-whale, on-shelf-fish→antarctic-minke-whale, myctophids→large-baleen-whales, on-shelf-fish→large-baleen-whales, cephalopods→chinstrap-gentoo-macaroni-penguins, myctophids→chinstrap-gentoo-macaroni-penguins, on-shelf-fish→chinstrap-gentoo-macaroni-penguins, myctophids→adelie-penguin, myctophids→cephalopods, on-shelf-fish→cephalopods, myctophids→n-rossii-c-gunnari; ...) and are intrinsic to diet pooling and source omnivory, not corrected. metrics.biomass values are wet-weight t/km² from EcoBase inputs (sum for merged pools). Pin (-64.98, -64.00) is a representative point on the western shelf; the former bounding-box-centre pin at 60.01°W lay off the peninsula's eastern coast and was not representative of the western shelf. Reuse requires citing Dahood et al. (2020).",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-26"
   },
@@ -25,7 +25,7 @@
       "kind": "species",
       "trophicLevel": 4.723,
       "functionalRole": "top-consumer",
-      "description": "Killer whale (Orcinus orca). Model compartment \"Killer whales\" at single-species resolution in the source group list; preys heavily on Weddell seals and other marine mammals/fish per model diet matrix. Model biomass (metrics.biomass) is 0.007524 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.723 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Killer whale (Orcinus orca). Model compartment \"Killer whales\" at single-species resolution in the source group list; preys heavily on Weddell seals and other marine mammals/fish per model diet matrix. Model biomass (source metric) is 0.007524 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.723 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.007524
       },
@@ -43,7 +43,7 @@
       "kind": "species",
       "trophicLevel": 3.405,
       "functionalRole": "top-consumer",
-      "description": "Leopard seal (Hydrurga leptonyx). Model group \"Leopard Seal\" kept at species resolution; diet dominated by krill and other model prey as reported in the balanced matrix. Model biomass (metrics.biomass) is 0.008352 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.405 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Leopard seal (Hydrurga leptonyx). Model group \"Leopard Seal\" kept at species resolution; diet dominated by krill and other model prey as reported in the balanced matrix. Model biomass (source metric) is 0.008352 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.405 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.008352
       },
@@ -58,7 +58,7 @@
       "kind": "functional-group",
       "trophicLevel": 4.16,
       "functionalRole": "top-consumer",
-      "description": "Weddell seal (Leptonychotes weddellii) and southern elephant seal (Mirounga leonina, model group \"S Elephant Seals\"). Functional group pooling two seal compartments (\"Weddell Seal\" group 3 and \"S Elephant Seals\" group 6) to meet the 25-node ceiling; the model separates them by species, and merged diets are consumption-weighted. Source groups combined (2): \"Weddell Seal\" (seq 3), \"S Elephant Seals\" (seq 6); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 0.082247 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.16 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Weddell seal (Leptonychotes weddellii) and southern elephant seal (Mirounga leonina, model group \"S Elephant Seals\"). Functional group pooling two seal compartments (\"Weddell Seal\" group 3 and \"S Elephant Seals\" group 6) to meet the 25-node ceiling; the model separates them by species, and merged diets are consumption-weighted. Source groups combined (2): \"Weddell Seal\" (seq 3), \"S Elephant Seals\" (seq 6); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 0.082247 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.16 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.082247
       },
@@ -73,7 +73,7 @@
       "kind": "species",
       "trophicLevel": 3.361,
       "functionalRole": "intermediate-consumer",
-      "description": "Crabeater seal (Lobodon carcinophaga). Model group \"Crabeater Seal\" kept at species resolution; model diet is dominated by krill (large krill ~78%, other krill/euphausiids and fish in matrix). Model biomass (metrics.biomass) is 1.09777 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.361 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Crabeater seal (Lobodon carcinophaga). Model group \"Crabeater Seal\" kept at species resolution; model diet is dominated by krill (large krill ~78%, other krill/euphausiids and fish in matrix). Model biomass (source metric) is 1.09777 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.361 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 1.097774
       },
@@ -88,7 +88,7 @@
       "kind": "species",
       "trophicLevel": 3.692,
       "functionalRole": "intermediate-consumer",
-      "description": "Antarctic fur seal (Arctocephalus gazella). Model group \"Antarctic fur seals\" representing a single fur-seal species at species resolution; krill is half its model diet (50%). Model biomass (metrics.biomass) is 0.001032 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.692 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Antarctic fur seal (Arctocephalus gazella). Model group \"Antarctic fur seals\" representing a single fur-seal species at species resolution; krill is half its model diet (50%). Model biomass (source metric) is 0.001032 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.692 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.001032
       },
@@ -103,7 +103,7 @@
       "kind": "species",
       "trophicLevel": 4.115,
       "functionalRole": "top-consumer",
-      "description": "Sperm whale (Physeter macrocephalus). Model group \"Sperm Whales\" kept as single-species compartment; cephalopod-eating deep diver in the WAP shelf model. Model biomass (metrics.biomass) is 0.028399 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.115 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Sperm whale (Physeter macrocephalus). Model group \"Sperm Whales\" kept as single-species compartment; cephalopod-eating deep diver in the WAP shelf model. Model biomass (source metric) is 0.028399 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 4.115 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.028399
       },
@@ -118,7 +118,7 @@
       "kind": "species",
       "trophicLevel": 3.188,
       "functionalRole": "intermediate-consumer",
-      "description": "Antarctic minke whale (Balaenoptera bonaerensis). Model group \"Minke Whales\" representing minke whales of the WAP shelf; kept at species resolution with model diet links to krill and other prey. Model biomass (metrics.biomass) is 0.047275 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.188 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Antarctic minke whale (Balaenoptera bonaerensis). Model group \"Minke Whales\" representing minke whales of the WAP shelf; kept at species resolution with model diet links to krill and other prey. Model biomass (source metric) is 0.047275 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.188 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.047275
       },
@@ -133,7 +133,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.267,
       "functionalRole": "intermediate-consumer",
-      "description": "Blue whale (Balaenoptera musculus), fin whale (B. physalus) and humpback whale (Megaptera novaeangliae). Functional group pooling model groups \"Blue Whales\" (8), \"Fin Whales\" (9) and \"Humpback whales\" (11) into one large baleen whale guild (pairwise diet cosines 0.93-0.98 and TL 3.21-3.30); kept separate from minke whales. Source groups combined (3): \"Blue Whales\" (seq 8), \"Fin Whales\" (seq 9), \"Humpback whales\" (seq 11); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 0.131171 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.267 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Blue whale (Balaenoptera musculus), fin whale (B. physalus) and humpback whale (Megaptera novaeangliae). Functional group pooling model groups \"Blue Whales\" (8), \"Fin Whales\" (9) and \"Humpback whales\" (11) into one large baleen whale guild (pairwise diet cosines 0.93-0.98 and TL 3.21-3.30); kept separate from minke whales. Source groups combined (3): \"Blue Whales\" (seq 8), \"Fin Whales\" (seq 9), \"Humpback whales\" (seq 11); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 0.131171 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.267 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.131171
       },
@@ -148,7 +148,7 @@
       "kind": "species",
       "trophicLevel": 3.67,
       "functionalRole": "top-consumer",
-      "description": "Emperor penguin (Aptenodytes forsteri). Model group \"Emperor Penguins\" kept at species resolution; penguin diet dominated by fish and krill per model matrix. Model biomass (metrics.biomass) is 0.000116 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.67 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Emperor penguin (Aptenodytes forsteri). Model group \"Emperor Penguins\" kept at species resolution; penguin diet dominated by fish and krill per model matrix. Model biomass (source metric) is 0.000116 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.67 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.000116
       },
@@ -163,7 +163,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.169,
       "functionalRole": "intermediate-consumer",
-      "description": "Chinstrap penguin (Pygoscelis antarctica), gentoo penguin (Pygoscelis papua) and macaroni penguin (Eudyptes chrysolophus). Functional group pooling model penguin groups 14, 13 and 16 to fit the 25-node ceiling while retaining Ad\u00e9lie and emperor penguins at species resolution; chinstrap and gentoo diets are near-identical (diet cosine 0.990). Merged diets are consumption-weighted. Source groups combined (3): \"Gentoo Penguins\" (seq 13), \"Chinstrap Penguins\" (seq 14), \"Macaroni Penguins\" (seq 16); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 0.022696 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.169 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Chinstrap penguin (Pygoscelis antarctica), gentoo penguin (Pygoscelis papua) and macaroni penguin (Eudyptes chrysolophus). Functional group pooling model penguin groups 14, 13 and 16 to fit the 25-node ceiling while retaining Adélie and emperor penguins at species resolution; chinstrap and gentoo diets are near-identical (diet cosine 0.990). Merged diets are consumption-weighted. Source groups combined (3): \"Gentoo Penguins\" (seq 13), \"Chinstrap Penguins\" (seq 14), \"Macaroni Penguins\" (seq 16); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 0.022696 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.169 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.022696
       },
@@ -178,7 +178,7 @@
       "kind": "species",
       "trophicLevel": 3.135,
       "functionalRole": "intermediate-consumer",
-      "description": "Adelie penguin (Pygoscelis adeliae). Model group \"Adelie Penguins\" kept at species resolution because of its prominent krill-predator role in the source MPA modelling. Model biomass (metrics.biomass) is 0.00583 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.135 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Adelie penguin (Pygoscelis adeliae). Model group \"Adelie Penguins\" kept at species resolution because of its prominent krill-predator role in the source MPA modelling. Model biomass (source metric) is 0.00583 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.135 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.00583
       },
@@ -187,7 +187,7 @@
         "y": 60.5
       },
       "alsoKnownAs": [
-        "Ad\u00e9lie penguin"
+        "Adélie penguin"
       ]
     },
     {
@@ -196,7 +196,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.827,
       "functionalRole": "top-consumer",
-      "description": "Flying seabirds. Functional group representing the model's \"Flying Birds\" compartment (group 17) as defined by Dahood et al.; EcoBase taxon_descr is null so no unrecorded species list is asserted \u2014 group pooled by the source model. Source groups combined (1): \"Flying Birds\" (seq 17); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 0.004 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.827 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Flying seabirds. Functional group representing the model's \"Flying Birds\" compartment (group 17) as defined by Dahood et al.; EcoBase taxon_descr is null so no unrecorded species list is asserted — group pooled by the source model. Source groups combined (1): \"Flying Birds\" (seq 17); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 0.004 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.827 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 0.004
       },
@@ -211,7 +211,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.236,
       "functionalRole": "intermediate-consumer",
-      "description": "Cephalopods (squid and octopods). Functional group for the model's \"Cephalopods\" pool (group 18), a major prey compartment for sperm whales, seals and flying birds; pooled by the source model. Source groups combined (1): \"Cephalopods\" (seq 18); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 2.49 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.236 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Cephalopods (squid and octopods). Functional group for the model's \"Cephalopods\" pool (group 18), a major prey compartment for sperm whales, seals and flying birds; pooled by the source model. Source groups combined (1): \"Cephalopods\" (seq 18); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 2.49 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.236 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 2.49
       },
@@ -226,7 +226,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.295,
       "functionalRole": "intermediate-consumer",
-      "description": "Myctophid (lanternfish) fishes. Functional group for the model's \"Myctophids\" compartment (group 19), pooled by the source model (taxon_descr null). Source groups combined (1): \"Myctophids\" (seq 19); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 3.27 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.295 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Myctophid (lanternfish) fishes. Functional group for the model's \"Myctophids\" compartment (group 19), pooled by the source model (taxon_descr null). Source groups combined (1): \"Myctophids\" (seq 19); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 3.27 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.295 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 3.27
       },
@@ -241,7 +241,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.297,
       "functionalRole": "intermediate-consumer",
-      "description": "On-shelf fishes. Functional group for the model's \"On-shelf fish\" assemblage compartment (group 20), which the source model itself groups as a multi-species shelf-fish pool (taxon_descr null). Source groups combined (1): \"On-shelf fish\" (seq 20); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 5.25 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.297 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "On-shelf fishes. Functional group for the model's \"On-shelf fish\" assemblage compartment (group 20), which the source model itself groups as a multi-species shelf-fish pool (taxon_descr null). Source groups combined (1): \"On-shelf fish\" (seq 20); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 5.25 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.297 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 5.25
       },
@@ -256,7 +256,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.132,
       "functionalRole": "intermediate-consumer",
-      "description": "N. rossii (Notothenia rossii) and C. gunnari (Champsocephalus gunnari, icefish). Functional group merging model groups \"N. rossii\" (21) and \"C gunnari\" (22), two named fish compartments with near-identical model diets (diet cosine 0.958, TL 3.18 and 3.13), to reach the 25-node limit without splitting any group; pooled diets are consumption-weighted. Source groups combined (2): \"N. rossii\" (seq 21), \"C gunnari\" (seq 22); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 1.038 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.132 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "N. rossii (Notothenia rossii) and C. gunnari (Champsocephalus gunnari, icefish). Functional group merging model groups \"N. rossii\" (21) and \"C gunnari\" (22), two named fish compartments with near-identical model diets (diet cosine 0.958, TL 3.18 and 3.13), to reach the 25-node limit without splitting any group; pooled diets are consumption-weighted. Source groups combined (2): \"N. rossii\" (seq 21), \"C gunnari\" (seq 22); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 1.038 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 3.132 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 1.038
       },
@@ -271,7 +271,7 @@
       "kind": "species",
       "trophicLevel": 2.982,
       "functionalRole": "intermediate-consumer",
-      "description": "G. gibberifrons (source group label \"G gibberifrons\", humped rockcod Gobionotothen gibberifrons). Model group 23 kept at its single-species compartment resolution. Model biomass (metrics.biomass) is 1.2 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.982 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "G. gibberifrons (source group label \"G gibberifrons\", humped rockcod Gobionotothen gibberifrons). Model group 23 kept at its single-species compartment resolution. Model biomass (source metric) is 1.2 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.982 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 1.2
       },
@@ -286,7 +286,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.136,
       "functionalRole": "primary-consumer",
-      "description": "Salps (gelatinous tunicates). Functional group for the model's \"Salps\" compartment (group 24, biomass 320 t/km\u00b2 wet weight \u2014 the largest biomass compartment in the model), key alternative grazer in the krill-versus-salp story of the source MPA study. Source groups combined (1): \"Salps\" (seq 24); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 320 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.136 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Salps (gelatinous tunicates). Functional group for the model's \"Salps\" compartment (group 24, biomass 320 t/km² wet weight — the largest biomass compartment in the model), key alternative grazer in the krill-versus-salp story of the source MPA study. Source groups combined (1): \"Salps\" (seq 24); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 320 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.136 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 320.0
       },
@@ -301,7 +301,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Benthic invertebrates. Functional group for the model's \"Benthic invertbrates\" compartment (group 25; source label spelling noted), which feeds entirely on detritus in the balanced matrix (TL 2.0). Source groups combined (1): \"Benthic invertbrates\" (seq 25); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 85.5375 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Functional group for the model's \"Benthic invertbrates\" compartment (group 25; source label spelling noted), which feeds entirely on detritus in the balanced matrix (TL 2.0). Source groups combined (1): \"Benthic invertbrates\" (seq 25); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 85.5375 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 85.5375
       },
@@ -316,7 +316,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.102,
       "functionalRole": "primary-consumer",
-      "description": "Krill (Antarctic krill size classes of the model). Functional group pooling the model's \"Krill Large\" (group 26) and \"Krill Small\" (group 27) stanzas into one krill prey compartment because the source model distinguishes krill size classes rather than species and we needed 10 whole-group merges to fit 25 nodes; both stanzas have model TL 2.10. Other Euphausiids (group 28) are kept separate. Source groups combined (2): \"Krill Large\" (seq 26), \"Krill Small\" (seq 27); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 110.191 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.102 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Krill (Antarctic krill size classes of the model). Functional group pooling the model's \"Krill Large\" (group 26) and \"Krill Small\" (group 27) stanzas into one krill prey compartment because the source model distinguishes krill size classes rather than species and we needed 10 whole-group merges to fit 25 nodes; both stanzas have model TL 2.10. Other Euphausiids (group 28) are kept separate. Source groups combined (2): \"Krill Large\" (seq 26), \"Krill Small\" (seq 27); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 110.191 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.102 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 110.190695
       },
@@ -331,7 +331,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.206,
       "functionalRole": "primary-consumer",
-      "description": "Other euphausiids. Functional group for the model's \"Other Euphausiids\" compartment (group 28), euphausiid species other than the main krill stanzas pooled by the source model. Source groups combined (1): \"Other Euphausiids\" (seq 28); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 148 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.206 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Functional group for the model's \"Other Euphausiids\" compartment (group 28), euphausiid species other than the main krill stanzas pooled by the source model. Source groups combined (1): \"Other Euphausiids\" (seq 28); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 148 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.206 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 148.0
       },
@@ -346,7 +346,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.026,
       "functionalRole": "primary-consumer",
-      "description": "Micro-, meso- and macrozooplankton. Functional group pooling the model's three non-euphausiid crustacean zooplankton size compartments \"Micro-Zool\" (29), \"Meso zooplankton\" (30) and \"Macro-zoopl\" (31) to reach 25 nodes (merged via consumption-weighted diets; source's size-based grouping scheme). Source groups combined (3): \"Micro-Zool\" (seq 29), \"Meso zooplankton\" (seq 30), \"Macro-zoopl\" (seq 31); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 190 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.026 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Micro-, meso- and macrozooplankton. Functional group pooling the model's three non-euphausiid crustacean zooplankton size compartments \"Micro-Zool\" (29), \"Meso zooplankton\" (30) and \"Macro-zoopl\" (31) to reach 25 nodes (merged via consumption-weighted diets; source's size-based grouping scheme). Source groups combined (3): \"Micro-Zool\" (seq 29), \"Meso zooplankton\" (seq 30), \"Macro-zoopl\" (seq 31); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 190 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 2.026 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 190.0
       },
@@ -361,7 +361,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Phytoplankton. Functional group merging the model's \"Small phytoplankton\" (group 32) and \"Large phytoplankton\" (group 33) producer compartments into one phytoplankton producer pool (TL 1); ice algae (group 34) kept separate per source model structure. Source groups combined (2): \"Small phytoplankton\" (seq 32), \"Large phytoplankton\" (seq 33); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 332.543 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Functional group merging the model's \"Small phytoplankton\" (group 32) and \"Large phytoplankton\" (group 33) producer compartments into one phytoplankton producer pool (TL 1); ice algae (group 34) kept separate per source model structure. Source groups combined (2): \"Small phytoplankton\" (seq 32), \"Large phytoplankton\" (seq 33); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 332.543 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 332.543472
       },
@@ -376,7 +376,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Ice algae. Functional group representing sea-ice algal production compartment (group 34, TL 1) of the source Ecopath model, kept separate from phytoplankton as in the model. Source groups combined (1): \"Ice Algae\" (seq 34); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 3.06672 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Functional group representing sea-ice algal production compartment (group 34, TL 1) of the source Ecopath model, kept separate from phytoplankton as in the model. Source groups combined (1): \"Ice Algae\" (seq 34); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 3.06672 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 3.066724
       },
@@ -391,7 +391,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Detritus. Non-living detritus pool (functional group representing decaying organic matter, group 35, TL 1) of the model, consumed by benthic invertebrates, zooplankton, krill, salps and other detritivorous groups; external imports are zero (diet_imp=0 for all 35 groups). Source groups combined (1): \"Detritus\" (seq 35); weighted by consumption Q = B \u00d7 (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (metrics.biomass) is 5.77 t/km\u00b2 wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
+      "description": "Non-living detritus pool (functional group representing decaying organic matter, group 35, TL 1) of the model, consumed by benthic invertebrates, zooplankton, krill, salps and other detritivorous groups; external imports are zero (diet_imp=0 for all 35 groups). Source groups combined (1): \"Detritus\" (seq 35); weighted by consumption Q = B × (Q/B) for merged consumers and summed over prey pools for merged prey, never renormalized after self-loop omission. Model biomass (source metric) is 5.77 t/km² wet weight (sum of constituent EcoBase 756 group biomasses) and trophic level is 1 (published balanced TL for unmerged groups, consumption-weighted on merged groups).",
       "metrics": {
         "biomass": 5.77
       },

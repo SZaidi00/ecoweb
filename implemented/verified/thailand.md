@@ -1,6 +1,6 @@
 # Verification: Thailand — multi-biome country sweep (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/thailand.md` (Stage-1 sweep dated 2026-11-22; moved to `verified/thailand-research.md` on completion)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `implemented/verified/thailand.md` (Stage-1 sweep dated 2026-11-22; moved to `implemented/researched/thailand-research.md` on completion)
 **Stance:** research treated as wrong until proven right. Both Tier 1 diet matrices were obtained from the primary publications and independently transcribed/checked at full resolution (column sums + Ecopath trophic-level recursion); appendix items citation- and abstract-checked only. All 7 ledger rows cross-checked against the research file — every row present and matching.
 
 ## Verdict table
@@ -43,6 +43,6 @@
 - 2 rows → `verified` (`mae-klong-estuary`, `bandon-bay`; both confirmed with bibliographic/structural corrections documented above).
 - 5 rows → `confirmed (record only)` in Verified column (`gulf-of-thailand-1973`, `coastal-andaman-sea`, `pasak-jolasid-reservoir`, `ubolratana-reservoir`, `sakaerat-spider-prey`; tiers/gates unchanged).
 - No new `blocked` rows: both Tier 1 matrices are openly obtainable and verified; appendix access restrictions are secondary to biome saturation.
-- Research file moved `researched/thailand.md` → `verified/thailand-research.md`; all 7 Researched-column paths updated.
+- Research file moved `implemented/verified/thailand.md` → `implemented/researched/thailand-research.md`; all 7 Researched-column paths updated.
 
 **Next:** run `/foodweb-implement` in a new chat for either confirmed Tier 1 candidate (Mae Klong is a clean 21-node raw build if a bottom-up-only, zero-harvest model is acceptable; Bandon Bay has the stronger crab-bank intervention story and fully self-consistent matrices, but needs the Table 2/3 group reconciliation and a single-period choice). Confirm estuary/saturation appetite first given the biome's growth from 2 to 21 webs since Stage 1.

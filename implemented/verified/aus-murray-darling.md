@@ -1,6 +1,6 @@
 # Verification — Murray–Darling Basin (and adjacent Victoria) (Stage 2 of 3)
 
-**Verified:** 2026-12-21 · **Research file:** `researched/aus-murray-darling.md` (consumed → archived with this file as `implemented/researched/aus-murray-darling-research.md`).
+**Verified:** 2026-12-21 · **Research file:** `implemented/verified/aus-murray-darling.md` (consumed → archived with this file as `implemented/researched/aus-murray-darling-research.md`).
 
 ## Verdict table
 

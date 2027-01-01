@@ -1,5 +1,5 @@
 # Verification: Germany (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/germany.md`
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `implemented/verified/germany.md`
 **Stance:** default-skeptical. No Tier 1 candidates existed. Both Tier 2 candidates received spot checks (citation chased to Crossref/publisher + abstract-level sanity on size/story claims + matrix-location confirmation at repository level). Appendix items were citation-existence checks only; rejected rows were confirmed at citation/abstract level. All DOIs resolved via Crossref or DataCite on 2026-12-09. No Stage-1 database counts (Netzschleuder, Mangal, GATEWAy CSVs) were re-derived — those remain discovery-level and are flagged as Stage-3 items where they matter.
 
 ## Verdict table

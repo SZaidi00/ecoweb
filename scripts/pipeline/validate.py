@@ -117,10 +117,6 @@ KNOWN_EXCEPTIONS: dict[tuple[str, str, str], str] = {
     ("basal-role", "bridge-brook-lake", "fish-eggs"): (
         "animal eggs that do not feed; the source records no prey"
     ),
-    ("basal-role", "chatham-rise", "bacteria"): "the source fixes bacteria at level 1",
-    ("basal-role", "herschel-island-tundra", "arthropods"): (
-        "consumers whose own diet the source does not record"
-    ),
     ("basal-role", "otago-harbour-intertidal", "bacteria"): (
         "heterotrophs whose own diet the source does not record"
     ),
@@ -164,11 +160,12 @@ def validate_web(data: object, schema: dict, label: str) -> tuple[list[str], lis
     meta = data.get("meta")
     meta = meta if isinstance(meta, dict) else {}
     web_id = meta.get("id")
-    source_url = meta.get("sourceUrl")
-    if isinstance(source_url, str):
-        parsed_url = urlsplit(source_url)
-        if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
-            errors.append("meta.sourceUrl must be an absolute HTTP(S) URL")
+    for field in ("sourceUrl", "dataUrl"):
+        source_url = meta.get(field)
+        if isinstance(source_url, str):
+            parsed_url = urlsplit(source_url)
+            if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
+                errors.append(f"meta.{field} must be an absolute HTTP(S) URL")
 
     def fail_unless_excepted(rule: str, node_id: str, message: str) -> None:
         reason = KNOWN_EXCEPTIONS.get((rule, web_id, node_id))

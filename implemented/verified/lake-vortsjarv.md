@@ -1,6 +1,6 @@
 # Verification — Lake Võrtsjärv Ecopath model, Estonia (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-vortsjarv-research.md` (moved from `researched/lake-vortsjarv-ecopath.md`) · **Previous record:** appendix in `researched/notbuildable/estonia.md` (freshwater saturation at the time; saturation gate retired 2026-12-20). No prior Stage 2.
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-vortsjarv-research.md` (moved from `implemented/researched/lake-vortsjarv-research.md`) · **Previous record:** appendix in `researched/notbuildable/estonia.md` (freshwater saturation at the time; saturation gate retired 2026-12-20). No prior Stage 2.
 
 ## Verdict table
 
@@ -30,7 +30,7 @@
 - **Table S2 (file `34642441`, `tinw_a_2031813_sm5046.docx`, 14,587 B, MD5 `c7523612e62fbbd02b4e0362033da9f5`)** is **system-level summary statistics only** (20 rows × 3 cols: total consumption 6350 t km⁻² yr⁻¹, TST 13513, mean TL of catch 3.10, connectance 0.229, omnivory 0.329, pedigree 0.807, etc.) — it has **no per-group trophic levels or biomass table**. Per-group TLs must be computed via matrix recursion (as for French Frigate Shoals) unless the paywalled main-text tables are opened later; do not take TLs from S2 beyond quoting mean catch TL in prose if desired.
 - **Abstract-level story check (OpenAlex abstract verbatim):** model calibrated for **36 years (1983–2018)** (not a single-year snapshot), **23 functional groups** verbatim. Paper's own scenario results: **macrozoobenthos was crucial for food-web balance** (reducing it reduces fish community biomass), **planktonic groups** (phytoplankton, zooplankton) affect the whole food web (bottom-up processes), and **increased fishing pressure on large piscivores** markedly affects the rest of the web, whereas bream reduction has little effect. Good cascade/story framing for Stage 3 (bottom-up + piscivore fishing, rather than "remove pike → collapse").
 - **Duplicate & geography checks:** `grep -ril vortsj data/webs/` → 0 hits (not built). `data/webs/index.json` has 90 webs; `freshwater` has only 4 (Little Rock Lake US, Tuesday Lake US, Tapajós BR river, Itaipu BR/PY reservoir) — **zero European lakes / Baltic-region lakes built**, so the geographic novelty claim holds. Freshwater is at 4 webs so geography 2 (not 3) fits the rubric; recognition 2 is generous for Lake Võrtsjärv (Estonia's 2nd-largest lake, modest global recognition — if scored 1 the total is still 12, Tier 1 unchanged). Saturation gate retired in `ECOSYSTEMS.md` §5, so Tier upgrade appendix → Tier 1 is valid.
-- **Ledger row check:** `lake-vortsjarv-ecopath` existed at `ECOSYSTEMS.md:702` as Tier `1`, `researched — researched/lake-vortsjarv-ecopath.md (revisit 2026-12-21)` — matches the research file.
+- **Ledger row check:** `lake-vortsjarv-ecopath` existed at `ECOSYSTEMS.md:702` as Tier `1`, `researched — implemented/researched/lake-vortsjarv-research.md (revisit 2026-12-21)` — matches the research file.
 
 ## Corrections to the research file
 

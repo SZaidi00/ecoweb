@@ -1,6 +1,6 @@
 # Verification: Lithuania — Stage 2 adversarial fact-check
 
-**Verified:** 2026-12-05 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `verified/lithuania-research.md` (moved from `researched/lithuania.md`; Stage-1 sweep dated 2026-12-05)
+**Verified:** 2026-12-05 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `blocked/lithuania-research.md` (moved from `blocked/lithuania.md`; Stage-1 sweep dated 2026-12-05)
 **Stance:** research treated as wrong until proven right. All checks run fresh against primary sources, live APIs and repository deposits; nothing taken from the research file's own claims.
 
 ## Verdict table
@@ -40,7 +40,7 @@ None. The sweep's negative results are consistent with what I saw: EcoBase's onl
 - 4 rows → `confirmed (record only)` in Verified column (appendix candidates; tiers unchanged).
 - 6 rows → `rejected — confirmed` in Verified column.
 - No new `blocked` rows: nothing rejected for paywall/access reasons that a library login would fix (the one access quirk — Dryad 401 — has a working open mirror).
-- Research file moved `researched/lithuania.md` → `verified/lithuania-research.md`; ledger Researched paths updated.
+- Research file moved `blocked/lithuania.md` → `blocked/lithuania-research.md`; ledger Researched paths updated.
 
 **Next:** run /foodweb-implement in a new chat only if the user accepts an explicitly labelled potential-link metaweb for `lithuanian-tetrapod-metaweb`; otherwise park Lithuania. If estuarine coverage ever reopens, the 23-group 2015 Curonian model is the first appendix candidate to promote.
 

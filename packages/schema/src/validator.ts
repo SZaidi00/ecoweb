@@ -42,6 +42,7 @@ const webMetaSchema = z
     tagline: z.string().min(1).max(120),
     citations: z.array(z.string().min(1).refine((value) => value.trim().length > 0)).min(1),
     sourceUrl: z.string().url(),
+    dataUrl: z.string().url().optional(),
     similarTo: z.array(idSchema).min(1).optional(),
     licenseNote: z.string().min(1),
     curator: z.string().min(1),

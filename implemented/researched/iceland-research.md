@@ -1,7 +1,7 @@
 # Region: Iceland — terrestrial, freshwater & surrounding marine waters
 **Researched:** 2026-11 · **Status:** complete (Stage 1 — awaiting verification)
 
-**Repo context at sweep time:** 10 webs live. Biome saturation: marine 3 (saturated), freshwater 3 (saturated), grassland 2, estuary 1, wetland 1; tundra remains empty. Scope: Iceland's terrestrial and freshwater systems and the Icelandic EEZ/shelf. Excluded: the Barents Sea, West Greenland and other systems already covered by `researched/arctic-marine.md`, `researched/tundra-boreal.md` and `researched/greenland.md`.
+**Repo context at sweep time:** 10 webs live. Biome saturation: marine 3 (saturated), freshwater 3 (saturated), grassland 2, estuary 1, wetland 1; tundra remains empty. Scope: Iceland's terrestrial and freshwater systems and the Icelandic EEZ/shelf. Excluded: the Barents Sea, West Greenland and other systems already covered by `implemented/verified/arctic-marine.md`, `implemented/verified/tundra-boreal.md` and `implemented/researched/greenland.md`.
 
 **Verdict:** buildable — one Tier 2 terrestrial candidate (`vatnajokull-nunataks`, high-curation-risk). The strongest numerical candidate is the open, weighted Icelandic-waters Ecopath model (14/15), but it is appendix-only under the current marine-saturation gate. Hengill's unusually rich stream webs are likewise appendix-only because freshwater is saturated. No Tier 1 candidate was found.
 

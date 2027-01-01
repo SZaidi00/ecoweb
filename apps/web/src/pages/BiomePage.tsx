@@ -29,7 +29,7 @@ function WebCard({ entry }: { entry: WebIndexEntry }) {
         <ProvenanceBadge provenance={entry.provenance} />
       </div>
       <p className="mt-1 text-[12.5px] text-muted">
-        {entry.location} · {entry.nodeCount} functional groups
+        {entry.location} · {entry.nodeCount} species and groups
       </p>
       <p className="mt-3 max-w-[620px] text-sm leading-relaxed text-inkSoft">{entry.tagline}</p>
     </Link>

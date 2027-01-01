@@ -1,6 +1,6 @@
 # Verification: Atlantic Canada — Canada — Atlantic (Scotian Shelf, Newfoundland–Labrador shelf, Gulf of St. Lawrence, St. Lawrence tide pools)
 
-**Verified:** 2026-12-24 (Stage 2, adversarial pass over `verified/canada-atlantic-research.md`)
+**Verified:** 2026-12-24 (Stage 2, adversarial pass over `implemented/researched/canada-atlantic-research.md`)
 **Candidates checked:** Tier 1: 0 · Tier 2: 4 (spot check: confirmed 4, rejected 0) · appendix: 3 (record only: confirmed 3, with corrections on 2)
 **Rejections:** none · **Blocked rows added:** none · **Ledger:** 7 rows → verified (4 Tier 2 + 3 appendix record-only)
 

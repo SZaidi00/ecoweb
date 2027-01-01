@@ -1,5 +1,5 @@
 # Verification: Kenya (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/kenya.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/kenya.md`
 **Stance:** default-skeptical. The Tier 1 candidate (`gazi-bay`) received a full check: the 198-page PhD thesis was downloaded (via a Wayback Machine capture of the dead Bremen eLib URL) and read, the complete diet matrix was located and its column sums checked, the journal article was chased through Crossref and its abstract re-read. The top appendix record (`nyali-mombasa-reef`) was spot-checked against the downloaded open FCRR PDF. All six DOIs were resolved through Crossref; the Ungwana thesis record was corroborated via a Wayback snapshot and independent citing literature; two rejected-in-sweep citations were existence-checked. No new research was conducted.
 
 ## Verdict table

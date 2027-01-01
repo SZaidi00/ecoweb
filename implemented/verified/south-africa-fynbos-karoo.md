@@ -1,7 +1,7 @@
 # Verification — South Africa: Western & Northern Cape (fynbos / Karoo sweep)
 
 **Stage:** 2 of 3 · **Verified:** 2026-12-24
-**Consumed research:** `implemented/researched/south-africa-fynbos-karoo-research.md` (originally `researched/south-africa-fynbos-karoo.md`)
+**Consumed research:** `implemented/researched/south-africa-fynbos-karoo-research.md` (originally `implemented/verified/south-africa-fynbos-karoo.md`)
 **Ledger row:** `south-africa-fynbos-karoo` Part D (P2) — sweep produced **1 Tier 2** candidate, no fynbos/Karoo terrestrial webs. No Tier 1 candidates exist.
 
 ## Verdict table

@@ -1,6 +1,6 @@
 # Queensland (non-reef) — Stage 2 verification
 
-**Verified:** 2026-12-22 · **Research file:** `implemented/researched/aus-queensland-research.md` (originally `researched/aus-queensland.md`; archived from `verified/` at Stage 3 on 2026-12-26)
+**Verified:** 2026-12-22 · **Research file:** `implemented/researched/aus-queensland-research.md` (originally `implemented/verified/aus-queensland.md`; archived from `verified/` at Stage 3 on 2026-12-26)
 **Stance:** research treated as wrong until proven right. Every load-bearing claim re-derived from fresh downloads of the
 primary sources (PLOS full text + S2 bytes, EcoBase official XML web service, Mangal API, Crossref) — not trusted from Stage 1.
 
@@ -93,8 +93,8 @@ not an access gate.
 
 Region complete and archived — both actionable `verified` candidates implemented (0 remaining actionable `verified` rows;
 the 2 appendix rows `gulf-of-carpentaria-ewe` and `albatross-bay-ewe` remain `confirmed (record only)` and are non-actionable).
-Both files moved: `verified/aus-queensland.md` → `implemented/verified/aus-queensland.md` and
-`verified/aus-queensland-research.md` → `implemented/researched/aus-queensland-research.md`; ledger file paths updated (statuses/verdicts in Researched/Verified columns unchanged).
+Both files moved: `implemented/verified/aus-queensland.md` → `implemented/verified/aus-queensland.md` and
+`implemented/researched/aus-queensland-research.md` → `implemented/researched/aus-queensland-research.md`; ledger file paths updated (statuses/verdicts in Researched/Verified columns unchanged).
 
 - **`moreton-bay-megafauna-ewe` → `implemented` — `data/webs/marine/moreton-bay.json`** (18 nodes, 51 edges, 100% weighted / 0% qualitative, 0 isolated; `biome: marine`, `provenance: empirical`).
   - Live `ecobase.ecopath.org` timed out from this network at Stage 3 (75s connect timeout on `soap-client.php?no_model=730`), so the EcoBase #730 group/diet record was obtained from the faithful EcoBase model JSON export in GlobalPPREstimation (`common_reference_data/ecobase/models/730_730_Moreton_Bay_Ecosystem_(1990).json`) and cross-checked cell-by-cell against the publisher's open S2 supplement (`pone.0144543.s002` PDF, Table E transcribed by exact PDF word x-coordinates AND verified on a page render).

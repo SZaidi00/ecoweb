@@ -1,5 +1,5 @@
 # Verification: Colombia (Stage 2)
-**Verified:** 2026-12-06 · **Verifier:** adversarial pass over `researched/colombia.md`
+**Verified:** 2026-12-06 · **Verifier:** adversarial pass over `implemented/verified/colombia.md`
 **Stance:** default-skeptical. The Tier 1 candidate received a full check: every table of the primary article retrieved from the publisher, the electronic supplement downloaded and parsed, the complete diet matrix transcribed and column-sum-checked, and a full census of the EcoBase public model list run. The Tier 2 candidate was spot-checked against the publisher page and the full doctoral thesis (downloaded). Appendix items were citation-existence checks via Crossref plus open-PDF/landing-page confirmation (Salamanca, La Guajira, San Pedro, Natura report, Ayapel poster, Tortugas, Dryad all opened).
 
 ## Verdict table

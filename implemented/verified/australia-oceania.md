@@ -1,5 +1,5 @@
 # Verification: Australia & Oceania (Stage 2)
-**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `researched/australia-oceania.md`
+**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `implemented/verified/australia-oceania.md`
 **Stance:** default-skeptical; Tier 1 candidates chased to the primary source (open PDFs fetched and read where available); Tier 2 spot-checked to citation + registry; appendix items citation-checked only. All 12 ledger rows cross-checked against the research file — every row present and matching.
 
 ## Verdict table
