@@ -15,4 +15,4 @@ const rows = pins.map((p) => ({ id: p.id, moved: p.offset, km: Math.round(km([p.
 rows.sort((a, b) => b.km - a.km)
 const moved = rows.filter((r) => r.moved)
 console.log({ webs: rows.length, moved: moved.length, over100km: rows.filter((r) => r.km > 100).length, over500km: rows.filter((r) => r.km > 500).length, over1000km: rows.filter((r) => r.km > 1000).length })
-for (const r of rows.slice(0, 25)) console.log(`${r.id}: ${r.km} km; site (lat, lng) ${r.from}; pin drawn at (lng, lat) ${r.to}`)
+for (const r of rows.slice(0, process.env.ALL ? rows.length : 25)) console.log(`${r.id}: ${r.km} km; site (lat, lng) ${r.from}; pin drawn at (lng, lat) ${r.to}`)
