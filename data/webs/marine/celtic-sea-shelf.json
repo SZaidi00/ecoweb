@@ -15,7 +15,7 @@
       "Issac, P., Robert, M., Le Bris, H., Rault, J., Pawlowski, L. & Kopp, D. (2017). Investigating feeding ecology of two anglerfish species, Lophius piscatorius and Lophius budegassa in the Celtic Sea using gut content and isotopic analyses. Food Webs 13: 33–37. https://doi.org/10.1016/j.fooweb.2017.08.001 (EATME-project stomach-content and stable-isotope data underlying the EcoDiet diet estimates)."
     ],
     "sourceUrl": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.578717/full",
-    "licenseNote": "Rebuilt directly from Tables 4.A2 (diet matrix) and 4.A4 (published trophic levels and biomass) of Hernvann's open 2021 PhD thesis, HAL tel-05144643, PDF pages 347-348 and 350; this appendix corresponds to Supplementary Appendix SB of Hernvann et al. (2020). EcoBase model 754 is a different version and was not used for the rebuilt links or parameters. Table 4.A2 supplies 714 non-zero cells across 50 consumer columns; printed column totals range from 0.500 to 1.002 and are retained as printed, without invented import values or renormalization. The existing 54-to-25 whole-compartment mapping is retained and documented in the citations and node descriptions. Prey shares are summed; pooled predator diets are weighted by consumption Q = B × (C/B) from Table 4.A4. For the two seabird compartments whose B is printed as 0.00, B = 0.001 is used only to keep Q nonzero when averaging their diets; their recorded biomass remains 0.00. Finished weights are rounded to 6 decimals to retain small computed links. Within-pool links are omitted as self-loops. The result is 240 weighted edges. Published trophic levels are consumption-weighted on pooled nodes and biomass is summed from Table 4.A4. Validator-visible inversions after pooling: 38; these reflect source omnivory and pooled cycles, not an attempt to force vertical ordering. Badge: composite, because EcoDiet combines stomach contents, stable isotopes and literature priors. Reuse requires citing Hernvann et al. (2020) and Hernvann (2021) under the paper's CC BY 4.0 licence.",
+    "licenseNote": "Rebuilt directly from Tables 4.A2 (diet matrix) and 4.A4 (published trophic levels and biomass) of Hernvann's open 2021 PhD thesis, HAL tel-05144643, PDF pages 347-348 and 350; this appendix corresponds to Supplementary Appendix SB of Hernvann et al. (2020). EcoBase model 754 is a different version and was not used for the rebuilt links or parameters. Table 4.A2 supplies 714 non-zero cells across 50 consumer columns; printed column totals range from 0.500 to 1.002 and are retained as printed, without invented import values or renormalization. The existing 54-to-25 whole-compartment mapping is retained and documented in the citations and node descriptions. Prey shares are summed; pooled predator diets are weighted by consumption Q = B × (C/B) from Table 4.A4. For the two seabird compartments whose B is printed as 0.00, B = 0.001 is used only to keep Q nonzero when averaging their diets; their recorded biomass remains 0.00. Finished weights are rounded to 6 decimals to retain small computed links. Within-pool links are omitted as self-loops. The result is 239 weighted edges: the bacteria's 5% phytoplankton share is not drawn, because the bacteria are pooled into the detritus node, which is kept at level 1. Published trophic levels are consumption-weighted on pooled nodes and biomass is summed from Table 4.A4. Validator-visible inversions after pooling: 38; these reflect source omnivory and pooled cycles, not an attempt to force vertical ordering. Badge: composite, because EcoDiet combines stomach contents, stable isotopes and literature priors. Reuse requires citing Hernvann et al. (2020) and Hernvann (2021) under the paper's CC BY 4.0 licence.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-31"
   },
@@ -39,12 +39,12 @@
       "id": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
-      "trophicLevel": 1.85,
+      "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Dead organic matter sinking from the water column, seafloor sediment organic matter, fishery discards, and the bacteria that decompose them — the recycled fuel of the Celtic Sea's bottom food web. Functional group pooling the source's detritus (54), discards (53) and bacteria (50) compartments: bacteria consume 95% detritus. Detritus and discards have published level 1, while bacteria have level 2, so the consumption-weighted pool sits above the basal layer. Main foods in Table 4.A2 after pooling: Phytoplankton (5.0%). Published trophic level 1.85 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 126 t/km² wet weight, summed across pooled compartments.",
+      "description": "Dead organic matter sinking from the water column, seafloor sediment organic matter, fishery discards, and the bacteria that decompose them — the recycled fuel of the Celtic Sea's bottom food web. Functional group pooling the source's detritus (54), discards (53) and bacteria (50) compartments. In Table 4.A2 the bacteria eat detritus (95%) and phytoplankton (5%); because the bacteria are pooled here as part of the decomposer pool, their phytoplankton share is not drawn, and the pool is shown at trophic level 1, the level of detritus and discards (Table 4.A4 gives the bacteria level 2 and the pooled compartments 1.85). Biomass 126 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 78,
-        "y": 23.49
+        "y": 4.0
       },
       "metrics": {
         "biomass": 126.0
@@ -1374,11 +1374,6 @@
       "prey": "phytoplankton",
       "predator": "commercial-crustaceans",
       "weight": 0.011039
-    },
-    {
-      "prey": "phytoplankton",
-      "predator": "detritus",
-      "weight": 0.05
     },
     {
       "prey": "phytoplankton",

@@ -81,11 +81,27 @@ async function checkPins(page, width, height) {
         ])
       }
     }
-    return { count: groups.length, wrong }
+    const map = document.querySelector('svg.rsm-atlas').getBoundingClientRect()
+    const unitsToPixels = map.width / 1000
+    const far = []
+    let moved = 0
+    for (const group of groups) {
+      const id = group.getAttribute('data-web-id')
+      const dot = document.querySelector(`[data-site-for="${id}"] circle`)
+      if (!dot) continue
+      moved++
+      const a = group.querySelectorAll('circle')[1].getBoundingClientRect()
+      const b = dot.getBoundingClientRect()
+      const distance = Math.hypot(a.x + a.width / 2 - (b.x + b.width / 2), a.y + a.height / 2 - (b.y + b.height / 2))
+      if (distance > 3 * 14 * unitsToPixels + 1) far.push([id, Math.round(distance)])
+    }
+    return { count: groups.length, wrong, moved, far }
   })
   assert.equal(result.count, index.webs.length)
   assert.deepEqual(result.wrong, [])
+  assert.deepEqual(result.far, [])
   console.log(`Map pins at ${width}px: ${result.count}/${result.count} centres hit the correct pin`)
+  console.log(`Map pins at ${width}px: ${result.moved} moved pins are within three pin widths of their site dots`)
 }
 
 async function run() {

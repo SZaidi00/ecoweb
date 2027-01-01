@@ -345,12 +345,12 @@ const webSourceDetails = [
   {
     id: 'celtic-sea-shelf',
     href: 'https://doi.org/10.3389/fmars.2020.578717',
-    note: 'Hernvann et al. 2020, Frontiers in Marine Science 7:578717 (open access, CC BY 4.0); balanced 1985 Ecopath model rebuilt from Tables 4.A2 and 4.A4 of Hernvann 2021, HAL tel-05144643 (corresponding to Suppl. App. SB), 54 compartments pooled to 25 nodes and 240 links with consumption-weighted diet shares (EcoDiet estimates from EATME stomach contents, stable isotopes and literature); cod, hake and anglerfish stanzas merged, within-pool self-loops omitted; no external imports were inferred.',
+    note: 'Hernvann et al. 2020, Frontiers in Marine Science 7:578717 (open access, CC BY 4.0); balanced 1985 Ecopath model rebuilt from Tables 4.A2 and 4.A4 of Hernvann 2021, HAL tel-05144643 (corresponding to Suppl. App. SB), 54 compartments pooled to 25 nodes and 239 links with consumption-weighted diet shares (EcoDiet estimates from EATME stomach contents, stable isotopes and literature); cod, hake and anglerfish stanzas merged, within-pool self-loops omitted; bacteria pooled with detritus at level 1, so their small phytoplankton share is not drawn; no external imports were inferred.',
   },
   {
     id: 'northern-oman-sea',
     href: 'https://jifro.ir/article-1-4312-en.pdf',
-    note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); eight diagonal self-loops and the all-zero Import row omitted; corrected consumer-column placement and recomputed trophic levels after F044.',
+    note: 'Tajzadeh-Namin, Valinassab, Ramezani Fard & Ehteshami 2020, Iranian Journal of Fisheries Sciences 19(6):2804-2823 (open PDF); 2017-2018 Ecopath model of the Chabahar coast, diet composition matrix Table 3, 16 groups at source resolution; printed Table 1 trophic levels contradict the paper\'s own diet matrix and were recomputed by the Ecopath recursion (flagged in the web\'s data notes); eight diagonal self-loops and the all-zero Import row omitted.',
   },
   {
     id: 'gulf-of-thailand',

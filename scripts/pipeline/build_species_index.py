@@ -3,8 +3,9 @@
 
 Scans ``data/webs/**/*.json`` (webs live in per-biome subfolders,
 ``<biome>/<id>.json``; excludes ``index.json``) and groups nodes across
-webs by normalized names. Normalization lowercases, collapses punctuation,
-normalizes simple plurals and removes parenthetical Latin binomials; ecological
+webs by normalized names. Normalization lowercases, reads '&' as 'and',
+ignores punctuation, hyphens and spaces, normalizes simple plurals and removes
+parenthetical Latin binomials; ecological
 parentheticals such as size classes stay intact. Optional per-node
 ``alsoKnownAs`` aliases use the same keys. Assertions in ``synonyms.json``
 are related-page links by default; only ``relation: "same"`` merges entries.
@@ -61,8 +62,11 @@ def normalize(name: str) -> str:
     """Grouping key with conservative name-only normalization."""
     without_binomial = LATIN_BINOMIAL.sub("", name)
     with_qualifiers = without_binomial.replace(">", " over ").replace("<", " under ")
-    normalized = re.sub(r"[^a-z0-9]+", " ", with_qualifiers.lower()).strip()
-    return singularize_words(normalized)
+    with_and = with_qualifiers.replace("&", " and ")
+    normalized = re.sub(r"[^a-z0-9]+", " ", with_and.lower()).strip()
+    # Spaces and hyphens inside names are spelled both ways ("Micro-zooplankton",
+    # "Microzooplankton"; "Yellow-eye", "Yelloweye"), so the key ignores them.
+    return singularize_words(normalized).replace(" ", "")
 
 
 def slugify(name: str) -> str:
