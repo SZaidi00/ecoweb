@@ -263,3 +263,31 @@ def test_normalizes_plurals_and_latin_binomials_only(tmp_path: Path) -> None:
     assert len(flatfish["occurrences"]) == 2
     mackerels = next(e for e in index["entries"] if e["name"] == "Mackerel & horse mackerels")
     assert len(mackerels["occurrences"]) == 2
+
+
+def test_joins_ampersand_and_hyphen_spellings(tmp_path: Path) -> None:
+    webs_dir = tmp_path / "webs"
+    webs_dir.mkdir()
+    _write_web(webs_dir, "web-a", [
+        _node("crabs-1", "Crabs & lobsters"),
+        _node("micro-1", "Micro-zooplankton"),
+        _node("mullet-1", "Yellow-eye mullet"),
+        _node("sharks-1", "Sharks & rays"),
+    ])
+    _write_web(webs_dir, "web-b", [
+        _node("crabs-2", "Crabs and lobsters"),
+        _node("micro-2", "Microzooplankton"),
+        _node("mullet-2", "Yelloweye mullet"),
+        _node("rays-2", "Rays"),
+    ])
+
+    result, out_dir = _build(tmp_path)
+    assert result.returncode == 0, result.stderr
+    index = _read_index(out_dir)
+    assert index["entryCount"] == 5
+    for name in ("Crabs & lobsters", "Micro-zooplankton", "Yellow-eye mullet"):
+        matches = [e for e in index["entries"] if e["name"] in {name, name.replace(" & ", " and ")}]
+        assert len(matches) == 1, name
+        assert len(matches[0]["occurrences"]) == 2, name
+    rays = next(e for e in index["entries"] if e["name"] == "Rays")
+    assert len(rays["occurrences"]) == 1

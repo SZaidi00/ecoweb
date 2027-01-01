@@ -30,7 +30,7 @@ import {
   sampleCurve,
   type EdgeCurve,
 } from './geometry'
-import { labelsOverlap, labelScaleForViewport } from './labels'
+import { labelsOverlap, labelScaleForViewport, type LabelRect } from './labels'
 
 function hex(color: string): number {
   return Number.parseInt(color.slice(1), 16)
@@ -66,6 +66,31 @@ const DIM_DESATURATION = 0.8
 /** Narrowest label wrap width; tighter bands stagger labels above/below. */
 const LABEL_MIN_WRAP = 90
 const LABEL_FONT_SIZE = 11
+/** Smallest clear space between two shown labels, in screen pixels. */
+const LABEL_GAP = 2
+
+/** A label's rectangle in its parent's units, from its position, anchor and scaled size. */
+function labelRect(label: Text): LabelRect {
+  const width = label.width
+  const height = label.height
+  return {
+    x: label.position.x - label.anchor.x * width,
+    y: label.position.y - label.anchor.y * height,
+    width,
+    height,
+  }
+}
+
+/** Puts a node's label just above or just below its circle. */
+function placeLabel(label: Text, layout: LayoutNode, below: boolean): void {
+  if (below) {
+    label.anchor.set(0.5, 0)
+    label.position.set(layout.x, layout.y + NODE_RADIUS + 6)
+  } else {
+    label.anchor.set(0.5, 1)
+    label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
+  }
+}
 const CHIP_RADIUS = 8.5
 const CHIP_OFFSET_X = 16
 const CHIP_OFFSET_Y = -13
@@ -123,6 +148,8 @@ interface NodeView {
   selectedRing: Graphics
   focusRing: Graphics
   label: Text
+  /** The side the band layout prefers for this label; the other side is tried if it collides. */
+  labelBelow: boolean
   /** Outside the focus-mode visible set: alpha-dimmed and desaturated. */
   dimmed: boolean
   /** Cascade state: escalating loss state and/or release (both can hold). */
@@ -527,13 +554,7 @@ export class GraphView {
         stroke: { color: hex(colors.paper), width: 3.5, join: 'round' },
       }),
     })
-    if (labelBelow) {
-      label.anchor.set(0.5, 0)
-      label.position.set(layout.x, layout.y + NODE_RADIUS + 6)
-    } else {
-      label.anchor.set(0.5, 1)
-      label.position.set(layout.x, layout.y - NODE_RADIUS - 6)
-    }
+    placeLabel(label, layout, labelBelow)
 
     container.addChild(halo, body, selectedRing, focusRing)
 
@@ -559,6 +580,7 @@ export class GraphView {
       selectedRing,
       focusRing,
       label,
+      labelBelow,
       dimmed: false,
       cascadeLoss: null,
       cascadeReleased: false,
@@ -674,17 +696,37 @@ export class GraphView {
     }
   }
 
+  /**
+   * Shows as many labels as fit without touching: each label first tries its
+   * preferred side of the node, then the other side, and is hidden only when
+   * both collide with a label already shown. Labels must keep a small gap, so
+   * the paper-coloured outline of one never covers the letters of another.
+   */
   private hideOverlappingLabels(): void {
-    const occupied: ReturnType<Text['getBounds']>[] = []
+    // Rectangles are in world units, worked out from each label's own position,
+    // anchor and scaled size, so they are right even before Pixi has rendered the
+    // new zoom (getBounds can still hold the previous frame's transform).
+    const occupied: LabelRect[] = []
     const ordered = [...this.nodeViews].sort((a, b) => Number(a.dimmed) - Number(b.dimmed))
+    const gap = LABEL_GAP / this.viewScale
+    const collides = (bounds: LabelRect) => occupied.some((other) => labelsOverlap(other, bounds, -gap))
     for (const view of ordered) {
       if (view.label.alpha <= 0.05) {
         view.label.visible = false
         continue
       }
-      const bounds = view.label.getBounds()
-      view.label.visible = !occupied.some((other) => labelsOverlap(other, bounds))
-      if (view.label.visible) occupied.push(bounds)
+      let shown = false
+      for (const below of [view.labelBelow, !view.labelBelow]) {
+        placeLabel(view.label, view.layout, below)
+        const bounds = labelRect(view.label)
+        if (!collides(bounds)) {
+          occupied.push(bounds)
+          shown = true
+          break
+        }
+      }
+      if (!shown) placeLabel(view.label, view.layout, view.labelBelow)
+      view.label.visible = shown
     }
   }
 
