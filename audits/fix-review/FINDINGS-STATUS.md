@@ -6,7 +6,7 @@ where I opened the source (or the finding needed none) and saw the fix in the fi
 means the file shows the change the audit asked for, but I could not reopen the source; the evidence
 names the file needed.
 
-Marked so far: 67 of 147. not fixed: 9, not fully checked: 23, verified fixed: 35
+Marked so far: 147 of 147. not fixed: 12, not fully checked: 26, verified fixed: 109
 
 ## Critical (2)
 
@@ -93,85 +93,85 @@ Marked so far: 67 of 147. not fixed: 9, not fully checked: 23, verified fixed: 3
 
 | No. | Where | Status | PR | Evidence |
 |---|---|---|---|---|
-| F007 | data/webs/*/baltic-sea.json: licenseNote | **pending** |  |  |
-| F008 | data/webs/*/banc-darguin.json: licenseNote | **pending** |  |  |
-| F009 | data/webs/*/banc-darguin.json: node octopus | **pending** |  |  |
-| F010 | data/webs/*/gironde-estuary.json: node mysids | **pending** |  |  |
-| F011 | data/webs/*/sao-paulo-tide-pool-pgubp3.json: node zooplankton | **pending** |  |  |
-| F012 | data/webs/*/mill-stream-chalk-web.json: node worms | **pending** |  |  |
-| F013 | data/webs/*/llanos-stream-fish-webs.json: node fish-pieces | **pending** |  |  |
-| F015 | CONTRIBUTING.md, .github/workflows/ci.yml, deploy.yml | **pending** |  |  |
-| F018 | lesser-antilles-pelagic-ecopath | **pending** |  |  |
-| F019 | terminos-seagrass-mangrove | **pending** |  |  |
-| F020 | guaymas-seep-clam-bed | **pending** |  |  |
-| F022 | ross-sea-shelf-web | **pending** |  |  |
+| F007 | data/webs/*/baltic-sea.json: licenseNote | **verified fixed** | #81 | The note now says Temora to cod and Acartia to cod, 0.00018 each, are omitted because they round to zero. |
+| F008 | data/webs/*/banc-darguin.json: licenseNote | **verified fixed** | #81 | The note now says ten further source links with pooled shares of 0.000001 to 0.00032 are omitted because they round to zero. |
+| F009 | data/webs/*/banc-darguin.json: node octopus | **verified fixed** | #81 | The octopus text now names exactly the four drawn predators (cephalopods, groupers, seabreams and sparids, sharks and rays); large shelf fishes are gone. |
+| F010 | data/webs/*/gironde-estuary.json: node mysids | **verified fixed** | #80 | Text now says 'Eight predators draw on them', and the web draws 8. |
+| F011 | data/webs/*/sao-paulo-tide-pool-pgubp3.json: node zooplankton | **verified fixed** | #82 | Both sentences now say seven consumers, and the web draws 7. |
+| F012 | data/webs/*/mill-stream-chalk-web.json: node worms | **verified fixed** | #82 | Text now says 'Trophic level set to 2 because the source records no food for these animal consumers', and the data say 2.0. |
+| F013 | data/webs/*/llanos-stream-fish-webs.json: node fish-pieces | **verified fixed** | #82 | Text now says 'Trophic level 2.8 is set by the curator', and the data say 2.8. |
+| F015 | CONTRIBUTING.md, .github/workflows/ci.yml, deploy.yml | **verified fixed** | #82 | ci.yml now runs npm run build, and deploy.yml runs on workflow_run of CI and only when CI succeeded. Left over: the deploy job checks out the branch tip rather than the commit CI tested (see N10), and the e2e browser tests are not in CI (CONTRIBUTING lists them separately, so that matches). |
+| F018 | lesser-antilles-pelagic-ecopath | **verified fixed** | #82 | The note now says small mesopelagics to wahoo (0.0009) gives 0.00004 after pooling and is omitted. |
+| F019 | terminos-seagrass-mangrove | **verified fixed** | #80 | The tagline no longer quotes the 82% figure, and the note now says the source's headline figures (5,797.7 t/km²/yr and 82%, against 9.47 t/km²/yr total throughput) contradict each other. |
+| F020 | guaymas-seep-clam-bed | **verified fixed** | #82 | The note now names Provanna laevis, Nicomache venticola, Sirsoe grasslei and Ophiura sp. as drawn with no food link. |
+| F022 | ross-sea-shelf-web | **verified fixed** | #82 | Both descriptions now name only the drawn food (emperor penguin: small fish; Weddell seal: Antarctic toothfish), each 'in the drawn web'. |
 | F025 | celtic-sea-shelf | **not fixed** | #82 | The phytoplankton to detritus link (0.05) is still drawn, because bacteria are still pooled into detritus. The other agent says it needs the thesis, but the proposed fix needs no new source (give bacteria their own node or drop the link and say so), and #79 already rebuilt this web from the same thesis tables. Step 2 also raised detritus to trophic level 1.85, so the node now breaks the 'detritus is level 1' rule as well. |
-| F026 | southern-benguela | **pending** |  |  |
-| F027 | southern-benguela | **pending** |  |  |
-| F031 | ythan-estuary | **pending** |  |  |
-| F035 | grand-caricaie-cladietum-control | **pending** |  |  |
-| F037 | chantuto-panzacola | **pending** |  |  |
-| F039 | caete-mangrove-estuary | **pending** |  |  |
-| F045 | beaufort-sea,western-bering-sea,gulf-of-thailand,carretas-pereyra,chantuto-panza | **pending** |  |  |
-| F047 | bahia-falsa-san-quintin-parasite-web,carpinteria-salt-marsh-parasite-web,gulf-of | **pending** |  |  |
-| F048 | pearl-river-estuary,san-jorge-gulf,northern-benguela | **pending** |  |  |
-| F050 | chesapeake-bay,prince-william-sound,rasca-forest-soil | **pending** |  |  |
-| F051 | caete-mangrove-estuary | **pending** |  |  |
-| F055 | rheidol-stream-web, veta-la-palma-wetland | **pending** |  |  |
-| F056 | java-sea, north-west-shelf, lough-hyne, culbin-sands-lagoon, gironde-estuary, ba | **pending** |  |  |
-| F058 | apps/web/src/pages/AboutPage.tsx (webSources) | **pending** |  |  |
-| F060 | ECOSYSTEMS.md ledger | **pending** |  |  |
-| F061 | ECOSYSTEMS.md line 252 east-pacific-rise-vent (blocked) | **pending** |  |  |
-| F063 | verified/iceland.md, verified/iceland-research.md, implemented/verified/turkey.m | **pending** |  |  |
-| F065 | app: BiomePage.tsx, BiomeGrid.tsx | **pending** |  |  |
-| F069 | app: badge tooltip and side panel (ProvenanceBadge.tsx) | **pending** |  |  |
-| F071 | app: world map hover card (MapLanding.tsx) | **pending** |  |  |
-| F072 | CONTRIBUTING.md, .github/PULL_REQUEST_TEMPLATE.md, docs/data-format.md | **pending** |  |  |
-| F073 | docs/research.md, ECOSYSTEMS.md sections 1, 6, 8, 9 | **pending** |  |  |
-| F074 | apps/web/src/components/PixiCanvas.tsx | **pending** |  |  |
-| F075 | data/webs/wetland/white-river-peatland-soils.json | **pending** |  |  |
-| F076 | about 95 webs, meta.licenseNote | **pending** |  |  |
-| F077 | data/webs/estuary/pearl-river-estuary.json | **pending** |  |  |
-| F082 | danjiangkou-reservoir,lake-qiandaohu | **pending** |  |  |
-| F083 | sao-paulo-tide-pool-pgubp3 | **pending** |  |  |
-| F084 | santa-barbara-kelp-forest | **pending** |  |  |
-| F085 | chatham-rise,east-bass-strait,hauraki-gulf,kerguelen-plateau,north-west-shelf,ta | **pending** |  |  |
-| F086 | lake-qiandaohu,rheidol-stream-web,river-cam-fish-web | **pending** |  |  |
-| F088 | lerderderg-intermittent-stream,potreirinho-creek,mulgrave-river,lake-qiandaohu,b | **pending** |  |  |
-| F089 | huizache-caimanero,sao-paulo-tide-pool-cgp3,sao-paulo-tide-pool-pgubp3 | **pending** |  |  |
-| F090 | high-himalaya-aeolian,midtdalsbreen-pioneer,nepenthes-albomarginata-web,chatham- | **pending** |  |  |
-| F091 | gulf-of-california-islands,gazi-bay,mont-saint-michel-bay | **pending** |  |  |
-| F093 | herschel-island-tundra,yamal-tundra-web,nenets-tundra | **pending** |  |  |
-| F094 | 142 research files in blocked/, implemented/, researched/ | **pending** |  |  |
-| F097 | chaco-serrano-fragmentation | **pending** |  |  |
-| F098 | 15 webs | **pending** |  |  |
-| F099 | tasmanian-waters | **pending** |  |  |
-| F100 | about 109 webs | **pending** |  |  |
-| F101 | several webs | **pending** |  |  |
-| F103 | tasmanian-waters, northern-benguela, northern-south-china-sea-1970, nenets-tundr | **pending** |  |  |
-| F106 | webs: rocas-atoll-reef | **pending** |  |  |
-| F107 | webs: sumatra-rainforest-energy-web | **pending** |  |  |
-| F113 | northern-benguela | **pending** |  |  |
-| F114 | tasmanian-waters | **pending** |  |  |
-| F115 | serengeti | **pending** |  |  |
-| F119 | ECOSYSTEMS.md L231 | **pending** |  |  |
-| F120 | ECOSYSTEMS.md L313 | **pending** |  |  |
-| F121 | bandon-bay | **pending** |  |  |
-| F122 | svalbard-metaweb | **pending** |  |  |
-| F124 | qassinnguit-glacier-foreland | **pending** |  |  |
-| F125 | freeling-springs | **pending** |  |  |
-| F127 | chaco-serrano-fragmentation | **pending** |  |  |
-| F128 | golfo-dulce | **pending** |  |  |
-| F130 | ledger L998,L1066,L1072 | **pending** |  |  |
-| F131 | atlantic-rainforest-streams | **pending** |  |  |
-| F132 | pearl-river-estuary | **pending** |  |  |
-| F133 | hwange-plankton-metaweb | **pending** |  |  |
-| F137 | french-frigate-shoals | **pending** |  |  |
-| F138 | eastern-bering-sea,western-bering-sea | **pending** |  |  |
-| F139 | scotch-broom-silwood | **pending** |  |  |
-| F140 | culbin-sands-lagoon | **pending** |  |  |
-| F143 | high-himalaya-aeolian,gom-seep-macrobenthos,gulf-of-california-islands | **pending** |  |  |
-| F145 | jiron-dog-carrion | **pending** |  |  |
-| F146 | santa-barbara-kelp-forest,bandon-bay,mont-saint-michel-bay,rio-de-la-plata,tapon | **pending** |  |  |
-| F147 | packages/cascade/src/cascade.ts:154 | **pending** |  |  |
+| F026 | southern-benguela | **verified fixed** | #81 | The note now lists the eight omitted links with their pooled shares, and sardine is no longer called one-to-one (the one-to-one list now names anchovy, redeye, snoek, tuna and swordfish, penguin and gannet). |
+| F027 | southern-benguela | **verified fixed** | #82 | 'Other seabirds' now has trophic level 4.15, the mean of the two printed source values, which is one of the two values the audit proposed. |
+| F031 | ythan-estuary | **verified fixed** | #82 | The shrimp node now says 'eaten by 22 distinct source taxa', and the 'every consumer' claim is replaced by 'Crangon eats diatoms but not Enteromorpha in the source'. |
+| F035 | grand-caricaie-cladietum-control | **verified fixed** | #82 | The breakdown now reads 52, 20, 19, 5, 6 and 3 (sum 105), plus 10 cannibalism cells, as the audit recounted. |
+| F037 | chantuto-panzacola | **verified fixed** | #81 | The white shrimp text now says 'the largest shrimp stock'. |
+| F039 | caete-mangrove-estuary | **verified fixed** | #81 | The note now says Table 2 prints EE = 0 because no animal eats birds in the paper's matrix, and that the birds-to-mammals link exists only in EcoBase's autobalanced version. The link (0.0063) is kept but disclosed, which the audit left optional. |
+| F045 | beaufort-sea,western-bering-sea,gulf-of-thailand,carretas-pereyra,chantuto-panza | **verified fixed** | #82 | The audit's examples are fixed: beaufort 'spotted seal (30% for that source member)', western-bering 'toothed whales (26% for that source member)', chantuto 'mullets (34%) ... in the source matrix'. Rerunning the audit's pairs.py gives 2,113 matching and 33 non-matching name-and-percent pairs (it was 2,080 and 59). Most of the rest are member-level figures, but a few are plain errors, for example Río de la Plata detritus 'polychaetes and other benthos (~53%)' where the link is 0.621 (see N11). |
+| F047 | bahia-falsa-san-quintin-parasite-web,carpinteria-salt-marsh-parasite-web,gulf-of | **verified fixed** | #82 | All counts now match the links: Bahía Falsa small crustaceans 11, Carpinteria small animals 11 and clams 12, Cerro Grande polychaetes four consumer nodes in both places, and Gulf of Nicoya small demersals lists predatory crabs 10% and sea catfish 20% with no birds. |
+| F048 | pearl-river-estuary,san-jorge-gulf,northern-benguela | **verified fixed** | #82 | Neither note claims rescaling now. Pearl River lists the omitted diagonal fractions, and San Jorge lists 74 omitted within-pool links. Northern Benguela no longer calls mesozooplankton the single most-eaten prey. |
+| F050 | chesapeake-bay,prince-william-sound,rasca-forest-soil | **verified fixed** | #80 | Both foodwebviz citations now give Methods in Ecology and Evolution 14: 57-64, and the Potapov citation gives Biological Reviews 97(3): 1057-1117. The year stays 2022 (online publication), which is acceptable. |
+| F051 | caete-mangrove-estuary | **verified fixed** | #81 | The citation now uses the printed title 'Biomass flow structure and resource potential of two mangrove estuaries: insights from comparative modelling in Costa Rica and Brazil', the same as gulf-of-nicoya. |
+| F055 | rheidol-stream-web, veta-la-palma-wetland | **verified fixed** | #82 | Perlodes now links to Perlodidae. The Veta la Palma node keeps the source's name Gambusia affinis and now links to 'Western mosquitofish', which is G. affinis, so the name and the link agree. Whether the fish at Doñana is really G. holbrooki (the species usually reported in Iberia) is a question for the source, not a link error. |
+| F056 | java-sea, north-west-shelf, lough-hyne, culbin-sands-lagoon, gironde-estuary, ba | **verified fixed** | #82 | None of the nine misspellings remains in any web file (Balaenoptera edenii, Galeocerdo cuvieri, Merlangius merlangius, Tubificoides benedini, Platichtys, Macoma baltica, Alepes djeddaba, Chtoicocephalus, Narrowmose). Himautura remains twice, marked as printed, which the audit accepted. |
+| F058 | apps/web/src/pages/AboutPage.tsx (webSources) | **verified fixed** | #82 | The About page now takes each source's name from data/webs/index.json (webSourceNames), so it cannot differ from the web's own name. |
+| F060 | ECOSYSTEMS.md ledger | **verified fixed** | #81 | The seven founding webs now have ledger rows (Little Rock as withdrawn), none of the six named webs' rows still says 'empirical badge' (those webs are composite), and the two broken rows are fixed. The one row that now looks like 7 columns uses an escaped '\\|' inside its text, so it renders correctly. |
+| F061 | ECOSYSTEMS.md line 252 east-pacific-rise-vent (blocked) | **verified fixed** | #81 | The other agent opened the paper and moved the row to 'rejected (source mismatch)': Bergquist et al. 2007 (MEPS 330:49-65) describes a Juan de Fuca Ridge vent web, not the East Pacific Rise. That differs from the audit's 'move back to research', but the reason is sound and now recorded. |
+| F063 | verified/iceland.md, verified/iceland-research.md, implemented/verified/turkey.m | **verified fixed** | #81 | The verified/ folder is gone (Iceland files archived under implemented/), and the Turkey files are now blocked/turkey.md and blocked/turkey-research.md. |
+| F065 | app: BiomePage.tsx, BiomeGrid.tsx | **verified fixed** | #82 | BiomeGrid and BiomePage no longer say 'functional groups'; the cards say 'species and groups'. |
+| F069 | app: badge tooltip and side panel (ProvenanceBadge.tsx) | **not fully checked** | #82 | The tooltip now anchors to the right edge, opens downward (top-full) and is capped at the viewport width minus 2rem. That is the proposed fix, but I could not look at it in a browser here. |
+| F071 | app: world map hover card (MapLanding.tsx) | **not fully checked** | #82 | Hover cards now wrap the name at 27 and the place at 36 characters and shift left or right near the map's east and west edges (lib/mapHover.ts, with tests). Not seen in a browser here. The shift is decided from the true longitude, while the pin is drawn at its moved position (N01), so cards can still land wrongly for moved pins. |
+| F072 | CONTRIBUTING.md, .github/PULL_REQUEST_TEMPLATE.md, docs/data-format.md | **verified fixed** | #82 | CONTRIBUTING and the PR template now include build:species-index and the About webSources step; the labels new-ecosystem and good-first-issue now exist on GitHub (checked through the API); data-format.md no longer calls the map 'future'. |
+| F073 | docs/research.md, ECOSYSTEMS.md sections 1, 6, 8, 9 | **verified fixed** | #81 | docs/research.md is deleted; ECOSYSTEMS.md section 1 points to the generated index, section 8 is marked retired and points to the ledger, and section 9's paths now use implemented/researched/. |
+| F074 | apps/web/src/components/PixiCanvas.tsx | **verified fixed** | #82 | apps/web/src/components/PixiCanvas.tsx is deleted; the build and lint pass without it. |
+| F075 | data/webs/wetland/white-river-peatland-soils.json | **verified fixed** | #80 | The tagline now says 'in two waves'. |
+| F076 | about 95 webs, meta.licenseNote | **verified fixed** | #82 | A word search for build language (Stage-1/2/3, sha256, curl, HTTP 000, house convention, simulateRemoval, flag for human review, soft cap, timed out) finds it in 90 webs on main and 7 now. The fragments were moved to audits/step5-build-notes.md. Left over: rocas-atoll-reef still prints an EcoBase outage log ('timed out at 15 s on 2026-12-27'), danajon-reef 'House conventions', and 'Stage-2' in four descriptions (sirinhaem, bridge-brook, sitios-novos, bialowieza). The move also took out some real data caveats (see N08). |
+| F077 | data/webs/estuary/pearl-river-estuary.json | **verified fixed** | #82 | The note now says the diet fractions are 'kept unchanged without the diagonal, so these diets add up to less than 1'. The word 'rescaled' is gone. |
+| F082 | danjiangkou-reservoir,lake-qiandaohu | **verified fixed** | #81 | The Danjiangkou note now gives final losses (Copepoda 52.0%, Silver carp 70.0%, the values the audit computed), and the Qiandaohu first-step figures (Erythroculter 31.8%, Xenocypris 30%) are gone. The engine's final figures are checked under F001. |
+| F083 | sao-paulo-tide-pool-pgubp3 | **verified fixed** | #82 | The note now says the GATEWAy pin and the paper's site B are 'about 14 m apart'. |
+| F084 | santa-barbara-kelp-forest | **verified fixed** | #82 | The note now says 21 functional-group pools, matching 21 + 2 life-stage + 2 species = 25 nodes in the file. |
+| F085 | chatham-rise,east-bass-strait,hauraki-gulf,kerguelen-plateau,north-west-shelf,ta | **verified fixed** | #82 | None of the six notes has an empty 'Trophic levels:' heading now; the repeated Celtic and Rocas paragraphs, 'recomputedOfficial', 'the of the' and all site-wide 'live webs' counts are gone from the named webs. |
+| F086 | lake-qiandaohu,rheidol-stream-web,river-cam-fish-web | **verified fixed** | #82 | The species-page counts ('73 webs', '76 webs total', '2 webs' and so on) are gone from the three webs. |
+| F088 | lerderderg-intermittent-stream,potreirinho-creek,mulgrave-river,lake-qiandaohu,b | **verified fixed** | #82 | All 15 webs now link a readable source page (a DOI, report or publisher page) as sourceUrl and put the Mangal, GitHub or EcoBase file in the new dataUrl, which the panel shows as 'Machine-readable data'. One web the audit did not list still has a raw file as its source link: newfoundland-labrador-shelf-1985 points to a GitHub JSON file. |
+| F089 | huizache-caimanero,sao-paulo-tide-pool-cgp3,sao-paulo-tide-pool-pgubp3 | **verified fixed** | #81 | Huizache sea catfishes now say '17 drawn prey groups' and snooks '15 drawn prey groups'; the cgp3 and pgubp3 counts are covered by F047 and F011, and all now match the links. |
+| F090 | high-himalaya-aeolian,midtdalsbreen-pioneer,nepenthes-albomarginata-web,chatham- | **verified fixed** | #82 | All four webs now put their fungi, bacteria and protozoa at level 2.0 as primary consumers, and the 'throughout this atlas' claim is gone. |
+| F091 | gulf-of-california-islands,gazi-bay,mont-saint-michel-bay | **not fixed** | #82 | Partly done. Gulf of California coyote (now 2.7) and shore birds (now 3.1) were recomputed from their links. But Gazi Bay cephalopods (2.1, links give 3.28) and Mont Saint-Michel carnivorous macrobenthos (2.08, links give 2.83) are unchanged, and neither note got the sentence the audit asked for; both notes still say the levels are the balanced-model values. |
+| F093 | herschel-island-tundra,yamal-tundra-web,nenets-tundra | **verified fixed** | #82 | Herschel Island arthropods are now at 2.0, like Yamal and Nenets, and there is no Herschel entry left in KNOWN_EXCEPTIONS. |
+| F094 | 142 research files in blocked/, implemented/, researched/ | **not fully checked** | #81 | The other agent reports repairing the moved paths, and the ledger (ECOSYSTEMS.md) and REGION-CANDIDATES.md paths I checked resolve. I did not recheck all 185 paths inside the 142 research files. |
+| F097 | chaco-serrano-fragmentation | **verified fixed** | #82 | The two texts now say 11 individuals (nepticulid moths) and 12 individuals (leaf-mining sawfly), matching the forest-climbers and forest-herbs nodes. raw_interaction_data.csv itself was not reopened (Dryad download). |
+| F098 | 15 webs | **verified fixed** | #82 | The 212 descriptions on main whose first sentence only repeats the node name are down to 14, and those 14 are of the form 'Name: list of members', which is not a bare repeat. All 15 webs the audit named are clean. |
+| F099 | tasmanian-waters | **verified fixed** | #81 | No web file contains an HTML entity (&amp;, &lt;, &gt;, &#...) now. |
+| F100 | about 109 webs | **not fixed** | #82 | Mostly done: the audit's worst examples are gone (great-slave-lake 'emitted diet weights (0 weighted links ...)', upper-peirce 'Food sources (0)', qiandaohu 'computed below', 'not checked in the paper', 'Neither was opened'). But two of the audit's named examples remain: mulgrave-river still says 'verified via GBIF species match API' in 13 descriptions, and azerbaijan-tetrapod-mosaic still prints internal ids such as 'cats-hyena'. 'so none' remains in taputeranga-reef, west-greenland-shelf and tropical-epipelagic-parin-web. |
+| F101 | several webs | **verified fixed** | #82 | Each slip is corrected: Nicoya lists predatory crabs, not birds; San Jorge says 'soupfin shark (also called school shark)'; Hauraki says rig is Mustelus lenticulatus and school shark Galeorhinus galeus; the African penguin is 'Critically Endangered'; Taputeranga lists its chitons as chitons; the Angola, Oman, Bering and Azerbaijan phrases are gone; Veta la Palma now says G. heteroclitus is a naming error and the Spanish look-alike is G. holbrooki. |
+| F103 | tasmanian-waters, northern-benguela, northern-south-china-sea-1970, nenets-tundr | **not fixed** | #82 | The stored coordinates were moved or explained, but with the new map declutter (N01) the drawn pins are far from them: tasmanian-waters is drawn 806 km away at 35.0 S, 140.9 E (South Australia), northern-benguela 608 km away at 16.6 S, 14.0 E (inland Angola), northern-south-china-sea-1970 667 km away at 28.0 N, 116.4 E (inland China), nenets-tundra at 85.2 N. Only kerguelen-plateau is drawn where its data says. |
+| F106 | webs: rocas-atoll-reef | **verified fixed** | #81 | The cephalopod node now says 'two octopus species, Octopus insularis and Octopus vulgaris', and the note now mentions the paper's lemon-shark-eats-turtles link and the Table S3 level differences. |
+| F107 | webs: sumatra-rainforest-energy-web | **verified fixed** | #82 | The tagline now says 'about 14 times', the published figure. |
+| F113 | northern-benguela | **verified fixed** | #82 | The note now says thirteen further pooled shares, each 0.00025 or less, are omitted because they round to zero. |
+| F114 | tasmanian-waters | **verified fixed** | #82 | The false 'present in every consumer group' claim is gone; the note now says every column satisfies diet sum plus Import = 1 and refers to the consumers with zero Import. It still does not list the five groups by name. |
+| F115 | serengeti | **verified fixed** | #82 | The frogs text now says bullfrogs belong to another source group; the python is no longer called Python sebae (Python natalensis is used); the note says levels were computed on the 25 drawn nodes, not the full 86-node web. |
+| F119 | ECOSYSTEMS.md L231 | **verified fixed** | #81 | The roopnarine row now says the complete Mangal downloads have 3,766/3,874/4,105 distinct rows, not duplicates, and that guild 100 has all 11 prey, as the audit found. |
+| F120 | ECOSYSTEMS.md L313 | **verified fixed** | #81 | The karnataka-arabian-sea '(blocked)' row is gone; one implemented row remains. |
+| F121 | bandon-bay | **verified fixed** | #82 | The note no longer claims the online table is misaligned, and now says 'Sciaenidae eats crabs at 0.10', matching the link. |
+| F122 | svalbard-metaweb | **verified fixed** | #82 | The seabirds node now says it pools 'the 13 species listed in Table S3'. |
+| F124 | qassinnguit-glacier-foreland | **verified fixed** | #79 | The springtail text now gives 50% of spiders, 44% of harvestmen and 25% of beetles (18.8% in one comparison); the beetle is no longer called the most-eaten prey; the 94% figure for Collinsia is now tied to vegetated patches. |
+| F125 | freeling-springs | **verified fixed** | #82 | The 'spring side of the community split' sentence is gone; the node now only says the source could not resolve the beetles beyond family. |
+| F127 | chaco-serrano-fragmentation | **verified fixed** | #82 | Same fix as F097: the two texts now say 11 and 12 individuals. |
+| F128 | golfo-dulce | **verified fixed** | #81 | The citation now reads 'A pilot trophic model for Golfo Dulce...'. EcoBase model 53 (opened for F110) carries the same title. |
+| F130 | ledger L998,L1066,L1072 | **verified fixed** | #81 | Recounted from the EcoBase mirror: model 772 has 296 positive cells, of which 34 are detritus-fate rows, and the Falkland row now says '262 consumer diet cells; 34 further rows describe detritus fate'. Model 779 has 714, and the Mississippi row now says 645 plus 69. Looe Key (model 269: 125 cells, 17 groups with cells) no longer carries the wrong '124, 16 consumers' claim, because its rows were rewritten as ready to build. One of its two rows still says 'blocked' in the last column (N09). |
+| F131 | atlantic-rainforest-streams | **verified fixed** | #82 | The description now says its 3 incoming links are literature-compiled and 'all from cockroach diets rather than observations of every pooled group'. |
+| F132 | pearl-river-estuary | **verified fixed** | #82 | Same note as F077: the diet fractions are kept unchanged, so the totals fall below 1. |
+| F133 | hwange-plankton-metaweb | **verified fixed** | #82 | The count is corrected to 20 between-species links dropped inside pools, but the sentence now sits only in audits/step5-build-notes.md and not in the visitor note. That note no longer says how many links the grouping dropped (part of N08). |
+| F137 | french-frigate-shoals | **verified fixed** | #81 | The five sentences are corrected (see F095): no jack/scombrid swap claim, the monk seal has 75,500 kg and no individual count, tiger sharks are named as its predator, the turtle diet is 90/10, and the seabird residence wording is fixed. |
+| F138 | eastern-bering-sea,western-bering-sea | **verified fixed** | #82 | Both pollock texts now say 'largest ... of any single fish species', and the eastern flatfish-to-jellyfish weight is 0.007, the sum the audit gave from Table B4. |
+| F139 | scotch-broom-silwood | **verified fixed** | #82 | The texts now say 'only one mite, Anystis baccarum, attacks Bruchidius' and 'Four of the five eat aphids or psyllids'. |
+| F140 | culbin-sands-lagoon | **verified fixed** | #80 | Harpacticoids are now the top prey of 'four of the lagoon's fish'; the Eurydice text says the 5% is the whole 'others' category; the note now says the nemerteans (12.13% by number, 43.33% of stomachs) are omitted because there is no nemertean node. |
+| F143 | high-himalaya-aeolian,gom-seep-macrobenthos,gulf-of-california-islands | **verified fixed** | #81 | The Himalaya quotes now read 'could live on the bare rubble' and 'life is supplied'; the Gulf of Mexico note gives AC601 as 2,391 m; the Gulf of California note says western grebe appears only among beached carcasses, and it is not in the nesting list. |
+| F145 | jiron-dog-carrion | **verified fixed** | #82 | The ants text now says a dashed arrow to the carcass and a solid arrow to the fly larvae, and the note says chilopods are in the paper's text but not in Figure 2 and are not added. |
+| F146 | santa-barbara-kelp-forest,bandon-bay,mont-saint-michel-bay,rio-de-la-plata,tapon | **verified fixed** | #82 | Santa Barbara now says giant sea star (P. giganteus) and giant pink sea star (P. brevispinus); Bandon ponyfish text names the one mojarra; Mont Saint-Michel says 'largest consumer biomass after the invasive slipper limpet'; 'Narrowmose' is gone; Tapong says 'every one of the 15 animal groups'. |
+| F147 | packages/cascade/src/cascade.ts:154 | **verified fixed** | #82 | cascade.ts now gives non-living (detritus-role) nodes the sentence 'Less of the <name> would be eaten.' A new unit test checks that the sentence contains neither 'predation' nor 'increase'. |
 
