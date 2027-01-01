@@ -1,5 +1,5 @@
 # Verification: Scotland (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/scotland.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/scotland.md`
 **Stance:** default-skeptical. The Tier 1 candidate received a full check (citation chased to the primary source; accepted manuscript, published supplements, and PhD thesis all downloaded and read; every quoted number tested against the source text). The Tier 2 candidate received a spot check (all three citations resolved; abstracts read; raw-size claim traced to its source). Appendix items were citation-existence checks only, with open full texts grepped where available. All DOIs resolved live on 2026-12-02.
 
 ## Verdict table

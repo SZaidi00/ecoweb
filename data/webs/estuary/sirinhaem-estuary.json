@@ -14,7 +14,7 @@
       "EcoBase model #743 \"Sirinhaém River\" (model_year 2013, area 2 km² domain in EcoBase [paper states 1.7 km² permanent wet area], dissemination_allow=true; Lira et al. 2018). Official EcoBase XML soap-client.php?no_model=743 and soap-client_output.php?no_model=743 via official-dump mirror idocarmel1/GlobalPPREstimation @ 7b2989fa2afce05130a198f67901d94c48cf7eec (live EcoBase timed out HTTP 000 on 2026-12-27). https://github.com/idocarmel1/GlobalPPREstimation/tree/7b2989fa2afce05130a198f67901d94c48cf7eec/common_reference_data/ecobase."
     ],
     "sourceUrl": "https://doi.org/10.1016/j.jmarsys.2018.02.007",
-    "licenseNote": "Matrix source: EcoBase #743 verbatim proportion floats (dissemination_allow=true), cross-checked against printed Table 5 of the open Archimer AAM (PDF p. 30 / footer p. 29, sha256 8ff578924afcdf312daa0255814d794d66a1a25a8fae658a8f6d2cba0b8fad7a) — see cross-check counts in Stage-3 build notes: 21 consumer columns [2, 5..24], 149 positive printed cells all present in EcoBase and matching within max 0.0007112 (≈0.00071); 5 additional EcoBase cells ≤0.0005 are print-rounding traces. Per-model mirror file models/743_743_Sirinhaém_River_(2013).json sha256 493d85988fe94eb7f57d0593ceca4a01db2bb8dad934c3e236e2fd8188d1fcb7 verified; balanced outputs model_datas.json sha256 4842104a0e82b19cbda7f6e0999d82a3859037eada51eef30c8a7dd2cce67f7d. Official EcoBase host timed out on 2026-12-27 (verified Stage-2 documented outage); mirror is byte-identical official SOAP-derived export. Size: all 25 model groups kept 1:1 (no group merges and no species splits), sitting exactly at the 25-node ceiling. EcoBase name typos corrected to paper Table 1 (seq 1 Phythoplankton→Phytoplankton, seq 2 Zooplakton→Zooplankton, seq 24 jack→Jacks label from paper). Link & omission accounting: 154 positive EcoBase diet cells = 1 cannibalism self-loop (seq 2 Zooplankton 0.10, omitted per house convention) + 153 off-diagonal weighted edges emitted verbatim without renormalization (0% qualitative). External Import (diet_imp) is nonzero only on seq 23 Snook (0.02099695 ≈ 2.1%) and seq 24 Jack (0.04296123 ≈ 4.3%) and is omitted without renormalization: emitted weights sum to 0.90 for Zooplankton, 0.9790 for Snook, 0.9570 for Jack, and 1.0000 (within float precision) for all other 18 consumers. Species composition verified directly against filtered black-text extraction AND 130-dpi rendered image of paper Table 1 (PDF page 26): single-species compartments typed kind=species = seq 7 (Anomalocardia brasilliana, paper double-l spelling), 8 (Neritina virginia), 14 (Sphoeroides testudineus), 17 (Lutjanus jocu), 18 (Sciades herzbergii), 22 (Micropogonias furnieri) = 6 species nodes. All other 19 compartments typed functional-group with explicit pooling rationale: 19 species-rich/multi-species pools incl. macrobenthos guilds Uca spp., Callinectes spp., Farfantepenaeus spp., Mugil spp., and fish guilds — page render resolved row 19 = Aspistor luniscutis + A. quadriscutis, row 20 Drum = Bairdiella ronchus + Menticirrhus americanus, row 21 Grunt = Conodon nobilis + Pomadasys crocro (clarifying Stage-2 row-wrap caution). Paper spelling variants preserved and noted (Anomalocardia brasilliana, Eucinostomus argentus, Pomadasys crocro, Opisthonema oglinum [EcoBase variant Ophistonema], Farfantepenaeus). %Relative fish sample percentages in descriptions are Table 1 beach-seine % weight composition, not model biomass shares. In-web normalized linear TL recursion T_s = 1 + sum w/(1-Import)*T_p (self-loops included) on the unmodified 25-group matrix reproduces all 25 official balanced TLs with max abs difference 9.35e-07. Trophic-level inversions from omnivory/detritivory (predator TL < prey TL) are retained verbatim and listed in the programmatic checksum below. metrics.biomass: EcoBase domain biomass in t/km² wet weight (= g/m² numerically), cross-checked equal to paper Table 4 B column values (e.g. Phytoplankton 2.220, Fiddler crab 16.000, Snook 2.574, Detritus 2.76 printed input kept as reported). Model year 2013 (sampling March 2013–May 2014 per verified spec). Paper area 1.7 km² permanent wet area vs EcoBase domain area 2 km² metadata both disclosed. Story context: small mangrove estuary (~9.5 km long, widening 350–800 m, ~18 km² surrounding mangroves) \"subject to high impact, mainly by sugar cane industry\" and other farming plus unregulated fishing (abstract/model description); snook and jack identified by Keystone Index and MTI as key groups (abstract). Model treats Estuarine Detritus and primary producers as energy base; fleets/catches Y from Table 4 are fishery parameters, not food-web nodes. Pin (-8.59, -35.05) is centre of EcoBase box (-35.07..-35.03, -8.61..-8.57) at Sirinhaém River mouth, Pernambuco.Programmatic emission checksum: 154 positive source cells = 1 diagonal self-loop(s) omitted + 153 off-diagonal source cells; 0 off-diagonal source cells absorbed inside merged pools; 153 remaining cross-pool source cells map onto 153 unique (prey pool, predator pool) pairs = exactly 153 emitted weighted edges. Official balanced trophic levels: EcoBase tl rounded to 2 decimals (matching paper Table 4 TLs at 2 decimals: Snook 3.26, Jack 3.31, Grunt 3.27, Drum 3.20, Snapper 3.21, basal/detritus 1.00); in-web normalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p (self-loops included) on the unmodified 25-group matrix independently reproduces all 25 official TLs with max abs difference 9.35e-7. Trophic-level inversions among emitted edges (predator TL < prey TL, all retained verbatim and reported by validator): 6 — Blue crabs (2.55) eating Flatfish (2.99); Fiddler crabs (2.00) eating Zooplankton (2.11); Micropogonias furnieri (2.21) eating Shrimp (2.32); Mullet (2.02) eating Zooplankton (2.11); Snook (3.26) eating Grunt (3.27); Snook (3.26) eating Jacks (3.31). Stage-3 independent coordinate re-parse of AAM Table 5 (black text non_stroking_color == (0.0,) filtering watermarks, 21 predator header columns [2, 5..24] and 25 prey row tops): 149 printed positive cells parsed; all 149 match EcoBase 743 within max abs diff 0.0007112 (~0.00071 as rounded in Stage 2; 0 cells in print missing from EcoBase), and the 5 EcoBase-only trace cells all have proportion ≤ 0.000500 (round to blank/0 at 2 decimals). Sum of rounded printed cells per column ranges 0.957–1.001 (excluding omitted print-zero trace cells and the Import row; adding Import + traces gives verified Stage-2 column totals = 1 for all 21 consumers; EcoBase unrounded proportions are used here verbatim without renormalization). Production simulateRemoval cascade sanity: removing Detritus collapses 4 consumers across waves 1–2 (7 severe stresses); removing Phytoplankton collapses 2 consumers across waves 1–2; removing Fiddler crabs collapses 1 predator in wave 1 and releases 8 prey; removing Snook releases 19 prey nodes in wave 1 (Jacks removal releases 17), consistent with their top-predator release role rather than bottom-up bottleneck role. Badge: composite, because some diets come from local stomach contents and the rest from the literature.",
+    "licenseNote": "Size: all 25 model groups kept 1:1 (no group merges and no species splits), sitting exactly at the 25-node ceiling. EcoBase name typos corrected to paper Table 1 (seq 1 Phythoplankton→Phytoplankton, seq 2 Zooplakton→Zooplankton, seq 24 jack→Jacks label from paper). Link & omission accounting: 154 positive EcoBase diet cells = 1 cannibalism self-loop (seq 2 Zooplankton 0.10, omitted per atlas convention) + 153 off-diagonal weighted edges emitted verbatim without renormalization (0% qualitative). External Import (diet_imp) is nonzero only on seq 23 Snook (0.02099695 ≈ 2.1%) and seq 24 Jack (0.04296123 ≈ 4.3%) and is omitted without renormalization: emitted weights sum to 0.90 for Zooplankton, 0.9790 for Snook, 0.9570 for Jack, and 1.0000 (within float precision) for all other 18 consumers. Species composition verified directly against filtered black-text extraction AND 130-dpi rendered image of paper Table 1 (PDF page 26): single-species compartments typed kind=species = seq 7 (Anomalocardia brasilliana, paper double-l spelling), 8 (Neritina virginia), 14 (Sphoeroides testudineus), 17 (Lutjanus jocu), 18 (Sciades herzbergii), 22 (Micropogonias furnieri) = 6 species nodes. All other 19 compartments typed functional-group with explicit pooling rationale: 19 species-rich/multi-species pools incl. Paper spelling variants preserved and noted (Anomalocardia brasilliana, Eucinostomus argentus, Pomadasys crocro, Opisthonema oglinum [EcoBase variant Ophistonema], Farfantepenaeus). %Relative fish sample percentages in descriptions are Table 1 beach-seine % weight composition, not model biomass shares. In-web normalized linear TL recursion T_s = 1 + sum w/(1-Import)*T_p (self-loops included) on the unmodified 25-group matrix reproduces all 25 official balanced TLs with max abs difference 9.35e-07. Trophic-level inversions from omnivory/detritivory (predator TL < prey TL) are retained verbatim and listed in the programmatic checksum below. metrics.biomass: EcoBase domain biomass in t/km² wet weight (= g/m² numerically), cross-checked equal to paper Table 4 B column values (e.g. Phytoplankton 2.220, Fiddler crab 16.000, Snook 2.574, Detritus 2.76 printed input kept as reported). Model year 2013 (sampling March 2013–May 2014 per verified spec). Paper area 1.7 km² permanent wet area vs EcoBase domain area 2 km² metadata both disclosed. Story context: small mangrove estuary (~9.5 km long, widening 350–800 m, ~18 km² surrounding mangroves) \"subject to high impact, mainly by sugar cane industry\" and other farming plus unregulated fishing (abstract/model description); snook and jack identified by Keystone Index and MTI as key groups (abstract). Model treats Estuarine Detritus and primary producers as energy base; fleets/catches Y from Table 4 are fishery parameters, not food-web nodes. Pin (-8.59, -35.05) is centre of EcoBase box (-35.07..-35.03, -8.61..-8.57) at Sirinhaém River mouth, Pernambuco.Programmatic emission checksum: 154 positive source cells = 1 diagonal self-loop(s) omitted + 153 off-diagonal source cells; 0 off-diagonal source cells absorbed inside merged pools; 153 remaining cross-pool source cells map onto 153 unique (prey pool, predator pool) pairs = exactly 153 emitted weighted edges. Official balanced trophic levels: EcoBase tl rounded to 2 decimals (matching paper Table 4 TLs at 2 decimals: Snook 3.26, Jack 3.31, Grunt 3.27, Drum 3.20, Snapper 3.21, basal/detritus 1.00); in-web normalized linear recursion T_s = 1 + sum (w/(1-Import))*T_p (self-loops included) on the unmodified 25-group matrix independently reproduces all 25 official TLs with max abs difference 9.35e-7. Trophic-level inversions among emitted edges (predator TL < prey TL, all retained verbatim and reported by validator): 6 — Blue crabs (2.55) eating Flatfish (2.99); Fiddler crabs (2.00) eating Zooplankton (2.11); Micropogonias furnieri (2.21) eating Shrimp (2.32); Mullet (2.02) eating Zooplankton (2.11); Snook (3.26) eating Grunt (3.27); Snook (3.26) eating Jacks (3.31). Badge: composite, because some diets come from local stomach contents and the rest from the literature.",
     "curator": "Agent C (foodweb-implement)",
     "dateCurated": "2026-12-27"
   },
@@ -25,7 +25,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Phytoplankton. Functional group representing the source primary-producer pool measured collectively (paper Table 1 group 1 Phytoplankton, guild Primary producer; EcoBase name typo \"Phythoplankton\" corrected to paper Table 1 label). TL 1.00; staple of zooplankton (80%) and sardines (50%). Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 2.22 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing the source primary-producer pool measured collectively (paper Table 1 group 1 Phytoplankton, guild Primary producer; EcoBase name typo \"Phythoplankton\" corrected to paper Table 1 label). TL 1.00; staple of zooplankton (80%) and sardines (50%). Trophic level 1.00 (primary producer, balanced source-model value). Biomass metric: 2.22 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 6.0,
         "y": 6.0
@@ -40,7 +40,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.11,
       "functionalRole": "primary-consumer",
-      "description": "Zooplankton. Functional group representing the estuarine zooplankton pool measured collectively (paper Table 1 group 2 Zooplankton, guild Filter-feeder; EcoBase name typo \"Zooplakton\" corrected). Diet 80% phytoplankton and 10% detritus after omitting 10% cannibalism self-loop. Important food of sardines (50%) and many juvenile/predatory fish. Trophic level 2.11 is the official balanced EcoBase tl (unrounded 2.1111). Biomass metric: 1.8452 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Phytoplankton 80.0%, Detritus 10.0% (sum 0.900). Omitted per house convention without renormalization: cannibalism self-loop share 10.000%.",
+      "description": "Functional group representing the estuarine zooplankton pool measured collectively (paper Table 1 group 2 Zooplankton, guild Filter-feeder; EcoBase name typo \"Zooplakton\" corrected). Diet 80% phytoplankton and 10% detritus after omitting 10% cannibalism self-loop. Important food of sardines (50%) and many juvenile/predatory fish. Trophic level 2.11 is the balanced source-model value (unrounded 2.1111). Biomass metric: 1.8452 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: cannibalism self-loop share 10.000%.",
       "layout": {
         "x": 6.0,
         "y": 47.32
@@ -55,7 +55,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Epiphyton. Functional group representing the surface-algae producer compartment measured collectively (paper Table 1 group 3 Epiphyton, guild Primary producer). TL 1.00; major food of mullet (46.2% of diet) and microalgal grazer base alongside microphytobenthos. Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 1.37 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing the surface-algae producer compartment measured collectively (paper Table 1 group 3 Epiphyton, guild Primary producer). TL 1.00; major food of mullet (46.2% of diet) and microalgal grazer base alongside microphytobenthos. Trophic level 1.00 (primary producer, balanced source-model value). Biomass metric: 1.37 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 35.33,
         "y": 6.0
@@ -70,7 +70,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Microphytobenthos. Functional group representing benthic microalgal producer pool measured collectively (paper Table 1 group 4 Microphytobenthos, guild Primary producer). TL 1.00; grazed by gastropods (59.4%), fiddler crabs and mullet. Trophic level 1.00 (primary producer, official balanced EcoBase tl). Biomass metric: 2.0837 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing benthic microalgal producer pool measured collectively (paper Table 1 group 4 Microphytobenthos, guild Primary producer). TL 1.00; grazed by gastropods (59.4%), fiddler crabs and mullet. Trophic level 1.00 (primary producer, balanced source-model value). Biomass metric: 2.0837 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 64.67,
         "y": 6.0
@@ -85,7 +85,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Fiddler crabs. Functional group pooling Uca spp. (Ocypodidae), because paper Table 1 (group 5 Fiddler crab, guild Deposit-feeder) reports the genus collectively as Uca spp. rather than separate species diets. Feeds 84.4% on detritus and 15% on epiphyton — a primary detrital consumer and prey of Pemecou sea catfish (81.7% of its diet), other catfish (65.1%), snook (25%) and drum (40.4%). Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0033). Biomass metric: 16 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 84.4%, Epiphyton 15.0%, Zooplankton 0.3%, Microphytobenthos 0.3% (sum 1.000).",
+      "description": "Functional group pooling Uca spp. (Ocypodidae), because paper Table 1 (group 5 Fiddler crab, guild Deposit-feeder) reports the genus collectively as Uca spp. rather than separate species diets. Feeds 84.4% on detritus and 15% on epiphyton — a primary detrital consumer and prey of Pemecou sea catfish (81.7% of its diet), other catfish (65.1%), snook (25%) and drum (40.4%). Trophic level 2.00 is the balanced source-model value (unrounded 2.0033). Biomass metric: 16 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 15.78,
         "y": 43.23
@@ -100,7 +100,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.19,
       "functionalRole": "primary-consumer",
-      "description": "Polychaetes. Functional group representing Polychaeta (paper Table 1 group 6, guild \"Several guilds\"), pooling polychaete worms across multiple feeding guilds as the study did. Detritus 39.1%, microphytobenthos 32.6%, zooplankton 15.2%, phytoplankton 10.9% plus minor bivalve/gastropod items. Trophic level 2.19 is the official balanced EcoBase tl (unrounded 2.1909). Biomass metric: 4.2843 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 39.1%, Microphytobenthos 32.6%, Zooplankton 15.2%, Phytoplankton 10.9%, Anomalocardia brasilliana 1.1%, Neritina virginia 1.1% (sum 1.000).",
+      "description": "Functional group representing Polychaeta (paper Table 1 group 6, guild \"Several guilds\"), pooling polychaete worms across multiple feeding guilds as the study did. Detritus 39.1%, microphytobenthos 32.6%, zooplankton 15.2%, phytoplankton 10.9% plus minor bivalve/gastropod items. Trophic level 2.19 is the balanced source-model value (unrounded 2.1909). Biomass metric: 4.2843 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 25.56,
         "y": 50.3
@@ -115,7 +115,7 @@
       "kind": "species",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Single-species model compartment (paper Table 1 group 7 Bivalve: one scientific name Anomalocardia brasilliana [double-l spelling printed verbatim by the paper], family Veneridae, guild Filter-feeder, and group name Bivalve / EcoBase Bivalves). Feeds 60% phytoplankton, 20% microphytobenthos and 20% detritus; preyed on by puffer (18.1%), blue crabs (20.0%) and others. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 6.3399 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Phytoplankton 60.0%, Detritus 20.0%, Microphytobenthos 20.0% (sum 1.000).",
+      "description": "Single-species model compartment (paper Table 1 group 7 Bivalve: one scientific name Anomalocardia brasilliana [double-l spelling printed by the paper], family Veneridae, guild Filter-feeder, and group name Bivalve / EcoBase Bivalves). Feeds 60% phytoplankton, 20% microphytobenthos and 20% detritus; preyed on by puffer (18.1%), blue crabs (20.0%) and others. Trophic level 2.00 is the balanced source-model value (unrounded 2.0000). Biomass metric: 6.3399 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 35.33,
         "y": 43.23
@@ -130,7 +130,7 @@
       "kind": "species",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Single-species model compartment (paper Table 1 group 8 Gastropod: Neritina virginia, family Neritidae, guild grazer; group name Gastropod / EcoBase Gastropods). Grazes microphytobenthos (59.4%) and epiphyton (3.7%) plus 37.0% detritus; eaten by puffer (22.8%), flatfish and blue crabs. Trophic level 2.00 is the official balanced EcoBase tl (unrounded 2.0000). Biomass metric: 5.2701 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Microphytobenthos 59.4%, Detritus 37.0%, Epiphyton 3.7% (sum 1.000).",
+      "description": "Single-species model compartment (paper Table 1 group 8 Gastropod: Neritina virginia, family Neritidae, guild grazer; group name Gastropod / EcoBase Gastropods). Grazes microphytobenthos (59.4%) and epiphyton (3.7%) plus 37.0% detritus; eaten by puffer (22.8%), flatfish and blue crabs. Trophic level 2.00 is the balanced source-model value (unrounded 2.0000). Biomass metric: 5.2701 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 45.11,
         "y": 43.23
@@ -145,7 +145,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.55,
       "functionalRole": "intermediate-consumer",
-      "description": "Blue crabs. Functional group pooling Callinectes spp. (Portunidae), because paper Table 1 (group 9 Blue crab, guild Zoobenthivore) measured blue crabs at genus level (Callinectes spp.) rather than resolving species diets. Omnivorous/benthivorous diet including microphytobenthos (26.7%), bivalves (20.0%), detritus (20.0%) and polychaetes (15%). Trophic level 2.55 is the official balanced EcoBase tl (unrounded 2.5485). Biomass metric: 3.7402 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Microphytobenthos 26.7%, Anomalocardia brasilliana 20.0%, Detritus 20.0%, Polychaetes 15.0%, Neritina virginia 10.5%, Epiphyton 3.7%, Flatfish 2.0%, Zooplankton 1.6%, Shrimp 0.5% (sum 1.000).",
+      "description": "Functional group pooling Callinectes spp. (Portunidae), because paper Table 1 (group 9 Blue crab, guild Zoobenthivore) measured blue crabs at genus level (Callinectes spp.) rather than resolving species diets. Omnivorous/benthivorous diet including microphytobenthos (26.7%), bivalves (20.0%), detritus (20.0%) and polychaetes (15%). Trophic level 2.55 is the balanced source-model value (unrounded 2.5485). Biomass metric: 3.7402 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 54.89,
         "y": 63.71
@@ -160,7 +160,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.32,
       "functionalRole": "primary-consumer",
-      "description": "Shrimp. Functional group pooling Farfantepenaeus spp. (paper Table 1 group 10 Shrimp prints genus \"Farfantepenaeus\" and family \"Peneidae\" verbatim; guild Detritivore), unresolved below genus in the model. Detritus-based diet (41.0% detritus, 20.1% zooplankton, 14.4% phytoplankton, 15.0% microphytobenthos); key prey of Jack (39.2% of diet), Snook (10%), Drum (40%) and Grunt (88.4%). Trophic level 2.32 is the official balanced EcoBase tl (unrounded 2.3195). Biomass metric: 4.2567 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 41.0%, Zooplankton 20.1%, Microphytobenthos 15.0%, Phytoplankton 14.4%, Neritina virginia 4.5%, Anomalocardia brasilliana 2.7%, Fiddler crabs 1.8%, Polychaetes 0.5% (sum 1.000).",
+      "description": "Functional group pooling Farfantepenaeus spp. (paper Table 1 group 10 Shrimp prints genus \"Farfantepenaeus\" and family \"Peneidae\"; guild Detritivore), unresolved below genus in the model. Detritus-based diet (41.0% detritus, 20.1% zooplankton, 14.4% phytoplankton, 15.0% microphytobenthos); key prey of Jack (39.2% of diet), Snook (10%), Drum (40%) and Grunt (88.4%). Trophic level 2.32 is the balanced source-model value (unrounded 2.3195). Biomass metric: 4.2567 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 64.67,
         "y": 55.14
@@ -175,7 +175,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.56,
       "functionalRole": "intermediate-consumer",
-      "description": "Sardines. Functional group pooling the three clupeid/engraulid species listed in paper Table 1 (group 11 Sardine: Opisthonema oglinum [paper Table 1 spelling; EcoBase taxon_descr prints Ophistonema oglinum], Cetengraulis edentulus and Anchoa spinifer; guild Zooplanktivore) because the model measured them as one planktivorous fish compartment. Diet exactly 50% phytoplankton + 50% zooplankton; Table 1 relative fish sample in weight 2.19%. Trophic level 2.56 is the official balanced EcoBase tl (unrounded 2.5556). Biomass metric: 0.3048 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Phytoplankton 50.0%, Zooplankton 50.0% (sum 1.000).",
+      "description": "Functional group pooling the three clupeid/engraulid species listed in paper Table 1 (group 11 Sardine: Opisthonema oglinum [paper Table 1 spelling; EcoBase taxon_descr prints Ophistonema oglinum], Cetengraulis edentulus and Anchoa spinifer; guild Zooplanktivore) because the model measured them as one planktivorous fish compartment. Diet exactly 50% phytoplankton + 50% zooplankton; Table 1 relative fish sample in weight 2.19%. Trophic level 2.56 is the balanced source-model value (unrounded 2.5556). Biomass metric: 0.3048 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 74.44,
         "y": 64.08
@@ -190,7 +190,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.02,
       "functionalRole": "primary-consumer",
-      "description": "Mullet. Functional group representing Mugil spp. (Mugilidae), unresolved to species in paper Table 1 (group 12 Mullet, guild Detritivore). Feeds 46.2% epiphyton, 23.1% microphytobenthos, 15.4% phytoplankton, 13.8% detritus; Table 1 relative fish sample 5.37%. Trophic level 2.02 is the official balanced EcoBase tl (unrounded 2.0171). Biomass metric: 3.2371 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Epiphyton 46.2%, Microphytobenthos 23.1%, Phytoplankton 15.4%, Detritus 13.8%, Zooplankton 1.5% (sum 1.000).",
+      "description": "Functional group representing Mugil spp. (Mugilidae), unresolved to species in paper Table 1 (group 12 Mullet, guild Detritivore). Feeds 46.2% epiphyton, 23.1% microphytobenthos, 15.4% phytoplankton, 13.8% detritus; Table 1 relative fish sample 5.37%. Trophic level 2.02 is the balanced source-model value (unrounded 2.0171). Biomass metric: 3.2371 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 84.22,
         "y": 43.97
@@ -205,7 +205,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.99,
       "functionalRole": "intermediate-consumer",
-      "description": "Flatfish. Functional group pooling two achirid species in paper Table 1 (group 13 Flatfish: Achirus lineatus and Trinectes paulistanus, family Achiridae, guild Zoobenthivore), measured together by the model. Diet led by shrimp (41.7%), polychaetes (26%) and microphytobenthos (15.2%); Table 1 relative fish sample 5.02%. Trophic level 2.99 is the official balanced EcoBase tl (unrounded 2.9935). Biomass metric: 0.9122 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Shrimp 41.7%, Polychaetes 26.0%, Microphytobenthos 15.2%, Neritina virginia 6.0%, Detritus 4.8%, Fiddler crabs 4.0%, Blue crabs 1.7%, Zooplankton 0.6% (sum 1.000).",
+      "description": "Functional group pooling two achirid species in paper Table 1 (group 13 Flatfish: Achirus lineatus and Trinectes paulistanus, family Achiridae, guild Zoobenthivore), measured together by the model. Diet led by shrimp (41.7%), polychaetes (26%) and microphytobenthos (15.2%); Table 1 relative fish sample 5.02%. Trophic level 2.99 is the balanced source-model value (unrounded 2.9935). Biomass metric: 0.9122 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 6.0,
         "y": 80.09
@@ -220,7 +220,7 @@
       "kind": "species",
       "trophicLevel": 2.78,
       "functionalRole": "intermediate-consumer",
-      "description": "Sphoeroides testudineus (puffer; paper Table 1 group 14 Puffer, family Tetraodontidae, guild Omnivore — the sole scientific species in the compartment, hence species kind). Omnivore diet of gastropods (22.8%), blue crabs (19.2%), bivalves (18.1%), detritus (32.6%) and smaller shares; Table 1 relative fish sample 5.30%. Trophic level 2.78 is the official balanced EcoBase tl (unrounded 2.7822). Biomass metric: 0.8709 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 32.6%, Neritina virginia 22.8%, Blue crabs 19.2%, Anomalocardia brasilliana 18.1%, Fiddler crabs 5.0%, Zooplankton 2.3% (sum 1.000).",
+      "description": "Sphoeroides testudineus (puffer; paper Table 1 group 14 Puffer, family Tetraodontidae, guild Omnivore — the sole scientific species in the compartment, hence species kind). Omnivore diet of gastropods (22.8%), blue crabs (19.2%), bivalves (18.1%), detritus (32.6%) and smaller shares; Table 1 relative fish sample 5.30%. Trophic level 2.78 is the balanced source-model value (unrounded 2.7822). Biomass metric: 0.8709 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 14.8,
         "y": 72.27
@@ -238,7 +238,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.95,
       "functionalRole": "intermediate-consumer",
-      "description": "Eucinostomus mojarras. Functional group pooling the two gerreid species in paper Table 1 (group 15 printed name \"Eucinostomus spp.\": Eucinostomus argentus [paper spelling \"argentus\" verbatim] and Eucinostomus gula, guild Zoobenthivore; EcoBase label Mojarra(Eucinostomus spp)) because they were modeled as one mojarra guild. Diet led by polychaetes (46%) and zooplankton (22.7%); Table 1 relative fish sample 0.25%. Trophic level 2.95 is the official balanced EcoBase tl (unrounded 2.9529). Biomass metric: 0.0282 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Polychaetes 46.0%, Zooplankton 22.7%, Detritus 12.2%, Blue crabs 8.4%, Epiphyton 4.2%, Microphytobenthos 4.2%, Neritina virginia 2.2%, Fiddler crabs 0.0% (sum 1.000).",
+      "description": "Functional group pooling the two gerreid species in paper Table 1 (group 15 printed name \"Eucinostomus spp.\": Eucinostomus argentus [paper spelling \"argentus\"] and Eucinostomus gula, guild Zoobenthivore; EcoBase label Mojarra(Eucinostomus spp)) because they were modeled as one mojarra guild. Diet led by polychaetes (46%) and zooplankton (22.7%); Table 1 relative fish sample 0.25%. Trophic level 2.95 is the balanced source-model value (unrounded 2.9529). Biomass metric: 0.0282 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 23.6,
         "y": 78.6
@@ -253,7 +253,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.78,
       "functionalRole": "intermediate-consumer",
-      "description": "Diapterus mojarras. Functional group pooling the two gerreid species in paper Table 1 (group 16 printed name \"Diapterus spp.\": Diapterus auratus and Diapterus rhombeus, family Gerreidae, guild Omnivore; EcoBase label Mojarra(Diapterus spp)), modeled together as one guild. Zooplankton-based diet (41.3% zooplankton, 20% polychaetes, 20.9% detritus); Table 1 relative fish sample 8.61%. Trophic level 2.78 is the official balanced EcoBase tl (unrounded 2.7759). Biomass metric: 1.6121 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Zooplankton 41.3%, Detritus 20.9%, Polychaetes 20.0%, Epiphyton 5.9%, Microphytobenthos 5.9%, Shrimp 5.9%, Neritina virginia 0.1% (sum 1.000).",
+      "description": "Functional group pooling the two gerreid species in paper Table 1 (group 16 printed name \"Diapterus spp.\": Diapterus auratus and Diapterus rhombeus, family Gerreidae, guild Omnivore; EcoBase label Mojarra(Diapterus spp)), modeled together as one guild. Zooplankton-based diet (41.3% zooplankton, 20% polychaetes, 20.9% detritus); Table 1 relative fish sample 8.61%. Trophic level 2.78 is the balanced source-model value (unrounded 2.7759). Biomass metric: 1.6121 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 32.4,
         "y": 72.27
@@ -268,7 +268,7 @@
       "kind": "species",
       "trophicLevel": 3.21,
       "functionalRole": "intermediate-consumer",
-      "description": "Lutjanus jocu (dog snapper; paper Table 1 group 17 Snapper, family Lutjanidae, guild Piscivore/Zoobenthivore — the sole species listed for this compartment). Diet mixes fiddler crabs (42.3%), shrimp (36.0%), blue crabs (17.6%) and minor fish/detritus items; Table 1 relative fish sample 0.33%. Trophic level 3.21 is the official balanced EcoBase tl (unrounded 3.2135). Biomass metric: 0.0737 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Fiddler crabs 42.3%, Shrimp 36.0%, Blue crabs 17.6%, Detritus 1.7%, Diapterus mojarras 0.9%, Sardines 0.7%, Drum 0.5%, Neritina virginia 0.2%, Other catfish (Aspistor spp.) 0.0%, Sciades herzbergii 0.0% (sum 1.000).",
+      "description": "Lutjanus jocu (dog snapper; paper Table 1 group 17 Snapper, family Lutjanidae, guild Piscivore/Zoobenthivore — the sole species listed for this compartment). Diet mixes fiddler crabs (42.3%), shrimp (36.0%), blue crabs (17.6%) and minor fish/detritus items; Table 1 relative fish sample 0.33%. Trophic level 3.21 is the balanced source-model value (unrounded 3.2135). Biomass metric: 0.0737 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 41.2,
         "y": 88.28
@@ -286,7 +286,7 @@
       "kind": "species",
       "trophicLevel": 2.83,
       "functionalRole": "intermediate-consumer",
-      "description": "Sciades herzbergii (Pemecou sea catfish; paper Table 1 group 18 Pemecou sea catfish, family Ariidae, guild Zoobenthivore — sole species in compartment). Specialist on fiddler crabs (81.7% of diet, plus 17.7% detritus share in matrix); Table 1 relative fish sample 24.14% (highest in beach-seine sample). Trophic level 2.83 is the official balanced EcoBase tl (unrounded 2.8279). Biomass metric: 4.5735 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Fiddler crabs 81.7%, Detritus 17.7%, Blue crabs 0.3%, Neritina virginia 0.2%, Sardines 0.1%, Shrimp 0.1% (sum 1.000).",
+      "description": "Sciades herzbergii (Pemecou sea catfish; paper Table 1 group 18 Pemecou sea catfish, family Ariidae, guild Zoobenthivore — sole species in compartment). Specialist on fiddler crabs (81.7% of diet, plus 17.7% detritus share in matrix); Table 1 relative fish sample 24.14% (highest in beach-seine sample). Trophic level 2.83 is the balanced source-model value (unrounded 2.8279). Biomass metric: 4.5735 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 50.0,
         "y": 74.13
@@ -305,7 +305,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.9,
       "functionalRole": "intermediate-consumer",
-      "description": "Other catfish. Functional group pooling the two ariid species listed in paper Table 1 row 19 Others Catfish — verified directly on the rendered page image to be Aspistor luniscutis AND Aspistor quadriscutis (family Ariidae, guild Omnivore; note verified Stage-2 text quoted only A. quadriscutis, corrected here against page render). Diet led by fiddler crabs (65.1%) and detritus (18.4%); Table 1 relative fish sample 14.35%. Trophic level 2.90 is the official balanced EcoBase tl (unrounded 2.8959). Biomass metric: 1.7989 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Fiddler crabs 65.1%, Detritus 18.4%, Shrimp 5.0%, Sphoeroides testudineus 4.9%, Blue crabs 4.2%, Neritina virginia 2.3%, Anomalocardia brasilliana 0.0% (sum 1.000).",
+      "description": "Other catfish. Functional group pooling the two ariid species listed in paper Table 1 row 19 Others Catfish — verified directly on the rendered page image to be Aspistor luniscutis AND Aspistor quadriscutis (family Ariidae, guild Omnivore; note verified Stage-2 text quoted only A. quadriscutis, corrected here against page render). Diet led by fiddler crabs (65.1%) and detritus (18.4%); Table 1 relative fish sample 14.35%. Trophic level 2.90 is the balanced source-model value (unrounded 2.8959). Biomass metric: 1.7989 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 58.8,
         "y": 76.74
@@ -320,7 +320,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.2,
       "functionalRole": "intermediate-consumer",
-      "description": "Drum. Functional group pooling the two sciaenid species verified directly on rendered paper Table 1 row 20 Drum — Bairdiella ronchus and Menticirrhus americanus (family Sciaenidae, guild Zoobenthivore; page render confirms row 20 contains these two and row 21 Grunt contains Conodon nobilis + Pomadasys crocro). Diet of fiddler crabs (40.4%), shrimp (40%) and minor fish items; Table 1 relative fish sample 1.16%. Trophic level 3.20 is the official balanced EcoBase tl (unrounded 3.2029). Biomass metric: 0.1497 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Fiddler crabs 40.4%, Shrimp 40.0%, Zooplankton 6.3%, Flatfish 5.6%, Blue crabs 5.1%, Detritus 1.8%, Polychaetes 0.7%, Neritina virginia 0.1% (sum 1.000).",
+      "description": "Functional group pooling the two sciaenid species verified directly on rendered paper Table 1 row 20 Drum — Bairdiella ronchus and Menticirrhus americanus (family Sciaenidae, guild Zoobenthivore; page render confirms row 20 contains these two and row 21 Grunt contains Conodon nobilis + Pomadasys crocro). Diet of fiddler crabs (40.4%), shrimp (40%) and minor fish items; Table 1 relative fish sample 1.16%. Trophic level 3.20 is the balanced source-model value (unrounded 3.2029). Biomass metric: 0.1497 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 67.6,
         "y": 87.9
@@ -335,7 +335,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.27,
       "functionalRole": "intermediate-consumer",
-      "description": "Grunt. Functional group pooling Conodon nobilis and Pomadasys crocro [paper spelling verbatim] (paper Table 1 row 21 Grunt, family Haemulidae, guild Piscivore/Zoobenthivore — species assignment verified on rendered page image), modeled together. Diet dominated by shrimp (88.4%); Table 1 relative fish sample 0.68%. Trophic level 3.27 is the official balanced EcoBase tl (unrounded 3.2748). Biomass metric: 0.1173 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Shrimp 88.4%, Detritus 4.0%, Sardines 3.0%, Anomalocardia brasilliana 1.0%, Fiddler crabs 1.0%, Neritina virginia 1.0%, Flatfish 0.9%, Eucinostomus mojarras 0.3%, Sphoeroides testudineus 0.3%, Drum 0.1% (sum 1.000).",
+      "description": "Functional group pooling Conodon nobilis and Pomadasys crocro [paper spelling] (paper Table 1 row 21 Grunt, family Haemulidae, guild Piscivore/Zoobenthivore — species assignment verified on rendered page image), modeled together. Diet dominated by shrimp (88.4%); Table 1 relative fish sample 0.68%. Trophic level 3.27 is the balanced source-model value (unrounded 3.2748). Biomass metric: 0.1173 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 76.4,
         "y": 90.51
@@ -350,7 +350,7 @@
       "kind": "species",
       "trophicLevel": 2.21,
       "functionalRole": "primary-consumer",
-      "description": "Micropogonias furnieri (whitemouth croaker; paper Table 1 row 22 Croaker, family Sciaenidae, guild Omnivore — sole scientific name in compartment; assignment verified on page render). Detritus-heavy model diet (81.3% detritus, plus bivalves/shrimp/snails); Table 1 relative fish sample 2.56%. Trophic level 2.21 is the official balanced EcoBase tl (unrounded 2.2131). Biomass metric: 0.431 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Detritus 81.3%, Shrimp 7.8%, Anomalocardia brasilliana 5.2%, Neritina virginia 5.0%, Zooplankton 0.7% (sum 1.000).",
+      "description": "Micropogonias furnieri (whitemouth croaker; paper Table 1 row 22 Croaker, family Sciaenidae, guild Omnivore — sole scientific name in compartment; assignment verified on page render). Detritus-heavy model diet (81.3% detritus, plus bivalves/shrimp/snails); Table 1 relative fish sample 2.56%. Trophic level 2.21 is the balanced source-model value (unrounded 2.2131). Biomass metric: 0.431 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 94.0,
         "y": 51.05
@@ -368,7 +368,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.26,
       "functionalRole": "top-consumer",
-      "description": "Snook. Functional group pooling two centropomid species from paper Table 1 row 23 Snook — Centropomus undecimalis and Centropomus parallelus (family Centropomidae, guild Piscivore/Zoobenthivore), modeled as one top-estuarine predator compartment. Headline keystone group of Lira et al. (2018) per abstract Keystone Index and Mixed Trophic Impact. Broad diet of 19 in-web prey groups led by fiddler crabs (25.0%), blue crabs (15.7%) and shrimp (10.0%); Table 1 relative fish sample 21.64%. Trophic level 3.26 is the official balanced EcoBase tl (unrounded 3.2583). Biomass metric: 2.574 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Fiddler crabs 25.0%, Blue crabs 15.7%, Shrimp 10.0%, Detritus 8.9%, Zooplankton 5.7%, Flatfish 5.5%, Diapterus mojarras 4.9%, Other catfish (Aspistor spp.) 4.5%, Sciades herzbergii 4.3%, Sardines 3.1%, Neritina virginia 2.8%, Mullet 2.5%, Sphoeroides testudineus 1.7%, Anomalocardia brasilliana 1.5%, Drum 0.6%, Micropogonias furnieri 0.5%, Grunt 0.4%, Eucinostomus mojarras 0.2%, Jacks 0.1% (sum 0.979). Omitted per house convention without renormalization: external diet Import 2.10%.",
+      "description": "Functional group pooling two centropomid species from paper Table 1 row 23 Snook — Centropomus undecimalis and Centropomus parallelus (family Centropomidae, guild Piscivore/Zoobenthivore), modeled as one top-estuarine predator compartment. Headline keystone group of Lira et al. (2018) per abstract Keystone Index and Mixed Trophic Impact. Broad diet of 19 drawn prey groups led by fiddler crabs (25.0%), blue crabs (15.7%) and shrimp (10.0%); Table 1 relative fish sample 21.64%. Trophic level 3.26 is the balanced source-model value (unrounded 3.2583). Biomass metric: 2.574 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 2.10%.",
       "layout": {
         "x": 85.2,
         "y": 90.14
@@ -383,7 +383,7 @@
       "kind": "functional-group",
       "trophicLevel": 3.31,
       "functionalRole": "top-consumer",
-      "description": "Jacks (Jack). Functional group pooling Caranx hippos and Caranx latus (paper Table 1 row 24 Jack, family Carangidae, guild Piscivore), modeled as one top predator compartment; label \"Jack\" per paper Table 1/4 and abstract (EcoBase lowercase \"jack\"). Co-headline keystone alongside Snook in Lira et al. (2018) abstract (Keystone Index & MTI). Shrimp-dominated diet (39.2% shrimp, 16.4% fiddler crabs, 8.6% zooplankton, 7.2% flatfish); Table 1 relative fish sample 2.41%. Trophic level 3.31 is the official balanced EcoBase tl (unrounded 3.3127). Biomass metric: 0.2261 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: Shrimp 39.2%, Fiddler crabs 16.4%, Zooplankton 8.6%, Flatfish 7.2%, Sphoeroides testudineus 6.5%, Detritus 4.5%, Blue crabs 3.3%, Grunt 2.2%, Anomalocardia brasilliana 2.0%, Diapterus mojarras 2.0%, Drum 1.5%, Micropogonias furnieri 1.0%, Neritina virginia 0.6%, Sardines 0.4%, Eucinostomus mojarras 0.1%, Lutjanus jocu 0.1%, Mullet 0.0% (sum 0.957). Omitted per house convention without renormalization: external diet Import 4.30%.",
+      "description": "Jacks (Jack). Functional group pooling Caranx hippos and Caranx latus (paper Table 1 row 24 Jack, family Carangidae, guild Piscivore), modeled as one top predator compartment; label \"Jack\" per paper Table 1/4 and abstract (EcoBase lowercase \"jack\"). Co-headline keystone alongside Snook in Lira et al. (2018) abstract (Keystone Index & MTI). Shrimp-dominated diet (39.2% shrimp, 16.4% fiddler crabs, 8.6% zooplankton, 7.2% flatfish); Table 1 relative fish sample 2.41%. Trophic level 3.31 is the balanced source-model value (unrounded 3.3127). Biomass metric: 0.2261 t/km² wet weight (EcoBase domain biomass). Omitted per atlas convention without renormalization: external diet Import 4.30%.",
       "layout": {
         "x": 94.0,
         "y": 92.0
@@ -398,7 +398,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Detritus. Functional group representing the non-living organic-matter pool (paper Table 1 group 25 Detritus, TL 1.00), aggregating mangrove/estuarine detrital pathways into one compartment. Consumed directly or recycled via fiddler crabs (84.4%), polychaetes (39.1%), gastropods (37.0%) and many bivalve/shrimp/fish diets. Trophic level 1.00 (detritus compartment, official balanced EcoBase tl). Biomass metric: 2.76 t/km² wet weight (EcoBase domain biomass). Emitted in-web diet weights: none (sum 0.000).",
+      "description": "Functional group representing the non-living organic-matter pool (paper Table 1 group 25 Detritus, TL 1.00), aggregating mangrove/estuarine detrital pathways into one compartment. Consumed directly or recycled via fiddler crabs (84.4%), polychaetes (39.1%), gastropods (37.0%) and many bivalve/shrimp/fish diets. Trophic level 1.00 (detritus compartment, balanced source-model value). Biomass metric: 2.76 t/km² wet weight (EcoBase domain biomass).",
       "layout": {
         "x": 94.0,
         "y": 6.0

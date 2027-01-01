@@ -1,5 +1,5 @@
 # Verification: Spain (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/spain.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/spain.md`
 **Stance:** default-skeptical. Both Tier 1 candidates received a full check (citations chased to primary sources via Crossref/publisher; open full texts and supplements downloaded and read; raw-size claims counted against the sources; aggregation plans tested against the salmon rule). Tier 2 candidates received spot checks (citation + live database counts + matrix-location confirmation). Appendix items were citation-existence checks only. All DOIs resolved via Crossref; all Mangal counts were taken live from the API on 2026-12-02.
 
 ## Verdict table

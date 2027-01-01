@@ -1,6 +1,6 @@
 # Verification: Malaysia — terrestrial, freshwater, estuarine & surrounding marine waters (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/malaysia.md` (Stage-1 sweep dated 2026-11-22; moved to `implemented/researched/malaysia-research.md` on completion)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `implemented/verified/malaysia.md` (Stage-1 sweep dated 2026-11-22; moved to `implemented/researched/malaysia-research.md` on completion)
 **Stance:** research treated as wrong until proven right. Both Tier 1 networks were re-obtained live from the Mangal API in full (every node, every interaction) and independently cross-checked against the Netzschleuder Mangal mirror and the open Luczkovich et al. (2003) reproduction; appendix items citation- and abstract/PDF-checked only. All 6 ledger rows cross-checked against the research file — every row present and matching.
 
 ## Verdict table
@@ -40,6 +40,6 @@ Not re-verified item-by-item (rejects carry no build obligation), but the four n
 - 2 rows → `verified` (`nepenthes-albomarginata-web`, `nepenthes-ampullaria-web`; access upgraded ASSUMED→VERIFIED with live full-resolution matrix pulls; Mangal-mapping caveats recorded).
 - 4 rows → `confirmed (record only)` in the Verified column (tiers/gates unchanged); one bibliographic correction on `west-peninsular-malaysia-coast` (EcoBase 414 = Christensen 1972–73 registry model, not the Alias 1991 model).
 - No `blocked` rows added: the only access-restricted items are already appendix-gated by saturation/richness, so there is no Tier-1/2 reject to revisit.
-- Research file moved `researched/malaysia.md` → `implemented/researched/malaysia-research.md`; all 6 Researched-column paths updated.
+- Research file moved `implemented/verified/malaysia.md` → `implemented/researched/malaysia-research.md`; all 6 Researched-column paths updated.
 
 **Next:** run `/foodweb-implement` in a new chat for `nepenthes-albomarginata-web` (preferred single Malaysian pin; 20-node raw qualitative build; matrix = Mangal network 1449 cross-checked vs Luczkovich Fig. 3/Appendix A; keep source `original_name`s; decide whether the exact Pahang field site can be stated). Treat `nepenthes-ampullaria-web` as the pre-vetted fallback, not a companion build.

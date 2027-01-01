@@ -5,10 +5,18 @@ import { feature } from 'topojson-client'
 import type { FeatureCollection } from 'geojson'
 import type { Topology } from 'topojson-specification'
 
-import type { Biome, WebIndex, WebIndexEntry } from '@foodweb/schema'
+import type { Biome, WebIndex } from '@foodweb/schema'
 
 import landTopology from '@/assets/land-110m.json'
 import { BIOMES, BIOME_ORDER } from '@/lib/biomes'
+import { hoverCardLayout } from '@/lib/mapHover'
+import {
+  declutterMapPins,
+  MAP_HEIGHT,
+  MAP_WIDTH,
+  pinScale,
+  type DeclutteredPin,
+} from '@/lib/mapPins'
 import { colors, fonts } from '@/theme/tokens'
 
 /**
@@ -17,8 +25,6 @@ import { colors, fonts } from '@/theme/tokens'
  * server, no API keys, works fully offline and on GitHub Pages.
  */
 
-const MAP_WIDTH = 1000
-const MAP_HEIGHT = 500
 const MIN_ZOOM = 1
 const MAX_ZOOM = 5
 
@@ -29,148 +35,102 @@ const focusRing =
 const landTopo = landTopology as unknown as Topology
 const land = feature(landTopo, landTopo.objects.land) as unknown as FeatureCollection
 
-interface DeclutteredPin extends WebIndexEntry {
-  /** Display coordinates — true lat/lng unless fanned out of a coincident cluster. */
-  pin: [number, number]
-  /** True when the pin was nudged for legibility (clustered with another web). */
-  offset: boolean
-}
-
-/**
- * Spread pins that would overlap at world scale (e.g. Tuesday Lake and Little
- * Rock Lake, ~0.25° apart) around their shared center so each stays hoverable.
- * Offsets are display-only and only applied within a coincident cluster.
- */
-function declutter(webs: WebIndexEntry[]): DeclutteredPin[] {
-  const groups = new Map<string, WebIndexEntry[]>()
-  for (const entry of webs) {
-    const key = `${entry.lat.toFixed(1)}:${entry.lng.toFixed(1)}`
-    const list = groups.get(key) ?? []
-    list.push(entry)
-    groups.set(key, list)
-  }
-  const pins: DeclutteredPin[] = []
-  for (const group of groups.values()) {
-    if (group.length === 1) {
-      const [entry] = group
-      pins.push({ ...entry, pin: [entry.lng, entry.lat], offset: false })
-      continue
-    }
-    const centerLat = group.reduce((sum, e) => sum + e.lat, 0) / group.length
-    const centerLng = group.reduce((sum, e) => sum + e.lng, 0) / group.length
-    const radius = 1.8 // degrees — keeps clustered lakes a few px apart at default zoom
-    group.forEach((entry, i) => {
-      const angle = (2 * Math.PI * i) / group.length - Math.PI / 2
-      pins.push({
-        ...entry,
-        pin: [centerLng + radius * Math.cos(angle), centerLat + radius * Math.sin(angle)],
-        offset: true,
-      })
-    })
-  }
-  return pins.sort((a, b) => a.name.localeCompare(b.name))
-}
-
 function MapPin({
   pin,
+  zoom,
   dimmed,
   onHover,
 }: {
   pin: DeclutteredPin
+  zoom: number
   dimmed: boolean
   onHover: (id: string | null) => void
 }) {
   const navigate = useNavigate()
   const hue = colors.biome[pin.biome]
-  const open = () => navigate(`/web/${pin.id}`)
+  const open = () => {
+    if (!dimmed) navigate(`/web/${pin.id}`)
+  }
 
   return (
     <Marker coordinates={pin.pin}>
-      <g
-        role="button"
-        tabIndex={dimmed ? -1 : 0}
-        aria-hidden={dimmed}
-        aria-label={`Open the ${pin.name} food web`}
-        className="cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-canopy"
-        opacity={dimmed ? 0.15 : 1}
-        onClick={open}
-        onKeyDown={(event) => {
-          if (event.key === 'Enter' || event.key === ' ') {
-            event.preventDefault()
-            open()
-          }
-        }}
-        onMouseEnter={() => onHover(pin.id)}
-        onMouseLeave={() => onHover(null)}
-        onFocus={() => onHover(pin.id)}
-        onBlur={() => onHover(null)}
-      >
-        {/* invisible generous hit area */}
-        <circle r={15} fill="transparent" />
-        {/* pin body in the biome hue, with a paper ring for contrast on land */}
-        <circle r={7} fill={hue} stroke={colors.panel} strokeWidth={1.5} />
-        <circle r={2.5} fill={colors.panel} />
+      <g transform={`scale(${pinScale(zoom)})`}>
+        <g
+          role="button"
+          tabIndex={dimmed ? -1 : 0}
+          aria-hidden={dimmed}
+          aria-label={`Open the ${pin.name} food web`}
+          className="cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-canopy"
+          opacity={dimmed ? 0.15 : 1}
+          pointerEvents={dimmed ? 'none' : 'auto'}
+          onClick={open}
+          onKeyDown={(event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault()
+              open()
+            }
+          }}
+          onMouseEnter={() => onHover(pin.id)}
+          onMouseLeave={() => onHover(null)}
+          onFocus={() => onHover(pin.id)}
+          onBlur={() => onHover(null)}
+        >
+          <circle r={8} fill="transparent" />
+          <circle r={6} fill={hue} stroke={colors.panel} strokeWidth={1.5} />
+          <circle r={2.5} fill={colors.panel} />
+        </g>
       </g>
     </Marker>
   )
 }
 
 /**
- * Break a location string into card-width lines: at the first comma when
- * possible, so "Serengeti National Park, Tanzania" becomes two tidy lines.
- */
-function locationLines(location: string): string[] {
-  if (location.length <= 34) return [location]
-  const comma = location.indexOf(',')
-  if (comma > 0 && comma <= 36) {
-    const rest = location.slice(comma + 1).trim()
-    return rest ? [location.slice(0, comma + 1), rest] : [location]
-  }
-  return [location.slice(0, 36).trimEnd() + '…']
-}
-
-/**
  * Hover/focus card for a pin, drawn in pure SVG (foreignObject content is
- * unreliable inside transformed SVG in some engines). Scales with the map.
+ * unreliable inside transformed SVG in some engines). Counter-scaled with the pins.
  */
-function HoverCard({ pin }: { pin: DeclutteredPin }) {
-  const lines = locationLines(pin.location)
-  const note = pin.offset ? 11 : 0
-  const height = 74 + (lines.length - 1) * 11 + note
-  // Flip the card below the pin at high latitudes so it never clips off the map's top edge.
-  const top = pin.pin[1] > 35 ? 14 : -height - 14
+function HoverCard({ pin, zoom }: { pin: DeclutteredPin; zoom: number }) {
+  const layout = hoverCardLayout(pin)
 
   return (
-    <g pointerEvents="none">
+    <g className="map-hover-card" pointerEvents="none" transform={`scale(${pinScale(zoom)})`}>
       <rect
-        x={-100}
-        y={top}
+        x={layout.x}
+        y={layout.top}
         width={200}
-        height={height}
+        height={layout.height}
         rx={10}
         fill={colors.panel}
         stroke={colors.hairline}
         strokeWidth={1}
       />
-      <text
-        x={-86}
-        y={top + 19}
-        fontFamily={fonts.heading.join(', ')}
-        fontSize={13.5}
-        fontWeight={600}
-        fill={colors.ink}
-      >
-        {pin.name}
-      </text>
-      {lines.map((line, i) => (
-        <text key={i} x={-86} y={top + 35 + i * 11} fontSize={9.5} fill={colors.muted}>
+      {layout.nameLines.map((line, i) => (
+        <text
+          key={i}
+          x={layout.x + 14}
+          y={layout.top + 19 + i * 15}
+          fontFamily={fonts.heading.join(', ')}
+          fontSize={13.5}
+          fontWeight={600}
+          fill={colors.ink}
+        >
           {line}
         </text>
       ))}
-      <circle cx={-83} cy={top + height - 15} r={2.5} fill={colors.canopy} />
+      {layout.locationLines.map((line, i) => (
+        <text
+          key={i}
+          x={layout.x + 14}
+          y={layout.top + 35 + layout.nameHeight + i * 11}
+          fontSize={9.5}
+          fill={colors.muted}
+        >
+          {line}
+        </text>
+      ))}
+      <circle cx={layout.x + 17} cy={layout.top + layout.height - 15} r={2.5} fill={colors.canopy} />
       <text
-        x={-77}
-        y={top + height - 12}
+        x={layout.x + 23}
+        y={layout.top + layout.height - 12}
         fontSize={8}
         fontWeight={600}
         letterSpacing={0.8}
@@ -179,8 +139,8 @@ function HoverCard({ pin }: { pin: DeclutteredPin }) {
         {pin.provenance === 'empirical' ? 'EMPIRICAL STUDY' : 'CURATED COMPOSITE'}
       </text>
       <text
-        x={86}
-        y={top + height - 12}
+        x={layout.x + 186}
+        y={layout.top + layout.height - 12}
         fontSize={8.5}
         textAnchor="end"
         fill={colors.inkSoft}
@@ -188,7 +148,13 @@ function HoverCard({ pin }: { pin: DeclutteredPin }) {
         {pin.nodeCount} groups
       </text>
       {pin.offset && (
-        <text x={-86} y={top + height - 26} fontSize={8} fontStyle="italic" fill={colors.muted}>
+        <text
+          x={layout.x + 14}
+          y={layout.top + layout.height - 26}
+          fontSize={8}
+          fontStyle="italic"
+          fill={colors.muted}
+        >
           representative point
         </text>
       )}
@@ -299,7 +265,7 @@ export function MapLanding({ index }: { index: WebIndex }) {
   // how zoom buttons and reset apply their changes.
   const [viewEpoch, setViewEpoch] = useState(0)
 
-  const pins = useMemo(() => declutter(index.webs), [index.webs])
+  const pins = useMemo(() => declutterMapPins(index.webs), [index.webs])
   const filtering = activeBiomes.size > 0
   const hovered = pins.find((pin) => pin.id === hoveredId) ?? null
 
@@ -367,23 +333,30 @@ export function MapLanding({ index }: { index: WebIndex }) {
                 ))
               }
             </Geographies>
-            {pins.map((pin) => (
-              <MapPin
-                key={pin.id}
-                pin={pin}
-                dimmed={filtering && !activeBiomes.has(pin.biome)}
-                onHover={setHoveredId}
-              />
-            ))}
+            {[...pins]
+              .sort((a, b) => {
+                const aDimmed = filtering && !activeBiomes.has(a.biome)
+                const bDimmed = filtering && !activeBiomes.has(b.biome)
+                return Number(aDimmed) - Number(bDimmed)
+              })
+              .map((pin) => (
+                <MapPin
+                  key={pin.id}
+                  pin={pin}
+                  zoom={view.zoom}
+                  dimmed={filtering && !activeBiomes.has(pin.biome)}
+                  onHover={setHoveredId}
+                />
+              ))}
             {hovered && (!filtering || activeBiomes.has(hovered.biome)) && (
               <Marker coordinates={hovered.pin}>
-                <HoverCard pin={hovered} />
+                <HoverCard pin={hovered} zoom={view.zoom} />
               </Marker>
             )}
           </ZoomableGroup>
         </ComposableMap>
 
-        <div className="absolute right-3 top-3 flex flex-col items-end gap-1.5">
+        <div className="flex items-center justify-end gap-1.5 border-t border-hairline p-2">
           <div className="flex overflow-hidden rounded-lg border border-hairline shadow-sm shadow-ink/5">
             <ZoomButton
               label="Zoom out"

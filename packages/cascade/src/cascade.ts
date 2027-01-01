@@ -78,6 +78,8 @@ export interface CascadeFinalState {
   /** Highest loss state the node reached, or null if it was only released. */
   loss: CascadeLossState | null
   released: boolean
+  /** Documented diet share lost after the complete cascade; null for release-only nodes. */
+  dietLostPct: number | null
 }
 
 export interface CascadeResult {
@@ -135,6 +137,7 @@ function summaryText(
   name: string,
   state: CascadeNodeState,
   dietLostPct: number | null,
+  nonLiving: boolean,
 ): string {
   // Sub-1% losses are real but must not read as "lost 0%".
   const pct =
@@ -151,7 +154,9 @@ function summaryText(
     case 'collapsed':
       return `${name} collapsed: lost ${pct} of its food supply → secondary extinction.`
     case 'released':
-      return `${name}, released from predation, would likely increase.`
+      return nonLiving
+        ? `Less of the ${name.toLowerCase()} would be eaten.`
+        : `${name}, released from predation, would likely increase.`
   }
 }
 
@@ -193,7 +198,7 @@ export function simulateRemoval(
   const summary: CascadeSummaryLine[] = []
 
   const finalFor = (id: string): CascadeFinalState =>
-    (finalStates[id] ??= { loss: null, released: false })
+    (finalStates[id] ??= { loss: null, released: false, dietLostPct: null })
 
   // Wave 1 is driven by the removal; later waves by the previous collapses.
   let drivers: { ids: string[]; cause: string } = {
@@ -252,7 +257,12 @@ export function simulateRemoval(
         wave: index,
         nodeId: effect.nodeId,
         state: effect.state,
-        text: summaryText(nameOf(effect.nodeId), effect.state, effect.dietLostPct),
+        text: summaryText(
+            nameOf(effect.nodeId),
+            effect.state,
+            effect.dietLostPct,
+            nodeById.get(effect.nodeId)?.functionalRole === 'detritus',
+          ),
       })
     }
 
@@ -265,6 +275,10 @@ export function simulateRemoval(
           ? `${nameOf(newCollapses[0])} collapsed`
           : `${newCollapses.map(nameOf).join(' and ')} collapsed`,
     }
+  }
+
+  for (const [id, state] of Object.entries(finalStates)) {
+    if (state.loss) state.dietLostPct = round6(lostPct(id, gone))
   }
 
   summary.push({ wave: -1, nodeId: null, state: null, text: CASCADE_DISCLAIMER })

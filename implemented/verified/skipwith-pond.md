@@ -1,6 +1,6 @@
 # Verification — Skipwith Pond, North Yorkshire, England (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/skipwith-pond-research.md` (moved from `researched/skipwith-pond.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Warren 1989 citation and cheddar `SkipwithPond` existence confirmed; no matrix opened then).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/skipwith-pond-research.md` (moved from `implemented/verified/skipwith-pond.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Warren 1989 citation and cheddar `SkipwithPond` existence confirmed; no matrix opened then).
 
 ## Verdict table
 

@@ -1,6 +1,6 @@
 # Verification: Lithuania — Stage 2 adversarial fact-check
 
-**Verified:** 2026-12-05 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `verified/lithuania-research.md` (moved from `researched/lithuania.md`; Stage-1 sweep dated 2026-12-05)
+**Verified:** 2026-12-05 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `blocked/lithuania-research.md` (moved from `blocked/lithuania.md`; Stage-1 sweep dated 2026-12-05)
 **Stance:** research treated as wrong until proven right. All checks run fresh against primary sources, live APIs and repository deposits; nothing taken from the research file's own claims.
 
 ## Verdict table
@@ -40,7 +40,7 @@ None. The sweep's negative results are consistent with what I saw: EcoBase's onl
 - 4 rows → `confirmed (record only)` in Verified column (appendix candidates; tiers unchanged).
 - 6 rows → `rejected — confirmed` in Verified column.
 - No new `blocked` rows: nothing rejected for paywall/access reasons that a library login would fix (the one access quirk — Dryad 401 — has a working open mirror).
-- Research file moved `researched/lithuania.md` → `verified/lithuania-research.md`; ledger Researched paths updated.
+- Research file moved `blocked/lithuania.md` → `blocked/lithuania-research.md`; ledger Researched paths updated.
 
 **Next:** run /foodweb-implement in a new chat only if the user accepts an explicitly labelled potential-link metaweb for `lithuanian-tetrapod-metaweb`; otherwise park Lithuania. If estuarine coverage ever reopens, the 23-group 2015 Curonian model is the first appendix candidate to promote.
 
@@ -48,7 +48,7 @@ None. The sweep's negative results are consistent with what I saw: EcoBase's onl
 
 ## Stage-3 outcome (2026-12-14) — parked in `blocked/`
 
-- `lithuanian-tetrapod-metaweb` → **`blocked`** (see `lithuanian-tetrapod-metaweb (blocked)` in `ECOSYSTEMS.md`). No web JSON was built.
-- **Blocking gate:** the Maiorano et al. (2013) 300 m distribution layer upscaled to 10 × 10 km cells (`MASTER.bin10000_opthab_tresh0.Rdata`) required by the verified spec to select a source-defined Lithuanian species pool was never deposited in any public archive (absent from TETRA-EU, O'Connor 2020, Maiorano 2013 SI, Galiana 2021, Mestre 2025, and O'Connor 2024's Zenodo `10.5281/zenodo.10679902`, whose R code references it at an un-deposited local path). Substituting IUCN/GBIF layers is not permitted under the verified spec.
+- `lithuanian-tetrapod-metaweb` was **`blocked`** at this stage. No web JSON was built.
+- **Original blocking gate (superseded):** the required species-presence layer was reported as undeposited. The layer was later located as `MASTER.bin10000_allhab_tresh0.Rdata` in Galiana et al. 2022's `data-empirical-nar.zip` (Dryad `10.5061/dryad.zcrjdfndg`), and that all-habitat version was accepted for the Azerbaijan web. The current ledger row is ready to build using the same layer and a composite potential-link label; verify the archive and Lithuanian pool before implementation.
 - **Additional Stage-3 findings:** count skew reconciled (O'Connor 2020 §2.2: 883 basal + intermediate + 40 top = 1,136 interacting species); 24 adult-matrix taxa lack SBM groups; 910/1,164 adult-matrix taxa (78.2%) have zero tetrapod prey (no producers/detritus/invertebrates/fish in TETRA-EU); 46-group pooling produces 100%-density links between generalist predator groups (wolf+fox g42, eagle-owl g46) and 8+ other groups each.
-- **Revisit conditions:** (1) author deposit of the Maiorano-2013 10-km species-presence layer or per-ecoregion species lists (or an explicit human ruling on an alternative distribution layer); (2) human ruling accepting a clearly labelled potential-link composite and a sourced basal-resource layer; or (3) estuarine saturation reopening, in which case promote `curonian-lagoon-linked-npzd-ewe` (23 groups, open Table 2 matrix).
+- **Implementation conditions:** download and verify the Galiana all-habitat layer, construct the Lithuanian pool without substitute GBIF/IUCN ranges, and retain a clearly labelled potential-link composite with a sourced basal-resource layer. The separate estuarine saturation issue no longer blocks `curonian-lagoon-linked-npzd-ewe`; assess it on its own merits if selected.

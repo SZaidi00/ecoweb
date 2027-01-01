@@ -1,6 +1,6 @@
 # Verification — Tasmania & Australian Alps (Stage 2 of 3)
 
-**Verified:** 2026-12-22 · **Research file:** `implemented/researched/aus-tasmania-alps-research.md` (originally `researched/aus-tasmania-alps.md` → `verified/aus-tasmania-alps-research.md`; archived from `verified/` at Stage 3 on 2026-12-26).
+**Verified:** 2026-12-22 · **Research file:** `implemented/researched/aus-tasmania-alps-research.md` (originally `implemented/verified/aus-tasmania-alps.md` → `implemented/researched/aus-tasmania-alps-research.md`; archived from `verified/` at Stage 3 on 2026-12-26).
 
 ## Verdict table
 

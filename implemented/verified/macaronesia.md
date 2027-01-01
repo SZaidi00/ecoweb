@@ -1,6 +1,6 @@
 # Verification — Macaronesia (Azores, Madeira, Canary Islands, Cape Verde) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/macaronesia-research.md` (moved from `researched/macaronesia.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/macaronesia-research.md` (moved from `implemented/verified/macaronesia.md`)
 
 All 4 Tier 2 candidates survive: full diet matrices (EcoBase) or full edge lists (GATEWAy) were re-downloaded and audited cell-by-cell/edge-by-edge, not only spot-checked. Live `ecobase.ecopath.org` / Agrocampus hosts are unreachable (per Stage-2 checks on 2026-12-24); matrices below were verified from the pinned GitHub mirror of official EcoBase SOAP responses (`idocarmel1/GlobalPPREstimation@7b2989fa…`), cross-checked against publisher paper full text, tables, and abstracts. None of these candidates is yet implemented (`data/webs/` has no Azores, Madeira, Canary, or Cape Verde web).
 

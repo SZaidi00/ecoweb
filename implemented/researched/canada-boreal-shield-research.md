@@ -1,9 +1,9 @@
 # Region: Canada — Boreal forest & Canadian Shield (gap-fill sweep)
 **Researched:** 2026-11-23 · **Status:** complete (Stage 1 — awaiting independent verification)
 
-**Scope:** Canada's boreal forest and Canadian Shield, with terrestrial and belowground systems prioritized. This is the pending “Boreal forest & Canadian Shield” sub-region named in `ECOSYSTEMS.md` §9, not a whole-Canada sweep. Excluded to avoid duplication: Yukon and the Kluane food-web literature already covered by `researched/tundra-boreal.md`; Arctic tundra; Arctic/sub-Arctic seas; Prairie saline wetlands and the grassland–parkland interior; Pacific, Atlantic and Gulf coasts; and southern Great Lakes lowlands. Aquatic finds inside the boreal/Shield boundary are recorded but cannot be promoted while freshwater is saturated. Pollination, seed-dispersal and host–parasitoid-only networks are outside the current product surface.
+**Scope:** Canada's boreal forest and Canadian Shield, with terrestrial and belowground systems prioritized. This is the pending “Boreal forest & Canadian Shield” sub-region named in `ECOSYSTEMS.md` §9, not a whole-Canada sweep. Excluded to avoid duplication: Yukon and the Kluane food-web literature already covered by `implemented/verified/tundra-boreal.md`; Arctic tundra; Arctic/sub-Arctic seas; Prairie saline wetlands and the grassland–parkland interior; Pacific, Atlantic and Gulf coasts; and southern Great Lakes lowlands. Aquatic finds inside the boreal/Shield boundary are recorded but cannot be promoted while freshwater is saturated. Pollination, seed-dispersal and host–parasitoid-only networks are outside the current product surface.
 
-**Previous records:** Canada already has `bylot-island-tundra` and `kluane-boreal-forest` in `researched/tundra-boreal.md`, prairie records in `researched/north-america-great-plains.md`, and marine records in `verified/arctic-marine-research.md`. None is re-scored here. No existing file covers this boreal/Shield sub-region and no verified or implemented columns were changed.
+**Previous records:** Canada already has `bylot-island-tundra` and `kluane-boreal-forest` in `implemented/verified/tundra-boreal.md`, prairie records in `implemented/verified/north-america-great-plains.md`, and marine records in `implemented/researched/arctic-marine-research.md`. None is re-scored here. No existing file covers this boreal/Shield sub-region and no verified or implemented columns were changed.
 
 **Repo context at sweep time:** 16 live webs in `data/webs/index.json`: marine 6 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, wetland 1, desert 1, boreal forest 0. Six pins are in North America, so geography scores are 2 rather than 3 for strong Canadian candidates that fill a new biome, and 1 for aquatic or out-of-scope systems. Wetland and non-grassland terrestrial candidates remain eligible.
 
@@ -50,7 +50,7 @@ Searches were run 2026-11-23. Query strings below are recorded verbatim. A zero-
 
 ### Ecopath / EcoBase publications and aquatic models
 
-- Broad queries: `"Canadian Shield" Ecopath food web diet matrix`; `site:ecobase.ecopath.org "Great Bear Lake"`; `site:ecobase.ecopath.org "Great Slave Lake"` → no additional in-scope terrestrial model. The only boreal-terrestrial EcoBase lead remains Kluane, already recorded in `researched/tundra-boreal.md`.
+- Broad queries: `"Canadian Shield" Ecopath food web diet matrix`; `site:ecobase.ecopath.org "Great Bear Lake"`; `site:ecobase.ecopath.org "Great Slave Lake"` → no additional in-scope terrestrial model. The only boreal-terrestrial EcoBase lead remains Kluane, already recorded in `implemented/verified/tundra-boreal.md`.
 - Great Bear queries: `"Trophic relationships in Great Bear Lake using the Ecopath model" groups`; `"Great Bear Lake" "18 functional groups" Ecopath` → the open 2015 report itself resolves the model as **13**, not 18, functional groups.
 - Great Slave queries: `"A mass-balanced Ecopath model of Great Slave Lake" groups diet matrix`; `"A mass-balanced Ecopath model of Great Slave Lake" Janjua Tallman Howland 2014`; `"Great Slave Lake" "23 functional groups" Ecopath`; `Janjua Tallman 2015 "A mass-balanced Ecopath model of Great Slave Lake" "Can. Tech. Rep."`; `"A mass-balanced Ecopath model of Great Slave Lake" "3138" OR "3140" OR "3141" OR "3142"` → the open report's Methods resolves **19**, not 23, functional groups. No report number is asserted here.
 - Both reports print weighted diet matrices, but freshwater saturation is decisive. Great Bear additionally fails the 15-node minimum and cannot be repaired by aggregation.
@@ -148,7 +148,7 @@ Searches were run 2026-11-23. Query strings below are recorded verbatim. A zero-
 
 ## Rejected in sweep
 
-- **Kluane boreal forest and southwestern-Yukon carrion/scavenging datasets** — already covered by `researched/tundra-boreal.md`; carcass visitation is also a partial subweb, not the Kluane community matrix. No duplicate candidate row.
+- **Kluane boreal forest and southwestern-Yukon carrion/scavenging datasets** — already covered by `implemented/verified/tundra-boreal.md`; carcass visitation is also a partial subweb, not the Kluane community matrix. No duplicate candidate row.
 - **Duffin Creek seasonal macroinvertebrate webs, Ontario** — genuine Mangal networks and primary citation, but southern Great Lakes lowlands are outside scope and freshwater is saturated.
 - **Offshore Lake Ontario 1987–1991 and 2001–2005 webs** — genuine two-period Mangal record, but outside the boreal/Shield target and freshwater-saturated.
 - **Boreal Shield lake stable-isotope, mercury and fish-gut DNA studies** — trophic position, isotope niches or predator-specific diets, not complete community edge matrices; freshwater saturation also applies.

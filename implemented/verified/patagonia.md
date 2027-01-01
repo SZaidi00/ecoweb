@@ -1,5 +1,5 @@
 # Verification: Patagonia (Stage 2)
-**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `researched/patagonia.md`
+**Verified:** 2026-11-12 · **Verifier:** adversarial pass over `implemented/researched/patagonia.md`
 **Stance:** default-skeptical; the single Tier 2 candidate received a **full matrix-level check** (GitHub repo downloaded, `Interaction list.xlsx` parsed independently, every quoted number recomputed) because its access claim was ASSUMED and it is the only actionable candidate in the file; appendix items were citation-checked only (Crossref + deposit-resolution level); the two pre-rejected candidates' citations were confirmed and their Stage 1 rejection rationales re-affirmed.
 
 ## Verdict table

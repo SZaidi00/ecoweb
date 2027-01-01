@@ -61,6 +61,13 @@ export const speciesEntryOccurrenceSchema = z
   })
   .strict()
 
+const relatedPageSchema = z
+  .object({
+    slug: idSchema,
+    name: z.string().min(1),
+  })
+  .strict()
+
 /** data/species/entries/<slug>.json — one grouped species across webs. */
 export const speciesEntrySchema = z
   .object({
@@ -71,6 +78,7 @@ export const speciesEntrySchema = z
     sourceWeb: idSchema,
     externalLinks: externalLinksSchema.optional(),
     notes: z.array(z.string().min(1)).optional(),
+    relatedPages: z.array(relatedPageSchema).min(1).optional(),
     occurrences: z.array(speciesEntryOccurrenceSchema),
   })
   .strict()

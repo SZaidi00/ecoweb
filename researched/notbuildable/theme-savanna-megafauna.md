@@ -12,7 +12,7 @@
   - `Laikipia OR "Mpala" OR "Ol Pejeta" OR Amboseli OR Hluhluwe-iMfolozi Ecopath OR "food web model" savanna trophic groups diet matrix`
 
 ## Not buildable
-- **Gorongosa and multi-site herbivore diets** (Pansu et al. 2019, Dryad 63tj806; PMC9436339, Dryad brv15dvcj): plants and herbivores only, no predators. Two trophic levels fail the structure gate. Already noted in `researched/malawi-mozambique-interior.md`.
+- **Gorongosa and multi-site herbivore diets** (Pansu et al. 2019, Dryad 63tj806; PMC9436339, Dryad brv15dvcj): plants and herbivores only, no predators. Two trophic levels fail the structure gate. Already noted in `implemented/verified/malawi-mozambique-interior.md`.
 - **Laikipia:** excellent exclosure and wild-dog cascade studies, but no community matrix.
 
 ## Lead, not opened

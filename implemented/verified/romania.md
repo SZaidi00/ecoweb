@@ -1,5 +1,5 @@
 # Verification: Romania (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/romania.md` (consumed as `verified/romania-research.md`)
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `implemented/verified/romania.md` (consumed as `implemented/researched/romania-research.md`)
 **Stance:** default-skeptical; both Tier 2 candidates were chased to the primary source and, for `rasca-forest-soil-webs`, the actual figshare deposit was downloaded and parsed cell-by-cell; appendix candidates got record-only checks; Stage-1 rejections got citation-level + abstract-level spot checks.
 
 ## Verdict table

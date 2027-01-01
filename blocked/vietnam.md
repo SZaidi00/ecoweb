@@ -1,6 +1,6 @@
 # Vietnam — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/vietnam.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `blocked/vietnam-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `blocked/vietnam.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `blocked/vietnam-research.md`)
 **Ledger cross-check:** both claimed rows exist in `ECOSYSTEMS.md` §11 and match the research file (`sw-vietnam-shelf-ecopath` Tier 2 score 8; `mekong-delta-coastal-ecopath` `rejected (14 groups; richness)`). Part D row `vietnam` confirmed in `REGION-CANDIDATES.md:362` (lead `SW Viet Nam coast (EcoBase 318)` at line 195). Neighbouring web `gulf-of-thailand` is already implemented (`data/webs/marine/gulf-of-thailand.json`, 25 nodes, pin 10.5, 101.0).
 **Stance:** research treated as wrong until proven right. Because Vietnam's only surviving candidate is a single 15-group Ecopath model, its full diet matrix and balanced outputs were parsed and reconciled beyond Tier-2 minimum spot-check depth; the Christensen et al. (2003) chapter was obtained and read (Stage 1 had not opened it), and Van et al. (2010) was re-downloaded and re-read.
 

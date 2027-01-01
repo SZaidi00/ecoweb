@@ -1,7 +1,7 @@
 # Region: Finland — terrestrial, freshwater and coastal Baltic systems
 **Researched:** 2026-11-23 · **Status:** complete (Stage 1 — NOT BUILDABLE under current gates; parked)
 
-**Scope:** Finland as one country-scale target: boreal forest and forest-floor systems, lakes, and Finnish coastal Baltic waters including Åland. The existing circumpolar `kevo-mountain-birch` appendix record was not re-swept or duplicated; its host–parasitoid scope verdict in `researched/tundra-boreal.md` remains unchanged. Whole-Baltic models already in the ledger (`baltic-sea-ecopath`) and models for Swedish, Norwegian or Russian waters without a resolved Finnish local web were excluded rather than relabeled as Finnish.
+**Scope:** Finland as one country-scale target: boreal forest and forest-floor systems, lakes, and Finnish coastal Baltic waters including Åland. The existing circumpolar `kevo-mountain-birch` appendix record was not re-swept or duplicated; its host–parasitoid scope verdict in `implemented/verified/tundra-boreal.md` remains unchanged. Whole-Baltic models already in the ledger (`baltic-sea-ecopath`) and models for Swedish, Norwegian or Russian waters without a resolved Finnish local web were excluded rather than relabeled as Finnish.
 
 **Repo context at sweep time:** 16 webs live; no implemented Finnish pin. Biome saturation: marine 6 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, wetland 1, desert 1. Boreal forest remains empty, making a resolved Finnish terrestrial web the only plausible unsaturated route.
 
@@ -109,7 +109,7 @@ Scores use the five rubric criteria in order: data, story, geography, aggregatio
 
 ### Other rejected or out-of-scope leads
 
-- **Kevo mountain-birch moth–parasitoid system** — already appendix in `researched/tundra-boreal.md`; host–parasitoid surface and absence of a whole-community matrix remain decisive. No duplicate ledger row was added.
+- **Kevo mountain-birch moth–parasitoid system** — already appendix in `implemented/verified/tundra-boreal.md`; host–parasitoid surface and absence of a whole-community matrix remain decisive. No duplicate ledger row was added.
 - **Whole-Baltic Harvey/Sandberg/Tomczak models** — existing `baltic-sea-ecopath` candidate or broad pelagic carbon models, not independent Finnish local webs. No duplicate row was added.
 - **Berg & Bengtsson (2007) soil variability** — main field system is a Dutch Scots-pine forest; a Finnish comparison citation does not make it a resolved Finnish web.
 - **Garrison et al. (2022) long-term benthic networks** — 26 monitoring stations are on the Swedish coast, not Finland.

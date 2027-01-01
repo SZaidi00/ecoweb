@@ -1,6 +1,6 @@
 # Verification — South Africa estuaries & KwaZulu-Natal / Eastern Cape coast (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/south-africa-estuaries-research.md` (moved from `researched/south-africa-estuaries.md`) · **Ledger:** rows 1006–1010 and 1013 of `ECOSYSTEMS.md` matched the research file (2 Tier 2, 4 appendix; Stage 1's `Mangal 931` frugivory rejection is not ledgered here and stays rejected — frugivory-only fails trophic-structure gate).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/south-africa-estuaries-research.md` (moved from `implemented/verified/south-africa-estuaries.md`) · **Ledger:** rows 1006–1010 and 1013 of `ECOSYSTEMS.md` matched the research file (2 Tier 2, 4 appendix; Stage 1's `Mangal 931` frugivory rejection is not ledgered here and stays rejected — frugivory-only fails trophic-structure gate).
 
 **Environment / access difference from Stage 1:** the proxy 403 blocks Stage 1 hit on `www.int-res.com` and `pure.iiasa.ac.at` did **not** occur locally — direct `curl` (200) downloaded the Baird & Ulanowicz 1993 PDF (1.4 MB), Gerber et al. 2024 PDF (6.9 MB, IIASA repository), the Gerber Elsevier supplement `mmc1.docx` via `ars.els-cdn.com`, and **both** UCT thesis PDFs. Local-retry for those three sources is **resolved** here. PLOS ONE main HTML and S1–S3 supporting `.docx` files and the Mangal v2 API also fetched directly (200).
 

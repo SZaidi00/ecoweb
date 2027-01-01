@@ -41,4 +41,4 @@
   - **Reason:** 10 groups, below 15, and not disseminated.
 
 ## Forwarded
-- **Algoa Bay Ecopath** (UCT thesis, `open.uct.ac.za` blocked) → addendum in `researched/south-africa-estuaries.md`.
+- **Algoa Bay Ecopath** (UCT thesis, `open.uct.ac.za` blocked) → addendum in `implemented/verified/south-africa-estuaries.md`.
