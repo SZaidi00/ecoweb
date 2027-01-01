@@ -13,7 +13,7 @@
       "Brose, U. 2018. GlobAL daTabasE of traits and food Web Architecture (GATEWAy), version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756; CC BY 4.0 mirror: https://networks.skewed.de/net/gateway_foodwebs"
     ],
     "sourceUrl": "https://networks.skewed.de/net/gateway_foodwebs",
-    "licenseNote": "The component has 490 source nodes and 16,041 unique directed consumer-to-resource links; every source node is assigned to exactly one of the 25 exhibited nodes, with no unmapped taxa. The curator-defined taxonomy/guild partition is stated in every pooled node's description. A pooled link exists if at least one source link joins its member taxa; 2181 source links within a pool are omitted, leaving all 164 edges qualitative because GATEWAy supplies presence/absence feeding records rather than diet fractions. Every source link cites Jacob et al. (2011); interaction types are 10,829 predacious, 4,929 herbivorous and 283 detritivorous, while the methodology field is blank throughout this component. Trophic levels were recomputed from the finished pooled graph by iterative prey-averaged structural recursion with producers and detritus fixed at 1, then rounded to two decimals; 24 source-supported pooled links run from a higher to a lower computed level because the graph contains omnivory and cycles. Reuse requires citing Jacob et al. (2011) and Brose (2018) under CC BY 4.0.",
+    "licenseNote": "The component has 490 source nodes and 16,041 unique directed consumer-to-resource links; every source node is assigned to exactly one of the 25 exhibited nodes, with no unmapped taxa. The curator-defined taxonomy/guild partition is stated in every pooled node's description. A pooled link exists if at least one source link joins its member taxa; 2181 source links within a pool are omitted, leaving all 164 edges qualitative because GATEWAy supplies presence/absence feeding records rather than diet fractions. Every source link cites Jacob et al. (2011); interaction types are 10,829 predacious, 4,929 herbivorous and 283 detritivorous, while the methodology field is blank throughout this component. Trophic levels were recomputed from the finished pooled graph by iterative prey-averaged structural recursion with producers and detritus fixed at 1, then rounded to two decimals; 24 source-supported pooled links run from a higher to a lower computed level because the graph contains omnivory and cycles. Because a pooled link is drawn whenever any member of one pool eats any member of another, and every drawn link counts equally, these levels describe the pooled drawing rather than each animal's measured position, and many run high (for example Antarctic krill 3.87 and killer whale 6.55). The primary-producer pool is drawn eating detritus and other zooplankton because some taxa in that pool are recorded in GATEWAy as consumers; which taxa they are has not been rechecked against the source file. Reuse requires citing Jacob et al. (2011) and Brose (2018) under CC BY 4.0.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-31"
   },
@@ -24,7 +24,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Phytodetritus and sediment at the base of detrital food chains. Functional group pooling the two non-living source compartments, Phytodetritus and Sediment, because this exhibit uses one detrital food base.",
+      "description": "Phytodetritus and sediment at the base of detrital food chains. Functional group pooling the two non-living source compartments, Phytodetritus and Sediment, because this web uses one detrital food base.",
       "layout": {
         "x": 29.0,
         "y": 5.0
@@ -36,7 +36,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Microscopic algae and other source taxa labelled primary producers, including diatoms, Phaeocystis antarctica and silicoflagellates. Functional group pooling 64 separately resolved GATEWAy taxa; the copy does not supply a sea-ice/open-water partition, so this rebuild does not invent one.",
+      "description": "Microscopic algae and other source taxa labelled primary producers, including diatoms, Phaeocystis antarctica and silicoflagellates. Functional group pooling 64 separately resolved GATEWAy taxa; the copy does not split them into sea-ice and open-water algae, so neither does this web.",
       "layout": {
         "x": 71.0,
         "y": 5.0
@@ -147,7 +147,7 @@
       "kind": "functional-group",
       "trophicLevel": 5.01,
       "functionalRole": "intermediate-consumer",
-      "description": "Forty shelf and bottom fishes omitted by the old exhibit, including Dissostichus mawsoni, Champsocephalus gunnari, icefishes, Trematomus species, plunderfishes, dragonfishes, eelpouts and rattails. Functional group pooling every remaining ectotherm-vertebrate source taxon after Antarctic silverfish and the seven mesopelagic fishes are separated.",
+      "description": "Forty shelf and bottom fishes, including Dissostichus mawsoni, Champsocephalus gunnari, icefishes, Trematomus species, plunderfishes, dragonfishes, eelpouts and rattails. Functional group pooling every remaining ectotherm-vertebrate source taxon after Antarctic silverfish and the seven mesopelagic fishes are separated.",
       "layout": {
         "x": 50.0,
         "y": 70.0
@@ -222,7 +222,7 @@
       "kind": "species",
       "trophicLevel": 5.66,
       "functionalRole": "intermediate-consumer",
-      "description": "Adélie penguin (Pygoscelis adeliae), retained as a single source-resolved species. The rebuilt links follow its GATEWAy feeding and predator records after pooling.",
+      "description": "Adélie penguin (Pygoscelis adeliae), retained as a single source-resolved species. Its links follow its GATEWAy feeding and predator records after pooling.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
       },
@@ -240,7 +240,7 @@
       "kind": "species",
       "trophicLevel": 5.75,
       "functionalRole": "intermediate-consumer",
-      "description": "Crabeater seal (Lobodon carcinophaga), retained as a single source-resolved species. Its rebuilt diet follows the source, including krill, fishes, cephalopods and other invertebrate pools where recorded.",
+      "description": "Crabeater seal (Lobodon carcinophaga), retained as a single source-resolved species. Its diet follows the source, including krill, fishes, cephalopods and other invertebrate pools where recorded.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Crabeater_seal"
       },
@@ -255,7 +255,7 @@
       "kind": "species",
       "trophicLevel": 5.79,
       "functionalRole": "top-consumer",
-      "description": "Emperor penguin (Aptenodytes forsteri), retained as a single source-resolved species. The rebuilt web now carries its source-recorded links to the 40-fish benthic and shelf pool as well as other prey.",
+      "description": "Emperor penguin (Aptenodytes forsteri), retained as a single source-resolved species. The web carries its source-recorded links to the 40-fish benthic and shelf pool as well as other prey.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Emperor_penguin"
       },
@@ -282,7 +282,7 @@
       "kind": "species",
       "trophicLevel": 5.79,
       "functionalRole": "top-consumer",
-      "description": "Sperm whale (Physeter macrocephalus), retained as a single source-resolved species. Its rebuilt links follow the GATEWAy component, including cephalopods, fishes and other recorded prey pools.",
+      "description": "Sperm whale (Physeter macrocephalus), retained as a single source-resolved species. Its links follow the GATEWAy component, including cephalopods, fishes and other recorded prey pools.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Sperm_whale"
       },
@@ -309,7 +309,7 @@
       "kind": "species",
       "trophicLevel": 5.95,
       "functionalRole": "top-consumer",
-      "description": "Leopard seal (Hydrurga leptonyx), retained as a single source-resolved species. Unsupported penguin and crabeater-seal prey links from the old exhibit are absent; source-recorded fishes, cephalopods, krill, invertebrates and Antarctic fur seal are represented through their pools.",
+      "description": "Leopard seal (Hydrurga leptonyx), retained as a single source-resolved species. Its source-recorded prey (fishes, cephalopods, krill, other invertebrates and Antarctic fur seal) are drawn through their pools.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Leopard_seal"
       },
@@ -324,7 +324,7 @@
       "kind": "species",
       "trophicLevel": 5.98,
       "functionalRole": "top-consumer",
-      "description": "Weddell seal, entered as Leptonychotes weddelli in GATEWAy and retained as a single source-resolved species. Its rebuilt feeding links include the restored benthic and shelf fishes.",
+      "description": "Weddell seal, entered as Leptonychotes weddelli in GATEWAy and retained as a single source-resolved species. Its feeding links include the benthic and shelf fishes.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Weddell_seal"
       },
@@ -339,7 +339,7 @@
       "kind": "species",
       "trophicLevel": 6.55,
       "functionalRole": "top-consumer",
-      "description": "Killer whale (Orcinus orca), retained as a single source-resolved species. Its rebuilt prey list follows GATEWAy; the old unsupported emperor-penguin link is absent.",
+      "description": "Killer whale (Orcinus orca), retained as a single source-resolved species. Its prey list follows GATEWAy.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Killer_whale"
       },
