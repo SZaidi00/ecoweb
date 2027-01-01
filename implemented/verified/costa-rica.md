@@ -1,5 +1,5 @@
 # Verification: Costa Rica (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/costa-rica.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/costa-rica.md`
 **Stance:** default-skeptical. Both Tier 1 candidates received full checks: primary PDFs downloaded from the Revista de Biología Tropical archive and read (Wolff et al. 1998; Wolff, Hartmann & Koch 1996; Wolff 2006), every DOI chased through Crossref/doi.org, EcoBase registry records re-opened, Mangal API re-queried live with node/link counts re-counted for all five carrion/*Heliconia* networks. Appendix items were citation-existence checks via Crossref plus bonus Mangal counts.
 
 ## Verdict table

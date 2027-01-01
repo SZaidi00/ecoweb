@@ -13,7 +13,7 @@ Tier 1.
     (−25.97, 32.99; 45–58 nodes each) were seen here and are left for that sweep.
 
 **Overlap read first:**
-- `researched/lake-malawi.md`: the whole-lake Nsiku and GATEWAy web.
+- `implemented/verified/lake-malawi.md`: the whole-lake Nsiku and GATEWAy web.
 - `researched/notbuildable/tanzania.md` l.51: it saw the three Fryer networks (1465–1467) but found them out of its
   Tanzania scope, so they were never ledgered.
 

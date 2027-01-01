@@ -1,6 +1,6 @@
 {
   "webCount": 249,
-  "entryCount": 3724,
+  "entryCount": 3608,
   "entries": [
     {
       "slug": "15-spined-stickleback",
@@ -518,12 +518,17 @@
       "name": "African threadfin",
       "kind": "species",
       "webs": [
-        "bamboung"
+        "bamboung",
+        "nokoue-lagoon-ecopath"
       ],
       "occurrences": [
         {
           "web": "bamboung",
           "node": "threadfin"
+        },
+        {
+          "web": "nokoue-lagoon-ecopath",
+          "node": "giant-african-threadfin"
         }
       ]
     },
@@ -1163,21 +1168,12 @@
       "name": "Amoebae",
       "kind": "functional-group",
       "webs": [
-        "hainich-beech-soil",
         "shortgrass-prairie"
       ],
       "occurrences": [
         {
-          "web": "hainich-beech-soil",
-          "node": "protists"
-        },
-        {
           "web": "shortgrass-prairie",
           "node": "amoebae"
-        },
-        {
-          "web": "shortgrass-prairie",
-          "node": "flagellates"
         }
       ]
     },
@@ -1257,6 +1253,7 @@
         "es-george-amphibian-pond-web",
         "great-slave-lake",
         "lough-hyne",
+        "middle-parana-floodplain",
         "potter-cove",
         "tapong-bay-lagoon-ecopath",
         "veta-la-palma-wetland",
@@ -1283,6 +1280,10 @@
         {
           "web": "lough-hyne",
           "node": "amphipods"
+        },
+        {
+          "web": "middle-parana-floodplain",
+          "node": "hyalella-curvispina"
         },
         {
           "web": "potter-cove",
@@ -1491,6 +1492,7 @@
       "webs": [
         "apalachicola-bay-ewe",
         "mae-klong-estuary",
+        "northern-benguela",
         "pacific-upwelling-plankton-web",
         "visayan-sea-ewe"
       ],
@@ -1502,6 +1504,10 @@
         {
           "web": "mae-klong-estuary",
           "node": "anchovies"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "anchovy"
         },
         {
           "web": "pacific-upwelling-plankton-web",
@@ -1571,20 +1577,6 @@
         {
           "web": "karnataka-arabian-sea",
           "node": "anchovies"
-        }
-      ]
-    },
-    {
-      "slug": "anchovy",
-      "name": "Anchovy",
-      "kind": "life-stage-group",
-      "webs": [
-        "northern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-benguela",
-          "node": "anchovy"
         }
       ]
     },
@@ -1668,9 +1660,14 @@
       "name": "Anemones, corals & hydroids",
       "kind": "functional-group",
       "webs": [
+        "gom-seep-macrobenthos",
         "lough-hyne"
       ],
       "occurrences": [
+        {
+          "web": "gom-seep-macrobenthos",
+          "node": "sea-anemone"
+        },
         {
           "web": "lough-hyne",
           "node": "cnidarians"
@@ -1947,6 +1944,30 @@
         {
           "web": "southern-scotia-sea-web",
           "node": "notolepis-barracudina"
+        }
+      ]
+    },
+    {
+      "slug": "antarctic-krill",
+      "name": "Antarctic krill",
+      "kind": "species",
+      "webs": [
+        "potter-cove",
+        "south-georgia-krill-foodweb",
+        "weddell-sea"
+      ],
+      "occurrences": [
+        {
+          "web": "potter-cove",
+          "node": "antarctic-krill"
+        },
+        {
+          "web": "south-georgia-krill-foodweb",
+          "node": "antarctic-krill"
+        },
+        {
+          "web": "weddell-sea",
+          "node": "antarctic-krill"
         }
       ]
     },
@@ -2420,26 +2441,17 @@
       "name": "Arapaima (pirarucu)",
       "kind": "species",
       "webs": [
+        "sitios-novos-reservoir",
         "tapajos-river"
-      ],
-      "occurrences": [
-        {
-          "web": "tapajos-river",
-          "node": "arapaima"
-        }
-      ]
-    },
-    {
-      "slug": "arapaima-gigas-pirarucu",
-      "name": "Arapaima gigas (pirarucu)",
-      "kind": "species",
-      "webs": [
-        "sitios-novos-reservoir"
       ],
       "occurrences": [
         {
           "web": "sitios-novos-reservoir",
           "node": "arapaima-gigas"
+        },
+        {
+          "web": "tapajos-river",
+          "node": "arapaima"
         }
       ]
     },
@@ -2504,14 +2516,23 @@
       "name": "Arctic char",
       "kind": "species",
       "webs": [
-        "baffin-bay",
-        "hudson-bay"
+        "baffin-bay"
       ],
       "occurrences": [
         {
           "web": "baffin-bay",
           "node": "arctic-char"
-        },
+        }
+      ]
+    },
+    {
+      "slug": "arctic-char-atlantic-salmon",
+      "name": "Arctic char & Atlantic salmon",
+      "kind": "functional-group",
+      "webs": [
+        "hudson-bay"
+      ],
+      "occurrences": [
         {
           "web": "hudson-bay",
           "node": "salmonids"
@@ -2669,7 +2690,7 @@
     {
       "slug": "argentine-hake",
       "name": "Argentine hake",
-      "kind": "species",
+      "kind": "functional-group",
       "webs": [
         "rio-de-la-plata",
         "san-jorge-gulf"
@@ -2682,20 +2703,6 @@
         {
           "web": "san-jorge-gulf",
           "node": "hake"
-        }
-      ]
-    },
-    {
-      "slug": "argentine-shortfin-squid-illex-argentinus",
-      "name": "Argentine shortfin squid (Illex argentinus)",
-      "kind": "species",
-      "webs": [
-        "falkland-shelf-squid-ewe"
-      ],
-      "occurrences": [
-        {
-          "web": "falkland-shelf-squid-ewe",
-          "node": "argentine-shortfin-squid"
         }
       ]
     },
@@ -2765,9 +2772,14 @@
       "name": "Armado chancho (Pterodoras granulosus)",
       "kind": "species",
       "webs": [
+        "itaipu-reservoir",
         "middle-parana-floodplain"
       ],
       "occurrences": [
+        {
+          "web": "itaipu-reservoir",
+          "node": "pterodoras-granulosus"
+        },
         {
           "web": "middle-parana-floodplain",
           "node": "pterodoras-granulosus"
@@ -2779,17 +2791,12 @@
       "name": "Armoured oribatid mites",
       "kind": "functional-group",
       "webs": [
-        "hainich-beech-soil",
-        "shortgrass-prairie"
+        "hainich-beech-soil"
       ],
       "occurrences": [
         {
           "web": "hainich-beech-soil",
           "node": "armoured-oribatids"
-        },
-        {
-          "web": "shortgrass-prairie",
-          "node": "cryptostigmatic-mites"
         }
       ]
     },
@@ -3115,6 +3122,7 @@
         "baltic-sea",
         "barents-sea",
         "celtic-sea-shelf",
+        "eastern-chukchi-sea",
         "faroe-shelf-ecopath",
         "icelandic-waters-ecopath",
         "north-sea-1981-ecopath",
@@ -3132,6 +3140,10 @@
         {
           "web": "celtic-sea-shelf",
           "node": "cod"
+        },
+        {
+          "web": "eastern-chukchi-sea",
+          "node": "cods"
         },
         {
           "web": "faroe-shelf-ecopath",
@@ -3162,20 +3174,6 @@
         {
           "web": "eastern-scotian-shelf-1980",
           "node": "atlantic-cod"
-        }
-      ]
-    },
-    {
-      "slug": "atlantic-horse-mackerel",
-      "name": "Atlantic horse mackerel",
-      "kind": "species",
-      "webs": [
-        "celtic-sea-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "celtic-sea-shelf",
-          "node": "horse-mackerel"
         }
       ]
     },
@@ -4168,23 +4166,14 @@
       "name": "Barracudas & needlefish",
       "kind": "functional-group",
       "webs": [
-        "bamboung"
+        "bamboung",
+        "danajon-reef"
       ],
       "occurrences": [
         {
           "web": "bamboung",
           "node": "barracudas"
-        }
-      ]
-    },
-    {
-      "slug": "barracudas-needlefishes",
-      "name": "Barracudas & needlefishes",
-      "kind": "functional-group",
-      "webs": [
-        "danajon-reef"
-      ],
-      "occurrences": [
+        },
         {
           "web": "danajon-reef",
           "node": "barracudas-needlefishes"
@@ -5431,26 +5420,13 @@
       ]
     },
     {
-      "slug": "benthic-producer",
-      "name": "Benthic producer",
-      "kind": "functional-group",
-      "webs": [
-        "lake-qiandaohu"
-      ],
-      "occurrences": [
-        {
-          "web": "lake-qiandaohu",
-          "node": "benthic-producer"
-        }
-      ]
-    },
-    {
       "slug": "benthic-producers",
       "name": "Benthic producers",
       "kind": "functional-group",
       "webs": [
         "celestun-lagoon",
         "java-sea",
+        "lake-qiandaohu",
         "lake-victoria",
         "northern-south-china-sea-1970",
         "sene-gambian-shelf",
@@ -5464,6 +5440,10 @@
         {
           "web": "java-sea",
           "node": "benthic-producers"
+        },
+        {
+          "web": "lake-qiandaohu",
+          "node": "benthic-producer"
         },
         {
           "web": "lake-victoria",
@@ -5615,28 +5595,19 @@
       ]
     },
     {
-      "slug": "benthopelagic-fish",
-      "name": "Benthopelagic fish",
+      "slug": "benthopelagic-fishes",
+      "name": "Benthopelagic fishes",
       "kind": "functional-group",
       "webs": [
-        "northern-south-china-sea-1970"
+        "northern-south-china-sea-1970",
+        "tasmanian-seamounts",
+        "zuari-estuary-ecopath"
       ],
       "occurrences": [
         {
           "web": "northern-south-china-sea-1970",
           "node": "benthopelagic-fish"
-        }
-      ]
-    },
-    {
-      "slug": "benthopelagic-fishes",
-      "name": "Benthopelagic fishes",
-      "kind": "functional-group",
-      "webs": [
-        "tasmanian-seamounts",
-        "zuari-estuary-ecopath"
-      ],
-      "occurrences": [
+        },
         {
           "web": "tasmanian-seamounts",
           "node": "benthopelagic-fishes"
@@ -6446,23 +6417,14 @@
       "name": "Bladder wrack",
       "kind": "species",
       "webs": [
-        "plymouth-rockpool-webs"
+        "plymouth-rockpool-webs",
+        "san-simon-bay"
       ],
       "occurrences": [
         {
           "web": "plymouth-rockpool-webs",
           "node": "bladder-wrack"
-        }
-      ]
-    },
-    {
-      "slug": "bladderwrack-fucus-vesiculosus",
-      "name": "Bladderwrack (Fucus vesiculosus)",
-      "kind": "species",
-      "webs": [
-        "san-simon-bay"
-      ],
-      "occurrences": [
+        },
         {
           "web": "san-simon-bay",
           "node": "fucus-vesiculosus"
@@ -6547,7 +6509,10 @@
         "apalachicola-bay-ewe",
         "barnegat-bay-ewe",
         "chassahowitzka-spring-river-ecopath",
-        "chesapeake-bay"
+        "chesapeake-bay",
+        "crystal-river-power-plant-web",
+        "pamlico-oligohaline-web",
+        "sirinhaem-estuary"
       ],
       "occurrences": [
         {
@@ -6565,19 +6530,7 @@
         {
           "web": "chesapeake-bay",
           "node": "blue-crab"
-        }
-      ]
-    },
-    {
-      "slug": "blue-crabs",
-      "name": "Blue crabs",
-      "kind": "functional-group",
-      "webs": [
-        "crystal-river-power-plant-web",
-        "pamlico-oligohaline-web",
-        "sirinhaem-estuary"
-      ],
-      "occurrences": [
+        },
         {
           "web": "crystal-river-power-plant-web",
           "node": "blue-crabs"
@@ -6904,22 +6857,8 @@
       ]
     },
     {
-      "slug": "boga-schizodon-borellii",
-      "name": "Boga (Schizodon borellii)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "schizodon-borellii"
-        }
-      ]
-    },
-    {
-      "slug": "boga-de-la-laguna-leporinus-obtusidens",
-      "name": "Boga de la laguna (Leporinus obtusidens)",
+      "slug": "boga-megaleporinus-obtusidens",
+      "name": "Boga (Megaleporinus obtusidens)",
       "kind": "species",
       "webs": [
         "middle-parana-floodplain"
@@ -7036,29 +6975,6 @@
       ]
     },
     {
-      "slug": "bottom-estuarine-fish",
-      "name": "Bottom & estuarine fish",
-      "kind": "functional-group",
-      "webs": [
-        "culbin-sands-lagoon",
-        "ythan-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "culbin-sands-lagoon",
-          "node": "pomatoschistus-microps"
-        },
-        {
-          "web": "culbin-sands-lagoon",
-          "node": "pomatoschistus-minutus"
-        },
-        {
-          "web": "ythan-estuary",
-          "node": "bottom-fish"
-        }
-      ]
-    },
-    {
       "slug": "bottom-shore-fishes",
       "name": "Bottom & shore fishes",
       "kind": "functional-group",
@@ -7106,7 +7022,8 @@
       "kind": "functional-group",
       "webs": [
         "eastern-chukchi-sea",
-        "french-frigate-shoals"
+        "french-frigate-shoals",
+        "ythan-estuary"
       ],
       "occurrences": [
         {
@@ -7116,6 +7033,10 @@
         {
           "web": "french-frigate-shoals",
           "node": "bottom-fishes"
+        },
+        {
+          "web": "ythan-estuary",
+          "node": "bottom-fish"
         }
       ]
     },
@@ -7220,6 +7141,7 @@
       "webs": [
         "chesapeake-bay",
         "lake-texoma-cove-web",
+        "leyte-gulf-reef-ecopath",
         "tapong-bay-lagoon-ecopath",
         "upper-mississippi-dam19-web"
       ],
@@ -7233,25 +7155,15 @@
           "node": "bottom-feeding-fish"
         },
         {
+          "web": "leyte-gulf-reef-ecopath",
+          "node": "bottom-feeding-fish"
+        },
+        {
           "web": "tapong-bay-lagoon-ecopath",
           "node": "bottom-feeding-fish"
         },
         {
           "web": "upper-mississippi-dam19-web",
-          "node": "bottom-feeding-fish"
-        }
-      ]
-    },
-    {
-      "slug": "bottom-feeding-fishes",
-      "name": "Bottom-feeding fishes",
-      "kind": "functional-group",
-      "webs": [
-        "leyte-gulf-reef-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "leyte-gulf-reef-ecopath",
           "node": "bottom-feeding-fish"
         }
       ]
@@ -7710,25 +7622,33 @@
     {
       "slug": "bristle-worms",
       "name": "Bristle worms",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "burgess-shale-web",
+        "guaymas-seep-clam-bed",
         "gulf-of-gabes-ecopath",
         "lough-hyne",
         "madeira-tidepool-webs",
         "maputo-tide-pool-webs",
+        "mondego-benthic",
         "pagasitikos-gulf-ecopath",
         "plymouth-rockpool-webs",
         "san-diego-sand-bottom-web",
+        "st-lawrence-tide-pool-pp2i3",
         "st-marks-seagrass-web",
         "tapong-bay-lagoon-ecopath",
         "thermaikos-gulf-ecopath",
-        "xinhuwei-estuary-dolphin-ecopath"
+        "xinhuwei-estuary-dolphin-ecopath",
+        "ythan-estuary"
       ],
       "occurrences": [
         {
           "web": "burgess-shale-web",
           "node": "bristle-worms"
+        },
+        {
+          "web": "guaymas-seep-clam-bed",
+          "node": "nereis-sandersi"
         },
         {
           "web": "gulf-of-gabes-ecopath",
@@ -7747,6 +7667,10 @@
           "node": "bristle-worms"
         },
         {
+          "web": "mondego-benthic",
+          "node": "ragworm"
+        },
+        {
           "web": "pagasitikos-gulf-ecopath",
           "node": "bristle-worms"
         },
@@ -7757,6 +7681,10 @@
         {
           "web": "san-diego-sand-bottom-web",
           "node": "bristle-worms"
+        },
+        {
+          "web": "st-lawrence-tide-pool-pp2i3",
+          "node": "hediste-diversicolor"
         },
         {
           "web": "st-marks-seagrass-web",
@@ -7773,6 +7701,10 @@
         {
           "web": "xinhuwei-estuary-dolphin-ecopath",
           "node": "bristle-worms"
+        },
+        {
+          "web": "ythan-estuary",
+          "node": "nereis-diversicolor"
         }
       ]
     },
@@ -8013,6 +7945,25 @@
         {
           "web": "santa-barbara-kelp-forest",
           "node": "brown-pelican"
+        }
+      ]
+    },
+    {
+      "slug": "brown-shrimp",
+      "name": "Brown shrimp",
+      "kind": "species",
+      "webs": [
+        "culbin-sands-lagoon",
+        "mondego-benthic"
+      ],
+      "occurrences": [
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "crangon-crangon"
+        },
+        {
+          "web": "mondego-benthic",
+          "node": "brown-shrimp"
         }
       ]
     },
@@ -8342,26 +8293,17 @@
       "name": "Caddisflies",
       "kind": "functional-group",
       "webs": [
+        "freeling-springs",
         "upper-peirce-reservoir"
-      ],
-      "occurrences": [
-        {
-          "web": "upper-peirce-reservoir",
-          "node": "trichoptera"
-        }
-      ]
-    },
-    {
-      "slug": "caddisfly-triplectides-australis",
-      "name": "Caddisfly (Triplectides australis)",
-      "kind": "species",
-      "webs": [
-        "freeling-springs"
       ],
       "occurrences": [
         {
           "web": "freeling-springs",
           "node": "caddisfly"
+        },
+        {
+          "web": "upper-peirce-reservoir",
+          "node": "trichoptera"
         }
       ]
     },
@@ -8409,26 +8351,13 @@
       ]
     },
     {
-      "slug": "calanoid-copepod-arctodiaptomus-salinus",
-      "name": "Calanoid copepod (Arctodiaptomus salinus)",
-      "kind": "species",
-      "webs": [
-        "los-monegros-salt-lakes"
-      ],
-      "occurrences": [
-        {
-          "web": "los-monegros-salt-lakes",
-          "node": "arctodiaptomus-salinus"
-        }
-      ]
-    },
-    {
       "slug": "calanoid-copepods",
       "name": "Calanoid copepods",
       "kind": "functional-group",
       "webs": [
         "bridge-brook-lake",
         "culbin-sands-lagoon",
+        "los-monegros-salt-lakes",
         "ythan-estuary"
       ],
       "occurrences": [
@@ -8439,6 +8368,10 @@
         {
           "web": "culbin-sands-lagoon",
           "node": "calanoid-copepods"
+        },
+        {
+          "web": "los-monegros-salt-lakes",
+          "node": "arctodiaptomus-salinus"
         },
         {
           "web": "ythan-estuary",
@@ -8457,6 +8390,20 @@
         {
           "web": "southern-scotia-sea-web",
           "node": "calanus-calanoides-copepods"
+        }
+      ]
+    },
+    {
+      "slug": "calanus-copepods",
+      "name": "Calanus copepods",
+      "kind": "functional-group",
+      "webs": [
+        "baffin-bay"
+      ],
+      "occurrences": [
+        {
+          "web": "baffin-bay",
+          "node": "calanus"
         }
       ]
     },
@@ -9206,10 +9153,16 @@
       "name": "Catfish",
       "kind": "functional-group",
       "webs": [
+        "ebrie-lagoon-ecopath",
         "golfo-dulce",
-        "laguna-de-bay-fishpen-ecopath"
+        "laguna-de-bay-fishpen-ecopath",
+        "mae-klong-estuary"
       ],
       "occurrences": [
+        {
+          "web": "ebrie-lagoon-ecopath",
+          "node": "catfishes"
+        },
         {
           "web": "golfo-dulce",
           "node": "catfish"
@@ -9217,21 +9170,6 @@
         {
           "web": "laguna-de-bay-fishpen-ecopath",
           "node": "catfish"
-        }
-      ]
-    },
-    {
-      "slug": "catfishes",
-      "name": "Catfishes",
-      "kind": "functional-group",
-      "webs": [
-        "ebrie-lagoon-ecopath",
-        "mae-klong-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "ebrie-lagoon-ecopath",
-          "node": "catfishes"
         },
         {
           "web": "mae-klong-estuary",
@@ -9370,6 +9308,7 @@
         "northern-california-current-webs",
         "northern-oman-sea",
         "northern-south-china-sea-1970",
+        "portuguese-continental-shelf",
         "potter-cove",
         "rocas-atoll-reef",
         "san-jorge-gulf",
@@ -9454,6 +9393,10 @@
         {
           "web": "northern-south-china-sea-1970",
           "node": "cephalopods"
+        },
+        {
+          "web": "portuguese-continental-shelf",
+          "node": "squids-octopus"
         },
         {
           "web": "potter-cove",
@@ -10895,7 +10838,17 @@
         {
           "web": "newfoundland-labrador-shelf-1985",
           "node": "large-cod"
-        },
+        }
+      ]
+    },
+    {
+      "slug": "cod-35-cm-2",
+      "name": "Cod \u2264 35 cm",
+      "kind": "functional-group",
+      "webs": [
+        "newfoundland-labrador-shelf-1985"
+      ],
+      "occurrences": [
         {
           "web": "newfoundland-labrador-shelf-1985",
           "node": "small-cod"
@@ -10927,20 +10880,6 @@
         {
           "web": "western-channel-ecopath",
           "node": "cod-whiting-hake"
-        }
-      ]
-    },
-    {
-      "slug": "cods",
-      "name": "Cods",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-chukchi-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "eastern-chukchi-sea",
-          "node": "cods"
         }
       ]
     },
@@ -11202,7 +11141,8 @@
         "laguna-de-bay-fishpen-ecopath",
         "lake-hayq",
         "lake-qiandaohu",
-        "lake-trichonis-ecopath"
+        "lake-trichonis-ecopath",
+        "veta-la-palma-wetland"
       ],
       "occurrences": [
         {
@@ -11224,17 +11164,7 @@
         {
           "web": "lake-trichonis-ecopath",
           "node": "common-carp"
-        }
-      ]
-    },
-    {
-      "slug": "common-carp-cyprinus-carpio",
-      "name": "Common carp (Cyprinus carpio)",
-      "kind": "species",
-      "webs": [
-        "veta-la-palma-wetland"
-      ],
-      "occurrences": [
+        },
         {
           "web": "veta-la-palma-wetland",
           "node": "c-carpio"
@@ -11322,6 +11252,20 @@
         {
           "web": "oxshott-pine-insect-web",
           "node": "common-flower-bug"
+        }
+      ]
+    },
+    {
+      "slug": "common-goby",
+      "name": "Common goby",
+      "kind": "species",
+      "webs": [
+        "culbin-sands-lagoon"
+      ],
+      "occurrences": [
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "pomatoschistus-microps"
         }
       ]
     },
@@ -11621,7 +11565,6 @@
       "name": "Copepods",
       "kind": "functional-group",
       "webs": [
-        "baffin-bay",
         "eastern-bering-sea",
         "eastern-chukchi-sea",
         "gironde-estuary",
@@ -11641,10 +11584,6 @@
         "western-bering-sea"
       ],
       "occurrences": [
-        {
-          "web": "baffin-bay",
-          "node": "calanus"
-        },
         {
           "web": "eastern-bering-sea",
           "node": "copepods"
@@ -11983,9 +11922,14 @@
       "name": "Cormorant & grey heron",
       "kind": "functional-group",
       "webs": [
+        "lake-trichonis-ecopath",
         "ythan-estuary"
       ],
       "occurrences": [
+        {
+          "web": "lake-trichonis-ecopath",
+          "node": "great-cormorant"
+        },
         {
           "web": "ythan-estuary",
           "node": "piscivorous-birds"
@@ -12095,23 +12039,14 @@
       "name": "Coyote",
       "kind": "species",
       "webs": [
-        "chihuahuan-rabbit-carrion"
+        "chihuahuan-rabbit-carrion",
+        "gulf-of-california-islands"
       ],
       "occurrences": [
         {
           "web": "chihuahuan-rabbit-carrion",
           "node": "coyote"
-        }
-      ]
-    },
-    {
-      "slug": "coyote-canis-latrans",
-      "name": "Coyote (Canis latrans)",
-      "kind": "species",
-      "webs": [
-        "gulf-of-california-islands"
-      ],
-      "occurrences": [
+        },
         {
           "web": "gulf-of-california-islands",
           "node": "coyote"
@@ -12301,23 +12236,14 @@
       "name": "Crabs & mantis shrimp",
       "kind": "functional-group",
       "webs": [
-        "gulf-of-gabes-ecopath"
+        "gulf-of-gabes-ecopath",
+        "san-jorge-gulf"
       ],
       "occurrences": [
         {
           "web": "gulf-of-gabes-ecopath",
           "node": "crabs-mantis-shrimp"
-        }
-      ]
-    },
-    {
-      "slug": "crabs-mantis-shrimps",
-      "name": "Crabs & mantis shrimps",
-      "kind": "functional-group",
-      "webs": [
-        "san-jorge-gulf"
-      ],
-      "occurrences": [
+        },
         {
           "web": "san-jorge-gulf",
           "node": "crabs"
@@ -12855,20 +12781,6 @@
       ]
     },
     {
-      "slug": "croaker",
-      "name": "Croaker",
-      "kind": "functional-group",
-      "webs": [
-        "pamlico-oligohaline-web"
-      ],
-      "occurrences": [
-        {
-          "web": "pamlico-oligohaline-web",
-          "node": "croaker"
-        }
-      ]
-    },
-    {
       "slug": "croakers",
       "name": "Croakers",
       "kind": "functional-group",
@@ -12877,7 +12789,8 @@
         "ebrie-lagoon-ecopath",
         "mae-klong-estuary",
         "ne-venezuela-shelf-ecopath",
-        "northern-south-china-sea-1970"
+        "northern-south-china-sea-1970",
+        "pamlico-oligohaline-web"
       ],
       "occurrences": [
         {
@@ -12899,6 +12812,10 @@
         {
           "web": "northern-south-china-sea-1970",
           "node": "croakers"
+        },
+        {
+          "web": "pamlico-oligohaline-web",
+          "node": "croaker"
         }
       ]
     },
@@ -13128,6 +13045,20 @@
       ]
     },
     {
+      "slug": "cryptostigmatic-mites-oribatids",
+      "name": "Cryptostigmatic mites (oribatids)",
+      "kind": "functional-group",
+      "webs": [
+        "shortgrass-prairie"
+      ],
+      "occurrences": [
+        {
+          "web": "shortgrass-prairie",
+          "node": "cryptostigmatic-mites"
+        }
+      ]
+    },
+    {
       "slug": "crystal-krill",
       "name": "Crystal krill",
       "kind": "species",
@@ -13348,20 +13279,6 @@
         {
           "web": "baia-da-onca",
           "node": "curimatid-detritivores"
-        }
-      ]
-    },
-    {
-      "slug": "curimbat-cyphocharax-platanus",
-      "name": "Curimbat\u00e1 (Cyphocharax platanus)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "cyphocharax-platanus"
         }
       ]
     },
@@ -13726,40 +13643,21 @@
       "name": "Darkling beetle (Onymacris plana)",
       "kind": "species",
       "webs": [
+        "duke-forest-rotting-log-webs",
         "namib-fog-oasis"
-      ],
-      "occurrences": [
-        {
-          "web": "namib-fog-oasis",
-          "node": "onymacris"
-        }
-      ]
-    },
-    {
-      "slug": "darkling-beetle-physadesmia-globosa",
-      "name": "Darkling beetle (Physadesmia globosa)",
-      "kind": "species",
-      "webs": [
-        "namib-fog-oasis"
-      ],
-      "occurrences": [
-        {
-          "web": "namib-fog-oasis",
-          "node": "physadesmia"
-        }
-      ]
-    },
-    {
-      "slug": "darkling-beetles",
-      "name": "Darkling beetles",
-      "kind": "functional-group",
-      "webs": [
-        "duke-forest-rotting-log-webs"
       ],
       "occurrences": [
         {
           "web": "duke-forest-rotting-log-webs",
           "node": "darkling-beetles"
+        },
+        {
+          "web": "namib-fog-oasis",
+          "node": "onymacris"
+        },
+        {
+          "web": "namib-fog-oasis",
+          "node": "physadesmia"
         }
       ]
     },
@@ -15661,25 +15559,16 @@
       "name": "Detritus-eating fish",
       "kind": "functional-group",
       "webs": [
+        "leyte-gulf-reef-ecopath",
         "tapong-bay-lagoon-ecopath"
       ],
       "occurrences": [
         {
-          "web": "tapong-bay-lagoon-ecopath",
-          "node": "detritus-eating-fish"
-        }
-      ]
-    },
-    {
-      "slug": "detritus-eating-fishes",
-      "name": "Detritus-eating fishes",
-      "kind": "functional-group",
-      "webs": [
-        "leyte-gulf-reef-ecopath"
-      ],
-      "occurrences": [
-        {
           "web": "leyte-gulf-reef-ecopath",
+          "node": "detritus-eating-fish"
+        },
+        {
+          "web": "tapong-bay-lagoon-ecopath",
           "node": "detritus-eating-fish"
         }
       ]
@@ -16187,26 +16076,13 @@
       ]
     },
     {
-      "slug": "diving-beetle-agabus-nebulosus",
-      "name": "Diving beetle (Agabus nebulosus)",
-      "kind": "species",
-      "webs": [
-        "los-monegros-salt-lakes"
-      ],
-      "occurrences": [
-        {
-          "web": "los-monegros-salt-lakes",
-          "node": "agabus-nebulosus"
-        }
-      ]
-    },
-    {
       "slug": "diving-beetles",
       "name": "Diving beetles",
       "kind": "functional-group",
       "webs": [
         "gredos-alpine-lakes",
-        "laramie-basin-saline-wetlands"
+        "laramie-basin-saline-wetlands",
+        "los-monegros-salt-lakes"
       ],
       "occurrences": [
         {
@@ -16216,6 +16092,10 @@
         {
           "web": "laramie-basin-saline-wetlands",
           "node": "diving-beetles"
+        },
+        {
+          "web": "los-monegros-salt-lakes",
+          "node": "agabus-nebulosus"
         }
       ]
     },
@@ -17274,20 +17154,6 @@
       ]
     },
     {
-      "slug": "eels",
-      "name": "Eels",
-      "kind": "functional-group",
-      "webs": [
-        "long-island-ddt-estuary-web"
-      ],
-      "occurrences": [
-        {
-          "web": "long-island-ddt-estuary-web",
-          "node": "eel"
-        }
-      ]
-    },
-    {
       "slug": "eggs-larvae",
       "name": "Eggs & larvae",
       "kind": "life-stage-group",
@@ -17963,6 +17829,20 @@
       ]
     },
     {
+      "slug": "estuarine-shrimp",
+      "name": "Estuarine shrimp",
+      "kind": "functional-group",
+      "webs": [
+        "ythan-estuary"
+      ],
+      "occurrences": [
+        {
+          "web": "ythan-estuary",
+          "node": "estuarine-shrimp"
+        }
+      ]
+    },
+    {
       "slug": "eteone-polychaetes-eteone-sp",
       "name": "Eteone polychaetes (Eteone sp.)",
       "kind": "functional-group",
@@ -18165,6 +18045,7 @@
       "webs": [
         "bialowieza-seasonal-vertebrate-web",
         "lough-hyne",
+        "tapajos-river",
         "ythan-estuary"
       ],
       "occurrences": [
@@ -18175,6 +18056,10 @@
         {
           "web": "lough-hyne",
           "node": "otter"
+        },
+        {
+          "web": "tapajos-river",
+          "node": "otters"
         },
         {
           "web": "ythan-estuary",
@@ -18188,11 +18073,16 @@
       "kind": "species",
       "webs": [
         "pagasitikos-gulf-ecopath",
+        "portuguese-continental-shelf",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
         {
           "web": "pagasitikos-gulf-ecopath",
+          "node": "anchovy"
+        },
+        {
+          "web": "portuguese-continental-shelf",
           "node": "anchovy"
         },
         {
@@ -18212,20 +18102,6 @@
         {
           "web": "gulf-of-corinth-ecopath",
           "node": "anchovy-sardine"
-        }
-      ]
-    },
-    {
-      "slug": "european-anchovy-engraulis-encrasicolus",
-      "name": "European anchovy (Engraulis encrasicolus)",
-      "kind": "species",
-      "webs": [
-        "portuguese-continental-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "portuguese-continental-shelf",
-          "node": "anchovy"
         }
       ]
     },
@@ -18251,6 +18127,7 @@
         "gironde-estuary",
         "lake-trichonis-ecopath",
         "lake-vortsjarv",
+        "long-island-ddt-estuary-web",
         "mill-stream-chalk-web",
         "river-cam-fish-web",
         "ythan-estuary"
@@ -18266,6 +18143,10 @@
         },
         {
           "web": "lake-vortsjarv",
+          "node": "eel"
+        },
+        {
+          "web": "long-island-ddt-estuary-web",
           "node": "eel"
         },
         {
@@ -18304,6 +18185,7 @@
         "celtic-sea-shelf",
         "gulf-of-corinth-ecopath",
         "pagasitikos-gulf-ecopath",
+        "portuguese-continental-shelf",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
@@ -18320,22 +18202,12 @@
           "node": "european-hake"
         },
         {
-          "web": "thermaikos-gulf-ecopath",
-          "node": "european-hake"
-        }
-      ]
-    },
-    {
-      "slug": "european-hake-merluccius-merluccius",
-      "name": "European hake (Merluccius merluccius)",
-      "kind": "species",
-      "webs": [
-        "portuguese-continental-shelf"
-      ],
-      "occurrences": [
-        {
           "web": "portuguese-continental-shelf",
           "node": "hake"
+        },
+        {
+          "web": "thermaikos-gulf-ecopath",
+          "node": "european-hake"
         }
       ]
     },
@@ -18386,26 +18258,17 @@
       "name": "European rabbit",
       "kind": "species",
       "webs": [
+        "australian-brown-web",
         "magellanic-rabbit-steppe"
-      ],
-      "occurrences": [
-        {
-          "web": "magellanic-rabbit-steppe",
-          "node": "european-rabbit"
-        }
-      ]
-    },
-    {
-      "slug": "european-rabbits",
-      "name": "European rabbits",
-      "kind": "species",
-      "webs": [
-        "australian-brown-web"
       ],
       "occurrences": [
         {
           "web": "australian-brown-web",
           "node": "rabbits"
+        },
+        {
+          "web": "magellanic-rabbit-steppe",
+          "node": "european-rabbit"
         }
       ]
     },
@@ -18415,6 +18278,7 @@
       "kind": "species",
       "webs": [
         "pagasitikos-gulf-ecopath",
+        "portuguese-continental-shelf",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
@@ -18423,21 +18287,11 @@
           "node": "sardine"
         },
         {
-          "web": "thermaikos-gulf-ecopath",
-          "node": "sardine"
-        }
-      ]
-    },
-    {
-      "slug": "european-sardine-sardina-pilchardus",
-      "name": "European sardine (Sardina pilchardus)",
-      "kind": "species",
-      "webs": [
-        "portuguese-continental-shelf"
-      ],
-      "occurrences": [
-        {
           "web": "portuguese-continental-shelf",
+          "node": "sardine"
+        },
+        {
+          "web": "thermaikos-gulf-ecopath",
           "node": "sardine"
         }
       ]
@@ -19285,7 +19139,8 @@
       "webs": [
         "lake-constance-pelagic",
         "tapong-bay-lagoon-ecopath",
-        "upper-mississippi-dam19-web"
+        "upper-mississippi-dam19-web",
+        "zuari-estuary-ecopath"
       ],
       "occurrences": [
         {
@@ -19299,17 +19154,7 @@
         {
           "web": "upper-mississippi-dam19-web",
           "node": "fish-eating-fish"
-        }
-      ]
-    },
-    {
-      "slug": "fish-eating-fishes",
-      "name": "Fish-eating fishes",
-      "kind": "functional-group",
-      "webs": [
-        "zuari-estuary-ecopath"
-      ],
-      "occurrences": [
+        },
         {
           "web": "zuari-estuary-ecopath",
           "node": "piscivores"
@@ -19463,6 +19308,20 @@
       ]
     },
     {
+      "slug": "flagellates",
+      "name": "Flagellates",
+      "kind": "functional-group",
+      "webs": [
+        "shortgrass-prairie"
+      ],
+      "occurrences": [
+        {
+          "web": "shortgrass-prairie",
+          "node": "flagellates"
+        }
+      ]
+    },
+    {
       "slug": "flagfin-mojarra",
       "name": "Flagfin mojarra",
       "kind": "functional-group",
@@ -19495,11 +19354,16 @@
       "name": "Flat periwinkle (Littorina obtusata)",
       "kind": "species",
       "webs": [
-        "san-simon-bay"
+        "san-simon-bay",
+        "st-lawrence-tide-pool-pp2i3"
       ],
       "occurrences": [
         {
           "web": "san-simon-bay",
+          "node": "littorina-obtusata"
+        },
+        {
+          "web": "st-lawrence-tide-pool-pp2i3",
           "node": "littorina-obtusata"
         }
       ]
@@ -19523,17 +19387,42 @@
       "name": "Flatfish",
       "kind": "functional-group",
       "webs": [
+        "carretas-pereyra",
+        "culbin-sands-lagoon",
+        "eastern-bering-sea",
         "gironde-estuary",
         "golfo-dulce",
         "gulf-of-nicoya",
+        "gulf-of-thailand",
+        "huizache-caimanero",
+        "kzn-bight-thukela-ecopath",
         "lough-hyne",
+        "mandinga-lagoon",
+        "mill-stream-chalk-web",
+        "newfoundland-labrador-shelf-1985",
+        "nokoue-lagoon-ecopath",
         "northern-california-current-webs",
         "pagasitikos-gulf-ecopath",
         "port-phillip-bay",
+        "rio-de-la-plata",
         "sirinhaem-estuary",
-        "thermaikos-gulf-ecopath"
+        "thermaikos-gulf-ecopath",
+        "western-bering-sea",
+        "ythan-estuary"
       ],
       "occurrences": [
+        {
+          "web": "carretas-pereyra",
+          "node": "pleuronectiforms"
+        },
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "platichthys-flesus"
+        },
+        {
+          "web": "eastern-bering-sea",
+          "node": "flatfishes"
+        },
         {
           "web": "gironde-estuary",
           "node": "flatfish"
@@ -19545,57 +19434,6 @@
         {
           "web": "gulf-of-nicoya",
           "node": "flatfish"
-        },
-        {
-          "web": "lough-hyne",
-          "node": "flatfish"
-        },
-        {
-          "web": "northern-california-current-webs",
-          "node": "flatfish"
-        },
-        {
-          "web": "pagasitikos-gulf-ecopath",
-          "node": "flatfish"
-        },
-        {
-          "web": "port-phillip-bay",
-          "node": "flatfish"
-        },
-        {
-          "web": "sirinhaem-estuary",
-          "node": "flatfish"
-        },
-        {
-          "web": "thermaikos-gulf-ecopath",
-          "node": "flatfish"
-        }
-      ]
-    },
-    {
-      "slug": "flatfishes",
-      "name": "Flatfishes",
-      "kind": "functional-group",
-      "webs": [
-        "carretas-pereyra",
-        "eastern-bering-sea",
-        "gulf-of-thailand",
-        "huizache-caimanero",
-        "kzn-bight-thukela-ecopath",
-        "mandinga-lagoon",
-        "newfoundland-labrador-shelf-1985",
-        "nokoue-lagoon-ecopath",
-        "rio-de-la-plata",
-        "western-bering-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "carretas-pereyra",
-          "node": "pleuronectiforms"
-        },
-        {
-          "web": "eastern-bering-sea",
-          "node": "flatfishes"
         },
         {
           "web": "gulf-of-thailand",
@@ -19610,8 +19448,16 @@
           "node": "flatfishes"
         },
         {
+          "web": "lough-hyne",
+          "node": "flatfish"
+        },
+        {
           "web": "mandinga-lagoon",
           "node": "flatfishes"
+        },
+        {
+          "web": "mill-stream-chalk-web",
+          "node": "flounder"
         },
         {
           "web": "newfoundland-labrador-shelf-1985",
@@ -19622,12 +19468,36 @@
           "node": "flatfishes"
         },
         {
+          "web": "northern-california-current-webs",
+          "node": "flatfish"
+        },
+        {
+          "web": "pagasitikos-gulf-ecopath",
+          "node": "flatfish"
+        },
+        {
+          "web": "port-phillip-bay",
+          "node": "flatfish"
+        },
+        {
           "web": "rio-de-la-plata",
           "node": "flatfishes"
         },
         {
+          "web": "sirinhaem-estuary",
+          "node": "flatfish"
+        },
+        {
+          "web": "thermaikos-gulf-ecopath",
+          "node": "flatfish"
+        },
+        {
           "web": "western-bering-sea",
           "node": "flatfishes"
+        },
+        {
+          "web": "ythan-estuary",
+          "node": "platichthys-flesus"
         }
       ]
     },
@@ -19792,30 +19662,6 @@
         {
           "web": "cypress-wetland",
           "node": "apple-snail"
-        }
-      ]
-    },
-    {
-      "slug": "flounder",
-      "name": "Flounder",
-      "kind": "species",
-      "webs": [
-        "culbin-sands-lagoon",
-        "mill-stream-chalk-web",
-        "ythan-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "culbin-sands-lagoon",
-          "node": "platichthys-flesus"
-        },
-        {
-          "web": "mill-stream-chalk-web",
-          "node": "flounder"
-        },
-        {
-          "web": "ythan-estuary",
-          "node": "platichthys-flesus"
         }
       ]
     },
@@ -20012,28 +19858,19 @@
       ]
     },
     {
-      "slug": "flyingfish",
-      "name": "Flyingfish",
+      "slug": "flyingfishes",
+      "name": "Flyingfishes",
       "kind": "functional-group",
       "webs": [
-        "cape-verde-shelf-ecopath"
+        "cape-verde-shelf-ecopath",
+        "eastern-tropical-pacific-tuna-ecopath",
+        "lesser-antilles-pelagic-ecopath"
       ],
       "occurrences": [
         {
           "web": "cape-verde-shelf-ecopath",
           "node": "flyingfish"
-        }
-      ]
-    },
-    {
-      "slug": "flyingfishes",
-      "name": "Flyingfishes",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-tropical-pacific-tuna-ecopath",
-        "lesser-antilles-pelagic-ecopath"
-      ],
-      "occurrences": [
+        },
         {
           "web": "eastern-tropical-pacific-tuna-ecopath",
           "node": "flyingfishes"
@@ -21437,20 +21274,6 @@
       ]
     },
     {
-      "slug": "giant-african-threadfin",
-      "name": "Giant African threadfin",
-      "kind": "species",
-      "webs": [
-        "nokoue-lagoon-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "nokoue-lagoon-ecopath",
-          "node": "giant-african-threadfin"
-        }
-      ]
-    },
-    {
       "slug": "giant-catfishes",
       "name": "Giant catfishes",
       "kind": "functional-group",
@@ -21675,23 +21498,14 @@
       "name": "Glossosoma caddisflies",
       "kind": "functional-group",
       "webs": [
-        "duffin-creek-seasonal-webs"
+        "duffin-creek-seasonal-webs",
+        "kentucky-springbrook-web"
       ],
       "occurrences": [
         {
           "web": "duffin-creek-seasonal-webs",
           "node": "glossosoma"
-        }
-      ]
-    },
-    {
-      "slug": "glossosoma-caddisfly",
-      "name": "Glossosoma caddisfly",
-      "kind": "species",
-      "webs": [
-        "kentucky-springbrook-web"
-      ],
-      "occurrences": [
+        },
         {
           "web": "kentucky-springbrook-web",
           "node": "glossosoma"
@@ -21990,26 +21804,17 @@
       "name": "Grass shrimp",
       "kind": "functional-group",
       "webs": [
+        "chassahowitzka-spring-river-ecopath",
         "pamlico-oligohaline-web"
-      ],
-      "occurrences": [
-        {
-          "web": "pamlico-oligohaline-web",
-          "node": "grass-shrimp"
-        }
-      ]
-    },
-    {
-      "slug": "grass-shrimps",
-      "name": "Grass shrimps",
-      "kind": "functional-group",
-      "webs": [
-        "chassahowitzka-spring-river-ecopath"
       ],
       "occurrences": [
         {
           "web": "chassahowitzka-spring-river-ecopath",
           "node": "grass-shrimps"
+        },
+        {
+          "web": "pamlico-oligohaline-web",
+          "node": "grass-shrimp"
         }
       ]
     },
@@ -22347,20 +22152,6 @@
       ]
     },
     {
-      "slug": "great-cormorants",
-      "name": "Great cormorants",
-      "kind": "species",
-      "webs": [
-        "lake-trichonis-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "lake-trichonis-ecopath",
-          "node": "great-cormorant"
-        }
-      ]
-    },
-    {
       "slug": "great-diving-beetle",
       "name": "Great diving beetle",
       "kind": "species",
@@ -22686,7 +22477,9 @@
       "kind": "functional-group",
       "webs": [
         "baltic-sea",
-        "lough-hyne"
+        "eastern-scotian-shelf-1980",
+        "lough-hyne",
+        "northern-gulf-st-lawrence-1985"
       ],
       "occurrences": [
         {
@@ -22694,23 +22487,12 @@
           "node": "grey-seal"
         },
         {
-          "web": "lough-hyne",
-          "node": "seal"
-        }
-      ]
-    },
-    {
-      "slug": "grey-seals",
-      "name": "Grey seals",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-scotian-shelf-1980",
-        "northern-gulf-st-lawrence-1985"
-      ],
-      "occurrences": [
-        {
           "web": "eastern-scotian-shelf-1980",
           "node": "grey-seals"
+        },
+        {
+          "web": "lough-hyne",
+          "node": "seal"
         },
         {
           "web": "northern-gulf-st-lawrence-1985",
@@ -22737,11 +22519,16 @@
       "name": "Grey wolf",
       "kind": "species",
       "webs": [
-        "bialowieza-seasonal-vertebrate-web"
+        "bialowieza-seasonal-vertebrate-web",
+        "high-himalaya-aeolian"
       ],
       "occurrences": [
         {
           "web": "bialowieza-seasonal-vertebrate-web",
+          "node": "wolf"
+        },
+        {
+          "web": "high-himalaya-aeolian",
           "node": "wolf"
         }
       ]
@@ -22949,27 +22736,14 @@
       ]
     },
     {
-      "slug": "grunt",
-      "name": "Grunt",
-      "kind": "functional-group",
-      "webs": [
-        "sirinhaem-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "sirinhaem-estuary",
-          "node": "grunt"
-        }
-      ]
-    },
-    {
       "slug": "grunts",
       "name": "Grunts",
       "kind": "functional-group",
       "webs": [
         "ebrie-lagoon-ecopath",
         "huizache-caimanero",
-        "ne-venezuela-shelf-ecopath"
+        "ne-venezuela-shelf-ecopath",
+        "sirinhaem-estuary"
       ],
       "occurrences": [
         {
@@ -22983,6 +22757,10 @@
         {
           "web": "ne-venezuela-shelf-ecopath",
           "node": "grunts"
+        },
+        {
+          "web": "sirinhaem-estuary",
+          "node": "grunt"
         }
       ]
     },
@@ -23333,6 +23111,7 @@
       "kind": "life-stage-group",
       "webs": [
         "barents-sea",
+        "eastern-scotian-shelf-1980",
         "faroe-shelf-ecopath",
         "gulf-of-maine-1977-ecopath",
         "icelandic-waters-ecopath",
@@ -23341,6 +23120,10 @@
       "occurrences": [
         {
           "web": "barents-sea",
+          "node": "haddock"
+        },
+        {
+          "web": "eastern-scotian-shelf-1980",
           "node": "haddock"
         },
         {
@@ -23357,20 +23140,6 @@
         },
         {
           "web": "north-sea-1981-ecopath",
-          "node": "haddock"
-        }
-      ]
-    },
-    {
-      "slug": "haddock-melanogrammus-aeglefinus",
-      "name": "Haddock (Melanogrammus aeglefinus)",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-scotian-shelf-1980"
-      ],
-      "occurrences": [
-        {
-          "web": "eastern-scotian-shelf-1980",
           "node": "haddock"
         }
       ]
@@ -23630,33 +23399,29 @@
     {
       "slug": "harbor-seal",
       "name": "Harbor seal",
-      "kind": "species",
-      "webs": [
-        "hudson-bay",
-        "western-aleutians-otter-web"
-      ],
-      "occurrences": [
-        {
-          "web": "hudson-bay",
-          "node": "harbour-seal"
-        },
-        {
-          "web": "western-aleutians-otter-web",
-          "node": "harbor-seals"
-        }
-      ]
-    },
-    {
-      "slug": "harbor-seals",
-      "name": "Harbor seals",
       "kind": "functional-group",
       "webs": [
-        "gulf-of-maine-1977-ecopath"
+        "gulf-of-maine-1977-ecopath",
+        "hudson-bay",
+        "northern-gulf-st-lawrence-1985",
+        "western-aleutians-otter-web"
       ],
       "occurrences": [
         {
           "web": "gulf-of-maine-1977-ecopath",
           "node": "harbor-seal"
+        },
+        {
+          "web": "hudson-bay",
+          "node": "harbour-seal"
+        },
+        {
+          "web": "northern-gulf-st-lawrence-1985",
+          "node": "harbour-seals"
+        },
+        {
+          "web": "western-aleutians-otter-web",
+          "node": "harbor-seals"
         }
       ]
     },
@@ -23685,20 +23450,6 @@
         {
           "web": "sanak-intertidal",
           "node": "seals-and-sea-lions"
-        }
-      ]
-    },
-    {
-      "slug": "harbour-seals",
-      "name": "Harbour seals",
-      "kind": "functional-group",
-      "webs": [
-        "northern-gulf-st-lawrence-1985"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-gulf-st-lawrence-1985",
-          "node": "harbour-seals"
         }
       ]
     },
@@ -23745,28 +23496,19 @@
       ]
     },
     {
-      "slug": "harp-seal",
-      "name": "Harp seal",
-      "kind": "species",
+      "slug": "harp-seals",
+      "name": "Harp seals",
+      "kind": "functional-group",
       "webs": [
-        "hudson-bay"
+        "hudson-bay",
+        "newfoundland-labrador-shelf-1985",
+        "northern-gulf-st-lawrence-1985"
       ],
       "occurrences": [
         {
           "web": "hudson-bay",
           "node": "harp-seal"
-        }
-      ]
-    },
-    {
-      "slug": "harp-seals",
-      "name": "Harp seals",
-      "kind": "functional-group",
-      "webs": [
-        "newfoundland-labrador-shelf-1985",
-        "northern-gulf-st-lawrence-1985"
-      ],
-      "occurrences": [
+        },
         {
           "web": "newfoundland-labrador-shelf-1985",
           "node": "harp-seals"
@@ -23778,25 +23520,12 @@
       ]
     },
     {
-      "slug": "harpacticoid-copepod-cletocamptus-retrogressus",
-      "name": "Harpacticoid copepod (Cletocamptus retrogressus)",
-      "kind": "species",
-      "webs": [
-        "los-monegros-salt-lakes"
-      ],
-      "occurrences": [
-        {
-          "web": "los-monegros-salt-lakes",
-          "node": "cletocamptus-retrogressus"
-        }
-      ]
-    },
-    {
       "slug": "harpacticoid-copepods",
       "name": "Harpacticoid copepods",
       "kind": "functional-group",
       "webs": [
         "culbin-sands-lagoon",
+        "los-monegros-salt-lakes",
         "pamlico-oligohaline-web",
         "plymouth-rockpool-webs"
       ],
@@ -23804,6 +23533,10 @@
         {
           "web": "culbin-sands-lagoon",
           "node": "harpacticoids"
+        },
+        {
+          "web": "los-monegros-salt-lakes",
+          "node": "cletocamptus-retrogressus"
         },
         {
           "web": "pamlico-oligohaline-web",
@@ -24228,6 +23961,7 @@
         "faroe-shelf-ecopath",
         "gulf-of-maine-1977-ecopath",
         "icelandic-waters-ecopath",
+        "mandinga-lagoon",
         "north-sea-1981-ecopath"
       ],
       "occurrences": [
@@ -24254,6 +23988,10 @@
         {
           "web": "icelandic-waters-ecopath",
           "node": "herring"
+        },
+        {
+          "web": "mandinga-lagoon",
+          "node": "herrings"
         },
         {
           "web": "north-sea-1981-ecopath",
@@ -24300,20 +24038,6 @@
         {
           "web": "lough-hyne",
           "node": "forage-pelagic-fish"
-        }
-      ]
-    },
-    {
-      "slug": "herrings",
-      "name": "Herrings",
-      "kind": "functional-group",
-      "webs": [
-        "mandinga-lagoon"
-      ],
-      "occurrences": [
-        {
-          "web": "mandinga-lagoon",
-          "node": "herrings"
         }
       ]
     },
@@ -24662,6 +24386,7 @@
         "atlantic-rainforest-streams",
         "baia-da-onca",
         "itaipu-reservoir",
+        "middle-parana-floodplain",
         "potreirinho-creek"
       ],
       "occurrences": [
@@ -24675,6 +24400,10 @@
         },
         {
           "web": "itaipu-reservoir",
+          "node": "hoplias-malabaricus"
+        },
+        {
+          "web": "middle-parana-floodplain",
           "node": "hoplias-malabaricus"
         },
         {
@@ -24728,12 +24457,22 @@
     {
       "slug": "horse-mackerel",
       "name": "Horse mackerel",
-      "kind": "life-stage-group",
+      "kind": "functional-group",
       "webs": [
+        "angola-shelf",
+        "gulf-of-gabes-ecopath",
         "northern-benguela",
         "southern-benguela"
       ],
       "occurrences": [
+        {
+          "web": "angola-shelf",
+          "node": "horse-mackerels"
+        },
+        {
+          "web": "gulf-of-gabes-ecopath",
+          "node": "horse-mackerel"
+        },
         {
           "web": "northern-benguela",
           "node": "horse-mackerel"
@@ -24769,25 +24508,6 @@
         {
           "web": "north-sea-1981-ecopath",
           "node": "horse-mackerel-group"
-        }
-      ]
-    },
-    {
-      "slug": "horse-mackerels",
-      "name": "Horse mackerels",
-      "kind": "functional-group",
-      "webs": [
-        "angola-shelf",
-        "gulf-of-gabes-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "angola-shelf",
-          "node": "horse-mackerels"
-        },
-        {
-          "web": "gulf-of-gabes-ecopath",
-          "node": "horse-mackerel"
         }
       ]
     },
@@ -25186,10 +24906,15 @@
       "name": "Hydra",
       "kind": "functional-group",
       "webs": [
+        "gredos-alpine-lakes",
         "ovre-heimdalsvatn",
         "yorkshire-streams-percival-web"
       ],
       "occurrences": [
+        {
+          "web": "gredos-alpine-lakes",
+          "node": "hydras"
+        },
         {
           "web": "ovre-heimdalsvatn",
           "node": "hydra"
@@ -25197,20 +24922,6 @@
         {
           "web": "yorkshire-streams-percival-web",
           "node": "hydra"
-        }
-      ]
-    },
-    {
-      "slug": "hydras",
-      "name": "Hydras",
-      "kind": "functional-group",
-      "webs": [
-        "gredos-alpine-lakes"
-      ],
-      "occurrences": [
-        {
-          "web": "gredos-alpine-lakes",
-          "node": "hydras"
         }
       ]
     },
@@ -25526,20 +25237,6 @@
       ]
     },
     {
-      "slug": "ichneumonid-wasp-leptomeraporus-sp-2",
-      "name": "Ichneumonid wasp (Leptomeraporus sp. 2)",
-      "kind": "functional-group",
-      "webs": [
-        "chaco-serrano-fragmentation"
-      ],
-      "occurrences": [
-        {
-          "web": "chaco-serrano-fragmentation",
-          "node": "ichneumonid-wasp"
-        }
-      ]
-    },
-    {
       "slug": "ichneumonid-wasps",
       "name": "Ichneumonid wasps",
       "kind": "functional-group",
@@ -25684,36 +25381,10 @@
       "name": "Indian mackerel",
       "kind": "functional-group",
       "webs": [
-        "zuari-estuary-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "zuari-estuary-ecopath",
-          "node": "mackerel"
-        }
-      ]
-    },
-    {
-      "slug": "indian-mackerel-rastrelliger-kanagurta",
-      "name": "Indian mackerel (Rastrelliger kanagurta)",
-      "kind": "species",
-      "webs": [
-        "karnataka-arabian-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "karnataka-arabian-sea",
-          "node": "mackerel"
-        }
-      ]
-    },
-    {
-      "slug": "indian-mackerels",
-      "name": "Indian mackerels",
-      "kind": "functional-group",
-      "webs": [
         "bandon-bay",
-        "java-sea"
+        "java-sea",
+        "karnataka-arabian-sea",
+        "zuari-estuary-ecopath"
       ],
       "occurrences": [
         {
@@ -25723,6 +25394,14 @@
         {
           "web": "java-sea",
           "node": "rastrelliger-mackerels"
+        },
+        {
+          "web": "karnataka-arabian-sea",
+          "node": "mackerel"
+        },
+        {
+          "web": "zuari-estuary-ecopath",
+          "node": "mackerel"
         }
       ]
     },
@@ -26217,25 +25896,16 @@
     {
       "slug": "isoperla-stoneflies",
       "name": "Isoperla stoneflies",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
-        "ivishak-spring-stream"
+        "ivishak-spring-stream",
+        "kentucky-springbrook-web"
       ],
       "occurrences": [
         {
           "web": "ivishak-spring-stream",
           "node": "isoperla-stoneflies"
-        }
-      ]
-    },
-    {
-      "slug": "isoperla-stonefly",
-      "name": "Isoperla stonefly",
-      "kind": "species",
-      "webs": [
-        "kentucky-springbrook-web"
-      ],
-      "occurrences": [
+        },
         {
           "web": "kentucky-springbrook-web",
           "node": "isoperla"
@@ -26273,11 +25943,16 @@
     {
       "slug": "isopods",
       "name": "Isopods",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
+        "culbin-sands-lagoon",
         "veta-la-palma-wetland"
       ],
       "occurrences": [
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "eurydice-pulchra"
+        },
         {
           "web": "veta-la-palma-wetland",
           "node": "isopods"
@@ -26373,12 +26048,17 @@
       "name": "Jack mackerel",
       "kind": "functional-group",
       "webs": [
-        "east-bass-strait"
+        "east-bass-strait",
+        "hauraki-gulf"
       ],
       "occurrences": [
         {
           "web": "east-bass-strait",
           "node": "jack-mackerel"
+        },
+        {
+          "web": "hauraki-gulf",
+          "node": "jack-mackerels"
         }
       ]
     },
@@ -26393,20 +26073,6 @@
         {
           "web": "independencia-bay-enso-ewe",
           "node": "mackerels"
-        }
-      ]
-    },
-    {
-      "slug": "jack-mackerels",
-      "name": "Jack mackerels",
-      "kind": "functional-group",
-      "webs": [
-        "hauraki-gulf"
-      ],
-      "occurrences": [
-        {
-          "web": "hauraki-gulf",
-          "node": "jack-mackerels"
         }
       ]
     },
@@ -26737,6 +26403,8 @@
         "eastern-bering-sea",
         "falkland-shelf-squid-ewe",
         "gulf-of-corinth-ecopath",
+        "gulf-of-thailand",
+        "java-sea",
         "madeira-oceanic-ewe",
         "moreton-bay",
         "northern-benguela",
@@ -26760,6 +26428,14 @@
         {
           "web": "gulf-of-corinth-ecopath",
           "node": "jellyfish"
+        },
+        {
+          "web": "gulf-of-thailand",
+          "node": "jellyfishes"
+        },
+        {
+          "web": "java-sea",
+          "node": "jellyfishes"
         },
         {
           "web": "madeira-oceanic-ewe",
@@ -26842,25 +26518,6 @@
         {
           "web": "karnataka-arabian-sea",
           "node": "micro-nekton"
-        }
-      ]
-    },
-    {
-      "slug": "jellyfishes",
-      "name": "Jellyfishes",
-      "kind": "functional-group",
-      "webs": [
-        "gulf-of-thailand",
-        "java-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "gulf-of-thailand",
-          "node": "jellyfishes"
-        },
-        {
-          "web": "java-sea",
-          "node": "jellyfishes"
         }
       ]
     },
@@ -27252,7 +26909,6 @@
       "name": "Killer whale",
       "kind": "functional-group",
       "webs": [
-        "aleutian-islands-1963",
         "baffin-bay",
         "hudson-bay",
         "kerguelen-plateau",
@@ -27260,10 +26916,6 @@
         "western-antarctic-peninsula"
       ],
       "occurrences": [
-        {
-          "web": "aleutian-islands-1963",
-          "node": "transient-orca"
-        },
         {
           "web": "baffin-bay",
           "node": "killer-whale"
@@ -27445,26 +27097,17 @@
       "name": "Kingfisher",
       "kind": "functional-group",
       "webs": [
+        "gatun-lake-pre-invasion",
         "long-island-ddt-estuary-web"
-      ],
-      "occurrences": [
-        {
-          "web": "long-island-ddt-estuary-web",
-          "node": "kingfisher"
-        }
-      ]
-    },
-    {
-      "slug": "kingfishers",
-      "name": "Kingfishers",
-      "kind": "functional-group",
-      "webs": [
-        "gatun-lake-pre-invasion"
       ],
       "occurrences": [
         {
           "web": "gatun-lake-pre-invasion",
           "node": "kingfishers"
+        },
+        {
+          "web": "long-island-ddt-estuary-web",
+          "node": "kingfisher"
         }
       ]
     },
@@ -27487,23 +27130,14 @@
       "name": "Knotted wrack",
       "kind": "species",
       "webs": [
-        "plymouth-rockpool-webs"
+        "plymouth-rockpool-webs",
+        "san-simon-bay"
       ],
       "occurrences": [
         {
           "web": "plymouth-rockpool-webs",
           "node": "knotted-wrack"
-        }
-      ]
-    },
-    {
-      "slug": "knotted-wrack-ascophyllum-nodosum",
-      "name": "Knotted wrack (Ascophyllum nodosum)",
-      "kind": "species",
-      "webs": [
-        "san-simon-bay"
-      ],
-      "occurrences": [
+        },
         {
           "web": "san-simon-bay",
           "node": "ascophyllum-nodosum"
@@ -27534,10 +27168,7 @@
         "north-sea-1981-ecopath",
         "northern-california-current-webs",
         "oregon-washington-upwelling-pelagic-web",
-        "potter-cove",
-        "south-georgia-krill-foodweb",
         "southern-scotia-sea-web",
-        "weddell-sea",
         "western-antarctic-peninsula"
       ],
       "occurrences": [
@@ -27562,20 +27193,8 @@
           "node": "krill"
         },
         {
-          "web": "potter-cove",
-          "node": "antarctic-krill"
-        },
-        {
-          "web": "south-georgia-krill-foodweb",
-          "node": "antarctic-krill"
-        },
-        {
           "web": "southern-scotia-sea-web",
           "node": "krill"
-        },
-        {
-          "web": "weddell-sea",
-          "node": "antarctic-krill"
         },
         {
           "web": "western-antarctic-peninsula",
@@ -27742,12 +27361,17 @@
       "name": "Ladyfish",
       "kind": "functional-group",
       "webs": [
-        "bamboung"
+        "bamboung",
+        "huizache-caimanero"
       ],
       "occurrences": [
         {
           "web": "bamboung",
           "node": "ladyfish"
+        },
+        {
+          "web": "huizache-caimanero",
+          "node": "elopids"
         }
       ]
     },
@@ -27967,9 +27591,14 @@
       "name": "Lanternfish",
       "kind": "functional-group",
       "webs": [
+        "lesser-antilles-pelagic-ecopath",
         "tropical-epipelagic-parin-web"
       ],
       "occurrences": [
+        {
+          "web": "lesser-antilles-pelagic-ecopath",
+          "node": "lanternfishes"
+        },
         {
           "web": "tropical-epipelagic-parin-web",
           "node": "lanternfish"
@@ -28029,20 +27658,6 @@
         {
           "web": "madeira-oceanic-ewe",
           "node": "lanternfish"
-        }
-      ]
-    },
-    {
-      "slug": "lanternfishes",
-      "name": "Lanternfishes",
-      "kind": "functional-group",
-      "webs": [
-        "lesser-antilles-pelagic-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "lesser-antilles-pelagic-ecopath",
-          "node": "lanternfishes"
         }
       ]
     },
@@ -28465,7 +28080,8 @@
       "webs": [
         "banc-darguin",
         "celtic-sea-shelf",
-        "southern-benguela"
+        "southern-benguela",
+        "tasmanian-seamounts"
       ],
       "occurrences": [
         {
@@ -28479,17 +28095,7 @@
         {
           "web": "southern-benguela",
           "node": "tuna-swordfish"
-        }
-      ]
-    },
-    {
-      "slug": "large-pelagic-fishes",
-      "name": "Large pelagic fishes",
-      "kind": "functional-group",
-      "webs": [
-        "tasmanian-seamounts"
-      ],
-      "occurrences": [
+        },
         {
           "web": "tasmanian-seamounts",
           "node": "large-pelagic-fishes"
@@ -28544,16 +28150,11 @@
       "kind": "functional-group",
       "webs": [
         "angola-shelf",
-        "gironde-estuary",
         "northern-gulf-st-lawrence-1985"
       ],
       "occurrences": [
         {
           "web": "angola-shelf",
-          "node": "large-pelagics"
-        },
-        {
-          "web": "gironde-estuary",
           "node": "large-pelagics"
         },
         {
@@ -28653,6 +28254,20 @@
       ]
     },
     {
+      "slug": "large-seabreams",
+      "name": "Large seabreams",
+      "kind": "functional-group",
+      "webs": [
+        "gironde-estuary"
+      ],
+      "occurrences": [
+        {
+          "web": "gironde-estuary",
+          "node": "large-pelagics"
+        }
+      ]
+    },
+    {
       "slug": "large-sharks",
       "name": "Large sharks",
       "kind": "functional-group",
@@ -28690,26 +28305,17 @@
       "name": "Large squid",
       "kind": "functional-group",
       "webs": [
+        "lesser-antilles-pelagic-ecopath",
         "tasmanian-seamounts"
-      ],
-      "occurrences": [
-        {
-          "web": "tasmanian-seamounts",
-          "node": "large-squid"
-        }
-      ]
-    },
-    {
-      "slug": "large-squids",
-      "name": "Large squids",
-      "kind": "functional-group",
-      "webs": [
-        "lesser-antilles-pelagic-ecopath"
       ],
       "occurrences": [
         {
           "web": "lesser-antilles-pelagic-ecopath",
           "node": "large-squids"
+        },
+        {
+          "web": "tasmanian-seamounts",
+          "node": "large-squid"
         }
       ]
     },
@@ -29509,15 +29115,25 @@
     {
       "slug": "lesser-sandeel",
       "name": "Lesser sandeel",
-      "kind": "species",
+      "kind": "functional-group",
       "webs": [
+        "celtic-sea-shelf",
         "culbin-sands-lagoon",
+        "north-sea-1981-ecopath",
         "ythan-estuary"
       ],
       "occurrences": [
         {
+          "web": "celtic-sea-shelf",
+          "node": "pouts-and-sandeels"
+        },
+        {
           "web": "culbin-sands-lagoon",
           "node": "ammodytes-tobianus"
+        },
+        {
+          "web": "north-sea-1981-ecopath",
+          "node": "norway-pout"
         },
         {
           "web": "ythan-estuary",
@@ -29938,20 +29554,6 @@
       ]
     },
     {
-      "slug": "littorina-obtusata",
-      "name": "Littorina obtusata",
-      "kind": "species",
-      "webs": [
-        "st-lawrence-tide-pool-pp2i3"
-      ],
-      "occurrences": [
-        {
-          "web": "st-lawrence-tide-pool-pp2i3",
-          "node": "littorina-obtusata"
-        }
-      ]
-    },
-    {
       "slug": "littorina-periwinkles",
       "name": "Littorina periwinkles",
       "kind": "functional-group",
@@ -30068,16 +29670,26 @@
       "name": "Lizardfish",
       "kind": "functional-group",
       "webs": [
+        "bandon-bay",
         "golfo-dulce",
-        "gulf-of-nicoya"
+        "gulf-of-nicoya",
+        "north-west-shelf"
       ],
       "occurrences": [
+        {
+          "web": "bandon-bay",
+          "node": "lizardfishes"
+        },
         {
           "web": "golfo-dulce",
           "node": "lizardfish"
         },
         {
           "web": "gulf-of-nicoya",
+          "node": "lizardfish"
+        },
+        {
+          "web": "north-west-shelf",
           "node": "lizardfish"
         }
       ]
@@ -30093,25 +29705,6 @@
         {
           "web": "kzn-bight-thukela-ecopath",
           "node": "lizardfish-and-other-hunters"
-        }
-      ]
-    },
-    {
-      "slug": "lizardfishes",
-      "name": "Lizardfishes",
-      "kind": "functional-group",
-      "webs": [
-        "bandon-bay",
-        "north-west-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "bandon-bay",
-          "node": "lizardfishes"
-        },
-        {
-          "web": "north-west-shelf",
-          "node": "lizardfish"
         }
       ]
     },
@@ -30204,12 +29797,17 @@
       "name": "Loggerhead turtle",
       "kind": "species",
       "webs": [
+        "cape-verde-shelf-ecopath",
         "gulf-of-corinth-ecopath",
         "madeira-oceanic-ewe",
         "pagasitikos-gulf-ecopath",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
+        {
+          "web": "cape-verde-shelf-ecopath",
+          "node": "loggerhead-turtle"
+        },
         {
           "web": "gulf-of-corinth-ecopath",
           "node": "sea-turtles"
@@ -30224,20 +29822,6 @@
         },
         {
           "web": "thermaikos-gulf-ecopath",
-          "node": "loggerhead-turtle"
-        }
-      ]
-    },
-    {
-      "slug": "loggerhead-turtle-caretta-caretta",
-      "name": "Loggerhead turtle (Caretta caretta)",
-      "kind": "functional-group",
-      "webs": [
-        "cape-verde-shelf-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "cape-verde-shelf-ecopath",
           "node": "loggerhead-turtle"
         }
       ]
@@ -30506,27 +30090,18 @@
       ]
     },
     {
-      "slug": "mackerel-horse-mackerels",
-      "name": "Mackerel & horse mackerels",
-      "kind": "functional-group",
-      "webs": [
-        "banc-darguin"
-      ],
-      "occurrences": [
-        {
-          "web": "banc-darguin",
-          "node": "mackerels"
-        }
-      ]
-    },
-    {
       "slug": "mackerel-scad",
       "name": "Mackerel & scad",
       "kind": "functional-group",
       "webs": [
+        "danajon-reef",
         "western-channel-ecopath"
       ],
       "occurrences": [
+        {
+          "web": "danajon-reef",
+          "node": "mackerels-scads"
+        },
         {
           "web": "western-channel-ecopath",
           "node": "mackerel-scad"
@@ -30571,11 +30146,16 @@
       "name": "Mackerels & horse mackerels",
       "kind": "functional-group",
       "webs": [
+        "banc-darguin",
         "gulf-of-corinth-ecopath",
         "pagasitikos-gulf-ecopath",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
+        {
+          "web": "banc-darguin",
+          "node": "mackerels"
+        },
         {
           "web": "gulf-of-corinth-ecopath",
           "node": "mackerels"
@@ -30587,20 +30167,6 @@
         {
           "web": "thermaikos-gulf-ecopath",
           "node": "mackerels"
-        }
-      ]
-    },
-    {
-      "slug": "mackerels-scads",
-      "name": "Mackerels & scads",
-      "kind": "functional-group",
-      "webs": [
-        "danajon-reef"
-      ],
-      "occurrences": [
-        {
-          "web": "danajon-reef",
-          "node": "mackerels-scads"
         }
       ]
     },
@@ -30725,20 +30291,6 @@
         {
           "web": "west-hawaii-reefs",
           "node": "macroalgae-turf-algae"
-        }
-      ]
-    },
-    {
-      "slug": "macroalgae-kelps",
-      "name": "Macroalgae (kelps)",
-      "kind": "functional-group",
-      "webs": [
-        "prince-william-sound"
-      ],
-      "occurrences": [
-        {
-          "web": "prince-william-sound",
-          "node": "macroalgae"
         }
       ]
     },
@@ -31168,6 +30720,20 @@
         {
           "web": "xinhuwei-estuary-dolphin-ecopath",
           "node": "mantis-shrimps"
+        }
+      ]
+    },
+    {
+      "slug": "manyayerba-cyphocharax-platanus",
+      "name": "Manyayerba (Cyphocharax platanus)",
+      "kind": "species",
+      "webs": [
+        "middle-parana-floodplain"
+      ],
+      "occurrences": [
+        {
+          "web": "middle-parana-floodplain",
+          "node": "cyphocharax-platanus"
         }
       ]
     },
@@ -31707,23 +31273,14 @@
       "name": "Mediterranean mussel",
       "kind": "species",
       "webs": [
-        "portuguese-tide-pools"
+        "portuguese-tide-pools",
+        "san-simon-bay"
       ],
       "occurrences": [
         {
           "web": "portuguese-tide-pools",
           "node": "mediterranean-mussel"
-        }
-      ]
-    },
-    {
-      "slug": "mediterranean-mussel-mytilus-galloprovincialis",
-      "name": "Mediterranean mussel (Mytilus galloprovincialis)",
-      "kind": "species",
-      "webs": [
-        "san-simon-bay"
-      ],
-      "occurrences": [
+        },
         {
           "web": "san-simon-bay",
           "node": "mediterranean-mussel"
@@ -33201,23 +32758,14 @@
       "name": "Minke whale",
       "kind": "species",
       "webs": [
-        "barents-sea"
+        "barents-sea",
+        "portuguese-continental-shelf"
       ],
       "occurrences": [
         {
           "web": "barents-sea",
           "node": "minke-whale"
-        }
-      ]
-    },
-    {
-      "slug": "minke-whale-balaenoptera-acutorostrata",
-      "name": "Minke whale (Balaenoptera acutorostrata)",
-      "kind": "species",
-      "webs": [
-        "portuguese-continental-shelf"
-      ],
-      "occurrences": [
+        },
         {
           "web": "portuguese-continental-shelf",
           "node": "minke-whale"
@@ -33643,26 +33191,17 @@
       "name": "Mollusk",
       "kind": "functional-group",
       "webs": [
+        "bahia-malaga",
         "lake-qiandaohu"
-      ],
-      "occurrences": [
-        {
-          "web": "lake-qiandaohu",
-          "node": "mollusk"
-        }
-      ]
-    },
-    {
-      "slug": "mollusks",
-      "name": "Mollusks",
-      "kind": "functional-group",
-      "webs": [
-        "bahia-malaga"
       ],
       "occurrences": [
         {
           "web": "bahia-malaga",
           "node": "mollusks"
+        },
+        {
+          "web": "lake-qiandaohu",
+          "node": "mollusk"
         }
       ]
     },
@@ -33756,28 +33295,19 @@
       ]
     },
     {
-      "slug": "moray-eels",
-      "name": "Moray eels",
+      "slug": "morays-eels",
+      "name": "Morays & eels",
       "kind": "functional-group",
       "webs": [
-        "bolinao-reef-flat-ecopath"
+        "bolinao-reef-flat-ecopath",
+        "golfo-dulce",
+        "gulf-of-nicoya"
       ],
       "occurrences": [
         {
           "web": "bolinao-reef-flat-ecopath",
           "node": "moray-eels"
-        }
-      ]
-    },
-    {
-      "slug": "morays-eels",
-      "name": "Morays & eels",
-      "kind": "functional-group",
-      "webs": [
-        "golfo-dulce",
-        "gulf-of-nicoya"
-      ],
-      "occurrences": [
+        },
         {
           "web": "golfo-dulce",
           "node": "morays-eels"
@@ -33883,20 +33413,6 @@
       ]
     },
     {
-      "slug": "moss",
-      "name": "Moss",
-      "kind": "functional-group",
-      "webs": [
-        "rheidol-stream-web"
-      ],
-      "occurrences": [
-        {
-          "web": "rheidol-stream-web",
-          "node": "moss"
-        }
-      ]
-    },
-    {
       "slug": "moss-mites",
       "name": "Moss mites",
       "kind": "functional-group",
@@ -33938,6 +33454,7 @@
         "bylot-island-tundra",
         "herschel-island-tundra",
         "nenets-tundra",
+        "rheidol-stream-web",
         "svalbard-metaweb",
         "yamal-tundra-web"
       ],
@@ -33953,6 +33470,10 @@
         {
           "web": "nenets-tundra",
           "node": "mosses"
+        },
+        {
+          "web": "rheidol-stream-web",
+          "node": "moss"
         },
         {
           "web": "svalbard-metaweb",
@@ -34091,26 +33612,17 @@
       "name": "Mud snail",
       "kind": "species",
       "webs": [
+        "long-island-ddt-estuary-web",
         "otago-harbour-intertidal"
-      ],
-      "occurrences": [
-        {
-          "web": "otago-harbour-intertidal",
-          "node": "mud-snail"
-        }
-      ]
-    },
-    {
-      "slug": "mud-snails",
-      "name": "Mud snails",
-      "kind": "functional-group",
-      "webs": [
-        "long-island-ddt-estuary-web"
       ],
       "occurrences": [
         {
           "web": "long-island-ddt-estuary-web",
           "node": "mud-snails"
+        },
+        {
+          "web": "otago-harbour-intertidal",
+          "node": "mud-snail"
         }
       ]
     },
@@ -34190,35 +33702,6 @@
       ]
     },
     {
-      "slug": "mullet",
-      "name": "Mullet",
-      "kind": "functional-group",
-      "webs": [
-        "bahia-falsa-san-quintin-parasite-web",
-        "crystal-river-power-plant-web",
-        "pamlico-oligohaline-web",
-        "sirinhaem-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "bahia-falsa-san-quintin-parasite-web",
-          "node": "mullet"
-        },
-        {
-          "web": "crystal-river-power-plant-web",
-          "node": "mullet"
-        },
-        {
-          "web": "pamlico-oligohaline-web",
-          "node": "mullet"
-        },
-        {
-          "web": "sirinhaem-estuary",
-          "node": "mullet"
-        }
-      ]
-    },
-    {
       "slug": "mullet-garfish",
       "name": "Mullet & garfish",
       "kind": "functional-group",
@@ -34238,22 +33721,30 @@
       "kind": "functional-group",
       "webs": [
         "apalachicola-bay-ewe",
+        "bahia-falsa-san-quintin-parasite-web",
         "bamboung",
         "banc-darguin",
         "carretas-pereyra",
         "chantuto-panzacola",
+        "crystal-river-power-plant-web",
         "gironde-estuary",
         "knysna-estuary-web",
         "lake-trichonis-ecopath",
         "mae-klong-estuary",
         "mandinga-lagoon",
         "mont-saint-michel-bay",
+        "pamlico-oligohaline-web",
+        "sirinhaem-estuary",
         "veta-la-palma-wetland"
       ],
       "occurrences": [
         {
           "web": "apalachicola-bay-ewe",
           "node": "mullets"
+        },
+        {
+          "web": "bahia-falsa-san-quintin-parasite-web",
+          "node": "mullet"
         },
         {
           "web": "bamboung",
@@ -34270,6 +33761,10 @@
         {
           "web": "chantuto-panzacola",
           "node": "mugilids"
+        },
+        {
+          "web": "crystal-river-power-plant-web",
+          "node": "mullet"
         },
         {
           "web": "gironde-estuary",
@@ -34294,6 +33789,14 @@
         {
           "web": "mont-saint-michel-bay",
           "node": "mullets"
+        },
+        {
+          "web": "pamlico-oligohaline-web",
+          "node": "mullet"
+        },
+        {
+          "web": "sirinhaem-estuary",
+          "node": "mullet"
         },
         {
           "web": "veta-la-palma-wetland",
@@ -34362,23 +33865,14 @@
       "name": "Mummichog",
       "kind": "species",
       "webs": [
-        "barnegat-bay-ewe"
+        "barnegat-bay-ewe",
+        "veta-la-palma-wetland"
       ],
       "occurrences": [
         {
           "web": "barnegat-bay-ewe",
           "node": "mummichog"
-        }
-      ]
-    },
-    {
-      "slug": "mummichog-fundulus-heteroclitus",
-      "name": "Mummichog (Fundulus heteroclitus)",
-      "kind": "species",
-      "webs": [
-        "veta-la-palma-wetland"
-      ],
-      "occurrences": [
+        },
         {
           "web": "veta-la-palma-wetland",
           "node": "f-heteroclitus"
@@ -35602,30 +35096,6 @@
       ]
     },
     {
-      "slug": "nile-tilapia",
-      "name": "Nile tilapia",
-      "kind": "species",
-      "webs": [
-        "lake-hayq",
-        "lake-victoria",
-        "sitios-novos-reservoir"
-      ],
-      "occurrences": [
-        {
-          "web": "lake-hayq",
-          "node": "nile-tilapia"
-        },
-        {
-          "web": "lake-victoria",
-          "node": "nile-tilapia"
-        },
-        {
-          "web": "sitios-novos-reservoir",
-          "node": "nile-tilapia"
-        }
-      ]
-    },
-    {
       "slug": "nilson-s-pipefish",
       "name": "Nilson's pipefish",
       "kind": "species",
@@ -35878,20 +35348,6 @@
       ]
     },
     {
-      "slug": "norway-pout-trisopterus-esmarkii",
-      "name": "Norway pout (Trisopterus esmarkii)",
-      "kind": "species",
-      "webs": [
-        "north-sea-1981-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "north-sea-1981-ecopath",
-          "node": "norway-pout"
-        }
-      ]
-    },
-    {
       "slug": "notomastus-worms",
       "name": "Notomastus worms",
       "kind": "functional-group",
@@ -36032,20 +35488,6 @@
       ]
     },
     {
-      "slug": "octopus",
-      "name": "Octopus",
-      "kind": "functional-group",
-      "webs": [
-        "san-diego-sand-bottom-web"
-      ],
-      "occurrences": [
-        {
-          "web": "san-diego-sand-bottom-web",
-          "node": "octopus"
-        }
-      ]
-    },
-    {
       "slug": "octopus-squid",
       "name": "Octopus & squid",
       "kind": "functional-group",
@@ -36070,11 +35512,16 @@
       "kind": "species",
       "webs": [
         "independencia-bay-enso-ewe",
+        "san-diego-sand-bottom-web",
         "sechura-bay-enso-ewe"
       ],
       "occurrences": [
         {
           "web": "independencia-bay-enso-ewe",
+          "node": "octopus"
+        },
+        {
+          "web": "san-diego-sand-bottom-web",
           "node": "octopus"
         },
         {
@@ -36489,31 +35936,22 @@
       ]
     },
     {
-      "slug": "omnivorous-fish",
-      "name": "Omnivorous fish",
-      "kind": "functional-group",
-      "webs": [
-        "uvea-atoll"
-      ],
-      "occurrences": [
-        {
-          "web": "uvea-atoll",
-          "node": "omnivores"
-        }
-      ]
-    },
-    {
       "slug": "omnivorous-fishes",
       "name": "Omnivorous fishes",
       "kind": "functional-group",
       "webs": [
         "celestun-lagoon",
+        "uvea-atoll",
         "xinhuwei-estuary-dolphin-ecopath"
       ],
       "occurrences": [
         {
           "web": "celestun-lagoon",
           "node": "omnivorous-fishes"
+        },
+        {
+          "web": "uvea-atoll",
+          "node": "omnivores"
         },
         {
           "web": "xinhuwei-estuary-dolphin-ecopath",
@@ -37169,20 +36607,6 @@
       ]
     },
     {
-      "slug": "other-bottom-fish",
-      "name": "Other bottom fish",
-      "kind": "functional-group",
-      "webs": [
-        "west-greenland-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "west-greenland-shelf",
-          "node": "other-bottom-fish"
-        }
-      ]
-    },
-    {
       "slug": "other-bottom-fishes",
       "name": "Other bottom fishes",
       "kind": "functional-group",
@@ -37190,7 +36614,8 @@
         "faroe-shelf-ecopath",
         "icelandic-waters-ecopath",
         "ne-venezuela-shelf-ecopath",
-        "northern-humboldt-enso-ewe"
+        "northern-humboldt-enso-ewe",
+        "west-greenland-shelf"
       ],
       "occurrences": [
         {
@@ -37208,6 +36633,10 @@
         {
           "web": "northern-humboldt-enso-ewe",
           "node": "other-bottom-fishes"
+        },
+        {
+          "web": "west-greenland-shelf",
+          "node": "other-bottom-fish"
         }
       ]
     },
@@ -37362,20 +36791,6 @@
       ]
     },
     {
-      "slug": "other-demersal-fish",
-      "name": "Other demersal fish",
-      "kind": "functional-group",
-      "webs": [
-        "port-phillip-bay"
-      ],
-      "occurrences": [
-        {
-          "web": "port-phillip-bay",
-          "node": "other-demersal-fish"
-        }
-      ]
-    },
-    {
       "slug": "other-demersal-fishes",
       "name": "Other demersal fishes",
       "kind": "functional-group",
@@ -37383,7 +36798,8 @@
         "bandon-bay",
         "chatham-rise",
         "kerguelen-plateau",
-        "pearl-river-estuary"
+        "pearl-river-estuary",
+        "port-phillip-bay"
       ],
       "occurrences": [
         {
@@ -37401,6 +36817,10 @@
         {
           "web": "pearl-river-estuary",
           "node": "other-demersal-fishes"
+        },
+        {
+          "web": "port-phillip-bay",
+          "node": "other-demersal-fish"
         }
       ]
     },
@@ -37494,25 +36914,6 @@
       ]
     },
     {
-      "slug": "other-fish",
-      "name": "Other fish",
-      "kind": "functional-group",
-      "webs": [
-        "great-slave-lake",
-        "lake-qiandaohu"
-      ],
-      "occurrences": [
-        {
-          "web": "great-slave-lake",
-          "node": "other-fish"
-        },
-        {
-          "web": "lake-qiandaohu",
-          "node": "other-fish"
-        }
-      ]
-    },
-    {
       "slug": "other-fish-eating-reef-fish",
       "name": "Other fish-eating reef fish",
       "kind": "functional-group",
@@ -37532,7 +36933,9 @@
       "kind": "functional-group",
       "webs": [
         "celestun-lagoon",
+        "great-slave-lake",
         "gulf-of-thailand",
+        "lake-qiandaohu",
         "mandinga-lagoon",
         "terminos-seagrass-mangrove"
       ],
@@ -37542,8 +36945,16 @@
           "node": "other-fishes"
         },
         {
+          "web": "great-slave-lake",
+          "node": "other-fish"
+        },
+        {
           "web": "gulf-of-thailand",
           "node": "other-fishes"
+        },
+        {
+          "web": "lake-qiandaohu",
+          "node": "other-fish"
         },
         {
           "web": "mandinga-lagoon",
@@ -37973,32 +37384,15 @@
       ]
     },
     {
-      "slug": "other-pelagic-fish",
-      "name": "Other pelagic fish",
-      "kind": "functional-group",
-      "webs": [
-        "southern-benguela",
-        "west-greenland-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "southern-benguela",
-          "node": "other-pelagic-fish"
-        },
-        {
-          "web": "west-greenland-shelf",
-          "node": "other-pelagic-fish"
-        }
-      ]
-    },
-    {
       "slug": "other-pelagic-fishes",
       "name": "Other pelagic fishes",
       "kind": "functional-group",
       "webs": [
         "bandon-bay",
         "hauraki-gulf",
-        "pearl-river-estuary"
+        "pearl-river-estuary",
+        "southern-benguela",
+        "west-greenland-shelf"
       ],
       "occurrences": [
         {
@@ -38012,6 +37406,14 @@
         {
           "web": "pearl-river-estuary",
           "node": "other-pelagic-fishes"
+        },
+        {
+          "web": "southern-benguela",
+          "node": "other-pelagic-fish"
+        },
+        {
+          "web": "west-greenland-shelf",
+          "node": "other-pelagic-fish"
         }
       ]
     },
@@ -38452,20 +37854,6 @@
       ]
     },
     {
-      "slug": "otters",
-      "name": "Otters",
-      "kind": "functional-group",
-      "webs": [
-        "tapajos-river"
-      ],
-      "occurrences": [
-        {
-          "web": "tapajos-river",
-          "node": "otters"
-        }
-      ]
-    },
-    {
       "slug": "otters-mammals-compartment",
       "name": "Otters (mammals compartment)",
       "kind": "functional-group",
@@ -38627,7 +38015,7 @@
     {
       "slug": "pacific-cod",
       "name": "Pacific cod",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "aleutian-islands-1963",
         "eastern-bering-sea",
@@ -39086,6 +38474,20 @@
       ]
     },
     {
+      "slug": "parasitoid-wasp-leptomeraporus-sp-2",
+      "name": "Parasitoid wasp (Leptomeraporus sp. 2)",
+      "kind": "functional-group",
+      "webs": [
+        "chaco-serrano-fragmentation"
+      ],
+      "occurrences": [
+        {
+          "web": "chaco-serrano-fragmentation",
+          "node": "ichneumonid-wasp"
+        }
+      ]
+    },
+    {
       "slug": "parasitoid-wasps-haltichellinae",
       "name": "Parasitoid wasps (Haltichellinae)",
       "kind": "species",
@@ -39337,25 +38739,16 @@
     {
       "slug": "pea-clam",
       "name": "Pea clam",
-      "kind": "species",
+      "kind": "functional-group",
       "webs": [
-        "gredos-alpine-lakes"
+        "gredos-alpine-lakes",
+        "mill-stream-chalk-web"
       ],
       "occurrences": [
         {
           "web": "gredos-alpine-lakes",
           "node": "pea-clam"
-        }
-      ]
-    },
-    {
-      "slug": "pea-clams",
-      "name": "Pea clams",
-      "kind": "functional-group",
-      "webs": [
-        "mill-stream-chalk-web"
-      ],
-      "occurrences": [
+        },
         {
           "web": "mill-stream-chalk-web",
           "node": "pea-clams"
@@ -39522,7 +38915,8 @@
       "kind": "functional-group",
       "webs": [
         "moreton-bay",
-        "northern-south-china-sea-1970"
+        "northern-south-china-sea-1970",
+        "rio-de-la-plata"
       ],
       "occurrences": [
         {
@@ -39532,17 +38926,7 @@
         {
           "web": "northern-south-china-sea-1970",
           "node": "pelagic-fish"
-        }
-      ]
-    },
-    {
-      "slug": "pelagic-fishes",
-      "name": "Pelagic fishes",
-      "kind": "functional-group",
-      "webs": [
-        "rio-de-la-plata"
-      ],
-      "occurrences": [
+        },
         {
           "web": "rio-de-la-plata",
           "node": "pelagic-fishes"
@@ -39798,26 +39182,13 @@
       ]
     },
     {
-      "slug": "penaeid-shrimp",
-      "name": "Penaeid shrimp",
-      "kind": "functional-group",
-      "webs": [
-        "terminos-seagrass-mangrove"
-      ],
-      "occurrences": [
-        {
-          "web": "terminos-seagrass-mangrove",
-          "node": "shrimp"
-        }
-      ]
-    },
-    {
       "slug": "penaeid-shrimps",
       "name": "Penaeid shrimps",
       "kind": "functional-group",
       "webs": [
         "bandon-bay",
-        "northern-oman-sea"
+        "northern-oman-sea",
+        "terminos-seagrass-mangrove"
       ],
       "occurrences": [
         {
@@ -39827,6 +39198,10 @@
         {
           "web": "northern-oman-sea",
           "node": "penaeid-shrimps"
+        },
+        {
+          "web": "terminos-seagrass-mangrove",
+          "node": "shrimp"
         }
       ]
     },
@@ -39915,23 +39290,14 @@
       "name": "Peppery furrow shell",
       "kind": "species",
       "webs": [
-        "mondego-benthic"
+        "mondego-benthic",
+        "san-simon-bay"
       ],
       "occurrences": [
         {
           "web": "mondego-benthic",
           "node": "peppery-furrow-shell"
-        }
-      ]
-    },
-    {
-      "slug": "peppery-furrow-shell-scrobicularia-plana",
-      "name": "Peppery furrow shell (Scrobicularia plana)",
-      "kind": "species",
-      "webs": [
-        "san-simon-bay"
-      ],
-      "occurrences": [
+        },
         {
           "web": "san-simon-bay",
           "node": "peppery-furrow-shell"
@@ -41596,13 +40962,24 @@
       "name": "Piscivorous fish",
       "kind": "functional-group",
       "webs": [
+        "celestun-lagoon",
+        "chantuto-panzacola",
         "chesapeake-bay",
         "port-phillip-bay",
         "seine-southern-channel",
         "tapajos-river",
-        "taputeranga-reef"
+        "taputeranga-reef",
+        "tasmanian-waters"
       ],
       "occurrences": [
+        {
+          "web": "celestun-lagoon",
+          "node": "piscivorous-fishes"
+        },
+        {
+          "web": "chantuto-panzacola",
+          "node": "piscivorous-fishes"
+        },
         {
           "web": "chesapeake-bay",
           "node": "piscivorous-fish"
@@ -41622,6 +40999,10 @@
         {
           "web": "taputeranga-reef",
           "node": "piscivorous-fish"
+        },
+        {
+          "web": "tasmanian-waters",
+          "node": "piscivorous-fishes"
         }
       ]
     },
@@ -41636,30 +41017,6 @@
         {
           "web": "danajon-reef",
           "node": "non-reef-piscivores-morays"
-        }
-      ]
-    },
-    {
-      "slug": "piscivorous-fishes",
-      "name": "Piscivorous fishes",
-      "kind": "functional-group",
-      "webs": [
-        "celestun-lagoon",
-        "chantuto-panzacola",
-        "tasmanian-waters"
-      ],
-      "occurrences": [
-        {
-          "web": "celestun-lagoon",
-          "node": "piscivorous-fishes"
-        },
-        {
-          "web": "chantuto-panzacola",
-          "node": "piscivorous-fishes"
-        },
-        {
-          "web": "tasmanian-waters",
-          "node": "piscivorous-fishes"
         }
       ]
     },
@@ -41886,7 +41243,9 @@
       "kind": "functional-group",
       "webs": [
         "lake-constance-pelagic",
-        "tapong-bay-lagoon-ecopath"
+        "leyte-gulf-reef-ecopath",
+        "tapong-bay-lagoon-ecopath",
+        "xinhuwei-estuary-dolphin-ecopath"
       ],
       "occurrences": [
         {
@@ -41894,22 +41253,11 @@
           "node": "planktivorous-fish"
         },
         {
-          "web": "tapong-bay-lagoon-ecopath",
-          "node": "plankton-eating-fish"
-        }
-      ]
-    },
-    {
-      "slug": "plankton-eating-fishes",
-      "name": "Plankton-eating fishes",
-      "kind": "functional-group",
-      "webs": [
-        "leyte-gulf-reef-ecopath",
-        "xinhuwei-estuary-dolphin-ecopath"
-      ],
-      "occurrences": [
-        {
           "web": "leyte-gulf-reef-ecopath",
+          "node": "plankton-eating-fish"
+        },
+        {
+          "web": "tapong-bay-lagoon-ecopath",
           "node": "plankton-eating-fish"
         },
         {
@@ -41951,17 +41299,12 @@
       "name": "Plant & root beetles",
       "kind": "functional-group",
       "webs": [
-        "hainich-beech-soil",
-        "rasca-forest-soil"
+        "hainich-beech-soil"
       ],
       "occurrences": [
         {
           "web": "hainich-beech-soil",
           "node": "plant-beetles"
-        },
-        {
-          "web": "rasca-forest-soil",
-          "node": "herbivores"
         }
       ]
     },
@@ -42009,7 +41352,6 @@
       "kind": "functional-group",
       "webs": [
         "ex-arable-heathland-succession",
-        "hainich-beech-soil",
         "hulshorsterzand-soil-succession",
         "rasca-forest-soil",
         "schiermonnikoog-soil-succession",
@@ -42021,20 +41363,12 @@
           "node": "plant-roots"
         },
         {
-          "web": "hainich-beech-soil",
-          "node": "roots-exudates"
-        },
-        {
           "web": "hulshorsterzand-soil-succession",
           "node": "roots"
         },
         {
           "web": "rasca-forest-soil",
           "node": "living-plant-roots"
-        },
-        {
-          "web": "rasca-forest-soil",
-          "node": "rhizodeposits"
         },
         {
           "web": "schiermonnikoog-soil-succession",
@@ -42756,26 +42090,17 @@
       "name": "Pond snail",
       "kind": "species",
       "webs": [
+        "es-george-amphibian-pond-web",
         "hengill-stream-webs"
-      ],
-      "occurrences": [
-        {
-          "web": "hengill-stream-webs",
-          "node": "pond-snail"
-        }
-      ]
-    },
-    {
-      "slug": "pond-snails",
-      "name": "Pond snails",
-      "kind": "functional-group",
-      "webs": [
-        "es-george-amphibian-pond-web"
       ],
       "occurrences": [
         {
           "web": "es-george-amphibian-pond-web",
           "node": "snails"
+        },
+        {
+          "web": "hengill-stream-webs",
+          "node": "pond-snail"
         }
       ]
     },
@@ -42822,29 +42147,20 @@
       ]
     },
     {
-      "slug": "ponyfish",
-      "name": "Ponyfish",
-      "kind": "functional-group",
-      "webs": [
-        "bandon-bay"
-      ],
-      "occurrences": [
-        {
-          "web": "bandon-bay",
-          "node": "ponyfish"
-        }
-      ]
-    },
-    {
       "slug": "ponyfishes",
       "name": "Ponyfishes",
       "kind": "functional-group",
       "webs": [
+        "bandon-bay",
         "gulf-of-thailand",
         "mae-klong-estuary",
         "north-west-shelf"
       ],
       "occurrences": [
+        {
+          "web": "bandon-bay",
+          "node": "ponyfish"
+        },
         {
           "web": "gulf-of-thailand",
           "node": "ponyfishes"
@@ -42986,20 +42302,6 @@
       ]
     },
     {
-      "slug": "pouts-sandeels",
-      "name": "Pouts & sandeels",
-      "kind": "functional-group",
-      "webs": [
-        "celtic-sea-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "celtic-sea-shelf",
-          "node": "pouts-and-sandeels"
-        }
-      ]
-    },
-    {
       "slug": "prawns",
       "name": "Prawns",
       "kind": "functional-group",
@@ -43108,6 +42410,20 @@
       ]
     },
     {
+      "slug": "predatory-copepods",
+      "name": "Predatory copepods",
+      "kind": "functional-group",
+      "webs": [
+        "hwange-plankton-metaweb"
+      ],
+      "occurrences": [
+        {
+          "web": "hwange-plankton-metaweb",
+          "node": "predatory-copepods"
+        }
+      ]
+    },
+    {
       "slug": "predatory-crabs",
       "name": "Predatory crabs",
       "kind": "functional-group",
@@ -43123,20 +42439,6 @@
         {
           "web": "gulf-of-nicoya",
           "node": "predatory-crabs"
-        }
-      ]
-    },
-    {
-      "slug": "predatory-cyclopoid-copepods",
-      "name": "Predatory cyclopoid copepods",
-      "kind": "functional-group",
-      "webs": [
-        "hwange-plankton-metaweb"
-      ],
-      "occurrences": [
-        {
-          "web": "hwange-plankton-metaweb",
-          "node": "predatory-copepods"
         }
       ]
     },
@@ -43159,23 +42461,14 @@
       "name": "Predatory fish",
       "kind": "functional-group",
       "webs": [
-        "caete-mangrove-estuary"
+        "caete-mangrove-estuary",
+        "cape-sandy-beach-web"
       ],
       "occurrences": [
         {
           "web": "caete-mangrove-estuary",
           "node": "predatory-fish"
-        }
-      ]
-    },
-    {
-      "slug": "predatory-fishes",
-      "name": "Predatory fishes",
-      "kind": "functional-group",
-      "webs": [
-        "cape-sandy-beach-web"
-      ],
-      "occurrences": [
+        },
         {
           "web": "cape-sandy-beach-web",
           "node": "predatory-fishes"
@@ -43491,11 +42784,16 @@
       "name": "Prochilodus lineatus",
       "kind": "species",
       "webs": [
-        "itaipu-reservoir"
+        "itaipu-reservoir",
+        "middle-parana-floodplain"
       ],
       "occurrences": [
         {
           "web": "itaipu-reservoir",
+          "node": "prochilodus-lineatus"
+        },
+        {
+          "web": "middle-parana-floodplain",
           "node": "prochilodus-lineatus"
         }
       ]
@@ -43782,11 +43080,16 @@
       "name": "Pseudoplatystoma reticulatum",
       "kind": "species",
       "webs": [
-        "baia-da-onca"
+        "baia-da-onca",
+        "middle-parana-floodplain"
       ],
       "occurrences": [
         {
           "web": "baia-da-onca",
+          "node": "pseudoplatystoma-reticulatum"
+        },
+        {
+          "web": "middle-parana-floodplain",
           "node": "pseudoplatystoma-reticulatum"
         }
       ]
@@ -43886,20 +43189,6 @@
       ]
     },
     {
-      "slug": "pterodoras-granulosus",
-      "name": "Pterodoras granulosus",
-      "kind": "species",
-      "webs": [
-        "itaipu-reservoir"
-      ],
-      "occurrences": [
-        {
-          "web": "itaipu-reservoir",
-          "node": "pterodoras-granulosus"
-        }
-      ]
-    },
-    {
       "slug": "pteromalid-wasps",
       "name": "Pteromalid wasps",
       "kind": "functional-group",
@@ -43932,10 +43221,15 @@
       "name": "Pufferfish",
       "kind": "functional-group",
       "webs": [
+        "bandon-bay",
         "golfo-dulce",
         "terminos-seagrass-mangrove"
       ],
       "occurrences": [
+        {
+          "web": "bandon-bay",
+          "node": "pufferfishes"
+        },
         {
           "web": "golfo-dulce",
           "node": "pufferfish"
@@ -43943,20 +43237,6 @@
         {
           "web": "terminos-seagrass-mangrove",
           "node": "tetraodontidae"
-        }
-      ]
-    },
-    {
-      "slug": "pufferfishes",
-      "name": "Pufferfishes",
-      "kind": "functional-group",
-      "webs": [
-        "bandon-bay"
-      ],
-      "occurrences": [
-        {
-          "web": "bandon-bay",
-          "node": "pufferfishes"
         }
       ]
     },
@@ -44173,44 +43453,6 @@
         {
           "web": "midtdalsbreen-pioneer",
           "node": "racomitrium-canescens"
-        }
-      ]
-    },
-    {
-      "slug": "ragworm",
-      "name": "Ragworm",
-      "kind": "species",
-      "webs": [
-        "mondego-benthic",
-        "st-lawrence-tide-pool-pp2i3",
-        "ythan-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "mondego-benthic",
-          "node": "ragworm"
-        },
-        {
-          "web": "st-lawrence-tide-pool-pp2i3",
-          "node": "hediste-diversicolor"
-        },
-        {
-          "web": "ythan-estuary",
-          "node": "nereis-diversicolor"
-        }
-      ]
-    },
-    {
-      "slug": "ragworm-nereis-sandersi",
-      "name": "Ragworm (Nereis sandersi)",
-      "kind": "species",
-      "webs": [
-        "guaymas-seep-clam-bed"
-      ],
-      "occurrences": [
-        {
-          "web": "guaymas-seep-clam-bed",
-          "node": "nereis-sandersi"
         }
       ]
     },
@@ -44466,8 +43708,8 @@
       ]
     },
     {
-      "slug": "rays-groupers-congers-scorpionfish",
-      "name": "Rays, groupers, congers & scorpionfish",
+      "slug": "rays-seabreams-groupers-other-bottom-fish",
+      "name": "Rays, seabreams, groupers & other bottom fish",
       "kind": "functional-group",
       "webs": [
         "madeira-oceanic-ewe"
@@ -44591,6 +43833,7 @@
         "bialowieza-seasonal-vertebrate-web",
         "grand-caricaie-cladietum-control",
         "herschel-island-tundra",
+        "high-himalaya-aeolian",
         "nenets-tundra",
         "yamal-tundra-web"
       ],
@@ -44608,26 +43851,16 @@
           "node": "red-fox"
         },
         {
+          "web": "high-himalaya-aeolian",
+          "node": "fox"
+        },
+        {
           "web": "nenets-tundra",
           "node": "red-fox"
         },
         {
           "web": "yamal-tundra-web",
           "node": "red-fox"
-        }
-      ]
-    },
-    {
-      "slug": "red-fox-vulpes-vulpes",
-      "name": "Red fox (Vulpes vulpes)",
-      "kind": "species",
-      "webs": [
-        "high-himalaya-aeolian"
-      ],
-      "occurrences": [
-        {
-          "web": "high-himalaya-aeolian",
-          "node": "fox"
         }
       ]
     },
@@ -44646,26 +43879,13 @@
       ]
     },
     {
-      "slug": "red-mullet",
-      "name": "Red mullet",
-      "kind": "species",
-      "webs": [
-        "pearl-river-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "pearl-river-estuary",
-          "node": "reds-mullet"
-        }
-      ]
-    },
-    {
       "slug": "red-mullets",
       "name": "Red mullets",
       "kind": "functional-group",
       "webs": [
         "gulf-of-corinth-ecopath",
         "pagasitikos-gulf-ecopath",
+        "pearl-river-estuary",
         "thermaikos-gulf-ecopath"
       ],
       "occurrences": [
@@ -44676,6 +43896,10 @@
         {
           "web": "pagasitikos-gulf-ecopath",
           "node": "red-mullets"
+        },
+        {
+          "web": "pearl-river-estuary",
+          "node": "reds-mullet"
         },
         {
           "web": "thermaikos-gulf-ecopath",
@@ -45431,26 +44655,13 @@
       ]
     },
     {
-      "slug": "river-prawn-macrobrachium-borellii",
-      "name": "River prawn (Macrobrachium borellii)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "macrobrachium-borellii"
-        }
-      ]
-    },
-    {
       "slug": "river-prawns",
       "name": "River prawns",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "carretas-pereyra",
-        "chantuto-panzacola"
+        "chantuto-panzacola",
+        "middle-parana-floodplain"
       ],
       "occurrences": [
         {
@@ -45460,6 +44671,10 @@
         {
           "web": "chantuto-panzacola",
           "node": "macrobrachium"
+        },
+        {
+          "web": "middle-parana-floodplain",
+          "node": "macrobrachium-borellii"
         }
       ]
     },
@@ -45824,6 +45039,34 @@
       ]
     },
     {
+      "slug": "root-shoot-herbivores",
+      "name": "Root & shoot herbivores",
+      "kind": "functional-group",
+      "webs": [
+        "rasca-forest-soil"
+      ],
+      "occurrences": [
+        {
+          "web": "rasca-forest-soil",
+          "node": "herbivores"
+        }
+      ]
+    },
+    {
+      "slug": "root-exudates-rhizodeposits",
+      "name": "Root exudates & rhizodeposits",
+      "kind": "functional-group",
+      "webs": [
+        "rasca-forest-soil"
+      ],
+      "occurrences": [
+        {
+          "web": "rasca-forest-soil",
+          "node": "rhizodeposits"
+        }
+      ]
+    },
+    {
       "slug": "root-vole",
       "name": "Root vole",
       "kind": "species",
@@ -45905,6 +45148,20 @@
       ]
     },
     {
+      "slug": "roots-root-exudates",
+      "name": "Roots & root exudates",
+      "kind": "functional-group",
+      "webs": [
+        "hainich-beech-soil"
+      ],
+      "occurrences": [
+        {
+          "web": "hainich-beech-soil",
+          "node": "roots-exudates"
+        }
+      ]
+    },
+    {
       "slug": "roots-bark-wood",
       "name": "Roots, bark & wood",
       "kind": "functional-group",
@@ -45919,31 +45176,22 @@
       ]
     },
     {
-      "slug": "rotifer-hexarthra-fennica",
-      "name": "Rotifer (Hexarthra fennica)",
-      "kind": "species",
-      "webs": [
-        "los-monegros-salt-lakes"
-      ],
-      "occurrences": [
-        {
-          "web": "los-monegros-salt-lakes",
-          "node": "hexarthra-fennica"
-        }
-      ]
-    },
-    {
       "slug": "rotifers",
       "name": "Rotifers",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "lake-hayq",
+        "los-monegros-salt-lakes",
         "tuesday-lake"
       ],
       "occurrences": [
         {
           "web": "lake-hayq",
           "node": "rotifers"
+        },
+        {
+          "web": "los-monegros-salt-lakes",
+          "node": "hexarthra-fennica"
         },
         {
           "web": "tuesday-lake",
@@ -46212,7 +45460,7 @@
     {
       "slug": "sablefish",
       "name": "Sablefish",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "aleutian-islands-1963",
         "oregon-washington-upwelling-pelagic-web"
@@ -46544,6 +45792,20 @@
       ]
     },
     {
+      "slug": "sand-goby",
+      "name": "Sand goby",
+      "kind": "species",
+      "webs": [
+        "culbin-sands-lagoon"
+      ],
+      "occurrences": [
+        {
+          "web": "culbin-sands-lagoon",
+          "node": "pomatoschistus-minutus"
+        }
+      ]
+    },
+    {
       "slug": "sand-lance",
       "name": "Sand lance",
       "kind": "functional-group",
@@ -46789,15 +46051,25 @@
     {
       "slug": "sardine",
       "name": "Sardine",
-      "kind": "life-stage-group",
+      "kind": "functional-group",
       "webs": [
+        "mae-klong-estuary",
         "northern-benguela",
+        "sirinhaem-estuary",
         "southern-benguela"
       ],
       "occurrences": [
         {
+          "web": "mae-klong-estuary",
+          "node": "sardines"
+        },
+        {
           "web": "northern-benguela",
           "node": "sardine"
+        },
+        {
+          "web": "sirinhaem-estuary",
+          "node": "sardines"
         },
         {
           "web": "southern-benguela",
@@ -46849,25 +46121,6 @@
         {
           "web": "bamboung",
           "node": "sardinellas"
-        }
-      ]
-    },
-    {
-      "slug": "sardines",
-      "name": "Sardines",
-      "kind": "functional-group",
-      "webs": [
-        "mae-klong-estuary",
-        "sirinhaem-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "mae-klong-estuary",
-          "node": "sardines"
-        },
-        {
-          "web": "sirinhaem-estuary",
-          "node": "sardines"
         }
       ]
     },
@@ -47072,10 +46325,15 @@
       "name": "Scads",
       "kind": "life-stage-group",
       "webs": [
+        "celtic-sea-shelf",
         "gulf-of-thailand",
         "visayan-sea-ewe"
       ],
       "occurrences": [
+        {
+          "web": "celtic-sea-shelf",
+          "node": "horse-mackerel"
+        },
         {
           "web": "gulf-of-thailand",
           "node": "scads"
@@ -47214,7 +46472,8 @@
       "kind": "species",
       "webs": [
         "baia-da-onca",
-        "itaipu-reservoir"
+        "itaipu-reservoir",
+        "middle-parana-floodplain"
       ],
       "occurrences": [
         {
@@ -47223,6 +46482,10 @@
         },
         {
           "web": "itaipu-reservoir",
+          "node": "schizodon-borellii"
+        },
+        {
+          "web": "middle-parana-floodplain",
           "node": "schizodon-borellii"
         }
       ]
@@ -47340,20 +46603,6 @@
       ]
     },
     {
-      "slug": "scud-hyalella-curvispina",
-      "name": "Scud (Hyalella curvispina)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "hyalella-curvispina"
-        }
-      ]
-    },
-    {
       "slug": "scud-amphipods-gammarus-sp",
       "name": "Scud amphipods (Gammarus sp.)",
       "kind": "functional-group",
@@ -47406,20 +46655,6 @@
         {
           "web": "gulf-of-nicoya",
           "node": "sea-and-shore-birds"
-        }
-      ]
-    },
-    {
-      "slug": "sea-anemone",
-      "name": "Sea anemone",
-      "kind": "functional-group",
-      "webs": [
-        "gom-seep-macrobenthos"
-      ],
-      "occurrences": [
-        {
-          "web": "gom-seep-macrobenthos",
-          "node": "sea-anemone"
         }
       ]
     },
@@ -47484,12 +46719,17 @@
       "name": "Sea bass, whiting & large demersal predators",
       "kind": "functional-group",
       "webs": [
-        "celtic-sea-shelf"
+        "celtic-sea-shelf",
+        "north-sea-1981-ecopath"
       ],
       "occurrences": [
         {
           "web": "celtic-sea-shelf",
           "node": "piscivorous-demersal-fish"
+        },
+        {
+          "web": "north-sea-1981-ecopath",
+          "node": "whiting"
         }
       ]
     },
@@ -47504,30 +46744,6 @@
         {
           "web": "southern-scotia-sea-web",
           "node": "sea-butterflies"
-        }
-      ]
-    },
-    {
-      "slug": "sea-catfish",
-      "name": "Sea catfish",
-      "kind": "functional-group",
-      "webs": [
-        "banc-darguin",
-        "gulf-of-nicoya",
-        "terminos-seagrass-mangrove"
-      ],
-      "occurrences": [
-        {
-          "web": "banc-darguin",
-          "node": "catfish"
-        },
-        {
-          "web": "gulf-of-nicoya",
-          "node": "sea-catfish"
-        },
-        {
-          "web": "terminos-seagrass-mangrove",
-          "node": "ariidae"
         }
       ]
     },
@@ -47551,10 +46767,13 @@
       "kind": "functional-group",
       "webs": [
         "angola-shelf",
+        "banc-darguin",
         "chassahowitzka-spring-river-ecopath",
+        "gulf-of-nicoya",
         "huizache-caimanero",
         "mandinga-lagoon",
-        "ne-venezuela-shelf-ecopath"
+        "ne-venezuela-shelf-ecopath",
+        "terminos-seagrass-mangrove"
       ],
       "occurrences": [
         {
@@ -47562,8 +46781,16 @@
           "node": "sea-catfishes"
         },
         {
+          "web": "banc-darguin",
+          "node": "catfish"
+        },
+        {
           "web": "chassahowitzka-spring-river-ecopath",
           "node": "sea-catfishes"
+        },
+        {
+          "web": "gulf-of-nicoya",
+          "node": "sea-catfish"
         },
         {
           "web": "huizache-caimanero",
@@ -47576,6 +46803,10 @@
         {
           "web": "ne-venezuela-shelf-ecopath",
           "node": "catfishes"
+        },
+        {
+          "web": "terminos-seagrass-mangrove",
+          "node": "ariidae"
         }
       ]
     },
@@ -47622,27 +46853,14 @@
       ]
     },
     {
-      "slug": "sea-cucumber",
-      "name": "Sea cucumber",
-      "kind": "functional-group",
-      "webs": [
-        "taputeranga-reef"
-      ],
-      "occurrences": [
-        {
-          "web": "taputeranga-reef",
-          "node": "sea-cucumber"
-        }
-      ]
-    },
-    {
       "slug": "sea-cucumbers",
       "name": "Sea cucumbers",
       "kind": "functional-group",
       "webs": [
         "bolinao-reef-flat-ecopath",
         "gazi-bay",
-        "leyte-gulf-reef-ecopath"
+        "leyte-gulf-reef-ecopath",
+        "taputeranga-reef"
       ],
       "occurrences": [
         {
@@ -47656,6 +46874,10 @@
         {
           "web": "leyte-gulf-reef-ecopath",
           "node": "sea-cucumbers"
+        },
+        {
+          "web": "taputeranga-reef",
+          "node": "sea-cucumber"
         }
       ]
     },
@@ -47938,27 +47160,14 @@
       ]
     },
     {
-      "slug": "sea-star-luidia-magallanica",
-      "name": "Sea star (Luidia magallanica)",
-      "kind": "species",
-      "webs": [
-        "sechura-bay-enso-ewe"
-      ],
-      "occurrences": [
-        {
-          "web": "sechura-bay-enso-ewe",
-          "node": "sea-stars"
-        }
-      ]
-    },
-    {
       "slug": "sea-stars",
       "name": "Sea stars",
       "kind": "functional-group",
       "webs": [
         "independencia-bay-enso-ewe",
         "sanak-intertidal",
-        "santa-barbara-kelp-forest"
+        "santa-barbara-kelp-forest",
+        "sechura-bay-enso-ewe"
       ],
       "occurrences": [
         {
@@ -47971,6 +47180,10 @@
         },
         {
           "web": "santa-barbara-kelp-forest",
+          "node": "sea-stars"
+        },
+        {
+          "web": "sechura-bay-enso-ewe",
           "node": "sea-stars"
         }
       ]
@@ -48796,7 +48009,8 @@
         "lough-hyne",
         "madeira-oceanic-ewe",
         "maputo-tide-pool-webs",
-        "northern-oman-sea"
+        "northern-oman-sea",
+        "prince-william-sound"
       ],
       "occurrences": [
         {
@@ -48826,6 +48040,10 @@
         {
           "web": "northern-oman-sea",
           "node": "seaweeds"
+        },
+        {
+          "web": "prince-william-sound",
+          "node": "macroalgae"
         }
       ]
     },
@@ -49596,14 +48814,21 @@
       "kind": "functional-group",
       "webs": [
         "celtic-sea-shelf",
+        "eastern-scotian-shelf-1980",
         "gazi-bay",
         "icelandic-waters-ecopath",
-        "lough-hyne"
+        "lough-hyne",
+        "newfoundland-labrador-shelf-1985",
+        "northern-gulf-st-lawrence-1985"
       ],
       "occurrences": [
         {
           "web": "celtic-sea-shelf",
           "node": "sharks-and-rays"
+        },
+        {
+          "web": "eastern-scotian-shelf-1980",
+          "node": "skates"
         },
         {
           "web": "gazi-bay",
@@ -49616,6 +48841,14 @@
         {
           "web": "lough-hyne",
           "node": "sharks-rays"
+        },
+        {
+          "web": "newfoundland-labrador-shelf-1985",
+          "node": "skates"
+        },
+        {
+          "web": "northern-gulf-st-lawrence-1985",
+          "node": "skates"
         }
       ]
     },
@@ -49874,6 +49107,7 @@
       "webs": [
         "cape-ann-tidal-inlet-webs",
         "culbin-sands-lagoon",
+        "elkhorn-slough-macginitie-web",
         "mondego-benthic",
         "plymouth-rockpool-webs",
         "ythan-estuary"
@@ -49886,6 +49120,10 @@
         {
           "web": "culbin-sands-lagoon",
           "node": "carcinus-maenas"
+        },
+        {
+          "web": "elkhorn-slough-macginitie-web",
+          "node": "shore-crabs"
         },
         {
           "web": "mondego-benthic",
@@ -49902,30 +49140,21 @@
       ]
     },
     {
-      "slug": "shore-crabs",
-      "name": "Shore crabs",
-      "kind": "functional-group",
-      "webs": [
-        "elkhorn-slough-macginitie-web"
-      ],
-      "occurrences": [
-        {
-          "web": "elkhorn-slough-macginitie-web",
-          "node": "shore-crabs"
-        }
-      ]
-    },
-    {
       "slug": "shore-fish",
       "name": "Shore fish",
       "kind": "functional-group",
       "webs": [
-        "independencia-bay-enso-ewe"
+        "independencia-bay-enso-ewe",
+        "sanak-intertidal"
       ],
       "occurrences": [
         {
           "web": "independencia-bay-enso-ewe",
           "node": "shore-fish"
+        },
+        {
+          "web": "sanak-intertidal",
+          "node": "shore-fishes"
         }
       ]
     },
@@ -49940,20 +49169,6 @@
         {
           "web": "ythan-estuary",
           "node": "shore-fish"
-        }
-      ]
-    },
-    {
-      "slug": "shore-fishes",
-      "name": "Shore fishes",
-      "kind": "functional-group",
-      "webs": [
-        "sanak-intertidal"
-      ],
-      "occurrences": [
-        {
-          "web": "sanak-intertidal",
-          "node": "shore-fishes"
         }
       ]
     },
@@ -50147,50 +49362,6 @@
       ]
     },
     {
-      "slug": "shrimp",
-      "name": "Shrimp",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-bering-sea",
-        "eastern-scotian-shelf-1980",
-        "newfoundland-labrador-shelf-1985",
-        "northern-gulf-st-lawrence-1985",
-        "sirinhaem-estuary",
-        "sitios-novos-reservoir",
-        "western-bering-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "eastern-bering-sea",
-          "node": "shrimp"
-        },
-        {
-          "web": "eastern-scotian-shelf-1980",
-          "node": "shrimp"
-        },
-        {
-          "web": "newfoundland-labrador-shelf-1985",
-          "node": "shrimp"
-        },
-        {
-          "web": "northern-gulf-st-lawrence-1985",
-          "node": "shrimp"
-        },
-        {
-          "web": "sirinhaem-estuary",
-          "node": "shrimp"
-        },
-        {
-          "web": "sitios-novos-reservoir",
-          "node": "shrimp"
-        },
-        {
-          "web": "western-bering-sea",
-          "node": "shrimp"
-        }
-      ]
-    },
-    {
       "slug": "shrimp-crabs",
       "name": "Shrimp & crabs",
       "kind": "functional-group",
@@ -50225,8 +49396,9 @@
       "webs": [
         "bamboung",
         "caete-mangrove-estuary",
-        "culbin-sands-lagoon",
+        "eastern-bering-sea",
         "eastern-chukchi-sea",
+        "eastern-scotian-shelf-1980",
         "ebrie-lagoon-ecopath",
         "gironde-estuary",
         "golfo-dulce",
@@ -50235,17 +49407,20 @@
         "karnataka-arabian-sea",
         "mae-klong-estuary",
         "mandinga-lagoon",
-        "mondego-benthic",
+        "newfoundland-labrador-shelf-1985",
         "nokoue-lagoon-ecopath",
+        "northern-gulf-st-lawrence-1985",
         "northern-south-china-sea-1970",
         "pearl-river-estuary",
         "portuguese-continental-shelf",
         "rio-de-la-plata",
+        "sirinhaem-estuary",
+        "sitios-novos-reservoir",
         "st-marks-seagrass-web",
         "tapong-bay-lagoon-ecopath",
+        "western-bering-sea",
         "xinhuwei-estuary-dolphin-ecopath",
         "yellow-river-estuary",
-        "ythan-estuary",
         "zuari-estuary-ecopath"
       ],
       "occurrences": [
@@ -50258,12 +49433,16 @@
           "node": "shrimps"
         },
         {
-          "web": "culbin-sands-lagoon",
-          "node": "crangon-crangon"
+          "web": "eastern-bering-sea",
+          "node": "shrimp"
         },
         {
           "web": "eastern-chukchi-sea",
           "node": "shrimps"
+        },
+        {
+          "web": "eastern-scotian-shelf-1980",
+          "node": "shrimp"
         },
         {
           "web": "ebrie-lagoon-ecopath",
@@ -50298,12 +49477,16 @@
           "node": "shrimps"
         },
         {
-          "web": "mondego-benthic",
-          "node": "brown-shrimp"
+          "web": "newfoundland-labrador-shelf-1985",
+          "node": "shrimp"
         },
         {
           "web": "nokoue-lagoon-ecopath",
           "node": "shrimps"
+        },
+        {
+          "web": "northern-gulf-st-lawrence-1985",
+          "node": "shrimp"
         },
         {
           "web": "northern-south-china-sea-1970",
@@ -50322,6 +49505,14 @@
           "node": "shrimps"
         },
         {
+          "web": "sirinhaem-estuary",
+          "node": "shrimp"
+        },
+        {
+          "web": "sitios-novos-reservoir",
+          "node": "shrimp"
+        },
+        {
           "web": "st-marks-seagrass-web",
           "node": "shrimps"
         },
@@ -50330,16 +49521,16 @@
           "node": "shrimps"
         },
         {
+          "web": "western-bering-sea",
+          "node": "shrimp"
+        },
+        {
           "web": "xinhuwei-estuary-dolphin-ecopath",
           "node": "shrimps"
         },
         {
           "web": "yellow-river-estuary",
           "node": "shrimps"
-        },
-        {
-          "web": "ythan-estuary",
-          "node": "estuarine-shrimp"
         },
         {
           "web": "zuari-estuary-ecopath",
@@ -50914,30 +50105,6 @@
       ]
     },
     {
-      "slug": "skates",
-      "name": "Skates",
-      "kind": "functional-group",
-      "webs": [
-        "eastern-scotian-shelf-1980",
-        "newfoundland-labrador-shelf-1985",
-        "northern-gulf-st-lawrence-1985"
-      ],
-      "occurrences": [
-        {
-          "web": "eastern-scotian-shelf-1980",
-          "node": "skates"
-        },
-        {
-          "web": "newfoundland-labrador-shelf-1985",
-          "node": "skates"
-        },
-        {
-          "web": "northern-gulf-st-lawrence-1985",
-          "node": "skates"
-        }
-      ]
-    },
-    {
       "slug": "skates-rays",
       "name": "Skates & rays",
       "kind": "functional-group",
@@ -51309,7 +50476,8 @@
       "kind": "functional-group",
       "webs": [
         "baffin-bay",
-        "beaufort-sea"
+        "beaufort-sea",
+        "northern-humboldt-enso-ewe"
       ],
       "occurrences": [
         {
@@ -51319,17 +50487,7 @@
         {
           "web": "beaufort-sea",
           "node": "small-bottom-fish"
-        }
-      ]
-    },
-    {
-      "slug": "small-bottom-fishes",
-      "name": "Small bottom fishes",
-      "kind": "functional-group",
-      "webs": [
-        "northern-humboldt-enso-ewe"
-      ],
-      "occurrences": [
+        },
         {
           "web": "northern-humboldt-enso-ewe",
           "node": "small-demersals"
@@ -51379,23 +50537,14 @@
       "name": "Small bottom-feeding fish",
       "kind": "functional-group",
       "webs": [
-        "bamboung"
+        "bamboung",
+        "xinhuwei-estuary-dolphin-ecopath"
       ],
       "occurrences": [
         {
           "web": "bamboung",
           "node": "small-benthic-fish"
-        }
-      ]
-    },
-    {
-      "slug": "small-bottom-feeding-fishes",
-      "name": "Small bottom-feeding fishes",
-      "kind": "functional-group",
-      "webs": [
-        "xinhuwei-estuary-dolphin-ecopath"
-      ],
-      "occurrences": [
+        },
         {
           "web": "xinhuwei-estuary-dolphin-ecopath",
           "node": "small-bottom-feeding-fish"
@@ -51641,7 +50790,8 @@
         "danjiangkou-reservoir",
         "eastern-scotian-shelf-1980",
         "golfo-dulce",
-        "gulf-of-nicoya"
+        "gulf-of-nicoya",
+        "java-sea"
       ],
       "occurrences": [
         {
@@ -51663,17 +50813,7 @@
         {
           "web": "gulf-of-nicoya",
           "node": "small-demersals"
-        }
-      ]
-    },
-    {
-      "slug": "small-demersal-fishes",
-      "name": "Small demersal fishes",
-      "kind": "functional-group",
-      "webs": [
-        "java-sea"
-      ],
-      "occurrences": [
+        },
         {
           "web": "java-sea",
           "node": "small-demersal-fishes"
@@ -52060,7 +51200,9 @@
         "french-frigate-shoals",
         "golfo-dulce",
         "gulf-of-nicoya",
+        "north-west-shelf",
         "prince-william-sound",
+        "tasmanian-waters",
         "uvea-atoll"
       ],
       "occurrences": [
@@ -52085,31 +51227,20 @@
           "node": "small-pelagics"
         },
         {
-          "web": "prince-william-sound",
-          "node": "small-pelagics"
-        },
-        {
-          "web": "uvea-atoll",
-          "node": "small-pelagics"
-        }
-      ]
-    },
-    {
-      "slug": "small-pelagic-fishes",
-      "name": "Small pelagic fishes",
-      "kind": "functional-group",
-      "webs": [
-        "north-west-shelf",
-        "tasmanian-waters"
-      ],
-      "occurrences": [
-        {
           "web": "north-west-shelf",
           "node": "small-pelagic-fish"
         },
         {
+          "web": "prince-william-sound",
+          "node": "small-pelagics"
+        },
+        {
           "web": "tasmanian-waters",
           "node": "small-pelagic-fishes"
+        },
+        {
+          "web": "uvea-atoll",
+          "node": "small-pelagics"
         }
       ]
     },
@@ -52344,26 +51475,17 @@
       "name": "Small squid",
       "kind": "functional-group",
       "webs": [
+        "lesser-antilles-pelagic-ecopath",
         "tasmanian-seamounts"
-      ],
-      "occurrences": [
-        {
-          "web": "tasmanian-seamounts",
-          "node": "small-squid"
-        }
-      ]
-    },
-    {
-      "slug": "small-squids",
-      "name": "Small squids",
-      "kind": "functional-group",
-      "webs": [
-        "lesser-antilles-pelagic-ecopath"
       ],
       "occurrences": [
         {
           "web": "lesser-antilles-pelagic-ecopath",
           "node": "small-squids"
+        },
+        {
+          "web": "tasmanian-seamounts",
+          "node": "small-squid"
         }
       ]
     },
@@ -52926,34 +52048,17 @@
       ]
     },
     {
-      "slug": "snapper",
-      "name": "Snapper",
-      "kind": "species",
-      "webs": [
-        "hauraki-gulf",
-        "port-phillip-bay"
-      ],
-      "occurrences": [
-        {
-          "web": "hauraki-gulf",
-          "node": "snapper"
-        },
-        {
-          "web": "port-phillip-bay",
-          "node": "snapper"
-        }
-      ]
-    },
-    {
       "slug": "snappers",
       "name": "Snappers",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "carretas-pereyra",
         "chantuto-panzacola",
         "danajon-reef",
+        "hauraki-gulf",
         "huizache-caimanero",
-        "mandinga-lagoon"
+        "mandinga-lagoon",
+        "port-phillip-bay"
       ],
       "occurrences": [
         {
@@ -52969,12 +52074,20 @@
           "node": "snappers"
         },
         {
+          "web": "hauraki-gulf",
+          "node": "snapper"
+        },
+        {
           "web": "huizache-caimanero",
           "node": "lutjanids"
         },
         {
           "web": "mandinga-lagoon",
           "node": "snappers"
+        },
+        {
+          "web": "port-phillip-bay",
+          "node": "snapper"
         }
       ]
     },
@@ -53055,20 +52168,6 @@
       ]
     },
     {
-      "slug": "snook",
-      "name": "Snook",
-      "kind": "functional-group",
-      "webs": [
-        "sirinhaem-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "sirinhaem-estuary",
-          "node": "snook"
-        }
-      ]
-    },
-    {
       "slug": "snooks",
       "name": "Snooks",
       "kind": "functional-group",
@@ -53076,7 +52175,8 @@
         "carretas-pereyra",
         "chantuto-panzacola",
         "huizache-caimanero",
-        "mandinga-lagoon"
+        "mandinga-lagoon",
+        "sirinhaem-estuary"
       ],
       "occurrences": [
         {
@@ -53094,6 +52194,10 @@
         {
           "web": "mandinga-lagoon",
           "node": "snooks"
+        },
+        {
+          "web": "sirinhaem-estuary",
+          "node": "snook"
         }
       ]
     },
@@ -53400,6 +52504,20 @@
         {
           "web": "sumatra-rainforest-energy-web",
           "node": "soil-plant-eaters"
+        }
+      ]
+    },
+    {
+      "slug": "soil-protists",
+      "name": "Soil protists",
+      "kind": "functional-group",
+      "webs": [
+        "hainich-beech-soil"
+      ],
+      "occurrences": [
+        {
+          "web": "hainich-beech-soil",
+          "node": "protists"
         }
       ]
     },
@@ -53733,20 +52851,6 @@
         {
           "web": "upper-peirce-reservoir",
           "node": "cichla-temensis"
-        }
-      ]
-    },
-    {
-      "slug": "speckled-sea-louse",
-      "name": "Speckled sea louse",
-      "kind": "species",
-      "webs": [
-        "culbin-sands-lagoon"
-      ],
-      "occurrences": [
-        {
-          "web": "culbin-sands-lagoon",
-          "node": "eurydice-pulchra"
         }
       ]
     },
@@ -54101,28 +53205,19 @@
     {
       "slug": "spirorbis-worm",
       "name": "Spirorbis worm",
-      "kind": "species",
-      "webs": [
-        "plymouth-rockpool-webs"
-      ],
-      "occurrences": [
-        {
-          "web": "plymouth-rockpool-webs",
-          "node": "spirorbis-worm"
-        }
-      ]
-    },
-    {
-      "slug": "spirorbis-worms",
-      "name": "Spirorbis worms",
       "kind": "functional-group",
       "webs": [
-        "cape-flattery-intertidal-web"
+        "cape-flattery-intertidal-web",
+        "plymouth-rockpool-webs"
       ],
       "occurrences": [
         {
           "web": "cape-flattery-intertidal-web",
           "node": "spirorbis-worms"
+        },
+        {
+          "web": "plymouth-rockpool-webs",
+          "node": "spirorbis-worm"
         }
       ]
     },
@@ -54464,13 +53559,19 @@
         "barents-sea",
         "east-bass-strait",
         "eastern-scotian-shelf-1980",
+        "falkland-shelf-squid-ewe",
         "faroe-shelf-ecopath",
+        "gulf-of-nicoya",
         "hudson-bay",
         "icelandic-waters-ecopath",
         "ne-venezuela-shelf-ecopath",
         "north-west-shelf",
+        "oregon-washington-upwelling-pelagic-web",
+        "pearl-river-estuary",
+        "rio-de-la-plata",
         "ross-sea-shelf-web",
         "san-diego-sand-bottom-web",
+        "sechura-bay-enso-ewe",
         "south-georgia-krill-foodweb",
         "tropical-epipelagic-parin-web",
         "west-greenland-shelf"
@@ -54489,8 +53590,16 @@
           "node": "squid"
         },
         {
+          "web": "falkland-shelf-squid-ewe",
+          "node": "argentine-shortfin-squid"
+        },
+        {
           "web": "faroe-shelf-ecopath",
           "node": "squid"
+        },
+        {
+          "web": "gulf-of-nicoya",
+          "node": "squids"
         },
         {
           "web": "hudson-bay",
@@ -54509,12 +53618,28 @@
           "node": "squid"
         },
         {
+          "web": "oregon-washington-upwelling-pelagic-web",
+          "node": "squid"
+        },
+        {
+          "web": "pearl-river-estuary",
+          "node": "squids"
+        },
+        {
+          "web": "rio-de-la-plata",
+          "node": "squids"
+        },
+        {
           "web": "ross-sea-shelf-web",
           "node": "squid"
         },
         {
           "web": "san-diego-sand-bottom-web",
           "node": "squid"
+        },
+        {
+          "web": "sechura-bay-enso-ewe",
+          "node": "squids"
         },
         {
           "web": "south-georgia-krill-foodweb",
@@ -54535,11 +53660,16 @@
       "name": "Squid & cuttlefish",
       "kind": "functional-group",
       "webs": [
-        "banc-darguin"
+        "banc-darguin",
+        "karnataka-arabian-sea"
       ],
       "occurrences": [
         {
           "web": "banc-darguin",
+          "node": "cephalopods"
+        },
+        {
+          "web": "karnataka-arabian-sea",
           "node": "cephalopods"
         }
       ]
@@ -54563,9 +53693,14 @@
       "name": "Squid & octopuses",
       "kind": "functional-group",
       "webs": [
+        "hauraki-gulf",
         "weddell-sea"
       ],
       "occurrences": [
+        {
+          "web": "hauraki-gulf",
+          "node": "squid-octopus"
+        },
         {
           "web": "weddell-sea",
           "node": "cephalopods"
@@ -54591,10 +53726,15 @@
       "name": "Squid, cuttlefish & octopus",
       "kind": "functional-group",
       "webs": [
+        "danajon-reef",
         "leyte-gulf-reef-ecopath",
         "xinhuwei-estuary-dolphin-ecopath"
       ],
       "occurrences": [
+        {
+          "web": "danajon-reef",
+          "node": "cephalopods"
+        },
         {
           "web": "leyte-gulf-reef-ecopath",
           "node": "cephalopods"
@@ -54602,68 +53742,6 @@
         {
           "web": "xinhuwei-estuary-dolphin-ecopath",
           "node": "cephalopods"
-        }
-      ]
-    },
-    {
-      "slug": "squids",
-      "name": "Squids",
-      "kind": "functional-group",
-      "webs": [
-        "gulf-of-nicoya",
-        "oregon-washington-upwelling-pelagic-web",
-        "pearl-river-estuary",
-        "rio-de-la-plata",
-        "sechura-bay-enso-ewe"
-      ],
-      "occurrences": [
-        {
-          "web": "gulf-of-nicoya",
-          "node": "squids"
-        },
-        {
-          "web": "oregon-washington-upwelling-pelagic-web",
-          "node": "squid"
-        },
-        {
-          "web": "pearl-river-estuary",
-          "node": "squids"
-        },
-        {
-          "web": "rio-de-la-plata",
-          "node": "squids"
-        },
-        {
-          "web": "sechura-bay-enso-ewe",
-          "node": "squids"
-        }
-      ]
-    },
-    {
-      "slug": "squids-cuttlefish",
-      "name": "Squids & cuttlefish",
-      "kind": "functional-group",
-      "webs": [
-        "karnataka-arabian-sea"
-      ],
-      "occurrences": [
-        {
-          "web": "karnataka-arabian-sea",
-          "node": "cephalopods"
-        }
-      ]
-    },
-    {
-      "slug": "squids-octopuses",
-      "name": "Squids & octopuses",
-      "kind": "functional-group",
-      "webs": [
-        "hauraki-gulf"
-      ],
-      "occurrences": [
-        {
-          "web": "hauraki-gulf",
-          "node": "squid-octopus"
         }
       ]
     },
@@ -54678,34 +53756,6 @@
         {
           "web": "eastern-tropical-pacific-tuna-ecopath",
           "node": "squid-octopus"
-        }
-      ]
-    },
-    {
-      "slug": "squids-cuttlefishes-octopus",
-      "name": "Squids, cuttlefishes & octopus",
-      "kind": "functional-group",
-      "webs": [
-        "danajon-reef"
-      ],
-      "occurrences": [
-        {
-          "web": "danajon-reef",
-          "node": "cephalopods"
-        }
-      ]
-    },
-    {
-      "slug": "squids-octopus-cuttlefish",
-      "name": "Squids, octopus & cuttlefish",
-      "kind": "functional-group",
-      "webs": [
-        "portuguese-continental-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "portuguese-continental-shelf",
-          "node": "squids-octopus"
         }
       ]
     },
@@ -54812,12 +53862,17 @@
       "name": "Starry ray",
       "kind": "species",
       "webs": [
-        "north-sea-1981-ecopath"
+        "north-sea-1981-ecopath",
+        "west-greenland-shelf"
       ],
       "occurrences": [
         {
           "web": "north-sea-1981-ecopath",
           "node": "ray"
+        },
+        {
+          "web": "west-greenland-shelf",
+          "node": "thorny-ray"
         }
       ]
     },
@@ -55521,20 +54576,6 @@
       ]
     },
     {
-      "slug": "surub-pseudoplatystoma-reticulatum",
-      "name": "Surub\u00ed (Pseudoplatystoma reticulatum)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "pseudoplatystoma-reticulatum"
-        }
-      ]
-    },
-    {
       "slug": "suspended-dead-matter",
       "name": "Suspended dead matter",
       "kind": "functional-group",
@@ -55769,20 +54810,6 @@
         {
           "web": "oxshott-pine-insect-web",
           "node": "syrphus-hoverfly-larvae"
-        }
-      ]
-    },
-    {
-      "slug": "s-balo-prochilodus-lineatus",
-      "name": "S\u00e1balo (Prochilodus lineatus)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "prochilodus-lineatus"
         }
       ]
     },
@@ -56026,20 +55053,6 @@
       ]
     },
     {
-      "slug": "tararira-hoplias-malabaricus",
-      "name": "Tararira (Hoplias malabaricus)",
-      "kind": "species",
-      "webs": [
-        "middle-parana-floodplain"
-      ],
-      "occurrences": [
-        {
-          "web": "middle-parana-floodplain",
-          "node": "hoplias-malabaricus"
-        }
-      ]
-    },
-    {
       "slug": "target-browsers",
       "name": "Target browsers",
       "kind": "functional-group",
@@ -56106,20 +55119,6 @@
         {
           "web": "west-hawaii-reefs",
           "node": "target-planktivores"
-        }
-      ]
-    },
-    {
-      "slug": "tarpons",
-      "name": "Tarpons",
-      "kind": "functional-group",
-      "webs": [
-        "huizache-caimanero"
-      ],
-      "occurrences": [
-        {
-          "web": "huizache-caimanero",
-          "node": "elopids"
         }
       ]
     },
@@ -56584,34 +55583,6 @@
       ]
     },
     {
-      "slug": "thorny-ray",
-      "name": "Thorny ray",
-      "kind": "species",
-      "webs": [
-        "west-greenland-shelf"
-      ],
-      "occurrences": [
-        {
-          "web": "west-greenland-shelf",
-          "node": "thorny-ray"
-        }
-      ]
-    },
-    {
-      "slug": "threadfin",
-      "name": "Threadfin",
-      "kind": "species",
-      "webs": [
-        "mae-klong-estuary"
-      ],
-      "occurrences": [
-        {
-          "web": "mae-klong-estuary",
-          "node": "threadfin"
-        }
-      ]
-    },
-    {
       "slug": "threadfin-bream-bigeyes-lizardfish",
       "name": "Threadfin bream, bigeyes & lizardfish",
       "kind": "functional-group",
@@ -56659,7 +55630,8 @@
       "kind": "functional-group",
       "webs": [
         "angola-shelf",
-        "ebrie-lagoon-ecopath"
+        "ebrie-lagoon-ecopath",
+        "mae-klong-estuary"
       ],
       "occurrences": [
         {
@@ -56669,6 +55641,10 @@
         {
           "web": "ebrie-lagoon-ecopath",
           "node": "threadfins"
+        },
+        {
+          "web": "mae-klong-estuary",
+          "node": "threadfin"
         }
       ]
     },
@@ -56759,13 +55735,16 @@
     {
       "slug": "tilapias",
       "name": "Tilapias",
-      "kind": "functional-group",
+      "kind": "species",
       "webs": [
         "bamboung",
         "ebrie-lagoon-ecopath",
         "laguna-de-bay-fishpen-ecopath",
+        "lake-hayq",
+        "lake-victoria",
         "minneriya-reservoir-fish-web",
-        "nokoue-lagoon-ecopath"
+        "nokoue-lagoon-ecopath",
+        "sitios-novos-reservoir"
       ],
       "occurrences": [
         {
@@ -56781,12 +55760,24 @@
           "node": "tilapia"
         },
         {
+          "web": "lake-hayq",
+          "node": "nile-tilapia"
+        },
+        {
+          "web": "lake-victoria",
+          "node": "nile-tilapia"
+        },
+        {
           "web": "minneriya-reservoir-fish-web",
           "node": "tilapias"
         },
         {
           "web": "nokoue-lagoon-ecopath",
           "node": "tilapias"
+        },
+        {
+          "web": "sitios-novos-reservoir",
+          "node": "nile-tilapia"
         }
       ]
     },
@@ -57134,13 +56125,18 @@
       ]
     },
     {
-      "slug": "transient-orcas",
-      "name": "Transient orcas",
+      "slug": "transient-orca",
+      "name": "Transient orca",
       "kind": "functional-group",
       "webs": [
+        "aleutian-islands-1963",
         "strait-of-georgia-orca-salmon-ecopath"
       ],
       "occurrences": [
+        {
+          "web": "aleutian-islands-1963",
+          "node": "transient-orca"
+        },
         {
           "web": "strait-of-georgia-orca-salmon-ecopath",
           "node": "transient-orcas"
@@ -57648,20 +56644,6 @@
       ]
     },
     {
-      "slug": "tuna",
-      "name": "Tuna",
-      "kind": "functional-group",
-      "webs": [
-        "northern-benguela"
-      ],
-      "occurrences": [
-        {
-          "web": "northern-benguela",
-          "node": "tuna"
-        }
-      ]
-    },
-    {
       "slug": "tuna-1",
       "name": "Tuna 1",
       "kind": "functional-group",
@@ -57695,7 +56677,8 @@
       "kind": "functional-group",
       "webs": [
         "gulf-of-thailand",
-        "karnataka-arabian-sea"
+        "karnataka-arabian-sea",
+        "northern-benguela"
       ],
       "occurrences": [
         {
@@ -57705,6 +56688,10 @@
         {
           "web": "karnataka-arabian-sea",
           "node": "tunas"
+        },
+        {
+          "web": "northern-benguela",
+          "node": "tuna"
         }
       ]
     },
@@ -59321,20 +58308,6 @@
       ]
     },
     {
-      "slug": "whiting-merlangius-merlangus",
-      "name": "Whiting (Merlangius merlangus)",
-      "kind": "species",
-      "webs": [
-        "north-sea-1981-ecopath"
-      ],
-      "occurrences": [
-        {
-          "web": "north-sea-1981-ecopath",
-          "node": "whiting"
-        }
-      ]
-    },
-    {
       "slug": "widgeon-grass",
       "name": "Widgeon grass",
       "kind": "functional-group",
@@ -59523,20 +58496,6 @@
         {
           "web": "grand-caricaie-cladietum-control",
           "node": "hunting-spiders"
-        }
-      ]
-    },
-    {
-      "slug": "wolf-canis-lupus",
-      "name": "Wolf (Canis lupus)",
-      "kind": "species",
-      "webs": [
-        "high-himalaya-aeolian"
-      ],
-      "occurrences": [
-        {
-          "web": "high-himalaya-aeolian",
-          "node": "wolf"
         }
       ]
     },

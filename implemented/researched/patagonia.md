@@ -1,7 +1,7 @@
 # Region: Patagonia (gap-fill sweep)
 **Researched:** 2026-11-12 · **Status:** complete (Stage 1 — awaiting verification)
 
-**Scope note:** Southern South American terrestrial, freshwater, and coastal systems in Argentina and Chile. This extends rather than repeats the Patagonian records in `researched/south-america.md`: `san-jorge-gulf` (Tier 1, already verified) and `strait-of-magellan` (appendix, already verification-recorded) are excluded from the new candidate table and their ledger rows are unchanged. No new candidate duplicates either system.
+**Scope note:** Southern South American terrestrial, freshwater, and coastal systems in Argentina and Chile. This extends rather than repeats the Patagonian records in `implemented/verified/south-america.md`: `san-jorge-gulf` (Tier 1, already verified) and `strait-of-magellan` (appendix, already verification-recorded) are excluded from the new candidate table and their ledger rows are unchanged. No new candidate duplicates either system.
 
 **Repo context at sweep time:** 10 webs live; South America has one implemented pin (Tapajós River). Biome saturation: marine 4 (saturated), freshwater 3 (saturated), grassland 2, estuary 1, wetland 1. Patagonian terrestrial/steppe is empty, so it receives the strongest geography score. Marine and freshwater candidates are held to the biome-saturation hard gate even when their numerical scores would otherwise reach Tier 1/2.
 

@@ -69,7 +69,7 @@
         },
         "provenance": {
           "type": "string",
-          "description": "'empirical' = one published study measured this web; 'composite' = curated from multiple sources.",
+          "description": "'empirical' = the publishing study's own fieldwork supplied every feeding link in this place; 'composite' = any link or diet came from other studies or published literature, even within one published model.",
           "enum": ["empirical", "composite"]
         },
         "biomassUnit": {
@@ -86,12 +86,17 @@
         "citations": {
           "type": "array",
           "description": "Full citations for every source used. At least one is required.",
-          "items": { "type": "string", "minLength": 1 },
+          "items": { "type": "string", "minLength": 1, "pattern": ".*\\S.*" },
           "minItems": 1
         },
         "sourceUrl": {
           "type": "string",
           "description": "URL of the primary source (paper, dataset, or data portal).",
+          "format": "uri"
+        },
+        "dataUrl": {
+          "type": "string",
+          "description": "Optional URL of the machine-readable data behind the primary source.",
           "format": "uri"
         },
         "similarTo": {

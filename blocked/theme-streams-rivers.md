@@ -44,4 +44,4 @@
 
 - Row `dorset-drought-stream-webs` → Verified status `rejected (matrix direction not encoded; salmon-rule/layout gate)` pointing at `blocked/theme-streams-rivers.md`; Researched path updated to `blocked/theme-streams-rivers-research.md`.
 - New row `dorset-drought-stream-webs (blocked)` added for revisit with directed matrices + complete ID 18 key.
-- Research file moved `researched/theme-streams-rivers.md` → `blocked/theme-streams-rivers-research.md`.
+- Research file moved `blocked/theme-streams-rivers.md` → `blocked/theme-streams-rivers-research.md`.

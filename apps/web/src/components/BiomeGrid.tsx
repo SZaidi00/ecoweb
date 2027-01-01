@@ -16,7 +16,7 @@ function EcoCard({ entry }: { entry: WebIndexEntry }) {
     >
       <h3 className="font-heading text-[15.5px] font-semibold">{entry.name}</h3>
       <p className="mb-2 mt-1 text-xs text-muted">
-        {entry.nodeCount} functional groups · {entry.location}
+        {entry.nodeCount} species and groups · {entry.location}
       </p>
       <ProvenanceBadge provenance={entry.provenance} />
       <p className="mt-2 text-[12.5px] leading-relaxed text-inkSoft">{entry.tagline}</p>

@@ -1,5 +1,5 @@
 # Verification: South America (Stage 2)
-**Verified:** 2026-10-12 · **Verifier:** adversarial pass over `researched/south-america.md`
+**Verified:** 2026-10-12 · **Verifier:** adversarial pass over `implemented/verified/south-america.md`
 **Stance:** default-skeptical; every Tier 1 candidate chased to the primary source or its deposit.
 
 ## Verdict table

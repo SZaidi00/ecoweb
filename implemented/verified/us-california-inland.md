@@ -1,6 +1,6 @@
 # Verification — US California inland (`us-california-inland`) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-california-inland-research.md` (moved from `researched/us-california-inland.md`) · **Part D row:** `us-california-inland` (P2)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/us-california-inland-research.md` (moved from `implemented/verified/us-california-inland.md`) · **Part D row:** `us-california-inland` (P2)
 **Scope note:** All surviving candidates are coastal (salt marsh / estuary, rocky intertidal, kelp bed, sand-bottom subtidal), as Stage 1 disclosed. Stage 1's negative finding on named inland systems (Sacramento–San Joaquin delta, Clear Lake, Eel River, Sierra lakes, Lake Tahoe) was not re-swept per verify-only scope. Saturation is not a rejection ground (gate retired 2026-12-20).
 
 ## Verdict table

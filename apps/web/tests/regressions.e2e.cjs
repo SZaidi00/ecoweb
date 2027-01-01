@@ -244,6 +244,120 @@ async function run() {
     assert.match(seabream, /Archosargus rhomboidalis/)
     console.log('Species pages: pinfish and western Atlantic seabream remain distinct')
 
+    await page.setViewportSize({ width: 1100, height: 700 })
+    await loadWeb(page, 'serengeti')
+    await page.getByRole('button', { name: 'Pause motion', exact: true }).click()
+    await page.mouse.move(0, 0)
+    await page.waitForTimeout(500)
+    const canvasBox = await page.locator('canvas').boundingBox()
+    const cameraSample = {
+      clip: {
+        x: canvasBox.x + canvasBox.width * 0.72,
+        y: canvasBox.y + canvasBox.height * 0.46,
+        width: 40,
+        height: 40,
+      },
+    }
+    const fitted = await page.screenshot(cameraSample)
+    await page.goto(`${baseUrl}#/web/serengeti?focus=lion`)
+    await page.waitForFunction(() => document.querySelector('aside h2')?.textContent === 'Lion')
+    const pauseAfterDeepLink = page.getByRole('button', { name: 'Pause motion', exact: true })
+    if (await pauseAfterDeepLink.count()) await pauseAfterDeepLink.click()
+    await page.getByRole('button', { name: '← Back to full web', exact: true }).click()
+    await page.waitForFunction(() => document.querySelector('aside h2')?.textContent === 'Serengeti')
+    await page.mouse.move(0, 0)
+    await page.waitForTimeout(700)
+    const cleared = await page.screenshot(cameraSample)
+    if (!fitted.equals(cleared)) {
+      fs.writeFileSync(path.resolve(__dirname, '../../../.checkpoint-tools/fitted-camera.png'), fitted)
+      fs.writeFileSync(path.resolve(__dirname, '../../../.checkpoint-tools/cleared-camera.png'), cleared)
+    }
+    assert.ok(fitted.equals(cleared), 'clearing a deep-linked focus must restore the fitted camera')
+    console.log('Deep-linked focus: clearing restores the fitted 1100px camera view')
+
+    await page.goto(`${baseUrl}#/species/brown-shrimp`)
+    await page.getByRole('heading', { name: 'Brown shrimp', exact: true }).waitFor()
+    const brownShrimp = await page.locator('main').innerText()
+    assert.match(brownShrimp, /Related pages/i)
+    assert.match(brownShrimp, /Estuarine shrimp/)
+    assert.match(brownShrimp, /Shrimps/)
+    await page.goto(`${baseUrl}#/species/antarctic-krill`)
+    await page.getByRole('heading', { name: 'Antarctic krill', exact: true }).waitFor()
+    const antarcticKrill = await page.locator('main').innerText()
+    assert.match(antarcticKrill, /Appears in 3 ecosystems/)
+    assert.match(antarcticKrill, /Related pages[\s\S]*Krill/i)
+    await page.goto(`${baseUrl}#/species/european-rabbit`)
+    await page.getByRole('heading', { name: 'European rabbit', exact: true }).waitFor()
+    assert.match(await page.locator('main').innerText(), /Appears in 2 ecosystems/)
+    console.log('Species index: overlaps link without merging; normalized variants join')
+
+    await page.goto(`${baseUrl}#/about`)
+    await page.waitForFunction(() => document.querySelector('main')?.textContent?.includes('How this atlas works'))
+    const about = await page.locator('main').innerText()
+    for (const name of ['Mangal', 'GATEWAy', 'EcoBase', 'GlobalWeb', 'Netzschleuder']) {
+      assert.ok(about.includes(name), `About credits ${name}`)
+    }
+    assert.match(about, /own fieldwork supplied every feeding link/)
+    assert.match(about, /East Bass Strait \(1994 model\)/)
+    assert.match(about, /Ross Sea continental shelf/)
+    console.log('About: generated names, five databases and the fieldwork badge rule are consistent')
+
+    await page.goto(baseUrl)
+    await page.getByRole('button', { name: 'Grid', exact: true }).click()
+    const cardCopy = await page.locator('main').innerText()
+    assert.match(cardCopy, /species and groups/)
+    assert.doesNotMatch(cardCopy, /\d+ functional groups/)
+    await page.getByRole('button', { name: 'Map', exact: true }).click()
+
+    for (const id of ['azerbaijan-tetrapod-mosaic', 'uvea-atoll']) {
+      const entry = index.webs.find((web) => web.id === id)
+      const pin = page.locator(`g[aria-label="Open the ${entry.name} food web"]`)
+      await pin.focus()
+      const card = page.locator('.map-hover-card')
+      await card.waitFor()
+      const bounds = await card.evaluate((group) => {
+        const cardRect = group.querySelector('rect').getBoundingClientRect()
+        const mapRect = document.querySelector('svg.rsm-atlas').getBoundingClientRect()
+        return {
+          left: cardRect.left,
+          right: cardRect.right,
+          mapLeft: mapRect.left,
+          mapRight: mapRect.right,
+          overflow: [...group.querySelectorAll('text')].filter((text) => {
+            const box = text.getBoundingClientRect()
+            return box.left < cardRect.left - 1 || box.right > cardRect.right + 1 ||
+              box.top < cardRect.top - 1 || box.bottom > cardRect.bottom + 1
+          }).map((text) => ({ text: text.textContent, box: text.getBoundingClientRect().toJSON(), card: cardRect.toJSON() })),
+          textInside: [...group.querySelectorAll('text')].every((text) => {
+            const box = text.getBoundingClientRect()
+            return box.left >= cardRect.left - 1 && box.right <= cardRect.right + 1 &&
+              box.top >= cardRect.top - 1 && box.bottom <= cardRect.bottom + 1
+          }),
+        }
+      })
+      assert.ok(bounds.left >= bounds.mapLeft - 1 && bounds.right <= bounds.mapRight + 1, `${id} card stays on map`)
+      assert.ok(bounds.textInside, `${id} card contains all text: ${JSON.stringify(bounds.overflow)}`)
+    }
+    console.log('Map cards: long text wraps and edge cards remain inside the map')
+
+    await page.setViewportSize({ width: 1100, height: 700 })
+    await loadWeb(page, 'icelandic-waters-ecopath')
+    const badge = page.locator('.group\\/prov').first()
+    await badge.hover()
+    const tooltip = page.getByRole('tooltip').first()
+    const tooltipBox = await tooltip.boundingBox()
+    const asideBox = await page.locator('aside').boundingBox()
+    assert.ok(tooltipBox.y >= asideBox.y)
+    assert.ok(tooltipBox.x + tooltipBox.width <= 1100)
+    const horizontalOverflow = await page.locator('aside').evaluate((aside) => aside.scrollWidth - aside.clientWidth)
+    assert.ok(horizontalOverflow <= 1)
+    console.log('Badge tooltip: opens downward, stays on screen and causes no sideways scroll')
+
+    await loadWeb(page, 'lake-qiandaohu')
+    assert.match(await page.getByRole('link', { name: 'Primary source →' }).getAttribute('href'), /10\.1016\/j\.ecolmodel\.2006\.11\.028/)
+    assert.match(await page.getByRole('link', { name: 'Machine-readable data →' }).getAttribute('href'), /mangal\.io\/api\/v2\/network\/1473/)
+    console.log('Sources: readable paper and machine-readable data are separate links')
+
     assert.deepEqual(errors, [])
     console.log('Browser console/page errors: 0')
   } finally {

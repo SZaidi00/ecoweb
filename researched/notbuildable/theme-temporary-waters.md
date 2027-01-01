@@ -3,7 +3,7 @@
 **Researched:** 2026-12-21 · **Part D row:** `theme-temporary-waters` (thematic cross-cut)
 **Verdict:**
 - **not buildable** as a new stand-alone row.
-- The best drying-water web found is `dorset-drought-stream-webs` (Tier 2), recorded in `researched/theme-streams-rivers.md`.
+- The best drying-water web found is `dorset-drought-stream-webs` (Tier 2), recorded in `blocked/theme-streams-rivers.md`.
 - Already ledgered: `hwange-plankton-metaweb` (Tier 1), `vilas-temporary-pond-webs`, `es-george-amphibian-pond-web` (both Tier 2), `greenland-deglaciation-ponds` (appendix).
 
 ## Sweep log

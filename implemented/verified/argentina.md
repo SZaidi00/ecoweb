@@ -1,5 +1,5 @@
 # Verification: Argentina (Stage 2)
-**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `researched/argentina.md`
+**Verified:** 2026-12-09 · **Verifier:** adversarial pass over `implemented/verified/argentina.md`
 **Stance:** default-skeptical. All three Tier 1 candidates received full checks: every primary article retrieved (open PDFs fetched), the Río de la Plata supplementary diet matrix located inside the article PDF and inspected as a rendered table, the Dryad Chaco deposit byte-verified via an independent mirror (SHA-256 match to the Dryad API manifest), and both Chaco CSVs parsed row-by-row. Appendix items and Stage-1 rejections were Crossref-existence checks plus abstract-level sanity. Alternative same-system datasets (Carvalho 2017, Borzone Mas 2025) were spot-checked as filed.
 
 ## Verdict table

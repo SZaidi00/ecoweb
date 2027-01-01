@@ -1,5 +1,5 @@
 # Verification: Africa (Stage 2)
-**Verified:** 2026-11-09 · **Verifier:** adversarial pass over `researched/africa.md`
+**Verified:** 2026-11-09 · **Verifier:** adversarial pass over `implemented/verified/africa.md`
 **Stance:** default-skeptical; every Tier 1 candidate chased to the primary source or its deposit; appendix items citation-checked only.
 
 ## Verdict table

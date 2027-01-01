@@ -1,6 +1,6 @@
 # Verification: Tundra & boreal — terrestrial polar sweep (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `researched/tundra-boreal.md` (Stage-1 sweep committed 2026-10-23; moved to `implemented/researched/tundra-boreal-research.md` on completion)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `implemented/verified/tundra-boreal.md` (Stage-1 sweep committed 2026-10-23; moved to `implemented/researched/tundra-boreal-research.md` on completion)
 **Stance:** research treated as wrong until proven right. Both surviving Tier 1 matrices were **actually downloaded and parsed programmatically** (Bylot HTML appendix tables; Zackenberg XLSX workbook); the two paywalled Tier 1 candidates failed the hard obtainability gate and were rejected + parked as `blocked`. Tier 2 candidates received citation + abstract/full-text spot checks (including download of the Svalbard CSV supplement); appendix items were citation-checked only. All 9 ledger rows cross-checked against the research file — every row present and matching.
 
 ## Verdict table

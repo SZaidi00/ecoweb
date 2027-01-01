@@ -60,9 +60,23 @@ describe('EcosystemWeb schema/zod round-trip agreement', () => {
     expect(ecosystemWebSchema.safeParse(data).success).toBe(true)
   })
 
+  it('accepts a separate machine-readable data URL in both validators', () => {
+    const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
+    data.meta.dataUrl = 'https://example.org/data.json'
+    expect(validateJsonSchema(data)).toBe(true)
+    expect(ecosystemWebSchema.safeParse(data).success).toBe(true)
+  })
+
   it('rejects an empty biomass unit in both validators', () => {
     const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
     data.meta.biomassUnit = ''
+    expect(validateJsonSchema(data)).toBe(false)
+    expect(ecosystemWebSchema.safeParse(data).success).toBe(false)
+  })
+
+  it('rejects a whitespace-only citation in both validators', () => {
+    const data = loadFixture('valid-minimal.web.json') as { meta: Record<string, unknown> }
+    data.meta.citations = ['   ']
     expect(validateJsonSchema(data)).toBe(false)
     expect(ecosystemWebSchema.safeParse(data).success).toBe(false)
   })

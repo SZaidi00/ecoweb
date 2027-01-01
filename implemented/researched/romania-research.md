@@ -3,7 +3,7 @@
 
 **Scope:** Romania as one country-scale target, including Carpathian and other terrestrial systems, Movile Cave, inland rivers/lakes/wetlands, the Romanian Danube and Danube Delta, and locally bounded Romanian Black Sea waters. Country-scale scope follows the existing Germany, Ireland, Netherlands, Poland, Turkey and other national sweeps. Transboundary Lower Danube and Black Sea models retain their source-defined spatial scope; they are not relabelled as Romanian-only observations. Pollination-only and host–parasitoid-only networks are outside the current product surface.
 
-**Previous records:** No Romania file or candidate was present in `researched/`, `researched/notbuildable/`, `verified/`, `implemented/` or the sweep ledger. The existing `black-sea-inner-basin` and `black-sea-plankton-petipa` rows in `researched/turkey.md` were not duplicated or edited. No verified or implemented columns were changed.
+**Previous records:** No Romania file or candidate was present in `researched/`, `researched/notbuildable/`, `verified/`, `implemented/` or the sweep ledger. The existing `black-sea-inner-basin` and `black-sea-plankton-petipa` rows in `blocked/turkey-research.md` were not duplicated or edited. No verified or implemented columns were changed.
 
 **Repo context at sweep time:** 28 live webs in `data/webs/index.json`: estuary 10, marine 8, freshwater 3 and grassland 3 (all saturated), terrestrial-forest 2, wetland 1 and desert 1. No Romanian web is live. Conventional marine, estuarine and freshwater candidates are appendix-only even when their numerical scores are strong. Source-honest terrestrial forest soil and subterranean candidates remain eligible.
 

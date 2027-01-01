@@ -1,6 +1,6 @@
 # Verification — Brunei & Singapore (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/brunei-singapore-research.md` (moved from `researched/brunei-singapore.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/brunei-singapore-research.md` (moved from `implemented/verified/brunei-singapore.md`)
 **Ledger rows checked:** `singapore-reservoir-6-web` (Tier 2) and `brunei-shelf-ecopath` (Stage-1 rejected). Both rows existed in `ECOSYSTEMS.md` matching the research file.
 
 ## Verdict table

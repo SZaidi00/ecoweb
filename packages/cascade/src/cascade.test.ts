@@ -343,4 +343,16 @@ describe('simulateRemoval — summary', () => {
     expect(line?.wave).toBe(2)
     expect(line?.state).toBe('collapsed')
   })
+
+  it('describes reduced consumption of dead matter without predicting growth', () => {
+    const detritus = { ...node('detritus', 1), functionalRole: 'detritus' as const }
+    const w = web([detritus, node('microbes', 2), node('fish', 3)], [
+      { prey: 'detritus', predator: 'microbes', weight: 1 },
+      { prey: 'microbes', predator: 'fish', weight: 1 },
+    ])
+    const result = simulateRemoval(w, 'microbes')
+    const line = result.summary.find((l) => l.nodeId === 'detritus')
+    expect(line?.text).toBe('Less of the detritus would be eaten.')
+    expect(line?.text).not.toMatch(/predation|increase/)
+  })
 })
