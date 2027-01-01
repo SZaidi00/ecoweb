@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ComposableMap, Geographies, Geography, Marker, ZoomableGroup } from 'react-simple-maps'
+import { ComposableMap, Geographies, Geography, ZoomableGroup } from 'react-simple-maps'
 import { feature } from 'topojson-client'
 import type { FeatureCollection } from 'geojson'
 import type { Topology } from 'topojson-specification'
@@ -53,10 +53,11 @@ function MapPin({
   }
 
   return (
-    <Marker coordinates={pin.pin}>
+    <g transform={`translate(${pin.head[0]}, ${pin.head[1]})`} className="rsm-marker">
       <g transform={`scale(${pinScale(zoom)})`}>
         <g
           role="button"
+          data-web-id={pin.id}
           tabIndex={dimmed ? -1 : 0}
           aria-hidden={dimmed}
           aria-label={`Open the ${pin.name} food web`}
@@ -80,7 +81,35 @@ function MapPin({
           <circle r={2.5} fill={colors.panel} />
         </g>
       </g>
-    </Marker>
+    </g>
+  )
+}
+
+/**
+ * For a pin moved aside from a crowded spot: a thin line from the pin to a small
+ * dot on the study site itself. Drawn under the pins and never clickable.
+ */
+function SiteLeader({ pin, zoom, dimmed }: { pin: DeclutteredPin; zoom: number; dimmed: boolean }) {
+  const scale = pinScale(zoom)
+  return (
+    <g
+      transform={`translate(${pin.site[0]}, ${pin.site[1]})`}
+      data-site-for={pin.id}
+      pointerEvents="none"
+      aria-hidden
+      opacity={dimmed ? 0.15 : 1}
+    >
+      <line
+        x1={0}
+        y1={0}
+        x2={pin.head[0] - pin.site[0]}
+        y2={pin.head[1] - pin.site[1]}
+        stroke={colors.inkSoft}
+        strokeWidth={1 * scale}
+        strokeOpacity={0.75}
+      />
+      <circle r={1.8 * scale} fill={colors.biome[pin.biome]} stroke={colors.panel} strokeWidth={0.5 * scale} />
+    </g>
   )
 }
 
@@ -155,7 +184,7 @@ function HoverCard({ pin, zoom }: { pin: DeclutteredPin; zoom: number }) {
           fontStyle="italic"
           fill={colors.muted}
         >
-          representative point
+          moved aside; line leads to the site
         </text>
       )}
     </g>
@@ -265,7 +294,7 @@ export function MapLanding({ index }: { index: WebIndex }) {
   // how zoom buttons and reset apply their changes.
   const [viewEpoch, setViewEpoch] = useState(0)
 
-  const pins = useMemo(() => declutterMapPins(index.webs), [index.webs])
+  const pins = useMemo(() => declutterMapPins(index.webs, view.zoom), [index.webs, view.zoom])
   const filtering = activeBiomes.size > 0
   const hovered = pins.find((pin) => pin.id === hoveredId) ?? null
 
@@ -333,6 +362,16 @@ export function MapLanding({ index }: { index: WebIndex }) {
                 ))
               }
             </Geographies>
+            {pins
+              .filter((pin) => pin.offset)
+              .map((pin) => (
+                <SiteLeader
+                  key={`site-${pin.id}`}
+                  pin={pin}
+                  zoom={view.zoom}
+                  dimmed={filtering && !activeBiomes.has(pin.biome)}
+                />
+              ))}
             {[...pins]
               .sort((a, b) => {
                 const aDimmed = filtering && !activeBiomes.has(a.biome)
@@ -349,9 +388,9 @@ export function MapLanding({ index }: { index: WebIndex }) {
                 />
               ))}
             {hovered && (!filtering || activeBiomes.has(hovered.biome)) && (
-              <Marker coordinates={hovered.pin}>
+              <g transform={`translate(${hovered.head[0]}, ${hovered.head[1]})`} className="rsm-marker">
                 <HoverCard pin={hovered} zoom={view.zoom} />
-              </Marker>
+              </g>
             )}
           </ZoomableGroup>
         </ComposableMap>
@@ -385,7 +424,8 @@ export function MapLanding({ index }: { index: WebIndex }) {
         </div>
       </div>
       <p className="mt-2.5 text-[11.5px] text-muted">
-        Scroll to zoom · drag to pan · each pin marks the study site of a published food web.
+        Scroll to zoom · drag to pan · each pin marks the study site of a published food web. Where
+        pins crowd together, some are moved aside and a thin line leads back to the site.
       </p>
     </div>
   )

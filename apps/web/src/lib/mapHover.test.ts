@@ -14,7 +14,8 @@ function pin(overrides: Partial<DeclutteredPin> = {}): DeclutteredPin {
     tagline: 'Test',
     lat: 0,
     lng: 0,
-    pin: [0, 0],
+    head: [0, 0],
+    site: [0, 0],
     offset: false,
     ...overrides,
   }
