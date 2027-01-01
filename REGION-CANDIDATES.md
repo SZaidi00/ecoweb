@@ -1,6 +1,6 @@
 # Region Candidates — pre-research backlog
 
-**Status of every row in Part C: UNRESEARCHED.** This is a list of places to *look*, compiled from what the
+**Status of every row in Part D: UNRESEARCHED unless a current status is shown.** This is a list of places to *look*, compiled from what the
 project has already built and swept. Nothing here claims that a usable food web exists.
 
 A research agent picks a row, runs the Section 4 methodology in `ECOSYSTEMS.md`, and writes
@@ -8,7 +8,7 @@ A research agent picks a row, runs the Section 4 methodology in `ECOSYSTEMS.md`,
 here and adds a ledger row to `ECOSYSTEMS.md` §11.
 
 Compiled 2026-12-20 from:
-- `data/webs/index.json` (90 webs after merging `main` on 2026-12-20);
+- `data/webs/index.json` (249 webs on 2026-12-31);
 - all 537 rows of the `ECOSYSTEMS.md` §11 sweep ledger;
 - the scope notes of every sweep file in `researched/`, `verified/`, `implemented/` and `blocked/`.
 
@@ -21,9 +21,9 @@ Reviewed in a second pass the same day (see the change log at the end).
 **Order of work.** Parts A and B are cheaper than any new sweep, because the candidates are already found:
 1. **Part A:** finish candidates that are already researched or verified but not built.
 2. **Part B:** revisit candidates that were parked only by the old biome-saturation gate.
-3. **Part C:** sweep new sub-regions.
+3. **Part C:** review already swept regions; **Part D:** sweep new sub-regions.
 
-**Before sweeping a Part C row:**
+**Before sweeping a Part D row:**
 - Read its **Overlap** note and the sweep files it names. A row with an overlap note is a *narrower*
   re-sweep, not a fresh start.
 - **The continental first passes were shallow.** The Africa, Asia, Europe, North America, South America
@@ -38,16 +38,16 @@ Reviewed in a second pass the same day (see the change log at the end).
 
 | Biome | Webs | Weight |
 |---|---|---|
-| marine | 34 | low: needs a strong reason |
-| estuary | 24 | low: needs a strong reason |
-| terrestrial-forest | 7 | normal |
-| wetland | 8 | normal |
-| grassland | 5 | **high** |
-| desert | 4 | **high** |
-| tundra | 4 | **high** |
-| freshwater (lakes, rivers, streams) | 4 | **highest** |
+| marine | 100 | normal; saturation gate is retired |
+| estuary | 49 | normal; saturation gate is retired |
+| terrestrial-forest | 15 | normal |
+| wetland | 11 | normal |
+| grassland | 8 | normal |
+| desert | 5 | normal |
+| tundra | 9 | normal |
+| freshwater (lakes, rivers, streams) | 52 | normal |
 
-**Priority key (Part C):**
+**Priority key (Part D):**
 - **P1:** a country or territory with no webs and no prior country-level sweep, *and* an under-represented
   biome.
 - **P2:** one of the two.
@@ -59,34 +59,20 @@ Reviewed in a second pass the same day (see the change log at the end).
 
 ## Part A — Already in the pipeline: finish these, do not re-sweep
 
-### A1. Researched (Tier 1 / 2), not built, not blocked (25)
+### A1. Researched (Tier 1 / 2), not built, not blocked (11)
 
 Each has a ledger row. A `verified` stage means the next step is implementation; `—` means it still needs
 Stage 2 verification.
 
 | Candidate | Region | Tier | Stage reached |
 |---|---|---|---|
-| `sumatra-rainforest-energy-web` | Indonesia — Sumatra lowland rainforest (Jambi) | 1 | implemented 2026-12-28 |
 | `bci-seed-predators` | Panama — Barro Colorado Island | 2 | verified |
-| `team-tropical-mammal-webs` | Pan-tropical — 15 forests | 2 | implemented 2026-12-28 |
 | `el-yunque-understory-web` | Puerto Rico — experimental understory | 2 | verified |
-| `zackenberg-arctic-web` | Greenland — NE High Arctic tundra | 1 | implemented 2026-12-27 |
 | `varanger-peninsula-coat` | Norway — sub-Arctic tundra | 2 | verified |
 | `barrow-ibp-tundra` | USA (Alaska) — coastal tundra | 2 | verified |
-| `svalbard-metaweb` | Norway — Svalbard | 2 | implemented 2026-12-28 |
-| `narragansett-bay` | USA — Rhode Island estuary | 2 | implemented 2026-12-28 |
-| `sanak-intertidal` | USA — Aleutian intertidal (humans in the web) | 2 | implemented 2026-12-27 |
 | `yellowstone-composite` | USA — Wyoming montane (composite) | 2 | verified |
-| `yellow-river-estuary` | China — Yellow River estuary | 1 | verified |
-| `nepenthes-ampullaria-web` | Malaysia — pitcher-plant phytotelm | 1 | verified |
-| `gearagh-forest-floor` | Ireland — alluvial woodland floor | 2 | implemented 2026-12-27 |
-| `white-river-peatland-soils` | Canada — Ontario peatland soil | 1 | verified |
 | `boreal-tetrapod-metaweb` | Canada — boreal tetrapod metaweb | 2 | verified |
 | `vatnajokull-nunataks` | Iceland — glacier nunataks | 2 | — |
-| `schiermonnikoog-soil-succession` | Netherlands — coastal dune soil | 1 | verified (build at most one Neutel web) |
-| `hulshorsterzand-soil-succession` | Netherlands — dune / heathland soil | 1 | verified (alternative to Schiermonnikoog — near-duplicate topology) |
-| `ex-arable-heathland-succession` | Netherlands — restored heathland soil | 1 | implemented 2026-12-28 |
-| `mondego-benthic` | Portugal — Mondego estuary | 1 | — |
 | `ria-de-aveiro` | Portugal — Ria de Aveiro lagoon | 1 | — |
 | `tagus-estuary` | Portugal — Tagus estuary | 1 | — |
 | `ria-formosa-lagoon` | Portugal — Ria Formosa lagoon | 2 | — |
@@ -97,64 +83,46 @@ and are left out of this table. For example, `persian-gulf` became `northern-oma
 became `taputeranga-reef`, `pantanal-oxbow-lakes` became `baia-da-onca`, and `german-forest-soil-webs` became `hainich-beech-soil`. The ledger's
 Implemented column names the built file.
 
-### A2. Blocked candidates (30)
+### A2. Blocked candidates (25)
 
 Each has a `(blocked)` ledger row and a revisit condition in its sweep file. Unblocking one is usually a
 single access step: an author deposit, a request to a data owner, or an owner decision. Do not re-sweep these
 regions for the same webs.
 
-`la-parguera`, `banco-chinchorro`, `global-reef-fish-webs`, `opitz-caribbean-reef`, `moorea-metabarcoding`,
-`roopnarine-greater-antilles`, `coachella-valley`, `east-pacific-rise-vent` (re-scoped to Juan de Fuca),
-`el-verde-rainforest`, `bear-island-bjornoya`, `kluane-boreal-forest`, `silwood-grassland`,
-`southern-plateau-nz`, `okavango-delta`, `karnataka-arabian-sea`, `east-china-sea`, `beaufort-sea`,
-`northeast-greenland-epibenthic`, `eden-estuary`, `lake-burullus`, `rias-baixas`, `terminos-lagoon`,
-`tampamachoco-lagoon`, `malpelo-terrestrial`, `messel-shale-food-webs`, `anatolian-tetrapod-metaweb`,
-`movile-cave-chemosynthetic`, `lithuanian-tetrapod-metaweb`, `wekerom-scots-pine-soil`,
-`sao-tome-shelf-ecopath`.
+`la-parguera`, `banco-chinchorro`, `global-reef-fish-webs`, `opitz-caribbean-reef`, `moorea-metabarcoding`, `roopnarine-greater-antilles`, `coachella-valley`
+`east-pacific-rise-vent`, `el-verde-rainforest`, `bear-island-bjornoya`, `kluane-boreal-forest`, `silwood-grassland`, `southern-plateau-nz`, `okavango-delta`
+`east-china-sea`, `northeast-greenland-epibenthic`, `eden-estuary`, `lake-burullus`, `rias-baixas`, `tampamachoco-lagoon`, `malpelo-terrestrial`
+`messel-shale-food-webs`, `movile-cave-chemosynthetic`, `wekerom-scots-pine-soil`, `sao-tome-shelf-ecopath`
 
 ---
 
-## Part B — Revisit: parked only by the biome-saturation gate (84)
+## Part B — Revisit: parked only by the biome-saturation gate (67)
 
 The hard gate in `ECOSYSTEMS.md` §5 was "aim for ≤3 webs per biome **until all biomes have ≥2**." Every
 biome now has at least 3 webs, so the condition that justified the gate no longer holds. The owner also ruled
 on 2026-12-20 that more than 2 webs per biome is acceptable.
 
-The 84 candidates below were filed `appendix` with **saturation as their only recorded reason**. Each one
+The 67 candidates below were filed `appendix` with **saturation as their only recorded reason**. Each one
 needs a fresh Section 5 score. It does **not** need a new sweep. Candidates whose ledger row cites saturation
 *plus* another reason (inaccessible matrix, low richness, no edge list, …) are excluded; they stay parked
 for that other reason.
 
-### B1. Freshwater (highest priority: 4 webs)
+### B1. Freshwater (52 current webs; review these historical saturation-parked candidates on merit)
 
 | Candidate | Region |
 |---|---|
-| `bridge-brook-lake` | USA — Adirondack lake (classic; §8 Tier 1 lead) |
-| `skipwith-pond` | England — classic pond |
-| `broadstone-stream` | England — acid stream |
 | `loch-leven` | Scotland — lake |
-| `nz-stream-webs` | New Zealand — South Island streams |
 | `burdekin-dry-tropics-rivers` | Australia — Queensland dry-tropics rivers |
 | `magela-creek` | Australia — NT wet-dry tropics |
 | `murray-billabongs` | Australia — SE billabongs |
-| `lake-victoria` | East Africa — Nile perch |
-| `lake-malawi` | East Africa — cichlid radiation |
 | `lake-tanganyika` | East Africa — pilot model |
 | `lake-turkana` | Kenya — desert lake |
 | `lake-baiyangdian` | China — shallow lake, 5 periods |
 | `greenland-deglaciation-ponds` | Greenland — glacier-retreat ponds |
-| `hengill-stream-webs` | Iceland — geothermal streams |
 | `atlantic-rainforest-streams` | Brazil — Atlantic Forest streams |
-| `gredos-alpine-lakes` | Spain — high-mountain lakes |
-| `great-slave-lake` | Canada — NWT |
-| `ovre-heimdalsvatn` | Norway — subalpine lake |
-| `gatun-lake-pre-invasion` | Panama — Gatun Lake |
 | `rio-guabal-energy-web` | Panama — montane stream |
 | `yahuarcaca-lake` | Colombia — Amazon várzea lake |
-| `lake-constance-pelagic` | Germany — Lake Constance |
-| `lake-chad-ecopath` | Chad — historical Lake Chad |
-| `lake-vortsjarv-ecopath` | Estonia — Lake Võrtsjärv |
-| `lake-hayq-ecopath` | Ethiopia — highland lake |
+
 
 ### B2. Grassland and soil (high priority)
 
@@ -163,29 +131,24 @@ for that other reason.
 | `lovinkhoeve-farming-soil` | Netherlands — agricultural grassland soil |
 | `soest-pasture-microfauna` | Netherlands — abandoned grassland soil |
 
+
 ### B3. Marine and estuary (low priority; recorded so they are not re-swept)
 
-`golfo-nuevo-green-crab`, `beagle-channel`, `north-water-polynya`, `icelandic-waters-ecopath`, `laizhou-bay`,
-`haizhou-bay`, `gulf-of-thailand-1973`, `kyoto-coastal-regime-shift`, `suo-nada`, `osaka-bay-anchovy`,
-`sanriku-demersal`, `suruga-bay`, `uljin-marine-ranch`, `east-sea-minke-whales`,
-`west-peninsular-malaysia-coast`, `sabah-sarawak-coastal`, `east-scotland-shelf`, `west-scotland-shelf`,
-`moray-firth`, `isla-del-coco-shallow`, `costa-rica-dome`, `central-chile-upwelling`, `tongoy-bay-scallops`,
-`san-vicente-bay-meabr`, `nyali-mombasa-reef`, `gulf-of-cadiz`, `cantabrian-sea-shelf`,
-`balearic-islands-shelf`, `ebro-delta-shelf`, `santa-pola-fish-farm`, `portuguese-continental-shelf`,
-`portuguese-tide-pools`, `aland-coastal-regime-webs`, `porsangerfjorden-red-king-crab`,
-`malangen-deep-kelp-subsidy`, `bahia-de-la-ascension`, `taboguilla-intertidal`, `gulf-of-salamanca`,
-`la-guajira-upwelling`, `bay-of-biscay-shelf`, `port-cros-mpa`, `sylt-romo-bight-energy-flow`,
-`german-bight-metaweb`, `sylt-outer-reef-ecopath`, `ecuador-small-pelagics`, `floreana-rocky-reef`,
-`bolivar-channel`, `darwin-wolf-islands`, `great-lagoon-szczecin`, `sea-of-marmara`, `lamas-region`,
-`curonian-lagoon-linked-npzd-ewe`, `gulf-of-riga-metaweb`, `gulf-of-riga-temporal-web`, `chwaka-bay`,
-`zanzibar-archipelago`.
+`golfo-nuevo-green-crab`, `beagle-channel`, `north-water-polynya`, `laizhou-bay`, `haizhou-bay`, `gulf-of-thailand-1973`, `kyoto-coastal-regime-shift`
+`suo-nada`, `osaka-bay-anchovy`, `sanriku-demersal`, `suruga-bay`, `uljin-marine-ranch`, `east-sea-minke-whales`, `west-peninsular-malaysia-coast`
+`sabah-sarawak-coastal`, `east-scotland-shelf`, `west-scotland-shelf`, `moray-firth`, `isla-del-coco-shallow`, `costa-rica-dome`, `central-chile-upwelling`
+`tongoy-bay-scallops`, `san-vicente-bay-meabr`, `nyali-mombasa-reef`, `gulf-of-cadiz`, `cantabrian-sea-shelf`, `balearic-islands-shelf`, `ebro-delta-shelf`
+`santa-pola-fish-farm`, `aland-coastal-regime-webs`, `porsangerfjorden-red-king-crab`, `malangen-deep-kelp-subsidy`, `bahia-de-la-ascension`, `taboguilla-intertidal`, `gulf-of-salamanca`
+`la-guajira-upwelling`, `bay-of-biscay-shelf`, `port-cros-mpa`, `sylt-romo-bight-energy-flow`, `german-bight-metaweb`, `sylt-outer-reef-ecopath`, `ecuador-small-pelagics`
+`floreana-rocky-reef`, `bolivar-channel`, `darwin-wolf-islands`, `great-lagoon-szczecin`, `sea-of-marmara`, `lamas-region`, `curonian-lagoon-linked-npzd-ewe`
+`gulf-of-riga-metaweb`, `gulf-of-riga-temporal-web`, `chwaka-bay`, `zanzibar-archipelago`
 
 ### B4. Leads named in sweep files but never given a ledger row
 
 Each was mentioned during an earlier sweep and set aside as out of scope or not followed up. Fold each one
-into the matching Part C row's sweep.
+into the matching Part D row's sweep.
 
-| Lead | Where it was mentioned | Goes with Part C row |
+| Lead | Where it was mentioned | Goes with Part D row |
 |---|---|---|
 | Lake Kivu (EcoBase 515) | `africa-research.md` | `rwanda-burundi-kivu` |
 | Lake Nokoué (EcoBase 511/514), Nigeria EEZ (408) | `africa-research.md` | `nigeria-benin` |
@@ -211,7 +174,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 |---|---|---|---|---|
 | `bridge-brook-lake` | 2 | verified (Mangal 1222); implemented 2026-12-27 | `implemented/researched/bridge-brook-lake-research.md` (Stage 2: `implemented/verified/bridge-brook-lake.md`) | 2026-12-21 |
 | `skipwith-pond` | 2 (story-risk) | verified (GlobalWeb WEB351, checked against GATEWAy); implemented 2026-12-27 | `implemented/researched/skipwith-pond-research.md` (Stage 2: `implemented/verified/skipwith-pond.md`) | 2026-12-21 |
-| `broadstone-stream` | 2 | assumed | `researched/broadstone-stream.md` | 2026-12-21 |
+| `broadstone-stream` | 2 | assumed | `implemented/verified/broadstone-stream.md` | 2026-12-21 |
 | `loch-leven` | appendix (access) | inaccessible — **local-retry** (network) | `researched/notbuildable/loch-leven.md` | 2026-12-21 |
 | `nz-stream-webs` | 2 | verified (corrected; GATEWAy, Dempsters Stream 111/966); implemented 2026-12-27 | `implemented/researched/nz-stream-webs-research.md` (Stage 2: `implemented/verified/nz-stream-webs.md`) | 2026-12-21 |
 | `burdekin-dry-tropics-rivers` | appendix (access) | inaccessible — **local-retry** (bot challenge) | `researched/notbuildable/burdekin-dry-tropics-rivers.md` | 2026-12-21 |
@@ -224,9 +187,9 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-baiyangdian` | rejected (12 groups < 15) | assumed | `researched/notbuildable/lake-baiyangdian.md` | 2026-12-21 |
 | `greenland-deglaciation-ponds` | appendix (access) | inaccessible — **local-retry** (Dryad bot gate) | `researched/notbuildable/greenland-deglaciation-ponds.md` | 2026-12-21 |
 | `hengill-stream-webs` | 2 | verified (GATEWAy IS8 April 2009 37/216); implemented 2026-12-27 | `implemented/researched/hengill-stream-webs-research.md` (Stage 2: `implemented/verified/hengill-stream-webs.md`) | 2026-12-21 |
-| `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `researched/atlantic-rainforest-streams.md` | 2026-12-21 |
+| `atlantic-rainforest-streams` | 2 (composite, high-curation-risk) | assumed (input data only) — local-retry for published matrix | `implemented/verified/atlantic-rainforest-streams.md` | 2026-12-21 |
 | `gredos-alpine-lakes` | 2 | verified (corrected; S3 Dataset, Laguna Grande 96/534); implemented 2026-12-27 | `implemented/researched/gredos-alpine-lakes-research.md` (Stage 2: `implemented/verified/gredos-alpine-lakes.md`) | 2026-12-21 |
-| `great-slave-lake` | 1 | assumed | `researched/great-slave-lake.md` | 2026-12-21 |
+| `great-slave-lake` | 1 | assumed | `implemented/verified/great-slave-lake.md` | 2026-12-21 |
 | `ovre-heimdalsvatn` | 2 | verified (corrected; GlobalWeb `WEB126.csv`, 27 groups / 48 links); implemented 2026-12-27 | `implemented/researched/ovre-heimdalsvatn-research.md` (Stage 2: `implemented/verified/ovre-heimdalsvatn.md`) | 2026-12-21 |
 | `gatun-lake-pre-invasion` | 1 | verified (Mangal 1511 matrix, matches GlobalWeb web 117; paper Fig. 3 not viewed); implemented 2026-12-27 | `implemented/researched/gatun-lake-pre-invasion-research.md` (Stage 2: `implemented/verified/gatun-lake-pre-invasion.md`) | 2026-12-21 |
 | `rio-guabal-energy-web` | appendix (access) | inaccessible — **local-retry** (Wiley SI) | `researched/notbuildable/rio-guabal-energy-web.md` | 2026-12-21 |
@@ -236,7 +199,7 @@ section gives the URLs for an agent on the owner's machine. Paywalls and "no mat
 | `lake-vortsjarv-ecopath` | 1 | verified (Table S1 open figshare docx); implemented 2026-12-27 | `implemented/researched/lake-vortsjarv-research.md` (Stage 2: `implemented/verified/lake-vortsjarv.md`) | 2026-12-21 |
 | `lake-hayq-ecopath` | 1 | verified (Mangal 1464 matrix reconciled with the open PHAIDRA thesis Table 5); implemented 2026-12-27 | `implemented/researched/lake-hayq-ecopath-research.md` (Stage 2: `implemented/verified/lake-hayq-ecopath.md`) | 2026-12-21 |
 | `lovinkhoeve-farming-soil` | appendix (access) | inaccessible — **local-retry** (Springer identity redirect) | `researched/notbuildable/lovinkhoeve-farming-soil.md` | 2026-12-21 |
-| `soest-pasture-microfauna` | 2 | assumed | `researched/soest-pasture-microfauna.md` | 2026-12-21 |
+| `soest-pasture-microfauna` | 2 | assumed | `blocked/soest-pasture-microfauna.md` | 2026-12-21 |
 
 ---
 
@@ -303,13 +266,13 @@ priority · status.
 | `gulf-of-guinea-west` | Côte d'Ivoire, Ghana, Togo, Liberia | Ébrié Lagoon, Volta Lake, Keta Lagoon, Togo shelf, Sapo / Upper Guinea forest | freshwater, estuary | `gulf-of-guinea-shelf` is in the ledger (appendix, access unclear); leads in B4 | P2 | implemented: 1 web shipped (ebrie-lagoon-ecopath → `data/webs/estuary/ebrie-lagoon-ecopath.json` [25 nodes, 194 weighted edges]); 2 appendix, 3 rejected; archived at `implemented/researched/gulf-of-guinea-west-research.md` & `implemented/verified/gulf-of-guinea-west.md` (swept 2026-12-21, verified 2026-12-23, implemented 2026-12-27) |
 | `nigeria-benin` | Nigeria & Benin | Niger Delta mangroves, Lake Nokoué, Kainji Lake, Lagos Lagoon | estuary, freshwater | Leads in B4 | P2 | implemented: 1 web shipped (nokoue-lagoon-ecopath → `data/webs/estuary/nokoue-lagoon-ecopath.json` [25 nodes, 181 weighted edges]); 2 appendix, 2 rejected; archived at `implemented/researched/nigeria-benin-research.md` & `implemented/verified/nigeria-benin.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `sahel-west` | Mali, Niger, Burkina Faso | Inner Niger Delta, W–Arly–Pendjari parks, Lake Bam, Sahelian temporary ponds | wetland, grassland | — | P1 | swept: notbuildable (researched/notbuildable/sahel-west.md, 2026-12-21; 1 local-retry lead) |
-| `upper-guinea-coast` | Guinea, Guinea-Bissau, Sierra Leone | Bijagós Archipelago, Sierra Leone River estuary, Fouta Djallon | estuary, freshwater | Senegambian shelf and Bamboung are built nearby | P3 | swept: researched/upper-guinea-coast.md (2026-12-21; 2 Tier 2, marine shelf only); blocked 2026-12-28: guinea-shelf-ewe (source cannot be opened or has no feeding table); no web shipped, files parked at `blocked/upper-guinea-coast-research.md` & `blocked/upper-guinea-coast.md` |
+| `upper-guinea-coast` | Guinea, Guinea-Bissau, Sierra Leone | Bijagós Archipelago, Sierra Leone River estuary, Fouta Djallon | estuary, freshwater | Senegambian shelf and Bamboung are built nearby | P3 | swept: blocked/upper-guinea-coast.md (2026-12-21; 2 Tier 2, marine shelf only); blocked 2026-12-28: guinea-shelf-ewe (source cannot be opened or has no feeding table); no web shipped, files parked at `blocked/upper-guinea-coast-research.md` & `blocked/upper-guinea-coast.md` |
 | `maghreb` | Morocco, Western Sahara, Algeria, Tunisia | Atlas montane, Saharan oases, Merja Zerga, Dakhla Bay, Lake Ichkeul, Bizerte Lagoon | desert, wetland | — | P2 | implemented: 1 web shipped (gulf-of-gabes-ecopath → `data/webs/marine/gulf-of-gabes-ecopath.json` [25 nodes, 157 weighted edges]); archived at `implemented/researched/maghreb-research.md` & `implemented/verified/maghreb.md` (implemented 2026-12-28) |
 | `sahara-central` | Algeria, Libya, Niger (Sahara) | Tassili / Ahaggar gueltas, Aïr Mountains, Fezzan oases | desert, freshwater | Desert sweep: no Saharan web found (a weak negative) | P1 | swept: notbuildable (researched/notbuildable/sahara-central.md, 2026-12-21; no leads) |
 | `sudan-south-sudan` | Sudan & South Sudan | Sudd wetland, Dinder NP, Lake Nubia / Nasser (Sudanese side), Red Sea coast (Sanganeb) | wetland | Egypt sweeps covered the Egyptian Nile | P1 | swept: notbuildable (researched/notbuildable/sudan-south-sudan.md, 2026-12-21; 1 local-retry lead) |
 | `horn-of-africa` | Somalia, Djibouti, Eritrea | Somali upwelling, Lake Assal, Dahlak Archipelago, Eritrean Red Sea coast (EcoBase 186) | desert, marine | Lead in B4 | P2 | implemented: 1 web shipped (eritrea-reef-ecopath → `data/webs/marine/eritrea-reef-ecopath.json` [19 nodes, 138 weighted edges]); archived at `implemented/researched/horn-of-africa-research.md` & `implemented/verified/horn-of-africa.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `southern-africa-highlands` | Lesotho & Eswatini | Lesotho highlands afroalpine wetlands, Katse / Mohale reservoirs, Eswatini lowveld | tundra (alpine), freshwater | — | P1 | swept: notbuildable (researched/notbuildable/southern-africa-highlands.md, 2026-12-21; no leads) |
-| `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | swept: researched/angola.md (2026-12-21; Tier 2 angola-shelf-ecopath) |
+| `angola` | Angola | Northern Benguela coast (the built web runs south of here), Kwanza River, Quiçama, Okavango headwaters | grassland, freshwater | — | P2 | swept: implemented/verified/angola.md (2026-12-21; Tier 2 angola-shelf-ecopath) |
 | `madagascar` | Madagascar | Spiny forest, eastern rainforest (Ranomafana), Lake Alaotra, Toliara reefs, mangroves | terrestrial-forest, desert | — | P1 | swept: notbuildable (researched/notbuildable/madagascar.md, 2026-12-21; Tulear reef already in global-reef-fish-webs) |
 | `wio-islands` | Mauritius, Seychelles (Aldabra), Réunion, Mayotte, Comoros, Chagos | Lagoons, Aldabra terrestrial web, Mayotte lagoon | marine | `caffee-wio-reef` is in the ledger (coral sweep) | P3 | swept: notbuildable (researched/notbuildable/wio-islands.md, 2026-12-21; Uvea → melanesia-west-polynesia, IOTC pelagic → high-seas-pelagic) |
 | `south-atlantic-islands` | St Helena, Ascension, Tristan da Cunha & Gough, Bouvet | Gough Island house-mouse–seabird invasion web, Ascension seabird–crab web, Tristan rock lobster | tundra, marine | — | P2 | swept: notbuildable (researched/notbuildable/south-atlantic-islands.md, 2026-12-21; no leads) |
@@ -367,7 +330,7 @@ priority · status.
 | `indonesia-wallacea` | Sulawesi, Moluccas, Lesser Sundas | Malili lakes (Matano, Towuti), Spermonde, Banda Sea, Komodo | freshwater, marine | — | P2 | swept: notbuildable (bitung + ternate reef Ecopaths appendix, local-retry; bali-strait rejected) |
 | `indonesia-papua` | Bird's Head & Papua | Raja Ampat, Cenderawasih Bay, Lorentz NP, Lake Sentani | marine (reef), terrestrial-forest | — | P2 | swept: blocked/indonesia-papua-research.md (2026-12-21; verified 2026-12-24: blocked/indonesia-papua.md — Tier 2 raja-ampat-reef-ecopath verified (corrected), matrix fully obtained & verified from EcoBase 400/401 official data); blocked 2026-12-28: raja-ampat-reef-ecopath (source cannot be opened or has no feeding table); no web shipped, files parked at `blocked/indonesia-papua-research.md` & `blocked/indonesia-papua.md` |
 | `philippines-beyond-danajon` | Philippines | Laguna de Bay, Taal Lake, Lake Lanao, Lingayen Gulf (B4 lead), Manila Bay, Tubbataha | freshwater, marine | `danajon-reef` is built | P2 | implemented: 4 webs shipped (leyte-gulf-reef-ecopath → `data/webs/marine/leyte-gulf-reef-ecopath.json` [18 nodes, 96 weighted edges]; laguna-de-bay-fishpen-ecopath → `data/webs/freshwater/laguna-de-bay-fishpen-ecopath.json` [16 nodes, 52 weighted edges]; visayan-sea-ewe → `data/webs/marine/visayan-sea-ewe.json` [25 nodes, 190 weighted edges]; bolinao-reef-flat-ecopath → `data/webs/marine/bolinao-reef-flat-ecopath.json` [25 nodes, 98 weighted edges]); archived at `implemented/researched/philippines-beyond-danajon-research.md` & `implemented/verified/philippines-beyond-danajon.md` (implemented 2026-12-28) |
-| `brunei-singapore` | Brunei & Singapore | Brunei Bay, Temburong forest, Johor Strait, Singapore reservoirs | terrestrial-forest, marine | Malaysia sweep covered the neighbouring states | P3 | swept: researched/brunei-singapore.md (2026-12-21; 1 Tier 2) |
+| `brunei-singapore` | Brunei & Singapore | Brunei Bay, Temburong forest, Johor Strait, Singapore reservoirs | terrestrial-forest, marine | Malaysia sweep covered the neighbouring states | P3 | swept: implemented/verified/brunei-singapore.md (2026-12-21; 1 Tier 2) |
 | `timor-leste` | Timor-Leste | Atauro reefs, Lake Ira Lalaro | marine, freshwater | — | P2 | swept: notbuildable (no leads) |
 
 ### Russia & Eastern Europe (outside Baikal & southern Siberia)
@@ -389,8 +352,8 @@ priority · status.
 | `sweden` | Sweden | Lake Erken, Abisko subarctic, Gotland alvar, Swedish west coast | freshwater, tundra | Finland sweep queried the Bothnian Bay | P2 | swept: notbuildable (kattegat-ewe-pilot appendix local-retry; benthic networks rejected) |
 | `denmark` | Denmark | Limfjord, Lake Esrum, Mols Bjerge, Danish Wadden Sea | estuary, freshwater | Sylt–Rømø and Flensburg webs are in the ledger | P3 | swept: notbuildable (researched/notbuildable/denmark.md, 2026-12-21; Limfjord DTU report local-retry) |
 | `belgium-luxembourg` | Belgium & Luxembourg | Scheldt estuary (Belgian part), Ardennes streams, Belgian coast | estuary, freshwater | `westerschelde-food-chains` rejected (Netherlands/Belgium) | P3 | swept: notbuildable (researched/notbuildable/belgium-luxembourg.md, 2026-12-21; VLIZ local-retry) |
-| `alpine-europe` | Switzerland, Austria, Liechtenstein | Lake Geneva, Lake Zurich, Swiss National Park, Neusiedler See, Hohe Tauern | freshwater, tundra (alpine) | Lake Constance is in Part B (Germany) | P1 | swept: researched/alpine-europe.md (2026-12-21; Tier 2 grand-caricaie-marsh-webs) |
-| `italy` | Italy, San Marino, Vatican | Venice Lagoon, Lake Maggiore, Po delta, Apennine beech forests, Adriatic & Tyrrhenian seas, Sicily, Sardinia | estuary, freshwater | — | P2 | swept: researched/italy.md (Tier 2 portofino-mpa, miramare-mpa; 5 appendix incl. 3 local-retry; orbetello rejected); blocked 2026-12-28: portofino-mpa-ecopath, miramare-mpa-ecopath (source cannot be opened or has no feeding table); no web shipped, files parked at `blocked/italy-research.md` & `blocked/italy.md` |
+| `alpine-europe` | Switzerland, Austria, Liechtenstein | Lake Geneva, Lake Zurich, Swiss National Park, Neusiedler See, Hohe Tauern | freshwater, tundra (alpine) | Lake Constance is in Part B (Germany) | P1 | swept: implemented/verified/alpine-europe.md (2026-12-21; Tier 2 grand-caricaie-marsh-webs) |
+| `italy` | Italy, San Marino, Vatican | Venice Lagoon, Lake Maggiore, Po delta, Apennine beech forests, Adriatic & Tyrrhenian seas, Sicily, Sardinia | estuary, freshwater | — | P2 | swept: blocked/italy.md (Tier 2 portofino-mpa, miramare-mpa; 5 appendix incl. 3 local-retry; orbetello rejected); blocked 2026-12-28: portofino-mpa-ecopath, miramare-mpa-ecopath (source cannot be opened or has no feeding table); no web shipped, files parked at `blocked/italy-research.md` & `blocked/italy.md` |
 | `greece-cyprus-malta` | Greece, Cyprus, Malta | Prespa lakes, Amvrakikos Gulf, Evros delta, Cyprus salt lakes | freshwater, wetland | Aegean (`aegean-sea-keramidas`) is in the ledger | P2 | implemented: 4 webs shipped (lake-trichonis-ecopath → `data/webs/freshwater/lake-trichonis-ecopath.json` [22 nodes, 109 weighted edges]; pagasitikos-gulf-ecopath → `data/webs/marine/pagasitikos-gulf-ecopath.json` [25 nodes, 168 weighted edges]; thermaikos-gulf-ecopath → `data/webs/marine/thermaikos-gulf-ecopath.json` [25 nodes, 169 weighted edges]; gulf-of-corinth-ecopath → `data/webs/marine/gulf-of-corinth-ecopath.json` [25 nodes, 183 weighted edges]); archived at `implemented/researched/greece-cyprus-malta-research.md` & `implemented/verified/greece-cyprus-malta.md` (implemented 2026-12-28); blocked 2026-12-28: cyprus-shelf-alien-ecopath (source cannot be opened or has no feeding table) |
 | `balkans-west` | Slovenia, Croatia, Bosnia, Montenegro, Albania, North Macedonia, Kosovo | Lake Ohrid, Lake Skadar, Plitvice, Neretva delta, Dinaric karst caves | freshwater | — | P1 | swept: notbuildable (researched/notbuildable/balkans-west.md, 2026-12-21; no leads) |
 | `bulgaria-serbia` | Bulgaria & Serbia | Danube floodplains (non-Romanian bank), Rila & Pirin lakes, Bulgarian Black Sea coast | freshwater, wetland | — | P1 | swept: notbuildable (researched/notbuildable/bulgaria-serbia.md, 2026-12-21; no new leads) |
@@ -415,10 +378,10 @@ priority · status.
 | `us-southwest-deserts` | Sonoran, Mojave, Chihuahuan & Great Basin (US side) | Jornada, Sevilleta, Death Valley pupfish springs, Great Salt Lake, Mono Lake, Cuatro Ciénegas (MX) springs | desert, wetland | `coachella-valley` is blocked (A2); desert sweep found none at Jornada / Sonoran (weak negative) | P2 | implemented: 1 web shipped (chihuahuan-rabbit-carrion-webs → `data/webs/desert/chihuahuan-rabbit-carrion.json` [21 nodes, 40 qualitative edges]); 1 appendix (chihuahuan-dung-arthropod-web), 1 rejected (atriplex-gall-parasitoid-webs); archived at `implemented/researched/us-southwest-deserts-research.md` & `implemented/verified/us-southwest-deserts.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `us-california-inland` | California inland | Sacramento–San Joaquin delta, Clear Lake, Eel River, Sierra Nevada lakes, Lake Tahoe, Carpinteria Salt Marsh | freshwater, estuary | — | P2 | implemented: 5 webs shipped (del-mar-kelp-bed-web → `data/webs/marine/del-mar-kelp-bed-web.json` [21 nodes, 41 qualitative edges]; elkhorn-slough-macginitie-web → `data/webs/estuary/elkhorn-slough-macginitie-web.json` [25 nodes, 46 qualitative edges]; san-diego-sand-bottom-web → `data/webs/marine/san-diego-sand-bottom-web.json` [24 nodes, 42 qualitative edges]; monterey-rocky-intertidal-webs → `data/webs/marine/monterey-rocky-intertidal-webs.json` [25 nodes, 60 qualitative edges]; carpinteria-salt-marsh-parasite-web → `data/webs/estuary/carpinteria-salt-marsh-parasite-web.json` [25 nodes, 152 qualitative edges]); archived at `implemented/researched/us-california-inland-research.md` & `implemented/verified/us-california-inland.md` (implemented 2026-12-28) |
 | `us-appalachia-midwest-forest` | Appalachian & Midwest forests | Great Smoky Mountains, Cedar Creek (Minnesota), Konza Prairie | terrestrial-forest, grassland | Konza was rejected by the Great Plains sweep (no matrix) | P2 | implemented: 1 web shipped (trelease-woods-bird-web → `data/webs/terrestrial-forest/trelease-woods-bird-web.json` [25 nodes, 54 qualitative edges]); archived at `implemented/researched/us-appalachia-midwest-forest-research.md` & `implemented/verified/us-appalachia-midwest-forest.md` (swept 2026-12-21, verified 2026-12-25, implemented 2026-12-27) |
-| `alaska-interior` | Interior & North Slope Alaska | Toolik Lake, Yukon–Kuskokwim delta, Bristol Bay salmon watersheds, Arctic NWR | tundra, freshwater | `barrow-ibp-tundra` is in A1 | P2 | swept: researched/alaska-interior.md (Tier 1 prince-william-sound-prespill-ecopath; 4 Tier 2 incl. ivishak streams; no Toolik/YK/Bristol matrix) |
+| `alaska-interior` | Interior & North Slope Alaska | Toolik Lake, Yukon–Kuskokwim delta, Bristol Bay salmon watersheds, Arctic NWR | tundra, freshwater | `barrow-ibp-tundra` is in A1 | P2 | swept: implemented/verified/alaska-interior.md (Tier 1 prince-william-sound-prespill-ecopath; 4 Tier 2 incl. ivishak streams; no Toolik/YK/Bristol matrix) |
 | `canada-manitoba-lakes` | Manitoba great lakes | Lake Winnipeg, Lake Manitoba, Lake Winnipegosis | freshwater | Great Plains sweep covered the prairie wetlands | P2 | swept: researched/notbuildable/canada-manitoba-lakes.md (no leads; diet theses/isotopes only) |
-| `canada-atlantic` | Atlantic Canada | Bay of Fundy, Gulf of St. Lawrence, Newfoundland & Labrador shelf, Scotian Shelf, Sable Island | marine, estuary | — | P3 | swept: researched/canada-atlantic.md (2026-12-21; 4 Tier 2) |
-| `canada-arctic-archipelago` | Canadian Arctic Archipelago | Lake Hazen, Banks & Victoria islands, Mackenzie delta, Lancaster Sound | tundra, freshwater | Bylot is built; `north-water-polynya` & Krebs 17-site are in the ledger | P2 | swept: researched/canada-arctic-archipelago.md (Tier 1 west-baffin-bay-ewe; Tier 2 herschel-island-tundra-web; 1 appendix) |
+| `canada-atlantic` | Atlantic Canada | Bay of Fundy, Gulf of St. Lawrence, Newfoundland & Labrador shelf, Scotian Shelf, Sable Island | marine, estuary | — | P3 | swept: implemented/verified/canada-atlantic.md (2026-12-21; 4 Tier 2) |
+| `canada-arctic-archipelago` | Canadian Arctic Archipelago | Lake Hazen, Banks & Victoria islands, Mackenzie delta, Lancaster Sound | tundra, freshwater | Bylot is built; `north-water-polynya` & Krebs 17-site are in the ledger | P2 | swept: implemented/verified/canada-arctic-archipelago.md (Tier 1 west-baffin-bay-ewe; Tier 2 herschel-island-tundra-web; 1 appendix) |
 | `bermuda` | Bermuda | Harrington Sound, Bermuda reef platform | marine | — | P3 | swept: notbuildable (researched/notbuildable/bermuda.md, 2026-12-21) |
 | `hawaii-terrestrial-freshwater` | Hawaiian Islands (land & streams) | Hawaiian stream webs (ʻoʻopu gobies), montane forest invasion webs, Hakalau | freshwater, terrestrial-forest | Two marine Hawaiʻi webs are built | P2 | swept: researched/notbuildable/hawaii-terrestrial-freshwater.md (no Tier 1/2; hawaii-goby-stream-web appendix, local-retry) |
 
@@ -439,10 +402,10 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `pantanal-chaco-paraguay-bolivia` | Pantanal & Chaco outside Brazil | Bolivian & Paraguayan Pantanal, Chaco seco | wetland, grassland | Brazilian Pantanal (`baia-da-onca`) and Itaipú (`itaipu-reservoir`) are built | P2 | swept: researched/notbuildable/pantanal-chaco-paraguay-bolivia.md (no leads outside Brazil) |
-| `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP, São Francisco River | grassland, desert | — | P1 | swept: notbuildable (researched/notbuildable/brazil-cerrado-caatinga.md, 2026-12-21; sitios-novos-reservoir-ecopath appendix access, local-retry HIGH); addendum 2026-12-21: sitios-novos-reservoir-ecopath promoted to Tier 1 via EcoBase 744, see researched/brazil-northeast-coast.md |
-| `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | swept: researched/brazil-atlantic-coast.md (Tier 2 potreirinho stream, sao-paulo tide pools; SE Bight EwE local-retry; Patos withheld) |
-| `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; Paraná `itaipu-reservoir` is built | P2 | swept: researched/brazil-amazon-aquatic.md (Tier 2 caete-mangrove-estuary-ecopath; madeira-river-dam-ewe local-retry; no várzea/Negro/Xingu web) |
-| `brazil-northeast-coast` | Northeast Brazil | Abrolhos, Fernando de Noronha, Mundaú–Manguaba lagoons | marine, estuary | — | P3 | swept: researched/brazil-northeast-coast.md (2026-12-21; Tier 1 rocas-atoll-reef-ewe; 2 Tier 2; addendum sitios-novos promoted) |
+| `brazil-cerrado-caatinga` | Cerrado & Caatinga | Cerrado savanna, Caatinga dry forest, Emas NP, São Francisco River | grassland, desert | — | P1 | swept: notbuildable (researched/notbuildable/brazil-cerrado-caatinga.md, 2026-12-21; sitios-novos-reservoir-ecopath appendix access, local-retry HIGH); addendum 2026-12-21: sitios-novos-reservoir-ecopath promoted to Tier 1 via EcoBase 744, see implemented/verified/brazil-northeast-coast.md |
+| `brazil-atlantic-coast` | Mata Atlântica & southern coast | Patos Lagoon, Cananéia, Guanabara Bay, Atlantic forest terrestrial | terrestrial-forest, estuary | `atlantic-rainforest-streams` is in Part B | P2 | swept: implemented/verified/brazil-atlantic-coast.md (Tier 2 potreirinho stream, sao-paulo tide pools; SE Bight EwE local-retry; Patos withheld) |
+| `brazil-amazon-aquatic` | Amazon aquatic (forest swept; Tapajós built) | Central Amazon várzea lakes (Catalão), Rio Negro, Madeira, Xingu, Amazon plume | freshwater | `balbina-forest-islands` rejected; Paraná `itaipu-reservoir` is built | P2 | swept: implemented/verified/brazil-amazon-aquatic.md (Tier 2 caete-mangrove-estuary-ecopath; madeira-river-dam-ewe local-retry; no várzea/Negro/Xingu web) |
+| `brazil-northeast-coast` | Northeast Brazil | Abrolhos, Fernando de Noronha, Mundaú–Manguaba lagoons | marine, estuary | — | P3 | swept: implemented/verified/brazil-northeast-coast.md (2026-12-21; Tier 1 rocas-atoll-reef-ewe; 2 Tier 2; addendum sitios-novos promoted) |
 | `venezuela-orinoco` | Orinoco basin | Venezuelan Llanos, Orinoco delta, Lake Valencia, Guri reservoir | grassland, freshwater | Colombia sweep covered the Colombian Llanos | P1 | implemented: 2 webs shipped (ne-venezuela-shelf-ecopath → `data/webs/marine/ne-venezuela-shelf-ecopath.json` [16 nodes, 61 weighted edges]; llanos-stream-fish-webs → `data/webs/freshwater/llanos-stream-fish-webs.json` [25 nodes, 158 weighted edges]); archived at `implemented/researched/venezuela-orinoco-research.md` & `implemented/verified/venezuela-orinoco.md` (implemented 2026-12-28) |
 | `guianas` | Guyana, Suriname, French Guiana | Guiana Shield rainforest (Nouragues), Essequibo, Kaieteur, coastal mudbanks | terrestrial-forest | — | P1 | swept: notbuildable (researched/notbuildable/guianas.md, 2026-12-21; isotope studies only) |
 | `peru` | Peru | Humboldt upwelling (anchoveta Ecopath), Manu, Pacaya-Samiria, Andean páramo / puna | marine, freshwater, grassland | — | P2 | implemented: 3 webs shipped (northern-humboldt-enso-ewe → `data/webs/marine/northern-humboldt-enso-ewe.json` [25 nodes, 110 weighted edges]; independencia-bay-enso-ewe → `data/webs/marine/independencia-bay-enso-ewe.json` [20 nodes, 73 weighted edges]; sechura-bay-enso-ewe → `data/webs/marine/sechura-bay-enso-ewe.json` [21 nodes, 75 weighted edges]); archived at `implemented/researched/peru-research.md` & `implemented/verified/peru.md` (implemented 2026-12-28); blocked 2026-12-28: peru-upwelling-guano-ecopath (source cannot be opened or has no feeding table) |
@@ -458,11 +421,11 @@ priority · status.
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
 | `aus-queensland` | Queensland (non-reef) | Wet Tropics rainforest, Moreton Bay, Gulf of Carpentaria (Ecopath), Fraser Island lakes | terrestrial-forest, estuary | GBR reefs were in the coral sweep (`gbr-gribble-models`); Burdekin is in Part B | P2 | implemented: 2 webs shipped (moreton-bay-megafauna-ewe → `data/webs/marine/moreton-bay.json`; mulgrave-wet-tropics-river-web → `data/webs/freshwater/mulgrave-river.json`; 2 appendix confirmed record-only); archived at `implemented/researched/aus-queensland-research.md` & `implemented/verified/aus-queensland.md` |
-| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | swept: researched/aus-murray-darling.md (Tier 2 coorong-ewe provisional/local-retry, lerderderg streams, port-phillip-bay; no Murray channel web) |
+| `aus-murray-darling` | Murray–Darling Basin | Coorong, River Murray, Macquarie Marshes, Lake Alexandrina | freshwater, wetland | `murray-billabongs` is in Part B | P2 | swept: implemented/verified/aus-murray-darling.md (Tier 2 coorong-ewe provisional/local-retry, lerderderg streams, port-phillip-bay; no Murray channel web) |
 | `aus-top-end-kimberley` | Northern Territory & Kimberley | Kakadu floodplains, Daly River, Fitzroy River, Kimberley coast | wetland, freshwater | `magela-creek` is in Part B | P2 | swept: researched/notbuildable/aus-top-end-kimberley.md (no Tier 1/2; isotope/diet studies only; Darwin Harbour EcoBase withheld) |
 | `aus-southwest` | SW Western Australia | Peel-Harvey estuary, kwongan heath, Swan River, jarrah forest, Shark Bay | shrubland, estuary | Continental pass: one Shark Bay query, nothing found | P2 | swept: researched/notbuildable/aus-southwest.md (no Tier 1/2; WA EwE models 59–80 groups appendix on size) |
 | `aus-arid-interior` | Arid Australia (outside Boolcoomatta & Lake Eyre springs) | Simpson Desert, Uluru-Kata Tjuta, Pilbara rangelands, Great Victoria Desert | desert | Two desert webs built here (`australian-brown-web`, and `freeling-springs` from the Lake Eyre springs candidate) | P2 | swept: researched/notbuildable/aus-arid-interior.md (no Tier 1/2; dingo network lead local-retry) |
-| `aus-tasmania-alps` | Tasmania & Australian Alps | Tasmanian lakes, Derwent estuary, Tasmanian kelp, alpine bogs | freshwater, tundra (alpine) | — | P2 | swept: researched/aus-tasmania-alps.md (Tier 2 tasmanian-seamounts-ewe, tasmanian-waters-ewe; no lake/alpine matrix) |
+| `aus-tasmania-alps` | Tasmania & Australian Alps | Tasmanian lakes, Derwent estuary, Tasmanian kelp, alpine bogs | freshwater, tundra (alpine) | — | P2 | swept: implemented/verified/aus-tasmania-alps.md (Tier 2 tasmanian-seamounts-ewe, tasmanian-waters-ewe; no lake/alpine matrix) |
 | `nz-inland-terrestrial` | New Zealand lakes, rivers & land | Lake Taupō, Rotorua lakes, braided rivers, beech-forest mast web, tussock grassland | freshwater, terrestrial-forest, grassland | `nz-stream-webs` is in Part B; 6 NZ marine & estuary webs are built | P2 | implemented: 1 web shipped (nz-pine-harvest-stream-webs → `data/webs/freshwater/nz-pine-harvest-stream-webs.json` [23 nodes, 64 qualitative edges]); archived at `implemented/researched/nz-inland-terrestrial-research.md` & `implemented/verified/nz-inland-terrestrial.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
 | `png-solomons` | Papua New Guinea & Solomon Islands | Sepik & Fly rivers, Lake Murray, Kimbe Bay, highland forests | freshwater, terrestrial-forest | PNG reefs were in the coral sweep | P1 | swept: notbuildable (researched/notbuildable/png-solomons.md, 2026-12-21; manus-reef-fish-network rejected) |
 | `melanesia-west-polynesia` | Fiji, Vanuatu, Tonga, Samoa, American Samoa, Wallis & Futuna | Reefs, mangroves, island streams | marine, freshwater | `uvea-atoll` (New Caledonia) is built | P3 | swept: notbuildable (researched/notbuildable/melanesia-west-polynesia.md, 2026-12-21; WCPFC pelagic leads → high-seas-pelagic) |
@@ -473,7 +436,7 @@ priority · status.
 
 | Slug | Sub-region | Areas of interest | Biome gap | Overlap | Priority | Status |
 |---|---|---|---|---|---|---|
-| `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | swept: 2 Tier 1, 1 Tier 2 (researched/antarctic-ross-peninsula.md, 2026-12-21) |
+| `antarctic-ross-peninsula` | Antarctic shelf seas beyond the Weddell Sea | Ross Sea Ecopath, Western Antarctic Peninsula (Palmer LTER), Prydz Bay, Scotia Sea | marine | Weddell Sea & East Scotia vents are built | P3 | swept: 2 Tier 1, 1 Tier 2 (implemented/verified/antarctic-ross-peninsula.md, 2026-12-21) |
 | `antarctic-land-lakes` | Antarctic land | McMurdo Dry Valleys lakes & soils, Signy Island lakes, Antarctic moss banks | freshwater, tundra | — | P2 | swept: researched/notbuildable/antarctic-land-lakes.md (no candidates; soil/lake webs <15 taxa; marine models forwarded to antarctic-ross-peninsula) |
 | `sub-antarctic-islands` | Marion / Prince Edward, Crozet, South Georgia land, Auckland & Campbell islands | Marion Island mouse invasion web, Crozet seabirds | tundra | Kerguelen is built; Macquarie was covered by the Australia & Oceania sweep | P2 | swept: researched/notbuildable/sub-antarctic-islands.md (no Tier 1/2; Marion ego-network appendix) |
 | `high-seas-pelagic` | Open-ocean basins | North Pacific Subtropical Gyre, Eastern Tropical Pacific tuna web, Sargasso Sea, Southern Ocean krill | marine | — | P3 | implemented: 3 webs shipped (tropical-epipelagic-parin-web → `data/webs/marine/tropical-epipelagic-parin-web.json` [19 nodes, 52 qualitative edges]; eastern-tropical-pacific-tuna-ecopath → `data/webs/marine/eastern-tropical-pacific-tuna-ecopath.json` [25 nodes, 170 weighted edges]; pacific-upwelling-plankton-web → `data/webs/marine/pacific-upwelling-plankton-web.json` [16 nodes, 44 qualitative edges]); archived at `implemented/researched/high-seas-pelagic-research.md` & `implemented/verified/high-seas-pelagic.md` (implemented 2026-12-28) |
@@ -487,12 +450,12 @@ were thematic too.
 
 | Slug | Theme | Why | Status |
 |---|---|---|---|
-| `theme-lakes` | Classic lake webs worldwide | Freshwater has only 4 webs. Strong Web of Life / Netzschleuder coverage. Do Part B1 first | implemented: 1 web shipped (peri-lake-coastal-web → `data/webs/freshwater/peri-lake-coastal-web.json` [25 nodes, 143 qualitative edges]); archived at `implemented/researched/theme-lakes-research.md` & `implemented/verified/theme-lakes.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
-| `theme-streams-rivers` | Stream & river webs | No stream web is built. NZ streams, Broadstone and Hengill are in Part B; also Hubbard Brook, Coweeta, Trinidad guppy streams | swept: blocked/theme-streams-rivers-research.md (Tier 2 dorset-drought-stream-webs rejected at Stage 2 — undirected-serialized edgelists; blocked pending authors' directed matrices) |
+| `theme-lakes` | Classic lake webs worldwide | Freshwater now has 52 webs. This historical theme row is retained for its research record, not as a scarcity claim | implemented: 1 web shipped (peri-lake-coastal-web → `data/webs/freshwater/peri-lake-coastal-web.json` [25 nodes, 143 qualitative edges]); archived at `implemented/researched/theme-lakes-research.md` & `implemented/verified/theme-lakes.md` (swept 2026-12-21, verified 2026-12-24, implemented 2026-12-27) |
+| `theme-streams-rivers` | Stream & river webs | Many stream webs are now built. This historical theme row records remaining directed-matrix leads; see Hubbard Brook, Coweeta and Trinidad guppy streams | swept: blocked/theme-streams-rivers-research.md (Tier 2 dorset-drought-stream-webs rejected at Stage 2 — undirected-serialized edgelists; blocked pending authors' directed matrices) |
 | `theme-caves-groundwater` | Caves, karst & groundwater | Novel no-light story. Movile Cave is blocked (A2); also Postojna, Edwards Aquifer, Dinaric karst | swept: researched/notbuildable/theme-caves-groundwater.md (no candidate; 1 appendix; Movile already ledgered) |
 | `theme-alpine` | Alpine & montane meadows | The 4 tundra webs are glacier or Arctic. Alpine grassland and páramo are a gap | swept: researched/notbuildable/theme-alpine.md (no candidate; 1 appendix; high-himalaya and midtdalsbreen already ledgered) |
 | `theme-mediterranean-shrubland` | Fynbos, chaparral, maquis, kwongan, matorral | No shrubland web. Fire-driven stories | swept: researched/notbuildable/theme-mediterranean-shrubland.md (no candidate) |
-| `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | swept: researched/theme-mangroves-seagrass.md (Tier 1 everglades-mangrove-detritus-web; 1 appendix) |
+| `theme-mangroves-seagrass` | Mangrove- or seagrass-led webs | Many estuary webs include them, but none is led by them | swept: blocked/theme-mangroves-seagrass.md (Tier 1 everglades-mangrove-detritus-web; 1 appendix) |
 | `theme-salt-marsh-peatland` | Salt marshes, bogs & peatlands | `white-river-peatland-soils` is in A1; no salt-marsh-led web is built | swept: researched/notbuildable/theme-salt-marsh-peatland.md (no new candidate; sapelo, white-river and others already ledgered) |
 | `theme-saline-soda-lakes` | Hypersaline & soda lakes | Great Salt Lake, Mono Lake, Lake Natron, Lake Urmia. Flamingo and brine-shrimp stories | swept: researched/notbuildable/theme-saline-soda-lakes.md (no new candidate) |
 | `theme-temporary-waters` | Temporary ponds & ephemeral rivers | Sahelian ponds, vernal pools, dryland rivers | swept: researched/notbuildable/theme-temporary-waters.md (no new row; see dorset-drought-stream-webs; 2 local-retry leads) |

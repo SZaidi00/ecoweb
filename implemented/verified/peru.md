@@ -1,6 +1,6 @@
 # Peru — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/peru.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `implemented/researched/peru-research.md`)
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `implemented/verified/peru.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `implemented/researched/peru-research.md`)
 **Ledger cross-check:** all **6** claimed rows exist in `ECOSYSTEMS.md` §11 (lines 968–973) and match the research file (`peru-upwelling-guano-ecopath`, `northern-humboldt-enso-ewe` Tier 1; `independencia-bay-enso-ewe`, `sechura-bay-enso-ewe` Tier 2; `peru-1953-guenette-ewe`, `peruvian-bays-la-nina-ewe` appendix). Part D row `peru` confirmed in `REGION-CANDIDATES.md:448`. Separate ledger row `titicaca-fish-isotopes` (l. 801) belongs to `researched/notbuildable/titicaca-altiplano.md` and is outside this file's scope.
 **Duplicate check:** clean — `data/webs/index.json` contains no Peru, Humboldt, Sechura, Independence/Independencia, guano, or anchoveta web.
 **Stance:** research treated as wrong until proven right. Every matrix-bearing candidate's diet cells were independently parsed from the open publisher PDFs by exact word/character coordinates and cross-checked cell-position-by-cell-position against cached official EcoBase JSON exports; all consumer `diet + diet_imp` sums and balanced trophic levels were audited programmatically.

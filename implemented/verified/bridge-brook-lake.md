@@ -1,6 +1,6 @@
 # Verification — Bridge Brook Lake, Adirondacks NY (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/bridge-brook-lake-research.md` (moved to `implemented/researched/` at Stage 3 archival) (moved from `researched/bridge-brook-lake.md`) · **Ledger row:** `bridge-brook-lake` (Part B1 revisit)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/bridge-brook-lake-research.md` (moved to `implemented/researched/` at Stage 3 archival) (moved from `implemented/verified/bridge-brook-lake.md`) · **Ledger row:** `bridge-brook-lake` (Part B1 revisit)
 
 **Outcome:** **1 Tier 2 candidate** checked in full → ledger `verified` (**verdict: `corrected`**). Matrix obtained and parsed directly; all hard gates pass; access upgraded **ASSUMED → VERIFIED**. Score **8 → Tier 2** stands. **No `blocked` rows.**
 
@@ -59,7 +59,7 @@ Collapsing on identical (prey set, predator set) gives **25 trophic species / 10
 - **9 basal pools** (0 outgoing links after self-loop omission): the 7 plankton pools (`Cryptomonads & nanoflagellates`, `Dinoflagellates`, `Desmids`, `Diatoms`, `Green algae`, `Chrysophytes`, `Cyanobacteria`) plus `Benthic detritus` and `Fish eggs` (both have 0 outgoing links — disclose fish eggs treated as a non-feeding resource compartment, TL 1 by recursion, biologically animal eggs).
 - **Mutual predation in source (real, not a pooling artifact):** all 3 cyclopoids eat `Leptodora kindtii` AND *Leptodora* eats all 3 cyclopoids (6 predation links verified). Keep the cycle; naive recursion without self-loops still loops on a self-loop if un-omitted — after omitting self-loops, simple prey-mean fixed-point iteration converges in 15 iterations to brook trout **TL 3.94** (apex), common shiner 3.09, pumpkinseed 3.28, golden shiner 3.36, creek chub 2.99, fish fry 2.90, *Leptodora* 3.01, cyclopoids 3.05 (**1 TL inversion**: cyclopoids 3.05 > *Leptodora* 3.01 — disclose). Also check vertical layout handles this inversion cleanly.
 - **Cascade realism:** under starve-when-all-prey-gone on the 24-pool web, single-node removals yield: Daphnia → 0 secondary extinctions; brook trout → 0 (top predator, eats 6 fish/fish pools + fish fry); cryptomonads+nanoflagellates → 2 secondary extinctions (copepod nauplii, microphagous rotifers). Removing cryptomonads and/or *Daphnia* is not a flagship-collapse story — consistent with Tier 2 backlog (score 8).
-- **Map pin:** `lat: 43.6`, `lng: -74.6625` (Mangal `geom`, lon-first array `[−74.6625, 43.6]`). Sampling date **1984-06-01**; data published in Havens (1992), *Science* 257:1107–1109 (links literature-assigned). Duplicate/alternates: 49 other Adirondack Havens lake webs are **already ledgered** as `adirondack-havens-lake-webs` (appendix, `researched/us-northeast-inland.md`) — do not double-count or re-sweep them under this id.
+- **Map pin:** `lat: 43.6`, `lng: -74.6625` (Mangal `geom`, lon-first array `[−74.6625, 43.6]`). Sampling date **1984-06-01**; data published in Havens (1992), *Science* 257:1107–1109 (links literature-assigned). Duplicate/alternates: 49 other Adirondack Havens lake webs are **already ledgered** as `adirondack-havens-lake-webs` (appendix, `implemented/verified/us-northeast-inland.md`) — do not double-count or re-sweep them under this id.
 
 ## Missed-candidate pointers
 

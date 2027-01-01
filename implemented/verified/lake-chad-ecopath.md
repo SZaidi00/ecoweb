@@ -1,10 +1,10 @@
 # Lake Chad ECOPATH II model ("normal" period) — Stage 2 verification
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-chad-ecopath-research.md` (moved from `researched/lake-chad-ecopath.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/lake-chad-ecopath-research.md` (moved from `implemented/verified/lake-chad-ecopath.md`)
 **Stance:** research treated as wrong until proven right. The open WorldFish ICLARM CP 26 scan was independently
 re-downloaded, byte- and SHA-256-verified, and Table 2 (scan has no text layer) transcribed independently from 250- and
 400-dpi renders with per-column sums and programmatic link/self-loop/isolation checks.
-**Scope:** the single candidate `lake-chad-ecopath` from `researched/lake-chad-ecopath.md` (ledger row
+**Scope:** the single candidate `lake-chad-ecopath` from `implemented/verified/lake-chad-ecopath.md` (ledger row
 `lake-chad-ecopath`, `ECOSYSTEMS.md` l.650). Only the 1970–72 "normal"-phase model was checked; the drought phase was
 never modeled and is not part of this candidate.
 

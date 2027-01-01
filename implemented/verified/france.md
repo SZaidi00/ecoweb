@@ -1,5 +1,5 @@
 # Verification: France (Stage 2)
-**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `researched/france.md`
+**Verified:** 2026-12-02 · **Verifier:** adversarial pass over `implemented/verified/france.md`
 **Stance:** default-skeptical. All five Tier 1 candidates received full checks: every open full text was downloaded and read (published PDFs for Mont-Saint-Michel, Gironde, Brouage; open manuscripts for Seine and Aiguillon), every quoted number was tested against the source text, and every claimed matrix location was opened. The Seine supplement was probed and downloaded from the publisher CDN. The `LIM` model mirror was checked at the file level. Tier 1 DOIs resolve to the verified documents themselves (open PDFs), so resolution is direct, not inferred. Appendix items were citation-existence checks; rejected rows were confirmed against Crossref/publisher records and verbatim abstract claims.
 
 ## Verdict table

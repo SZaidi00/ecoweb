@@ -2,9 +2,27 @@
   "slug": "piscivorous-fish",
   "name": "Piscivorous fish",
   "kind": "functional-group",
-  "description": "Piscivorous (fish-eating) predatory fish guild \u2014 Table A3 lists kahawai (Arripis trutta), jack mackerel (Trachurus novaezelandiae) and blue cod (Parapercis colias); Table A.4/A.5 logbook/aerial lists add kingfish, conger eel, porcupinefish, red cod, john dory, bass and h\u0101puku etc. Pre-MR trophic level 4.77 (Table 4 \u2014 highest fish TL in model), with 0.09 cannibalism self-loop omitted here. Aggregation statement: Matches source group #13 (Fish piscivores) one-to-one at source guild resolution. Full source-group membership for this node is listed in meta.licenseNote. In the drawn web its largest documented in-web diet shares are from Planktivorous fish (53.0%), Invertebrate-feeding fish (21.0%), Cryptic reef fishes (9.0%) (summed drawn in-web weights = 0.920; omitted within-node self-loop/cannibalism share = 0.0900). Reported biomass (metrics.biomass) = 0.01 gC m\u207b\u00b2 (initial pre-MR biomass, Table 1; source caption labels B as initial biomass). Trophic level: published Table 4 Pre-MR trophic level (4.77), kept verbatim (1:1 with source group, no merging).",
-  "sourceWeb": "taputeranga-reef",
+  "description": "Aggregation statement: Pools source groups #29 (Coastal piscivores fished: barracouta, Australian salmon, pike) and #33 (Oceanic piscivores fished: tunas, swordfish, billfish) because Table 2 assigns both to the \"piscivores fished\" teleost guild and splits them by coastal vs oceanic habitat (disclosed TL span 3.40-3.94). Source compartment(s) at exact model resolution: #29 \"Coast Pisc Fl\" (barracouta, Australian salmon and pike); #33 \"Oceanic piscivores\" (tunas, swordfish and billfish). Largest drawn drawn diet shares: Gelatinous & large zooplankton (16.3%), Oceanic planktivores & mesopelagics (7.9%), Meso- & small zooplankton (4.8%). Drawn drawn weights sum to 0.2965 (Q-weighted source diet fractions summed into pooled prey guilds, rounded to 6 decimals and never renormalized). Omitted non-edge items: omitted within-pool links (source cannibalism self-loops and cross-group links internal to this pool) = 5.7% of consumption; and external diet Import (diet_imp) share 0.646870 from outside the model domain omitted per atlas convention. Standing biomass (source metric) = 3.550271 t/km\u00b2 wet weight averaged over model area (sum of member group biomasses from EcoBase #703 XML, cross-checked to Watson et al. Table 1). Trophic level 3.41 is the consumption-weighted (Q = B x Q/B) mean of the member groups' balanced source-model values rounded to 2 decimals (exact Q-weighted value 3.4062).",
+  "sourceWeb": "tasmanian-waters",
   "occurrences": [
+    {
+      "web": "celestun-lagoon",
+      "webName": "Celest\u00fan Lagoon",
+      "biome": "estuary",
+      "node": "piscivorous-fishes",
+      "displayName": "Piscivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.553
+    },
+    {
+      "web": "chantuto-panzacola",
+      "webName": "Chantuto-Panzacola Lagoons",
+      "biome": "estuary",
+      "node": "piscivorous-fishes",
+      "displayName": "Piscivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.447
+    },
     {
       "web": "chesapeake-bay",
       "webName": "Chesapeake Bay",
@@ -49,6 +67,15 @@
       "displayName": "Piscivorous fish",
       "kind": "functional-group",
       "trophicLevel": 4.77
+    },
+    {
+      "web": "tasmanian-waters",
+      "webName": "Tasmanian Waters",
+      "biome": "marine",
+      "node": "piscivorous-fishes",
+      "displayName": "Piscivorous fishes",
+      "kind": "functional-group",
+      "trophicLevel": 3.41
     }
   ]
 }

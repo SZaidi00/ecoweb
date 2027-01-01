@@ -1,5 +1,5 @@
 # Verification: Norway (Stage 2)
-**Verified:** 2026-11-23 · **Verifier:** adversarial pass over `researched/norway.md`
+**Verified:** 2026-11-23 · **Verifier:** adversarial pass over `implemented/researched/norway.md`
 **Stance:** default-skeptical; the single Tier 1 candidate received a full check (citations chased to primary full texts, matrix obtained and read, raw-size claims counted, aggregation plan tested against the salmon rule); appendix items were citation-existence checks only.
 
 ## Verdict table

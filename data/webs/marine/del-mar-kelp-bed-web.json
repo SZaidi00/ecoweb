@@ -6,7 +6,7 @@
     "biome": "marine",
     "lat": 32.95,
     "lng": -117.2667,
-    "provenance": "empirical",
+    "provenance": "composite",
     "tagline": "Starfish, a whelk and one urchin-crushing fish hunt beneath the giant kelp of southern California",
     "citations": [
       "Rosenthal, R.J., Clarke, W.D. & Dayton, P.K. (1974). Ecology and natural history of a stand of giant kelp, Macrocystis pyrifera, off Del Mar, California. Fishery Bulletin 72(3): 670–684. https://spo.nmfs.noaa.gov/content/ecology-and-natural-history-stand-giant-kelp-macrocystis-pyrifera-del-mar-california",
@@ -14,7 +14,7 @@
       "GlobalWeb food web database, web 43 (kelp bed community, southern California). https://github.com/globalbioticinteractions/globalwebdb (second digital copy, used for checking)"
     ],
     "sourceUrl": "https://spo.nmfs.noaa.gov/content/ecology-and-natural-history-stand-giant-kelp-macrocystis-pyrifera-del-mar-california",
-    "licenseNote": "Source & rights: the paper is free to read on the NOAA website; it was read when this web was researched, and its food web is Figure 9 on page 683. The links come from the open Mangal database (dataset 30, network 94, https://mangal.io/api/v2/network/94).\nHow far it was checked: a second open copy, web 43 in the GlobalWeb database, was compared link by link and gives the same links.\nReading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food.\nNodes: the 21 source nodes are kept one to one. None was merged or split.\nLinks: 41 qualitative edges, none weighted.\nMethod: Mangal gives \"observation\" for every link.\nHow complete it is: the authors call it a qualitative food web based on limited information about feeding. For the leather star, the short-spined star, the octopus and the sheephead they say they had only qualitative data on diet.\nOld names: Tealia coriacea is now usually placed in the genus Urticina, and Pimelometopon pulchrum is now Semicossyphus pulcher.\nPin: the point given by Mangal, off Del Mar.\nTrophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally.\nBadge: empirical, because the food web comes from one study of this kelp bed and the database gives observation as the method for every link.",
+    "licenseNote": "Source & rights: the paper is free to read on the NOAA website; it was read when this web was researched, Figure 9 on page 683 has 18 boxes and 28 arrows. The other nodes and links come from the open Mangal database (dataset 30, network 94, https://mangal.io/api/v2/network/94). How far it was checked: a second open copy, web 43 in the GlobalWeb database, was compared link by link and gives the same links. Reading direction: in this Mangal network \"node_from\" is the consumer and \"node_to\" is the food. Nodes: 21 nodes are kept one to one without merging or splitting. Figure 9 has 18 of them; phytoplankton, zooplankton and detritus come only from the database copies. Links: 40 qualitative edges, none weighted. Figure 9 supplies 28. The 12 database-only links are phytoplankton and detritus to zooplankton; detritus to both urchins; phytoplankton and detritus to the puffball sponge; detritus and zooplankton to the piddock; phytoplankton and zooplankton to the sea squirt; detritus to the hermit crab; and zooplankton to the Tealia anemone. The former purple-urchin→Tealia link was removed because neither the figure nor the paper's Tealia text supports it. Method: Mangal gives \"observation\" for every link. How complete it is: the authors call it a qualitative food web based on limited information about feeding. For the leather star, the short-spined star, the octopus and the sheephead they say they had only qualitative data on diet. Old names: Tealia coriacea is now usually placed in the genus Urticina, and Pimelometopon pulchrum is now Semicossyphus pulcher. Pin: the point given by Mangal, off Del Mar. Trophic levels: calculated as 1 plus the mean level of the recorded foods, counting each food equally. Badge: composite, because 28 links come from the paper's figure and 12 links plus three nodes come only from the database copies; Mangal labels all database links observation.",
     "curator": "Food Web Explorer contributors (AI-assisted curation)",
     "dateCurated": "2026-12-27"
   },
@@ -55,7 +55,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Drifting microscopic algae. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "description": "Drifting microscopic algae. Functional group pooling all of it in the database copy; this compartment does not appear in Figure 9 of the paper. Trophic level 1 by definition.",
       "layout": {
         "x": 89,
         "y": 8.0
@@ -67,7 +67,7 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Kelp scraps and other dead matter on the seabed, eaten by six animals here. Functional group pooling all of it, as the source does. Trophic level 1 by definition.",
+      "description": "Kelp scraps and other dead matter on the seabed, eaten by six animals here. Functional group pooling all of it in the database copy; this compartment does not appear in Figure 9 of the paper. Trophic level 1 by definition.",
       "layout": {
         "x": 63,
         "y": 8.0
@@ -79,7 +79,7 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Tiny drifting animals. Functional group pooling all of them, as the source does. Eats: Phytoplankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "description": "Tiny drifting animals. Functional group pooling them in the database copy; this compartment does not appear in Figure 9 of the paper. Eats: Phytoplankton, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
       "layout": {
         "x": 79,
         "y": 38.2
@@ -91,7 +91,7 @@
       "kind": "species",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "A grazer of kelp and kelp scraps, eaten by 5 hunters here, more than any other animal. Eats: Giant kelp, Stalked kelp, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
+      "description": "A grazer of kelp and kelp scraps, eaten by 4 hunters here after the unsupported anemone link was removed. Eats: Giant kelp, Stalked kelp, Detritus. Trophic level 2.00 is calculated from the links, counting each food equally.",
       "alsoKnownAs": [
         "Strongylocentrotus purpuratus"
       ],
@@ -211,7 +211,7 @@
       "kind": "species",
       "trophicLevel": 3.0,
       "functionalRole": "intermediate-consumer",
-      "description": "An anemone that catches zooplankton and also purple urchins here. Eats: Zooplankton, Purple sea urchin. Trophic level 3.00 is calculated from the links, counting each food equally.",
+      "description": "An anemone that catches zooplankton in the database copy. The paper's Figure 9 does not support the former purple-urchin link, so it was removed. Eats: Zooplankton. Trophic level 3.00 is calculated from the links, counting each food equally.",
       "layout": {
         "x": 67,
         "y": 68.4
@@ -412,11 +412,6 @@
     },
     {
       "prey": "zooplankton",
-      "predator": "tealia-anemone",
-      "qualitative": true
-    },
-    {
-      "prey": "purple-sea-urchin",
       "predator": "tealia-anemone",
       "qualitative": true
     },

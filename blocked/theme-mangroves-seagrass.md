@@ -1,6 +1,6 @@
 # Verification: theme-mangroves-seagrass — Stage 2 adversarial fact-check
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `blocked/theme-mangroves-seagrass-research.md` (moved directly from `researched/theme-mangroves-seagrass.md` under the conveyor exception: zero surviving verified candidates and ≥1 `blocked` row) · **Stage-1 sweep:** 2026-12-21 · **Part D row:** `theme-mangroves-seagrass`
+**Verified:** 2026-12-24 · **Verifier:** Agent B (foodweb-verify) · **Source under check:** `blocked/theme-mangroves-seagrass-research.md` (moved directly from `blocked/theme-mangroves-seagrass.md` under the conveyor exception: zero surviving verified candidates and ≥1 `blocked` row) · **Stage-1 sweep:** 2026-12-21 · **Part D row:** `theme-mangroves-seagrass`
 **Stance:** research treated as wrong until proven right. All checks run fresh against live Mangal API v2, GlobalWebDB source archive, PLOS primary XML + supplementary `.doc` files (embedded EMF vector tables decoded from OLE `Data` streams), and Internet Archive metadata.
 
 ## Verdict table
@@ -33,6 +33,6 @@ None. (`WEB130.csv` is the same candidate's upstream source, not a new candidate
 - 1 row → `rejected` in Verified column: `everglades-mangrove-detritus-web` (Tier 1 → rejected; Tier column left as researched for history).
 - 1 row → `confirmed (record only)` in Verified column: `atlantic-canada-zostera-webs` (appendix tier unchanged; not an actionable `verified` candidate).
 - 1 new `(blocked)` row added: `everglades-mangrove-detritus-web (blocked)` (`blocked —` in Verified column; revisit via library / IA borrow access to primary chapter).
-- Conveyor parking (zero surviving `verified` candidates and ≥1 `blocked` row): verdict file written directly to `blocked/theme-mangroves-seagrass.md`; research file moved `researched/theme-mangroves-seagrass.md` → `blocked/theme-mangroves-seagrass-research.md`; all rows' Researched paths updated to `blocked/theme-mangroves-seagrass-research.md`.
+- Conveyor parking (zero surviving `verified` candidates and ≥1 `blocked` row): verdict file written directly to `blocked/theme-mangroves-seagrass.md`; research file moved `blocked/theme-mangroves-seagrass.md` → `blocked/theme-mangroves-seagrass-research.md`; all rows' Researched paths updated to `blocked/theme-mangroves-seagrass-research.md`.
 
 **Next:** nothing in this region goes to `/foodweb-implement`. Revisit `everglades-mangrove-detritus-web` only under the recorded chapter-access condition; `atlantic-canada-zostera-webs` would require the authors' matrix via Stage 1 re-sweep/promotion first.

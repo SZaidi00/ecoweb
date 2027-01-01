@@ -1,6 +1,6 @@
 # Verification — Russia Siberian Arctic (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/russia-siberian-arctic-research.md` (moved from `researched/russia-siberian-arctic.md`)
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/russia-siberian-arctic-research.md` (moved from `implemented/verified/russia-siberian-arctic.md`)
 **Ledger rows:** `ECOSYSTEMS.md` ledger has exactly 1 row for this sweep (`yamal-tundra-web`, Tier 2). Part D region row `russia-siberian-arctic` tracked in `REGION-CANDIDATES.md` (line 378).
 
 ## Verdict table

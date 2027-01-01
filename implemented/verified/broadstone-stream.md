@@ -1,6 +1,6 @@
 # Verification — Broadstone Stream, Ashdown Forest, England (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Research file:** `implemented/researched/broadstone-stream-research.md` (moved from `researched/broadstone-stream.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Woodward & Hildrew 2001 and Hildrew et al. 1985 citations only; no matrix opened then).
+**Verified:** 2026-12-24 · **Research file:** `implemented/researched/broadstone-stream-research.md` (moved from `implemented/verified/broadstone-stream.md`) · **Previous record:** record-only confirmation in `implemented/verified/europe.md` (Woodward & Hildrew 2001 and Hildrew et al. 1985 citations only; no matrix opened then).
 
 ## Verdict table
 
@@ -35,7 +35,7 @@
 - **Cascade hook tested on the actual matrix:** greedy secondary-extinction simulation on `pHWebs$Broadstone` (a consumer starves only if it loses all its source resources; basal producers/detritus persist) gives **0 secondary extinctions (waves: [])** when removing *Cordulegaster boltonii* alone, *Salmo trutta* alone, or both together. Removing trout directly releases *Pisidium sp.* (whose only predator in the matrix is trout), not collapses it. Research file's "milder cascade" caution is confirmed.
 - **Mangal network 1470 verified live:** `GET https://mangal.io/api/v2/network?network_id=1470` (or `?dataset_id=98`) returns network 1470 `"Food web structure of an iron-rich stream (Broadstone stream), England"`, date `1974-04-01`, dataset 98. Node and interaction endpoints return **24 nodes / 91 interactions** (all `method: "gut content"`, `type: "predation"`), no *Cordulegaster* and no *Salmo*. `q=woodward` and `q=broadstone` dataset searches return `[]` as claimed. Note `/api/v2/datasets/98` (plural) 404s — use `/api/v2/dataset` and `/api/v2/network` (singular endpoints).
 - **Duplicate / geography checks:** no web in `data/webs/` is Broadstone. `freshwater` currently holds 4 webs (Tapajós BR, Little Rock US, Tuesday Lake US, Itaipu BR/PY) — zero European streams, so "first European stream/freshwater web" holds; north-temperate aquatic, geography 2 reasonable. Biome saturation gate is retired (ECOSYSTEMS.md §5), so Tier change appendix → Tier 2 is valid.
-- **Ledger row check:** `broadstone-stream` row existed at `ECOSYSTEMS.md:279` as Tier `2`, `researched — researched/broadstone-stream.md (revisit 2026-12-21)`, matching the research file.
+- **Ledger row check:** `broadstone-stream` row existed at `ECOSYSTEMS.md:279` as Tier `2`, `researched — implemented/verified/broadstone-stream.md (revisit 2026-12-21)`, matching the research file.
 
 ## Corrections to the research file
 

@@ -1,6 +1,6 @@
 # VERIFICATION — North America: Great Plains interior
 
-**Verified:** 2026-12-16 (Stage 2, adversarial pass over `verified/north-america-great-plains-research.md`)
+**Verified:** 2026-12-16 (Stage 2, adversarial pass over `implemented/researched/north-america-great-plains-research.md`)
 **Candidates checked:** Tier 1: 0 · Tier 2: 1 (spot check, corrected) · appendix: 5 (4 confirmed record only, 1 corrected record only)
 **Rejections:** none · **Blocked rows added:** none
 

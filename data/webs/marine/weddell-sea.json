@@ -7,60 +7,40 @@
     "lat": -73.0,
     "lng": -45.0,
     "provenance": "composite",
-    "tagline": "The coldest web in the atlas - remove Antarctic krill and everything shudders",
+    "tagline": "Antarctic krill links microscopic algae to penguins, seals and whales",
     "citations": [
-      "Jacob, U., Thierry, A., Brose, U., Arntz, W.E., Berg, S., Brey, T., Fetzer, I., Jonsson, T., Mintenbeck, K., Mollmann, C., Petchey, O.L., Riede, J.O. & Dunne, J.A. 2011. The role of body size in complex food webs: a cold case. Advances in Ecological Research 45: 181-223. https://doi.org/10.1016/B978-0-12-386475-8.00005-8"
+      "Jacob, U., Thierry, A., Brose, U., Arntz, W.E., Berg, S., Brey, T., Fetzer, I., Jonsson, T., Mintenbeck, K., Mollmann, C., Petchey, O.L., Riede, J.O. & Dunne, J.A. 2011. The role of body size in complex food webs: a cold case. Advances in Ecological Research 45: 181-223. https://doi.org/10.1016/B978-0-12-386475-8.00005-8",
+      "Brose, U. 2018. GlobAL daTabasE of traits and food Web Architecture (GATEWAy), version 1.0. iDiv Data Repository. https://doi.org/10.25829/idiv.283-3-756; CC BY 4.0 mirror: https://networks.skewed.de/net/gateway_foodwebs"
     ],
-    "sourceUrl": "https://doi.org/10.1016/B978-0-12-386475-8.00005-8",
-    "licenseNote": "Curated composite. Jacob et al. (2011) published the full high-Antarctic Weddell Sea food web - 488 species and roughly 16,200 feeding links, compiled from decades of diet studies - which is far beyond this atlas's 25-node ceiling. This web therefore aggregates their species list into 21 nodes; the grouping choices are the curator's, guided by the source's structure and by what a general reader recognises. Where the source resolves an iconic single species and that species is a household name (Antarctic krill, the penguins, the seals, the whales, the silverfish), the node is kept at species resolution; everything else is pooled into functional groups (producers, zooplankton, benthos, squid, lanternfish, flying seabirds), and each pooled node says so in its description. All edges are qualitative: the source web documents who eats whom without diet fractions, so no edge weights are shown and none were invented. Krill is deliberately kept as a named node with its full predator set so its keystone role is visible in the link structure. Reuse requires citing Jacob et al. (2011).",
+    "sourceUrl": "https://networks.skewed.de/net/gateway_foodwebs",
+    "licenseNote": "The component has 490 source nodes and 16,041 unique directed consumer-to-resource links; every source node is assigned to exactly one of the 25 exhibited nodes, with no unmapped taxa. The curator-defined taxonomy/guild partition is stated in every pooled node's description. A pooled link exists if at least one source link joins its member taxa; 2181 source links within a pool are omitted, leaving all 164 edges qualitative because GATEWAy supplies presence/absence feeding records rather than diet fractions. Every source link cites Jacob et al. (2011); interaction types are 10,829 predacious, 4,929 herbivorous and 283 detritivorous, while the methodology field is blank throughout this component. Trophic levels were recomputed from the finished pooled graph by iterative prey-averaged structural recursion with producers and detritus fixed at 1, then rounded to two decimals; 24 source-supported pooled links run from a higher to a lower computed level because the graph contains omnivory and cycles. Reuse requires citing Jacob et al. (2011) and Brose (2018) under CC BY 4.0.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
-    "dateCurated": "2026-09-27"
+    "dateCurated": "2026-12-31"
   },
   "nodes": [
     {
-      "id": "phytoplankton",
-      "displayName": "Phytoplankton",
-      "kind": "functional-group",
-      "trophicLevel": 1.0,
-      "functionalRole": "producer",
-      "description": "Microscopic algae drifting in the open water, blooming each austral summer when the sea ice retreats. Functional group aggregating the whole phytoplankton community (diatoms such as Fragilariopsis, flagellates and haptophytes such as Phaeocystis antarctica), pooled because the source web does not resolve primary producers beyond broad compartments.",
-      "layout": { "x": 22, "y": 5 }
-    },
-    {
-      "id": "sea-ice-algae",
-      "displayName": "Sea ice algae",
-      "kind": "functional-group",
-      "trophicLevel": 1.0,
-      "functionalRole": "producer",
-      "description": "Algae growing inside and beneath the sea ice, available as food in early spring before the open-water bloom begins. Functional group aggregating the ice-associated algal community, mostly pennate diatoms, pooled because the source web treats ice algae as one producer compartment.",
-      "layout": { "x": 48, "y": 5 }
-    },
-    {
       "id": "detritus",
-      "displayName": "Detritus",
+      "displayName": "Detritus & sediment",
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "detritus",
-      "description": "Dead organic matter: marine snow sinking from surface blooms, faeces, and debris resting on the seafloor. Functional group aggregating all non-living particulate organic matter; the source web does not distinguish detrital fractions.",
-      "layout": { "x": 78, "y": 5 }
+      "description": "Phytodetritus and sediment at the base of detrital food chains. Functional group pooling the two non-living source compartments, Phytodetritus and Sediment, because this exhibit uses one detrital food base.",
+      "layout": {
+        "x": 29.0,
+        "y": 5.0
+      }
     },
     {
-      "id": "copepods",
-      "displayName": "Copepods",
+      "id": "primary-producers",
+      "displayName": "Phytoplankton & sea-ice algae",
       "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "functionalRole": "primary-consumer",
-      "description": "Small crustacean grazers that swarm through the water column. Functional group pooling the dominant Weddell Sea copepods - Calanoides acutus, Calanus propinquus, Metridia gerlachei and others - because the source web resolves them only as part of the mesozooplankton.",
-      "layout": { "x": 16, "y": 28 }
-    },
-    {
-      "id": "salps",
-      "displayName": "Salps",
-      "kind": "functional-group",
-      "trophicLevel": 2.0,
-      "functionalRole": "primary-consumer",
-      "description": "Barrel-shaped, gelatinous filter feeders that can bloom enormously in years when krill are scarce. Functional group pooling Salpa thompsoni with the other pelagic tunicates of the source web.",
-      "layout": { "x": 44, "y": 28 }
+      "trophicLevel": 1.0,
+      "functionalRole": "producer",
+      "description": "Microscopic algae and other source taxa labelled primary producers, including diatoms, Phaeocystis antarctica and silicoflagellates. Functional group pooling 64 separately resolved GATEWAy taxa; the copy does not supply a sea-ice/open-water partition, so this rebuild does not invent one.",
+      "layout": {
+        "x": 71.0,
+        "y": 5.0
+      }
     },
     {
       "id": "benthic-deposit-feeders",
@@ -68,222 +48,1127 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Seafloor animals that eat the sediment itself and the detritus within it. Functional group pooling polychaete worms, sea cucumbers, burrowing crustaceans and other sediment processors, aggregated by the source web's benthic compartments.",
-      "layout": { "x": 90, "y": 28 }
+      "description": "Seafloor foraminifera, sea cucumbers, selected polychaetes, scaphopods, sipunculids and echiurans recorded consuming detritus or sediment. Functional group pooling these source-resolved sediment and detritus consumers; membership is a curator-defined guild partition of the full source list.",
+      "layout": {
+        "x": 50.0,
+        "y": 21.2
+      }
     },
     {
-      "id": "benthic-suspension-feeders",
-      "displayName": "Benthic suspension feeders",
+      "id": "salps",
+      "displayName": "Salps",
       "kind": "functional-group",
-      "trophicLevel": 2.1,
+      "trophicLevel": 3.84,
       "functionalRole": "primary-consumer",
-      "description": "Seafloor animals that filter plankton and falling particles from the water. Functional group pooling sponges, bryozoans, bivalves and sea squirts - the group that builds the Weddell Sea's famously rich sponge gardens - aggregated by the source web's benthic compartments.",
-      "layout": { "x": 68, "y": 30 }
+      "description": "Salpa thompsoni, Salpa gerlachei and Ihlea racovitzai. Functional group pooling the three separately resolved pelagic tunicates in the GATEWAy component.",
+      "layout": {
+        "x": 50.0,
+        "y": 51.0
+      }
     },
     {
       "id": "antarctic-krill",
       "displayName": "Antarctic krill",
       "kind": "species",
-      "trophicLevel": 2.2,
+      "trophicLevel": 3.87,
       "functionalRole": "primary-consumer",
-      "description": "Antarctic krill (Euphausia superba), a single species resolved by the source. The keystone of this ecosystem: swarms can stretch for kilometres, turning algae - including ice algae scraped from beneath the floes - into food for penguins, seals, whales, fish and squid. Krill also hunt copepods, which lifts them above trophic level 2.",
-      "alsoKnownAs": ["Krill"],
+      "description": "Antarctic krill (Euphausia superba), retained as a single source-resolved species. Its drawn feeding links are exactly those inherited from the GATEWAy record after pooling the other taxa.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Antarctic_krill"
       },
-      "layout": { "x": 30, "y": 33 }
+      "layout": {
+        "x": 50.0,
+        "y": 51.5
+      }
+    },
+    {
+      "id": "benthic-suspension-feeders",
+      "displayName": "Benthic suspension feeders",
+      "kind": "functional-group",
+      "trophicLevel": 3.98,
+      "functionalRole": "primary-consumer",
+      "description": "Sponges, sessile cnidarians, bryozoans, brachiopods, bivalves, crinoids, sea squirts and Cephalodiscus. Functional group pooling these source-resolved sessile or particle-feeding benthic taxa; membership is a curator-defined guild partition of the full source list.",
+      "layout": {
+        "x": 50.0,
+        "y": 53.3
+      }
+    },
+    {
+      "id": "other-zooplankton",
+      "displayName": "Other zooplankton",
+      "kind": "functional-group",
+      "trophicLevel": 4.22,
+      "functionalRole": "primary-consumer",
+      "description": "Pelagic invertebrates other than the five copepods, Antarctic krill and salps drawn separately: other krill species, pteropods, gelatinous animals, pelagic amphipods, ostracods, mysids and arrow worms. Functional group pooling these source-resolved taxa to meet the 25-node ceiling.",
+      "layout": {
+        "x": 50.0,
+        "y": 57.2
+      }
+    },
+    {
+      "id": "copepods",
+      "displayName": "Copepods",
+      "kind": "functional-group",
+      "trophicLevel": 4.26,
+      "functionalRole": "primary-consumer",
+      "description": "Calanoides acutus, Calanus propinquus, Metridia gerlachei, Paraeuchaeta antarctica and Rhincalanus gigas. Functional group pooling these five separately resolved copepod species because their individual feeding records are combined for this 25-node exhibit.",
+      "layout": {
+        "x": 50.0,
+        "y": 57.8
+      }
     },
     {
       "id": "benthic-invertebrate-predators",
       "displayName": "Benthic invertebrate predators",
       "kind": "functional-group",
-      "trophicLevel": 3.0,
+      "trophicLevel": 4.55,
       "functionalRole": "intermediate-consumer",
-      "description": "Hunters and scavengers of the seafloor. Functional group pooling sea stars, giant nemertean worms, predatory isopods and octopuses, aggregated from the source web's benthic predator compartments.",
-      "layout": { "x": 88, "y": 53 }
+      "description": "Predatory polychaetes, sea spiders, sea stars, anemones, nemerteans and carnivorous gastropods. Functional group pooling these source-resolved benthic hunters; the two Pareledone octopuses are instead included with the other cephalopods.",
+      "layout": {
+        "x": 50.0,
+        "y": 62.5
+      }
+    },
+    {
+      "id": "other-benthic-invertebrates",
+      "displayName": "Benthic grazers & small crustaceans",
+      "kind": "functional-group",
+      "trophicLevel": 4.79,
+      "functionalRole": "intermediate-consumer",
+      "description": "Benthic amphipods, isopods, tanaids, brittle stars, shrimps, grazing molluscs, chitons, cumaceans and sea urchins. Functional group pooling the remaining source-resolved benthic invertebrates not placed in the deposit-feeder, suspension-feeder or predator guilds.",
+      "layout": {
+        "x": 50.0,
+        "y": 66.5
+      }
+    },
+    {
+      "id": "other-fishes",
+      "displayName": "Shelf & bottom fishes",
+      "kind": "functional-group",
+      "trophicLevel": 5.01,
+      "functionalRole": "intermediate-consumer",
+      "description": "Forty shelf and bottom fishes omitted by the old exhibit, including Dissostichus mawsoni, Champsocephalus gunnari, icefishes, Trematomus species, plunderfishes, dragonfishes, eelpouts and rattails. Functional group pooling every remaining ectotherm-vertebrate source taxon after Antarctic silverfish and the seven mesopelagic fishes are separated.",
+      "layout": {
+        "x": 50.0,
+        "y": 70.0
+      }
+    },
+    {
+      "id": "mesopelagic-fishes",
+      "displayName": "Mesopelagic fishes",
+      "kind": "functional-group",
+      "trophicLevel": 5.09,
+      "functionalRole": "intermediate-consumer",
+      "description": "Electrona antarctica, three Gymnoscopelus species, Protomyctophum bolini, Bathylagus antarcticus and Notolepis coatsi. Functional group pooling seven separately resolved mesopelagic fishes, including lanternfishes and their mid-water relatives.",
+      "layout": {
+        "x": 50.0,
+        "y": 71.2
+      }
     },
     {
       "id": "antarctic-silverfish",
       "displayName": "Antarctic silverfish",
       "kind": "species",
-      "trophicLevel": 3.2,
+      "trophicLevel": 5.25,
       "functionalRole": "intermediate-consumer",
-      "description": "Antarctic silverfish (Pleuragramma antarctica), a single species resolved by the source. The dominant mid-water fish of the high Antarctic and the main fish prey of penguins, seals and flying seabirds in the Weddell Sea.",
+      "description": "Antarctic silverfish, entered as Pleuragramma antarcticum in GATEWAy and retained as a single source-resolved species. Its predators and prey follow the source component after pooling.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Antarctic_silverfish"
       },
-      "layout": { "x": 52, "y": 58 }
+      "layout": {
+        "x": 29.0,
+        "y": 73.9
+      }
     },
     {
-      "id": "myctophid-fish",
-      "displayName": "Lanternfish (myctophids)",
+      "id": "cephalopods",
+      "displayName": "Squid & octopuses",
       "kind": "functional-group",
-      "trophicLevel": 3.3,
+      "trophicLevel": 5.3,
       "functionalRole": "intermediate-consumer",
-      "description": "Small deep-water fishes that rise toward the surface at night to feed. Functional group pooling the mesopelagic fishes of the source web - mainly lanternfishes such as Electrona antarctica and Gymnoscopelus species - aggregated because the source does not split their feeding links.",
-      "layout": { "x": 32, "y": 60 }
-    },
-    {
-      "id": "crabeater-seal",
-      "displayName": "Crabeater seal",
-      "kind": "species",
-      "trophicLevel": 3.3,
-      "functionalRole": "intermediate-consumer",
-      "description": "Crabeater seal (Lobodon carcinophaga), a single species resolved by the source. Despite the name it eats almost exclusively krill, sieved through intricately lobed teeth; it may be the most abundant large seal on Earth.",
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Crabeater_seal"
-      },
-      "layout": { "x": 8, "y": 60 }
-    },
-    {
-      "id": "adelie-penguin",
-      "displayName": "Adelie penguin",
-      "kind": "species",
-      "trophicLevel": 3.4,
-      "functionalRole": "intermediate-consumer",
-      "description": "Adelie penguin (Pygoscelis adeliae), a single species resolved by the source. A true sea-ice penguin of the Antarctic coast, feeding mainly on krill with silverfish taken when available.",
-      "alsoKnownAs": ["Ad\u00e9lie penguin"],
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
-      },
-      "layout": { "x": 14, "y": 62 }
-    },
-    {
-      "id": "minke-whale",
-      "displayName": "Antarctic minke whale",
-      "kind": "species",
-      "trophicLevel": 3.4,
-      "functionalRole": "intermediate-consumer",
-      "description": "Antarctic minke whale (Balaenoptera bonaerensis), a single species resolved by the source. The smallest baleen whale here and the one that remained numerous after the great whales were hunted out; it feeds on krill and silverfish along the ice edge.",
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
-      },
-      "layout": { "x": 62, "y": 62 }
+      "description": "Eight squids plus Pareledone antarctica and Pareledone charcoti. Functional group pooling these ten separately resolved cephalopods; the source resolves their individual diets, which are combined here rather than described as unresolved.",
+      "layout": {
+        "x": 71.0,
+        "y": 74.7
+      }
     },
     {
       "id": "flying-seabirds",
       "displayName": "Flying seabirds",
       "kind": "functional-group",
-      "trophicLevel": 3.6,
+      "trophicLevel": 5.58,
       "functionalRole": "intermediate-consumer",
-      "description": "The volant seabirds of the Weddell Sea. Functional group pooling Antarctic petrels, snow petrels, skuas and other flying seabirds, aggregated by the source web; they skim krill, fish and salps from the surface and scavenge at seal kills.",
-      "layout": { "x": 38, "y": 66 }
+      "description": "Thirteen petrels, prions, shearwaters, storm-petrels and terns, including Antarctic, snow and giant petrels. Functional group pooling all separately resolved flying-seabird taxa in the source component; Adélie and emperor penguins remain separate.",
+      "layout": {
+        "x": 29.0,
+        "y": 79.2
+      }
     },
     {
-      "id": "squid",
-      "displayName": "Squid",
+      "id": "baleen-whales",
+      "displayName": "Baleen whales",
       "kind": "functional-group",
-      "trophicLevel": 3.8,
+      "trophicLevel": 5.61,
       "functionalRole": "intermediate-consumer",
-      "description": "Squid of the Weddell Sea. Functional group pooling the oceanic squid resolved by the source web (gonatids such as Gonatus antarcticus and relatives), aggregated because the source does not separate their diets; they take krill and lanternfish and are in turn hunted by emperor penguins, Weddell seals and sperm whales.",
-      "layout": { "x": 72, "y": 70 }
+      "description": "Antarctic minke, blue, fin and humpback whales. Functional group pooling four separately resolved Balaenoptera and Megaptera species; their source feeding records are combined in this exhibit.",
+      "layout": {
+        "x": 71.0,
+        "y": 79.6
+      }
+    },
+    {
+      "id": "adelie-penguin",
+      "displayName": "Adélie penguin",
+      "kind": "species",
+      "trophicLevel": 5.66,
+      "functionalRole": "intermediate-consumer",
+      "description": "Adélie penguin (Pygoscelis adeliae), retained as a single source-resolved species. The rebuilt links follow its GATEWAy feeding and predator records after pooling.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
+      },
+      "alsoKnownAs": [
+        "Adélie penguin"
+      ],
+      "layout": {
+        "x": 29.0,
+        "y": 80.6
+      }
+    },
+    {
+      "id": "crabeater-seal",
+      "displayName": "Crabeater seal",
+      "kind": "species",
+      "trophicLevel": 5.75,
+      "functionalRole": "intermediate-consumer",
+      "description": "Crabeater seal (Lobodon carcinophaga), retained as a single source-resolved species. Its rebuilt diet follows the source, including krill, fishes, cephalopods and other invertebrate pools where recorded.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Crabeater_seal"
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 81.9
+      }
     },
     {
       "id": "emperor-penguin",
       "displayName": "Emperor penguin",
       "kind": "species",
-      "trophicLevel": 4.1,
+      "trophicLevel": 5.79,
       "functionalRole": "top-consumer",
-      "description": "Emperor penguin (Aptenodytes forsteri), a single species resolved by the source. The only animal that breeds on the sea ice through the polar winter; it dives deep for silverfish and squid, with krill as a smaller share of the diet.",
+      "description": "Emperor penguin (Aptenodytes forsteri), retained as a single source-resolved species. The rebuilt web now carries its source-recorded links to the 40-fish benthic and shelf pool as well as other prey.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Emperor_penguin"
       },
-      "layout": { "x": 30, "y": 76 }
+      "layout": {
+        "x": 22.0,
+        "y": 82.6
+      }
     },
     {
-      "id": "weddell-seal",
-      "displayName": "Weddell seal",
-      "kind": "species",
-      "trophicLevel": 4.1,
+      "id": "other-toothed-whales",
+      "displayName": "Other toothed whales",
+      "kind": "functional-group",
+      "trophicLevel": 5.79,
       "functionalRole": "top-consumer",
-      "description": "Weddell seal (Leptonychotes weddellii), a single species resolved by the source. The southernmost breeding mammal on Earth, hunting fish and squid beneath the fast ice and surfacing through breathing holes it saws open with its teeth.",
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Weddell_seal"
-      },
-      "layout": { "x": 80, "y": 76 }
-    },
-    {
-      "id": "leopard-seal",
-      "displayName": "Leopard seal",
-      "kind": "species",
-      "trophicLevel": 4.3,
-      "functionalRole": "top-consumer",
-      "description": "Leopard seal (Hydrurga leptonyx), a single species resolved by the source. The Antarctic's mammal-eating seal: krill and fish when small, penguins and young seals of other species when grown.",
-      "externalLinks": {
-        "wikipedia": "https://en.wikipedia.org/wiki/Leopard_seal"
-      },
-      "layout": { "x": 10, "y": 80 }
+      "description": "Hourglass dolphin (Lagenorhynchus cruciger) and bottlenose dolphin (Tursiops truncatus). Functional group pooling the two remaining source-resolved toothed cetaceans after sperm and killer whales are kept separate.",
+      "layout": {
+        "x": 50.0,
+        "y": 82.6
+      }
     },
     {
       "id": "sperm-whale",
       "displayName": "Sperm whale",
       "kind": "species",
-      "trophicLevel": 4.4,
+      "trophicLevel": 5.79,
       "functionalRole": "top-consumer",
-      "description": "Sperm whale (Physeter macrocephalus), a single species resolved by the source. The deep-diving squid specialist of the Southern Ocean, linking the mid-water squid stock to the top of the web.",
+      "description": "Sperm whale (Physeter macrocephalus), retained as a single source-resolved species. Its rebuilt links follow the GATEWAy component, including cephalopods, fishes and other recorded prey pools.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Sperm_whale"
       },
-      "layout": { "x": 58, "y": 83 }
+      "layout": {
+        "x": 78.0,
+        "y": 82.6
+      }
+    },
+    {
+      "id": "other-seals",
+      "displayName": "Other seals",
+      "kind": "functional-group",
+      "trophicLevel": 5.92,
+      "functionalRole": "top-consumer",
+      "description": "Antarctic fur seal (Arctocephalus gazella), southern elephant seal (Mirounga leonina) and Ross seal (Ommatophoca rossii). Functional group pooling these three separately resolved seal species to meet the 25-node ceiling.",
+      "layout": {
+        "x": 50.0,
+        "y": 84.7
+      }
+    },
+    {
+      "id": "leopard-seal",
+      "displayName": "Leopard seal",
+      "kind": "species",
+      "trophicLevel": 5.95,
+      "functionalRole": "top-consumer",
+      "description": "Leopard seal (Hydrurga leptonyx), retained as a single source-resolved species. Unsupported penguin and crabeater-seal prey links from the old exhibit are absent; source-recorded fishes, cephalopods, krill, invertebrates and Antarctic fur seal are represented through their pools.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Leopard_seal"
+      },
+      "layout": {
+        "x": 29.0,
+        "y": 85.2
+      }
+    },
+    {
+      "id": "weddell-seal",
+      "displayName": "Weddell seal",
+      "kind": "species",
+      "trophicLevel": 5.98,
+      "functionalRole": "top-consumer",
+      "description": "Weddell seal, entered as Leptonychotes weddelli in GATEWAy and retained as a single source-resolved species. Its rebuilt feeding links include the restored benthic and shelf fishes.",
+      "externalLinks": {
+        "wikipedia": "https://en.wikipedia.org/wiki/Weddell_seal"
+      },
+      "layout": {
+        "x": 71.0,
+        "y": 85.6
+      }
     },
     {
       "id": "killer-whale",
       "displayName": "Killer whale",
       "kind": "species",
-      "trophicLevel": 4.8,
+      "trophicLevel": 6.55,
       "functionalRole": "top-consumer",
-      "description": "Killer whale (Orcinus orca), a single species resolved by the source. The apex predator of the Weddell Sea; local ecotypes specialise on Weddell seals, penguins and minke whales, washing seals off ice floes with coordinated waves.",
+      "description": "Killer whale (Orcinus orca), retained as a single source-resolved species. Its rebuilt prey list follows GATEWAy; the old unsupported emperor-penguin link is absent.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Killer_whale"
       },
-      "layout": { "x": 45, "y": 93 }
+      "layout": {
+        "x": 50.0,
+        "y": 95.0
+      }
     }
   ],
   "edges": [
-    { "prey": "phytoplankton", "predator": "copepods", "qualitative": true },
-    { "prey": "sea-ice-algae", "predator": "copepods", "qualitative": true },
-    { "prey": "phytoplankton", "predator": "salps", "qualitative": true },
-    { "prey": "phytoplankton", "predator": "antarctic-krill", "qualitative": true },
-    { "prey": "sea-ice-algae", "predator": "antarctic-krill", "qualitative": true },
-    { "prey": "copepods", "predator": "antarctic-krill", "qualitative": true },
-    { "prey": "phytoplankton", "predator": "benthic-suspension-feeders", "qualitative": true },
-    { "prey": "detritus", "predator": "benthic-suspension-feeders", "qualitative": true },
-    { "prey": "detritus", "predator": "benthic-deposit-feeders", "qualitative": true },
-    { "prey": "copepods", "predator": "myctophid-fish", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "myctophid-fish", "qualitative": true },
-    { "prey": "salps", "predator": "myctophid-fish", "qualitative": true },
-    { "prey": "copepods", "predator": "antarctic-silverfish", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "antarctic-silverfish", "qualitative": true },
-    { "prey": "benthic-deposit-feeders", "predator": "benthic-invertebrate-predators", "qualitative": true },
-    { "prey": "benthic-suspension-feeders", "predator": "benthic-invertebrate-predators", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "squid", "qualitative": true },
-    { "prey": "myctophid-fish", "predator": "squid", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "adelie-penguin", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "adelie-penguin", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "emperor-penguin", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "emperor-penguin", "qualitative": true },
-    { "prey": "squid", "predator": "emperor-penguin", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "flying-seabirds", "qualitative": true },
-    { "prey": "myctophid-fish", "predator": "flying-seabirds", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "flying-seabirds", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "crabeater-seal", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "crabeater-seal", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "minke-whale", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "minke-whale", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "weddell-seal", "qualitative": true },
-    { "prey": "squid", "predator": "weddell-seal", "qualitative": true },
-    { "prey": "benthic-invertebrate-predators", "predator": "weddell-seal", "qualitative": true },
-    { "prey": "antarctic-krill", "predator": "leopard-seal", "qualitative": true },
-    { "prey": "antarctic-silverfish", "predator": "leopard-seal", "qualitative": true },
-    { "prey": "adelie-penguin", "predator": "leopard-seal", "qualitative": true },
-    { "prey": "emperor-penguin", "predator": "leopard-seal", "qualitative": true },
-    { "prey": "crabeater-seal", "predator": "leopard-seal", "qualitative": true },
-    { "prey": "squid", "predator": "sperm-whale", "qualitative": true },
-    { "prey": "adelie-penguin", "predator": "killer-whale", "qualitative": true },
-    { "prey": "emperor-penguin", "predator": "killer-whale", "qualitative": true },
-    { "prey": "crabeater-seal", "predator": "killer-whale", "qualitative": true },
-    { "prey": "weddell-seal", "predator": "killer-whale", "qualitative": true },
-    { "prey": "leopard-seal", "predator": "killer-whale", "qualitative": true },
-    { "prey": "minke-whale", "predator": "killer-whale", "qualitative": true }
+    {
+      "prey": "adelie-penguin",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "adelie-penguin",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "antarctic-silverfish",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-krill",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "antarctic-silverfish",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "baleen-whales",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-deposit-feeders",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-invertebrate-predators",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-suspension-feeders",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-suspension-feeders",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-suspension-feeders",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-suspension-feeders",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "benthic-suspension-feeders",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "antarctic-silverfish",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "copepods",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "crabeater-seal",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-deposit-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "primary-producers",
+      "qualitative": true
+    },
+    {
+      "prey": "detritus",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "flying-seabirds",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "leopard-seal",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "antarctic-silverfish",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "mesopelagic-fishes",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthic-invertebrates",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthic-invertebrates",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthic-invertebrates",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthic-invertebrates",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "other-benthic-invertebrates",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "other-fishes",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-seals",
+      "predator": "killer-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "other-seals",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "adelie-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "antarctic-silverfish",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "cephalopods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "crabeater-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "emperor-penguin",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "leopard-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-seals",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "other-toothed-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "primary-producers",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "sperm-whale",
+      "qualitative": true
+    },
+    {
+      "prey": "other-zooplankton",
+      "predator": "weddell-seal",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "antarctic-krill",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "benthic-deposit-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "copepods",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "other-benthic-invertebrates",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "primary-producers",
+      "predator": "salps",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "antarctic-silverfish",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "baleen-whales",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "benthic-invertebrate-predators",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "benthic-suspension-feeders",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "flying-seabirds",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "mesopelagic-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "other-fishes",
+      "qualitative": true
+    },
+    {
+      "prey": "salps",
+      "predator": "other-zooplankton",
+      "qualitative": true
+    },
+    {
+      "prey": "weddell-seal",
+      "predator": "killer-whale",
+      "qualitative": true
+    }
   ]
 }

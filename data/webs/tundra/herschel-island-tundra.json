@@ -14,7 +14,7 @@
       "Brose, U., Archambault, P., Barnes, A.D. et al. (2019). Predator traits determine food-web architecture across ecosystems. Nature Ecology & Evolution 3(6): 919–927. https://doi.org/10.1038/s41559-019-0899-x (GATEWAy database compilation)."
     ],
     "sourceUrl": "https://networks.skewed.de/net/gateway_foodwebs",
-    "licenseNote": "Scope and matrix source: GATEWAy v1.0 component 'Herschel' (one of Legagneux et al. 2014's Arctic tundra guild webs; paper Nature Climate Change 4:379–383, doi:10.1038/nclimate2168, paywalled, but its full binary matrix is openly redistributed in GATEWAy v1.0 under CC BY 4.0). Obtained 2026-12-27 from Netzschleuder https://networks.skewed.de/net/gateway_foodwebs/files/gateway_foodwebs.csv.zip (gateway_foodwebs.csv.zip = 1,274,012 bytes, sha256 f99d6239b92a3e3d7e11b7665c2f23029da3cb39e59b923f265947fbafb826ba; byte-identical size and re-parsed counts to Stage 2 verification on 2026-12-24). Integrity check: exactly 23 nodes and 55 unique directed links — 0 self-loops, 0 duplicate pairs, 0 cross-web links and 0 isolated nodes. interaction_type = 31 predacious + 24 herbivorous; classification = 30 ibi + 25 nibi. All 55 rows carry citation 'Legagneux et al. (2014)' and blank methodology. Direction verified in GATEWAy: '# source' = consumer and 'target' = resource, mapped here to predator and prey respectively (each edge means prey is eaten by predator). Salmon-rule granularity: built 1:1 at 23 source labels with ZERO merges and ZERO species splits. Ten binomial taxon nodes are kind=species (Microtus oeconomus has generic common_name 'Voles' but binomial species name and taxonomy_level 'species'; Ursus horribilis is the North American grizzly/brown bear Ursus arctos, displayed as Grizzly bear with source label disclosed). Ten guild labels and three unresolved genus labels ('Lagopus spec.', 'Falco spec.', and 'Stercocarius spec.' — source typo for Stercorarius, disclosed in node text) are kind=functional-group with explicit aggregation statements; none was subdivided into species. Coordinates: GATEWAy latitude/longitude fields 69.599884, -139.171914 used verbatim (location 'High arctic terrestrial field sites', ecosystem_type 'terrestrial aboveground'). The point lies on the Yukon North Slope coastal mainland roughly 10 km west of Herschel Island proper (~69.57 N, -138.92 W), disclosed rather than shifted to the island centroid. Why provenance is composite: all links trace to Legagneux et al. (2014), but that study synthesized field observations and literature diets across mixed species-, genus- and guild-level nodes, and GATEWAy records methodology as blank on 55/55 links. Following verified Stage-2 guidance and house GATEWAy precedent (e.g. ceara-tide-pool-gjbp1, st-lawrence-tide-pool-webs), provenance is 'composite' (curated literature-synthesized guild web) rather than a single directly measured field matrix. All 55 edges are 'qualitative': true (0 weighted edges; no diet shares or flows exist in the source and none were fabricated). Trophic levels: not printed per node in the source; curator-computed by prey-averaged recursion TL_c = 1 + mean(TL_p over recorded prey) with nodes having 0 recorded prey fixed at TL 1.0 (converges in 4 iterations to <1e-12; range 1.00–3.3333, rounded to 2 decimals in JSON; 0 strict predator<prey TL inversions). Arthropods has 0 recorded diet links in the source so it lands at TL 1.00 beside the 5 plant guilds; its functionalRole is primary-consumer and the quirk is stated in its description. Passerines (arthropods+forbs) and shorebirds (arthropods only) are intermediate-consumer guilds whose numeric TL is 2.00 because basal-pinned arthropods sit at 1.00. Metrics omitted: GATEWAy mass_mean fields are mean individual body masses in grams (e.g. 47.5 g lemmings, 234,000 g muskox), not area-based standing biomass or energy flows, so metrics is omitted rather than mislabelled. Cascade sanity (production simulateRemoval from @foodweb/cascade, DEFAULT_CASCADE_THRESHOLDS severe=0.3 / collapsed=0.7, qualitative links split equally): only arthropod removal causes a collapse (shorebirds in wave 1; 1 collapsed node across 2 effect waves, plus severe stress on ptarmigans and passerines). Removing lemmings or root voles collapses nothing but affects all 8 of each prey's recorded predators in wave 1 (5 severe, 3 stressed). Removing weasel/stoat severely stresses snowy owl (1 severe). Nine of 23 nodes have no recorded predators, and geography/cascade scope is correspondingly modest — this is a guild-simplified vertebrate web. Layout: layout.x/y hints in 0–100 space have y strictly monotonic with trophicLevel (1.0→8, 2.0→32, 2.5→45, 2.75→55, 3.0→70, 3.33→88) and hand-seeded x ordering to reduce initial crossings; production computeLayout quantizes TL 1–5 into five 0.8-wide bands so nodes occupy bands 1–3 (band 1 holds the 5 plants plus TL-1 arthropods, band 2 holds TL 2.0–2.5 herbivores/omnivores including grizzly bear, band 3 holds TL 2.75–3.33 carnivores). Rights & attribution: GATEWAy v1.0 data are CC BY 4.0 (Brose 2018, doi:10.25829/idiv.283-3-756). Underlying compilation is Legagneux et al. (2014), copyright Springer Nature. This educational adaptation redistributes the CC BY 4.0 GATEWAy matrix with attribution; downstream reuse must cite both Legagneux et al. (2014) and Brose (2018, CC BY 4.0).",
+    "licenseNote": "Scope and matrix source: GATEWAy v1.0 component 'Herschel' (one of Legagneux et al. 2014's Arctic tundra guild webs; paper Nature Climate Change 4:379–383, doi:10.1038/nclimate2168, paywalled, but its full binary matrix is openly redistributed in GATEWAy v1.0 under CC BY 4.0). Integrity check: exactly 23 nodes and 55 unique directed links — 0 self-loops, 0 duplicate pairs, 0 cross-web links and 0 isolated nodes. interaction_type = 31 predacious + 24 herbivorous; classification = 30 ibi + 25 nibi. All 55 rows carry citation 'Legagneux et al. (2014)' and blank methodology. Direction verified in GATEWAy: '# source' = consumer and 'target' = resource, mapped here to predator and prey respectively (each edge means prey is eaten by predator). Salmon-rule granularity: built 1:1 at 23 source labels with ZERO merges and ZERO species splits. Ten binomial taxon nodes are kind=species (Microtus oeconomus has generic common_name 'Voles' but binomial species name and taxonomy_level 'species'; Ursus horribilis is the North American grizzly/brown bear Ursus arctos, displayed as Grizzly bear with source label disclosed). Ten guild labels and three unresolved genus labels ('Lagopus spec.', 'Falco spec.', and 'Stercocarius spec.' — source typo for Stercorarius, disclosed in node text) are kind=functional-group with explicit aggregation statements; none was subdivided into species. Coordinates: GATEWAy latitude/longitude fields 69.599884, -139.171914 used verbatim (location 'High arctic terrestrial field sites', ecosystem_type 'terrestrial aboveground'). The point lies on the Yukon North Slope coastal mainland roughly 10 km west of Herschel Island proper (~69.57 N, -138.92 W), disclosed rather than shifted to the island centroid. Why provenance is composite: all links trace to Legagneux et al. (2014), but that study synthesized field observations and literature diets across mixed species-, genus- and guild-level nodes, and GATEWAy records methodology as blank on 55/55 links. All 55 edges are 'qualitative': true (0 weighted edges; no diet shares or flows exist in the source and none were fabricated). Trophic levels: computed by prey-averaged recursion, with arthropods assigned level 2 as an animal consumer and other zero-prey basal nodes at level 1. Passerines and ptarmigans are 2.50, shorebirds 3.00, and the maximum is red fox at 3.38. Layout: y hints increase monotonically with the recomputed trophic levels. Rights & attribution: GATEWAy v1.0 data are CC BY 4.0 (Brose 2018, doi:10.25829/idiv.283-3-756). Underlying compilation is Legagneux et al. (2014), copyright Springer Nature. This educational adaptation redistributes the CC BY 4.0 GATEWAy matrix with attribution; downstream reuse must cite both Legagneux et al. (2014) and Brose (2018, CC BY 4.0).",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
     "dateCurated": "2026-12-27"
   },
@@ -31,7 +31,7 @@
       },
       "layout": {
         "x": 8,
-        "y": 8
+        "y": 8.0
       }
     },
     {
@@ -46,7 +46,7 @@
       },
       "layout": {
         "x": 25,
-        "y": 8
+        "y": 8.0
       }
     },
     {
@@ -61,7 +61,7 @@
       },
       "layout": {
         "x": 42,
-        "y": 8
+        "y": 8.0
       },
       "alsoKnownAs": [
         "Grasses and sedges"
@@ -79,7 +79,7 @@
       },
       "layout": {
         "x": 59,
-        "y": 8
+        "y": 8.0
       }
     },
     {
@@ -88,28 +88,28 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Low woody tundra shrubs pooled as one producer guild (verbatim source label 'shrubs', displayed as Tundra shrubs to match Bylot Island's shrub guild and distinguish it from forest shrubs) because Legagneux et al. (2014) recorded shrub use at guild resolution rather than by shrub species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources: none listed in the source matrix (0 outgoing diet links). Recorded predators (7): Caribou, Grizzly bear, Lemmings, Muskox, Ptarmigans, Root vole, Waterfowl. Trophic level 1.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.  Removing shrubs in the structural model collapses nothing but severely stresses ptarmigans and waterfowl (50% of their recorded diet) and caribou (33%), and stresses four other herbivores/omnivores (equal-share estimate across qualitative links).",
+      "description": "Low woody tundra shrubs pooled as one producer guild (verbatim source label 'shrubs', displayed as Tundra shrubs to match Bylot Island's shrub guild and distinguish it from forest shrubs) because Legagneux et al. (2014) recorded shrub use at guild resolution rather than by shrub species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources: none listed in the source matrix (0 outgoing diet links). Recorded predators (7): Caribou, Grizzly bear, Lemmings, Muskox, Ptarmigans, Root vole, Waterfowl. Trophic level 1.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions. Removing shrubs in the structural model collapses nothing but severely stresses ptarmigans and waterfowl (50% of their recorded diet) and caribou (33%), and stresses four other herbivores/omnivores (equal-share estimate across qualitative links).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Shrub"
       },
       "layout": {
         "x": 76,
-        "y": 8
+        "y": 8.0
       }
     },
     {
       "id": "arthropods",
       "displayName": "Arthropods",
       "kind": "functional-group",
-      "trophicLevel": 1.0,
+      "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Terrestrial arthropods (insects, spiders and allies) pooled as one invertebrate guild by the source (label 'arthropods'). IMPORTANT SOURCE QUIRK: this node has 0 recorded food sources (outgoing diet links) in GATEWAy component Herschel even though 4 consumers eat it, so the basal-pinned trophic-level recursion places it at TL 1.00 alongside producers (its functionalRole is primary-consumer to mark that it is a consumer guild, not a plant). No plant or detritus diet links were invented to patch this gap. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources: none listed in the source matrix (0 outgoing diet links). Recorded predators (4): Passerines, Ptarmigans, Shorebirds, Skuas. Trophic level 1.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.  In the structural removal model (equal shares across qualitative links), removing arthropods is the only single-node removal here that causes a secondary extinction: shorebirds collapse in wave 1 (100% of their recorded diet), ptarmigans and passerines are severely stressed (50% loss), skuas stressed (25%), and red fox stressed in wave 2 (25% via shorebird loss).",
+      "description": "Terrestrial arthropods (insects, spiders and allies) pooled as one invertebrate guild by the source (label 'arthropods'). SOURCE QUIRK: this node has 0 recorded food sources in GATEWAy component Herschel even though 4 consumers eat it. It is assigned level 2 as an animal consumer, matching the Yamal and Nenets webs from the same study; no food link was invented. No plant or detritus diet links were invented to patch this gap. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources: none listed in the source matrix (0 outgoing diet links). Recorded predators (4): Passerines, Ptarmigans, Shorebirds, Skuas. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, other zero-prey nodes fixed at 1.0 and arthropods assigned 2.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions. In the structural removal model (equal shares across qualitative links), removing arthropods is the only single-node removal here that causes a secondary extinction: shorebirds collapse in wave 1 (100% of their recorded diet), ptarmigans and passerines are severely stressed (50% loss), skuas stressed (25%), and red fox stressed in wave 2 (25% via shorebird loss).",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Arthropod"
       },
       "layout": {
         "x": 92,
-        "y": 8
+        "y": 41.6
       }
     },
     {
@@ -118,13 +118,13 @@
       "kind": "functional-group",
       "trophicLevel": 2.0,
       "functionalRole": "primary-consumer",
-      "description": "Pooled lemming guild (source label 'lemmings', GATEWAy taxonomy_level family) combining lemming species because Legagneux et al. (2014) recorded diets and predators against one collective lemming compartment rather than separate lemming species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (5): Forbs, Lichens, Mosses, Sedges and grasses, Tundra shrubs. Recorded predators (8): Arctic fox, Falcons, Red fox, Rough-legged hawk, Skuas, Snowy owl, Weasel, Wolverine. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.  In the structural removal model (equal shares across qualitative links), removing lemmings collapses no predator outright but affects all eight of them in wave 1 — severely stressing stoat (50% diet loss), snowy owl, falcons, wolverine and arctic fox (33% each), and stressing rough-legged hawk, skuas and red fox (25%) — while releasing the five plant guilds from predation.",
+      "description": "Pooled lemming guild (source label 'lemmings', GATEWAy taxonomy_level family) combining lemming species because Legagneux et al. (2014) recorded diets and predators against one collective lemming compartment rather than separate lemming species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (5): Forbs, Lichens, Mosses, Sedges and grasses, Tundra shrubs. Recorded predators (8): Arctic fox, Falcons, Red fox, Rough-legged hawk, Skuas, Snowy owl, Weasel, Wolverine. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions. In the structural removal model (equal shares across qualitative links), removing lemmings collapses no predator outright but affects all eight of them in wave 1 — severely stressing stoat (50% diet loss), snowy owl, falcons, wolverine and arctic fox (33% each), and stressing rough-legged hawk, skuas and red fox (25%) — while releasing the five plant guilds from predation.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Lemming"
       },
       "layout": {
         "x": 6,
-        "y": 32
+        "y": 41.6
       }
     },
     {
@@ -139,7 +139,7 @@
       },
       "layout": {
         "x": 19,
-        "y": 32
+        "y": 41.6
       },
       "alsoKnownAs": [
         "Microtus oeconomus",
@@ -158,7 +158,7 @@
       },
       "layout": {
         "x": 31,
-        "y": 32
+        "y": 41.6
       },
       "alsoKnownAs": [
         "Ovibos moschatus"
@@ -176,7 +176,7 @@
       },
       "layout": {
         "x": 44,
-        "y": 32
+        "y": 41.6
       },
       "alsoKnownAs": [
         "Reindeer",
@@ -187,15 +187,15 @@
       "id": "ptarmigans",
       "displayName": "Ptarmigans",
       "kind": "functional-group",
-      "trophicLevel": 2.0,
+      "trophicLevel": 2.5,
       "functionalRole": "primary-consumer",
-      "description": "Genus-level pool of ptarmigans (Lagopus spp.; verbatim source label 'Lagopus spec.', GATEWAy taxonomy_level 'genus', common_name 'Ptarmigan'), kind=functional-group because the source study recorded diets and predators for the genus collectively without resolving them to individual ptarmigan species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (2): Arthropods, Tundra shrubs. Recorded predators (3): Arctic fox, Falcons, Rough-legged hawk. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Genus-level pool of ptarmigans (Lagopus spp.; source label 'Lagopus spec.', GATEWAy taxonomy_level 'genus', common_name 'Ptarmigan'), kind=functional-group because the source study recorded diets and predators for the genus collectively without resolving them to individual ptarmigan species. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (2): Arthropods, Tundra shrubs. Recorded predators (3): Arctic fox, Falcons, Rough-legged hawk. Trophic level 2.50 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Ptarmigan"
       },
       "layout": {
         "x": 56,
-        "y": 32
+        "y": 58.4
       },
       "alsoKnownAs": [
         "Lagopus spec."
@@ -213,37 +213,37 @@
       },
       "layout": {
         "x": 69,
-        "y": 32
+        "y": 41.6
       }
     },
     {
       "id": "passerines",
       "displayName": "Passerines",
       "kind": "functional-group",
-      "trophicLevel": 2.0,
+      "trophicLevel": 2.5,
       "functionalRole": "intermediate-consumer",
-      "description": "Passerine (songbird) guild pooled by the source (label 'passerines') as one collective bird compartment without species-level resolution. Marked intermediate-consumer as an insect-and-plant-eating songbird guild, though its numeric TL is 2.00 because its two recorded foods (arthropods and forbs) both sit at TL 1.00 here. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (2): Arthropods, Forbs. Recorded predators (3): Red fox, Rough-legged hawk, Skuas. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Passerine (songbird) guild pooled by the source (label 'passerines') as one collective bird compartment without species-level resolution. Marked intermediate-consumer as an insect-and-plant-eating songbird guild, reflecting its two recorded foods: arthropods at level 2 and forbs at level 1. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (2): Arthropods, Forbs. Recorded predators (3): Red fox, Rough-legged hawk, Skuas. Trophic level 2.50 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Passerine"
       },
       "layout": {
         "x": 81,
-        "y": 32
+        "y": 58.4
       }
     },
     {
       "id": "shorebirds",
       "displayName": "Shorebirds",
       "kind": "functional-group",
-      "trophicLevel": 2.0,
+      "trophicLevel": 3.0,
       "functionalRole": "intermediate-consumer",
-      "description": "Shorebird guild pooled by the source (label 'shorebirds') as one collective bird compartment without species-level resolution. Marked intermediate-consumer as a predatory wader guild, though its numeric TL is 2.00 because its sole recorded food in this component is arthropods (TL 1.00 here). Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (1): Arthropods. Recorded predators (1): Red fox. Trophic level 2.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Shorebird guild pooled by the source (label 'shorebirds') as one collective bird compartment without species-level resolution. Marked intermediate-consumer as a predatory wader guild, because its sole recorded food in this component is arthropods at level 2. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (1): Arthropods. Recorded predators (1): Red fox. Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Shorebird"
       },
       "layout": {
         "x": 94,
-        "y": 32
+        "y": 75.2
       }
     },
     {
@@ -252,13 +252,13 @@
       "kind": "species",
       "trophicLevel": 2.5,
       "functionalRole": "intermediate-consumer",
-      "description": "Single-species brown/grizzly bear node, verbatim source binomial 'Ursus horribilis' (GATEWAy common_name 'Brown bear'); Ursus horribilis is a historical synonym/epithet for the North American grizzly/brown bear Ursus arctos, geographically appropriate on the Yukon North Slope. Omnivore (eats both ungulates and plants), hence intermediate-consumer at TL 2.50. Recorded food sources (4): Caribou, Forbs, Muskox, Tundra shrubs. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 2.50 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Single-species brown/grizzly bear node, source binomial 'Ursus horribilis' (GATEWAy common_name 'Brown bear'); Ursus horribilis is a historical synonym/epithet for the North American grizzly/brown bear Ursus arctos, geographically appropriate on the Yukon North Slope. Omnivore (eats both ungulates and plants), hence intermediate-consumer at TL 2.50. Recorded food sources (4): Caribou, Forbs, Muskox, Tundra shrubs. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 2.50 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Grizzly_bear"
       },
       "layout": {
         "x": 40,
-        "y": 45
+        "y": 58.4
       },
       "alsoKnownAs": [
         "Brown bear",
@@ -270,15 +270,15 @@
       "id": "skuas",
       "displayName": "Skuas",
       "kind": "functional-group",
-      "trophicLevel": 2.75,
+      "trophicLevel": 3.13,
       "functionalRole": "intermediate-consumer",
-      "description": "Genus-level pool of skuas/jaegers (Stercorarius spp.; verbatim source label 'Stercocarius spec.' — the source's spelling 'Stercocarius' is a typo for Stercorarius, corrected in display/prose and noted verbatim here; common_name 'Skuas'), kind=functional-group because the source measured it at unresolved genus level. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (4): Arthropods, Lemmings, Passerines, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 2.75 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Genus-level pool of skuas/jaegers (Stercorarius spp.; source label 'Stercocarius spec.' — the source's spelling 'Stercocarius' is a typo for Stercorarius, corrected in display/prose and noted here; common_name 'Skuas'), kind=functional-group because the source measured it at unresolved genus level. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (4): Arthropods, Lemmings, Passerines, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.13 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Skua"
       },
       "layout": {
         "x": 72,
-        "y": 55
+        "y": 79.4
       },
       "alsoKnownAs": [
         "Stercorarius spec."
@@ -290,13 +290,13 @@
       "kind": "species",
       "trophicLevel": 3.0,
       "functionalRole": "top-consumer",
-      "description": "Single-species stoat/ermine node Mustela erminea (GATEWAy common_name 'Ermine'), displayed as Weasel to match Bylot Island's single-species node which Legagneux et al. (2012) likewise measured as Mustela erminea. Recorded food sources (2): Lemmings, Root vole. Recorded predators (1): Snowy owl. Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.  Removing weasel/stoat in the structural model severely stresses snowy owl (one of its three recorded foods, 33% loss) and collapses nothing.",
+      "description": "Single-species stoat/ermine node Mustela erminea (GATEWAy common_name 'Ermine'), displayed as Weasel to match Bylot Island's single-species node which Legagneux et al. (2012) likewise measured as Mustela erminea. Recorded food sources (2): Lemmings, Root vole. Recorded predators (1): Snowy owl. Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions. Removing weasel/stoat in the structural model severely stresses snowy owl (one of its three recorded foods, 33% loss) and collapses nothing.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Stoat"
       },
       "layout": {
         "x": 12,
-        "y": 70
+        "y": 75.2
       },
       "alsoKnownAs": [
         "Stoat",
@@ -308,15 +308,15 @@
       "id": "arctic-fox",
       "displayName": "Arctic fox",
       "kind": "species",
-      "trophicLevel": 3.0,
+      "trophicLevel": 3.17,
       "functionalRole": "top-consumer",
-      "description": "Single-species arctic fox node Vulpes lagopus measured as its own taxon by the source study. Recorded food sources (3): Lemmings, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Single-species arctic fox node Vulpes lagopus measured as its own taxon by the source study. Recorded food sources (3): Lemmings, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.17 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Arctic_fox"
       },
       "layout": {
         "x": 28,
-        "y": 70
+        "y": 80.8
       },
       "alsoKnownAs": [
         "Vulpes lagopus"
@@ -326,15 +326,15 @@
       "id": "red-fox",
       "displayName": "Red fox",
       "kind": "species",
-      "trophicLevel": 3.0,
+      "trophicLevel": 3.38,
       "functionalRole": "top-consumer",
-      "description": "Single-species red fox node Vulpes vulpes measured as its own taxon by the source study. Recorded food sources (4): Lemmings, Passerines, Root vole, Shorebirds. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Single-species red fox node Vulpes vulpes measured as its own taxon by the source study. Recorded food sources (4): Lemmings, Passerines, Root vole, Shorebirds. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.38 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Red_fox"
       },
       "layout": {
         "x": 44,
-        "y": 70
+        "y": 87.8
       },
       "alsoKnownAs": [
         "Vulpes vulpes"
@@ -352,7 +352,7 @@
       },
       "layout": {
         "x": 60,
-        "y": 70
+        "y": 75.2
       },
       "alsoKnownAs": [
         "Gulo gulo"
@@ -362,15 +362,15 @@
       "id": "rough-legged-hawk",
       "displayName": "Rough-legged hawk",
       "kind": "species",
-      "trophicLevel": 3.0,
+      "trophicLevel": 3.25,
       "functionalRole": "top-consumer",
-      "description": "Single-species rough-legged hawk / rough-legged buzzard node Buteo lagopus measured as its own taxon by the source study. Recorded food sources (4): Lemmings, Passerines, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Single-species rough-legged hawk / rough-legged buzzard node Buteo lagopus measured as its own taxon by the source study. Recorded food sources (4): Lemmings, Passerines, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.25 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Rough-legged_buzzard"
       },
       "layout": {
         "x": 76,
-        "y": 70
+        "y": 83.6
       },
       "alsoKnownAs": [
         "Buteo lagopus",
@@ -381,15 +381,15 @@
       "id": "falcons",
       "displayName": "Falcons",
       "kind": "functional-group",
-      "trophicLevel": 3.0,
+      "trophicLevel": 3.17,
       "functionalRole": "top-consumer",
-      "description": "Genus-level pool of falcons (Falco spp.; verbatim source label 'Falco spec.', GATEWAy taxonomy_level 'genus', common_name 'Falcons'), kind=functional-group because Legagneux et al. (2014) compiled its links at genus resolution without splitting species such as peregrine or gyrfalcon. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (3): Lemmings, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.00 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
+      "description": "Genus-level pool of falcons (Falco spp.; source label 'Falco spec.', GATEWAy taxonomy_level 'genus', common_name 'Falcons'), kind=functional-group because Legagneux et al. (2014) compiled its links at genus resolution without splitting species such as peregrine or gyrfalcon. Aggregation statement: functional group kept at the source study's own pooled label resolution, not subdivided into species. Recorded food sources (3): Lemmings, Ptarmigans, Root vole. Recorded predators: none in this source matrix (one of 9 never-preyed nodes). Trophic level 3.17 is a curator prey-averaged estimate from the binary links (TL = 1 + mean prey TL, nodes with 0 recorded prey fixed at 1.0; converged <1e-12), not a study-printed value, and 0 strict TL inversions exist in the web. All feeding links are qualitative (binary source links, strength unquantified), so diet-share percentages in cascade tests are equal-share model assumptions, not measured diet fractions.",
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Falcon"
       },
       "layout": {
         "x": 92,
-        "y": 70
+        "y": 80.8
       },
       "alsoKnownAs": [
         "Falco spec."
@@ -407,7 +407,7 @@
       },
       "layout": {
         "x": 20,
-        "y": 88
+        "y": 86.4
       },
       "alsoKnownAs": [
         "Bubo scandiacus"

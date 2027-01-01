@@ -134,6 +134,29 @@ export function SpeciesEntryPage() {
         </p>
       ))}
 
+      {entry.relatedPages && (
+        <div className="mt-6 rounded-xl border border-hairline bg-panel px-4 py-3.5">
+          <h3 className="mb-2 text-[10.5px] font-bold uppercase tracking-[0.9px] text-canopy">
+            Related pages
+          </h3>
+          <p className="mb-2 text-xs leading-relaxed text-muted">
+            These nodes overlap in taxonomy or resolution, but are not treated as the same species or group.
+          </p>
+          <ul className="space-y-1.5">
+            {entry.relatedPages.map((related) => (
+              <li key={related.slug}>
+                <Link
+                  to={`/species/${related.slug}`}
+                  className="text-sm font-medium text-accent hover:underline"
+                >
+                  {related.name} →
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
       <h3 className="mt-10 font-heading text-lg font-semibold text-ink">Where it appears</h3>
       <ul className="mt-2 divide-y divide-hairline rounded-xl border border-hairline bg-panel">
         {entry.occurrences.map((occurrence) => (

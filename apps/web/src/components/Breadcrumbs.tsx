@@ -23,7 +23,7 @@ export function Breadcrumbs({ biome, webName, focusedName, onClearFocus }: Bread
   return (
     <nav
       aria-label="Breadcrumb"
-      className="flex items-center gap-2 border-b border-hairline bg-panel px-6 py-2.5 text-[13px] text-muted"
+      className="flex flex-wrap items-center gap-2 border-b border-hairline bg-panel px-4 py-2.5 text-[13px] text-muted md:px-6"
     >
       <Link to="/" className="transition-colors hover:text-canopy">
         Explore

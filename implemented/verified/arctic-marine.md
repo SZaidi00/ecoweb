@@ -1,5 +1,5 @@
 # Verification: Arctic marine (Stage 2)
-**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `researched/arctic-marine.md`
+**Verified:** 2026-11-11 · **Verifier:** adversarial pass over `implemented/verified/arctic-marine.md`
 **Stance:** default-skeptical; the Tier 1 matrices were downloaded and opened; Tier 2 candidates received citation and abstract/story spot checks; appendix items were citation-checked only.
 
 ## Verdict table

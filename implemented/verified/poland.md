@@ -1,6 +1,6 @@
 # Verification: Poland (Stage 2)
 
-**Verified:** 2026-12-15 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `verified/poland-research.md` (moved from `researched/poland.md`; Stage-1 sweep dated 2026-12-04)
+**Verified:** 2026-12-15 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `implemented/researched/poland.md` (moved from `implemented/researched/poland.md`; Stage-1 sweep dated 2026-12-04)
 **Stance:** default-skeptical — every claim treated as wrong until checked against the primary source. All seven candidates received citation checks (Crossref / DataCite / publisher / independent bibliographies). The Tier 1 candidate received a full check: both journal papers were read in full text (open university-hosted Saavedra et al. 2016 PDF; 50-page HAL manuscript of Sauve & Barraquand 2020 retrieved via Wayback after HAL's live bot-wall), the data archive behind Zenodo `10.5281/zenodo.3720260` was obtained via its `isIdenticalTo` GitHub `v1.1` mirror after Zenodo's file server returned an IP-rate-limit HTTP 403, every matrix and processed CSV was parsed programmatically, the generating R scripts were audited, and a concrete ≤25-node aggregation was computed and checked. Appendix items and Stage-1 rejections received citation-existence plus abstract/record-level sanity checks only.
 
 ## Verdict table
@@ -59,11 +59,11 @@ The web has 21 predators + 124 prey = 145 nodes. Keeping all 21 predators separa
 
 ## Ledger actions & scope notes
 
-- **1 row → `verified (corrected)`** (Tier 1, high-curation-risk): `bialowieza-seasonal-vertebrate-web` — verified file `verified/poland.md`; matrix verified in hand; partial-subweb + post-sweep terrestrial-forest saturation flags attached for the human checkpoint.
+- **1 row → `verified (corrected)`** (Tier 1, high-curation-risk): `bialowieza-seasonal-vertebrate-web` — verified file `implemented/verified/poland.md`; matrix verified in hand; partial-subweb + post-sweep terrestrial-forest saturation flags attached for the human checkpoint.
 - **3 rows → `confirmed (record only)`** in the Verified column (appendix candidates; tiers and saturation/richness gates unchanged): `great-lagoon-szczecin`, `puck-bay-ecopath`, `lake-flosek-liming`.
 - **3 rows → `rejected — confirmed`** in the Verified column: `bialowieza-mammal-isotopes`, `gulf-of-gdansk-ewe`, `polish-forest-carrion-succession`.
 - **No new `blocked` rows:** no rejected candidate has a known paywalled matrix that library access would unlock; the appendix candidates are gated by biome saturation / richness, not paywalls.
-- **Conveyor move:** `researched/poland.md` → `verified/poland-research.md`; all 7 Poland rows' Researched paths updated in `ECOSYSTEMS.md`. All 7 ledger rows matched the research file's candidate table; only Stage-2 columns were edited.
+- **Conveyor move:** `implemented/researched/poland.md` → `implemented/researched/poland.md`; all 7 Poland rows' Researched paths updated in `ECOSYSTEMS.md`. All 7 ledger rows matched the research file's candidate table; only Stage-2 columns were edited.
 - **Sweep-log negative-search claims** (Web of Life / GloBI / Mangal / Netzschleuder / Cohen catalog absences) were not exhaustively re-run; none is load-bearing for the verified Tier 1 candidate, whose primary matrices were obtained directly.
 - **Biome context at verification time (2026-12-15, 70 live webs in `data/webs/index.json`):** marine 25, estuary 21, terrestrial-forest 5, wetland 5, grassland 4, desert 4, freshwater 3, tundra 3; Poland 0 live. (Stage 1 recorded 28 live webs at sweep time: marine 8, estuary 10, freshwater 3, grassland 3, terrestrial-forest 2, wetland 1, desert 1.)
 

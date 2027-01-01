@@ -9,15 +9,15 @@
     "provenance": "composite",
     "tagline": "Europe's southwest shelf in 1985: horse mackerel and seafloor invertebrates hold up cod, hake, gannets and whales",
     "citations": [
-      "Hernvann, P.-Y., Gascuel, D., Grüss, A., Druon, J.-N., Kopp, D., Perez, I., Piroddi, C. & Robert, M. (2020). The Celtic Sea Through Time and Space: Ecosystem Modeling to Unravel Fishing and Climate Change Impacts on Food-Web Structure and Dynamics. Frontiers in Marine Science 7: 578717. https://doi.org/10.3389/fmars.2020.578717 (open access, CC BY 4.0). Balanced 1985 Ecopath model deposited as EcoBase model #754 (http://ecobase.ecopath.org/, DOI 10.3389/fmars.2020.578717).",
+      "Hernvann, P.-Y., Gascuel, D., Grüss, A., Druon, J.-N., Kopp, D., Perez, I., Piroddi, C. & Robert, M. (2020). The Celtic Sea Through Time and Space: Ecosystem Modeling to Unravel Fishing and Climate Change Impacts on Food-Web Structure and Dynamics. Frontiers in Marine Science 7: 578717. https://doi.org/10.3389/fmars.2020.578717 (open access, CC BY 4.0).",
       "Hernvann, P.-Y. (2021). Improving the ecological realism of trophic models to better understand the past and current impacts of fishing on marine ecosystems and predict their future response to climate change: A Celtic Sea case study. PhD thesis, Institut Agro / Université de Rennes, 421 pp. Open access: https://theses.hal.science/tel-05144643 — Appendix 4.A (Tables 4.A1–4.A4: functional-group species composition, 1985 diet matrix and balanced parameters), corresponding to Supplementary Appendix SB of Hernvann et al. (2020).",
       "Moullec, F., Gascuel, D., Bentorcha, K., Guénette, S. & Robert, M. (2017). Trophic models: What do we learn about Celtic Sea and Bay of Biscay ecosystems? Journal of Marine Systems 172: 104–117. https://doi.org/10.1016/j.jmarsys.2017.03.008 (pre-existing 1980/2013 Celtic Sea Ecopath models updated by Hernvann et al. 2020).",
       "Issac, P., Robert, M., Le Bris, H., Rault, J., Pawlowski, L. & Kopp, D. (2017). Investigating feeding ecology of two anglerfish species, Lophius piscatorius and Lophius budegassa in the Celtic Sea using gut content and isotopic analyses. Food Webs 13: 33–37. https://doi.org/10.1016/j.fooweb.2017.08.001 (EATME-project stomach-content and stable-isotope data underlying the EcoDiet diet estimates)."
     ],
     "sourceUrl": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.578717/full",
-    "licenseNote": "Source and license: balanced 1985 Celtic Sea Ecopath model (54 compartments: 50 living groups incl. phytoplankton and bacteria, plus discards and detritus) from Hernvann et al. (2020, Frontiers in Marine Science 7:578717, CC BY 4.0), obtained machine-readable from EcoBase model #754 (http://ecobase.ecopath.org/, dissemination allowed, DOI 10.3389/fmars.2020.578717) and cross-checked against Appendix 4.A (Tables 4.A1–4.A4) of Hernvann's open PhD thesis (HAL tel-05144643), the chapter corresponding to Supplementary Appendix SB of the paper. Matrix verification: in the EcoBase XML every consumer column satisfies sum(DC) + diet_import = 1.000000 exactly; the balanced Ecopath master equation (B·P/B·EE = predation + landings + discards + biomass accumulation) reconciles with thesis Table 4.A3 to 6 decimal places (e.g. mackerel 0.119125, horse mackerel 0.176234, commercial bivalves 0.063094); and EwE's trophic levels match the diet-matrix recursion to 4 decimals for all 48 non-importing compartments. Note that EwE flags edges out of the detritus compartment (54) with detritus_fate=1 (unassimilated matter returns to detritus); these are genuine detritivory links and are retained. How diets were estimated in the source: Bayesian EcoDiet model integrating EATME-project stomach contents, stable-isotope biotracers and literature priors; the 1985 matrix was derived from the 2016 EcoDiet matrix by adjusting diet proportions pro-rata to changes in prey abundance (thesis App. 4.A). Aggregation (54 compartments → 25 nodes; every source compartment used once, no invented splits): large (51) + small (52) phytoplankton → phytoplankton; detritus (54) + discards (53) + bacteria (50) → detritus; small mesozooplankton (48) + microzooplankton (49) → small-zooplankton; large mesozooplankton (47) + macrozooplankton (46) → large-zooplankton; suspension/surface-deposit feeders (42) + subsurface deposit feeders (43) + commercial bivalves (39) + suprabenthos (44) + benthic meiofauna (45) → benthic-filter-and-deposit-feeders; commercial crustaceans (37) + Nephrops (38) + shrimps (40) → commercial-crustaceans; squids (35) + benthic cephalopods (36) → cephalopods; sprat (29) + pilchard (31) + boarfish (28) + medium pelagic fish (34) → small-pelagic-fish; adult (13) + juvenile (14) cod → cod; adult (11) + juvenile (12) hake → hake; adult (9) + juvenile (10) anglerfish → anglerfish; pouts (17) + suprabenthivorous demersal fish (24) → pouts-and-sandeels; sole (19) + plaice (20) → sole-and-plaice; haddock (16) + megrim (18) + epibenthivorous (22) + endobenthivorous (23) + small benthivorous (25) demersal fish → benthivorous-demersal-fish; sea bass (8) + whiting (15) + piscivorous demersal fish (21) → piscivorous-demersal-fish; diving (1) + surface-feeding (2) seabirds → seabirds; pelagic sharks (5) + piscivorous (6) + benthivorous (7) demersal elasmobranchs → sharks-and-rays. Single-compartment nodes kept 1:1: carnivorous/necrophagous benthic invertebrates (41), horse mackerel (27), mackerel (26), blue whiting (30), herring (32), large pelagic fish (33), toothed cetaceans/seals (4), baleen whales (3). How diets were estimated in the source: Bayesian EcoDiet model integrating EATME-project stomach contents, stable-isotope biotracers and literature priors; the 1985 matrix was derived from the 2016 EcoDiet matrix by adjusting diet proportions pro-rata to changes in prey abundance (thesis App. 4.A). EcoDiet retains small (<1%) posterior diet shares for plausible prey from the literature priors, so minor omnivorous links (e.g. horse mackerel taking 0.05% juvenile cod or 0.04% phytoplankton) appear alongside dominant prey. Edge weights: for pooled prey nodes, source diet fractions of all prey in the pool are summed; for pooled predator nodes, component diets are averaged weighted by each compartment's total consumption Q = B × (Q/B) from the balanced model (so juvenile and adult stanzas contribute in proportion to actual food intake); rounded to 3 decimals (matching the printed precision of thesis Table 4.A2) (13 sub-0.0005 pooled trace links omitted, each <0.05% of a consumer's diet). Within-pool flows are omitted as self-loops: cannibalism (cod, hake, anglerfish, blue whiting, horse mackerel, squids, cephalopods, sharks/rays, large pelagics, benthic carnivores) and predation among pooled guild members — most notably bacteria-on-detritus (95% of the detritus pool's internal flow), bottom filter/deposit feeders eating meiofauna (6.7% of that pool's diet), bottom-feeding demersal fish eating small demersal fish (6.9%), large zooplankton eating large copepods (5.7%), small zooplankton eating microzooplankton (5.0%), cephalopods (4.2%), commercial crustaceans (3.6%), piscivorous demersal fish (2.8%), pouts & sandeels (2.1%) and large pelagic fish (1.6%). Imported diet (diet_imp: large pelagic fish 51.6%, anglerfish 15.3% pooled, toothed whales & seals 4.3%, sharks & rays 0.3% pooled) is feeding outside the study area and is omitted as an external flow rather than a node. Fishery landings/discards catches are not drawn as predator nodes (discards enter the detritus pool). Trophic levels: EwE balanced trophic levels (EcoBase #754 output), consumption-weighted across pooled compartments. Layout: deterministic trophic-band layout seeded with hand-tuned x hints (pelagic pathway left, demersal center, benthic/detrital right). Intentional trophic-level inversions (validator warnings) are genuine source omnivory: mackerel (5.2%) and horse mackerel (1.9%) eat blue whiting (TL 3.71 > 3.57 in the source itself); baleen whales eat squid (3.9% in source group 3); sole eats benthic cephalopods (5.5% in source group 19); pelagic sharks eat large pelagic tunas (4.0% in source group 5); and minor (<1.5%) cross-guild predation among demersal fishes, cephalopods and crustaceans (e.g. shrimps/crabs eating small demersal fish). Badge: composite, because the diets combine new samples with literature.",
+    "licenseNote": "Rebuilt directly from Tables 4.A2 (diet matrix) and 4.A4 (published trophic levels and biomass) of Hernvann's open 2021 PhD thesis, HAL tel-05144643, PDF pages 347-348 and 350; this appendix corresponds to Supplementary Appendix SB of Hernvann et al. (2020). EcoBase model 754 is a different version and was not used for the rebuilt links or parameters. Table 4.A2 supplies 714 non-zero cells across 50 consumer columns; printed column totals range from 0.500 to 1.002 and are retained as printed, without invented import values or renormalization. The existing 54-to-25 whole-compartment mapping is retained and documented in the citations and node descriptions. Prey shares are summed; pooled predator diets are weighted by consumption Q = B × (C/B) from Table 4.A4. For the two seabird compartments whose B is printed as 0.00, B = 0.001 is used only to keep Q nonzero when averaging their diets; their recorded biomass remains 0.00. Finished weights are rounded to 6 decimals to retain small computed links. Within-pool links are omitted as self-loops. The result is 240 weighted edges. Published trophic levels are consumption-weighted on pooled nodes and biomass is summed from Table 4.A4. Validator-visible inversions after pooling: 38; these reflect source omnivory and pooled cycles, not an attempt to force vertical ordering. Badge: composite, because EcoDiet combines stomach contents, stable isotopes and literature priors. Reuse requires citing Hernvann et al. (2020) and Hernvann (2021) under the paper's CC BY 4.0 licence.",
     "curator": "Food Web Explorer contributors (AI-assisted curation, human-reviewed)",
-    "dateCurated": "2026-12-14"
+    "dateCurated": "2026-12-31"
   },
   "nodes": [
     {
@@ -26,43 +26,43 @@
       "kind": "functional-group",
       "trophicLevel": 1.0,
       "functionalRole": "producer",
-      "description": "Microscopic drifting algae of the open shelf — diatoms and dinoflagellates (≥5 µm) plus nano- and picoplankton (<5 µm) whose spring and summer production powers the entire Celtic Sea. Functional group pooling the source's large-phytoplankton (51) and small-phytoplankton (52) size classes, because both are primary producers at trophic level 1 and their separate grazing pathways converge on the same zooplankton and benthos. Grazed by zooplankton, suprabenthos, bivalves and other suspension feeders. Reported biomass (metrics.biomass) sums 7.00 + 10.49 = 17.49 t/km² (wet weight) in the balanced 1985 model.",
+      "description": "Microscopic drifting algae of the open shelf — diatoms and dinoflagellates (≥5 µm) plus nano- and picoplankton (<5 µm) whose spring and summer production powers the entire Celtic Sea. Functional group pooling the source's large-phytoplankton (51) and small-phytoplankton (52) size classes, because both are primary producers at trophic level 1 and their separate grazing pathways converge on the same zooplankton and benthos. Published trophic level 1.00 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 24.68 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 28,
         "y": 4.0
       },
       "metrics": {
-        "biomass": 17.49
+        "biomass": 24.68
       }
     },
     {
       "id": "detritus",
       "displayName": "Detritus",
       "kind": "functional-group",
-      "trophicLevel": 1.0,
+      "trophicLevel": 1.85,
       "functionalRole": "detritus",
-      "description": "Dead organic matter sinking from the water column, seafloor sediment organic matter, fishery discards, and the bacteria that decompose them — the recycled fuel of the Celtic Sea's bottom food web. Functional group pooling the source's detritus (54), discards (53) and bacteria (50) compartments: bacteria consume 95% detritus, and all three sit at the base of the detrital pathway (trophic level 1). Eaten by meiofauna, deposit and suspension feeders, shrimps, crabs, Nephrops, carnivorous bottom invertebrates, and scavenging seabirds (gulls and gannets take fishery discards). Reported biomass (metrics.biomass) sums 124.00 + 0.245 + 2.353 = 126.598 t/km² (wet weight); bacteria's minor (5%) grazing on small phytoplankton is retained as the single incoming link.",
+      "description": "Dead organic matter sinking from the water column, seafloor sediment organic matter, fishery discards, and the bacteria that decompose them — the recycled fuel of the Celtic Sea's bottom food web. Functional group pooling the source's detritus (54), discards (53) and bacteria (50) compartments: bacteria consume 95% detritus. Detritus and discards have published level 1, while bacteria have level 2, so the consumption-weighted pool sits above the basal layer. Main foods in Table 4.A2 after pooling: Phytoplankton (5.0%). Published trophic level 1.85 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 126 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 78,
-        "y": 4.0
+        "y": 23.49
       },
       "metrics": {
-        "biomass": 126.598
+        "biomass": 126.0
       }
     },
     {
       "id": "small-zooplankton",
       "displayName": "Small zooplankton",
       "kind": "functional-group",
-      "trophicLevel": 2.08,
+      "trophicLevel": 2.11,
       "functionalRole": "primary-consumer",
-      "description": "The small grazing animals of the water column: herbivorous copepods (0.5–2 mm) together with microzooplankton (<0.5 mm — ciliates and heterotrophic flagellates). Functional group pooling the source's small-mesozooplankton (48) and microzooplankton (49) compartments, which share the same tiny grazer size fraction and feed mainly on phytoplankton (78% combined) and bacteria/detritus (17%). The core food of sprat, sardine, anchovies, juvenile gadoids and baleen whales, and eaten by larger zooplankton. Reported biomass (metrics.biomass) sums 9.61 + 2.516 = 12.126 t/km² (wet weight).",
+      "description": "The small grazing animals of the water column: herbivorous copepods (0.5–2 mm) together with microzooplankton (<0.5 mm — ciliates and heterotrophic flagellates). Functional group pooling the source's small-mesozooplankton (48) and microzooplankton (49) compartments, which share the same tiny grazer size fraction and feed mainly on phytoplankton (78% combined) and bacteria/detritus (17%). Main foods in Table 4.A2 after pooling: Phytoplankton (72.0%), Detritus (21.5%). Published trophic level 2.11 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 12.13 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 20,
-        "y": 28.8
+        "y": 29.62
       },
       "metrics": {
-        "biomass": 12.126
+        "biomass": 12.13
       },
       "alsoKnownAs": [
         "Mesozooplankton"
@@ -72,15 +72,15 @@
       "id": "large-zooplankton",
       "displayName": "Large zooplankton",
       "kind": "functional-group",
-      "trophicLevel": 2.5,
+      "trophicLevel": 2.51,
       "functionalRole": "primary-consumer",
-      "description": "Large mesozooplankton (≥2 mm, notably large copepods such as Calanus) and macrozooplankton (≥1 cm: euphausiid krill, jellyfish, arrow worms, pelagic tunicates and fish larvae). Functional group pooling the source's large-mesozooplankton (47) and macrozooplankton (46) compartments — the source's two upper plankton tiers, which together turn small zooplankton and phytoplankton into the main prey of schooling fish. Eaten heavily by horse mackerel, mackerel, herring, blue whiting, pouts, baleen whales and seabirds. Reported biomass (metrics.biomass) sums 1.98 + 2.248 = 4.228 t/km² (wet weight); ~5.7% internal predation (macrozooplankton eating large copepods) is omitted as a within-pool self-loop.",
+      "description": "Large mesozooplankton (≥2 mm, notably large copepods such as Calanus) and macrozooplankton (≥1 cm: euphausiid krill, jellyfish, arrow worms, pelagic tunicates and fish larvae). Functional group pooling the source's large-mesozooplankton (47) and macrozooplankton (46) compartments — the source's two upper plankton tiers, which together turn small zooplankton and phytoplankton into the main prey of schooling fish. Main foods in Table 4.A2 after pooling: Phytoplankton (44.3%), Small zooplankton (32.5%), Detritus (12.1%), Bottom filter & deposit feeders (5.4%). Published trophic level 2.51 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 4.23 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 42,
-        "y": 38.5
+        "y": 38.75
       },
       "metrics": {
-        "biomass": 4.228
+        "biomass": 4.23
       },
       "alsoKnownAs": [
         "Macrozooplankton"
@@ -90,15 +90,15 @@
       "id": "benthic-filter-and-deposit-feeders",
       "displayName": "Bottom filter & deposit feeders",
       "kind": "functional-group",
-      "trophicLevel": 2.18,
+      "trophicLevel": 2.17,
       "functionalRole": "primary-consumer",
-      "description": "The seafloor's suspension feeders, deposit feeders and near-bottom crustaceans: polychaete worms, brittle stars (amphiurids), sea urchins, isopods, cumaceans, burrowing worms and small bivalves, commercial scallops and other bivalves, mysids (suprabenthos), and sediment meiofauna (nematodes). Functional group pooling the source's suspension/surface-deposit feeder (42), subsurface deposit feeder (43), commercial bivalve (39), suprabenthos (44) and benthic meiofauna (45) compartments — the basal benthic community that filters phytoplankton (26%) or ingests sediment detritus (66%). They support almost every bottom fish in the sea, from sole and plaice to haddock, cod and rays. Reported biomass (metrics.biomass) sums 15.649 + 15.720 + 3.741 + 4.510 + 0.300 = 39.920 t/km² (wet weight); ~6.7% internal feeding (deposit feeders eating meiofauna) is omitted as within-pool self-loops.",
+      "description": "The seafloor's suspension feeders, deposit feeders and near-bottom crustaceans: polychaete worms, brittle stars (amphiurids), sea urchins, isopods, cumaceans, burrowing worms and small bivalves, commercial scallops and other bivalves, mysids (suprabenthos), and sediment meiofauna (nematodes). Functional group pooling the source's suspension/surface-deposit feeder (42), subsurface deposit feeder (43), commercial bivalve (39), suprabenthos (44) and benthic meiofauna (45) compartments — the basal benthic community that filters phytoplankton (26%) or ingests sediment detritus (66%). Main foods in Table 4.A2 after pooling: Detritus (68.6%), Phytoplankton (23.7%), Small zooplankton (0.6%). Published trophic level 2.17 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 50.48 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 80,
-        "y": 31.1
+        "y": 30.95
       },
       "metrics": {
-        "biomass": 39.92
+        "biomass": 50.48
       },
       "alsoKnownAs": [
         "Benthic invertebrates"
@@ -110,13 +110,13 @@
       "kind": "functional-group",
       "trophicLevel": 2.75,
       "functionalRole": "intermediate-consumer",
-      "description": "Predatory and scavenging seafloor invertebrates: whelks, small crabs, squat lobsters, brittle stars, carnivorous polychaetes and amphipods. Functional group matching the source's single carnivorous/necrophagous benthic-invertebrate compartment (41), tracked as its own group because it eats other bottom invertebrates (53%) and detritus (40%) and in turn feeds cod, haddock, rays, octopuses and crabs. Reported biomass (metrics.biomass) is the source's balanced value of 7.802 t/km² (wet weight); 6.0% cannibalism is omitted as a self-loop.",
+      "description": "Predatory and scavenging seafloor invertebrates: whelks, small crabs, squat lobsters, brittle stars, carnivorous polychaetes and amphipods. Functional group matching the source's single carnivorous/necrophagous benthic-invertebrate compartment (41), tracked as its own group because it eats other bottom invertebrates (53%) and detritus (40%) and in turn feeds cod, haddock, rays, octopuses and crabs. Main foods in Table 4.A2 after pooling: Bottom filter & deposit feeders (53.2%), Detritus (39.7%), Phytoplankton (1.2%). Published trophic level 2.75 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 5.02 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 92,
-        "y": 44.2
+        "y": 44.25
       },
       "metrics": {
-        "biomass": 7.802
+        "biomass": 5.02
       },
       "alsoKnownAs": [
         "Carnivorous benthos"
@@ -126,30 +126,30 @@
       "id": "commercial-crustaceans",
       "displayName": "Crabs, lobsters, Nephrops & shrimps",
       "kind": "functional-group",
-      "trophicLevel": 3.14,
+      "trophicLevel": 3.15,
       "functionalRole": "intermediate-consumer",
-      "description": "The Celtic Sea's commercially harvested bottom crustaceans: edible crab (Cancer pagurus), European lobster (Homarus gammarus), spider crabs (Maja spp.), velvet crab (Necora puber), spiny lobster (Palinurus elephas), Norway lobster / langoustine (Nephrops norvegicus), and benthic shrimps. Functional group pooling the source's commercial-crustacean (37), Nephrops (38) and shrimp (40) compartments to fit the 25-node ceiling. Active predators and scavengers eating bottom filter/deposit feeders (42%), bottom predators & scavengers (20%), detritus (17%) and small zooplankton (12%); major prey of cod, megrim, rays, octopuses and cuttlefish. Reported biomass (metrics.biomass) sums 0.679 + 0.218 + 1.094 = 1.991 t/km² (wet weight); ~3.6% internal predation (e.g. crabs eating shrimps) is omitted as self-loops.",
+      "description": "The Celtic Sea's commercially harvested bottom crustaceans: edible crab (Cancer pagurus), European lobster (Homarus gammarus), spider crabs (Maja spp.), velvet crab (Necora puber), spiny lobster (Palinurus elephas), Norway lobster / langoustine (Nephrops norvegicus), and benthic shrimps. Functional group pooling the source's commercial-crustacean (37), Nephrops (38) and shrimp (40) compartments to fit the 25-node ceiling. Main foods in Table 4.A2 after pooling: Bottom filter & deposit feeders (41.7%), Bottom predators & scavengers (19.9%), Detritus (16.9%), Small zooplankton (12.1%), Large zooplankton (4.5%), with smaller shares for other drawn prey. Published trophic level 3.15 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 2.2 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 95,
-        "y": 53.2
+        "y": 53.38
       },
       "metrics": {
-        "biomass": 1.991
+        "biomass": 2.2
       }
     },
     {
       "id": "cephalopods",
       "displayName": "Squid, octopus & cuttlefish",
       "kind": "functional-group",
-      "trophicLevel": 4.08,
+      "trophicLevel": 4.03,
       "functionalRole": "intermediate-consumer",
-      "description": "Fast-growing soft-bodied hunters of midwater and seabed: pelagic and bentho-pelagic squids (Loligo vulgaris, L. forbesi, Illex coindetii, Todarodes sagittatus, Alloteuthis subulata, Todaropsis eblanae) plus octopuses (Octopus vulgaris, Eledone cirrhosa) and cuttlefish/bobtail squids (Sepia spp., Sepiola spp., Rossia macrosoma). Functional group pooling the source's squid (35) and benthic-cephalopod (36) compartments, which the study separated by habitat but which share the same mid-to-upper trophic role; squids eat small fish and large zooplankton, while octopuses and cuttlefish eat mostly bottom predators (64% in the source). Together they are the single biggest prey group for toothed whales and seals (28.5%) and a key food for pelagic sharks. Reported biomass (metrics.biomass) sums 0.120 + 0.055 = 0.175 t/km² (wet weight); ~4.2% squid cannibalism is omitted as self-loops.",
+      "description": "Fast-growing soft-bodied hunters of midwater and seabed: pelagic and bentho-pelagic squids (Loligo vulgaris, L. Functional group pooling the source's squid (35) and benthic-cephalopod (36) compartments, which the study separated by habitat but which share the same mid-to-upper trophic role; squids eat small fish and large zooplankton, while octopuses and cuttlefish eat mostly bottom predators (64% in the source). Main foods in Table 4.A2 after pooling: Bottom predators & scavengers (21.8%), Bottom-feeding demersal fish (19.0%), Bottom filter & deposit feeders (15.9%), Crabs, lobsters, Nephrops & shrimps (10.8%), Pouts & sandeels (9.6%), with smaller shares for other drawn prey. Published trophic level 4.03 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.32 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 88,
-        "y": 74.8
+        "y": 73.8
       },
       "metrics": {
-        "biomass": 0.175
+        "biomass": 0.32
       },
       "alsoKnownAs": [
         "Squid & octopus",
@@ -160,12 +160,12 @@
       "id": "horse-mackerel",
       "displayName": "Atlantic horse mackerel",
       "kind": "species",
-      "trophicLevel": 3.57,
+      "trophicLevel": 3.59,
       "functionalRole": "intermediate-consumer",
-      "description": "Trachurus trachurus — a deep-bodied schooling carangid that was, in 1985, by far the largest fish stock on the Celtic Sea shelf (6.40 t/km²) and its single most important forage fish. Tracked one-to-one as the source's single-species horse-mackerel compartment (27). Feeds almost entirely on large zooplankton such as krill and copepods (71%) and small zooplankton (12%). In 1985 it supplied 46% of the pooled seabird diet, 35% of the hake diet, 12% of the sharks-and-rays diet and 9% of the anglerfish diet; over the following decades its decline coincided with the rise of boarfish and sprat. Reported biomass (metrics.biomass) is the balanced 1985 value in t/km² (wet weight).",
+      "description": "Trachurus trachurus — a deep-bodied schooling carangid that was, in 1985, by far the largest fish stock on the Celtic Sea shelf (6.40 t/km²) and its single most important forage fish. Main foods in Table 4.A2 after pooling: Large zooplankton (70.9%), Small zooplankton (12.3%), Crabs, lobsters, Nephrops & shrimps (5.7%), Pouts & sandeels (4.4%), Blue whiting (1.8%), with smaller shares for other drawn prey. Published trophic level 3.59 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 6.4 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 26,
-        "y": 63.1
+        "y": 63.57
       },
       "metrics": {
         "biomass": 6.4
@@ -182,15 +182,15 @@
       "id": "mackerel",
       "displayName": "Mackerel",
       "kind": "species",
-      "trophicLevel": 3.57,
+      "trophicLevel": 3.58,
       "functionalRole": "intermediate-consumer",
-      "description": "Scomber scombrus — a fast-swimming schooling scombrid that ranges widely across the Celtic Sea shelf. Tracked one-to-one as the source's single-species mackerel compartment (26). Eats large zooplankton (80%, including 52% macrozooplankton and 27% large copepods in the source), small zooplankton (12%) and some blue whiting (5%). Preyed on by sea bass, diving and surface seabirds, hake, rays and sharks. Reported biomass (metrics.biomass) is the balanced 1985 value of 0.951 t/km² (wet weight).",
+      "description": "Scomber scombrus — a fast-swimming schooling scombrid that ranges widely across the Celtic Sea shelf. Main foods in Table 4.A2 after pooling: Large zooplankton (79.1%), Small zooplankton (12.3%), Blue whiting (5.2%), Crabs, lobsters, Nephrops & shrimps (1.5%), Bottom filter & deposit feeders (1.0%), with smaller shares for other drawn prey. Published trophic level 3.58 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.95 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 37,
-        "y": 63.1
+        "y": 63.34
       },
       "metrics": {
-        "biomass": 0.951
+        "biomass": 0.95
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_mackerel"
@@ -204,15 +204,15 @@
       "id": "blue-whiting",
       "displayName": "Blue whiting",
       "kind": "species",
-      "trophicLevel": 3.71,
+      "trophicLevel": 3.73,
       "functionalRole": "intermediate-consumer",
-      "description": "Micromesistius poutassou — a slender, deep-water gadoid of the shelf edge and upper slope. Tracked one-to-one as the source's single-species blue-whiting compartment (30). Feeds almost exclusively on large zooplankton (79%, 73% macrozooplankton in the source). A crucial forage fish for adult hake (22.5% of the adult-hake diet in the source), large predatory demersal fish, rays and juvenile anglerfish. Reported biomass (metrics.biomass) is the balanced 1985 value of 0.475 t/km² (wet weight); 2.6% cannibalism is omitted as a self-loop.",
+      "description": "Micromesistius poutassou — a slender, deep-water gadoid of the shelf edge and upper slope. Main foods in Table 4.A2 after pooling: Large zooplankton (79.0%), Bottom filter & deposit feeders (6.1%), Pouts & sandeels (4.7%), Small zooplankton (2.2%), Bottom predators & scavengers (1.6%), with smaller shares for other drawn prey. Published trophic level 3.73 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.48 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 48,
-        "y": 66.3
+        "y": 66.79
       },
       "metrics": {
-        "biomass": 0.475
+        "biomass": 0.48
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Blue_whiting"
@@ -225,15 +225,15 @@
       "id": "herring",
       "displayName": "Herring",
       "kind": "species",
-      "trophicLevel": 3.35,
+      "trophicLevel": 3.37,
       "functionalRole": "intermediate-consumer",
-      "description": "Clupea harengus — the classic boreal schooling clupeid of the colder northern and central Celtic Sea. Tracked one-to-one as the source's single-species herring compartment (32). Feeds on large copepods and krill (74% combined large zooplankton) and small copepods (21%). Eaten by diving seabirds (gannets, guillemots, puffins), toothed whales and seals, juvenile anglerfish, baleen whales and surface-feeding seabirds. Reported biomass (metrics.biomass) is the balanced 1985 value of 0.921 t/km² (wet weight).",
+      "description": "Clupea harengus — the classic boreal schooling clupeid of the colder northern and central Celtic Sea. Main foods in Table 4.A2 after pooling: Large zooplankton (74.4%), Small zooplankton (21.4%), Bottom filter & deposit feeders (2.1%), Crabs, lobsters, Nephrops & shrimps (1.3%), Bottom predators & scavengers (0.4%), with smaller shares for other drawn prey. Published trophic level 3.37 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.81 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 14,
-        "y": 58.1
+        "y": 58.51
       },
       "metrics": {
-        "biomass": 0.921
+        "biomass": 0.81
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_herring"
@@ -247,30 +247,30 @@
       "id": "small-pelagic-fish",
       "displayName": "Sprat, sardine & small pelagics",
       "kind": "functional-group",
-      "trophicLevel": 3.22,
+      "trophicLevel": 3.24,
       "functionalRole": "intermediate-consumer",
-      "description": "Small and medium schooling plankton-eating fish of the upper water column: European sprat (Sprattus sprattus), European pilchard/sardine (Sardina pilchardus), boarfish (Capros aper), Allis and twaite shads (Alosa spp.), European anchovy (Engraulis encrasicolus), Atlantic saury, sand smelt and chub mackerels. Functional group pooling the source's sprat (29), pilchard (31), boarfish (28) and medium-pelagic-fish (34) compartments — all zooplankton-feeding pelagic fishes of similar small size and trophic level (~3.2) that were initially minor or absent in 1985 before boarfish and sprat expanded later in the study period. Feed mainly on small (47%) and large (36%) zooplankton; eaten by seabirds, whiting, sea bass, sharks, rays and cetaceans. Reported biomass (metrics.biomass) sums 0.261 + 0.311 + 0.151 + 0.173 = 0.896 t/km² (wet weight).",
+      "description": "Small and medium schooling plankton-eating fish of the upper water column: European sprat (Sprattus sprattus), European pilchard/sardine (Sardina pilchardus), boarfish (Capros aper), Allis and twaite shads (Alosa spp.), European anchovy (Engraulis encrasicolus), Atlantic saury, sand smelt and chub mackerels. Functional group pooling the source's sprat (29), pilchard (31), boarfish (28) and medium-pelagic-fish (34) compartments — all zooplankton-feeding pelagic fishes of similar small size and trophic level (~3.2) that were initially minor or absent in 1985 before boarfish and sprat expanded later in the study period. Main foods in Table 4.A2 after pooling: Small zooplankton (46.6%), Large zooplankton (36.5%), Bottom filter & deposit feeders (11.4%), Crabs, lobsters, Nephrops & shrimps (2.7%), Bottom predators & scavengers (2.5%), with smaller shares for other drawn prey. Published trophic level 3.24 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.88 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 24,
-        "y": 55.1
+        "y": 55.48
       },
       "metrics": {
-        "biomass": 0.896
+        "biomass": 0.88
       }
     },
     {
       "id": "large-pelagic-fish",
       "displayName": "Tuna, swordfish & large pelagics",
       "kind": "functional-group",
-      "trophicLevel": 4.29,
+      "trophicLevel": 4.34,
       "functionalRole": "top-consumer",
-      "description": "Large oceanic predators visiting the shelf edge and deeper Celtic Sea: Atlantic bluefin tuna (Thunnus thynnus), albacore (T. alalunga), skipjack and little tunny, Atlantic bonito (Sarda sarda), swordfish (Xiphias gladius), Atlantic pomfret, garfish and golden redfish. Functional group matching the source's single large-pelagic-fish compartment (33). Over half (51.6%) of its modeled diet is imported from feeding outside the Celtic Sea study area (omitted here as an external flow); within the web it eats horse mackerel (11.7%), large zooplankton (11.1%), squid (8.1% of compartment 33) and small pelagics. Reported biomass (metrics.biomass) is the balanced 1985 value of 0.224 t/km² (wet weight); 1.6% cannibalism is omitted as a self-loop.",
+      "description": "Large oceanic predators visiting the shelf edge and deeper Celtic Sea: Atlantic bluefin tuna (Thunnus thynnus), albacore (T. Functional group matching the source's single large-pelagic-fish compartment (33). Main foods in Table 4.A2 after pooling: Atlantic horse mackerel (11.4%), Large zooplankton (10.9%), Squid, octopus & cuttlefish (10.3%), Sprat, sardine & small pelagics (4.2%), Bottom predators & scavengers (4.0%), with smaller shares for other drawn prey. Published trophic level 4.34 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.2 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 22,
-        "y": 79.7
+        "y": 80.82
       },
       "metrics": {
-        "biomass": 0.224
+        "biomass": 0.2
       },
       "alsoKnownAs": [
         "Tuna & swordfish",
@@ -283,13 +283,13 @@
       "kind": "life-stage-group",
       "trophicLevel": 4.08,
       "functionalRole": "top-consumer",
-      "description": "Gadus morhua — the defining predator and fishery of the cold-temperate Celtic Sea, depleted by heavy fishing in the decades after 1985. Life-stage group pooling the source's adult (large, seq 13, TL 4.16) and juvenile (small, seq 14, TL 3.95) cod stanzas, which the source modeled separately to capture ontogenetic diet shifts and cannibalism; merged here per the repo's pooled-stanza convention. Adults eat bottom predators & scavengers (35%), shrimps (18%), pouts (15%) and squid; juveniles eat even more bottom invertebrates (49% carnivorous benthos, 24% shrimps). Pooled diet is led by bottom predators & scavengers (40%) and crabs/lobsters/Nephrops/shrimps (24%). Reported biomass (metrics.biomass) sums 0.075 + 0.024 = 0.099 t/km² (wet weight).",
+      "description": "Gadus morhua — the defining predator and fishery of the cold-temperate Celtic Sea, depleted by heavy fishing in the decades after 1985. Life-stage group pooling the source's adult (large, seq 13, TL 4.16) and juvenile (small, seq 14, TL 3.95) cod stanzas, which the source modeled separately to capture ontogenetic diet shifts and cannibalism; merged here per the repo's pooled-stanza convention. Main foods in Table 4.A2 after pooling: Bottom predators & scavengers (40.4%), Crabs, lobsters, Nephrops & shrimps (24.0%), Pouts & sandeels (12.7%), Bottom-feeding demersal fish (4.8%), Squid, octopus & cuttlefish (4.2%), with smaller shares for other drawn prey. Published trophic level 4.08 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.1 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 80,
-        "y": 74.8
+        "y": 74.94
       },
       "metrics": {
-        "biomass": 0.099
+        "biomass": 0.1
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Atlantic_cod"
@@ -303,15 +303,15 @@
       "id": "hake",
       "displayName": "European hake",
       "kind": "life-stage-group",
-      "trophicLevel": 4.22,
+      "trophicLevel": 4.23,
       "functionalRole": "top-consumer",
-      "description": "Merluccius merluccius — the Celtic Sea's flagship recovery story: after decades of heavy exploitation, hake biomass rebounded roughly five-fold between the mid-2000s and 2016 as fishing mortality fell. Life-stage group pooling the source's adult (large, seq 11, TL 4.47) and juvenile (small, seq 12, TL 4.01) hake stanzas, modeled separately for their distinct diets: adults prey heavily on horse mackerel (36%) and blue whiting (23%), while juveniles eat more krill/macrozooplankton (27%), suprabenthos (23%) and horse mackerel (34%). Pooled diet is led by horse mackerel (35%), bottom filter/deposit feeders & suprabenthos (17%), large zooplankton (15%) and blue whiting (11%). Reported biomass (metrics.biomass) sums 0.096 + 0.052 = 0.149 t/km² (wet weight); 1.2% adult-on-juvenile cannibalism is omitted as a self-loop.",
+      "description": "Merluccius merluccius — the Celtic Sea's flagship recovery story: after decades of heavy exploitation, hake biomass rebounded roughly five-fold between the mid-2000s and 2016 as fishing mortality fell. Life-stage group pooling the source's adult (large, seq 11, TL 4.47) and juvenile (small, seq 12, TL 4.01) hake stanzas, modeled separately for their distinct diets: adults prey heavily on horse mackerel (36%) and blue whiting (23%), while juveniles eat more krill/macrozooplankton (27%), suprabenthos (23%) and horse mackerel (34%). Main foods in Table 4.A2 after pooling: Atlantic horse mackerel (34.6%), Bottom filter & deposit feeders (16.7%), Large zooplankton (14.6%), Blue whiting (11.1%), Pouts & sandeels (7.4%), with smaller shares for other drawn prey. Published trophic level 4.23 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.15 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 40,
-        "y": 78.1
+        "y": 78.36
       },
       "metrics": {
-        "biomass": 0.149
+        "biomass": 0.15
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/European_hake"
@@ -325,15 +325,15 @@
       "id": "anglerfish",
       "displayName": "Anglerfish",
       "kind": "life-stage-group",
-      "trophicLevel": 4.59,
+      "trophicLevel": 4.6,
       "functionalRole": "top-consumer",
-      "description": "Lophius piscatorius (angler/monkfish) and L. budegassa (blackbellied angler) — large ambush predators lying camouflaged on the shelf seabed, among the highest-trophic-level fishes in the web (TL 4.59). Life-stage group pooling the source's adult (large, seq 9, TL 4.64) and juvenile (small, seq 10, TL 4.46) anglerfish stanzas, created as a new multi-stanza group in this study from EATME stomach-content evidence. Both stanzas rely heavily on pouts (27% combined pouts & sandeels) and smaller bottom fish (20%), plus horse mackerel (9%) and herring (6%). Reported biomass (metrics.biomass) sums 0.258 + 0.040 = 0.298 t/km² (wet weight); ~15.3% of the pooled diet is imported from outside the study area (17.8% juvenile, 14.2% adult) and is omitted as an external flow.",
+      "description": "Lophius piscatorius (angler/monkfish) and L. Life-stage group pooling the source's adult (large, seq 9, TL 4.64) and juvenile (small, seq 10, TL 4.46) anglerfish stanzas, created as a new multi-stanza group in this study from EATME stomach-content evidence. Main foods in Table 4.A2 after pooling: Pouts & sandeels (26.9%), Bottom-feeding demersal fish (21.0%), Atlantic horse mackerel (9.0%), Herring (5.3%), Sea bass, whiting & large demersal predators (4.8%), with smaller shares for other drawn prey. Published trophic level 4.60 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.3 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 67,
-        "y": 86.6
+        "y": 86.89
       },
       "metrics": {
-        "biomass": 0.298
+        "biomass": 0.3
       },
       "externalLinks": {
         "wikipedia": "https://en.wikipedia.org/wiki/Lophius_piscatorius"
@@ -348,15 +348,15 @@
       "id": "pouts-and-sandeels",
       "displayName": "Pouts & sandeels",
       "kind": "functional-group",
-      "trophicLevel": 3.53,
+      "trophicLevel": 3.54,
       "functionalRole": "intermediate-consumer",
-      "description": "The small demersal forage fishes of the Celtic Sea floor and lower water column: pouting/bib (Trisopterus luscus), Norway pout (T. esmarkii) and poor cod (T. minutus), together with sandeels (Hyperoplus spp., Ammodytes tobianus, Gymnammodytes semisquamatus), silvery pout, silvery lightfish, bogue, red bandfish and snipefish. Functional group pooling the source's pouts (17) and suprabenthivorous-demersal-fish (24) compartments — both are small (<30–40 cm) bottom-associated fishes that convert zooplankton (66% combined) and benthic prey (24%) into food for larger predators. They are the #1 prey of anglerfish (27%), squid (22% of squid diets) and piscivorous demersal fish (21%), and a major food of toothed whales and seals (22%). Reported biomass (metrics.biomass) sums 1.003 + 0.580 = 1.583 t/km² (wet weight); ~2.1% internal predation is omitted as self-loops.",
+      "description": "The small demersal forage fishes of the Celtic Sea floor and lower water column: pouting/bib (Trisopterus luscus), Norway pout (T. Functional group pooling the source's pouts (17) and suprabenthivorous-demersal-fish (24) compartments — both are small (<30–40 cm) bottom-associated fishes that convert zooplankton (66% combined) and benthic prey (24%) into food for larger predators. Main foods in Table 4.A2 after pooling: Large zooplankton (44.9%), Small zooplankton (19.9%), Bottom filter & deposit feeders (16.9%), Crabs, lobsters, Nephrops & shrimps (7.7%), Bottom predators & scavengers (6.5%), with smaller shares for other drawn prey. Published trophic level 3.54 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 1.43 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 59,
-        "y": 62.2
+        "y": 62.39
       },
       "metrics": {
-        "biomass": 1.583
+        "biomass": 1.43
       },
       "alsoKnownAs": [
         "Pouting",
@@ -371,13 +371,13 @@
       "kind": "functional-group",
       "trophicLevel": 3.32,
       "functionalRole": "intermediate-consumer",
-      "description": "Common sole (Solea solea) and European plaice (Pleuronectes platessa) — two iconic flatfish of the Celtic Sea's sandy and muddy shallows. Functional group pooling the source's sole (19) and plaice (20) compartments: the study notes that the two have nearly identical benthic diets and trophic levels (3.31 and 3.32) but differ in thermal affinity (warm-water Lusitanian sole vs cold-water boreal plaice). Together they take 79% of their food from bottom filter & deposit feeders (68% and 51% suspension/surface-deposit feeders in the source, plus burrowing prey for plaice) and 18% from bottom predators & scavengers. Reported biomass (metrics.biomass) sums 0.046 + 0.043 = 0.089 t/km² (wet weight).",
+      "description": "Common sole (Solea solea) and European plaice (Pleuronectes platessa) — two iconic flatfish of the Celtic Sea's sandy and muddy shallows. Functional group pooling the source's sole (19) and plaice (20) compartments: the study notes that the two have nearly identical benthic diets and trophic levels (3.31 and 3.32) but differ in thermal affinity (warm-water Lusitanian sole vs cold-water boreal plaice). Main foods in Table 4.A2 after pooling: Bottom filter & deposit feeders (78.7%), Bottom predators & scavengers (17.5%), Squid, octopus & cuttlefish (2.3%), Crabs, lobsters, Nephrops & shrimps (0.9%), Large zooplankton (0.3%), with smaller shares for other drawn prey. Published trophic level 3.32 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.09 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 62,
-        "y": 57.4
+        "y": 57.36
       },
       "metrics": {
-        "biomass": 0.089
+        "biomass": 0.09
       },
       "alsoKnownAs": [
         "Common sole",
@@ -390,30 +390,30 @@
       "id": "benthivorous-demersal-fish",
       "displayName": "Bottom-feeding demersal fish",
       "kind": "functional-group",
-      "trophicLevel": 3.56,
+      "trophicLevel": 3.55,
       "functionalRole": "intermediate-consumer",
-      "description": "The diverse community of medium and small bottom-feeding demersal fishes: haddock (Melanogrammus aeglefinus), megrim (Lepidorhombus whiffiagonis), red gurnard, tub gurnard, grey gurnard, red mullet (Mullus surmuletus), blackspot seabream, common dab, lemon sole, witch flounder, European flounder, dragonets, gobies, blennies, wrasses and other small (<30 cm) benthic fishes. Functional group pooling the source's haddock (16), megrim (18), epibenthivorous-demersal-fish (22), endobenthivorous-demersal-fish (23) and small-benthivorous-demersal-fish (25) compartments — the study's bottom-invertebrate-feeding demersal guilds, which share a diet dominated by seafloor invertebrates (48% filter/deposit feeders and suprabenthos, 15% carnivorous benthos) plus zooplankton (17%) and crustaceans (6%). Important prey for anglerfish, large piscivorous demersal fish, sharks and baleen whales. Reported biomass (metrics.biomass) sums the five compartments' standing stocks to 1.649 t/km² (wet weight); ~6.9% internal predation (e.g. epibenthivorous fish eating small benthivorous fish) is omitted as self-loops.",
+      "description": "The diverse community of medium and small bottom-feeding demersal fishes: haddock (Melanogrammus aeglefinus), megrim (Lepidorhombus whiffiagonis), red gurnard, tub gurnard, grey gurnard, red mullet (Mullus surmuletus), blackspot seabream, common dab, lemon sole, witch flounder, European flounder, dragonets, gobies, blennies, wrasses and other small (<30 cm) benthic fishes. Functional group pooling the source's haddock (16), megrim (18), epibenthivorous-demersal-fish (22), endobenthivorous-demersal-fish (23) and small-benthivorous-demersal-fish (25) compartments — the study's bottom-invertebrate-feeding demersal guilds, which share a diet dominated by seafloor invertebrates (48% filter/deposit feeders and suprabenthos, 15% carnivorous benthos) plus zooplankton (17%) and crustaceans (6%). Main foods in Table 4.A2 after pooling: Bottom filter & deposit feeders (49.3%), Large zooplankton (19.7%), Bottom predators & scavengers (13.9%), Crabs, lobsters, Nephrops & shrimps (5.0%), Small zooplankton (2.0%), with smaller shares for other drawn prey. Published trophic level 3.55 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 1.96 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 70,
-        "y": 62.9
+        "y": 62.66
       },
       "metrics": {
-        "biomass": 1.649
+        "biomass": 1.96
       }
     },
     {
       "id": "piscivorous-demersal-fish",
       "displayName": "Sea bass, whiting & large demersal predators",
       "kind": "functional-group",
-      "trophicLevel": 4.34,
+      "trophicLevel": 4.36,
       "functionalRole": "top-consumer",
-      "description": "Fish-eating predators of the demersal and coastal zone: European sea bass (Dicentrarchus labrax), whiting (Merlangius merlangus), and the large predatory demersal fishes — European conger (Conger conger), pollack, saithe, ling (Molva molva), turbot, brill, John Dory, halibut, Atlantic wolffish and angler-adjacent large predators. Functional group pooling the source's sea-bass (8), whiting (15) and piscivorous-demersal-fish (21) compartments — medium-to-large predators (>60 cm for the large guild, TL 4.17–4.41) that feed on small demersal fishes (33% pouts & sandeels and bottom-feeding demersal fish combined), horse mackerel (11%), crustaceans (9%), blue whiting (9%) and small pelagics (6%). Reported biomass (metrics.biomass) sums 0.049 + 0.115 + 0.312 = 0.476 t/km² (wet weight); ~2.8% internal predation (e.g. large demersal fish eating sea bass/whiting) is omitted as self-loops.",
+      "description": "Fish-eating predators of the demersal and coastal zone: European sea bass (Dicentrarchus labrax), whiting (Merlangius merlangus), and the large predatory demersal fishes — European conger (Conger conger), pollack, saithe, ling (Molva molva), turbot, brill, John Dory, halibut, Atlantic wolffish and angler-adjacent large predators. Functional group pooling the source's sea-bass (8), whiting (15) and piscivorous-demersal-fish (21) compartments — medium-to-large predators (>60 cm for the large guild, TL 4.17–4.41) that feed on small demersal fishes (33% pouts & sandeels and bottom-feeding demersal fish combined), horse mackerel (11%), crustaceans (9%), blue whiting (9%) and small pelagics (6%). Main foods in Table 4.A2 after pooling: Pouts & sandeels (20.4%), Bottom-feeding demersal fish (12.9%), Atlantic horse mackerel (10.9%), Crabs, lobsters, Nephrops & shrimps (8.2%), Blue whiting (7.6%), with smaller shares for other drawn prey. Published trophic level 4.36 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.55 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 55,
-        "y": 80.8
+        "y": 81.36
       },
       "metrics": {
-        "biomass": 0.476
+        "biomass": 0.55
       },
       "alsoKnownAs": [
         "European sea bass",
@@ -426,15 +426,15 @@
       "id": "seabirds",
       "displayName": "Seabirds",
       "kind": "functional-group",
-      "trophicLevel": 4.05,
+      "trophicLevel": 4.15,
       "functionalRole": "top-consumer",
-      "description": "The Celtic Sea's fish-eating and scavenging seabirds: plunge- and pursuit-diving auks and gannets — northern gannet (Morus bassanus), common guillemot (Uria aalge), razorbill (Alca torda) and Atlantic puffin (Fratercula arctica) — together with surface-feeding gulls and kittiwakes (Larus argentatus, L. michahellis, L. fuscus, L. marinus, Rissa tridactyla). Functional group pooling the source's diving-seabird (1) and surface-feeding-seabird (2) compartments, which differ mainly in how they take prey and in gulls' heavier use of fishery discards. Pooled diet is dominated by horse mackerel (46%), small pelagics such as sardine and sprat (14%), fishery discards (13%) and herring (10%). Reported biomass (metrics.biomass) sums 0.001 + 0.002 = 0.003 t/km² (wet weight; very small standing biomass relative to their high consumption rate).",
+      "description": "The Celtic Sea's fish-eating and scavenging seabirds: plunge- and pursuit-diving auks and gannets — northern gannet (Morus bassanus), common guillemot (Uria aalge), razorbill (Alca torda) and Atlantic puffin (Fratercula arctica) — together with surface-feeding gulls and kittiwakes (Larus argentatus, L. Functional group pooling the source's diving-seabird (1) and surface-feeding-seabird (2) compartments, which differ mainly in how they take prey and in gulls' heavier use of fishery discards. Main foods in Table 4.A2 after pooling: Atlantic horse mackerel (48.7%), Sprat, sardine & small pelagics (13.8%), Herring (11.4%), Detritus (10.6%), Large zooplankton (5.6%), with smaller shares for other drawn prey. Published trophic level 4.15 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 10,
-        "y": 74.1
+        "y": 76.51
       },
       "metrics": {
-        "biomass": 0.003
+        "biomass": 0.0
       },
       "alsoKnownAs": [
         "Gannets",
@@ -446,30 +446,30 @@
       "id": "toothed-whales-and-seals",
       "displayName": "Toothed whales & seals",
       "kind": "functional-group",
-      "trophicLevel": 4.79,
+      "trophicLevel": 4.88,
       "functionalRole": "top-consumer",
-      "description": "The top marine mammal predators of the Celtic Sea: harbour porpoise (Phocoena phocoena), common, striped, bottlenose, Risso's, white-beaked and white-sided dolphins, pilot whales, killer whale (Orcinus orca), false killer whale, beaked whales and pygmy/dwarf sperm whales, together with grey seal (Halichoerus grypus) and harbour seal (Phoca vitulina). Functional group matching the source's combined toothed-cetacean/seal compartment (4), the highest-trophic-level group in the ecosystem (TL 4.79). Feeds mainly on squid, octopus and cuttlefish (28.5%), pouts and sandeels (22%), small pelagic fish (10%) and herring (9%). Reported biomass (metrics.biomass) is the balanced 1985 value of 0.033 t/km² (wet weight); 4.3% imported diet from outside the area is omitted as an external flow.",
+      "description": "The top marine mammal predators of the Celtic Sea: harbour porpoise (Phocoena phocoena), common, striped, bottlenose, Risso's, white-beaked and white-sided dolphins, pilot whales, killer whale (Orcinus orca), false killer whale, beaked whales and pygmy/dwarf sperm whales, together with grey seal (Halichoerus grypus) and harbour seal (Phoca vitulina). Functional group matching the source's combined toothed-cetacean/seal compartment (4), the highest-trophic-level group in the ecosystem (TL 4.79). Main foods in Table 4.A2 after pooling: Squid, octopus & cuttlefish (56.3%), Pouts & sandeels (8.0%), Bottom-feeding demersal fish (7.9%), Sprat, sardine & small pelagics (6.2%), Herring (5.5%), with smaller shares for other drawn prey. Published trophic level 4.88 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.03 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 92,
-        "y": 91.2
+        "y": 93.24
       },
       "metrics": {
-        "biomass": 0.033
+        "biomass": 0.03
       }
     },
     {
       "id": "baleen-whales",
       "displayName": "Baleen whales",
       "kind": "functional-group",
-      "trophicLevel": 3.59,
+      "trophicLevel": 3.63,
       "functionalRole": "top-consumer",
-      "description": "The great filter-feeding whales of the Celtic Sea: minke whale (Balaenoptera acutorostrata), humpback whale (Megaptera novaeangliae), sei whale (B. borealis), fin whale (B. physalus) and blue whale (B. musculus). Functional group matching the source's single baleen-whale compartment (3). Lunge- and skim-feed on zooplankton — large copepods, krill and small copepods make up 70% of their diet — supplemented by small schooling and bottom fish such as herring (8%) and bottom-feeding demersal fish (11%). Reported biomass (metrics.biomass) is the balanced 1985 value of 0.065 t/km² (wet weight).",
+      "description": "The great filter-feeding whales of the Celtic Sea: minke whale (Balaenoptera acutorostrata), humpback whale (Megaptera novaeangliae), sei whale (B. Functional group matching the source's single baleen-whale compartment (3). Main foods in Table 4.A2 after pooling: Large zooplankton (37.5%), Small zooplankton (29.9%), Bottom-feeding demersal fish (16.9%), Herring (7.6%), Squid, octopus & cuttlefish (5.3%), with smaller shares for other drawn prey. Published trophic level 3.63 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.07 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 4,
-        "y": 63.6
+        "y": 64.49
       },
       "metrics": {
-        "biomass": 0.065
+        "biomass": 0.07
       },
       "alsoKnownAs": [
         "Mysticetes"
@@ -479,15 +479,15 @@
       "id": "sharks-and-rays",
       "displayName": "Sharks, skates & rays",
       "kind": "functional-group",
-      "trophicLevel": 4.24,
+      "trophicLevel": 4.23,
       "functionalRole": "top-consumer",
-      "description": "All chondrichthyans of the Celtic Sea: oceanic and shelf sharks — porbeagle (Lamna nasus), blue shark (Prionace glauca), shortfin mako (Isurus oxyrinchus), thresher (Alopias vulpinus), tope (Galeorhinus galeus) and bluntnose sixgill shark — plus fish-eating demersal skates and sharks (spurdog Squalus acanthias, angelshark Squatina squatina, blue/white skate, marbled electric ray) and bottom-feeding rays and catsharks (thornback, spotted, blonde, cuckoo and undulate rays, small-spotted and nursehound catsharks, common stingray and eagle ray). Functional group pooling the source's pelagic-shark (5), piscivorous-demersal-elasmobranch (6) and benthivorous-demersal-elasmobranch (7) compartments into one chondrichthyan apex/mesopredator node (pooled TL 4.24). Pooled diet spans bottom predators & scavengers (18%), pouts & sandeels (15%), horse mackerel (12%), crustaceans (9%) and squid (8%). Reported biomass (metrics.biomass) sums 0.161 + 0.155 + 0.220 = 0.536 t/km² (wet weight).",
+      "description": "All chondrichthyans of the Celtic Sea: oceanic and shelf sharks — porbeagle (Lamna nasus), blue shark (Prionace glauca), shortfin mako (Isurus oxyrinchus), thresher (Alopias vulpinus), tope (Galeorhinus galeus) and bluntnose sixgill shark — plus fish-eating demersal skates and sharks (spurdog Squalus acanthias, angelshark Squatina squatina, blue/white skate, marbled electric ray) and bottom-feeding rays and catsharks (thornback, spotted, blonde, cuckoo and undulate rays, small-spotted and nursehound catsharks, common stingray and eagle ray). Functional group pooling the source's pelagic-shark (5), piscivorous-demersal-elasmobranch (6) and benthivorous-demersal-elasmobranch (7) compartments into one chondrichthyan apex/mesopredator node (pooled TL 4.24). Main foods in Table 4.A2 after pooling: Bottom predators & scavengers (19.4%), Pouts & sandeels (14.1%), Atlantic horse mackerel (12.6%), Squid, octopus & cuttlefish (9.7%), Crabs, lobsters, Nephrops & shrimps (9.4%), with smaller shares for other drawn prey. Published trophic level 4.23 from Table 4.A4, consumption-weighted where compartments are pooled. Biomass 0.49 t/km² wet weight, summed across pooled compartments.",
       "layout": {
         "x": 80,
-        "y": 78.5
+        "y": 78.33
       },
       "metrics": {
-        "biomass": 0.536
+        "biomass": 0.49
       },
       "alsoKnownAs": [
         "Elasmobranchs"
@@ -496,54 +496,39 @@
   ],
   "edges": [
     {
-      "prey": "phytoplankton",
-      "predator": "detritus",
-      "weight": 0.05
+      "prey": "anglerfish",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000435
     },
     {
-      "prey": "detritus",
-      "predator": "small-zooplankton",
-      "weight": 0.168
+      "prey": "anglerfish",
+      "predator": "cod",
+      "weight": 0.002016
     },
     {
-      "prey": "phytoplankton",
-      "predator": "small-zooplankton",
-      "weight": 0.782
+      "prey": "anglerfish",
+      "predator": "hake",
+      "weight": 0.003377
     },
     {
-      "prey": "detritus",
-      "predator": "benthic-filter-and-deposit-feeders",
-      "weight": 0.66
+      "prey": "anglerfish",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.001557
     },
     {
-      "prey": "phytoplankton",
-      "predator": "benthic-filter-and-deposit-feeders",
-      "weight": 0.261
+      "prey": "anglerfish",
+      "predator": "sharks-and-rays",
+      "weight": 0.00144
     },
     {
-      "prey": "small-zooplankton",
-      "predator": "benthic-filter-and-deposit-feeders",
-      "weight": 0.013
+      "prey": "anglerfish",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.029
     },
     {
       "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "large-zooplankton",
-      "weight": 0.054
-    },
-    {
-      "prey": "detritus",
-      "predator": "large-zooplankton",
-      "weight": 0.122
-    },
-    {
-      "prey": "phytoplankton",
-      "predator": "large-zooplankton",
-      "weight": 0.443
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "large-zooplankton",
-      "weight": 0.325
+      "predator": "anglerfish",
+      "weight": 0.015314
     },
     {
       "prey": "benthic-filter-and-deposit-feeders",
@@ -551,404 +536,9 @@
       "weight": 0.532
     },
     {
-      "prey": "detritus",
-      "predator": "benthic-predators-and-scavengers",
-      "weight": 0.397
-    },
-    {
-      "prey": "phytoplankton",
-      "predator": "benthic-predators-and-scavengers",
-      "weight": 0.012
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "commercial-crustaceans",
-      "weight": 0.417
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "commercial-crustaceans",
-      "weight": 0.198
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "commercial-crustaceans",
-      "weight": 0.004
-    },
-    {
-      "prey": "detritus",
-      "predator": "commercial-crustaceans",
-      "weight": 0.169
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "commercial-crustaceans",
-      "weight": 0.045
-    },
-    {
-      "prey": "phytoplankton",
-      "predator": "commercial-crustaceans",
-      "weight": 0.012
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "commercial-crustaceans",
-      "weight": 0.121
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "small-pelagic-fish",
-      "weight": 0.115
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "small-pelagic-fish",
-      "weight": 0.025
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "small-pelagic-fish",
-      "weight": 0.027
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "small-pelagic-fish",
-      "weight": 0.364
-    },
-    {
-      "prey": "phytoplankton",
-      "predator": "small-pelagic-fish",
-      "weight": 0.001
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "small-pelagic-fish",
-      "weight": 0.467
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "sole-and-plaice",
-      "weight": 0.79
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "sole-and-plaice",
-      "weight": 0.176
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "sole-and-plaice",
-      "weight": 0.021
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "sole-and-plaice",
-      "weight": 0.009
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "sole-and-plaice",
-      "weight": 0.004
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "sole-and-plaice",
-      "weight": 0.002
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "herring",
-      "weight": 0.021
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "herring",
-      "weight": 0.004
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "herring",
-      "weight": 0.013
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "herring",
-      "weight": 0.745
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "herring",
-      "weight": 0.002
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "herring",
-      "weight": 0.214
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.162
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.062
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.014
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.076
-    },
-    {
-      "prey": "detritus",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.004
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.001
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.449
-    },
-    {
-      "prey": "mackerel",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.001
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.001
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "pouts-and-sandeels",
-      "weight": 0.209
-    },
-    {
-      "prey": "anglerfish",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.001
-    },
-    {
       "prey": "benthic-filter-and-deposit-feeders",
       "predator": "benthivorous-demersal-fish",
-      "weight": 0.484
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.153
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.003
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.003
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.06
-    },
-    {
-      "prey": "herring",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.001
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.009
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.167
-    },
-    {
-      "prey": "mackerel",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.001
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.001
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.021
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.003
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "benthivorous-demersal-fish",
-      "weight": 0.025
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "horse-mackerel",
-      "weight": 0.005
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "horse-mackerel",
-      "weight": 0.008
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "horse-mackerel",
-      "weight": 0.003
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "horse-mackerel",
-      "weight": 0.019
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "horse-mackerel",
-      "weight": 0.006
-    },
-    {
-      "prey": "cod",
-      "predator": "horse-mackerel",
-      "weight": 0.001
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "horse-mackerel",
-      "weight": 0.058
-    },
-    {
-      "prey": "hake",
-      "predator": "horse-mackerel",
-      "weight": 0.001
-    },
-    {
-      "prey": "herring",
-      "predator": "horse-mackerel",
-      "weight": 0.008
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "horse-mackerel",
-      "weight": 0.711
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "horse-mackerel",
-      "weight": 0.006
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "horse-mackerel",
-      "weight": 0.044
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "horse-mackerel",
-      "weight": 0.008
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "horse-mackerel",
-      "weight": 0.124
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "mackerel",
-      "weight": 0.01
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "mackerel",
-      "weight": 0.052
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "mackerel",
-      "weight": 0.001
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "mackerel",
-      "weight": 0.015
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "mackerel",
-      "weight": 0.795
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "mackerel",
-      "weight": 0.004
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "mackerel",
-      "weight": 0.123
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "baleen-whales",
-      "weight": 0.108
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "baleen-whales",
-      "weight": 0.056
-    },
-    {
-      "prey": "herring",
-      "predator": "baleen-whales",
-      "weight": 0.079
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "baleen-whales",
-      "weight": 0.389
-    },
-    {
-      "prey": "mackerel",
-      "predator": "baleen-whales",
-      "weight": 0.02
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "baleen-whales",
-      "weight": 0.031
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "baleen-whales",
-      "weight": 0.009
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "baleen-whales",
-      "weight": 0.31
+      "weight": 0.493444
     },
     {
       "prey": "benthic-filter-and-deposit-feeders",
@@ -956,19 +546,394 @@
       "weight": 0.061
     },
     {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "cephalopods",
+      "weight": 0.158844
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "cod",
+      "weight": 0.038125
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "commercial-crustaceans",
+      "weight": 0.417155
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "hake",
+      "weight": 0.167136
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "herring",
+      "weight": 0.021
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "horse-mackerel",
+      "weight": 0.005
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "large-pelagic-fish",
+      "weight": 0.004
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "large-zooplankton",
+      "weight": 0.053622
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "mackerel",
+      "weight": 0.01
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.036866
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.169009
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "sharks-and-rays",
+      "weight": 0.024105
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "small-pelagic-fish",
+      "weight": 0.114328
+    },
+    {
+      "prey": "benthic-filter-and-deposit-feeders",
+      "predator": "sole-and-plaice",
+      "weight": 0.787049
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "anglerfish",
+      "weight": 0.008233
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.13862
+    },
+    {
       "prey": "benthic-predators-and-scavengers",
       "predator": "blue-whiting",
       "weight": 0.016
     },
     {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "cephalopods",
+      "weight": 0.217625
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "cod",
+      "weight": 0.404062
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "commercial-crustaceans",
+      "weight": 0.198769
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "hake",
+      "weight": 0.006328
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "herring",
+      "weight": 0.004
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "horse-mackerel",
+      "weight": 0.008
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "large-pelagic-fish",
+      "weight": 0.04
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.018159
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.064837
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "sharks-and-rays",
+      "weight": 0.193857
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "small-pelagic-fish",
+      "weight": 0.024904
+    },
+    {
+      "prey": "benthic-predators-and-scavengers",
+      "predator": "sole-and-plaice",
+      "weight": 0.17499
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "anglerfish",
+      "weight": 0.210453
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "baleen-whales",
+      "weight": 0.169
+    },
+    {
       "prey": "benthivorous-demersal-fish",
       "predator": "blue-whiting",
-      "weight": 0.014
+      "weight": 0.005
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.190062
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "cod",
+      "weight": 0.048094
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "commercial-crustaceans",
+      "weight": 3.2e-05
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "hake",
+      "weight": 0.018
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "horse-mackerel",
+      "weight": 0.002
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "large-pelagic-fish",
+      "weight": 0.029
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.129006
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.012747
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "seabirds",
+      "weight": 0.036289
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "sharks-and-rays",
+      "weight": 0.052027
+    },
+    {
+      "prey": "benthivorous-demersal-fish",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.079
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "anglerfish",
+      "weight": 0.040628
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.002237
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "cephalopods",
+      "weight": 0.009625
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "cod",
+      "weight": 0.009391
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "hake",
+      "weight": 0.111423
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "horse-mackerel",
+      "weight": 0.018
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "mackerel",
+      "weight": 0.052
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.076014
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "sharks-and-rays",
+      "weight": 0.038518
+    },
+    {
+      "prey": "blue-whiting",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.018
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "anglerfish",
+      "weight": 0.046453
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "baleen-whales",
+      "weight": 0.053
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.009747
     },
     {
       "prey": "cephalopods",
       "predator": "blue-whiting",
-      "weight": 0.004
+      "weight": 0.015
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "cod",
+      "weight": 0.041953
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "commercial-crustaceans",
+      "weight": 0.000983
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "hake",
+      "weight": 0.006426
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "herring",
+      "weight": 0.002
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "horse-mackerel",
+      "weight": 0.01
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "large-pelagic-fish",
+      "weight": 0.103
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "mackerel",
+      "weight": 0.006
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.064751
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.000841
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sharks-and-rays",
+      "weight": 0.096737
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "small-pelagic-fish",
+      "weight": 0.000678
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "sole-and-plaice",
+      "weight": 0.022961
+    },
+    {
+      "prey": "cephalopods",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.563
+    },
+    {
+      "prey": "cod",
+      "predator": "anglerfish",
+      "weight": 0.008227
+    },
+    {
+      "prey": "cod",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000323
+    },
+    {
+      "prey": "cod",
+      "predator": "horse-mackerel",
+      "weight": 0.001
+    },
+    {
+      "prey": "cod",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.004672
+    },
+    {
+      "prey": "cod",
+      "predator": "sharks-and-rays",
+      "weight": 0.002079
+    },
+    {
+      "prey": "cod",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.001
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "anglerfish",
+      "weight": 0.028535
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.049798
     },
     {
       "prey": "commercial-crustaceans",
@@ -976,669 +941,754 @@
       "weight": 0.013
     },
     {
-      "prey": "large-zooplankton",
-      "predator": "blue-whiting",
-      "weight": 0.792
+      "prey": "commercial-crustaceans",
+      "predator": "cephalopods",
+      "weight": 0.108469
     },
     {
-      "prey": "pouts-and-sandeels",
-      "predator": "blue-whiting",
-      "weight": 0.048
+      "prey": "commercial-crustaceans",
+      "predator": "cod",
+      "weight": 0.240141
     },
     {
-      "prey": "small-pelagic-fish",
-      "predator": "blue-whiting",
-      "weight": 0.005
+      "prey": "commercial-crustaceans",
+      "predator": "hake",
+      "weight": 0.038019
     },
     {
-      "prey": "small-zooplankton",
-      "predator": "blue-whiting",
-      "weight": 0.022
+      "prey": "commercial-crustaceans",
+      "predator": "herring",
+      "weight": 0.013
     },
     {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "seabirds",
-      "weight": 0.025
+      "prey": "commercial-crustaceans",
+      "predator": "horse-mackerel",
+      "weight": 0.057
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "large-pelagic-fish",
+      "weight": 0.011
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "mackerel",
+      "weight": 0.015
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.08203
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.077391
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "sharks-and-rays",
+      "weight": 0.09381
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "small-pelagic-fish",
+      "weight": 0.027376
+    },
+    {
+      "prey": "commercial-crustaceans",
+      "predator": "sole-and-plaice",
+      "weight": 0.009087
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-filter-and-deposit-feeders",
+      "weight": 0.685725
+    },
+    {
+      "prey": "detritus",
+      "predator": "benthic-predators-and-scavengers",
+      "weight": 0.397
+    },
+    {
+      "prey": "detritus",
+      "predator": "commercial-crustaceans",
+      "weight": 0.16874
+    },
+    {
+      "prey": "detritus",
+      "predator": "large-zooplankton",
+      "weight": 0.121435
+    },
+    {
+      "prey": "detritus",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.004056
     },
     {
       "prey": "detritus",
       "predator": "seabirds",
-      "weight": 0.129
-    },
-    {
-      "prey": "herring",
-      "predator": "seabirds",
-      "weight": 0.103
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "seabirds",
-      "weight": 0.463
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "seabirds",
-      "weight": 0.077
-    },
-    {
-      "prey": "mackerel",
-      "predator": "seabirds",
-      "weight": 0.043
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "seabirds",
-      "weight": 0.139
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "seabirds",
-      "weight": 0.021
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "cephalopods",
-      "weight": 0.025
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "cephalopods",
-      "weight": 0.203
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "cephalopods",
-      "weight": 0.067
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "cephalopods",
-      "weight": 0.017
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "cephalopods",
-      "weight": 0.102
-    },
-    {
-      "prey": "hake",
-      "predator": "cephalopods",
-      "weight": 0.001
-    },
-    {
-      "prey": "herring",
-      "predator": "cephalopods",
-      "weight": 0.011
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "cephalopods",
-      "weight": 0.059
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "cephalopods",
-      "weight": 0.163
-    },
-    {
-      "prey": "mackerel",
-      "predator": "cephalopods",
-      "weight": 0.006
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "cephalopods",
-      "weight": 0.003
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "cephalopods",
-      "weight": 0.238
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "cephalopods",
-      "weight": 0.018
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "cephalopods",
-      "weight": 0.046
-    },
-    {
-      "prey": "anglerfish",
-      "predator": "cod",
-      "weight": 0.002
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "cod",
-      "weight": 0.036
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "cod",
-      "weight": 0.403
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "cod",
-      "weight": 0.065
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "cod",
-      "weight": 0.009
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "cod",
-      "weight": 0.045
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "cod",
-      "weight": 0.237
-    },
-    {
-      "prey": "hake",
-      "predator": "cod",
-      "weight": 0.002
-    },
-    {
-      "prey": "herring",
-      "predator": "cod",
-      "weight": 0.011
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "cod",
-      "weight": 0.01
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "cod",
-      "weight": 0.01
-    },
-    {
-      "prey": "mackerel",
-      "predator": "cod",
-      "weight": 0.006
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "cod",
-      "weight": 0.006
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "cod",
-      "weight": 0.118
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "cod",
-      "weight": 0.014
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "cod",
-      "weight": 0.012
-    },
-    {
-      "prey": "sole-and-plaice",
-      "predator": "cod",
-      "weight": 0.014
-    },
-    {
-      "prey": "anglerfish",
-      "predator": "hake",
-      "weight": 0.003
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "hake",
-      "weight": 0.169
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "hake",
-      "weight": 0.006
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "hake",
-      "weight": 0.023
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "hake",
-      "weight": 0.109
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "hake",
-      "weight": 0.006
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "hake",
-      "weight": 0.037
-    },
-    {
-      "prey": "herring",
-      "predator": "hake",
-      "weight": 0.017
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "hake",
-      "weight": 0.346
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "hake",
-      "weight": 0.149
-    },
-    {
-      "prey": "mackerel",
-      "predator": "hake",
-      "weight": 0.015
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "hake",
-      "weight": 0.001
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "hake",
-      "weight": 0.074
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "hake",
-      "weight": 0.031
-    },
-    {
-      "prey": "anglerfish",
-      "predator": "sharks-and-rays",
-      "weight": 0.002
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "sharks-and-rays",
-      "weight": 0.022
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "sharks-and-rays",
-      "weight": 0.183
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "sharks-and-rays",
-      "weight": 0.066
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "sharks-and-rays",
-      "weight": 0.036
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "sharks-and-rays",
-      "weight": 0.079
-    },
-    {
-      "prey": "cod",
-      "predator": "sharks-and-rays",
-      "weight": 0.003
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "sharks-and-rays",
-      "weight": 0.094
+      "weight": 0.105797
     },
     {
       "prey": "detritus",
       "predator": "sharks-and-rays",
-      "weight": 0.004
+      "weight": 0.004166
     },
     {
-      "prey": "herring",
-      "predator": "sharks-and-rays",
-      "weight": 0.04
+      "prey": "detritus",
+      "predator": "small-zooplankton",
+      "weight": 0.215477
     },
     {
-      "prey": "horse-mackerel",
-      "predator": "sharks-and-rays",
-      "weight": 0.123
+      "prey": "hake",
+      "predator": "anglerfish",
+      "weight": 0.004767
     },
     {
-      "prey": "large-pelagic-fish",
-      "predator": "sharks-and-rays",
-      "weight": 0.009
+      "prey": "hake",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 6.2e-05
     },
     {
-      "prey": "large-zooplankton",
-      "predator": "sharks-and-rays",
-      "weight": 0.083
-    },
-    {
-      "prey": "mackerel",
-      "predator": "sharks-and-rays",
-      "weight": 0.016
-    },
-    {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "sharks-and-rays",
-      "weight": 0.004
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "sharks-and-rays",
-      "weight": 0.151
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "sharks-and-rays",
-      "weight": 0.037
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "sharks-and-rays",
-      "weight": 0.041
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "large-pelagic-fish",
-      "weight": 0.004
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "large-pelagic-fish",
-      "weight": 0.041
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "large-pelagic-fish",
-      "weight": 0.016
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "large-pelagic-fish",
-      "weight": 0.081
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "large-pelagic-fish",
-      "weight": 0.012
-    },
-    {
-      "prey": "herring",
-      "predator": "large-pelagic-fish",
-      "weight": 0.012
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "large-pelagic-fish",
-      "weight": 0.117
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "large-pelagic-fish",
-      "weight": 0.111
-    },
-    {
-      "prey": "mackerel",
-      "predator": "large-pelagic-fish",
-      "weight": 0.004
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "large-pelagic-fish",
-      "weight": 0.017
-    },
-    {
-      "prey": "sharks-and-rays",
-      "predator": "large-pelagic-fish",
-      "weight": 0.009
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "large-pelagic-fish",
-      "weight": 0.044
-    },
-    {
-      "prey": "anglerfish",
-      "predator": "piscivorous-demersal-fish",
+      "prey": "hake",
+      "predator": "cod",
       "weight": 0.002
     },
     {
-      "prey": "benthic-filter-and-deposit-feeders",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.035
-    },
-    {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.021
-    },
-    {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.121
-    },
-    {
-      "prey": "blue-whiting",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.086
-    },
-    {
-      "prey": "cephalopods",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.039
-    },
-    {
-      "prey": "cod",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.005
-    },
-    {
-      "prey": "commercial-crustaceans",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.087
+      "prey": "hake",
+      "predator": "horse-mackerel",
+      "weight": 0.001
     },
     {
       "prey": "hake",
       "predator": "piscivorous-demersal-fish",
-      "weight": 0.018
+      "weight": 0.014766
+    },
+    {
+      "prey": "hake",
+      "predator": "sharks-and-rays",
+      "weight": 0.00016
+    },
+    {
+      "prey": "hake",
+      "predator": "toothed-whales-and-seals",
+      "weight": 0.004
     },
     {
       "prey": "herring",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.019
-    },
-    {
-      "prey": "horse-mackerel",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.114
-    },
-    {
-      "prey": "large-zooplankton",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.06
-    },
-    {
-      "prey": "mackerel",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.015
-    },
-    {
-      "prey": "pouts-and-sandeels",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.213
-    },
-    {
-      "prey": "small-pelagic-fish",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.063
-    },
-    {
-      "prey": "small-zooplankton",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.075
-    },
-    {
-      "prey": "sole-and-plaice",
-      "predator": "piscivorous-demersal-fish",
-      "weight": 0.001
-    },
-    {
-      "prey": "benthic-filter-and-deposit-feeders",
       "predator": "anglerfish",
-      "weight": 0.016
+      "weight": 0.05325
     },
     {
-      "prey": "benthic-predators-and-scavengers",
-      "predator": "anglerfish",
-      "weight": 0.009
+      "prey": "herring",
+      "predator": "baleen-whales",
+      "weight": 0.076
     },
     {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "anglerfish",
-      "weight": 0.204
+      "prey": "herring",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000832
     },
     {
-      "prey": "blue-whiting",
-      "predator": "anglerfish",
-      "weight": 0.042
+      "prey": "herring",
+      "predator": "cephalopods",
+      "weight": 0.004219
     },
     {
-      "prey": "cephalopods",
-      "predator": "anglerfish",
-      "weight": 0.038
+      "prey": "herring",
+      "predator": "cod",
+      "weight": 0.011344
     },
     {
-      "prey": "cod",
-      "predator": "anglerfish",
+      "prey": "herring",
+      "predator": "hake",
+      "weight": 0.018068
+    },
+    {
+      "prey": "herring",
+      "predator": "horse-mackerel",
       "weight": 0.008
     },
     {
-      "prey": "commercial-crustaceans",
-      "predator": "anglerfish",
-      "weight": 0.029
-    },
-    {
-      "prey": "hake",
-      "predator": "anglerfish",
-      "weight": 0.005
+      "prey": "herring",
+      "predator": "large-pelagic-fish",
+      "weight": 0.012
     },
     {
       "prey": "herring",
-      "predator": "anglerfish",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.019683
+    },
+    {
+      "prey": "herring",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.000579
+    },
+    {
+      "prey": "herring",
+      "predator": "seabirds",
+      "weight": 0.113664
+    },
+    {
+      "prey": "herring",
+      "predator": "sharks-and-rays",
+      "weight": 0.034761
+    },
+    {
+      "prey": "herring",
+      "predator": "toothed-whales-and-seals",
       "weight": 0.055
     },
     {
       "prey": "horse-mackerel",
       "predator": "anglerfish",
-      "weight": 0.089
+      "weight": 0.089942
     },
     {
-      "prey": "mackerel",
-      "predator": "anglerfish",
-      "weight": 0.016
+      "prey": "horse-mackerel",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.008282
     },
     {
-      "prey": "piscivorous-demersal-fish",
-      "predator": "anglerfish",
-      "weight": 0.048
+      "prey": "horse-mackerel",
+      "predator": "cephalopods",
+      "weight": 0.026219
     },
     {
-      "prey": "pouts-and-sandeels",
-      "predator": "anglerfish",
-      "weight": 0.275
+      "prey": "horse-mackerel",
+      "predator": "cod",
+      "weight": 0.011422
     },
     {
-      "prey": "small-pelagic-fish",
-      "predator": "anglerfish",
-      "weight": 0.01
+      "prey": "horse-mackerel",
+      "predator": "hake",
+      "weight": 0.346328
     },
     {
-      "prey": "sole-and-plaice",
-      "predator": "anglerfish",
-      "weight": 0.003
+      "prey": "horse-mackerel",
+      "predator": "large-pelagic-fish",
+      "weight": 0.114
     },
     {
-      "prey": "anglerfish",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.048
+      "prey": "horse-mackerel",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.108942
     },
     {
-      "prey": "benthivorous-demersal-fish",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.037
+      "prey": "horse-mackerel",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.001262
     },
     {
-      "prey": "blue-whiting",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.029
+      "prey": "horse-mackerel",
+      "predator": "seabirds",
+      "weight": 0.487369
     },
     {
-      "prey": "cephalopods",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.285
-    },
-    {
-      "prey": "cod",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.002
-    },
-    {
-      "prey": "hake",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.007
-    },
-    {
-      "prey": "herring",
-      "predator": "toothed-whales-and-seals",
-      "weight": 0.091
+      "prey": "horse-mackerel",
+      "predator": "sharks-and-rays",
+      "weight": 0.126194
     },
     {
       "prey": "horse-mackerel",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.037
+      "weight": 0.023
+    },
+    {
+      "prey": "large-pelagic-fish",
+      "predator": "hake",
+      "weight": 0.000475
+    },
+    {
+      "prey": "large-pelagic-fish",
+      "predator": "sharks-and-rays",
+      "weight": 0.005598
     },
     {
       "prey": "large-pelagic-fish",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.015
+      "weight": 0.009
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.375
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.196643
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "blue-whiting",
+      "weight": 0.79
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.092594
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "cod",
+      "weight": 0.008922
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "commercial-crustaceans",
+      "weight": 0.045135
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "hake",
+      "weight": 0.146343
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "herring",
+      "weight": 0.744
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "horse-mackerel",
+      "weight": 0.709
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "large-pelagic-fish",
+      "weight": 0.109
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.791
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.055276
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.448627
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.05638
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sharks-and-rays",
+      "weight": 0.086569
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.365119
+    },
+    {
+      "prey": "large-zooplankton",
+      "predator": "sole-and-plaice",
+      "weight": 0.003165
+    },
+    {
+      "prey": "mackerel",
+      "predator": "anglerfish",
+      "weight": 0.015837
+    },
+    {
+      "prey": "mackerel",
+      "predator": "baleen-whales",
+      "weight": 0.019
+    },
+    {
+      "prey": "mackerel",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000373
+    },
+    {
+      "prey": "mackerel",
+      "predator": "cephalopods",
+      "weight": 0.002969
+    },
+    {
+      "prey": "mackerel",
+      "predator": "cod",
+      "weight": 0.007016
+    },
+    {
+      "prey": "mackerel",
+      "predator": "hake",
+      "weight": 0.015691
+    },
+    {
+      "prey": "mackerel",
+      "predator": "large-pelagic-fish",
+      "weight": 0.004
+    },
+    {
+      "prey": "mackerel",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.012807
+    },
+    {
+      "prey": "mackerel",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.000421
+    },
+    {
+      "prey": "mackerel",
+      "predator": "seabirds",
+      "weight": 0.048249
+    },
+    {
+      "prey": "mackerel",
+      "predator": "sharks-and-rays",
+      "weight": 0.016467
     },
     {
       "prey": "mackerel",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.022
+      "weight": 0.014
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-filter-and-deposit-feeders",
+      "weight": 0.236994
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthic-predators-and-scavengers",
+      "weight": 0.012
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000199
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "commercial-crustaceans",
+      "weight": 0.011039
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "detritus",
+      "weight": 0.05
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.442791
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.00113
+    },
+    {
+      "prey": "phytoplankton",
+      "predator": "small-zooplankton",
+      "weight": 0.719666
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "anglerfish",
+      "weight": 0.047895
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.000398
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "cephalopods",
+      "weight": 0.001406
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "cod",
+      "weight": 0.006703
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "hake",
+      "weight": 0.001525
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "horse-mackerel",
+      "weight": 0.006
+    },
+    {
+      "prey": "piscivorous-demersal-fish",
+      "predator": "sharks-and-rays",
+      "weight": 0.003203
     },
     {
       "prey": "piscivorous-demersal-fish",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.027
+      "weight": 0.016
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "anglerfish",
+      "weight": 0.26907
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.015928
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "blue-whiting",
+      "weight": 0.047
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "cephalopods",
+      "weight": 0.095969
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "cod",
+      "weight": 0.127141
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "hake",
+      "weight": 0.074479
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "horse-mackerel",
+      "weight": 0.044
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "large-pelagic-fish",
+      "weight": 0.007
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.203704
+    },
+    {
+      "prey": "pouts-and-sandeels",
+      "predator": "sharks-and-rays",
+      "weight": 0.140699
     },
     {
       "prey": "pouts-and-sandeels",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.222
+      "weight": 0.08
+    },
+    {
+      "prey": "sharks-and-rays",
+      "predator": "large-pelagic-fish",
+      "weight": 0.009
     },
     {
       "prey": "sharks-and-rays",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.031
+      "weight": 0.019
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "anglerfish",
+      "weight": 0.009541
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "baleen-whales",
+      "weight": 0.008
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.002299
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "blue-whiting",
+      "weight": 0.005
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "cephalopods",
+      "weight": 0.007031
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "cod",
+      "weight": 0.015437
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "hake",
+      "weight": 0.031117
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "herring",
+      "weight": 0.002
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "horse-mackerel",
+      "weight": 0.007
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "large-pelagic-fish",
+      "weight": 0.042
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "mackerel",
+      "weight": 0.004
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.065858
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.000841
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "seabirds",
+      "weight": 0.138042
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "sharks-and-rays",
+      "weight": 0.031992
+    },
+    {
+      "prey": "small-pelagic-fish",
+      "predator": "sole-and-plaice",
+      "weight": 0.001165
     },
     {
       "prey": "small-pelagic-fish",
       "predator": "toothed-whales-and-seals",
-      "weight": 0.102
+      "weight": 0.062
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "baleen-whales",
+      "weight": 0.299
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "benthic-filter-and-deposit-feeders",
+      "weight": 0.006174
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 0.020262
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "blue-whiting",
+      "weight": 0.022
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "cephalopods",
+      "weight": 0.018
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "cod",
+      "weight": 0.0105
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "commercial-crustaceans",
+      "weight": 0.121113
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "herring",
+      "weight": 0.214
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "horse-mackerel",
+      "weight": 0.123
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "large-zooplankton",
+      "weight": 0.325435
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "mackerel",
+      "weight": 0.123
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.072652
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "pouts-and-sandeels",
+      "weight": 0.198605
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "seabirds",
+      "weight": 0.015126
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "sharks-and-rays",
+      "weight": 0.043219
+    },
+    {
+      "prey": "small-zooplankton",
+      "predator": "small-pelagic-fish",
+      "weight": 0.466464
+    },
+    {
+      "prey": "sole-and-plaice",
+      "predator": "anglerfish",
+      "weight": 0.002767
+    },
+    {
+      "prey": "sole-and-plaice",
+      "predator": "benthivorous-demersal-fish",
+      "weight": 6.2e-05
+    },
+    {
+      "prey": "sole-and-plaice",
+      "predator": "cod",
+      "weight": 0.015734
+    },
+    {
+      "prey": "sole-and-plaice",
+      "predator": "piscivorous-demersal-fish",
+      "weight": 0.000775
+    },
+    {
+      "prey": "sole-and-plaice",
+      "predator": "sharks-and-rays",
+      "weight": 0.000319
     },
     {
       "prey": "sole-and-plaice",

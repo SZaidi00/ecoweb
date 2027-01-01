@@ -1,7 +1,7 @@
 # Verification — Italy (with San Marino, Vatican) (Stage 2 of 3)
 
-**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `researched/italy.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `blocked/italy-research.md`)
-**Ledger cross-check:** all **8** Italy rows claimed in `ECOSYSTEMS.md` §11 (lines 872–879) exist and match `researched/italy.md` (`portofino-mpa-ecopath`, `miramare-mpa-ecopath` at Tier 2; 5 appendix rows; `orbetello-lagoon-ecopath` with Tier text `rejected (12 groups)`). No extra Italy rows exist in the ledger.
+**Verified:** 2026-12-24 · **Verifier:** Agent B (`foodweb-verify`) · **Source under check:** `blocked/italy.md` (Stage-1 sweep dated 2026-12-21; moved on completion to `blocked/italy-research.md`)
+**Ledger cross-check:** all **8** Italy rows claimed in `ECOSYSTEMS.md` §11 (lines 872–879) exist and match `blocked/italy.md` (`portofino-mpa-ecopath`, `miramare-mpa-ecopath` at Tier 2; 5 appendix rows; `orbetello-lagoon-ecopath` with Tier text `rejected (12 groups)`). No extra Italy rows exist in the ledger.
 **Stance:** research treated as wrong until proven right. Both Tier 2 candidates received a **full matrix audit** (diet links, self-loops, Import shares, `group_seq` mapping, trophic-level recursion against published/balanced TLs, topology and a trial ≤25-node whole-group merge), not just an abstract skim. Appendix rows were checked at record-only depth (citation + stated access/size claims chased to primary files).
 
 ## Access environment notes (what changed since Stage 1)
@@ -195,8 +195,8 @@
   - **2 Tier 2 rows** → Verified column `verified ... — blocked/italy.md (...)` (`portofino-mpa-ecopath` confirmed; `miramare-mpa-ecopath` verified with `corrected` notes in evidence). Tier column left `2` on both.
   - **5 appendix rows** → Verified column `confirmed (record only...) — blocked/italy.md (...)` with key verified facts/corrections (house Stage-2 convention for appendix rows). Tier column left as `appendix ...` (no Stage-2 tier promotions).
   - **1 Stage-1 rejected row** (`orbetello-lagoon-ecopath`) → Verified column `rejected — confirmed — blocked/italy.md (...)`; Tier column left `rejected (12 groups)` (Ireland precedent).
-  - **All 8 Researched-column paths** updated from `researched/italy.md` to `researched — blocked/italy-research.md`. Implemented columns untouched (`—` for all 8). `implemented/` untouched.
+  - **All 8 Researched-column paths** updated from `blocked/italy.md` to `researched — blocked/italy-research.md`. Implemented columns untouched (`—` for all 8). `implemented/` untouched.
   - **No `blocked` rows added.**
-- Conveyor move: `researched/italy.md` → `blocked/italy-research.md` (normal `verified/` destination because 2 verified Tier 2 candidates survive; conveyor exception for `blocked/` does not apply).
+- Conveyor move: `blocked/italy.md` → `blocked/italy-research.md` (normal `verified/` destination because 2 verified Tier 2 candidates survive; conveyor exception for `blocked/` does not apply).
 
 **Next:** run `/foodweb-implement` in a new chat for **`portofino-mpa-ecopath`** first (33 → ≤25 nodes from open EcoBase XML mirror pinned at commit `7b2989fa2afce05130a198f67901d94c48cf7eec`; omit 7 self-loops; map by `group_seq`; omit `diet_imp` Import row per house convention and disclose per-node shares, explicitly checking cascades given 0.80 Import on Dolphins / Small tunas+ / Horse mackerels+; pin/area from 57 ha model surface, story = artisanal vs recreational fishing on HTLP/keystone groups). `miramare-mpa-ecopath` is a `verified` Tier 2 alternate (19 → ≤19 nodes, 36 off-diag links after dropping 1 self-loop, anchovy 0.99 Import / 0.01 in-web caveat, offshore model-domain pin honesty). Appendix rows stay appendix unless a human explicitly re-scores them (and NW Ionian still needs a clean diet matrix source).

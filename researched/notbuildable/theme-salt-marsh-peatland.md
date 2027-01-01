@@ -4,7 +4,7 @@
 **Verdict:**
 - **not buildable** from new sources. No new ledger row.
 - The theme is already covered: `sapelo-salt-marsh-web` (Tier 1), `white-river-peatland-soils` (Tier 1), `schiermonnikoog-soil-succession` (Tier 1), `carpinteria-salt-marsh-parasite-web`, `san-pablo-salt-marsh-owl-web` and `grand-caricaie-marsh-webs` (all Tier 2).
-- Two Baja California marsh webs are in `researched/theme-parasite-inclusive.md`.
+- Two Baja California marsh webs are in `implemented/verified/theme-parasite-inclusive.md`.
 
 ## Sweep log
 - **Databases** (`geo.py`, keyword match, no box; plus a comparison of the whole Mangal and EcoBase indexes with the ledger): Sapelo, San Pablo, Cape Ann and Grand Caricaie, all ledgered.

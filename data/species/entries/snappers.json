@@ -1,12 +1,9 @@
 {
   "slug": "snappers",
   "name": "Snappers",
-  "kind": "functional-group",
-  "description": "Source compartment 17 (\"Reef fish, Snappers\") of the Danajon Bank Ecopath model, mapped one-to-one with no further splitting. Functional group pooled by the source study itself (it combines the species the researchers measured together into this compartment), so node granularity equals what the source measured. Top foods in the model: Shrimps, lobsters & other crustaceans 25.3%, Crabs 24.2%, Anchovies & sardines 13%, Emperors & reef bottom feeders 12.5% (11 in-web food groups). Displayed diet shares sum to 1.000 (printed column sums are kept verbatim without renormalisation). Standing biomass is 0.14 t/km\u00b2 wet weight (metrics.biomass; EcoBase currency_units = WetWeight). Model ecotrophic efficiency (EE) is 0.918. Modelled landings (sum of XML total landings across all 17 fleets) for these groups total 0.158 t/km\u00b2/yr. Blast and compressor-spear fishing together take 0.033 t/km\u00b2/yr from this pool.",
-  "sourceWeb": "danajon-reef",
-  "externalLinks": {
-    "wikipedia": "https://en.wikipedia.org/wiki/Lutjanidae"
-  },
+  "kind": "species",
+  "description": "Australasian snapper (Chrysophrys auratus), an iconic Hauraki Gulf reef/demersal predatory fish and major target of the gulf's commercial, recreational and customary fisheries (Table 1, \u00a72.6). In the drawn web its largest documented drawn diet shares are from Crabs & predatory benthos (58.0%), Bivalves & sessile invertebrates (15.0%), Benthic grazers (13.0%) (summed drawn drawn weights = 1.000; omitted within-node self-loop/cannibalism share = 0.0000). Also linked to 1 documented trace prey nodes drawn as qualitative dashed edges: Other pelagic fishes. It is consumed by 2 drawn consumer nodes (for example Other demersal & reef fishes, Sharks & rig). Reported biomass (source metric) = 0.305 gC m\u207b\u00b2 (organic carbon biomass) (NZAEBR-301 Appendix 5 Table A9, B column \u2014 source group value). Trophic level: structural matrix-inversion TL 3.69 computed from Table A10 diet fractions (basal producers and detrital pools fixed at TL 1), rounded to 2 decimals \u2014 Appendix 5 does not print a model TL column.",
+  "sourceWeb": "hauraki-gulf",
   "occurrences": [
     {
       "web": "carretas-pereyra",
@@ -39,6 +36,15 @@
       }
     },
     {
+      "web": "hauraki-gulf",
+      "webName": "Hauraki Gulf (baseline model)",
+      "biome": "marine",
+      "node": "snapper",
+      "displayName": "Snapper",
+      "kind": "species",
+      "trophicLevel": 3.69
+    },
+    {
       "web": "huizache-caimanero",
       "webName": "Huizache-Caimanero Lagoons",
       "biome": "estuary",
@@ -55,6 +61,15 @@
       "displayName": "Snappers",
       "kind": "functional-group",
       "trophicLevel": 3.9
+    },
+    {
+      "web": "port-phillip-bay",
+      "webName": "Port Phillip Bay",
+      "biome": "estuary",
+      "node": "snapper",
+      "displayName": "Snapper",
+      "kind": "life-stage-group",
+      "trophicLevel": 3.5
     }
   ]
 }

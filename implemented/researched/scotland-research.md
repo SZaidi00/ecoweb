@@ -1,7 +1,7 @@
 # Region: Scotland — multi-biome extension sweep
 **Researched:** 2026-11-22 · **Status:** complete (Stage 1 — awaiting verification)
 
-**Scope:** Scotland's terrestrial, freshwater, estuarine/coastal and shelf ecosystems. This is an extension of the earlier Europe sweep, not a re-run of its verified candidates. `ythan-estuary` (Tier 1) and `loch-leven` (appendix) already have Stage 2 records in `verified/europe.md`; neither is duplicated or modified here. The Irish Sea and Celtic Sea ledger candidates extend beyond Scotland and are also left with the Europe sweep.
+**Scope:** Scotland's terrestrial, freshwater, estuarine/coastal and shelf ecosystems. This is an extension of the earlier Europe sweep, not a re-run of its verified candidates. `ythan-estuary` (Tier 1) and `loch-leven` (appendix) already have Stage 2 records in `implemented/verified/europe.md`; neither is duplicated or modified here. The Irish Sea and Celtic Sea ledger candidates extend beyond Scotland and are also left with the Europe sweep.
 
 **Repo context at sweep time:** 15 live webs in `data/webs/index.json`: marine 6 (saturated), freshwater 3 (saturated), grassland 3 (saturated), estuary 2, wetland 1, desert 1. No European web is live. Consequently, new marine candidates fail the biome-saturation hard gate even when their data and scores are strong; estuary and wetland/coastal-lagoon candidates remain eligible.
 
